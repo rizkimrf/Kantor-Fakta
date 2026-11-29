@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "naskah",
   "topik": "t-07 layar mati telinga",
   "dibuat": "2026-11-29T01:48",
   "riwayat": [
@@ -7,6 +7,20 @@
       "waktu": "2026-11-29T09:52+08:00",
       "siapa": "Ken",
       "teks": "Folder dibuat dari usulan T-07 yang disetujui Bos (gerbang usulan). Slot Min 29 Nov 18.30. Stok siap = 0."
+    },
+    {
+      "dari": "ide",
+      "ke": "pilih",
+      "oleh": "Laras",
+      "waktu": "2026-11-29T10:30+08:00",
+      "catatan": "riset.md READY: K1-K4 & K6 VERIFIED, K7/K10/K5 PARTIALLY, K8 ultrasonik hanya kasus Xiaomi 2016, K12 mitos panas pipi; Faktor Ternyata 8/10; janji seri penutup belum diriset."
+    },
+    {
+      "dari": "pilih",
+      "ke": "naskah",
+      "oleh": "Rudi",
+      "waktu": "2026-11-29T10:50+08:00",
+      "catatan": "LANJUT 15/20 (momen 2), keyakinan sedang. T3: tidak ada bukti viral 30 hari; YT/TikTok penuh tutorial, belum ada penjelasan animasi. rencana_marketing.md + seo.md ditulis. Judul utama 'Layar HP, kok mati sendiri pas nelpon?'. Penutup: jangan janji topik belum diriset."
     }
   ],
   "masalah": null,
@@ -14,5 +28,5 @@
   "pilar": "Benda & teknologi sehari-hari",
   "usulan_id": "T-07_layar-mati-telinga",
   "jadwal_tayang": "2026-11-29T18:30:00+08:00",
-  "agen": "Laras"
+  "agen": "Putri"
 }
