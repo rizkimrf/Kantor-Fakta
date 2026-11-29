@@ -1,0 +1,307 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- T-07 Layar HP mati pas nelpon (format B "Katanya vs Ternyata") — Kiki, 29 Nov 2026. Kontrak window.render(T); semua waktu dari audio/waktu_kata.json
+     (narasi SEKALI, tanpa JEDA). Render: python scripts/render_html.py antrean/2026-11-29_t-07-layar-mati-telinga
+     Dunia BARU palet biru kobalt + oranye senja (studio-aset/aset-telepon.js): teras sore → penampang pipi+HP (sensor jarak) → teras (gebetan)
+     → konter HP pinggir jalan (anti-gores) → penampang anti-gores+kotoran → layar terbelah 2 arah → etalase 3 HP (suara) → gerbang tol senja.
+     Wajib: layar MENGGELAP di frame 0–0,2 dtk saat HP menempel pipi; berkas inframerah tipis samar (bukan titik merah) memantul saat "PANTULAN" (≤ 6 dtk);
+     garis batas TANPA angka; sentuhan ikut mati (ikon jari dicoret); anti-gores TIDAK digambar memantulkan balik (cukup berkas berantakan);
+     kartu tol generik tanpa logo & tanpa isi kartu. Efek komik 4: TUUT?! · TOK! TOK! · KLIK! · TIT!. Sampul terpisah: visual/video.html#sampul (BUKAN PANAS PIPI!). -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/aset-set.js"></script>
+<script src="../../../studio-aset/aset-telepon.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#0E2559}
+.abs{position:absolute}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS, A=ASET.TELEPON, C=A.C;
+const W=KS.waktu(window.WAKTU_KATA||[],[]);
+window.JEDA=W.JEDA;
+const KK=W.kata, KI=i=>KK[i]||{m:i*0.41,s:i*0.41+0.3};
+const M=i=>KI(i).m, S=i=>KI(i).s;
+const cel=i=>KK[i]&&KK[i-1]?(KK[i-1].s+KK[i].m)/2:i*0.41-0.05;
+const AKHIR=KK.length?KK[KK.length-1].s:51.84;
+window.DURASI=+(AKHIR+1.4).toFixed(2);
+window.MUSIK='teras-kobalt';
+const D=()=>window.DURASI;
+const LIN=x=>x;
+const jalur=(T,awal,segs)=>{const v=Object.assign({},awal);for(const [a,b,tgt,ease] of segs){const k=(ease||ioS)(lin(T,a,b));if(k<=0)continue;for(const key in tgt)v[key]=lerp(v[key],tgt[key],k)}return v};
+const svgW=(s,st='')=>`<svg class="abs" width="1080" height="1920" style="left:0;top:0;overflow:visible;${st}">${s}</svg>`;
+const svgBesar=(s)=>`<svg class="abs" width="4400" height="3600" style="left:-1200px;top:-800px"><g transform="translate(1200 800)">${s}</g></svg>`;
+const kamera=(isi,c)=>`<div class="abs" style="left:0;top:0;width:1080px;height:1920px;transform:translate(${(540-c.cx).toFixed(1)}px,${(960-c.cy).toFixed(1)}px) rotate(${(c.r||0).toFixed(2)}deg) scale(${c.z.toFixed(4)});transform-origin:${c.cx.toFixed(1)}px ${c.cy.toFixed(1)}px">${isi}</div>`;
+const latar=(c)=>`<div class="abs" style="inset:0;background:${c}"></div>`;
+// HP di tangan kanan-layar: k 0 = menempel pipi … 1 = di depan dada; j = jarak dari pipi
+function pegang(p,k,j,o={}){const q=A.hpPose(k,j);p.tanganN=q.tangan;p.bentukN='kepal';p.tekukN=1;p.kepalaMiring*=lerp(.25,1,k);
+ return Object.assign({x:q.x,y:q.y,h:q.h,fw:q.fw,rot:q.rot},o)}
+const gelapSaatNempel=(k,j)=>halus(lin(Math.max(j,k),0.06,0.16)); // layar nyala hanya bila HP tidak menempel
+const ping=(T,a)=>T<a?0:Math.exp(-(T-a)*6)*Math.sin((T-a)*30); // getar kecil kamera
+
+// ===== BABAK 1: teras sore — HP menempel pipi, layar MENGGELAP di frame 0 → "panas pipi?" → BUKAN =====
+const kNelpon=M(1),kLayar=M(3),kSendiri=M(6),kKatanya=M(7),kPanas=M(9),kBukan=M(11),kItu=M(12),B2=cel(12);
+const TB1={cx:700,cy:1157,w:620};
+const AT1=tebeAnimasi([{t:0,pose:'netral',bicara:[0,1.2]},{t:1.25,pose:'penasaran',transisi:.3},{t:kSendiri-.1,pose:'bingung',transisi:.35},
+ {t:kKatanya,pose:'berpikir',transisi:.35},{t:kBukan-.06,pose:'kaget',transisi:.3},{t:kItu-.1,pose:'penasaran',transisi:.35}],{benih:7});
+function jarak1(T){ // 0 = menempel
+ let j=lerp(.42,0,halus(lin(T,0,.2)));
+ j=lerp(j,.95,halus(lin(T,kLayar-.05,kLayar+.3)));j=lerp(j,0,halus(lin(T,kSendiri-.02,kSendiri+.28)));return j}
+function setB1(T){
+ const p=AT1(T), j=jarak1(T);
+ const hp=pegang(p,0,j,{nyala:gelapSaatNempel(0,j)});
+ if(T<1.25){p.lihatX=-2;p.senyum=Math.max(p.senyum,.5)}
+ const panas=halus(lin(T,kPanas-.3,kPanas+.2))*(1-halus(lin(T,kBukan,kBukan+.4)));
+ const {cx,cy,w}=TB1;
+ let s=A.teras(T,{});
+ s+=A.tebeSVG(p,cx,cy,w,{hp,panas,tanya:halus(lin(T,kSendiri-.1,kSendiri+.3))*(1-halus(lin(T,kKatanya,kKatanya+.3)))});
+ // termometer + api melayang di samping pipi → disilang → jatuh
+ const tm=halus(lin(T,kKatanya-.05,kKatanya+.4)), jatuh=lin(T,kBukan+.3,kBukan+.85);
+ if(tm>0&&jatuh<1){const x=990,y=930-14*Math.sin(T*2.2)+jatuh*jatuh*900;
+  s+=`<g opacity="${(1-jatuh).toFixed(3)}">${A.termometer(x,y,.62*tm,T,tm)}${A.api(x+120,y+40,.75*tm,T,tm)}${A.silang(x+50,y,.62,lin(T,kBukan-.1,kBukan+.3))}</g>`}
+ const getar=ping(T,kBukan)*.5;
+ const cam=jalur(T,{cx:820,cy:1080,z:1.72,r:0},[[0,kLayar,{z:1.86,cx:840},LIN],[kLayar,kSendiri,{cx:880,cy:1095,z:2.0}],
+  [kKatanya-.2,kKatanya+.5,{cx:920,cy:1000,z:1.58}],[kKatanya+.5,kBukan-.05,{z:1.64},LIN],[kBukan-.08,kBukan+.4,{z:1.78}],[kBukan+.4,B2+.3,{cx:900,cy:1090,z:2.5},LIN]]);
+ cam.r=getar;cam.cx+=getar*6;
+ return latar(C.KOB2)+kamera(svgBesar(s),cam)}
+
+// ===== BABAK 2: penampang — PANTULAN cahaya, sensor jarak, makin dekat makin mantul, lewat batas → layar & sentuhan mati =====
+const kPantulan=M(13),kDi=M(15),kSpiker=M(20),kSensor=M(23),kNembak=M(26),kInfra=M(28),kBiasa=M(29),kKok=M(32),kMakin=M(37),kBanyak=M(40),kMantul=M(42),
+ kLewat=M(43),kLayar2=M(45),kSentuh=M(47),kMati=M(49),kEh=M(51),kJauh=M(52),kNyala=M(53),B3=cel(55);
+const AMB=0.72, retD=d=>Math.pow(1-cl(d),0.7);
+const AT2=tebeAnimasi([{t:0,pose:'penasaran'},{t:kBiasa,pose:'curiga',transisi:.35},{t:kKok-.1,pose:'penasaran',transisi:.35},{t:kMakin,pose:'berpikir',transisi:.4},
+ {t:kLewat+.3,pose:'kaget',transisi:.18},{t:kSentuh,pose:'penasaran',transisi:.4},{t:kEh,pose:'semangat',transisi:.3},{t:kNyala+.2,pose:'tertawa',transisi:.35}],{benih:9});
+function jarak2(T){
+ let d=.34;
+ d=lerp(d,1,halus(lin(T,kKok,kKok+.75)));
+ d=lerp(d,.76,halus(lin(T,kMakin+.05,kMakin+.45)));d=lerp(d,.56,halus(lin(T,kMakin+.8,kMakin+1.2)));d=lerp(d,.42,halus(lin(T,kBanyak+.35,kBanyak+.75)));
+ d=lerp(d,.26,halus(lin(T,kLewat,kLewat+.45)));
+ d=lerp(d,.84,halus(lin(T,kJauh-.25,kJauh+.25)));d=lerp(d,.24,halus(lin(T,kNyala+.05,kNyala+.3)));d=lerp(d,.84,ioS(lin(T,M(54)+.05,M(54)+.75)));
+ return d}
+function setB2(T){
+ const d=jarak2(T), ret=retD(d), nyala=1-halus((ret-AMB+.02)/.04);
+ const p=AT2(T);p.lihatX=Math.max(p.lihatX,3);
+ const hantu=halus(lin(T,kBiasa+.1,kBiasa+.45))*(1-halus(lin(T,M(31)+.35,M(31)+.65)));
+ if(hantu>0){p.mataBuka=lerp(p.mataBuka,.5,hantu);p.lihatX=lerp(p.lihatX,6,hantu)}
+ const o={p,d,nyala,berkas:halus(lin(T,kPantulan-.25,kPantulan+.1)),hantu,sorot:halus(lin(T,kDi+.1,kDi+.5))*(1-halus(lin(T,kSensor-.1,kSensor+.3))),
+  sensor:1,kilat:lin(T,kPantulan-.05,kPantulan+.55),meter:halus(lin(T,kKok+.3,kKok+.8)),badge:halus(lin(T,kLewat-.2,kLewat+.2)),mati:1-nyala};
+ const cam=jalur(T,{cx:700,cy:900,z:1.55},[[B2,kPantulan,{cx:700,cy:870,z:1.62},LIN],[kPantulan,kDi,{cx:690,cy:860,z:1.72},LIN],
+  [kDi,kSpiker,{cx:760,cy:820,z:1.95}],[kSpiker,kSensor+.3,{cx:740,cy:860,z:2.15}],[kNembak-.1,kInfra+.3,{cx:690,cy:880,z:1.6}],
+  [kBiasa,kKok,{z:1.7},LIN],[kKok,kKok+.8,{cx:560,cy:960,z:1.0}],[kKok+.8,kLewat,{cx:580,cy:950,z:1.06},LIN],
+  [kLayar2-.1,kSentuh+.3,{cx:520,cy:1040,z:1.2}],[kMati,B3+.3,{cx:560,cy:960,z:1.1},LIN]]);
+ cam.r=ping(T,kLewat+.38)*.8;
+ return latar(C.KOB6)+kamera(svgW(A.penampang(T,o)),cam)}
+
+// ===== BABAK 3: teras — kenapa dimatiin? biar pipimu nggak nutup telepon dari GEBETAN =====
+const kKenapa=M(55),kBiar=M(57),kNutup=M(60),kGebetan=M(63),B4=cel(65);
+const AT3=tebeAnimasi([{t:0,pose:'haru'},{t:kKenapa+.2,pose:'penasaran',transisi:.35},{t:kNutup-.15,pose:'kaget',transisi:.2},{t:S(63)+.1,pose:'haru',transisi:.5}],{benih:13});
+function setB3(T){
+ const p=AT3(T);
+ const hp=pegang(p,0,0,{nyala:0});
+ const lega=Math.sin(Math.PI*lin(T,S(63)+.1,B4))**1.5;
+ p.mulutBuka=Math.max(p.mulutBuka,.4*lega);p.mataBuka=lerp(p.mataBuka,.45,lega);
+ if(T<kNutup-.15||T>S(63)){p.senyum=Math.max(p.senyum,.7);p.pipi=Math.max(p.pipi,.95)}
+ const {cx,cy,w}=TB1;
+ let s=A.teras(T,{})+A.tebeSVG(p,cx,cy,w,{hp,hati:(1-halus(lin(T,kNutup-.3,kNutup)))+halus(lin(T,S(63)+.2,S(63)+.6)),t:T});
+ const cam=jalur(T,{cx:760,cy:1080,z:1.5},[[B3,kBiar,{cx:740,cy:1050,z:1.42},LIN],[kBiar,kNutup,{cx:720,cy:1060,z:1.5}],[kNutup,kGebetan,{z:1.58},LIN],[kGebetan,B4+.3,{cx:780,cy:1070,z:1.7}]]);
+ cam.r=ping(T,kNutup+.15)*1.1;
+ return latar(C.KOB2)+kamera(svgBesar(s),cam)}
+function insetAndai(T){ // "kalau nggak dimatiin": pipi nyaris menekan tombol merah
+ if(T<B3||T>B4)return '';
+ const a=halus(lin(T,kBiar-.1,kBiar+.3))*(1-halus(lin(T,kGebetan+.35,kGebetan+.75)));if(a<=0.001)return '';
+ const maju=ioS(lin(T,kBiar+.2,kNutup+.5)), tekan=halus(lin(T,kNutup+.3,kNutup+.5))*(1-halus(lin(T,kGebetan-.1,kGebetan+.2)));
+ const px=lerp(520,232,maju), sil=lin(T,kGebetan-.02,kGebetan+.3);
+ const isi=`<rect width="360" height="400" rx="36" fill="${C.KOB6}"/><g transform="translate(150 205)"><rect x="-86" y="-176" width="172" height="352" rx="28" fill="#343D60"/>
+ <g>${A.layarUI(156,330,{nyala:1,tekan})}</g></g>
+ <g transform="translate(${px.toFixed(1)} 300)"><circle r="150" fill="${C.KULIT}"/><ellipse cx="-70" cy="-20" rx="40" ry="26" fill="#F58A7A" opacity=".7"/><circle r="150" fill="none" stroke="${C.KULIT2}" stroke-width="10"/></g>
+ ${tekan>0?`<circle cx="150" cy="317" r="${(30+40*tekan).toFixed(1)}" fill="none" stroke="${C.MERAH}" stroke-width="8" opacity="${tekan.toFixed(3)}"/>`:''}
+ ${A.silang(180,200,.95,sil)}`;
+ return `<div class="abs" style="left:520px;top:560px;width:360px;height:400px;border-radius:36px;overflow:hidden;opacity:${a.toFixed(3)};transform:scale(${(.75+.25*a).toFixed(3)});transform-origin:0 100%;box-shadow:0 14px 34px rgba(4,10,30,.55);border:8px solid ${C.OR3}">
+ <svg width="344" height="384" viewBox="8 8 344 384" style="position:absolute;left:0;top:0">${isi}</svg></div>
+ <div class="abs" style="left:470px;top:960px;width:38px;height:38px;border-radius:50%;background:${C.OR3};opacity:${a.toFixed(3)}"></div><div class="abs" style="left:440px;top:1010px;width:22px;height:22px;border-radius:50%;background:${C.OR3};opacity:${a.toFixed(3)}"></div>`}
+
+// ===== BABAK 4: konter HP pinggir jalan — anti-gores baru, layar gelap terus, TOK! TOK! =====
+const kTerus=M(65),kAnti=M(68),kKok3=M(69),kGelap=M(72),kTerus3=M(73),kPadahal=M(74),kBaret=M(79),B5=cel(80);
+const TB4={cx:700,cy:1190,w:620};
+const AT4=tebeAnimasi([{t:0,pose:'bangga'},{t:kKok3,pose:'penasaran',transisi:.3},{t:kGelap,pose:'bingung',transisi:.3},{t:kPadahal,pose:'netral',transisi:.4}],{benih:17});
+function setB4(T){
+ const p=AT4(T);
+ const k=1-halus(lin(T,kKok3,kKok3+.35))+halus(lin(T,kGelap,kGelap+.35));
+ const hp=pegang(p,cl(k),0,{nyala:1-halus(lin(T,kKok3+.15,kKok3+.3)),prot:1,kilau:lin(T,kAnti-.05,kAnti+.55)});
+ // jari kiri-layar mengetuk layar dua kali
+ const ket=(a)=>Math.sin(Math.PI*lin(T,a,a+.16));
+ const tap=halus(lin(T,kTerus3-.1,kTerus3+.12))*(1-halus(lin(T,kPadahal-.05,kPadahal+.2)));
+ if(tap>0){const q=A.hpPose(1);p.tanganK=[lerp(p.tanganK[0],q.x-14-10*Math.max(ket(kTerus3+.1),ket(kTerus3+.3)),tap),lerp(p.tanganK[1],q.y-20,tap)];p.bentukK='tunjuk';p.tekukK=-1}
+ if(T>kPadahal){const dp=halus(lin(T,kPadahal,kPadahal+.4));p.mataBuka=lerp(p.mataBuka,.55,dp);p.senyum=lerp(p.senyum,-.15,dp);p.mulutLebar=lerp(p.mulutLebar,.35,dp)}
+ const {cx,cy,w}=TB4;
+ let s=A.konter(T,{})+A.tebeSVG(p,cx,cy,w,{hp,tanya:halus(lin(T,kGelap,kGelap+.3))*(1-halus(lin(T,kPadahal,kPadahal+.3)))});
+ const sc=halus(lin(T,M(77)-.1,M(77)+.25)), q=A.titikTebe(268,300,cx,cy,w);
+ if(sc>0)s+=A.scratch(q[0]+190,q[1]-160,1.1*sc,sc)+A.silang(q[0]+190,q[1]-160,.5,lin(T,kBaret,kBaret+.3));
+ const cam=jalur(T,{cx:760,cy:1020,z:1.38},[[B4,kAnti,{cx:780,cy:1080,z:1.55}],[kAnti,kKok3,{z:1.62},LIN],[kKok3,kGelap,{cx:820,cy:1050,z:1.68}],
+  [kGelap,kPadahal,{cx:800,cy:1110,z:1.85}],[kPadahal,B5+.3,{cx:860,cy:1030,z:1.6}]]);
+ return latar(C.KOB5)+kamera(svgBesar(s),cam)}
+
+// ===== BABAK 5: penampang — anti-gores & kotoran nutup sensor → SALAH baca (berkas berantakan, meteran goyang) =====
+const kAnti2=M(80),kNutupin=M(82),kKotor=M(85),kSalah=M(89),kHasil=M(91),kKacau=M(93),B6=cel(94);
+const AT5=tebeAnimasi([{t:0,pose:'curiga'},{t:kSalah,pose:'bingung',transisi:.35},{t:kKacau,pose:'kaget',transisi:.2}],{benih:21});
+function setB5(T){
+ const kac=halus(lin(T,kSalah-.4,kSalah+.4));
+ const d=.42+.04*Math.sin(T*1.3), retW=lerp(retD(d),.5+.42*Math.sin(T*5.3)*Math.sin(T*2.1+1),kac), nyala=1-halus((retW-AMB+.02)/.04);
+ const p=AT5(T);p.lihatX=Math.max(p.lihatX,3);
+ const o={p,d,nyala,berkas:1,sensor:1,prot:halus(lin(T,kAnti2-.15,kAnti2+.4)),kotor:halus(lin(T,kKotor-.15,kKotor+.3)),kacau:kac,
+  meter:halus(lin(T,kSalah-.5,kSalah)),badge:halus(lin(T,kHasil-.2,kHasil+.2)),mati:1-nyala};
+ const cam=jalur(T,{cx:700,cy:880,z:1.75},[[B5,kNutupin,{cx:690,cy:860,z:1.9},LIN],[kNutupin,kKotor,{cx:680,cy:880,z:2.05}],[kKotor,kSalah,{z:2.1},LIN],
+  [kSalah-.1,kSalah+.5,{cx:600,cy:930,z:1.12}],[kSalah+.5,B6+.3,{cx:570,cy:950,z:1.02},LIN]]);
+ return latar(C.KOB6)+kamera(svgW(A.penampang(T,o)),cam)}
+
+// ===== BABAK 6: layar terbelah — gelap terus (HP jauh) | nggak mau mati (HP di pipi, pipi nyenggol) =====
+const kGelap2=M(94),kAtau=M(96),kMau=M(98),kMati2=M(100),B7=cel(101);
+const AT6a=tebeAnimasi([{t:0,pose:'bingung'},{t:kAtau,pose:'curiga',transisi:.4}],{benih:23});
+const AT6b=tebeAnimasi([{t:0,pose:'penasaran'},{t:kMau+.05,pose:'kaget',transisi:.18}],{benih:24});
+function panel(isi,x,a,geser){return `<svg class="abs" width="400" height="660" viewBox="0 0 400 660" style="left:${x}px;top:${(600+geser).toFixed(1)}px;opacity:${a.toFixed(3)};overflow:hidden;border-radius:34px">
+ <rect width="400" height="660" fill="${C.KOB2}"/><circle cx="200" cy="300" r="260" fill="${C.OR2}" opacity=".16"/>${isi}<rect width="400" height="660" rx="34" fill="none" stroke="${C.OR3}" stroke-width="12"/></svg>`}
+function setB6(T){
+ let h=latar(C.KOB5);
+ let dot='';for(let i=0;i<12;i++)for(let j=0;j<20;j++)dot+=`<circle cx="${i*100+40+((T*20)%100)}" cy="${j*100+30}" r="3" fill="${C.KOB1}" opacity=".25"/>`;
+ h+=svgW(dot);
+ // kiri: HP dijauhkan dari pipi tapi layar tetap GELAP
+ const pa=AT6a(T), ha=pegang(pa,1,0,{nyala:0});
+ const tk=Math.sin(Math.PI*lin(T,kGelap2+.25,kGelap2+.45))+Math.sin(Math.PI*lin(T,kGelap2+.55,kGelap2+.75));
+ pa.tanganK=[lerp(pa.tanganK[0],254,cl(tk)),lerp(pa.tanganK[1],282,cl(tk))];if(tk>0)pa.bentukK='tunjuk';
+ const kiri=A.tebeSVG(pa,200,420,470,{hp:ha,tanya:halus(lin(T,kGelap2+.2,kGelap2+.5))});
+ // kanan: HP menempel pipi tapi layar tetap NYALA, pipi menyenggol layar
+ const pb=AT6b(T), hb=pegang(pb,0,0,{nyala:1,tekan:halus(lin(T,kMau,kMau+.2))});
+ const sg=halus(lin(T,kMau-.1,kMau+.15))*(1-halus(lin(T,kMati2,kMati2+.4)));
+ const kanan=A.tebeSVG(pb,200,420,470,{hp:hb})+(sg>0?`<circle cx="${(200-235+332*1.175-20).toFixed(1)}" cy="${(420-305.5+236*1.175).toFixed(1)}" r="${(20+36*sg).toFixed(1)}" fill="none" stroke="${C.MERAH}" stroke-width="7" opacity="${sg.toFixed(3)}"/>`:'');
+ const aKi=halus(lin(T,B6-.1,B6+.25)), aKa=lerp(.35,1,halus(lin(T,kAtau-.15,kAtau+.2)));
+ h+=panel(kiri,70,aKi,(1-aKi)*40)+panel(kanan,610-0,aKa,0).replace('left:610px','left:490px');
+ return h}
+
+// ===== BABAK 7: etalase — tiap HP beda; ada yang pernah pakai SUARA tak kedengeran, bukan cahaya =====
+const kTapi=M(101),kBeda=M(104),kAda=M(105),kSuara=M(109),kTak=M(110),kBukan2=M(114),B8=cel(116);
+const TB7={cx:1840,cy:1190,w:620};
+const AT7=tebeAnimasi([{t:0,pose:'penasaran'},{t:kTak,pose:'bingung',transisi:.35},{t:kBukan2,pose:'curiga',transisi:.35}],{benih:27});
+function setB7(T){
+ const p=AT7(T);
+ const tt=halus(lin(T,kTak-.2,kTak+.15))*(1-halus(lin(T,B8-.3,B8)));
+ if(tt>0){p.tanganK=[lerp(p.tanganK[0],62,tt),lerp(p.tanganK[1],206,tt)];p.bentukK='buka';p.tekukK=1;p.lihatX=lerp(p.lihatX,-5,tt)}
+ const {cx,cy,w}=TB7, ear=A.titikTebe(92,204,cx,cy,w);
+ const gel=halus(lin(T,kSuara-.2,kSuara+.2));
+ let s=A.konter(T,{gelombang:gel,maks:420,sorotHP:halus(lin(T,kSuara-.4,kSuara)),pantulSuara:halus(lin(T,kBukan2-.6,kBukan2-.2)),pipiX:ear[0]-10,pipiY:ear[1]});
+ s+=A.tebeSVG(p,cx,cy,w,{tanya:halus(lin(T,kTak+.1,kTak+.45))});
+ const cam=jalur(T,{cx:1180,cy:1000,z:1.6},[[B7,kBeda,{cx:1400,cy:990,z:1.6},LIN],[kBeda,kAda+.3,{cx:1620,cy:980,z:1.62},LIN],
+  [kAda+.3,kSuara+.2,{cx:1610,cy:990,z:1.15},oCub],[kSuara+.2,kBukan2,{cx:1630,cy:1000,z:1.2},LIN],[kBukan2,B8+.3,{cx:1610,cy:990,z:1.26}]]);
+ return latar(C.KOB5)+kamera(svgBesar(s),cam)}
+function ikonBukanCahaya(T){
+ if(T<kBukan2-.3||T>B8+.2)return '';
+ const a=halus(lin(T,kBukan2-.1,kBukan2+.2))*(1-halus(lin(T,B8-.2,B8)));
+ return svgW(A.ikonBerkas(220,720,1.25,a)+A.silang(220,720,.52,lin(T,M(115)-.1,M(115)+.25)))}
+
+// ===== BABAK 8: gerbang tol senja — kartu tipis ditempel "tit", palang naik; kok bisa dibaca mesin? =====
+const kTerus4=M(116),kKartu=M(117),kTol=M(118),kDibaca=M(121),kMesin=M(122),kVideo=M(123);
+const TB8={cx:380,cy:1063,w:520}, POS=700, MOBX=-250;
+const AT8=tebeAnimasi([{t:0,pose:'netral'},{t:kKartu,pose:'semangat',transisi:.3},{t:kDibaca-.1,pose:'bingung',transisi:.35},{t:kMesin,pose:'penasaran',transisi:.35},{t:kVideo,pose:'penasaran',transisi:.3}],{benih:31});
+const kTap=S(118)+.02;
+function setB8(T){
+ const p=AT8(T), {cx,cy,w}=TB8;
+ const sc=w/400, rig=(x,y)=>[200+(x-cx)/sc,196+(y-(cy-w*.65+196*sc))/sc];
+ // tangan kanan-layar: pegang kartu → ulur ke pembaca → balik ke depan wajah (menerawang)
+ const r1=halus(lin(T,kTol-.25,kTap)), r2=halus(lin(T,kTap+.35,kDibaca+.3));
+ let hx=lerp(lerp(300,400,r1),268,r2), hy=lerp(lerp(300,170,r1),150,r2);
+ if(T<kKartu){hx=lerp(300,300,0);hy=lerp(330,300,halus(lin(T,B8,kKartu)))}
+ p.tanganN=[hx,hy];p.bentukN='kepal';p.tekukN=1;
+ if(T>kVideo){const lk=halus(lin(T,kVideo,kVideo+.3));p.lihatX=lerp(p.lihatX,0,lk);p.lihatY=lerp(p.lihatY,0,lk);p.alisK=lerp(p.alisK,.9,lk);p.alisN=lerp(p.alisN,.9,lk);
+  p.tanganN=[lerp(hx,300,lk),lerp(hy,250,lk)]}
+ else if(T>kDibaca){p.lihatX=4;p.lihatY=-5}
+ const tap=halus(lin(T,kTap-.05,kTap+.1))*(1-halus(lin(T,kTap+.7,kTap+1.1)));
+ let s=A.gerbangTol(T,{palang:lin(T,kTap+.1,kTap+.9)});
+ s+=A.mobilAtap(T,{x:MOBX});
+ s+=A.tebeSVG(p,cx,cy,w,{tanya:halus(lin(T,kDibaca,kDibaca+.35))});
+ s+=A.mobilDepan(T,{x:MOBX});
+ s+=A.pembacaKartu(POS,960,tap,T);
+ const hw=A.titikTebe(p.tanganN[0],p.tanganN[1],cx,cy,w);
+ const balik=Math.cos(Math.PI*2*ioS(lin(T,kDibaca+.1,kMesin+.5)));
+ s+=A.kartu(hw[0]+6,hw[1]-46,.95,lerp(-8,4,r2),{balik,terawang:halus(lin(T,kDibaca,kDibaca+.4))*(1-halus(lin(T,kVideo,kVideo+.4)))});
+ s+=A.tanganDiAtas(hw[0],hw[1],22);
+ const cam=jalur(T,{cx:640,cy:1000,z:1.28},[[B8,kTap,{cx:620,cy:990,z:1.34},LIN],[kTap,kTap+.25,{z:1.4},oCub],[kTap+.25,kMesin,{cx:500,cy:960,z:1.6}],[kMesin,D(),{cx:470,cy:970,z:1.72},LIN]]);
+ cam.r=ping(T,kTap)*.6;
+ return latar(C.KOB4)+kamera(svgBesar(s),cam)}
+
+// ---------- teks: chip bab (kiri atas), kata kunci besar, subtitle kecil ----------
+const CHIP=[{a:0,b:kBukan-.06,lbl:'KATANYA',w:C.OR4,isi:['panas ',['pipi']]},{a:kBukan-.06,b:B4-.06,lbl:'TERNYATA',w:C.TEAL2,isi:[['pantulan'],' cahaya']},
+ {a:B4-.06,b:B7-.06,lbl:'TERUS, KENAPA?',w:C.OR4,isi:[['anti-gores'],' bikin gelap?']},{a:B7-.06,b:B8-.06,lbl:'TERNYATA',w:C.TEAL2,isi:['tiap HP ',['beda']]},
+ {a:B8-.06,b:99,lbl:'BERIKUTNYA',w:C.OR4,isi:['kartu ',['e-toll']]}];
+function chip(T){
+ let h='';
+ for(const c of CHIP){const k=(c.a<=0?1:halus(lin(T,c.a,c.a+.22)))*(c.b<90?1-halus(lin(T,c.b-.12,c.b+.1)):1);if(k<=0.001)continue;
+  const judul=c.isi.map(x=>Array.isArray(x)?`<span style="display:inline-block;background:${C.OR};color:#fff;border-radius:10px;padding:0 12px 2px;margin:0 2px">${x[0]}</span>`:`<span>${x}</span>`).join('');
+  h+=`<div class="abs" style="left:56px;top:246px;opacity:${k.toFixed(3)};transform:translateX(${((1-k)*-24).toFixed(1)}px);display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+  <span style="font:700 24px Poppins;letter-spacing:3px;color:#fff;background:${c.w};padding:6px 14px 4px;border-radius:8px">${c.lbl}</span>
+  <span style="font:700 40px/1.1 Poppins;color:#fff;background:rgba(6,16,46,.72);padding:6px 16px 8px;border-radius:14px;letter-spacing:-.5px">${judul}</span></div>`}
+ return h}
+const HDR=[[0,kKatanya-.08,'','LAYAR MATI<br>PAS NELPON?',C.KREM],[kKatanya-.04,kBukan-.08,'KATANYA KARENA','PANAS PIPI?',C.OR2],[kBukan-.1,kItu-.06,'','BUKAN!',C.OR],
+ [kItu-.04,kDi-.08,'ITU','PANTULAN CAHAYA',C.OR2],[kDi-.04,kSensor-.08,'DI ATAS LAYARMU, UMUMNYA','DEKAT SPEAKER',C.OR2],[kSensor-.04,kNembak-.08,'','SENSOR JARAK',C.OR2],
+ [kNembak-.04,kBiasa-.08,'NEMBAKIN CAHAYA','INFRAMERAH',C.OR2],[kBiasa-.04,kKok-.08,'BIASANYA','NGGAK KELIHATAN',C.OR2],[kKok-.04,kMakin-.08,'KOK HP TAHU','PIPIMU DEKAT?',C.OR2],
+ [kMakin-.04,kLewat-.08,'MAKIN DEKAT','MAKIN MANTUL',C.OR2],[kLewat-.04,kEh-.08,'LEWAT BATAS','LAYAR + SENTUHAN MATI',C.OR2],[kEh-.04,B3-.05,'DIJAUHIN','NYALA LAGI',C.OR2],
+ [kKenapa-.04,kBiar-.08,'','KENAPA DIMATIIN?',C.OR2],[kBiar-.04,B4-.05,'BIAR PIPI','NGGAK MENCET',C.OR2],[kTerus-.04,kPadahal-.08,'ABIS PASANG ANTI-GORES','GELAP TERUS?',C.OR2],
+ [kPadahal-.04,B5-.05,'PADAHAL CUMA','BIAR NGGAK BARET',C.OR2],[kAnti2-.04,kSalah-.5,'ANTI-GORES ATAU KOTORAN','NUTUP SENSOR',C.OR2],[kSalah-.46,B6-.05,'BISA BIKIN','SALAH BACA',C.OR2],
+ [kGelap2-.04,kAtau-.08,'BISA','GELAP TERUS',C.OR2],[kAtau-.04,B7-.05,'ATAU MALAH','NGGAK MAU MATI',C.OR2],[kTapi-.04,kAda-.08,'TAPI','TIAP HP BEDA',C.OR2],
+ [kAda-.04,B8-.05,'ADA YANG PERNAH PAKAI','SUARA',C.OR2,'BUKAN CAHAYA'],[kTerus4-.04,D()-1.3,'TERUS, KARTU E-TOLL','KOK BISA DIBACA?',C.OR2]];
+function header(T){
+ let h='';
+ for(const [a,b,kc,bs,wr,bawah] of HDR){const k=(a<=0?1:halus(lin(T,a,a+.16)))*(1-halus(lin(T,b-.14,b)));if(k<=0.001)continue;
+  const pj=bs.replace('<br>','').length/(bs.includes('<br>')?2:1), uk=pj>17?70:pj>13?80:pj>10?92:110;
+  h+=`<div class="abs" style="left:60px;width:840px;top:384px;text-align:center;opacity:${k.toFixed(3)};transform:scale(${(a<=0?1:.88+.12*oBack(lin(T,a,a+.22))).toFixed(3)});transform-origin:420px 60px">
+  ${kc?`<div style="font:700 36px Poppins;color:#fff;letter-spacing:1px;-webkit-text-stroke:8px ${C.KOB6};paint-order:stroke fill">${kc}</div>`:''}
+  <div style="font:700 ${uk}px/1.02 Poppins;letter-spacing:-2px;color:${wr};-webkit-text-stroke:${Math.round(uk*.17)}px ${C.KOB6};paint-order:stroke fill;text-shadow:0 8px 0 rgba(6,14,40,.45)">${bs}</div>
+  ${bawah?`<div style="margin-top:4px;font:700 34px Poppins;color:#fff;-webkit-text-stroke:8px ${C.KOB6};paint-order:stroke fill">${bawah}</div>`:''}</div>`}
+ return h}
+const WS={kata:W.kata.filter(k=>!/^\.+$/.test(k.kata))};
+const GRUP=KS.teks(WS,{ganti:{hape:'HP',spiker:'speaker','i-tol':'e-toll'},maks:3,
+ tekan:['nelpon,','mati','panas','pipi.','bukan.','pantulan','spiker','sensor','jarak.','inframerah,','kelihatan.','tahu','dekat,','banyak','mantul.','batas,','sentuhannya',
+  'dijauhin,','nyala','dimatiin?','gebetan.','anti-gores,','gelap','baret.','anti-gores','kotoran,','salah','baca.','kacau:','beda.','suara','kedengeran','kartu','i-tol','dibaca','berikutnya.']});
+(function(){const satukan=(awal,n)=>{const i=GRUP.findIndex(g=>KS.norm(g.kata[g.kata.length-1].teks)===awal&&(n.cek?n.cek(g):true));if(i<0)return;
+ const ikut=GRUP.splice(i+1,n.n);for(const g of ikut)GRUP[i].kata.push(...g.kata);GRUP[i].b=ikut[ikut.length-1].b};
+ window._satukan=satukan;})();
+function subtitle(T){
+ const g=GRUP.find(x=>T>=x.a&&T<x.b);if(!g)return '';
+ const pjg=g.kata.map(w=>w.teks).join(' ').length, dua=pjg>24, uk=dua?46:50;
+ const k=lin(T,g.a,g.a+.12),op=k*(1-lin(T,g.b-.1,g.b))*(1-halus(lin(T,AKHIR+.1,AKHIR+.3)));
+ const isi=g.kata.map(w=>{const t=w.teks.toUpperCase();return w.tekan?`<span style="display:inline-block;background:${C.OR4};border-radius:10px;padding:0 10px 3px;margin:0 6px">${t}</span>`:`<span style="display:inline-block;margin:0 6px;-webkit-text-stroke:7px rgba(6,14,40,.9);paint-order:stroke fill">${t}</span>`}).join('');
+ return `<div class="abs" style="left:80px;width:800px;top:${dua?1318:1372}px;text-align:center;white-space:${dua?'normal':'nowrap'};opacity:${op.toFixed(3)};transform:scale(${(.9+.1*oBack(k)).toFixed(3)});font:700 ${uk}px/1.22 Poppins;color:#fff;text-shadow:0 4px 10px rgba(0,0,0,.4)">${isi}</div>`}
+const kKlik=(function(){for(let t=kLewat;t<kMati;t+=1/30)if(retD(jarak2(t))>AMB)return t;return kLewat+.4})();
+function efek(T){
+ return A.efekKata('KLIK!',760,700,.85,lin(T,kKlik-.05,kKlik+.95),C.KREM,-8)
+  +A.efekKata('TUUT?!',700,1180,.8,lin(T,kNutup+.3,kNutup+1.2),C.OR,7)
+  +A.efekKata('TOK! TOK!',720,760,.8,lin(T,kTerus3+.05,kTerus3+1.0),C.KREM,-7)
+  +A.efekKata('TIT!',780,700,1,lin(T,kTap-.02,kTap+.85),C.TEAL,8)}
+function watermark(T,a){if(a<=.001)return '';return `<div class="abs" style="right:200px;top:240px;opacity:${(.7*a).toFixed(3)};display:flex;align-items:center;gap:8px;font:700 26px Poppins;color:#FFF;text-shadow:0 2px 6px rgba(0,0,0,.55)">${KS.ikon.replace('width="40" height="40"','width="34" height="34"')}TernyataBegitu</div>`}
+
+// ---------- komposisi ----------
+const BABAK=[{a:0,f:setB1},{a:B2,f:setB2,tr:'dorong',d:.4},{a:B3,f:setB3,tr:'geser',d:.5},{a:B4,f:setB4,tr:'geser',d:.5},{a:B5,f:setB5,tr:'dorong',d:.5},
+ {a:B6,f:setB6,tr:'geser',d:.45},{a:B7,f:setB7,tr:'geser',d:.5},{a:B8,f:setB8,tr:'geser',d:.5}];
+window.EFEK=[{t:0.15,sfx:'klik_layar',vol:.4},{t:+(kBukan+.02).toFixed(2),sfx:'bzzt',vol:.16},{t:+(kPantulan+.02).toFixed(2),sfx:'ping',vol:.32},
+ {t:+kKlik.toFixed(2),sfx:'klik_layar',vol:.45},{t:+(kNutup+.3).toFixed(2),sfx:'tuut',vol:.22},{t:+(kTerus3+.1).toFixed(2),sfx:'ketuk_layar',vol:.42},{t:+(kTap).toFixed(2),sfx:'tit',vol:.32}];
+
+function sampul(){
+ const T=6.4;
+ const p={alisK:1,alisN:1,mataBesar:1,mulutBuka:.75,mulutLebar:.4,senyum:-.1,kepalaMiring:0,lihatX:4,lihatY:0,pipi:.7,tanganK:[134,412],tanganN:[266,412],tanda:0,efek:''};
+ const o={p,d:.36,nyala:0,berkas:1,sensor:1,meter:0,badge:0,kilat:.35};
+ let s=A.penampang(T,o);
+ const isi=kamera(svgW(s),{cx:620,cy:860,z:1.55});
+ const th=svgW(`<g>${A.termometer(170,1380,.85,1.2,1)}${A.api(300,1430,.9,1.2,1)}${A.silang(225,1390,.72,1)}</g>`);
+ const rim=svgW(`<defs><radialGradient id="rm" cx=".62" cy=".5" r=".5"><stop offset="0" stop-color="${C.IR}" stop-opacity=".25"/><stop offset="1" stop-color="${C.IR}" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#rm)"/>`);
+ const panah=svgW(`<path d="M700 1240 Q620 1150 640 1010" fill="none" stroke="${C.MERAH}" stroke-width="22" stroke-linecap="round"/><path d="M644 972 L676 1030 L610 1024 Z" fill="${C.MERAH}"/>`);
+ const teks=`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 168px/0.96 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${C.KOB6};paint-order:stroke fill;text-shadow:0 14px 0 rgba(6,14,40,.5)">BUKAN<br><span style="color:${C.OR}">PANAS PIPI!</span></div>`;
+ return latar(C.KOB6)+isi+rim+th+panah+KS.vinyet(T,.45)+teks}
+
+window.render=function(T){
+ if(location.hash==='#sampul'){document.getElementById('V').innerHTML=sampul();return}
+ let h=KS.komposisi(T,BABAK);
+ h+=KS.vinyet(T,.2);
+ let lap='';
+ lap+=insetAndai(T)+ikonBukanCahaya(T);
+ lap+=chip(T)+header(T)+subtitle(T)+efek(T);
+ lap+=watermark(T,halus(lin(T,2,2.6))*(1-halus(lin(T,AKHIR-.4,AKHIR))));
+ lap+=KS.logoYT(T,AKHIR+.15,D()+.3,{y:1405,x:480,uk:40});
+ h+=`<div class="abs" style="inset:0">${lap}</div>`;
+ document.getElementById('V').innerHTML=h;
+};
+window.render(0);
+</script></body></html>
