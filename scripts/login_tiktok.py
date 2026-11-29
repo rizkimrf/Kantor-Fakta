@@ -37,8 +37,14 @@ class Penangkap(http.server.BaseHTTPRequestHandler):
 print("\n=== SALIN LINK DI BAWAH INI, tempel di kolom alamat Chrome, lalu Enter ===\n")
 print(url)
 print("\n(Biarkan jendela PowerShell ini tetap terbuka sampai muncul tulisan Selesai.)")
+# Buka di Google Chrome (bukan Edge/browser bawaan) karena Chrome yang sudah login TikTok & dipakai Ken
+import os, subprocess
+chrome = next((c for c in [os.path.expandvars(r"%ProgramFiles%\Google\Chrome\Application\chrome.exe"),
+                           os.path.expandvars(r"%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe"),
+                           os.path.expandvars(r"%LocalAppData%\Google\Chrome\Application\chrome.exe")] if os.path.exists(c)), None)
 try:
-    webbrowser.open(url)
+    if chrome: subprocess.Popen([chrome, url])
+    else: webbrowser.open(url)
 except Exception:
     pass
 srv = http.server.HTTPServer(("localhost", 8765), Penangkap)
