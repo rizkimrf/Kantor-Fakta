@@ -35,3 +35,9 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - [Kiki -> Rudi] Potongan viral terbaik: 24,4–28,8 dtk (gebetan + "TUUT?!") dan 5,5–7,2 dtk (pantulan). Sampul: close-up sisi pipi + berkas pantul + termometer disilang, kobalt (beda dari Kedutan ungu & Cicak tosca).
 - [Kiki -> Laras] T-02 e-toll: set gerbang tol + kartu generik sudah ada; mohon pastikan klaim "tanpa baterai" diriset sebelum naskah.
 Paraf: Kiki ✔ (hasil akhir dilihat: lembar transisi, zona aman, 30 frame acak, sampul)
+
+## Dimas (QC independen) — diisi 29 Nov
+- Hasil: REVISI (ringan, riset saja, tanpa render ulang). SHA final.mp4 260a0f63…b63a072. Rincian di qc.md.
+- [Dimas -> Laras] K8 (ultrasonik, 45,7-47,9 dtk) hanya 1 sumber independen (rilis Business Wire + eeNews menyalin rilis yang sama): tambah sumber independen.
+- [Dimas -> Rudi] unggah.json wajib label AI menyala sebelum terbit. [Dimas -> Kiki] 14-24 dtk HP tidak benar-benar mendekat/menjauh dari pipi (saran video berikut).
+Paraf: Dimas — REVISI, belum paraf lulus (QC ulang render yang sama setelah K8 dilengkapi)
