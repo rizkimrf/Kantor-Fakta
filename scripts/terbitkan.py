@@ -124,8 +124,15 @@ def tiktok(folder, u):
     auth = {"Authorization": f"Bearer {tok}"}
     video = (folder / "final.mp4").read_bytes()
     src = {"source": "FILE_UPLOAD", "video_size": len(video), "chunk_size": len(video), "total_chunk_count": 1}
-    if os.environ.get("TIKTOK_MODE", "inbox") == "direct":   # setelah aplikasi TikTok lolos audit
-        body = {"post_info": {"title": u["tiktok"]["caption"][:2200], "privacy_level": "PUBLIC_TO_EVERYONE",
+    if os.environ.get("TIKTOK_MODE", "inbox") == "direct":   # setelah aplikasi TikTok lolos audit (atau SELF_ONLY untuk video demo audit)
+        # Aturan TikTok: tanya creator_info dulu, pakai privacy yang memang tersedia untuk akun ini
+        ci = http("https://open.tiktokapis.com/v2/post/publish/creator_info/query/", {}, auth).get("data", {})
+        pilihan = ci.get("privacy_level_options", [])
+        mau = os.environ.get("TIKTOK_PRIVACY", "PUBLIC_TO_EVERYONE")
+        privasi = mau if mau in pilihan else ("SELF_ONLY" if "SELF_ONLY" in pilihan else (pilihan or ["SELF_ONLY"])[0])
+        body = {"post_info": {"title": u["tiktok"]["caption"][:2200], "privacy_level": privasi,
+                              "disable_comment": bool(ci.get("comment_disabled")), "disable_duet": bool(ci.get("duet_disabled")),
+                              "disable_stitch": bool(ci.get("stitch_disabled")),
                               "video_cover_timestamp_ms": 0, "is_aigc": True}, "source_info": src}
         url = "https://open.tiktokapis.com/v2/post/publish/video/init/"
     else:  # sebelum audit: masuk kotak masuk TikTok, Bos tinggal tekan Posting di aplikasi
