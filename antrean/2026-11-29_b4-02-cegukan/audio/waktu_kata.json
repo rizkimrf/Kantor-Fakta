@@ -1,0 +1,749 @@
+{
+ "model": "eleven_v4",
+ "kata": [
+  {
+   "kata": "Lagi",
+   "mulai": 0.08,
+   "selesai": 0.32,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "makan,",
+   "mulai": 0.4,
+   "selesai": 1.08,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kok",
+   "mulai": 1.28,
+   "selesai": 1.44,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "tiba-tiba",
+   "mulai": 1.6,
+   "selesai": 2.0,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "cegukan?",
+   "mulai": 2.08,
+   "selesai": 2.88,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Katanya",
+   "mulai": 2.997,
+   "selesai": 3.637,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "ada",
+   "mulai": 3.877,
+   "selesai": 4.037,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "yang",
+   "mulai": 4.117,
+   "selesai": 4.197,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "ngomongin",
+   "mulai": 4.237,
+   "selesai": 4.597,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "kamu!",
+   "mulai": 4.677,
+   "selesai": 5.477,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "Bukan.",
+   "mulai": 5.657,
+   "selesai": 6.377,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Itu",
+   "mulai": 6.697,
+   "selesai": 6.937,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ototmu",
+   "mulai": 7.017,
+   "selesai": 7.337,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kejang.",
+   "mulai": 7.457,
+   "selesai": 7.977,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Di",
+   "mulai": 8.297,
+   "selesai": 8.377,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "bawah",
+   "mulai": 8.457,
+   "selesai": 8.617,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "paru-parumu",
+   "mulai": 8.697,
+   "selesai": 9.257,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ada",
+   "mulai": 9.337,
+   "selesai": 9.497,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "otot",
+   "mulai": 9.577,
+   "selesai": 9.737,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "lebar,",
+   "mulai": 9.817,
+   "selesai": 10.377,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "bentuknya",
+   "mulai": 10.457,
+   "selesai": 10.857,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kayak",
+   "mulai": 10.884,
+   "selesai": 11.097,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "payung.",
+   "mulai": 11.217,
+   "selesai": 11.577,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Mendadak",
+   "mulai": 11.977,
+   "selesai": 12.457,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dia",
+   "mulai": 12.537,
+   "selesai": 12.617,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "menyentak",
+   "mulai": 12.697,
+   "selesai": 13.017,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "sendiri,",
+   "mulai": 13.137,
+   "selesai": 13.657,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "tanpa",
+   "mulai": 13.777,
+   "selesai": 13.977,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kamu",
+   "mulai": 14.017,
+   "selesai": 14.217,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "suruh.",
+   "mulai": 14.297,
+   "selesai": 14.617,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Ini",
+   "mulai": 15.017,
+   "selesai": 15.257,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "namanya",
+   "mulai": 15.337,
+   "selesai": 15.737,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "diafragma.",
+   "mulai": 15.817,
+   "selesai": 16.697,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Udara",
+   "mulai": 17.097,
+   "selesai": 17.417,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kesedot",
+   "mulai": 17.497,
+   "selesai": 17.737,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "masuk,",
+   "mulai": 17.817,
+   "selesai": 18.297,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "wus!",
+   "mulai": 18.337,
+   "selesai": 18.697,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Terus",
+   "mulai": 19.017,
+   "selesai": 19.337,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "pita",
+   "mulai": 19.417,
+   "selesai": 19.657,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "suaramu",
+   "mulai": 19.737,
+   "selesai": 20.057,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "langsung",
+   "mulai": 20.137,
+   "selesai": 20.537,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "nutup,",
+   "mulai": 20.617,
+   "selesai": 21.017,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kayak",
+   "mulai": 21.044,
+   "selesai": 21.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "pintu",
+   "mulai": 21.257,
+   "selesai": 21.457,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dibanting.",
+   "mulai": 21.497,
+   "selesai": 22.057,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Nah,",
+   "mulai": 22.457,
+   "selesai": 22.697,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "bunyi",
+   "mulai": 22.777,
+   "selesai": 23.017,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "bantingan",
+   "mulai": 23.057,
+   "selesai": 23.417,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "itu",
+   "mulai": 23.497,
+   "selesai": 23.817,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "yang",
+   "mulai": 23.897,
+   "selesai": 23.977,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "jadi",
+   "mulai": 24.097,
+   "selesai": 24.217,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "hik.",
+   "mulai": 24.297,
+   "selesai": 24.697,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Pemicunya",
+   "mulai": 25.177,
+   "selesai": 25.657,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "sering",
+   "mulai": 25.737,
+   "selesai": 25.977,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dari",
+   "mulai": 26.017,
+   "selesai": 26.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "perut.",
+   "mulai": 26.217,
+   "selesai": 26.617,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Makan",
+   "mulai": 26.937,
+   "selesai": 27.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kebanyakan",
+   "mulai": 27.257,
+   "selesai": 27.897,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "atau",
+   "mulai": 27.977,
+   "selesai": 28.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kecepetan,",
+   "mulai": 28.177,
+   "selesai": 29.017,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "perutmu",
+   "mulai": 29.097,
+   "selesai": 29.417,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "melebar",
+   "mulai": 29.457,
+   "selesai": 29.977,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dan",
+   "mulai": 30.057,
+   "selesai": 30.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "nyenggol",
+   "mulai": 30.217,
+   "selesai": 30.697,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "otot",
+   "mulai": 30.777,
+   "selesai": 30.937,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "payung",
+   "mulai": 31.017,
+   "selesai": 31.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "itu.",
+   "mulai": 31.257,
+   "selesai": 31.577,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Terus,",
+   "mulai": 32.105,
+   "selesai": 32.457,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dikagetin",
+   "mulai": 32.537,
+   "selesai": 33.017,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kok",
+   "mulai": 33.097,
+   "selesai": 33.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "nggak",
+   "mulai": 33.217,
+   "selesai": 33.337,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "mempan?",
+   "mulai": 33.457,
+   "selesai": 33.897,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Soalnya",
+   "mulai": 34.297,
+   "selesai": 34.857,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dikagetin",
+   "mulai": 34.937,
+   "selesai": 35.497,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "belum",
+   "mulai": 35.617,
+   "selesai": 35.737,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "terbukti",
+   "mulai": 35.817,
+   "selesai": 36.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ampuh.",
+   "mulai": 36.217,
+   "selesai": 36.697,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Cegukan",
+   "mulai": 37.017,
+   "selesai": 37.497,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "sering",
+   "mulai": 37.577,
+   "selesai": 37.817,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "berhenti",
+   "mulai": 37.897,
+   "selesai": 38.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "sendiri.",
+   "mulai": 38.257,
+   "selesai": 38.737,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Kita",
+   "mulai": 39.577,
+   "selesai": 39.817,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "aja",
+   "mulai": 39.897,
+   "selesai": 40.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "yang",
+   "mulai": 40.217,
+   "selesai": 40.297,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "keburu",
+   "mulai": 40.337,
+   "selesai": 40.577,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ngira",
+   "mulai": 40.617,
+   "selesai": 40.857,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kagetannya",
+   "mulai": 40.897,
+   "selesai": 41.337,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "berhasil.",
+   "mulai": 41.417,
+   "selesai": 42.217,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Gila",
+   "mulai": 42.457,
+   "selesai": 42.857,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "sih,",
+   "mulai": 42.937,
+   "selesai": 43.417,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "pernah",
+   "mulai": 43.457,
+   "selesai": 43.657,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ada",
+   "mulai": 43.737,
+   "selesai": 43.817,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "orang",
+   "mulai": 43.897,
+   "selesai": 44.137,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "cegukan",
+   "mulai": 44.217,
+   "selesai": 44.617,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "enam",
+   "mulai": 44.697,
+   "selesai": 44.937,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "puluh",
+   "mulai": 45.017,
+   "selesai": 45.097,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "delapan",
+   "mulai": 45.177,
+   "selesai": 45.417,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "tahun",
+   "mulai": 45.577,
+   "selesai": 45.897,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "nonstop.",
+   "mulai": 45.977,
+   "selesai": 46.617,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Tapi",
+   "mulai": 47.017,
+   "selesai": 47.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "hati-hati,",
+   "mulai": 47.257,
+   "selesai": 47.977,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kalau",
+   "mulai": 48.057,
+   "selesai": 48.217,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "cegukanmu",
+   "mulai": 48.297,
+   "selesai": 48.777,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "lewat",
+   "mulai": 48.817,
+   "selesai": 49.017,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dua",
+   "mulai": 49.057,
+   "selesai": 49.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "hari,",
+   "mulai": 49.257,
+   "selesai": 49.817,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "periksa",
+   "mulai": 49.857,
+   "selesai": 50.057,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ke",
+   "mulai": 50.137,
+   "selesai": 50.177,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "dokter.",
+   "mulai": 50.217,
+   "selesai": 50.857,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Ooh...",
+   "mulai": 50.971,
+   "selesai": 51.931,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "ternyata",
+   "mulai": 52.051,
+   "selesai": 52.411,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "begitu.",
+   "mulai": 52.571,
+   "selesai": 53.531,
+   "pembicara": "nadia"
+  },
+  {
+   "kata": "Terus,",
+   "mulai": 53.762,
+   "selesai": 54.229,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kartu",
+   "mulai": 54.349,
+   "selesai": 54.589,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "i-tol",
+   "mulai": 54.669,
+   "selesai": 54.909,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "cuma",
+   "mulai": 54.989,
+   "selesai": 55.149,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "ditempel,",
+   "mulai": 55.189,
+   "selesai": 56.029,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kok",
+   "mulai": 56.189,
+   "selesai": 56.349,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "langsung",
+   "mulai": 56.429,
+   "selesai": 56.589,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "kebaca",
+   "mulai": 56.629,
+   "selesai": 56.909,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "mesin?",
+   "mulai": 57.069,
+   "selesai": 57.629,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "Itu",
+   "mulai": 57.869,
+   "selesai": 58.189,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "video",
+   "mulai": 58.349,
+   "selesai": 58.589,
+   "pembicara": "tebe"
+  },
+  {
+   "kata": "berikutnya.",
+   "mulai": 58.629,
+   "selesai": 59.469,
+   "pembicara": "tebe"
+  }
+ ]
+}
