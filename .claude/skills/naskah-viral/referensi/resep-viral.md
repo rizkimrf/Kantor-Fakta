@@ -64,3 +64,7 @@ Penonton "menemukan sendiri" benda itu dari versi paling kecil. Nama aslinya bar
 - **Tanpa tahun & nama tokoh sejarah.** Video asal-usul/sejarah (kecap 38%, odol 45%, pedas 48%, micin 50%) kalah dari benda yang bisa dilihat/dicoba sekarang.
 - Pola pemenang: adegan yang penonton alami sendiri (lewat pintu, kasir bip, jari keriput) → jawaban dengan perumpamaan sehari-hari (barcode = KTP) → akibat praktis yang bisa dicoba (lewat menyamping pintu tidak buka; diskon tidak ganti barcode).
 - Dicek otomatis di `scripts/cek_standar.py` (U10, J1, J3, D1, D2).
+
+### Koreksi sore 29 Nov (bedah 3 akun se-niche: `laporan/2026-11-29/bedah-3-akun-seniche.md`)
+- Kalau Boleh Tau konsisten jutaan views dengan video 110–157 dtk, jadi durasi panjang BOLEH, tapi hanya untuk format A yang benar-benar rantai **kegagalan yang bisa digambar** tiap ±7–10 dtk ("Tapi … nyemplung/terguling/jebol" → "Jadi kamu …" → "Ini namanya …"). Tanpa rantai itu → ≤ 58 dtk.
+- Dicek: A5 (kegagalan visual), J4 (KAPITAL maks 1 per 2 kalimat — penekanan berlebihan bikin suara monoton/ngantuk), J5 (tanpa "hukum/prinsip/titik/teori X"), D1 (≤58 dtk, atau ≤125 dtk untuk A panjang).

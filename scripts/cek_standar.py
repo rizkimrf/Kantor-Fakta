@@ -16,7 +16,7 @@ FORMAT = {
     # Data Studio 29 Nov (25 Shorts, 28 hari): rata-rata DITONTON ±38 dtk di semua video.
     # Video <=1:00 median 64% (5 dari 5 video >70% ada di sini); video >=1:08 median 51%, tidak ada yang >66%.
     # Pemenang (pintu minimarket 81%, barcode 77%, jari keriput 74%) = 124-126 kata, 53-60 dtk. Batas lama 170-300 kata DICABUT.
-    "kamu-yang-bikin": {"kata": (105, 130), "nama": "A KAMU YANG BIKIN"},
+    "kamu-yang-bikin": {"kata": (105, 300), "nama": "A KAMU YANG BIKIN"},  # >130 kata hanya sah dengan rantai kegagalan (A5),
     "katanya-ternyata": {"kata": (105, 130), "nama": "B KATANYA vs TERNYATA"},
 }
 
@@ -72,6 +72,10 @@ def main(folder):
     # 29 Nov (keluhan Bos: ambigu & bikin ngantuk)
     ragu = re.findall(RAGU, narasi.lower())
     cek("J1 kata ragu maks 2 (jawaban harus tegas)", len(ragu) <= 2, f"{len(ragu)}: {ragu[:6]}")
+    kapital = re.findall(r"\b[A-Z]{3,}\b", narasi)
+    cek("J4 penekanan KAPITAL maks 1 per 2 kalimat (anti monoton)", len(kapital) <= max(2, len(ks) // 2), f"{len(kapital)} kapital di {len(ks)} kalimat")
+    jargon = re.findall(r"\b(hukum \w+|prinsip \w+|titik \w+|efek \w+|teori \w+)\b", narasi.lower())
+    cek("J5 tanpa nama hukum/prinsip/teori", not jargon, f"{jargon[:3]}" if jargon else "ok")
     tahun = re.findall(r"\b(seribu|dua ribu|1[5-9]\d\d|20\d\d)\b", narasi.lower())
     cek("J3 tanpa tahun/nama sejarah (pelajaran, bukan cerita)", not tahun, f"{tahun[:3]}" if tahun else "ok")
     import subprocess, glob
@@ -81,7 +85,8 @@ def main(folder):
     if sumber:
         try:
             d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", sumber], capture_output=True, text=True).stdout.strip())
-            cek(f"D1 durasi <= {DURASI_MAKS_DTK} dtk", d <= DURASI_MAKS_DTK, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
+            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else DURASI_MAKS_DTK
+            cek(f"D1 durasi <= {batas} dtk", d <= batas, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
             cek(f"D2 tempo >= {TEMPO_MIN} kata/dtk", total / d >= TEMPO_MIN, f"{total / d:.2f} kata/dtk")
         except Exception as e:
             cek("D1 durasi terbaca", False, str(e)[:60])
@@ -93,6 +98,9 @@ def main(folder):
         cek("A1 buka 'kalau kamu … kamu udah …'", re.search(r"\bkal(au|o) kamu\b", k1.lower()) and re.search(r"kamu (udah|baru aja|sudah)", " ".join(ks[:2]).lower()), f"\"{' '.join(ks[:2])[:80]}\"")
         tapi = len(re.findall(r"\btapi\b", narasi.lower())); jadi = len(re.findall(r"\bjadi\b", narasi.lower()))
         cek("A2 rantai >= 4 'tapi' & >= 4 'jadi'", tapi >= 4 and jadi >= 4, f"tapi {tapi}x, jadi {jadi}x")
+        gagal_kata = re.findall(r"\b(jatuh|patah|bocor|meledak|nyemplung|terguling|tergelincir|ambles|amblas|jebol|retak|melendut|kepanasan|kebakar|terbakar|hancur|roboh|nabrak|kecebur|basah|lecet|mati|copot|lepas|tumpah|anjlok|oleng|goyang)\b", narasi.lower())
+        perlu = max(2, total // 35)
+        cek("A5 rantai KEGAGALAN yang bisa digambar (1 per ±15 dtk)", len(gagal_kata) >= perlu, f"{len(gagal_kata)} kegagalan (perlu {perlu}): {gagal_kata[:8]}")
         cek("A3 sambungan dunia nyata ('makanya …')", "makanya" in narasi.lower(), "ada" if "makanya" in narasi.lower() else "tidak ada kalimat 'makanya'")
         cek("A4 penutup 'selamat …' + pertanyaan", "selamat" in akhir and (ks[-1].endswith("?") if ks else False), f"\"{' '.join(ks[-2:])[:90]}\"")
     elif fmt == "katanya-ternyata":
