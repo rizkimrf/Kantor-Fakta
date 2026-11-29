@@ -41,7 +41,7 @@ Karakter lengkap setiap orang ada di `panduan/tim.md`. Sebut nama mereka di lapo
 - Dasar: bedah 3 video ±13 juta views (`laporan/2026-11-28/bedah-3-video-viral.md`) + data "ditonton vs digeser" channel (`laporan/2026-11-28/ditonton-vs-digeser.md`).
 - Jadwal: produksi harian 09.47 WITA (1 Shorts), terbit 18.17 untuk slot 18.30 + evaluasi harian. Terbit 12.47 dan 19.32 dimatikan.
 - Video format lama yang belum selesai (A3-07 remote TV, sensasi tubuh) `ditunda` sebagai cadangan darurat.
-- **Tokoh pendamping Tebe: NADIA** (nama & tampilan dipilih Bos 28 Nov: rambut terurai, tanpa kerudung): cewek dewasa muda, cantik, ceria, "sok tau" yang percaya mitos/solusi gampang lalu terbukti salah, ditutup "Ooh… ternyata begitu." Rancangan: `panduan/karakter-pendamping.md`, gambar `studio-aset/tokoh-nadia.js`. **Belum dipakai di video sampai Bos memilih suaranya.**
+- **Tokoh pendamping Tebe: NADIA** (nama & tampilan dipilih Bos 28 Nov: rambut terurai, tanpa kerudung): cewek dewasa muda, cantik, ceria, "sok tau" yang percaya mitos/solusi gampang lalu terbukti salah, ditutup "Ooh… ternyata begitu." Rancangan: `panduan/karakter-pendamping.md`, gambar `studio-aset/tokoh-nadia.js`. **Suara Nadia = "Cahaya" ElevenLabs (dipilih Bos 29 Nov, voice ID iWydkXKoiVtvdn4vLKp9).** Di `naskah_suara.txt` baris Nadia diawali `NADIA:`; `scripts/suara.py` otomatis memakai dua suara. Nadia boleh dipakai di video yang ide/garis besarnya sudah Bos setujui di gerbang usulan.
 
 ## Iklan mulai Senin 30 Nov (Bos 28 Nov)
 Bos mengiklankan video dengan **views & retensi tertinggi**. Laporan Senin 08.23 memilih kandidat (lihat tugas terjadwal), menandai `diiklankan`, dan memisahkan angkanya dari data organik (eksperimen E4).
@@ -60,6 +60,8 @@ Catatan data: views & jam tonton dari iklan **tidak dihitung** untuk syarat mone
 **YouTube Shorts = platform UTAMA** (target monetisasi). Semua analisa, uji A/B, dan keputusan pola memakai angka YouTube dulu.
 TikTok & Instagram = **jaring** yang menarik orang ke YouTube. **TANPA ajakan pindah ke YouTube di caption/komentar** (Bos 19 Nov: bisa menurunkan jangkauan).
 Caranya: **outro menampilkan logo YouTube kecil + nama channel "Ternyata Begitu"** (±1 dtk, di zona aman, tanpa kalimat ajakan) supaya penonton terpikir mencari sendiri; link YouTube cukup di bio.
+**TikTok (29 Nov):** API inbox tidak bisa membawa caption → video masuk inbox TikTok, caption disalin Bos dari kartu "Siap diunggah manual" di Kantor Visual. Caption otomatis baru bisa setelah aplikasi TikTok lolos audit Content Posting API (lalu `TIKTOK_MODE=direct`).
+**Instagram (29 Nov):** kegagalan sejak 25 Nov = token tanpa izin Halaman; izin + instagram_manage_insights sudah disiapkan di Graph API Explorer, Bos membuat token Halaman baru → IG_ACCESS_TOKEN.
 Status monetisasi (dicek 19 Nov 2026): TikTok Creator Rewards (bayar per tayang) BELUM tersedia di Indonesia — yang ada: TikTok Shop affiliate, gift LIVE, kerja sama brand.
 Instagram tidak membayar per tayang; Reels yang di-crosspost ke Halaman Facebook bisa masuk Facebook Content Monetization (Indonesia termasuk, lewat undangan). Ken mengecek ulang status ini tiap bulan.
 

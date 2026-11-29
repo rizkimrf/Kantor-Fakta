@@ -29,6 +29,7 @@ selalu dengan `url` di atas. Jika tool itu tidak tersedia di sesi ini, katakan k
    - `video`: satu entri per folder di `antrean/` yang tahapnya BUKAN `tayang` (video yang sudah tayang tidak ditampilkan lagi) → `{folder, judul, format, tahap, skor, masalah, review, video_url, thumb_url}`
      Untuk folder `disetujui`/`terjadwal` tambahkan juga: `jadwal_teks` (mis. "Sel 17 Nov 13.00 WITA"),
      `manual`: daftar platform yang `terbit.<platform>.catatan`-nya "unggah manual" dan belum punya `id`,
+     (termasuk TikTok yang sudah masuk inbox: caption TIDAK ikut lewat API inbox, Bos menyalinnya dari kartu ini lalu menekan Posting),
      `paket`: `{youtube:{judul, deskripsi}, tiktok:{caption}, instagram:{caption}}` dari `unggah.json` (deskripsi sudah berisi sumber + hashtag).
      Bos memakai ini di kartu "Perlu Bos unggah manual" (tombol Unduh video, Salin judul/caption, Sudah saya unggah).
      (judul & format dari `naskah.json`; `review` = 1 kalimat dari `review.md`).

@@ -235,7 +235,7 @@ for st_path in sorted((ROOT / "antrean").glob("*/status.json")):
         if not CEK: set_status(folder, "terjadwal", jadwal_tayang=jadwal.isoformat())
     terbit = s.get("terbit", {})
     for nama, (fungsi, kunci) in PLATFORM.items():
-        if terbit.get(nama, {}).get("id") or terbit.get(nama, {}).get("gagal", 0) >= 2:
+        if terbit.get(nama, {}).get("id") or terbit.get(nama, {}).get("publish_id") or terbit.get(nama, {}).get("gagal", 0) >= 2:
             continue  # sudah terbit, atau gagal 2x -> dilaporkan ke Bos, tidak dicoba terus
         if not all(os.environ.get(k) for k in kunci):
             terbit[nama] = {"catatan": "kunci belum diisi - unggah manual"}; continue
@@ -247,7 +247,14 @@ for st_path in sorted((ROOT / "antrean").glob("*/status.json")):
         if CEK:
             laporan.append(f"{folder.name}: akan unggah {nama} (jadwal {jadwal:%d %b %H:%M} WITA)"); continue
         try:
-            terbit[nama] = {"id": fungsi(folder, u), "waktu": datetime.datetime.now(WITA).isoformat(timespec="minutes")}
+            hasil_id, kapan = fungsi(folder, u), datetime.datetime.now(WITA).isoformat(timespec="minutes")
+            if nama == "tiktok" and os.environ.get("TIKTOK_MODE", "inbox") != "direct":
+                # API inbox TikTok TIDAK bisa membawa caption (hanya mode direct yang bisa, setelah audit TikTok).
+                # Video masuk kotak masuk TikTok -> Bos tempel caption dari Kantor Visual lalu tekan Posting.
+                terbit[nama] = {"publish_id": hasil_id, "waktu": kapan,
+                                "catatan": "di inbox TikTok - unggah manual: salin caption dari Kantor Visual, tempel, lalu Posting"}
+            else:
+                terbit[nama] = {"id": hasil_id, "waktu": kapan}
             laporan.append(f"{folder.name}: {nama} OK")
         except Exception as e:  # satu platform gagal tidak menghentikan yang lain
             gagal = terbit.get(nama, {}).get("gagal", 0) + 1
