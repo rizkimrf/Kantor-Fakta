@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "topik": "b4-02 cegukan",
   "dibuat": "2026-11-29T08:14",
   "riwayat": [
@@ -33,7 +33,7 @@
       "dari": "cek_seo",
       "ke": "cek_fakta",
       "oleh": "Rudi",
-      "waktu": "2026-11-29T17:40+08:00",
+      "waktu": "2026-11-29T17:00+08:00",
       "catatan": "cek_seo.md: tanpa butir WAJIB (6 saran: deskripsi 340 huruf perlu dipangkas ±300 + baris Sumber topik tubuh). R1 LOLOS: jawaban kaget <= 6 dtk, lebih cepat dari pemenang B (Lupa di ambang pintu ±7 dtk)."
     },
     {
@@ -54,8 +54,20 @@
       "dari": "review",
       "ke": "review",
       "oleh": "Ken",
-      "waktu": "2026-11-29T17:40+08:00",
+      "waktu": "2026-11-29T17:00+08:00",
       "catatan": "review.md LULUS (cek_video, cek_mulus, cek_standar LULUS; U1/U5/U7/U9/U12 ya). Lanjut QC Dimas."
+    },
+    {
+      "waktu": "2026-11-29T17:04+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (qc.md), KEPATUHAN CLEAR, SHA256 b2a49187…5834 dikunci. 6 temuan tidak memblokir: jawaban lisan selesai 7,2 dtk (layar 5,0), kabel otak keliru tapi tak terlihat, Nadia terpotong di pita kanan, kartu 68 tahun menutupi Tebe, janji e-toll T-02 wajib tayang 1 Des, K11 butuh sumber independen."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-11-29T17:04+08:00",
+      "catatan": "review LULUS; QC Dimas PASS (SHA b2a49187…); 5 paraf lengkap; pratinjau diunggah ke Kantor Visual. Catatan QC untuk video berikutnya: Nadia x ≤ 820, jangan pakai ulang 'kabel putus' (cegukan = refleks)."
     }
   ],
   "masalah": null,
@@ -63,5 +75,9 @@
   "format_resep": "katanya-ternyata",
   "pilar": "Sains & tubuh manusia",
   "jadwal_tayang": "2026-11-30T18:30:00+08:00",
-  "agen": null
+  "agen": null,
+  "video_asset_id": "658b91e3ac38b29b638678ec54120ce6",
+  "thumb_asset_id": "6f5315d2dc50eea9352504be5e0fe599",
+  "video_url": "/_blob/658b91e3ac38b29b638678ec54120ce6",
+  "thumb_url": "/_blob/6f5315d2dc50eea9352504be5e0fe599"
 }

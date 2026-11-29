@@ -1,0 +1,14 @@
+KEPUTUSAN: PASS
+SHA256: b2a49187fca5c3c5a8988aba3ccb908d0070ba58be589a4b4915a96aad4e5834
+KEPATUHAN: CLEAR (panduan/kebijakan-youtube.md diperiksa 19 Nov 2026, 10 hari) — Dimas, 29 Nov 2026
+Bukti: cek_mulus LULUS (27 transisi, 0 masalah) · cek_standar LULUS · lembar frame 0–3 dtk, tiap 5 dtk, rinci 3–56 dtk dilihat sendiri · aset 100% buatan tim/sintesis/OFL (aset_manifest.md) · label AI nyala 3 platform (unggah.json) · judul/sampul jujur.
+Fakta: K1/K3/K4/K9/K11/K13 cocok dengan tabel riset (≥2 sumber; semua dari ringkasan pencarian, situs diblokir juga saat Dimas cek → isinya sesuai pengetahuan medis umum). Mitos K14 hanya diucapkan Nadia sebagai "Katanya", lalu dibantah. Batas aman "lewat dua hari, periksa ke dokter" ada, tanpa trik/obat.
+CQS (diagnostik, BUKAN syarat lulus): akurasi 18/20 (rantai benar; K11 Smithsonian bersandar ke Guinness) · ide 12/15 (mitos yang semua orang kenal, membayar janji Kedutan) · naskah & cerita 21/25 (nada kawan, 9 belokan, jawaban lisan baru selesai 7,2 dtk) · visual & editing 16/20 (penampang "pintu dibanting" kuat; Nadia sering terpotong) · kemasan 12/15 ("OTOTMU KEJANG!" = teks layar 5 dtk, judul jujur) · teknis 5/5 (56 dtk, 1080x1920, tempo 2,22).
+Temuan (TIDAK memblokir render ini; tidak perlu render ulang):
+1. 4,9–7,2 dtk: "Bukan." 4,9; "Itu ototmu kejang" 5,9–7,2 (waktu_kata.json, bukan 6,9). Teks "OTOTMU KEJANG!" sudah tampil ±5,0 dtk → B2 lulus tipis lewat layar. Video berikutnya: jawaban di kalimat yang sama dengan bantahan ("Bukan, ototmu kejang.") — Putri.
+2. Pertanyaan Kiki, kabel putus-putus dari otak (±12,5–14 dtk): AMAN untuk render ini karena nyaris tak terlihat (garis tipis redup), tidak terbaca sebagai klaim. Tapi konsepnya keliru: cegukan itu refleks, sinyalnya tetap dikirim batang otak lewat saraf ke diafragma, hanya tanpa kehendak. Jangan dipakai ulang/diperjelas; bila perlu, gambar "kamu" (dahi) gelap sementara jalur dari belakang kepala menyala sendiri — Kiki.
+3. Pertanyaan Kiki, Nadia di pita kanan (±0–2,4; 6; 22–27; 38–45; 49–52 dtk): wajahnya setengah terpotong dan masuk zona tombol YouTube (lihat _kerja/cek_zona_aman.jpg). Saat itu Nadia tidak bicara dan tidak ada teks → tidak memblokir. Mulai video berikutnya geser Nadia ke x ≤ 820 atau keluarkan penuh dari bingkai, jangan setengah — Kiki.
+4. 39–43 dtk: kartu "68 tahun" menutupi wajah Tebe, jadi REAKSI 2 (melongo) tidak terlihat. Video berikutnya taruh kartu di samping, jangan di atas kepala — Kiki.
+5. Janji seri e-toll (juga dijanjikan T-07): T-02 wajib tayang Sel 1 Des sesuai komentar tersemat; bila terancam, ubah komentar tersemat sebelum terbit — Rudi/Ken.
+6. K11: tambahkan 1 sumber yang tidak bersandar ke Guinness (berita sezaman) ke riset.md — Laras (tidak memblokir; K11 bukan klaim inti).
+Status tidak diubah (bukan wewenang QC). PASS hanya untuk SHA256 di atas; render ulang = QC ulang.

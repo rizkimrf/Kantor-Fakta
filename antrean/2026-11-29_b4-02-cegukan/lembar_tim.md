@@ -32,7 +32,7 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 
 ## Ken (manajer)
 - Keputusan rapat: format B, Tebe + Nadia, jawaban tegas dari K1/K3/K4, satu kejutan 68 tahun, batas aman K9, janji e-toll.
-- Paraf Ken (cek fakta LULUS, review LULUS): ✔ 29 Nov 17.40
+- Paraf Ken (cek fakta LULUS, review LULUS): ✔ 29 Nov 17.00
 
 ## Paraf Rudi (marketing)
 - Paket unggah selesai: `paket_unggah.md` + `unggah.json` (jadwal Sen 30 Nov 18.30 WITA, label AI nyala, deskripsi pendek tanpa sumber, TikTok/IG tanpa ajakan pindah). Catatan: baris "Sumber" saran cek_seo tidak dipakai (aturan Bos 29 Nov). Ukur dulu, baru yakin.

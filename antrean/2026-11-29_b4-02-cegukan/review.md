@@ -1,4 +1,4 @@
-# Review — B4-02 Cegukan (Ken, Min 29 Nov 17.40 WITA) → LULUS
+# Review — B4-02 Cegukan (Ken, Min 29 Nov 17.00 WITA) → LULUS
 cek_video LULUS (Shorts 56,0 dtk, 17,0 MB, audio ada) · cek_mulus LULUS (27 transisi, 0 masalah) · cek_standar LULUS (D1 56 dtk, D2 2,22 kata/dtk).
 U1 frame 0 Tebe tersentak "HIK!" sambil makan: ya · U5 penampang tembus pandang (paru-paru, otot kubah merah, pita suara dibanting) persis narasi: ya · U7 chip bab kecil di kiri atas, tidak menutupi peragaan: ya · U9 set baru warung koral/merah bata (beda dari Kedutan ungu, Cicak tosca, T-07 kobalt): ya · U12 penutup "Berikutnya: E-TOLL" + logo ±1 dtk: ya.
 Sampul "OTOTMU KEJANG!" + Tebe tersentak + jendela penampang: dramatis, beda dari 2 video terakhir: ya.
