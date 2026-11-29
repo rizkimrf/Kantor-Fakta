@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "topik": "t-07 layar mati telinga",
   "dibuat": "2026-11-29T01:48",
   "riwayat": [
@@ -49,6 +49,13 @@
       "oleh": "Kiki",
       "waktu": "2026-11-29T11:05+08:00",
       "catatan": "Suara sekali (885 huruf ≈ 460 kredit, dicatat di log_kredit). final.mp4 53,2 dtk · 16,8 MB · 30 fps; cek_mulus LULUS 0 peringatan, cek_video LULUS. Dunia baru kobalt-oranye (aset-telepon.js: teras, penampang pipi+HP, konter HP, gerbang tol). Frame 0 layar padam 0,17 dtk; berkas pantulan ≤ 6 dtk; thumbnail 'BUKAN PANAS PIPI!' terpisah. Musik/SFX sintesis sendiri. Nadia tidak dipakai. aset_manifest.md + paraf Kiki di lembar_tim.md."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-11-29T10:36+08:00",
+      "catatan": "review LULUS; QC Dimas REVISI-1 (sumber K8, label AI) → PASS SHA 260a0f63…; 5 paraf lengkap; pratinjau diunggah ke Kantor Visual"
     }
   ],
   "masalah": null,
@@ -56,5 +63,9 @@
   "pilar": "Benda & teknologi sehari-hari",
   "usulan_id": "T-07_layar-mati-telinga",
   "jadwal_tayang": "2026-11-29T18:30:00+08:00",
-  "agen": "Ken"
+  "agen": null,
+  "video_asset_id": "8495903c136a4dfba67f6d09ffbde989",
+  "thumb_asset_id": "b62c39c3be9a9083785a402baf048ce2",
+  "video_url": "/_blob/8495903c136a4dfba67f6d09ffbde989",
+  "thumb_url": "/_blob/b62c39c3be9a9083785a402baf048ce2"
 }

@@ -7,7 +7,7 @@ Rudi, 29 Nov 2026. Shorts 9:16 format B "Katanya vs Ternyata", 53,2 dtk, tanpa i
 ## YouTube Shorts
 Judul (38 huruf): Layar HP, kok mati sendiri pas nelpon?
 Deskripsi (3 baris + 3 hashtag, tanpa sumber karena bukan topik tubuh):
-Kenapa layar HP mati sendiri saat telepon? Bukan panas pipimu: sensor jarak di atas layar menghitung pantulan cahaya inframerah.
+Kenapa layar HP mati sendiri saat telepon? Bukan panas pipimu: sensor jarak di atas layar umumnya menghitung pantulan cahaya inframerah.
 Kirim ke teman yang layar HP-nya gelap terus setelah pasang anti-gores.
 Kamu pernah kaget layar HP mati sendiri pas nelpon? Tulis di komentar
 
