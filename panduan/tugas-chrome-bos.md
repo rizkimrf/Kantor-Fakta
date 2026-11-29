@@ -14,3 +14,11 @@ Bos yang menempelnya. Ken tidak menjalankan skrip di terminal laptop. Unggah vid
 | 7 | Supermetrics (uji coba habis 29 Nov) | tarik data terakhir sebelum berakhir bila konektor masih aktif | Bos sudah memutuskan tidak berlangganan |
 
 Status tiap tugas ditulis di laporan Kantor Visual (bagian `sudah`).
+
+## Hasil 29 Nov 2026 (Ken lewat Chrome laptop Bos)
+- [x] 1. YouTube Analytics API **aktif** di proyek `kantor-ternyata-begitu` (akun Google pemilik proyek = authuser 4 di Chrome laptop). OAuth sudah **In production** (token tidak kedaluwarsa 7 hari). Google mewajibkan **verifikasi 2 langkah paling lambat 30 Nov 2026** di akun itu, kalau tidak akses Cloud diblokir.
+- [x] 2. TikTok sandbox "Kantor Uploader": izin **user.info.stats + video.list** ditambahkan & disimpan (`login_tiktok.py` sudah memintanya).
+- [x] 3. Meta app "Ternyata Begitu Uploader": **instagram_manage_insights** ditambahkan ke kasus penggunaan Instagram (Siap untuk pengujian) dan dicentang di Graph API Explorer bersama 5 izin lain. Generate token = Bos.
+- [x] 4. Calon suara Nadia (ElevenLabs Voice Library, didengar gratis tanpa kredit): Aita, Zulfa, Cahaya, Velora, Honeypie, Ami.
+- [ ] 5. Cicak belum di YouTube (Presto sudah tayang). Menunggu konfirmasi Bos + file final dari Kantor Visual.
+- [ ] 6. YouTube Studio: Chrome membuka YouTube sebagai digital.zedgroup (tanpa channel). Bos perlu mengganti akun YouTube ke channel Ternyata Begitu dulu.
