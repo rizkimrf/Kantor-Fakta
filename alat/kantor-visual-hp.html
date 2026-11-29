@@ -584,11 +584,11 @@ function renderRapor(){
   el.innerHTML = `${kep ? `<div class="kartu"><div class="vjudul">Keputusan dari data</div><ol style="margin:6px 0 0 18px;padding:0">${kep}</ol></div>` : ""}
     <div class="kartu"><div class="meta">Median channel: ${fmt(m.persen_ditonton, "%")} ditonton · ${fmt(m.subs_per_1000)} subscriber/1.000 views · ${fmt(m.views)} views YouTube · data ${jamTeks(RAPOR.diperbarui)} WITA</div>
     <div style="overflow-x:auto;margin-top:8px"><table style="width:100%;border-collapse:collapse;font-size:13px">
-      <tr style="text-align:left"><th>Video</th><th>Nilai</th><th>YT views</th><th>% ditonton</th><th>Subs/1rb</th><th>TikTok views</th></tr>
+      <tr style="text-align:left"><th>Video</th><th>Nilai</th><th>YT views</th><th>% ditonton</th><th>Subs/1rb</th><th>TikTok</th><th>IG</th><th>FB</th></tr>
       ${V.slice(0, 20).map(v => `<tr style="border-top:1px solid var(--garis,#3333)"><td style="padding:6px 6px 6px 0">${esc((v.judul || "").slice(0, 48))}${v.diiklankan ? ' <span class="pill kuning">iklan</span>' : ""}</td>
         <td><span class="pill ${warna[v.nilai] || ""}" title="${esc(v.alasan || "")}">${esc(v.nilai || "")}</span></td><td>${fmt(v.yt.views)}</td><td>${fmt(v.yt.persen_ditonton, "%")}</td>
-        <td>${fmt(v.yt.subs_per_1000)}</td><td>${fmt(v.tiktok.views)}</td></tr>`).join("")}
-    </table></div><p class="meta" style="margin-top:6px">Nilai = % ditonton (bobot 60%) + subscriber per 1.000 views (40%) dibanding median. Juara ≥ 1,2× median · lemah < 0,9×. Video &lt; 24 jam belum dinilai.</p></div>`;
+        <td>${fmt(v.yt.subs_per_1000)}</td><td>${fmt(v.tiktok.views)}</td><td>${fmt((v.instagram || {}).views)}</td><td>${fmt((v.facebook || {}).views)}</td></tr>`).join("")}
+    </table></div><p class="meta" style="margin-top:6px">Kolom TikTok/IG/FB = views. Nilai = % ditonton YouTube (bobot 60%) + subscriber per 1.000 views (40%) dibanding median. Juara ≥ 1,2× median · lemah < 0,9×. Video &lt; 24 jam belum dinilai.</p></div>`;
 }
 function kartuTinjau(x){
   const id = idDoc(x.folder), k = KEPUTUSAN[id], d = DRAF[id] || (DRAF[id] = {mode:null, pilihan:[], catatan:""});

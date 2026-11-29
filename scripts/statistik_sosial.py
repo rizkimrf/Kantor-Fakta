@@ -56,7 +56,8 @@ def folder_konten(platform):
         if s.get("tahap") not in ("tayang", "terjadwal", "disetujui"):
             continue
         u = st.parent / "unggah.json"
-        cap = (json.loads(u.read_text(encoding="utf-8")).get(platform) or {}).get("caption") if u.exists() else ""
+        uj = json.loads(u.read_text(encoding="utf-8")) if u.exists() else {}
+        cap = (uj.get(platform) or {}).get("caption") or (uj.get("instagram", {}).get("caption") if platform == "facebook" else "")  # Reels FB = crosspost IG
         hasil.append({"folder": st.parent, "status": s, "caption": cap or "", "jadwal": s.get("jadwal_tayang")})
     return hasil
 
@@ -184,9 +185,56 @@ def instagram():
     return f"OK: {len(posting)} posting, {len(pas)} cocok dengan folder" + (f", metrik dipakai: {set_ok}" if set_ok else "")
 
 
+# ---------------- Halaman Facebook (Bos 29 Nov: rapor 4 platform) ----------------
+METRIK_FB = [["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched", "post_video_social_actions"],
+             ["blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched"], ["blue_reels_play_count"]]
+
+
+def facebook():
+    """Memakai token Halaman yang sama dengan Instagram (IG_ACCESS_TOKEN). Reels Halaman = crosspost dari Instagram."""
+    tok = os.environ.get("IG_ACCESS_TOKEN")
+    if not tok:
+        return "dilewati: token Halaman kosong di sesi ini"
+    pid = os.environ.get("FB_PAGE_ID")
+    hal = http(f"{GRAPH}/{pid or 'me'}?fields=id,name,followers_count,fan_count&access_token={tok}")
+    pid = hal["id"]
+    akun("facebook", {"follower": hal.get("followers_count") or hal.get("fan_count")})
+    posting, url = [], f"{GRAPH}/{pid}/video_reels?fields=id,description,created_time,permalink_url,length&limit=50&access_token={tok}"
+    for _ in range(4):
+        r = http(url)
+        for v in r.get("data", []):
+            posting.append({"id": v["id"], "teks": v.get("description", ""), "url": ("https://www.facebook.com" + v["permalink_url"]) if str(v.get("permalink_url", "")).startswith("/") else v.get("permalink_url"),
+                            "waktu": datetime.datetime.fromisoformat(v["created_time"].replace("+0000", "+00:00")), "angka": {}})
+        url = (r.get("paging") or {}).get("next")
+        if not url: break
+    konten = folder_konten("facebook"); pas = cocokkan(konten, posting)
+    set_ok = None
+    for p in pas.values():
+        for metrik in ([set_ok] if set_ok else METRIK_FB):
+            try:
+                r = http(f"{GRAPH}/{p['id']}/video_insights?metric={','.join(metrik)}&access_token={tok}")
+            except RuntimeError as e:
+                if "(#10)" in str(e) or "permission" in str(e).lower():
+                    return "sebagian: daftar Reels terbaca, tapi izin baca insight Halaman belum ada → buat ulang token Halaman dengan pages_read_engagement"
+                continue
+            for d in r.get("data", []):
+                nilai = (d.get("values") or [{}])[0].get("value")
+                if d["name"] == "blue_reels_play_count": p["angka"]["views"] = nilai
+                elif d["name"] == "post_impressions_unique": p["angka"]["jangkauan"] = nilai
+                elif d["name"] == "post_video_avg_time_watched" and nilai is not None: p["angka"]["rata_tonton_dtk"] = round(nilai / 1000, 1)
+                elif d["name"] == "post_video_social_actions" and isinstance(nilai, dict):
+                    p["angka"]["share"] = nilai.get("SHARE") or nilai.get("share")
+                    p["angka"]["komentar"] = nilai.get("COMMENT") or nilai.get("comment")
+                    p["angka"]["interaksi"] = sum(x for x in nilai.values() if isinstance(x, (int, float)))
+            set_ok = metrik
+            break
+    tulis("facebook", konten, pas, {p["id"]: p["angka"] for p in posting})
+    return f"OK: Halaman {hal.get('name')}, {len(posting)} Reels, {len(pas)} cocok dengan folder"
+
+
 def uji_lokal():
     hasil = []
-    for platform in ("tiktok", "instagram"):
+    for platform in ("tiktok", "instagram", "facebook"):
         konten = folder_konten(platform)
         posting = []
         for i, k in enumerate(konten):
@@ -206,7 +254,7 @@ if __name__ == "__main__":
     if UJI:
         print("\n".join(uji_lokal())); print("CSV uji di", DATA); sys.exit(0)
     kode = 0
-    for nama, fungsi in (("TikTok", tiktok), ("Instagram", instagram)):
+    for nama, fungsi in (("TikTok", tiktok), ("Instagram", instagram), ("Facebook", facebook)):
         try:
             print(f"{nama}: {fungsi()}")
         except Exception as e:  # satu platform gagal tidak menghentikan yang lain; token tidak pernah dicetak

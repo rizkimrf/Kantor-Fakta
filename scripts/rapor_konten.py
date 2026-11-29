@@ -1,6 +1,6 @@
 """Rapor Konten (Bos 29 Nov 2026): rangkum metrik semua video jadi satu tabel + nilai dibanding median channel.
 Pemakaian: python scripts/rapor_konten.py      -> data/rapor.json (dibaca sesi 18.17 lalu ditulis ke Kantor Visual `kantor/rapor`)
-Sumber: data/snapshot_youtube.csv (utama), data/snapshot_tiktok.csv, data/snapshot_instagram.csv (baris terbaru per video).
+Sumber: data/snapshot_youtube.csv (utama), data/snapshot_tiktok.csv, data/snapshot_instagram.csv, data/snapshot_facebook.csv (baris terbaru per video).
 Hanya angka asli; yang belum ada = None. Video diiklankan dikeluarkan dari median & diberi tanda."""
 import csv, datetime, json, statistics
 from pathlib import Path
@@ -32,15 +32,15 @@ def per_seribu(a, views):
     return round(a / views * 1000, 1) if a is not None and views else None
 
 
-yt, tt, ig = terbaru("snapshot_youtube.csv"), terbaru("snapshot_tiktok.csv"), terbaru("snapshot_instagram.csv")
+yt, tt, ig, fb = terbaru("snapshot_youtube.csv"), terbaru("snapshot_tiktok.csv"), terbaru("snapshot_instagram.csv"), terbaru("snapshot_facebook.csv")
 video = []
-for cid in sorted(set(yt) | set(tt) | set(ig)):
+for cid in sorted(set(yt) | set(tt) | set(ig) | set(fb)):
     folder = ROOT / "antrean" / cid
     s = json.loads((folder / "status.json").read_text(encoding="utf-8")) if (folder / "status.json").exists() else {}
     judul = s.get("judul") or ""
     if not judul and (folder / "unggah.json").exists():
         judul = json.loads((folder / "unggah.json").read_text(encoding="utf-8")).get("youtube", {}).get("judul", "")
-    y, t, i = yt.get(cid, {}), tt.get(cid, {}), ig.get(cid, {})
+    y, t, i, f = yt.get(cid, {}), tt.get(cid, {}), ig.get(cid, {}), fb.get(cid, {})
     yv = angka(y.get("views"))
     tv = angka(t.get("views"))
     video.append({
@@ -50,7 +50,8 @@ for cid in sorted(set(yt) | set(tt) | set(ig)):
                "subs_per_1000": per_seribu(angka(y.get("subscriber_didapat")), yv), "share_per_1000": per_seribu(angka(y.get("share")), yv),
                "komentar": angka(y.get("komentar"))},
         "tiktok": {"views": tv, "share_per_1000": per_seribu(angka(t.get("share")), tv), "simpan_per_1000": per_seribu(angka(t.get("simpan")), tv)},
-        "instagram": {"views": angka(i.get("views")), "simpan": angka(i.get("simpan")), "share": angka(i.get("share"))},
+        "instagram": {"views": angka(i.get("views")), "simpan": angka(i.get("simpan")), "share": angka(i.get("share")), "rata_dtk": angka(i.get("rata_tonton_dtk"))},
+        "facebook": {"views": angka(f.get("views")), "share": angka(f.get("share")), "rata_dtk": angka(f.get("rata_tonton_dtk"))},
     })
 
 
@@ -60,7 +61,7 @@ def median(kunci, sub="yt"):
 
 
 med = {"persen_ditonton": median("persen_ditonton"), "subs_per_1000": median("subs_per_1000"), "views": median("views"),
-       "tiktok_views": median("views", "tiktok"), "tiktok_share_per_1000": median("share_per_1000", "tiktok")}
+       "tiktok_views": median("views", "tiktok"), "instagram_views": median("views", "instagram"), "facebook_views": median("views", "facebook"), "tiktok_share_per_1000": median("share_per_1000", "tiktok")}
 
 for v in video:
     if (v["umur_jam"] or 0) < 24:
