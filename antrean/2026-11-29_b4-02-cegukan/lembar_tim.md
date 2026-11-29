@@ -8,6 +8,7 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - TIDAK boleh: "35 ms" (K2 baru 1 sumber), "penyebab pasti" (K8), kagetan/tahan napas terbukti ampuh (K13 teori, sering berhenti sendiri), fungsi evolusi (K12), soda/suhu sebagai fakta (K5/K7), saran pengobatan, jumlah hik rekor.
 - [Laras -> Putri] Jawaban <= 6 dtk: "Bukan ada yang ngomongin. Itu ototmu kejang." Pertanyaan kedua jawab tegas: "belum terbukti ampuh, cegukan sering berhenti sendiri." Penutup aman: "Terus, kartu e-toll kok bisa dibaca mesin? Itu video berikutnya." (tanpa "nggak ada baterai"). Satu kejutan saja: 68 tahun (nyambung ke batas aman 2 hari).
 - [Laras -> Rudi/Kiki] Rudi: cek T3 (cegukan viral akun lain 30 hari) belum bisa saya cek. Kiki: penampang = sekat otot di bawah paru menyentak, udara masuk, celah pita suara menutup (bunyi dari tutupnya); jangan gambar "pita suara kejang" atau sebab dari luar.
+- Paraf Laras (teks layar = riset): ✔ 29 Nov 17.45
 
 ## Rudi (marketing) — diisi 29 Nov
 - Skor 15/20 LANJUT (momen 2, pengalaman 5); T3: tidak ada bukti viral 30 hari, YouTube Indonesia didominasi dokter/"cara menghilangkan"; celah = bantah mitos + penampang animasi. Kata kunci utama "cegukan" (tanpa data volume). Detail: rencana_marketing.md, seo.md.
@@ -20,6 +21,8 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - [Putri -> Kiki] Kalimat kuncinya "pintu dibanting": HIK harus meletup tepat saat daun pintu pita suara menutup (adegan 4, klip 1 dari 2). Nadia "DOR!" cuma teks komik + SFX, tidak bersuara. Ukur "ototmu kejang" ≤ 6,0 dtk; arahan suara ada di naskah.json `arahan_suara` (bukan di naskah_suara.txt, karena semua baris non-NADIA dibacakan).
 - [Putri -> Ken] "kayak payung" = perumpamaan bentuk kubah (bukan klaim baru); kalau dianggap di luar riset, ganti "kayak sekat". Dua video (T-07 & ini) sama-sama menjanjikan e-toll; kalimatku sengaja beda dari T-07.
 - [Putri -> Rudi] Deskripsi pendek tanpa daftar sumber (Bos 29 Nov), sumber dipindah ke field `sumber`. Kalimat 1 belum memuat "ngomongin"; kata itu keluar ±3,6 dtk dari mulut Nadia, masih ≤ 5 dtk.
+- Pelajaran naskah berikutnya: hitung jam bantahan pakai tempo suara asli ±2,1 kata/dtk (bukan 2,3) dan letakkan inti jawaban di kalimat bantahan itu sendiri, maks 4 kata ("Bukan, ototmu kejang."), supaya selesai ≤ 6 dtk tanpa bergantung pada pemadatan Kiki.
+- Paraf Putri (hasil akhir dicek lewat review.md + manifest; naskah tayang sesuai, HIK "pintu dibanting" & janji e-toll terbayar): ✔ 29 Nov 17.48
 
 ## Kiki (editor) — diisi 29 Nov
 - Satu dunia: warung makan koral + penampang Tebe tembus pandang (otot kubah menyentak → udara kesedot → 2 daun PINTU pita suara dibanting = BRAK!, lalu diulang kecepatan asli = HIK!). Frame 0 Tebe sudah tersentak "HIK!"; 22–29 dtk piring menggunung + perut melebar + jendela lambung menyundul otot. Sampul "OTOTMU KEJANG!" merah bata/kuning, beda dari Kedutan ungu & T-07 kobalt.
