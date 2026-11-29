@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "topik": "b4-02 cegukan",
   "dibuat": "2026-11-29T08:14",
   "riwayat": [
@@ -68,6 +68,18 @@
       "oleh": "Ken",
       "waktu": "2026-11-29T17:04+08:00",
       "catatan": "review LULUS; QC Dimas PASS (SHA b2a49187…); 5 paraf lengkap; pratinjau diunggah ke Kantor Visual. Catatan QC untuk video berikutnya: Nadia x ≤ 820, jangan pakai ulang 'kabel putus' (cegukan = refleks)."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "waktu": "2026-11-29T09:20",
+      "oleh": "Bos (Kantor Visual HP)",
+      "hasil": "Setujui ditekan Bos di HP"
+    },
+    {
+      "waktu": "2026-11-29T09:20",
+      "oleh": "Ken (manajer)",
+      "hasil": "Perintah Bos 29 Nov: Bos mengunggah video ini SEKARANG secara manual ke 4 platform (YouTube, TikTok, Instagram, Facebook) dari Kantor Visual. Terbit otomatis tidak boleh menyentuh folder ini."
     }
   ],
   "masalah": null,
@@ -79,5 +91,20 @@
   "video_asset_id": "658b91e3ac38b29b638678ec54120ce6",
   "thumb_asset_id": "6f5315d2dc50eea9352504be5e0fe599",
   "video_url": "/_blob/658b91e3ac38b29b638678ec54120ce6",
-  "thumb_url": "/_blob/6f5315d2dc50eea9352504be5e0fe599"
+  "thumb_url": "/_blob/6f5315d2dc50eea9352504be5e0fe599",
+  "unggah_manual_bos": true,
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  }
 }

@@ -477,7 +477,7 @@ bangun();
 
 /* ===== unggah manual (sebelum YouTube lolos audit / TikTok & IG belum tersambung) ===== */
 const PAKET = {};
-const NAMA_PLAT = {youtube:"YouTube", tiktok:"TikTok", instagram:"Instagram"};
+const NAMA_PLAT = {youtube:"YouTube", tiktok:"TikTok", instagram:"Instagram", facebook:"Facebook"};
 function kartuManual(x){
   const id = idDoc(x.folder); PAKET[id] = x.paket || {};
   const tombol = (x.manual || []).map(pl => { const p = PAKET[id][pl] || {}; const ada = SUDAH[id + "_" + pl];

@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "topik": "t-07 layar mati telinga",
   "dibuat": "2026-11-29T01:48",
   "riwayat": [
@@ -56,6 +56,18 @@
       "oleh": "Ken",
       "waktu": "2026-11-29T10:36+08:00",
       "catatan": "review LULUS; QC Dimas REVISI-1 (sumber K8, label AI) → PASS SHA 260a0f63…; 5 paraf lengkap; pratinjau diunggah ke Kantor Visual"
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "waktu": "2026-11-29T09:20",
+      "oleh": "Bos (Kantor Visual HP)",
+      "hasil": "Setujui ditekan Bos di HP"
+    },
+    {
+      "waktu": "2026-11-29T09:20",
+      "oleh": "Ken (manajer)",
+      "hasil": "Perintah Bos 29 Nov: Bos mengunggah video ini SEKARANG secara manual ke 4 platform (YouTube, TikTok, Instagram, Facebook) dari Kantor Visual. Terbit otomatis tidak boleh menyentuh folder ini."
     }
   ],
   "masalah": null,
@@ -67,5 +79,20 @@
   "video_asset_id": "8495903c136a4dfba67f6d09ffbde989",
   "thumb_asset_id": "b62c39c3be9a9083785a402baf048ce2",
   "video_url": "/_blob/8495903c136a4dfba67f6d09ffbde989",
-  "thumb_url": "/_blob/b62c39c3be9a9083785a402baf048ce2"
+  "thumb_url": "/_blob/b62c39c3be9a9083785a402baf048ce2",
+  "unggah_manual_bos": true,
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  }
 }
