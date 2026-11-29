@@ -5,13 +5,19 @@ naskah.json wajib punya "format_resep": "kamu-yang-bikin" (format A) atau "katan
 """
 import json, re, sys, pathlib
 
-KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 1.9}  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
+KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4}  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
 CELAH_MAKS_DTK = 18  # video viral: masalah/celah baru tiap 8-18 dtk
+DURASI_MAKS_DTK = 58     # 29 Nov: pemenang 0:53-1:00
+TEMPO_MIN = 2.2          # kata/dtk; T-07 2,0 kata/dtk terasa lambat/ngantuk, pemenang ±2,3-2,4
+RAGU = r"\b(umumnya|biasanya|tergantung|ada yang|kira-kira|dugaan|diduga|menduga|mungkin|sebagian|kadang|tiap hp beda|bisa jadi)\b"
 TERLARANG = r"\b(subscribe|like|follow|komen|komentar|kirim ke|share|bagikan)\b"
 BELOKAN = ("tapi", "terus", "masalahnya", "padahal", "anehnya", "kenapa", "gimana", "bukan", "ternyata", "makanya", "kok", "lho", "eh", "tiba-tiba")
 FORMAT = {
-    "kamu-yang-bikin": {"kata": (170, 300), "nama": "A KAMU YANG BIKIN"},
-    "katanya-ternyata": {"kata": (95, 175), "nama": "B KATANYA vs TERNYATA"},
+    # Data Studio 29 Nov (25 Shorts, 28 hari): rata-rata DITONTON ±38 dtk di semua video.
+    # Video <=1:00 median 64% (5 dari 5 video >70% ada di sini); video >=1:08 median 51%, tidak ada yang >66%.
+    # Pemenang (pintu minimarket 81%, barcode 77%, jari keriput 74%) = 124-126 kata, 53-60 dtk. Batas lama 170-300 kata DICABUT.
+    "kamu-yang-bikin": {"kata": (105, 130), "nama": "A KAMU YANG BIKIN"},
+    "katanya-ternyata": {"kata": (105, 130), "nama": "B KATANYA vs TERNYATA"},
 }
 
 
@@ -63,6 +69,22 @@ def main(folder):
     titik = [0] + posisi + [total]
     jarak = max((b - a for a, b in zip(titik, titik[1:])), default=total)
     cek(f"U6 celah baru tiap <= {CELAH_MAKS_DTK} dtk", jarak / kpd <= CELAH_MAKS_DTK, f"jarak terpanjang {jarak} kata (±{jarak / kpd:.0f} dtk), {len(posisi)} belokan")
+    # 29 Nov (keluhan Bos: ambigu & bikin ngantuk)
+    ragu = re.findall(RAGU, narasi.lower())
+    cek("J1 kata ragu maks 2 (jawaban harus tegas)", len(ragu) <= 2, f"{len(ragu)}: {ragu[:6]}")
+    tahun = re.findall(r"\b(seribu|dua ribu|1[5-9]\d\d|20\d\d)\b", narasi.lower())
+    cek("J3 tanpa tahun/nama sejarah (pelajaran, bukan cerita)", not tahun, f"{tahun[:3]}" if tahun else "ok")
+    import subprocess, glob
+    aud = sorted(glob.glob(str(f / "audio" / "*.mp3")) + glob.glob(str(f / "audio" / "*.wav")), key=lambda x: pathlib.Path(x).stat().st_size)
+    vid = f / "final.mp4"
+    sumber = str(vid) if vid.exists() else (aud[-1] if aud else None)
+    if sumber:
+        try:
+            d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", sumber], capture_output=True, text=True).stdout.strip())
+            cek(f"D1 durasi <= {DURASI_MAKS_DTK} dtk", d <= DURASI_MAKS_DTK, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
+            cek(f"D2 tempo >= {TEMPO_MIN} kata/dtk", total / d >= TEMPO_MIN, f"{total / d:.2f} kata/dtk")
+        except Exception as e:
+            cek("D1 durasi terbaca", False, str(e)[:60])
     layar0 = (adegan[0].get("teks_layar") or "") if adegan else ""
     cek("U7 chip bab di adegan 1 (<= 6 kata)", 0 < len(kata(layar0)) <= 6, f"\"{layar0}\"")
     akhir = " ".join(ks[-2:]).lower()

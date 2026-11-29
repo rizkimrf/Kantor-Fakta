@@ -55,3 +55,12 @@ Penonton "menemukan sendiri" benda itu dari versi paling kecil. Nama aslinya bar
 - **Rudi:** R1 uji banding: tulis 3 detik pertama video ini di samping pola 3 video viral (lihat laporan bedah). Kalah jelas/kalah cepat → kembalikan.
   R2 24 jam setelah tayang: catat "tetap menonton", rata-rata ditonton, komentar; < 75% → tulis penyebab + 1 perubahan. R3 tiap Senin: usulkan revisi resep dari data.
 - **Ken:** cek_fakta.md & review.md menulis U1–U13 + format (A1–A4/B1–B6) satu per satu "ya/tidak + bukti" (kalimat, detik, frame). Tanpa skor 1–10.
+
+## REVISI 29 Nov 2026 (data YouTube Studio, 25 Shorts, 28 hari) — mengalahkan aturan di atas bila bertentangan
+- Penonton rata-rata menonton **±38 dtk**, berapa pun panjang videonya. Video ≥1:08 median 51% ditonton (tak satu pun >66%); video ≤1:00 median 64%, semua video >70% ada di sini (pintu minimarket 81%, barcode 77%, jari keriput 74%, lupa di pintu 72%, cabai 70%).
+- **Semua Shorts: 105–130 kata, ≤58 dtk, tempo ≥2,2 kata/dtk.** Durasi 70–120 dtk untuk format A DICABUT.
+- **Jawaban harus tegas** (keluhan Bos: ambigu). Maks 2 kata ragu (umumnya, biasanya, diduga, sebagian, mungkin, ada yang, tergantung…). Kalau riset hanya bisa bilang "belum dipahami/diduga", topik itu **tidak diusulkan** — contoh buruk: kedutan mata 56%, "penyebab pastinya belum dipahami penuh".
+- **Satu benda, satu misteri.** Jangan tempel topik kedua/ketiga (T-07: anti-gores + sensor suara + e-toll). Penutup hanya 1 kalimat janji seri.
+- **Tanpa tahun & nama tokoh sejarah.** Video asal-usul/sejarah (kecap 38%, odol 45%, pedas 48%, micin 50%) kalah dari benda yang bisa dilihat/dicoba sekarang.
+- Pola pemenang: adegan yang penonton alami sendiri (lewat pintu, kasir bip, jari keriput) → jawaban dengan perumpamaan sehari-hari (barcode = KTP) → akibat praktis yang bisa dicoba (lewat menyamping pintu tidak buka; diskon tidak ganti barcode).
+- Dicek otomatis di `scripts/cek_standar.py` (U10, J1, J3, D1, D2).
