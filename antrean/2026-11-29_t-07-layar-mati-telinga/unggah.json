@@ -1,0 +1,41 @@
+{
+  "label_ai": true,
+  "label_konten_ai": true,
+  "youtube": {
+    "judul": "Layar HP, kok mati sendiri pas nelpon?",
+    "deskripsi": "Kenapa layar HP mati sendiri saat telepon? Bukan panas pipimu: sensor jarak di atas layar menghitung pantulan cahaya inframerah.\nKirim ke teman yang layar HP-nya gelap terus setelah pasang anti-gores.\nKamu pernah kaget layar HP mati sendiri pas nelpon? Tulis di komentar\n\n#Shorts #SensorHP #TernyataBegitu",
+    "tag": [
+      "layar hp mati sendiri",
+      "layar mati saat telepon",
+      "sensor proximity",
+      "sensor jarak hp",
+      "kenapa layar hp mati pas nelpon",
+      "anti gores layar gelap",
+      "layar hp gelap saat telepon",
+      "cara kerja hp",
+      "ternyata begitu"
+    ],
+    "komentar_tersemat": "Pertama kali kamu sadar layar HP mati sendiri pas nelpon, kamu kira kenapa? Berikutnya: kartu e-toll kok bisa dibaca mesin? Tayang Selasa 1 Des 18.30 WITA.",
+    "terkait": {
+      "folder": null,
+      "judul": null,
+      "url": null,
+      "catatan": "Belum ada video panjang setema (kolam tema L-A 'Satu Hari Bersama HP-mu' belum diproduksi). Janji seri: T-02 e-toll, Sel 1 Des 18.30; tautkan di komentar tersemat setelah tayang."
+    },
+    "judul_final": "Layar HP, kok mati sendiri pas nelpon?",
+    "label_ai": true
+  },
+  "tiktok": {
+    "caption": "Layar HP mati sendiri pas nelpon? Bukan panas pipi, ternyata HP nembak cahaya. Kamu kira kenapa? #layarhp #sensorproximity #faktahp #TernyataBegitu",
+    "label_ai": true
+  },
+  "instagram": {
+    "caption": "Layar HP mati sendiri pas nelpon, dan kamu kira itu panas pipi?\nTernyata ada sensor kecil di atas layar yang nembakin cahaya inframerah dan menghitung pantulannya.\nSimpan buat nanti, atau kirim ke teman yang layarnya gelap terus abis pasang anti-gores.\nPertama kali sadar layar mati sendiri pas nelpon, kamu kira kenapa?\n#layarhp #sensorproximity #faktahp #sensorhp #faktaunik #TernyataBegitu",
+    "label_ai": true
+  },
+  "jadwal_tayang_usulan": "2026-11-29T18:30:00+08:00",
+  "jadwal_cadangan": [],
+  "sampul": "Frame pertama video (0 ms) 'LAYAR MATI PAS NELPON?' untuk semua platform; thumbnail.png 'BUKAN PANAS PIPI!' hanya bila YouTube menerima sampul khusus.",
+  "musik_catatan": "Narasi ElevenLabs (suara AI) + SFX/musik sintesis sendiri; tanpa lagu berhak cipta. Jangan menambah lagu tren.",
+  "_catatan": "Label konten AI WAJIB nyala (permintaan QC Dimas): YouTube 'Konten diubah atau sintetis' = Ya; TikTok 'Konten buatan AI' = nyala; Instagram 'Label AI' nyalakan manual di aplikasi (API tidak punya tombolnya). YouTube & Instagram kemungkinan unggah manual Bos (audit YouTube belum lolos; token IG tanpa izin halaman) - ikuti pola folder Kedutan. Cadangan uji judul A/B (hanya di paket_unggah.md)."
+}
