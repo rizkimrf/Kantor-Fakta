@@ -1,0 +1,344 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- B4-02 Cegukan (format B "Katanya vs Ternyata") — Kiki, 29 Nov 2026. Kontrak window.render(T); semua waktu dari audio/waktu_kata.json
+     (narasi SEKALI, celah hening dipadatkan scripts/padatkan_narasi.py tanpa mempercepat suara). Render: python scripts/render_html.py antrean/2026-11-29_b4-02-cegukan
+     Satu dunia: warung makan koral (meja kayu, piring nasi menggunung, jendela langit, jam tanpa angka, klinik palang hijau di luar)
+     + penampang Tebe tembus pandang (otot kubah koral di bawah paru, 2 daun PINTU pita suara di tenggorokan).
+     Wajib: frame 0 Tebe sudah tersentak "HIK!"; urutan 3 langkah terbaca (otot menyentak → udara kesedot → pintu dibanting = HIK);
+     bunyi dari PINTU, bukan dari otot; 22–29 dtk perut melebar dengan gerak besar; tanpa trik/obat; Nadia hanya di kalimatnya + reaksi.
+     Sampul terpisah: visual/video.html#sampul ("OTOTMU KEJANG!"). Outro = ikon YouTube kecil + "Ternyata Begitu". -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/tokoh-nadia.js"></script>
+<script src="../../../studio-aset/aset-cegukan.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#4A1C1A}
+.abs{position:absolute}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS, A=ASET.CEGUKAN, C=A.C;
+const W=KS.waktu(window.WAKTU_KATA||[],[]);
+window.JEDA=W.JEDA;
+const KK=W.kata, KI=i=>KK[i]||{m:i*0.45,s:i*0.45+0.3};
+const M=i=>KI(i).m, S=i=>KI(i).s;
+const cel=i=>KK[i]&&KK[i-1]?(KK[i-1].s+KK[i].m)/2:i*0.45-0.05;
+const AKHIR=KK.length?KK[KK.length-1].s:56.5;
+window.DURASI=+(AKHIR+1.2).toFixed(2);
+window.MUSIK='warung-koral';
+const D=()=>window.DURASI;
+const LIN=x=>x;
+const jalur=(T,awal,segs)=>{const v=Object.assign({},awal);for(const [a,b,tgt,ease] of segs){const k=(ease||ioS)(lin(T,a,b));if(k<=0)continue;for(const key in tgt)v[key]=lerp(v[key],tgt[key],k)}return v};
+const pegas=(T,a,f=9,r=6)=>T<a?0:Math.exp(-(T-a)*r)*Math.sin((T-a)*f*Math.PI);
+// sentakan cegukan: naik 70 ms lalu turun halus (tidak lompat)
+const sentak=(T,a)=>{if(T<a-0.07)return 0;const u=T-a;return u<0?halus((u+0.07)/0.07):Math.exp(-u*9)};
+const jolts=(T,list)=>list.reduce((m,[a,k])=>Math.max(m,k*sentak(T,a)),0);
+const jambulJolt=(T,list)=>list.reduce((m,[a,k])=>m+k*22*pegas(T,a+0.05,5,5),0);
+const nadiaBicara=T=>{for(const w of KK){if(w.pembicara!=='nadia')continue;if(T>w.m&&T<w.s+0.05){const n=0.5+0.5*Math.sin(T*19)*Math.sin(T*7.3+1)+0.25*Math.sin(T*31);return cl(n)*Math.min(1,(T-w.m)/0.06,(w.s+0.05-T)/0.06)}}return 0};
+const ngadu=(e1,e2,a,d=0.16)=>({e:e1,e2,k:halus(lin(window.__T,a,a+d))});
+
+// ---------- helper ----------
+const svgW=(s,st='')=>`<svg class="abs" width="1080" height="1920" style="left:0;top:0;overflow:visible;${st}">${s}</svg>`;
+const svgBesar=(s,blur=0)=>`<svg class="abs" width="4400" height="3600" style="left:-1000px;top:-800px;${blur>0.05?`filter:blur(${blur.toFixed(2)}px)`:''}"><g transform="translate(1000 800)">${s}</g></svg>`;
+const kamera=(isi,c)=>`<div class="abs" style="left:0;top:0;width:1080px;height:1920px;transform:translate(${(540-c.cx).toFixed(1)}px,${(960-c.cy).toFixed(1)}px) rotate(${(c.r||0).toFixed(2)}deg) scale(${c.z.toFixed(4)});transform-origin:${c.cx.toFixed(1)}px ${c.cy.toFixed(1)}px">${isi}</div>`;
+const latar=(c)=>`<div class="abs" style="inset:0;background:${c}"></div>`;
+const TB={cx:560,cy:1150,w:520}, NA={cx:1110,cy:1168,w:470};
+const MULUT=A.titikTebe(200,250,TB.cx,TB.cy,TB.w);
+function sendokDiTangan(p,cx,cy,w,isi,rot=-28){const h=A.titikTebe(p.tanganN[0],p.tanganN[1],cx,cy,w);return A.sendok(h[0]-6,h[1]-10,w/520*1.0,rot,isi)}
+function butir(T,a,x,y){ // butir nasi terlempar dari mulut saat cegukan
+ const u=T-a;if(u<0||u>1.1)return '';let s='';
+ for(let i=0;i<6;i++){const vx=(i-2.5)*95+40,vy=-260-(i%3)*90,xx=x+vx*u,yy=y+vy*u+700*u*u;s+=`<ellipse cx="${xx.toFixed(1)}" cy="${yy.toFixed(1)}" rx="9" ry="5.5" fill="#FFFFFF" opacity="${(1-halus(lin(u,.7,1.1))).toFixed(3)}" transform="rotate(${(i*50+u*400).toFixed(0)} ${xx.toFixed(1)} ${yy.toFixed(1)})"/>`}
+ return s}
+function warungDunia(T,st){
+ // st: {tb:{p,cx,cy,w,o,rot}, nadia:{e,cx,cy,w,o}, belakang, isi (di atas meja), depan, cam, warung:{}, blur}
+ let s=A.warung(T,st.warung||{});
+ if(st.belakang)s+=st.belakang;
+ const n=st.nadia, t=st.tb;
+ if(n&&n.blkg)s+=A.nadiaDi(n.e,n.cx,n.cy,n.w,n.o||{});
+ if(t)s+=A.tebeSVG(t.p,t.cx,t.cy,t.w,Object.assign({tanpaBayang:true},t.o||{}));
+ if(st.tangan)s+=st.tangan;
+ if(n&&!n.blkg)s+=A.nadiaDi(n.e,n.cx,n.cy,n.w,n.o||{});
+ s+=A.meja(T,{isi:st.isi||''});
+ if(st.depan)s+=st.depan;
+ if((st.serius||0)>0.001)s+=`<rect x="-800" y="-800" width="4400" height="3600" fill="${C.BATA5}" opacity="${(0.22*st.serius).toFixed(3)}"/>`;
+ return latar(C.BATA1)+kamera(svgBesar(s,st.blur||0),st.cam)}
+const piringStd=(T,g=0.18,x=880,gl=true)=>A.piring(x,1346,1,g,T)+(gl?A.gelas(x+190,1346,1):'');
+
+// ===== BABAK 1: hook — lagi makan, HIK! di frame 0 → Nadia "katanya ada yang ngomongin" → BUKAN → jendela dada =====
+const kMakan=M(1),kTiba=M(3),kCeguk=M(4),kKatanya=M(5),kNgomong=M(8),kBukan=M(10),kItu=M(11),kOtot=M(12),kKejang=M(13),B2=cel(14);
+const HIK1=[[-0.03,1],[1.0,0.9],[3.33,0.45]];
+const AT1=tebeAnimasi([{t:0,pose:'kaget'},{t:0.35,pose:'netral',transisi:.4},{t:kCeguk-.1,pose:'kaget',transisi:.2},{t:kKatanya+.1,pose:'penasaran',transisi:.4},
+ {t:kNgomong,pose:'curiga',transisi:.35},{t:kBukan-.02,pose:'kaget',transisi:.18},{t:kOtot,pose:'bingung',transisi:.4}],{benih:7});
+function setB1(T){
+ let p=AT1(T);
+ // sendok: di mulut (frame 0) → suapan masuk → menjauh sedikit; tangan kiri menutup mulut saat "cegukan?"
+ const km=1-0.55*halus(lin(T,0.75,1.25))-0.25*halus(lin(T,kKatanya,kKatanya+.5));
+ p.tanganN=[lerp(350,234,km),lerp(386,266,km)];p.bentukN='kepal';p.tekukN=1;
+ const tutup=halus(lin(T,kCeguk-.05,kCeguk+.2))*(1-halus(lin(T,kKatanya+.1,kKatanya+.45)));
+ if(tutup>0){p.tanganK=[lerp(p.tanganK[0],188,tutup),lerp(p.tanganK[1],270,tutup)];p.bentukK='buka';p.tekukK=-1;p.mataBesar=Math.max(p.mataBesar,tutup)}
+ const kunyah=halus(lin(T,0.45,0.7))*(1-halus(lin(T,1.7,1.95)));
+ if(kunyah>0){p.mulutBuka*=1-kunyah;p.pipi=Math.max(p.pipi,.9*kunyah)}
+ p.lihatX=lerp(p.lihatX,6,halus(lin(T,kKatanya+.05,kKatanya+.35))*(1-halus(lin(T,kNgomong-.1,kNgomong+.2))));
+ if(T>kNgomong-.1&&T<kBukan){const g=halus(lin(T,kNgomong-.1,kNgomong+.2));p.lihatX=lerp(p.lihatX,-6,g);p.lihatY=lerp(p.lihatY,-4,g)}
+ p.jambul=(p.jambul||0)+jambulJolt(T,HIK1);
+ const j=jolts(T,HIK1), cy=TB.cy-46*j;
+ // dada tembus pandang + otot menyentak (Itu ototmu KEJANG)
+ const dada=halus(lin(T,kItu+.05,kOtot+.35)), sen=Math.max(sentak(T,kKejang),0.5*sentak(T,kKejang+.55))*dada;
+ // Nadia: pegang HP → mencondong berbisik → kaget saat dibantah
+ const lean=halus(lin(T,kKatanya-.25,kKatanya+.2))*(1-halus(lin(T,kBukan,kBukan+.4)));
+ const ne=T<kBukan-.05?{e:'katanya'}:ngadu('katanya','kaget',kBukan-.05,.14);
+ const goyah=pegas(T,kBukan,6,5)*6;
+ const nadia={e:ne.e,cx:NA.cx-60*lean,cy:NA.cy+6*lean,w:NA.w,o:{e2:ne.e2,k:ne.k,bicara:nadiaBicara(T),rot:-9*lean+goyah,sy:1+.01*Math.sin(T*2.2)}};
+ // gelembung obrolan kosong dari jendela ke telinga Tebe, pecah satu per satu saat "Bukan."
+ const telinga=A.titikTebe(92,204,TB.cx,cy,TB.w);let dep='';
+ for(let i=0;i<3;i++){const a=kNgomong-.35+i*.28,u=halus(lin(T,a,a+.95));if(T<a)continue;
+  const x=lerp(330,400+i*120,u)+18*Math.sin(T*3+i),y=lerp(600,820-i*80,u)+14*Math.sin(T*2.4+i*2);
+  const pc=lin(T,kBukan+.05+i*.13,kBukan+.4+i*.13);dep+=A.gelembung(x,y,.62+.08*i,cl((T-a)*4),pc)}
+ const isi=piringStd(T,.18)+butir(T,1.0,MULUT[0],MULUT[1]-46*jolts(1.0,HIK1))+butir(T,-0.2,MULUT[0],MULUT[1]);
+ const tangan=sendokDiTangan(p,TB.cx,cy,TB.w,T<0.62);
+ const ch=A.titikTebe(200,352,TB.cx,TB.cy,TB.w);
+ const cam=jalur(T,{cx:640,cy:1030,z:1.45,r:-1.2},[[0,kKatanya-.3,{z:1.52,r:0},LIN],[kKatanya-.3,kKatanya+.5,{cx:790,cy:1030,z:1.08}],[kKatanya+.5,kBukan-.1,{z:1.13},LIN],
+  [kBukan-.06,kBukan+.22,{z:1.22},oCub],[kItu-.05,kOtot+.3,{cx:ch[0],cy:ch[1]-90,z:1.75}],[kOtot+.3,B2+.3,{cx:ch[0],cy:ch[1],z:3.0}]]);
+ cam.cy-=10*pegas(T,-0.03,7,7);
+ return warungDunia(T,{tb:{p,cx:TB.cx,cy,w:TB.w,o:{tutupMulut:tutup*.9,gembung:kunyah,dada,sentak:sen}},nadia,isi,tangan,depan:dep,cam,warung:{jam:2.2+T*.01}})}
+
+// ===== BABAK 2: penampang — paru → otot payung → menyentak → udara kesedot → pintu dibanting = HIK =====
+const kDi=M(14),kParu=M(16),kAdaOtot=M(17),kLebar=M(19),kBentuk=M(20),kPayung=M(22),kMendadak=M(23),kSentak=M(25),kTanpa=M(27),kSuruh=M(29),
+ kIni=M(30),kDiaf=M(32),kUdara=M(33),kKesedot=M(34),kWus=M(36),kTerus1=M(37),kPita=M(38),kNutup=M(41),kPintu=M(43),kBanting=M(44),kNah=M(45),kBunyi=M(46),kHik=M(51),B3=cel(52);
+const tSlam=kBanting+.12, tSlam2=kHik-.02;
+function setB2(T){
+ const turun1=halus(lin(T,kSentak-.02,kSentak+.1))*(1-halus(lin(T,kNah+.05,kNah+.7)));
+ const turun2=halus(lin(T,tSlam2-.16,tSlam2-.06))*(1-halus(lin(T,tSlam2+.5,tSlam2+1.1)));
+ const turun=Math.max(turun1,turun2)*(1-0.06*Math.abs(Math.sin(T*17))*(T>kSentak&&T<kNah?1:0));
+ const garis=Math.max(sentak(T,kSentak+.04),0.8*sentak(T,tSlam2-.1))*1.0;
+ const pintu=Math.max(oCub(lin(T,tSlam-.08,tSlam))*(1-halus(lin(T,kNah+.1,kBunyi+.2))),oCub(lin(T,tSlam2-.06,tSlam2)));
+ const bent=Math.max(T>tSlam?lin(T,tSlam,tSlam+.5):0,0)*(T<tSlam+.5?1:0)||(T>tSlam2&&T<tSlam2+.5?lin(T,tSlam2,tSlam2+.5):0);
+ const jj=[[tSlam,0.7],[tSlam2,1]];
+ const o={tembus:1,paru:halus(lin(T,kParu-.1,kParu+.3))*(1-0.6*halus(lin(T,kAdaOtot,kAdaOtot+.4))),otot:halus(lin(T,kAdaOtot-.05,kLebar+.25)),
+  nyala:0.6+0.4*Math.sin(T*5)+(T>kDiaf-.1&&T<kDiaf+1?0.6*Math.sin(Math.PI*lin(T,kDiaf-.1,kDiaf+1)):0),turun,garis,
+  napas:halus(lin(T,kUdara,kWus+.4))*(1-halus(lin(T,kNah+.1,kNah+.8)))+0.6*Math.sin(Math.PI*lin(T,tSlam2-.15,tSlam2+.6)),
+  mulut:halus(lin(T,kUdara-.2,kUdara+.25))*(1-halus(lin(T,tSlam-.1,tSlam+.1)))+0.8*Math.sin(Math.PI*lin(T,tSlam2-.2,tSlam2+.05)),
+  pintu,benturan:bent,kabel:halus(lin(T,kTanpa-.2,kTanpa+.25))*(1-halus(lin(T,kIni,kIni+.4))),
+  alir:T<kNah?{mulai:kUdara-.05,tutup:tSlam,laju:1.2}:{mulai:tSlam2-.2,tutup:tSlam2,laju:2.6,akhir:tSlam2+.05},
+  jambul:jambulJolt(T,jj)+8*pegas(T,kSentak,5,5),mataKaget:Math.max(sentak(T,tSlam)*1.2,sentak(T,tSlam2)*1.5,halus(lin(T,kSentak-.05,kSentak+.05))*(1-halus(lin(T,kSuruh,kSuruh+.3))))};
+ const cam=jalur(T,{cx:540,cy:1240,z:2.2},[[B2-.25,kDi+.3,{cx:540,cy:1120,z:1.02},oCub],[kDi+.3,kAdaOtot,{z:1.08},LIN],[kAdaOtot,kLebar+.3,{cy:1250,z:1.32}],
+  [kLebar+.3,kMendadak,{z:1.38},LIN],[kMendadak,kSentak,{cy:1210,z:1.2}],[kTanpa-.3,kTanpa+.4,{cx:540,cy:880,z:.86}],[kSuruh,kIni+.2,{z:.9},LIN],
+  [kIni+.1,kDiaf,{cy:1260,z:1.3}],[kUdara-.25,kWus,{cy:860,z:1.12}],[kWus,kPita+.2,{cy:840,z:1.25},LIN],[kPita,kNutup+.1,{cx:540,cy:805,z:3.0}],
+  [kNutup+.1,tSlam-.05,{z:3.15},LIN],[tSlam-.04,tSlam+.08,{z:3.4},oCub],[tSlam+.08,kNah+.35,{z:3.1}],[kNah,kBunyi+.5,{cx:540,cy:930,z:1.32}],[kBunyi+.5,B3,{cy:900,z:1.42},LIN]]);
+ // guncangan saat pintu dibanting
+ const kick=(a)=>T<a?0:(T<a+.05?halus((T-a)/.05):Math.exp(-(T-a-.05)*6));const g=kick(tSlam)*14+kick(tSlam2)*18;cam.cx+=g;cam.cy+=g*.4;
+ const jt=jolts(T,jj)*30;
+ let s=A.penampang(T,o);
+ s=`<g transform="translate(0 ${(-jt).toFixed(1)})">${s}</g>`;
+ // payung hantu menimpa otot kubah: lengkungnya sama
+ const py=halus(lin(T,kBentuk,kPayung))*(1-halus(lin(T,kMendadak-.2,kMendadak+.2)));
+ if(py>0.001)s+=`<g opacity="${(.72*py).toFixed(3)}">${A.payung(540,1352-jt,2.08,lin(T,kBentuk,kPayung+.2))}</g>`;
+ return latar(C.BATA4)+kamera(svgBesar(s),cam)}
+
+// ===== BABAK 3: pemicu — piring menggunung, makan buru-buru, perut melebar → nyenggol otot payung =====
+const kPemicu=M(52),kPerut=M(55),kMakan2=M(56),kBanyak=M(57),kCepat=M(59),kPerutmu=M(60),kMelebar=M(61),kNyenggol=M(63),kOtot3=M(64),kItu3=M(66),B4=cel(67);
+const tHik3=kOtot3+.05;
+const AT3=tebeAnimasi([{t:0,pose:'semangat'},{t:kMakan2,pose:'tertawa',transisi:.3},{t:kPerutmu,pose:'kaget',transisi:.3},{t:kNyenggol+.2,pose:'bingung',transisi:.4},{t:tHik3,pose:'kaget',transisi:.15}],{benih:9});
+function setB3(T){
+ let p=AT3(T);
+ // suapan: makin cepat (kebanyakan → kecepetan), berhenti saat perut melebar
+ const f=T<kCepat?1.6:3.4, berhenti=halus(lin(T,kPerutmu-.1,kPerutmu+.3));
+ const fase=(T<kCepat?(T-B3)*1.6:(kCepat-B3)*1.6+(T-kCepat)*3.4), km=(0.5-0.5*Math.cos(fase*2*Math.PI))*(1-berhenti);
+ p.tanganN=[lerp(352,234,km),lerp(388,266,km)];p.bentukN='kepal';p.tekukN=1;
+ if(km>.75){p.mulutBuka=Math.max(p.mulutBuka,.5*(km-.75)*4)}
+ const perut=oBack(lin(T,kPerutmu,kMelebar+.45),1.2)*(1-0*T);
+ p.jambul=(p.jambul||0)+jambulJolt(T,[[tHik3,1]])+6*Math.sin(fase*2*Math.PI)*(1-berhenti);
+ const cy=TB.cy-46*jolts(T,[[tHik3,.8]])-10*Math.abs(Math.sin(fase*Math.PI))*(1-berhenti);
+ const gunung=0.18+0.82*oBack(lin(T,kBanyak-.1,kBanyak+.55),1.4);
+ const isi=A.piring(880,1346,1,gunung,T)+A.gelas(1070,1346,1);
+ // garis kecepatan di sekitar sendok saat "kecepetan"
+ let dep='';const cp=halus(lin(T,kCepat-.1,kCepat+.2))*(1-berhenti);
+ if(cp>0.01){const h=A.titikTebe(p.tanganN[0],p.tanganN[1],TB.cx,cy,TB.w);for(let i=0;i<4;i++)dep+=`<path d="M${(h[0]+60+i*14).toFixed(1)} ${(h[1]-40+i*26).toFixed(1)} l70 ${(10-i*8)}" stroke="#FFF1DC" stroke-width="8" stroke-linecap="round" opacity="${(cp*.8).toFixed(3)}"/>`}
+ const tangan=sendokDiTangan(p,TB.cx,cy,TB.w,km<.6);
+ const nadia={e:'kaget',cx:NA.cx,cy:NA.cy,w:NA.w,o:{rot:-3*Math.sin(T*1.3),sy:1+.01*Math.sin(T*2.2)}};
+ const cam=jalur(T,{cx:810,cy:1230,z:1.85,r:1.5},[[B3-.25,kMakan2-.1,{cx:760,cy:1200,z:1.62,r:0}],[kMakan2-.1,kBanyak+.6,{cx:720,cy:1040,z:1.12}],
+  [kBanyak+.6,kCepat,{z:1.18},LIN],[kCepat,kPerutmu-.05,{cx:640,cy:1150,z:1.42}],[kPerutmu,kMelebar+.4,{cx:600,cy:1120,z:1.02},oCub],[kMelebar+.4,B4+.3,{cx:620,cy:1110,z:1.08},LIN]]);
+ return warungDunia(T,{tb:{p,cx:TB.cx,cy,w:TB.w,o:{perut}},nadia,isi,tangan,depan:dep,cam,warung:{jam:2.4+(T-B3)*.01}})}
+function sisipPerut(T){ // jendela penampang besar: lambung menggembung menyundul otot payung dari BAWAH
+ if(T<kPerutmu-.3||T>B4+.2)return '';
+ const a=halus(lin(T,kPerutmu-.15,kPerutmu+.3))*(1-halus(lin(T,B4-.35,B4)));if(a<=0.001)return '';
+ const lb=halus(lin(T,kPerutmu,kNyenggol+.1)), dor=halus(lin(T,kNyenggol-.05,kNyenggol+.35));
+ const tw=halus(lin(T,tHik3-.18,tHik3-.06))*(1-halus(lin(T,tHik3+.3,tHik3+.8)));
+ const o={tembus:.5,paru:0,otot:1,turun:tw,garis:sentak(T,tHik3-.1),lambung:lb,dorong:dor*(1-tw*.6),perutTampak:1,napas:0,pintu:0};
+ const R=195,X=730,Y=610;
+ return `<div class="abs" style="left:${X-R}px;top:${Y-R}px;width:${2*R}px;height:${2*R}px;border-radius:50%;overflow:hidden;border:12px solid ${C.KUNING};box-shadow:0 14px 34px rgba(30,8,8,.5);opacity:${a.toFixed(3)};transform:scale(${(.6+.4*oBack(cl(a))).toFixed(3)})">
+ <svg width="${2*R-24}" height="${2*R-24}" viewBox="300 1080 520 520" style="position:absolute;left:0;top:0">${A.penampang(T,o)}</svg></div>`}
+
+// ===== BABAK 4: "dikagetin kok nggak mempan?" — DOR! → lompat → tetap hik → BELUM terbukti → berhenti sendiri =====
+const kTerus4=M(67),kKaget=M(68),kMempan=M(71),kSoal=M(72),kKaget2=M(73),kBelum=M(74),kAmpuh=M(76),kCeg4=M(77),kBerhenti=M(79),kSendiri=M(80),kKita=M(81),kNgira=M(85),kBerhasil=M(87),B5=cel(88);
+const tDor=kKaget+.1, tHik4=S(71)-.12;
+const HIK4=[[tHik4,1],[kCeg4+.15,.55],[kBerhenti-.05,.35],[kSendiri+.35,.18]];
+const AT4=tebeAnimasi([{t:0,pose:'netral'},{t:tDor,pose:'kaget',loncat:true,transisi:.12},{t:tDor+.6,pose:'bingung',transisi:.3},{t:tHik4-.05,pose:'kaget',transisi:.12},
+ {t:tHik4+.5,pose:'curiga',transisi:.4},{t:kCeg4,pose:'berpikir',transisi:.4},{t:kSendiri+.3,pose:'netral',transisi:.4},{t:kNgira-.2,pose:'curiga',transisi:.35}],{benih:11});
+function setB4(T){
+ let p=AT4(T);
+ p.tanganN=lerp(0,1,0)?p.tanganN:p.tanganN;
+ if(T>kNgira-.2){const k=halus(lin(T,kNgira-.2,kNgira+.2));p.lihatX=lerp(p.lihatX,0,k);p.lihatY=lerp(p.lihatY,0,k);p.mataBuka=Math.min(p.mataBuka,lerp(1,.5,k));p.kepalaMiring=lerp(p.kepalaMiring,-3,k)}
+ p.jambul=(p.jambul||0)+jambulJolt(T,HIK4)+14*pegas(T,tDor,4,4);
+ const hop=Math.sin(Math.PI*cl(lin(T,tDor,tDor+.62)))*230;
+ const cy=TB.cy-hop-46*jolts(T,HIK4);
+ // Nadia mengendap ke belakang Tebe → DOR! → melongo → bangga "berhasil!"
+ const jalan=ioS(lin(T,kTerus4-.1,kKaget-.02)), balik=ioS(lin(T,kSoal,kKaget2+.2));
+ const ncx=lerp(NA.cx,790,jalan), ncy=lerp(NA.cy,1150,jalan)-Math.abs(Math.sin(T*16))*10*(jalan>0&&jalan<1?1:0);
+ let ne;
+ if(T<tDor-.05)ne={e:'yakin'};else if(T<tHik4)ne=ngadu('yakin','senang',tDor-.05,.12);else if(T<kNgira)ne=ngadu('senang','kaget',tHik4,.14);else ne=ngadu('kaget','senang',kNgira,.16);
+ const sorak=T>kNgira?Math.abs(Math.sin((T-kNgira)*7))*22*(1-halus(lin(T,B5-.2,B5))):0;
+ const nadia={e:ne.e,cx:ncx,cy:ncy-sorak,w:NA.w,blkg:true,o:{e2:ne.e2,k:ne.k,rot:jalan>0&&jalan<1?6*Math.sin(T*16):0,sy:1+.01*Math.sin(T*2.2)}};
+ const cam=jalur(T,{cx:780,cy:1100,z:1.1},[[B4-.25,kKaget,{cx:760,cy:1080,z:1.18}],[tDor-.05,tDor+.3,{cy:960,z:1.0},oCub],[tDor+.5,tHik4,{cx:700,cy:1060,z:1.32}],
+  [kSoal,kBelum,{cx:740,cy:1060,z:1.08}],[kCeg4-.2,kBerhenti,{cx:740,cy:860,z:1.02}],[kSendiri,kKita,{cx:700,cy:1020,z:1.15}],[kNgira-.3,B5+.3,{cx:600,cy:1060,z:1.7}]]);
+ cam.cy+=8*pegas(T,tDor,8,6);
+ // jam dinding berputar cepat: "cegukan sering berhenti sendiri"
+ const jam=2.4+(T-B4)*.01+9*ioS(lin(T,kCeg4,kSendiri+.4));
+ return warungDunia(T,{tb:{p,cx:TB.cx,cy,w:TB.w,o:{}},nadia,isi:piringStd(T,.25),cam,warung:{jam}})}
+function ikonBelum(T){
+ const a=halus(lin(T,kKaget2-.1,kKaget2+.3))*(1-halus(lin(T,kCeg4-.3,kCeg4+.1)));if(a<=0.001)return '';
+ return svgW(A.ikonKaget(540,720,1.05*(.8+.2*oBack(cl(a))),a)+A.stempel(540,720,1.05,lin(T,kBelum-.05,kBelum+.6)))}
+
+// ===== BABAK 5: 68 tahun nonstop → hati-hati → dua hari (matahari 2x) → ke klinik palang hijau =====
+const kGila=M(88),kSih=M(89),kPernah=M(90),kEnam=M(94),kTahun=M(97),kNon=M(98),kTapi=M(99),kHati=M(100),kKalau=M(101),kLewat=M(103),kDua=M(104),kHari=M(105),kPeriksa=M(106),kDokter=M(108),B6=cel(109);
+const HIK5=[[kHati+.75,.25],[kLewat-.1,.3],[kHari+.05,.3]];
+const AT5=tebeAnimasi([{t:0,pose:'kaget'},{t:kPernah+.2,pose:'kaget',transisi:.3},{t:kTapi,pose:'berpikir',transisi:.4},{t:kLewat,pose:'sedih',transisi:.4},
+ {t:kPeriksa-.15,pose:'semangat',jalan:[kPeriksa+.05,B6+.6],transisi:.3}],{benih:15});
+function setB5(T){
+ let p=AT5(T);
+ p.mulutBuka=Math.max(p.mulutBuka,.85*halus(lin(T,B5+.28,B5+.55))*(1-halus(lin(T,kTapi-.3,kTapi))));
+ p.jambul=(p.jambul||0)+jambulJolt(T,HIK5);
+ const berdiri=halus(lin(T,kPeriksa-.2,kPeriksa+.15)), jalan=ioS(lin(T,kPeriksa-.05,B6+.15));
+ const cx=lerp(TB.cx,2200,jalan), cy=lerp(TB.cy,1198,berdiri)-46*jolts(T,HIK5);
+ // sendok jatuh dari tangan saat "Gila"
+ const sj=halus(lin(T,B5+.3,B5+.75)), sy=lerp(1180,1330,sj)-Math.sin(Math.PI*lin(T,B5+.75,B5+1.05))*30;
+ const sendok=A.sendok(lerp(735,770,sj),sy,1,lerp(-28,-80,halus(sj)),false);
+ const cam=jalur(T,{cx:700,cy:1080,z:1.55},[[B5-.3,kPernah+.25,{cx:640,cy:1060,z:1.45}],[kPernah-.1,kNon,{cx:700,cy:1000,z:1.02}],[kTapi,kKalau,{cx:620,cy:1040,z:1.2}],
+  [kLewat-.25,kDua,{cx:420,cy:760,z:1.18}],[kDua,kPeriksa-.1,{z:1.24},LIN],[kPeriksa-.1,kPeriksa+.25,{cx:700,cy:1000,z:1.0}]]);
+ if(T>kPeriksa+.05){const k=halus(lin(T,kPeriksa+.05,kPeriksa+.35));cam.cx=lerp(cam.cx,cx+260,k);cam.cy=lerp(cam.cy,960,k);cam.z=lerp(cam.z,.95,k)}
+ return warungDunia(T,{tb:{p,cx,cy,w:TB.w,o:{}},nadia:{e:'kaget',cx:NA.cx,cy:NA.cy,w:NA.w,o:{sy:1+.01*Math.sin(T*2.2)}},isi:piringStd(T,.25)+(sj<1.5?sendok:''),cam,
+  serius:halus(lin(T,kTapi-.1,kHati+.3)),warung:{jam:2.6+(T-B5)*.01,matahari:.35+2*ioS(lin(T,kLewat-.05,kHari+.35))}})}
+function panel68(T){
+ const a=halus(lin(T,kPernah-.1,kPernah+.3))*(1-halus(lin(T,kTapi-.15,kTapi+.25)));if(a<=0.001)return '';
+ const bal=40*ioS(lin(T,kEnam-.1,kNon+.6))+((T*3)%1)*0;
+ let s=`<rect x="130" y="590" width="760" height="560" rx="44" fill="${C.KREM}" opacity=".96"/><rect x="130" y="590" width="760" height="560" rx="44" fill="none" stroke="${C.BATA3}" stroke-width="10"/>`;
+ s+=A.kalender(345,880,1.05,T,{balik:bal});
+ const ritme=Math.max(0,Math.sin(T*2*Math.PI/0.55))**6;
+ s+=A.siluet(680,990,1.05,{sentak:ritme*halus(lin(T,kOrang(),kOrang()+.3))});
+ return `<div class="abs" style="inset:0;opacity:${a.toFixed(3)};transform:translateY(${((1-a)*30).toFixed(1)}px)">${svgW(s)}</div>`}
+function kOrang(){return M(92)}
+
+// ===== BABAK 6: Nadia "Ooh… ternyata begitu" → Tebe tempel kartu → "video berikutnya" =====
+const kOoh=M(109),kTernyata=M(110),kTerus6=M(112),kKartu=M(113),kTempel=M(116),kKok=M(117),kMesin=M(120),kVideo=M(121);
+const AT6=tebeAnimasi([{t:0,pose:'haru'},{t:kTerus6,pose:'penasaran',transisi:.4},{t:kKok,pose:'penasaran',transisi:.3},{t:kVideo,pose:'penasaran',transisi:.3}],{benih:17});
+function setB6(T){
+ let p=AT6(T);
+ // kartu: keluar dari saku hoodie → ditempel ke pembaca di meja
+ const ambil=halus(lin(T,kKartu-.15,kKartu+.35)), tempel=halus(lin(T,kTempel-.25,kTempel+.1))*(1-halus(lin(T,kKok+.2,kKok+.6)));
+ const kartuTampak=halus(lin(T,kKartu,kKartu+.15));
+ let h=[lerp(266,232,ambil),lerp(412,330,ambil)];
+ h=[lerp(lerp(h[0],300,ambil),384,tempel),lerp(lerp(h[1],300,ambil),330,tempel)];
+ p.tanganN=h;p.bentukN='kepal';p.tekukN=1;
+ if(T>kKok-.1){const k=halus(lin(T,kKok-.1,kKok+.25));p.alisN=lerp(p.alisN,1,k);p.alisK=lerp(p.alisK,-.3,k);p.lihatX=lerp(p.lihatX,0,halus(lin(T,kMesin,kMesin+.3)));p.lihatY=lerp(p.lihatY,0,halus(lin(T,kMesin,kMesin+.3)))}
+ p.jambul=(p.jambul||0)+16*pegas(T,kKok,4,3.5);
+ const hw=A.titikTebe(h[0],h[1],TB.cx,TB.cy,TB.w);
+ const ny=halus(lin(T,kTempel+.05,kTempel+.2))*(1-halus(lin(T,kKok+.8,kKok+1.3)));
+ const isi=piringStd(T,.25,1010,false)+A.pembaca(800,1338,.82,T,{nyala:ny,gelombang:ny});
+ const tangan=kartuTampak>0.01?`<g opacity="${kartuTampak.toFixed(3)}">${A.kartu(hw[0]+8,hw[1]-30,.78,lerp(-20,-8,tempel))}</g>`:'';
+ // Nadia: "Ooh…" (paham) → "ternyata begitu" (malu, jepit "!" → "?")
+ const ne=T<kTernyata-.1?{e:'paham'}:ngadu('paham','malu',kTernyata-.1,.2);
+ const nadia={e:ne.e,cx:NA.cx,cy:NA.cy,w:NA.w,o:{e2:ne.e2,k:ne.k,bicara:nadiaBicara(T),rot:-4*halus(lin(T,kTernyata,kTernyata+.4)),sy:1+.01*Math.sin(T*2.2)}};
+ const cam=jalur(T,{cx:1120,cy:1060,z:1.5},[[B6-.25,kTernyata,{cx:1100,cy:1050,z:1.62},LIN],[kTernyata,kTerus6+.1,{z:1.7},LIN],[kTerus6-.1,kKartu+.4,{cx:720,cy:1110,z:1.32}],
+  [kTempel-.3,kTempel+.3,{cx:790,cy:1180,z:1.45}],[kKok,kMesin+.2,{cx:600,cy:1060,z:1.62}],[kMesin+.2,D(),{cx:580,cy:1050,z:1.78},LIN]]);
+ return warungDunia(T,{tb:{p,cx:TB.cx,cy:TB.cy,w:TB.w,o:{}},nadia,isi,tangan,cam,warung:{jam:2.8+(T-B6)*.01}})}
+
+// ---------- teks: chip bab (kiri atas), kata kunci besar, subtitle kecil ----------
+const CHIP=[{a:0,b:kBukan-.06,lbl:'KATANYA',isi:['ada yang ',['ngomongin']]},{a:kBukan-.06,b:kTerus4-.06,lbl:'TERNYATA',isi:['otot ',['kejang']]},
+ {a:kTerus4-.06,b:B5,lbl:'TERUS, KENAPA?',isi:['dikagetin ',['nggak mempan']]},{a:B5,b:kOoh-.06,lbl:'BATAS AMAN',isi:['kapan ke ',['dokter']]},
+ {a:kTerus6-.06,b:99,lbl:'BERIKUTNYA',isi:[['e-toll']]}];
+function chip(T){
+ let h='';
+ for(const c of CHIP){const k=(c.a<=0?1:halus(lin(T,c.a,c.a+.22)))*(c.b<90?1-halus(lin(T,c.b-.12,c.b+.1)):1);if(k<=0.001)continue;
+  const judul=c.isi.map(x=>Array.isArray(x)?`<span style="display:inline-block;background:${C.TEAL};color:#fff;border-radius:10px;padding:0 12px 2px;margin-left:2px">${x[0]}</span>`:`<span>${x}</span>`).join('');
+  h+=`<div class="abs" style="left:56px;top:246px;opacity:${k.toFixed(3)};transform:translateX(${((1-k)*-24).toFixed(1)}px);display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+  <span style="font:700 24px Poppins;letter-spacing:3px;color:#fff;background:${C.KORAL2};padding:6px 14px 4px;border-radius:8px">${c.lbl}</span>
+  <span style="font:700 40px/1.1 Poppins;color:#fff;background:rgba(44,15,14,.72);padding:6px 16px 8px;border-radius:14px;letter-spacing:-.5px">${judul}</span></div>`}
+ return h}
+const HDR=[[0,kBukan-.08,'CEGUKAN =','DIOMONGIN?',C.KUNING],[kBukan-.04,kAdaOtot-.1,'','OTOTMU KEJANG!',C.KORAL],
+ [kBanting-.05,B3-.05,'HIK =','PINTU NUTUP',C.KUNING],[kMakan2-.05,kPerutmu-.05,'','KEKENYANGAN',C.KUNING,'ATAU KECEPETAN'],
+ [kKaget2-.05,kCeg4-.1,'DIKAGETIN?','BELUM TERBUKTI',C.KUNING],[kEnam-.05,kTapi-.1,'','68 TAHUN',C.KUNING,'NONSTOP'],
+ [kLewat-.05,B6-.05,'LEWAT 2 HARI','→ DOKTER',C.KUNING],[kOoh-.02,kTerus6-.1,'','OOH…',C.KORAL3],[kKartu-.04,AKHIR+.1,'BERIKUTNYA:','E-TOLL',C.KUNING]];
+function header(T){
+ let h='';
+ for(const [a,b,kc,bs,wr,bawah] of HDR){const k=(a<=0?1:halus(lin(T,a,a+.16)))*(1-halus(lin(T,b-.14,b)));if(k<=0.001)continue;
+  const uk=bs.length>13?84:bs.length>10?92:104;
+  h+=`<div class="abs" style="left:60px;width:840px;top:384px;text-align:center;opacity:${k.toFixed(3)};transform:scale(${(a<=0?1:.88+.12*oBack(lin(T,a,a+.22))).toFixed(3)});transform-origin:420px 60px">
+  ${kc?`<div style="font:700 36px Poppins;color:#fff;letter-spacing:1px;-webkit-text-stroke:8px ${C.BATA5};paint-order:stroke fill">${kc}</div>`:''}
+  <div style="font:700 ${uk}px/1.02 Poppins;letter-spacing:-2px;color:${wr};-webkit-text-stroke:${Math.round(uk*.17)}px ${C.BATA5};paint-order:stroke fill;text-shadow:0 8px 0 rgba(44,15,14,.45)">${bs}</div>
+  ${bawah?`<div style="margin-top:4px;font:700 40px Poppins;color:#fff;-webkit-text-stroke:8px ${C.BATA5};paint-order:stroke fill">${bawah}</div>`:''}</div>`}
+ return h}
+const WS={kata:W.kata.map((k,i)=>Object.assign({},k,{kata:k.kata.replace(/^Ooh\.\.\.$/,'Ooh…')}))};
+const GRUP=KS.teks(WS,{gabung:[['enam puluh delapan','68']],ganti:{'i-tol':'e-toll'},maks:3,
+ tekan:['cegukan?','ngomongin','bukan.','kejang.','paru-parumu','payung.','menyentak','diafragma.','kesedot','dibanting.','hik.','perut.','kebanyakan','kecepetan,','melebar','nyenggol','mempan?','belum','sendiri.','berhasil.','nonstop.','dokter.','mesin?']});
+(function(){const satukan=(awal,n)=>{const i=GRUP.findIndex(g=>KS.norm(g.kata[0].teks)===awal&&(n.cek?n.cek(g):true));if(i<0)return;
+ const ikut=GRUP.splice(i+1,n.n);for(const g of ikut)GRUP[i].kata.push(...g.kata);GRUP[i].b=ikut[ikut.length-1].b};
+ satukan('soalnya',{n:1,cek:g=>g.kata.length<3});
+})();
+const NAD=new Set(KK.filter(k=>k.pembicara==='nadia').map(k=>k.m.toFixed(3)));
+function subtitle(T){
+ const g=GRUP.find(x=>T>=x.a&&T<x.b);if(!g)return '';
+ const pjg=g.kata.map(w=>w.teks).join(' ').length, dua=pjg>24, uk=dua?46:50;
+ const k=lin(T,g.a,g.a+.12),op=k*(1-lin(T,g.b-.1,g.b))*(1-halus(lin(T,AKHIR+.1,AKHIR+.3)));
+ const nd=NAD.has(g.kata[0].m.toFixed(3));
+ const isi=g.kata.map(w=>{const t=w.teks.toUpperCase();return w.tekan?`<span style="display:inline-block;background:${nd?C.KORAL:C.KORAL2};border-radius:10px;padding:0 10px 3px;margin:0 6px">${t}</span>`:`<span style="display:inline-block;margin:0 6px;color:${nd?C.KORAL4:'#fff'};-webkit-text-stroke:7px rgba(44,15,14,.9);paint-order:stroke fill">${t}</span>`}).join('');
+ return `<div class="abs" style="left:80px;width:800px;top:${dua?1318:1372}px;text-align:center;white-space:${dua?'normal':'nowrap'};opacity:${op.toFixed(3)};transform:scale(${(.9+.1*oBack(k)).toFixed(3)});font:700 ${uk}px/1.22 Poppins;color:#fff;text-shadow:0 4px 10px rgba(0,0,0,.4)">${isi}</div>`}
+function efek(T){
+ return A.efekKata('HIK!',760,760,1,lin(T,-.3,1.0),C.KUNING,-9)
+  +A.efekKata('BRAK!',640,1110,.8,lin(T,tSlam-.04,tSlam+.9),C.KREM,8)
+  +A.efekKata('HIK!',700,700,1.15,lin(T,tSlam2-.04,tSlam2+1.0),C.KUNING,-8)
+  +A.efekKata('hik!',330,820,.62,lin(T,tHik3-.05,tHik3+.8),C.KUNING,-6)
+  +A.efekKata('DOR!',730,690,1.1,lin(T,tDor-.05,tDor+.95),C.KORAL,10)
+  +A.efekKata('hik!',330,760,.7,lin(T,tHik4-.05,tHik4+.85),C.KUNING,-8)}
+function watermark(T,a){if(a<=.001)return '';return `<div class="abs" style="right:200px;top:240px;opacity:${(.7*a).toFixed(3)};display:flex;align-items:center;gap:8px;font:700 26px Poppins;color:#FFF;text-shadow:0 2px 6px rgba(0,0,0,.55)">${KS.ikon.replace('width="40" height="40"','width="34" height="34"')}TernyataBegitu</div>`}
+
+// ---------- komposisi ----------
+const BABAK=[{a:0,f:setB1},{a:B2,f:setB2,tr:'dorong',d:.5},{a:B3,f:setB3,tr:'dorong',d:.5},{a:B4,f:setB4,tr:'geser',d:.5},{a:B5,f:setB5,tr:'geser',d:.5},{a:B6,f:setB6,tr:'geser',d:.5}];
+const r2=x=>+x.toFixed(2);
+window.EFEK=[{t:0.0,sfx:'hik',vol:.42},{t:r2(1.0),sfx:'hik',vol:.3},{t:r2(3.33),sfx:'hik',vol:.18},{t:r2(kBukan+.12),sfx:'plop',vol:.22},{t:r2(kBukan+.38),sfx:'plop',vol:.18},
+ {t:r2(kWus-.08),sfx:'wus',vol:.24},{t:r2(tSlam-.02),sfx:'brak',vol:.34},{t:r2(S(51)+.08),sfx:'hik',vol:.36},{t:r2(tHik3),sfx:'hik',vol:.26},
+ {t:r2(tDor-.04),sfx:'dor',vol:.26},{t:r2(tHik4),sfx:'hik',vol:.34},{t:r2(kBelum-.02),sfx:'cap',vol:.26},{t:r2(B5+.74),sfx:'sendok',vol:.2},{t:r2(kTempel+.08),sfx:'tit',vol:.26}];
+
+function sampul(){
+ const T=0.05;
+ let p={alisK:1,alisN:1,mataBesar:1,mulutBuka:.5,mulutLebar:.25,senyum:-.5,kepalaMiring:-5,lihatX:-2,lihatY:1,pipi:.95,tanganK:[96,300],tanganN:[236,268],bentukK:'buka',bentukN:'kepal',tekukK:-1,tekukN:1,tanda:0,efek:'kaget',efekK:1,jambul:16,condong:-2};
+ let bg=A.warung(0,{jam:2.2,matahari:.35});
+ const bgv=`<svg class="abs" width="1080" height="1920" style="left:0;top:0;filter:blur(7px)"><g transform="translate(-260 -260) scale(1.5)">${bg}</g></svg>`;
+ let s=`<defs><radialGradient id="sg" cx=".55" cy=".55" r=".6"><stop offset="0" stop-color="${C.KORAL}" stop-opacity=".85"/><stop offset=".6" stop-color="${C.BATA2}" stop-opacity=".55"/><stop offset="1" stop-color="${C.BATA5}" stop-opacity=".75"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="url(#sg)"/>`;
+ s+=A.nadiaDi('yakin',190,1290,620,{rot:-6});
+ s+=`<rect width="1080" height="1920" fill="${C.BATA4}" opacity=".18"/>`;
+ // garis sentakan di sekitar badan
+ for(const [x,y,a] of [[180,820,-150],[160,980,-180],[930,800,-30],[960,960,0]])s+=`<path d="M${x} ${y} l${(Math.cos(a*Math.PI/180)*70).toFixed(0)} ${(Math.sin(a*Math.PI/180)*70).toFixed(0)}" stroke="${C.KUNING}" stroke-width="16" stroke-linecap="round"/>`;
+ s+=A.tebeSVG(p,600,1230,1330,{tanpaBayang:true,dada:1,sentak:1,gembung:1});
+ const hN=A.titikTebe(236,268,600,1230,1330);
+ s+=A.sendok(hN[0]-14,hN[1]-30,2.4,-30,true);
+ const mu=A.titikTebe(200,250,600,1230,1330);
+ for(let i=0;i<7;i++){const x=mu[0]+60+i*48,y=mu[1]-120-((i*37)%90);s+=`<ellipse cx="${x}" cy="${y}" rx="17" ry="10" fill="#fff" transform="rotate(${i*40} ${x} ${y})"/>`}
+ const ch=A.titikTebe(200,352,600,1230,1330);
+ s+=`<circle cx="${ch[0]}" cy="${ch[1]}" r="210" fill="none" stroke="${C.KUNING}" stroke-width="14" stroke-dasharray="2 0"/>`;
+ const v=svgW(s);
+ const hik=A.efekKata('HIK!',830,770,1.25,.5,C.KUNING,-10);
+ const teks=`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 170px/0.98 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${C.BATA5};paint-order:stroke fill;text-shadow:0 14px 0 rgba(44,15,14,.5)">OTOTMU<br><span style="color:${C.KUNING}">KEJANG!</span></div>`;
+ return bgv+v+hik+KS.vinyet(T,.45)+teks}
+
+window.render=function(T){
+ window.__T=T;
+ if(location.hash==='#sampul'){document.getElementById('V').innerHTML=sampul();return}
+ let h=KS.komposisi(T,BABAK);
+ h+=KS.vinyet(T,.2);
+ let lap='';
+ lap+=sisipPerut(T)+ikonBelum(T)+panel68(T);
+ lap+=chip(T)+header(T)+subtitle(T)+efek(T);
+ lap+=watermark(T,halus(lin(T,2,2.6))*(1-halus(lin(T,AKHIR-.4,AKHIR))));
+ lap+=KS.logoYT(T,AKHIR+.2,D()+.3,{y:1405,x:480,uk:40});
+ h+=`<div class="abs" style="inset:0">${lap}</div>`;
+ document.getElementById('V').innerHTML=h;
+};
+window.render(0);
+</script></body></html>

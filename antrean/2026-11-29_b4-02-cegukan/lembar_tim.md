@@ -20,3 +20,13 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - [Putri -> Kiki] Kalimat kuncinya "pintu dibanting": HIK harus meletup tepat saat daun pintu pita suara menutup (adegan 4, klip 1 dari 2). Nadia "DOR!" cuma teks komik + SFX, tidak bersuara. Ukur "ototmu kejang" ≤ 6,0 dtk; arahan suara ada di naskah.json `arahan_suara` (bukan di naskah_suara.txt, karena semua baris non-NADIA dibacakan).
 - [Putri -> Ken] "kayak payung" = perumpamaan bentuk kubah (bukan klaim baru); kalau dianggap di luar riset, ganti "kayak sekat". Dua video (T-07 & ini) sama-sama menjanjikan e-toll; kalimatku sengaja beda dari T-07.
 - [Putri -> Rudi] Deskripsi pendek tanpa daftar sumber (Bos 29 Nov), sumber dipindah ke field `sumber`. Kalimat 1 belum memuat "ngomongin"; kata itu keluar ±3,6 dtk dari mulut Nadia, masih ≤ 5 dtk.
+
+## Kiki (editor) — diisi 29 Nov
+- Satu dunia: warung makan koral + penampang Tebe tembus pandang (otot kubah menyentak → udara kesedot → 2 daun PINTU pita suara dibanting = BRAK!, lalu diulang kecepatan asli = HIK!). Frame 0 Tebe sudah tersentak "HIK!"; 22–29 dtk piring menggunung + perut melebar + jendela lambung menyundul otot. Sampul "OTOTMU KEJANG!" merah bata/kuning, beda dari Kedutan ungu & T-07 kobalt.
+- [Kiki -> Putri] Suara asli 59 dtk (2,09 kata/dtk), bukan 54: celah hening kupadatkan (tidak dipercepat) jadi 56,0 dtk. "Bukan." ±4,9 dtk, tapi "ototmu kejang" baru selesai ±6,9 dtk — naskah berikutnya taruh jawaban di kalimat yang lebih pendek/lebih awal.
+- [Kiki -> Ken/Dimas] Peragaan "tanpa kamu suruh" = kabel putus-putus redup dari otak (kendali sadar), bukan "saraf mati"; cek apakah sudah aman. Nadia sering di pita kanan (x > 900), hanya badan, tidak ada teks di sana.
+- Paraf Kiki (produksi selesai, cek_standar/cek_mulus/cek_video LULUS, 56,0 dtk, 17,0 MB, ±479 kredit suara): ✔ 29 Nov 16.59
+
+## Ken (manajer)
+- Keputusan rapat: format B, Tebe + Nadia, jawaban tegas dari K1/K3/K4, satu kejutan 68 tahun, batas aman K9, janji e-toll.
+- Paraf Ken (cek fakta LULUS, review LULUS): ✔ 29 Nov 17.40
