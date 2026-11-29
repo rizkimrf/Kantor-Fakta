@@ -14,7 +14,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REDIRECT = "http://localhost:8765/callback/"
 key = input("Client key   : ").strip()
-secret = getpass.getpass("Client secret: ").strip()
+secret = getpass.getpass("Client secret (tempel dengan KLIK KANAN, layar memang tetap kosong, lalu Enter): ").strip()
+while len(secret) < 20:
+    print(f"  Secret yang diterima hanya {len(secret)} huruf - sepertinya belum tertempel. Coba lagi (klik kanan lalu Enter).")
+    secret = getpass.getpass("Client secret: ").strip()
+print(f"  Client secret diterima ({len(secret)} huruf).")
 verifier = secrets.token_urlsafe(48)
 challenge = hashlib.sha256(verifier.encode()).hexdigest()  # TikTok desktop: SHA256 dalam heksadesimal
 state = secrets.token_urlsafe(16)
@@ -60,7 +64,7 @@ req = urllib.request.Request("https://open.tiktokapis.com/v2/oauth/token/", data
                              headers={"Content-Type": "application/x-www-form-urlencoded"})
 tok = json.loads(urllib.request.urlopen(req, timeout=60).read())
 if "refresh_token" not in tok:
-    raise SystemExit(f"Gagal menukar kode: {tok.get('error_description') or tok}")
+    raise SystemExit(f"Gagal menukar kode: {tok.get('error')} - {tok.get('error_description')} (log_id {tok.get('log_id')})")
 (Path.cwd() / "tiktok_refresh_token.txt").write_text(tok["refresh_token"], encoding="utf-8")
 print(f"Selesai. Berlaku {tok.get('refresh_expires_in', 0) // 86400} hari.")
 print(f"File: {Path.cwd() / 'tiktok_refresh_token.txt'}")
