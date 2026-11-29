@@ -9,7 +9,7 @@ Judul (50 huruf): Cegukan katanya ada yang ngomongin? Ternyata bukan
 Deskripsi (3 baris + 3 hashtag, TANPA sumber, aturan Bos 29 Nov):
 Kenapa cegukan, dan benarkah itu tanda ada yang ngomongin kamu? Ternyata otot di bawah parumu menyentak, lalu pita suaramu nutup tiba-tiba.
 Kirim ke teman yang selalu nyeletuk "ada yang ngomongin tuh" tiap kamu cegukan.
-Waktu cegukan, orang di sekitarmu biasanya nyeletuk apa? Tulis di komentar
+Pas cegukan, orang di sekitarmu nyeletuk apa? Tulis di komentar
 
 #Shorts #Cegukan #TernyataBegitu
 Tag: cegukan, kenapa cegukan, mitos cegukan, cegukan ada yang ngomongin, kenapa bisa cegukan, bunyi hik, penyebab cegukan, fakta tubuh manusia, ternyata begitu
