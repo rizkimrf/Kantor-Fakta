@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "produksi",
   "topik": "t-07 layar mati telinga",
   "dibuat": "2026-11-29T01:48",
   "riwayat": [
@@ -21,6 +21,27 @@
       "oleh": "Rudi",
       "waktu": "2026-11-29T10:50+08:00",
       "catatan": "LANJUT 15/20 (momen 2), keyakinan sedang. T3: tidak ada bukti viral 30 hari; YT/TikTok penuh tutorial, belum ada penjelasan animasi. rencana_marketing.md + seo.md ditulis. Judul utama 'Layar HP, kok mati sendiri pas nelpon?'. Penutup: jangan janji topik belum diriset."
+    },
+    {
+      "dari": "naskah",
+      "ke": "cek_seo",
+      "oleh": "Putri",
+      "waktu": "2026-11-29T11:30+08:00",
+      "catatan": "naskah.json R0 (format B, 9 adegan, 130 kata, ±66 dtk) + naskah_baca.txt + naskah_suara.txt (6 tag). Hook 'Kamu nelpon, kok layar HP MATI sendiri?' (7 kata); 'BUKAN.' ±4,9 dtk, 'PANTULAN' ≤ 6 dtk; 'Terus' anti-gores di 48% kata; penutup kalimat Ken (K13, bentuk tanya). ID klaim per adegan; K12 hanya sebagai mitos. Simulasi cek_standar manual lulus kecuali risiko K3: sel status K8 di riset.md 'VERIFIED (untuk kasus 2016)' perlu jadi 'VERIFIED'. Pembicara hanya narator."
+    },
+    {
+      "dari": "cek_seo",
+      "ke": "cek_fakta",
+      "oleh": "Rudi",
+      "waktu": "2026-11-29T12:00+08:00",
+      "catatan": "cek_seo.md: tanpa butir WAJIB (10 saran). R1 LULUS vs V2 Kerokan: kalimat 1 & frame 0 setara/lebih personal, bantah ~1-2 dtk lebih lambat, jawaban 'pantulan' lebih abstrak -> kejutan harus di gambar (berkas cahaya jelas). Risiko untuk Ken: janji e-toll belum punya folder T-02; deskripsi naskah 345 huruf akan dipecah 3 baris di paket_unggah."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-11-29T10:01+08:00",
+      "catatan": "cek_fakta.md LULUS; penutup dipendekkan ≤3 dtk; K8 status dirapikan; [whispers]→[curious]"
     }
   ],
   "masalah": null,
@@ -28,5 +49,5 @@
   "pilar": "Benda & teknologi sehari-hari",
   "usulan_id": "T-07_layar-mati-telinga",
   "jadwal_tayang": "2026-11-29T18:30:00+08:00",
-  "agen": "Putri"
+  "agen": "Kiki"
 }

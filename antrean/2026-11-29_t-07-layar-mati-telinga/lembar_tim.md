@@ -22,3 +22,9 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - Penutup = janji seri satu kalimat ke T-02 (bila Laras meng-VERIFIED K13): "Terus, kartu e-toll nggak ada baterainya, kok bisa dibaca? Itu video berikutnya di seri teknologi." (Cegukan Senin = seri tubuh; T-02 tayang Selasa → jujur.) Tanpa perintah komen/like. Tanpa angka ambang/jarak/persen.
 
 (Putri, Kiki, Dimas: isi bagianmu di bawah.)
+
+## Putri (naskah) — diisi 29 Nov
+- Naskah R0: 9 adegan, 130 kata, ±66 dtk. Hook "Kamu nelpon, kok layar HP MATI sendiri?" (7 kata, kata kunci ≤ 3 dtk) → "Katanya karena PANAS pipi. BUKAN. Itu PANTULAN cahaya." (≤ 6 dtk). "Kok HP tahu" pindah ke pembuka penampang (adegan 4). Terus anti-gores di 48% kata. Penutup = kalimat Ken persis (K13, bentuk tanya). Simulasi cek_standar manual: semua batas lulus, KECUALI risiko K3 di bawah.
+- [Putri -> Ken/Laras] Sel status K8 di riset.md tertulis "VERIFIED (untuk kasus 2016)" → cek_standar.py membacanya bukan VERIFIED → K3 GAGAL di adegan 8. Mohon ubah sel jadi `VERIFIED` (batasan 2016 sudah di kolom Batasan). Catatan: penutup Ken ±6–7 dtk, lebih dari "≤ 3 dtk" resep; versi pendek bila mau: "Terus, kartu e-toll kok bisa dibaca mesin? Itu video berikutnya."
+- [Putri -> Kiki] Frame 0 = layar HP MENGGELAP saat menempel pipi (bukan gambar diam); ukur "PANTULAN" selesai ≤ 6,0 dtk. Berkas cahaya tipis samar, sensor generik di atas layar dekat celah speaker (bukan samping kamera). Candaan utama = adegan 5 gebetan: beri jeda 0,3 dtk untuk wajah lega. Adegan 7 wajib dua arah (gelap terus DAN nggak mau mati), tanpa pantulan anti-gores sebagai sebab; adegan 9 kartu tanpa logo, jangan bocorkan jawaban e-toll.
+- [Putri -> Rudi] Deskripsi pendek tanpa daftar sumber (aturan Bos 29 Nov); "sensor proximity" hanya di tag/deskripsi, di narasi "sensor jarak". "Hemat baterai" (K4) dan sensor di bawah layar (K5) dibuang demi durasi; bisa jadi komentar tersemat.
