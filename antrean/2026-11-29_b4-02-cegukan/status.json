@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "naskah",
   "topik": "b4-02 cegukan",
   "dibuat": "2026-11-29T08:14",
   "riwayat": [
@@ -7,6 +7,20 @@
       "waktu": "2026-11-29T16:15+08:00",
       "siapa": "Ken",
       "teks": "Folder dibuat dari usulan B4-02 yang disetujui Bos (gerbang usulan). Slot 18.30 kosong berikutnya: Sen 30 Nov. Stok siap = 1 (T-07). Tebe + Nadia."
+    },
+    {
+      "dari": "ide",
+      "ke": "pilih",
+      "oleh": "Laras",
+      "waktu": "2026-11-29T16:45+08:00",
+      "catatan": "riset.md READY, skor 8/10, K1-K14; mekanisme K1/K3 + batas aman K9 VERIFIED; K2 (35 ms) hanya 1 sumber, K12/K13 teori; fetch diblokir jadi kutipan dari ringkasan pencarian."
+    },
+    {
+      "dari": "pilih",
+      "ke": "naskah",
+      "oleh": "Rudi",
+      "waktu": "2026-11-29T16:18+08:00",
+      "catatan": "LANJUT 15/20 (keyakinan sedang). rencana_marketing.md + seo.md siap. Judul utama 'Cegukan katanya ada yang ngomongin? Ternyata bukan'; sampul 'OTOTMU KEJANG!' merah bata/koral; penutup janji e-toll; T3: tidak jenuh sebagai bantahan mitos, tanpa data volume."
     }
   ],
   "masalah": null,

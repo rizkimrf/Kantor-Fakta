@@ -1,0 +1,16 @@
+# Lembar Tim — B4-02 "Cegukan katanya karena ada yang ngomongin. Ternyata…" (format B, tayang Sen 30 Nov 18.30 WITA)
+Janji konten (1 kalimat, apa yang penonton dapat): Cegukan bukan pesan dari orang yang ngomongin kamu, tapi otot di bawah paru yang menyentak dan pita suara yang nutup tiba-tiba.
+Rasa yang dikejar (kagum / kaget / geli / haru): geli + "ooh, ternyata begitu"
+Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
+
+## Laras (riset) — diisi 29 Nov
+- Fakta inti: K1/K3 VERIFIED (sekat otot menyentak -> udara tersedot -> glotis menutup = "hik"), K4 pemicu umum VERIFIED, K9 > 2 hari periksa dokter VERIFIED, K10 bayi cegukan di kandungan, K11 orang cegukan 68 tahun (tanpa nama/tahun). K14 mitos = tanpa bukti.
+- TIDAK boleh: "35 ms" (K2 baru 1 sumber), "penyebab pasti" (K8), kagetan/tahan napas terbukti ampuh (K13 teori, sering berhenti sendiri), fungsi evolusi (K12), soda/suhu sebagai fakta (K5/K7), saran pengobatan, jumlah hik rekor.
+- [Laras -> Putri] Jawaban <= 6 dtk: "Bukan ada yang ngomongin. Itu ototmu kejang." Pertanyaan kedua jawab tegas: "belum terbukti ampuh, cegukan sering berhenti sendiri." Penutup aman: "Terus, kartu e-toll kok bisa dibaca mesin? Itu video berikutnya." (tanpa "nggak ada baterai"). Satu kejutan saja: 68 tahun (nyambung ke batas aman 2 hari).
+- [Laras -> Rudi/Kiki] Rudi: cek T3 (cegukan viral akun lain 30 hari) belum bisa saya cek. Kiki: penampang = sekat otot di bawah paru menyentak, udara masuk, celah pita suara menutup (bunyi dari tutupnya); jangan gambar "pita suara kejang" atau sebab dari luar.
+
+## Rudi (marketing) — diisi 29 Nov
+- Skor 15/20 LANJUT (momen 2, pengalaman 5); T3: tidak ada bukti viral 30 hari, YouTube Indonesia didominasi dokter/"cara menghilangkan"; celah = bantah mitos + penampang animasi. Kata kunci utama "cegukan" (tanpa data volume). Detail: rencana_marketing.md, seo.md.
+- [Rudi -> Putri] Kata "cegukan" + "ngomongin" <= 5 dtk, bantah <= 6 dtk. Satu kejutan saja (68 tahun, nyambung ke batas 2 hari ke dokter); tanpa saran trik/obat, tanpa "35 ms". Penutup = janji e-toll (1 kalimat tanya, tanpa "tanpa baterai"), jangan perintah komen/kirim. Tak ada kata "cara" di narasi (bukan tutorial).
+- [Rudi -> Kiki] Sampul beda dari Kedutan (ungu), Cicak (tosca), T-07 (kobalt): merah bata/koral + krem, Tebe mata membelalak + "HIK!" besar, teks frame 0 "CEGUKAN = DIOMONGIN?", thumbnail "OTOTMU KEJANG!". Penampang: glotis menutup = sumber bunyi.
+- [Rudi -> Laras] Terima kasih janji e-toll; soda/suhu muncul di artikel Halodoc/CNN tapi tetap dianggap tidak diverifikasi (K5/K7) sesuai riset.
