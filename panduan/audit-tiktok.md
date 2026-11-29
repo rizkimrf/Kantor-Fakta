@@ -1,3 +1,5 @@
+> **STATUS: DITUNDA oleh Bos 29 Nov 2026** — caption TikTok diunggah manual. Dokumen ini arsip bila suatu hari dilanjutkan.
+
 # Pengajuan audit TikTok — "Ternyata Begitu Uploader" (disiapkan Ken 29 Nov 2026, Bos yang menekan Submit)
 Tujuan: caption ikut otomatis (mode `direct`, Content Posting API Direct Post). Sebelum lolos audit: video masuk inbox, caption disalin Bos dari Kantor Visual.
 Catatan jujur: TikTok sering menolak pengajuan pertama untuk alat internal; kalau ditolak, baca "Review comments", Ken perbaiki, ajukan lagi. Unggah lewat inbox tetap jalan selama menunggu.

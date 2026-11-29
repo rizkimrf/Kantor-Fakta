@@ -117,6 +117,11 @@ table.ab{width:100%;border-collapse:collapse;font-size:12px}table.ab th,table.ab
   </section>
 
   <section>
+    <h2>Rapor konten <span class="hit" id="hRapor">-</span></h2>
+    <div id="rapor"><div class="kosong">Rapor muncul setelah sesi 18.17 menarik data YouTube, TikTok &amp; Instagram.</div></div>
+  </section>
+
+  <section>
     <h2>Perlu disetujui Bos <span class="hit" id="hTinjau">0</span></h2>
     <div id="tinjau"></div>
   </section>
@@ -566,6 +571,25 @@ async function putuskanIde(id, aksi){
   } catch(e){ toast(e && e.code === "invalid_argument" ? "Anda tidak punya izin menulis di kantor ini." : "Gagal menyimpan, coba lagi."); }
 }
 async function batalIde(id){ try { await db.collection("keputusan_ide").doc(id).delete(); toast("Keputusan dibatalkan."); } catch(e){ toast("Gagal membatalkan."); } }
+// ===== Rapor konten (Bos 29 Nov): metrik -> nilai -> keputusan =====
+let RAPOR = null;
+function fmt(x, suf = ""){ return x === null || x === undefined ? "–" : (typeof x === "number" ? x.toLocaleString("id-ID") : esc(x)) + suf; }
+function renderRapor(){
+  const el = document.getElementById("rapor"); if (!el) return;
+  if (!RAPOR || !(RAPOR.video || []).length){ document.getElementById("hRapor").textContent = "-"; return; }
+  const V = RAPOR.video, m = RAPOR.median || {};
+  document.getElementById("hRapor").textContent = V.filter(v => v.nilai === "juara").length + " juara";
+  const warna = {juara:"hijau", "rata-rata":"", lemah:"merah", baru:"kuning"};
+  const kep = (RAPOR.keputusan || []).map(k => `<li><b>${esc(k.teks)}</b>${k.bukti ? `<div class="meta">${esc(k.bukti)}</div>` : ""}</li>`).join("");
+  el.innerHTML = `${kep ? `<div class="kartu"><div class="vjudul">Keputusan dari data</div><ol style="margin:6px 0 0 18px;padding:0">${kep}</ol></div>` : ""}
+    <div class="kartu"><div class="meta">Median channel: ${fmt(m.persen_ditonton, "%")} ditonton · ${fmt(m.subs_per_1000)} subscriber/1.000 views · ${fmt(m.views)} views YouTube · data ${jamTeks(RAPOR.diperbarui)} WITA</div>
+    <div style="overflow-x:auto;margin-top:8px"><table style="width:100%;border-collapse:collapse;font-size:13px">
+      <tr style="text-align:left"><th>Video</th><th>Nilai</th><th>YT views</th><th>% ditonton</th><th>Subs/1rb</th><th>TikTok views</th></tr>
+      ${V.slice(0, 20).map(v => `<tr style="border-top:1px solid var(--garis,#3333)"><td style="padding:6px 6px 6px 0">${esc((v.judul || "").slice(0, 48))}${v.diiklankan ? ' <span class="pill kuning">iklan</span>' : ""}</td>
+        <td><span class="pill ${warna[v.nilai] || ""}" title="${esc(v.alasan || "")}">${esc(v.nilai || "")}</span></td><td>${fmt(v.yt.views)}</td><td>${fmt(v.yt.persen_ditonton, "%")}</td>
+        <td>${fmt(v.yt.subs_per_1000)}</td><td>${fmt(v.tiktok.views)}</td></tr>`).join("")}
+    </table></div><p class="meta" style="margin-top:6px">Nilai = % ditonton (bobot 60%) + subscriber per 1.000 views (40%) dibanding median. Juara ≥ 1,2× median · lemah < 0,9×. Video &lt; 24 jam belum dinilai.</p></div>`;
+}
 function kartuTinjau(x){
   const id = idDoc(x.folder), k = KEPUTUSAN[id], d = DRAF[id] || (DRAF[id] = {mode:null, pilihan:[], catatan:""});
   let aksi;
@@ -640,6 +664,7 @@ async function hubungkan(){
   db.doc("kantor/status").onSnapshot(s => { clearTimeout(batas); terhubung = true; live.classList.remove("mati"); if (s.exists) DATA = Object.assign({agen:{}, video:[], log:[]}, s.data()); renderPanel(); },
     () => { clearTimeout(batas); terhubung = true; live.classList.add("mati"); renderPanel(); });
   db.collection("keputusan").onSnapshot(q => { KEPUTUSAN = {}; q.docs.forEach(x => KEPUTUSAN[x.id] = x.data()); renderPanel(); }, () => {});
+  db.doc("kantor/rapor").onSnapshot(s => { RAPOR = s.exists ? s.data() : null; renderRapor(); }, () => {});
   db.doc("kantor/usulan").onSnapshot(s => { USULAN = s.exists ? s.data() : null; renderPanel(); }, () => {});
   db.collection("keputusan_ide").onSnapshot(q => { KEP_IDE = {}; q.docs.forEach(x => KEP_IDE[x.id] = x.data()); renderPanel(); }, () => {});
   db.collection("unggah_manual").onSnapshot(q => { q.docs.forEach(x => SUDAH[x.id] = true); renderPanel(); }, () => {});
