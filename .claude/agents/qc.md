@@ -39,3 +39,4 @@ Bukti tidak tersedia → tulis `UNKNOWN` untuk aspek itu dan jangan PASS bila as
 Lalu daftar temuan: detik/kalimat + masalah + perbaikan konkret + siapa yang memperbaiki (Laras/Putri/Kiki/Rudi).
 REVISI 3x berturut-turut untuk video yang sama → tulis `ESKALASI KE BOS` beserta alasannya.
 Jangan menulis skor 1–10. Jangan pernah mengubah status menjadi `disetujui`.
+- Video panjang (Bos 29 Nov): tonton PENUH sekali di kecepatan normal + cek 10 dtk di tiap sambungan bab; tulis "ditonton penuh: ya" dan detik sambungan di qc.md. Ada sendat/glitch = REVISI.

@@ -37,8 +37,22 @@ while i < len(db):
         i = j
     else: i += 1
 # --- video
-f = np.frombuffer(baca(["ffmpeg", "-v", "error", "-i", str(v), "-vf", "scale=90:160,format=gray", "-f", "rawvideo", "-"]), np.uint8).reshape(-1, 160, 90).astype(float)
-d = np.abs(np.diff(f, axis=0)).mean(axis=(1, 2)); fps = 30
+# 29 Nov: hemat memori untuk video panjang 16:9 (10 menit = 18.000 frame) -> uint8 + selisih per potongan
+_ww = baca(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(v)]).decode().strip().split(",")
+LEBAR = len(_ww) == 2 and int(_ww[0]) > int(_ww[1])
+_gw, _gh = (160, 90) if LEBAR else (90, 160)
+f = np.frombuffer(baca(["ffmpeg", "-v", "error", "-i", str(v), "-vf", f"scale={_gw}:{_gh},format=gray", "-f", "rawvideo", "-"]), np.uint8).reshape(-1, _gh, _gw)
+d = np.concatenate([np.abs(np.diff(f[i:i + 2001].astype(np.int16), axis=0)).mean(axis=(1, 2)) for i in range(0, max(1, len(f) - 1), 2000)]) if len(f) > 1 else np.zeros(0); fps = 30
+# 29 Nov (Bos: video panjang tidak boleh nyendat/glitch): frame hilang & audio-video tidak sinkron
+_dv = float(baca(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration", "-of", "csv=p=0", str(v)]).decode().strip() or 0)
+_da = float(baca(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration", "-of", "csv=p=0", str(v)]).decode().strip() or 0)
+if _dv and _da and abs(_dv - _da) > 0.25:
+    masalah.append(f"panjang audio {_da:.2f} dtk vs gambar {_dv:.2f} dtk (selisih {abs(_dv - _da):.2f}) - suara & gambar bisa tidak sinkron; render ulang")
+if _dv and abs(len(f) - _dv * fps) > fps * 0.5:
+    masalah.append(f"jumlah frame {len(f)} tidak cocok dengan durasi {_dv:.1f} dtk x 30 fps - ada frame hilang/dobel; render ulang")
+_err = subprocess.run(["ffmpeg", "-v", "error", "-i", str(v), "-f", "null", "-"], capture_output=True, text=True).stderr.strip()
+if _err:
+    masalah.append(f"file video rusak/ada error dekode: {_err.splitlines()[0][:120]} - render ulang")
 lonjak = [k for k in range(1, len(d)) if d[k] > 8]
 grup = []
 for k in lonjak:
@@ -84,7 +98,7 @@ while _k + _jendela < len(d):
         _k += _jendela
     else:
         _k += fps // 2
-polos = [k for k in range(len(f)) if f[k].std() < 3]
+polos = [k for k in range(len(f)) if f[k].astype(np.float32).std() < 3]
 if polos: masalah.append(f"{len(polos)} frame warna polos (mis. di {polos[0] / fps:.2f} dtk) - layar kosong terlihat seperti kedip")
 diam = 0
 for k, x in enumerate(d):

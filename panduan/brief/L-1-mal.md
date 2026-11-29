@@ -28,3 +28,10 @@ Penutup (±20 dtk): "Mal itu kayak kota kecil yang kamu masuki tiap weekend." + 
 - Thumbnail: penampang mal (orisinal, gaya Tebe) dengan bagian bawah tanah/atap terlihat + teks besar ≤ 4 kata, mis. "MAL KOK NGGAK GELAP?" — beda dari 2 thumbnail terakhir.
 - Judul usulan Rudi (pilih 1, uji di cek_seo): "Kamu yang Bikin Mal: Kok Eskalator, Parkir & AC-nya Nggak Pernah Gagal?" / "Kalau Kamu Bikin Mal dari Nol, Ini yang Bakal Bikin Pusing".
 - End screen: Shorts eskalator + video panjang terbaru.
+
+## Mutu render — TIDAK BOLEH NYENDAT/GLITCH (Bos 29 Nov 22.27)
+- Render 1920×1080, **30 fps konstan**, H.264 + AAC 48 kHz; render per bab lalu gabung TANPA encode ulang yang beda setelan (setelan semua bab identik), atau render sekali utuh.
+- `python scripts/cek_mulus.py antrean/<folder>` WAJIB LULUS (kini juga memeriksa: frame hilang/dobel, audio vs gambar tidak sinkron > 0,25 dtk, file rusak/error dekode, gerak tersendat, beku, transisi kasar, hening mati, layar monoton).
+- Kiki & Dimas menonton **seluruh** video sekali di kecepatan normal (bukan hanya sampel) + memeriksa 10 dtk di setiap sambungan bab; catat di qc.md "ditonton penuh: ya" dan daftar detik sambungan yang dicek.
+- Gerak Tebe/Nadia & kamera pakai easing; tidak ada lompatan posisi antar adegan; teks/chip tidak berkedip.
+- Bila satu bab gagal → render ulang bab itu saja, lalu ulangi cek_mulus untuk file gabungan.
