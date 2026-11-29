@@ -83,7 +83,9 @@
   "thumb_url": "/_blob/07f526a7faab0497496b70c5ecd03a2e",
   "terbit": {
     "youtube": {
-      "catatan": "audit YouTube belum lolos - unggah manual dari YouTube Studio"
+      "catatan": "audit YouTube belum lolos - unggah manual dari YouTube Studio",
+      "id": "manual",
+      "waktu": "2026-11-28T18:08:42.920Z"
     },
     "tiktok": {
       "id": "v_inbox_file~v2.7713164479655364616",
@@ -92,7 +94,9 @@
     "instagram": {
       "gagal": 1,
       "error": "400 izin pages_* belum diberikan pada token IG",
-      "catatan": "unggah manual - token IG tanpa izin halaman (pages_*)"
+      "catatan": "unggah manual - token IG tanpa izin halaman (pages_*)",
+      "id": "manual",
+      "waktu": "2026-11-28T12:04:02.475Z"
     }
   }
 }
