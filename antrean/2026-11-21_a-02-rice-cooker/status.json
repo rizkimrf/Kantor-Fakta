@@ -103,18 +103,34 @@
     "tiktok": {
       "id": "manual",
       "waktu": "2026-11-21T07:06:36Z",
-      "catatan": "diunggah manual oleh Bos"
+      "catatan": "diunggah manual oleh Bos",
+      "video_id": "7710517162586410258",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7710517162586410258?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     }
   },
   "unggah_manual_bos": true,
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-11-28T10:19+00:00",
+      "diambil_utc": "2026-11-29T10:19+00:00",
       "video_id": "Z-9LITxeBxI",
-      "umur_jam": 171.2,
+      "umur_jam": 195.2,
       "views": 1639,
       "likes": 25,
-      "komentar": 0
+      "komentar": 0,
+      "menit_ditonton": 647,
+      "rata_durasi_dtk": 38,
+      "persen_ditonton": 49.89,
+      "subscriber_didapat": 0,
+      "share": 7
+    },
+    "tiktok": {
+      "diambil_utc": "2026-11-29T10:19+00:00",
+      "platform_id": "7710517162586410258",
+      "umur_jam": 195.2,
+      "views": 1447,
+      "likes": 104,
+      "komentar": 2,
+      "share": 3
     }
   }
 }

@@ -99,7 +99,9 @@
     },
     "tiktok": {
       "id": "v_inbox_file~v2.7710852953384503317",
-      "waktu": "2026-11-22T12:50+08:00"
+      "waktu": "2026-11-22T12:50+08:00",
+      "video_id": "7710863341878512914",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7710863341878512914?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "id": "manual",
@@ -110,12 +112,26 @@
   "diiklankan": "2026-11-27 s.d. 2026-12-01",
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-11-28T10:19+00:00",
+      "diambil_utc": "2026-11-29T10:19+00:00",
       "video_id": "mav4xmOov7A",
-      "umur_jam": 142.3,
-      "views": 1752,
+      "umur_jam": 166.3,
+      "views": 1756,
       "likes": 44,
-      "komentar": 0
+      "komentar": 0,
+      "menit_ditonton": 824,
+      "rata_durasi_dtk": 43,
+      "persen_ditonton": 57.46,
+      "subscriber_didapat": 1,
+      "share": 6
+    },
+    "tiktok": {
+      "diambil_utc": "2026-11-29T10:19+00:00",
+      "platform_id": "7710863341878512914",
+      "umur_jam": 172.9,
+      "views": 1775,
+      "likes": 67,
+      "komentar": 0,
+      "share": 16
     }
   }
 }

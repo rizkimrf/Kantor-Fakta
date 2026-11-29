@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "topik": "t-07 layar mati telinga",
   "dibuat": "2026-11-29T01:48",
   "riwayat": [
@@ -83,16 +83,47 @@
   "unggah_manual_bos": true,
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "S_UJc6HDEHE",
+      "waktu": "2026-11-29T09:33:00.994Z",
+      "url": "https://youtube.com/shorts/S_UJc6HDEHE",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-11-29T09:30:03.170Z",
+      "video_id": "7713523779099430152",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7713523779099430152?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-11-29T09:30:00.455Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-11-29T09:29:55.408Z"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-11-29T10:19+00:00",
+      "video_id": "S_UJc6HDEHE",
+      "umur_jam": 0.7,
+      "views": 638,
+      "likes": 10,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-11-29T10:19+00:00",
+      "platform_id": "7713523779099430152",
+      "umur_jam": 0.8,
+      "views": 44,
+      "likes": 7,
+      "komentar": 0,
+      "share": 0
     }
   }
 }

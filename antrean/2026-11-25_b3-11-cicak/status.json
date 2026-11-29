@@ -49,7 +49,9 @@
  "thumb_url": "/_blob/d6c4cf76ad6e08351f29350c0eececf8",
  "terbit": {
   "youtube": {
-   "catatan": "Bos 29 Nov: tidak diunggah ke YouTube"
+   "catatan": "Bos 29 Nov: tidak diunggah ke YouTube",
+   "id": "manual",
+   "waktu": "2026-11-29T08:31:41.975Z"
   },
   "tiktok": {
    "id": "v_inbox_file~v2.7712785674159835143",
@@ -58,7 +60,9 @@
   "instagram": {
    "gagal": 1,
    "error": "400 izin pages_* belum diberikan pada token IG",
-   "catatan": "unggah manual - token IG tanpa izin halaman (pages_*)"
+   "catatan": "unggah manual - token IG tanpa izin halaman (pages_*)",
+   "id": "manual",
+   "waktu": "2026-11-29T08:31:40.259Z"
   }
  }
 }

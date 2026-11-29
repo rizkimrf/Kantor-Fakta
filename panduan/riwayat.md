@@ -79,3 +79,5 @@
 - 2026-11-27 | Tersentak mau tidur (B) | Bos konfirmasi unggah manual 3 platform → tayang
 - 2026-11-28 18.30 WITA | Kedutan mata (B, resep viral pertama) | TikTok inbox API OK 18.19 (Bos posting dari inbox + label AI); YouTube manual (audit belum lolos); IG GAGAL izin token → manual Bos
 - 2026-11-28 | Panci presto (A) | Bos konfirmasi unggah manual YouTube & IG → tayang
+- 2026-11-29 ±17.30 WITA | Layar HP mati pas nelpon (T-07, B resep) | Bos unggah manual 4 platform (YouTube/TikTok/IG/Facebook) → tayang
+- 2026-11-29 | Cicak (B) | Bos konfirmasi unggah manual YouTube & IG
