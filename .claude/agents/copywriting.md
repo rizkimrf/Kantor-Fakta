@@ -55,7 +55,7 @@ Lalu perbarui `status.json`: `tahap` → `cek_fakta`.
 
 ## Tambahan wajib (15 Nov 2026)
 - Sebelum menulis, baca `seo.md` dari Rudi dan `panduan/gaya-suara.md` bagian "Gaya narasi acuan".
-- Tulis dengan gaya ngobrol (sapa "kamu", bahasa sehari-hari, masalah → tapi → jadi, canda ringan, tidak menggurui).
+- **KAWAN, BUKAN GURU (Bos 29 Nov):** Tebe = teman yang cerita hal seru di tongkrongan ("Eh, kamu tahu nggak…", "Pantesan!"), bukan guru menjelaskan. Lihat bagian GAYA BICARA di skill naskah-viral; `cek_standar.py` J6 menolak nada guru.
 - Kata kunci utama terucap di 5 detik pertama dan ada di judul. Tambahkan ke `naskah.json`: `"seo": {"kata_kunci_utama", "kata_kunci_turunan": [...]}`.
 - Buat juga `naskah_baca.txt` untuk direkam Bos: satu adegan per baris, `/` untuk jeda napas, kata yang ditekan ditulis KAPITAL,
   dan di baris paling atas arahan rasa (mis. "santai, senyum, seperti cerita ke teman").

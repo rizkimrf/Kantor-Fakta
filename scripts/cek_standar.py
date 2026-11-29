@@ -76,6 +76,8 @@ def main(folder):
     cek("J4 penekanan KAPITAL maks 1 per 2 kalimat (anti monoton)", len(kapital) <= max(2, len(ks) // 2), f"{len(kapital)} kapital di {len(ks)} kalimat")
     jargon = re.findall(r"\b(hukum \w+|prinsip \w+|titik \w+|efek \w+|teori \w+)\b", narasi.lower())
     cek("J5 tanpa nama hukum/prinsip/teori", not jargon, f"{jargon[:3]}" if jargon else "ok")
+    guru = re.findall(r"\b(adalah|merupakan|disebut|perlu diketahui|secara ilmiah|prinsipnya|kesimpulannya|hal ini|dengan kata lain|proses ini|berfungsi|fungsinya untuk|yaitu|yakni)\b", narasi.lower())
+    cek("J6 nada KAWAN, bukan guru (Bos 29 Nov)", len(guru) == 0, f"{guru[:5]}" if guru else "ok")
     tahun = re.findall(r"\b(seribu|dua ribu|1[5-9]\d\d|20\d\d)\b", narasi.lower())
     cek("J3 tanpa tahun/nama sejarah (pelajaran, bukan cerita)", not tahun, f"{tahun[:3]}" if tahun else "ok")
     import subprocess, glob

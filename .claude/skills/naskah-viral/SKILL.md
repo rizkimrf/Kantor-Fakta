@@ -7,6 +7,19 @@ description: Cara Putri menulis naskah Shorts/video panjang Ternyata Begitu yang
 ajakan komentar 1 kata, format A/B lama, STANDAR 80). Analisa dasarnya: `laporan/2026-11-28/bedah-3-video-viral.md`.
 1 Shorts per hari, tayang 18.30 WITA → setiap naskah harus yang terbaik, bukan yang tercepat.
 
+## GAYA BICARA: KAWAN, BUKAN GURU (Bos 29 Nov 2026 — paling utama)
+Tebe itu teman yang barusan nemu hal seru lalu buru-buru cerita ke kamu, bukan guru di depan kelas.
+- Bayangkan sedang nongkrong: "Eh, kamu tahu nggak…", "Aku baru tahu loh…", "Coba deh…", "Serius, …", "Pantesan!".
+- Cerita dari kejadian yang kamu & dia sama-sama alami ("Pernah kan, lagi nelpon, layar tiba-tiba gelap?"), bukan dari definisi.
+- Pakai "kita"/"kamu", boleh ngaku pernah salah juga ("Aku dulu kira…").
+- Reaksi spontan boleh: "Gila sih.", "Lah, kok bisa?", "Nah ini lucunya."
+- DILARANG nada guru: "adalah", "merupakan", "disebut", "perlu diketahui", "secara ilmiah", "prinsipnya", "kesimpulannya", "hal ini", "dengan kata lain", "proses ini", "fungsinya untuk", nama hukum/teori.
+- Tegas, bukan ragu: teman yang tahu ngomong yakin. Kalau ilmuwan belum yakin, topiknya jangan dibuat.
+- Penekanan wajar seperti ngobrol: KAPITAL maks 1 per 2 kalimat.
+- Tes terakhir: baca keras-keras. Kalau terdengar kayak buku pelajaran atau berita TV → tulis ulang. Kalau terdengar kayak teman cerita di warung kopi → lulus.
+Contoh — guru: "Sensor jarak adalah komponen yang memancarkan cahaya inframerah." · kawan: "Eh, di atas layarmu ada mata kecil. Dia nembak cahaya yang nggak kelihatan ke pipimu."
+Dicek otomatis: J1 ragu, J4 kapital, J5 jargon, J6 nada guru (`scripts/cek_standar.py`).
+
 ## Urutan kerja
 1. Baca `riset.md` (Laras sudah mengunci rantai & istilah) dan `seo.md` (Rudi).
 2. Pilih format di `naskah.json` → `"format_resep"`:
