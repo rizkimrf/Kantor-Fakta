@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "topik": "s 1 eskalator",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "shorts",
@@ -56,6 +56,13 @@
       "oleh": "Dimas",
       "waktu": "2026-11-30T15:40+08:00",
       "catatan": "qc.md PASS, SHA256 a86f4dc8...8693 dikunci. Kepatuhan CLEAR. 3 temuan kecil non-penghalang (frame 0 Tebe diam 1,9 dtk; subtitle di latar ramai 26/51 dtk; sumber riset banyak ringkasan pencarian)."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-11-30T15:08+08:00",
+      "catatan": "Disetujui Bos di Kantor Visual. Unggah manual Bos 18.30 (YouTube, TikTok, Instagram, Facebook)."
     }
   ],
   "masalah": null,
@@ -68,5 +75,19 @@
   "video_asset_id": "4cc5e3330c785767c8214cbbb774f138",
   "thumb_asset_id": "d69601498e5057292305eed7b6802f2a",
   "video_url": "/_blob/4cc5e3330c785767c8214cbbb774f138",
-  "thumb_url": "/_blob/d69601498e5057292305eed7b6802f2a"
+  "thumb_url": "/_blob/d69601498e5057292305eed7b6802f2a",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  }
 }
