@@ -36,7 +36,7 @@ body{width:1500px;height:600px;overflow:hidden;font-family:Poppins,sans-serif;fo
 BANNER = f"""<div class=b><div class=glow></div><div class=ray></div><div class=pola>{pola}</div>
 <div id=nadia style="position:absolute;left:190px;top:96px;width:190px;height:247px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.22))"></div><img class=tebe src="{tebe}">
 <div class=teks><div class=l1>Yang kamu pakai tiap hari,</div><div class=l2>TERNYATA BEGITU</div>
-<div class=l3>cara kerjanya!</div><div class=chip><b>▶</b> Video baru tiap hari bareng Tebe & Nadia</div></div></div><script>{NADIA}document.getElementById('nadia').innerHTML=nadiaSVG({{ekspresi:'katanya'}}).replace('<svg','<svg width=\"190\" height=\"247\"');</script>"""
+<div class=l3>cara kerjanya!</div><div class=chip><b>▶</b> Video baru tiap hari bareng Tebe</div></div></div><script>{NADIA}document.getElementById('nadia').innerHTML=nadiaSVG({{ekspresi:'katanya'}}).replace('<svg','<svg width=\"190\" height=\"247\"');</script>"""
 # pratinjau: tiru tampilan profil TikTok (skala dari tangkapan layar Bos 1080 px → 1500 px)
 UI = f"""<div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(255,255,255,.85) 75%,#fff 92%)"></div>
 <div style="position:absolute;left:62px;top:40px;font:600 44px Inter,sans-serif;color:#222">00.45</div>
