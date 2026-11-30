@@ -6,26 +6,72 @@
     "Cara Kerja Mal: Kalau Kamu Bikin dari Nol, Ini yang Bikin Pusing",
     "Kamu yang Bikin Mal: Kok Eskalator & Parkirnya Beres?"
   ],
-  "thumbnail_teks": "KAMU BIKIN MAL?",
+  "thumbnail_teks": "MAL KOK NGGAK GELAP?",
   "thumbnail_visual": "Dollhouse-style side cross-section of a 5-floor shopping mall at night, dominant blue-teal with warm yellow shop windows; roof with cooling tower, basement car park with green and red lights above slots, zig-zag escalators crossing floors, one tiny sprinkler bulb glowing on a ceiling; Tebe (chibi mascot, mustard hoodie, '?' cowlick) small in the center atrium looking up, mouth open in awe, cowlick turning into '!'. Flat 2D, no black outlines on the set, no text inside the image.",
   "deskripsi": "Cara kerja mal ternyata gampang kamu pahami kalau kamu coba bikin sendiri dari nol, mulai dari lapak yang kehujanan. Eskalator, AC sentral, parkir berlampu, sprinkler, genset, sampai tangga darurat, semuanya lahir dari satu masalah.\nKirim ke teman yang hobi ngemal dan selalu nyasar cari parkir.\nMal mana di kotamu yang parkirnya paling bikin pusing? Tulis di komentar.\n\nBab (perkiraan, diperbarui setelah durasi final): 0:00 Lapak kehujanan · 0:28 Toko jadi satu gedung · 1:26 Eskalator · 2:41 AC sentral · 3:44 Parkir · 4:57 Sprinkler · 5:58 PLN padam · 7:02 Tangga darurat · 7:48 Penutup\n#TernyataBegitu #CaraKerjaMal #KamuYangBikin",
   "caption_komentar": "Parkir mal mana yang paling bikin kamu pusing: Senayan City, PIK Avenue, Tunjungan Plaza, atau mal di kotamu? Tulis nama mal + lantai tempat kamu terakhir lupa parkir.",
-  "tag": ["cara kerja mal", "kenapa mal dingin", "cara kerja eskalator", "sprinkler kebakaran", "genset mal", "parkir mal", "AC sentral", "kamu yang bikin", "ternyata begitu"],
+  "tag": [
+    "cara kerja mal",
+    "kenapa mal dingin",
+    "cara kerja eskalator",
+    "sprinkler kebakaran",
+    "genset mal",
+    "parkir mal",
+    "AC sentral",
+    "kamu yang bikin",
+    "ternyata begitu"
+  ],
   "seo": {
     "kata_kunci_utama": "cara kerja mal",
-    "kata_kunci_turunan": ["kenapa mal dingin", "cara kerja eskalator", "cara kerja sprinkler kebakaran", "genset mal saat listrik padam", "sistem parkir mal"],
+    "kata_kunci_turunan": [
+      "kenapa mal dingin",
+      "cara kerja eskalator",
+      "cara kerja sprinkler kebakaran",
+      "genset mal saat listrik padam",
+      "sistem parkir mal"
+    ],
     "terucap_di": "adegan 5 (±12 dtk): 'cara kerja mal'; 'hujan', 'bikin sendiri', 'dari nol', 'mal' semuanya terucap ≤ 10 dtk; teks layar pertama 'BIKIN MAL DARI NOL'"
   },
   "pola_hook": "kamu-yang-bikin (aksi kecil = versi kecil benda raksasa) + janji akhir",
   "hook_kandidat": [
-    {"teks": "Kalau kamu pasang terpal di lapak pas hujan, kamu udah bikin mal.", "skor": 9, "alasan": "Pola Kalau Boleh Tau, frame 0 langsung aksi (Tebe ngikat terpal), lucu karena terlalu kecil untuk disebut mal, ada 'hujan' + 'mal'."},
-    {"teks": "Hujan deras, daganganmu basah. Gimana kalau kamu bikin mal sendiri?", "skor": 7, "alasan": "Usulan seo.md, jelas tapi pertanyaan kuis; kalah cepat dari aksi."},
-    {"teks": "Pernah lihat mal tetap terang pas PLN padam?", "skor": 6, "alasan": "Penasaran kuat, tapi bukan aksi dan janjinya berisiko mutlak; dipakai sebagai janji akhir saja."}
+    {
+      "teks": "Kalau kamu pasang terpal di lapak pas hujan, kamu udah bikin mal.",
+      "skor": 9,
+      "alasan": "Pola Kalau Boleh Tau, frame 0 langsung aksi (Tebe ngikat terpal), lucu karena terlalu kecil untuk disebut mal, ada 'hujan' + 'mal'."
+    },
+    {
+      "teks": "Hujan deras, daganganmu basah. Gimana kalau kamu bikin mal sendiri?",
+      "skor": 7,
+      "alasan": "Usulan seo.md, jelas tapi pertanyaan kuis; kalah cepat dari aksi."
+    },
+    {
+      "teks": "Pernah lihat mal tetap terang pas PLN padam?",
+      "skor": 6,
+      "alasan": "Penasaran kuat, tapi bukan aksi dan janjinya berisiko mutlak; dipakai sebagai janji akhir saja."
+    }
   ],
   "peta_retensi": "0–28 dtk: aksi terpal → BYUR basah (kegagalan) → janji 'hampir nggak pernah gelap walau PLN padam' (open loop sampai 7:30) | 0:28–1:26: toko → pembeli lewat → Nadia diskon (interrupt) → tumpuk ke atas → TP 6 gedung → celah lantai atas sepi | 1:26–2:41: lantai 5 kosong → eskalator → Nadia gudang tangga → rantai muter (klip) → muter biar lewat toko → 'Pantesan!' → celah gerah | 2:41–3:44: lepek → Nadia AC seribu biji (tembok Sency) → pabrik air dingin → menara pendingin → celah mobil | 3:44–4:57: antre klakson → bertingkat → muter → lampu hijau/merah → Nadia pegawai mencet → sensor → pertanyaan obrolan parkir → celah bahaya | 4:57–5:58: wajan WUSH → kaca KREK (klip) → Nadia kayak film → cuma di atas api → rokok? → 'Ooh… ternyata begitu.' → celah listrik | 5:58–7:02: gelap total → Nadia senter HP → genset + sakelar → < 10 dtk → baterai (klip) → PAYOFF hook | 7:02–7:48: kejutan kedua: lift bisa berhenti di lantai kebakaran → tangga darurat → rahasia toko besar di ujung | 7:48–8:17: rangkuman 1 kalimat, 'kota kecil', janji seri rumah tahan gempa + pertanyaan.",
-  "skor_naskah": {"hook": 2, "taruhan": 2, "penahan": 2, "kejutan_kedua": 1, "bahasa_lisan": 2, "payoff": 1, "total": 10, "catatan": "Hanya catatan, bukan syarat lulus."},
+  "skor_naskah": {
+    "hook": 2,
+    "taruhan": 2,
+    "penahan": 2,
+    "kejutan_kedua": 1,
+    "bahasa_lisan": 2,
+    "payoff": 1,
+    "total": 10,
+    "catatan": "Hanya catatan, bukan syarat lulus."
+  },
   "jumlah_kata": 1205,
-  "jumlah_kata_per_bab": {"1": 207, "2": 183, "3": 152, "4": 177, "5": 149, "6": 153, "7": 108, "8": 76},
+  "jumlah_kata_per_bab": {
+    "1": 207,
+    "2": 183,
+    "3": 152,
+    "4": 177,
+    "5": 149,
+    "6": 153,
+    "7": 108,
+    "8": 76
+  },
   "perkiraan_durasi": "±8:19 narasi pada 145 kata/menit; ±8:40 dengan jeda tawa & reaksi Nadia",
   "pelafalan": {
     "PLN": "pe-el-en",
@@ -45,152 +91,1735 @@
     "gaya": "flat 2D, no black outlines on sets, 16:9, camera always moving, cross-section views for insides, image changes every 3-5 s"
   },
   "bab": [
-    {"no": 1, "judul_chip": "LAPAK KEHUJANAN", "jenis": "MASALAH", "chip_solusi": "TOKO SATU GEDUNG", "mulai": "0:00"},
-    {"no": 2, "judul_chip": "LANTAI ATAS SEPI", "jenis": "MASALAH", "chip_solusi": "ESKALATOR", "mulai": "1:26"},
-    {"no": 3, "judul_chip": "PANAS & PENGAP", "jenis": "MASALAH", "chip_solusi": "AC SENTRAL", "mulai": "2:41"},
-    {"no": 4, "judul_chip": "MUTER CARI PARKIR", "jenis": "MASALAH", "chip_solusi": "LAMPU DI SLOT", "mulai": "3:44"},
-    {"no": 5, "judul_chip": "API DI DAPUR", "jenis": "MASALAH", "chip_solusi": "SPRINKLER", "mulai": "4:57"},
-    {"no": 6, "judul_chip": "PLN PADAM", "jenis": "MASALAH", "chip_solusi": "GENSET & BATERAI", "mulai": "5:58"},
-    {"no": 7, "judul_chip": "HARUS KELUAR", "jenis": "MASALAH", "chip_solusi": "TANGGA DARURAT", "mulai": "7:02"},
-    {"no": 8, "judul_chip": "KOTA KECIL", "jenis": "SOLUSI", "mulai": "7:48"}
+    {
+      "no": 1,
+      "judul_chip": "LAPAK KEHUJANAN",
+      "jenis": "MASALAH",
+      "chip_solusi": "TOKO SATU GEDUNG",
+      "mulai": "0:00"
+    },
+    {
+      "no": 2,
+      "judul_chip": "LANTAI ATAS SEPI",
+      "jenis": "MASALAH",
+      "chip_solusi": "ESKALATOR",
+      "mulai": "1:26"
+    },
+    {
+      "no": 3,
+      "judul_chip": "PANAS & PENGAP",
+      "jenis": "MASALAH",
+      "chip_solusi": "AC SENTRAL",
+      "mulai": "2:41"
+    },
+    {
+      "no": 4,
+      "judul_chip": "MUTER CARI PARKIR",
+      "jenis": "MASALAH",
+      "chip_solusi": "LAMPU DI SLOT",
+      "mulai": "3:44"
+    },
+    {
+      "no": 5,
+      "judul_chip": "API DI DAPUR",
+      "jenis": "MASALAH",
+      "chip_solusi": "SPRINKLER",
+      "mulai": "4:57"
+    },
+    {
+      "no": 6,
+      "judul_chip": "PLN PADAM",
+      "jenis": "MASALAH",
+      "chip_solusi": "GENSET & BATERAI",
+      "mulai": "5:58"
+    },
+    {
+      "no": 7,
+      "judul_chip": "HARUS KELUAR",
+      "jenis": "MASALAH",
+      "chip_solusi": "TANGGA DARURAT",
+      "mulai": "7:02"
+    },
+    {
+      "no": 8,
+      "judul_chip": "KOTA KECIL",
+      "jenis": "SOLUSI",
+      "mulai": "7:48"
+    }
   ],
   "adegan": [
-    {"no": 1, "bab": 1, "pembicara": "tebe", "chip": "MASALAH: LAPAK KEHUJANAN", "narasi": "Kalau kamu pasang terpal di lapak pas hujan, kamu udah bikin mal.", "teks_layar": "BIKIN MAL DARI NOL", "visual": "Frame 0 already in action: heavy rain on a roadside street stall; Tebe ties the last corner of a blue tarp over a wooden stall of T-shirts and crackers, rain streaks, puddles, camera pushing in.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 2, "bab": 1, "pembicara": "tebe", "narasi": "Versi paling kecilnya, sih. Tapi anginnya datang dari samping.", "teks_layar": "ANGIN DARI SAMPING", "visual": "Tebe proudly pats the tarp; a gust bends the rain sideways under the tarp, tarp flaps wildly.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 3, "bab": 1, "pembicara": "tebe", "narasi": "BYUR! Kaos daganganmu basah, kerupuknya melempem semua.", "teks_layar": "BYUR!", "visual": "A splash of sideways rain soaks the stall; T-shirts dripping, cracker bag sagging limp, Tebe drenched with a deadpan face, comic BYUR splash shape.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 4, "bab": 1, "pembicara": "tebe", "narasi": "Gimana kalau kita bikin sendiri satu mal, dari nol?", "teks_layar": "BIKIN SENDIRI?", "visual": "Tebe wipes his face, looks at an empty muddy lot behind the stall, cowlick turns from '?' to '!'.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 5, "bab": 1, "pembicara": "tebe", "narasi": "Sambil jalan, kamu bakal ngerti cara kerja mal yang tiap weekend kamu datengin.", "teks_layar": "CARA KERJA MAL", "visual": "Quick flash-forward montage: escalator, cold air, car park lights, sprinkler bulb, flashing past like pages; Tebe in the middle with a hard hat.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 6, "bab": 1, "pembicara": "tebe", "narasi": "Dan di ujung video, kamu bakal tahu kenapa mal hampir nggak pernah gelap.", "teks_layar": "HAMPIR NGGAK GELAP?", "visual": "Teaser: a mall atrium at night, lights flicker off, a single green exit sign stays lit; frame freezes on darkness.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K10"]},
-    {"no": 7, "bab": 1, "pembicara": "tebe", "narasi": "Walaupun PLN lagi padam.", "teks_layar": "WALAU PLN PADAM", "visual": "City block outside the mall goes dark street by street, the power line pole sparks off.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K8", "K9"]},
-    {"no": 8, "bab": 1, "pembicara": "tebe", "chip": "SOLUSI: TOKO SATU GEDUNG", "narasi": "Oke, mulai. Kamu bikin atap beneran, plus tembok di empat sisi.", "teks_layar": "ATAP + TEMBOK", "visual": "Back to the stall: Tebe stacks bricks into four walls and lays a sheet-metal roof on top, timelapse style.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 9, "bab": 1, "pembicara": "tebe", "narasi": "Hujan lewat, dagangan aman. Kamu resmi punya toko.", "teks_layar": "PUNYA TOKO", "visual": "Rain bounces off the new roof; inside, dry T-shirts on a rack; Tebe hangs a small blank shop sign.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 10, "bab": 1, "pembicara": "tebe", "chip": "MASALAH: PEMBELI LEWAT AJA", "narasi": "Tapi pembelinya cuma lewat, ngelirik sebentar, terus pergi.", "teks_layar": "PEMBELI LEWAT AJA", "visual": "Pedestrians walk past the tiny shop, glance once, keep walking; a dry leaf rolls by; Tebe waves hopefully.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 11, "bab": 1, "pembicara": "nadia", "narasi": "Gampang! Kasih diskon gede-gedean aja!", "teks_layar": "DISKON GEDE?", "visual": "Nadia pops in from the side with a megaphone and a huge blank red sale banner, confident grin.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 12, "bab": 1, "pembicara": "tebe", "narasi": "Diskon terus-terusan? Kamu yang bangkrut duluan.", "teks_layar": "BANGKRUT DULUAN", "visual": "Tebe opens his wallet, a moth flies out; empty cash box; Nadia slowly lowers the megaphone.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 13, "bab": 1, "pembicara": "tebe", "narasi": "Masalahnya, orang males datang jauh-jauh buat satu toko doang.", "teks_layar": "SATU TOKO DOANG", "visual": "A customer on a motorbike looks at a long road with only one tiny shop at the end, shrugs, turns around.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 14, "bab": 1, "pembicara": "tebe", "chip": "SOLUSI: AJAK TETANGGA", "narasi": "Jadi kamu ajak tetangga. Toko sepatu, toko HP, warung makan.", "teks_layar": "AJAK TETANGGA", "visual": "Tebe knocks on doors; a shoe seller, a phone seller and a food stall owner carry their goods over to join him.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 15, "bab": 1, "pembicara": "tebe", "narasi": "Semuanya kamu jejerin di satu lorong, di bawah satu atap panjang.", "teks_layar": "SATU ATAP", "visual": "Camera tracks along a row of shops side by side, one long roof sliding over them.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 16, "bab": 1, "pembicara": "tebe", "narasi": "Sekarang orang datang buat beli satu barang, pulangnya nenteng tiga.", "teks_layar": "PULANG BAWA 3", "visual": "A shopper enters empty-handed, exits carrying a shoe box, a phone bag and a food bag, grinning.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 17, "bab": 1, "pembicara": "tebe", "narasi": "Toko sepatu kecipratan pembeli warung makan. Semua kebagian.", "teks_layar": "SEMUA KEBAGIAN", "visual": "A diner finishing noodles wanders into the shoe shop next door; shop owners high-five.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 18, "bab": 1, "pembicara": "tebe", "chip": "MASALAH: TANAH HABIS", "narasi": "Tapi tanahmu habis. Lorongnya udah mentok ke jalan raya.", "teks_layar": "TANAH HABIS", "visual": "Top-down view: the shop row stretches until it bumps into a busy highway; a new shop owner stands with nowhere to go.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 19, "bab": 1, "pembicara": "tebe", "chip": "SOLUSI: TUMPUK KE ATAS", "narasi": "Jadi kamu tumpuk tokonya ke atas. Satu lantai, dua, sampai lima.", "teks_layar": "TUMPUK KE ATAS", "visual": "Side cross-section: Tebe stacks shop boxes like building blocks, floor 1, 2, 3, 4, 5 popping up with a bounce.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 20, "bab": 1, "pembicara": "tebe", "narasi": "Ini namanya mal. Banyak toko, satu gedung, satu atap.", "teks_layar": "INI NAMANYA MAL", "visual": "Camera pulls back: the stacked blocks become a full 5-floor mall building with a glass entrance; Tebe stands proud at the door.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 21, "bab": 1, "pembicara": "tebe", "narasi": "Tunjungan Plaza di Surabaya juga nggak langsung segede sekarang.", "teks_layar": "TUNJUNGAN PLAZA", "visual": "Original stylized skyline of a city block in Surabaya, one modest mall building (generic, no logos) on a city street.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K11"]},
-    {"no": 22, "bab": 1, "pembicara": "tebe", "narasi": "Dia tumbuh bertahap, sampai jadi enam gedung.", "teks_layar": "SAMPAI 6 GEDUNG", "visual": "Growth animation: the single building gains a second, third... up to six connected buildings, each popping in, counter 1→6 on chips.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K11"]},
-    {"no": 23, "bab": 1, "pembicara": "tebe", "narasi": "Tapi makin tinggi gedungmu, makin sepi lantai paling atas.", "teks_layar": "LANTAI ATAS SEPI", "visual": "Back to Tebe's mall cross-section: ground floor crowded, each higher floor emptier, top floor deserted with a tumbleweed.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 24, "bab": 2, "pembicara": "tebe", "chip": "MASALAH: MALAS NAIK", "narasi": "Orang sampai di lantai satu, lihat tangga, terus balik badan.", "teks_layar": "MALAS NAIK TANGGA", "visual": "A shopper reaches the foot of a long concrete staircase, looks up, sighs, turns around and leaves.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 25, "bab": 2, "pembicara": "tebe", "narasi": "Lantai lima kosong melompong. Yang jualan di sana cuma bisa bengong.", "teks_layar": "LANTAI 5 KOSONG", "visual": "Top floor: a shopkeeper sits chin in hands behind an empty counter, crickets icon, fan spinning slowly.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 26, "bab": 2, "pembicara": "tebe", "chip": "SOLUSI: TANGGA JALAN SENDIRI", "narasi": "Jadi kamu bikin tangga yang jalan sendiri.", "teks_layar": "TANGGA JALAN SENDIRI", "visual": "Tebe with a wrench attaches a motor to the staircase; the steps start sliding upward.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 27, "bab": 2, "pembicara": "tebe", "narasi": "Orang tinggal berdiri, tangganya yang ngangkat kamu ke atas.", "teks_layar": "TINGGAL BERDIRI", "visual": "Shoppers stand still holding bags while the moving stairs carry them up; one even scrolls a phone.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 28, "bab": 2, "pembicara": "tebe", "narasi": "Ini namanya eskalator.", "teks_layar": "ESKALATOR", "visual": "Clean side view of a shiny escalator between floor 1 and 2, Tebe riding it with a thumbs up.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 29, "bab": 2, "pembicara": "nadia", "narasi": "Berarti di bawahnya ada gudang tangga, dong!", "teks_layar": "GUDANG TANGGA?", "visual": "Nadia on the escalator, thought bubble: a basement warehouse piled with loose steps and a worker tossing new steps onto the escalator.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 30, "bab": 2, "pembicara": "tebe", "narasi": "Kalau iya, gudangnya kebanjiran tangga tiap hari.", "teks_layar": "KEBANJIRAN TANGGA", "visual": "The imagined warehouse overflows, steps pour out of the door like a landslide, the worker buried to the neck.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 31, "bab": 2, "pembicara": "tebe", "narasi": "Aslinya, anak tangganya disambung satu-satu, kayak rantai sepeda.", "teks_layar": "KAYAK RANTAI", "visual": "X-ray cross-section of the escalator: steps linked in one loop like a bicycle chain, a bicycle chain shown beside it for comparison, loop moving.", "maskot": false, "jenis_visual": "klip", "klaim": ["K1"]},
-    {"no": 32, "bab": 2, "pembicara": "tebe", "narasi": "Di bawah tiap anak tangga ada roda kecil yang jalan di rel.", "teks_layar": "RODA DI REL", "visual": "Close-up under one step: small wheels rolling along a track, highlighted in yellow.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K1"]},
-    {"no": 33, "bab": 2, "pembicara": "tebe", "narasi": "Sampai ujung atas, anak tangganya jadi rata, terus belok ke bawah.", "teks_layar": "RATA, LALU BELOK", "visual": "Top end of the cross-section: steps flatten into a flat walkway, then curve and dive underneath.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K1"]},
-    {"no": 34, "bab": 2, "pembicara": "tebe", "narasi": "Dia balik lagi lewat perut eskalator. Muter terus, nggak habis-habis.", "teks_layar": "MUTER TERUS", "visual": "One red-marked step travels upside down along the bottom of the loop and reappears at the bottom entrance, arrows circling.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K1"]},
-    {"no": 35, "bab": 2, "pembicara": "tebe", "narasi": "Nggak ada gudang tangga. Anak tangganya itu-itu aja.", "teks_layar": "ITU-ITU AJA", "visual": "The red-marked step comes around again under Tebe's feet; Tebe points at it, smug.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K1"]},
-    {"no": 36, "bab": 2, "pembicara": "tebe", "narasi": "Gudangnya cuma ada di kepala Nadia.", "teks_layar": "CUMA DI KEPALA", "visual": "Nadia's thought bubble with the warehouse pops like a balloon; she pouts, then laughs.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 37, "bab": 2, "pembicara": "tebe", "chip": "MASALAH: LANGSUNG NAIK LAGI", "narasi": "Tapi muncul masalah baru. Orang turun eskalator, langsung naik eskalator lagi.", "teks_layar": "LANGSUNG NAIK LAGI", "visual": "Cross-section with escalators stacked in one straight column; shoppers step off one and instantly onto the next, rocketing to the top.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K2"]},
-    {"no": 38, "bab": 2, "pembicara": "tebe", "narasi": "Toko di lantai dua, tiga, empat dilewatin begitu aja.", "teks_layar": "TOKO DILEWATIN", "visual": "Shopkeepers on floors 2, 3, 4 wave from their doors while shoppers whoosh past without looking.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K2"]},
-    {"no": 39, "bab": 2, "pembicara": "tebe", "chip": "SOLUSI: SENGAJA MUTER", "narasi": "Jadi di banyak mal, eskalatornya sengaja dibikin nyeberang atau muter.", "teks_layar": "SENGAJA MUTER", "visual": "Tebe drags the escalators apart like puzzle pieces so each next one starts on the opposite side of the floor, zig-zag pattern.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K2"]},
-    {"no": 40, "bab": 2, "pembicara": "tebe", "narasi": "Turun dari satu eskalator, kamu harus jalan dulu ke sisi lain.", "teks_layar": "JALAN DULU", "visual": "Top-down view of one floor: a dotted footpath from one escalator end across the floor to the next escalator.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K2"]},
-    {"no": 41, "bab": 2, "pembicara": "tebe", "narasi": "Bukan biar kamu capek. Biar kamu lewat depan toko-toko dulu.", "teks_layar": "LEWAT DEPAN TOKO", "visual": "The dotted path lights up passing shop windows one by one; a shopper slows and peeks into a window.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K2"]},
-    {"no": 42, "bab": 2, "pembicara": "tebe", "narasi": "Pantesan! Pernah kan, cari eskalator turun, malah ketemu toko sepatu?", "teks_layar": "PANTESAN!", "visual": "Tebe searching for the down escalator, turns a corner and faces a glowing shoe shop; he ends up holding a shoe box, confused.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K2"]},
-    {"no": 43, "bab": 2, "pembicara": "tebe", "narasi": "Oke, lantai atas mulai ramai. Tapi ramainya bawa masalah yang lebih gerah.", "teks_layar": "MAKIN GERAH", "visual": "Cross-section: all floors now full of people; a thermometer on the wall starts rising, heat shimmer.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 44, "bab": 3, "pembicara": "tebe", "chip": "MASALAH: PANAS & PENGAP", "narasi": "Ribuan orang desak-desakan di gedung tertutup. Lampu toko nyala semua.", "teks_layar": "DESAK-DESAKAN", "visual": "Crowded mall corridor, bright shop lights blazing, red heat waves rising from the crowd.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 45, "bab": 3, "pembicara": "tebe", "narasi": "Lima menit belanja, keringat netes, bajumu basah.", "teks_layar": "KERINGAT NETES", "visual": "Tebe shopping, sweat drops fall one by one, a dark sweat patch spreads on his hoodie.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 46, "bab": 3, "pembicara": "tebe", "narasi": "Rambut lepek, kemeja lepek, mood belanja ikut lepek.", "teks_layar": "SEMUA LEPEK", "visual": "Three quick cuts: a limp hairstyle, a limp wet shirt, a shopping bag sagging to the floor; shoppers fanning themselves.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 47, "bab": 3, "pembicara": "nadia", "narasi": "Gampang! Pasang AC rumah seribu biji!", "teks_layar": "AC SERIBU BIJI?", "visual": "Nadia holds up a small home split-AC unit like a trophy, a delivery truck behind her stacked with hundreds more.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 48, "bab": 3, "pembicara": "tebe", "narasi": "Bayangin tembok mal segede Senayan City ditempelin kotak AC semua.", "teks_layar": "SEGEDE SENAYAN CITY", "visual": "A huge generic mall facade (no logos) completely covered with small AC outdoor boxes like barnacles.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 49, "bab": 3, "pembicara": "tebe", "narasi": "Berisik, jelek, dan airnya netes ke kepala orang lewat.", "teks_layar": "TES! TES!", "visual": "Street level under the facade: water drips from the boxes onto pedestrians' heads, one opens an umbrella, rattling noise lines.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 50, "bab": 3, "pembicara": "tebe", "chip": "SOLUSI: PABRIK DINGIN", "narasi": "Jadi kamu bikin satu pabrik dingin, di satu tempat aja.", "teks_layar": "PABRIK DINGIN", "visual": "Tebe rips off the boxes; cross-section shows one big cooling machine room at the bottom of the building, Tebe in a hard hat beside it.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 51, "bab": 3, "pembicara": "tebe", "narasi": "Yang didinginin duluan bukan udara. Tapi AIR.", "teks_layar": "YANG DIDINGININ: AIR", "visual": "Inside the machine: water in a tank turns from orange to icy blue, frost forming on the tank.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 52, "bab": 3, "pembicara": "tebe", "narasi": "Air dinginnya dipompa lewat pipa, naik ke tiap lantai.", "teks_layar": "LEWAT PIPA", "visual": "Cross-section: blue cold water flows up through pipes from the machine room to every floor, flowing animation.", "maskot": false, "jenis_visual": "klip", "klaim": ["K3"]},
-    {"no": 53, "bab": 3, "pembicara": "tebe", "narasi": "Di tiap lantai ada kotak besar berisi kipas raksasa.", "teks_layar": "KOTAK KIPAS", "visual": "Zoom into one floor's ceiling: a big metal box with a giant fan inside, blue pipe entering it.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 54, "bab": 3, "pembicara": "tebe", "narasi": "Kipasnya niup udara mal, lewat pipa-pipa berisi air dingin itu.", "teks_layar": "LEWAT AIR DINGIN", "visual": "See-through box: red warm air arrows pass through a grid of blue cold-water pipes and come out blue.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 55, "bab": 3, "pembicara": "tebe", "narasi": "Udaranya keluar adem. Airnya jadi agak hangat, terus balik ke pabrik.", "teks_layar": "BALIK KE PABRIK", "visual": "Cool blue air reaches shoppers who smile; the water in the pipe turns light orange and flows back down to the machine room.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 56, "bab": 3, "pembicara": "tebe", "narasi": "Di pabrik, airnya didinginin lagi. Muter terus, kayak eskalator tadi.", "teks_layar": "MUTER LAGI", "visual": "Full loop diagram: machine → pipes up → fan boxes → pipes down → machine, with a tiny escalator icon looping beside it.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 57, "bab": 3, "pembicara": "tebe", "narasi": "Terus panasnya ke mana? Dibuang ke atap, lewat menara pendingin.", "teks_layar": "MENARA PENDINGIN", "visual": "Camera tilts up the building to the roof: a cooling tower with big fan blowing warm vapor into the sky.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 58, "bab": 3, "pembicara": "tebe", "narasi": "Ini namanya AC sentral. Satu jantung dingin buat satu gedung.", "teks_layar": "AC SENTRAL", "visual": "Whole cross-section glows: machine room pulsing like a blue heart, pipes like veins to every floor.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K3"]},
-    {"no": 59, "bab": 3, "pembicara": "tebe", "narasi": "Pantesan masuk mal kerasa kayak masuk kulkas raksasa.", "teks_layar": "KULKAS RAKSASA", "visual": "Tebe walks through the glass doors from a hot street; frost sparkles appear around him, he shivers happily.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 60, "bab": 3, "pembicara": "tebe", "narasi": "Gedungmu adem. Tapi pengunjungmu mulai datang bawa mobil.", "teks_layar": "DATANG BAWA MOBIL", "visual": "Outside the mall, a line of cars appears over the hill, headlights on.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 61, "bab": 4, "pembicara": "tebe", "chip": "MASALAH: MUTER CARI PARKIR", "narasi": "Kamu bikin mal segede PIK Avenue, tapi parkirnya cuma lapangan kecil.", "teks_layar": "SEGEDE PIK AVENUE", "visual": "Aerial view: a huge generic mall (no logos) next to a tiny parking lot with ten slots, already full.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K13"]},
-    {"no": 62, "bab": 4, "pembicara": "tebe", "narasi": "Mobil antre sampai jalan raya. Klakson bunyi di mana-mana.", "teks_layar": "TIN! TIN!", "visual": "Car queue stretches onto the main road, drivers honking, comic honk bubbles.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 63, "bab": 4, "pembicara": "tebe", "chip": "SOLUSI: PARKIR BERTINGKAT", "narasi": "Jadi kamu bikin gedung parkir bertingkat, sampai ke bawah tanah.", "teks_layar": "PARKIR BERTINGKAT", "visual": "Cross-section: Tebe digs and stacks parking decks below and beside the mall, ramps spiraling down.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 64, "bab": 4, "pembicara": "tebe", "chip": "MASALAH: SLOT KOSONG DI MANA?", "narasi": "Beres? Belum. Sekarang orang muter-muter nyari slot kosong.", "teks_layar": "MUTER-MUTER", "visual": "Top-down basement: a car's path drawn as a messy scribble looping between full rows.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 65, "bab": 4, "pembicara": "tebe", "narasi": "Basement satu penuh. Basement dua penuh. Bensin tinggal setengah.", "teks_layar": "PENUH, PENUH", "visual": "Tebe driving a small car down ramps, each level shows FULL rows; fuel gauge needle drops to half.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 66, "bab": 4, "pembicara": "tebe", "narasi": "Kamu muter tiga kali, lewat mobil yang sama terus.", "teks_layar": "MOBIL YANG SAMA", "visual": "Tebe passes the same pink car three times; the pink car's driver waves at him each time, Tebe's eye twitches.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 67, "bab": 4, "pembicara": "tebe", "chip": "SOLUSI: LAMPU DI SLOT", "narasi": "Jadi di atas tiap slot, kamu pasang lampu kecil.", "teks_layar": "LAMPU DI ATAS SLOT", "visual": "Tebe on a ladder fixes a small round light on the ceiling above each parking slot, row after row.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 68, "bab": 4, "pembicara": "tebe", "narasi": "Hijau artinya kosong. Merah artinya udah ada mobil.", "teks_layar": "HIJAU = KOSONG", "visual": "Row of slots: green lights above empty slots, red above occupied ones; a car parks and its light flips green to red.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 69, "bab": 4, "pembicara": "nadia", "narasi": "Pasti ada pegawai yang mencetin lampunya satu-satu!", "teks_layar": "PEGAWAI MENCETIN?", "visual": "Nadia's thought bubble: an exhausted attendant running with a ladder from slot to slot pressing light switches.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 70, "bab": 4, "pembicara": "tebe", "narasi": "Kasihan banget. Ribuan slot, dipencetin satu orang.", "teks_layar": "KASIHAN BANGET", "visual": "The imagined attendant collapses on the floor panting, ladder on top of him, endless rows of slots behind.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 71, "bab": 4, "pembicara": "tebe", "narasi": "Yang kerja itu sensor kecil, nempel di atas tiap slot.", "teks_layar": "SENSOR KECIL", "visual": "Zoom to the ceiling above one slot: a small sensor box next to the light, highlighted.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 72, "bab": 4, "pembicara": "tebe", "narasi": "Dia nembak bunyi yang nggak kedengeran ke bawah.", "teks_layar": "BUNYI NGGAK KEDENGERAN", "visual": "Faint sound-wave rings travel down from the sensor toward the empty floor; Tebe cups his ear and hears nothing.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 73, "bab": 4, "pembicara": "tebe", "narasi": "Bunyinya mantul kena atap mobil. Lampunya langsung merah.", "teks_layar": "MANTUL → MERAH", "visual": "A car rolls in; the rings bounce off its roof back up to the sensor; the light above flips to red.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 74, "bab": 4, "pembicara": "tebe", "narasi": "Semua sensor lapor ke satu otak, yang ngitung sisa slot.", "teks_layar": "NGITUNG SISA SLOT", "visual": "Glowing lines run from every sensor along the ceiling to one small control box with a counting display.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 75, "bab": 4, "pembicara": "tebe", "narasi": "Angkanya muncul di papan dekat pintu masuk.", "teks_layar": "PAPAN SISA SLOT", "visual": "At the car park entrance, an LED board counts down as cars enter; Tebe's car pulls in confidently.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 76, "bab": 4, "pembicara": "tebe", "narasi": "Ini namanya sistem pemandu parkir.", "teks_layar": "PEMANDU PARKIR", "visual": "Wide shot of the basement: a sea of green and red dots, Tebe parks in a green slot first try.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K4"]},
-    {"no": 77, "bab": 4, "pembicara": "tebe", "narasi": "Tapi jujur aja, tetap ada mal yang bikin kita nyasar.", "teks_layar": "TETAP NYASAR", "visual": "Tebe exits the elevator into an identical-looking basement maze, signs pointing in all directions.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 78, "bab": 4, "pembicara": "tebe", "narasi": "Mal mana di kotamu yang parkirnya paling bikin pusing?", "teks_layar": "PARKIR PALING PUSING?", "visual": "Tebe turns to camera holding a car key, eyebrows raised, a question mark over a stylized basement map.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 79, "bab": 4, "pembicara": "tebe", "narasi": "Aku sih pernah lupa parkir di lantai berapa. Dua kali.", "teks_layar": "LUPA PARKIR 2X", "visual": "Tebe pressing his car key, the car beeps far away on a different floor; he holds up two fingers, embarrassed.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 80, "bab": 4, "pembicara": "tebe", "narasi": "Oke, mobil aman. Tapi ada satu hal yang bisa bikin mal jadi bahaya.", "teks_layar": "BISA BAHAYA", "visual": "Camera rises from the basement up through the floors to a food court kitchen; a small flame flickers on a stove.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 81, "bab": 5, "pembicara": "tebe", "chip": "MASALAH: API DI DAPUR", "narasi": "Di warung makan lantai tiga, wajan kelupaan di atas kompor.", "teks_layar": "WAJAN KELUPAAN", "visual": "A food stall kitchen on floor 3: the cook is distracted by a customer, a wok with oil sits on a high flame.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 82, "bab": 5, "pembicara": "tebe", "narasi": "Minyaknya kepanasan. WUSH! Apinya naik nyentuh langit-langit.", "teks_layar": "WUSH!", "visual": "The wok flares up, flames lick the ceiling, comic WUSH shape, the cook jumps back.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 83, "bab": 5, "pembicara": "tebe", "chip": "SOLUSI: KERAN DI ATAS", "narasi": "Jadi di langit-langit, kamu pasang keran air kecil-kecil.", "teks_layar": "KERAN DI ATAS", "visual": "Rewind effect, then Tebe on a ladder installs small sprinkler heads along a water pipe across the ceiling.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 84, "bab": 5, "pembicara": "tebe", "narasi": "Tiap keran disumbat kaca kecil, isinya cairan.", "teks_layar": "KACA BERISI CAIRAN", "visual": "Macro close-up of one sprinkler head: a tiny glass bulb filled with red liquid plugging the nozzle.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 85, "bab": 5, "pembicara": "tebe", "narasi": "Kena panas api, cairannya memuai. KREK! Kacanya pecah.", "teks_layar": "KREK!", "visual": "Heat waves rise to the bulb, the liquid swells, a bubble shrinks, glass cracks and shatters in slow motion.", "maskot": false, "jenis_visual": "klip", "klaim": ["K5"]},
-    {"no": 86, "bab": 5, "pembicara": "tebe", "narasi": "Kerannya kebuka, air langsung nyiram api di bawahnya.", "teks_layar": "LANGSUNG NYIRAM", "visual": "Water sprays down in a cone onto the burning wok, steam puffs, flames shrink.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 87, "bab": 5, "pembicara": "tebe", "narasi": "Nggak perlu ada yang mencet tombol. Dia nyala sendiri.", "teks_layar": "NYALA SENDIRI", "visual": "A big red button on the wall with nobody near it; the sprinkler keeps spraying on its own.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 88, "bab": 5, "pembicara": "tebe", "narasi": "Yang kacanya merah, pecah di sekitar enam puluh delapan derajat.", "teks_layar": "MERAH ±68°C", "visual": "A red glass bulb beside a cartoon thermometer rising to 68°C, the bulb cracking right at the mark.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 89, "bab": 5, "pembicara": "tebe", "narasi": "Ini namanya sprinkler.", "teks_layar": "SPRINKLER", "visual": "Clean hero shot of a sprinkler head on the ceiling, Tebe giving it a small salute.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 90, "bab": 5, "pembicara": "nadia", "narasi": "Terus semua sprinklernya nyembur bareng, kayak di film!", "teks_layar": "KAYAK DI FILM?", "visual": "Nadia's thought bubble: a movie scene where every sprinkler in the whole mall sprays at once, shoppers soaked, mannequins dripping.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 91, "bab": 5, "pembicara": "tebe", "narasi": "Kalau gitu, satu wajan gosong bikin seluruh mal kebanjiran.", "teks_layar": "SEMUA KEBANJIRAN", "visual": "In the bubble, water fills the atrium, a shopper floats by on an inflatable ring holding shopping bags.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 92, "bab": 5, "pembicara": "tebe", "narasi": "Aslinya nggak gitu. Tiap kepala sprinkler kerja sendiri-sendiri.", "teks_layar": "KERJA SENDIRI", "visual": "Bubble pops; real cross-section: a ceiling row of sprinkler heads, each with its own small bulb.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K6"]},
-    {"no": 93, "bab": 5, "pembicara": "tebe", "narasi": "Cuma yang kena panas di atas api yang pecah.", "teks_layar": "CUMA DI ATAS API", "visual": "Only the one head directly above the wok is spraying; the heat circle highlights it.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K6"]},
-    {"no": 94, "bab": 5, "pembicara": "tebe", "narasi": "Sprinkler di toko sebelah tetap rapat. Bajunya tetap kering.", "teks_layar": "TOKO SEBELAH KERING", "visual": "Camera pans to the clothing shop next door: its sprinkler bulbs intact, clothes dry, shopkeeper sipping tea.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K6"]},
-    {"no": 95, "bab": 5, "pembicara": "tebe", "narasi": "Yang basah cuma bagian yang ada apinya.", "teks_layar": "BASAH CUMA DI SITU", "visual": "Top-down: one small wet blue circle around the stall, the rest of the floor dry.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K6"]},
-    {"no": 96, "bab": 5, "pembicara": "nadia", "narasi": "Berarti kalau ada yang ngerokok, nyembur juga?", "teks_layar": "ROKOK BIKIN NYEMBUR?", "visual": "Nadia points worriedly at a smoke puff drifting up toward a sprinkler head.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K7"]},
-    {"no": 97, "bab": 5, "pembicara": "tebe", "narasi": "Nggak. Asap doang nggak bikin sprinkler nyala. Harus panas.", "teks_layar": "HARUS PANAS", "visual": "Smoke swirls around the bulb, the bulb stays intact; a heat wave arrives and only then the bulb glows.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K7"]},
-    {"no": 98, "bab": 5, "pembicara": "nadia", "narasi": "Ooh… ternyata begitu.", "teks_layar": "OOH…", "visual": "Nadia close-up, eyes wide, slow nod, finger on her chin.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 99, "bab": 5, "pembicara": "tebe", "narasi": "Api beres. Tapi gimana kalau yang mati justru listriknya?", "teks_layar": "LISTRIK MATI?", "visual": "Tebe relaxes; above him a ceiling light flickers ominously.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 100, "bab": 6, "pembicara": "tebe", "chip": "MASALAH: PLN PADAM", "narasi": "Malam Minggu, mal lagi penuh. Tiba-tiba, PLN padam.", "teks_layar": "PLN PADAM", "visual": "Busy Saturday night atrium; power line outside sparks; all lights cut to black with a THUNK.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 101, "bab": 6, "pembicara": "tebe", "narasi": "Gelap total. Orang nabrak manekin, anak kecil mulai nangis.", "teks_layar": "GELAP TOTAL", "visual": "Dark blue silhouettes: a shopper bumps into a mannequin and screams, a child cries, only eyes visible.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 102, "bab": 6, "pembicara": "tebe", "narasi": "Kasir panik, mesin kasir mati, antrean bubar.", "teks_layar": "KASIR MATI", "visual": "Cashier tapping a dead register in the dark, queue scattering.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 103, "bab": 6, "pembicara": "nadia", "narasi": "Tenang! Semua nyalain senter HP aja!", "teks_layar": "SENTER HP?", "visual": "Nadia holds her phone flashlight up high like a hero, beam lighting her face.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 104, "bab": 6, "pembicara": "tebe", "narasi": "Ribuan senter nyorot ke segala arah. Malah tambah silau.", "teks_layar": "TAMBAH SILAU", "visual": "Hundreds of phone beams crisscross wildly, people shield their eyes, Tebe squints blinded.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 105, "bab": 6, "pembicara": "tebe", "chip": "SOLUSI: MESIN LISTRIK SENDIRI", "narasi": "Jadi kamu siapin mesin listrik sendiri di gedungmu.", "teks_layar": "MESIN LISTRIK SENDIRI", "visual": "Cross-section: Tebe rolls a big diesel generator into a machine room of the mall.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K8"]},
-    {"no": 106, "bab": 6, "pembicara": "tebe", "narasi": "Ini namanya genset. Tapi genset nggak boleh nunggu dinyalain orang.", "teks_layar": "GENSET", "visual": "The generator sits silent; a sleepy guard dozes next to its start switch.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K8"]},
-    {"no": 107, "bab": 6, "pembicara": "tebe", "narasi": "Jadi kamu pasang sakelar otomatis yang terus ngawasin listrik PLN.", "teks_layar": "SAKELAR OTOMATIS", "visual": "Tebe installs a cabinet between the PLN cable and the generator; a small eye icon on it watches the PLN line.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K8"]},
-    {"no": 108, "bab": 6, "pembicara": "tebe", "narasi": "Begitu PLN putus, sakelarnya ngerasa. Gensetnya langsung dinyalain.", "teks_layar": "LANGSUNG NYALA", "visual": "PLN line goes dark; the cabinet's eye blinks red; the generator coughs and roars to life, smoke puff.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K8"]},
-    {"no": 109, "bab": 6, "pembicara": "tebe", "narasi": "Terus aliran listriknya dipindah ke genset. Tanpa tangan manusia.", "teks_layar": "TANPA TANGAN", "visual": "A big switch inside the cabinet flips by itself from PLN to generator; the sleeping guard does not even wake up.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K8"]},
-    {"no": 110, "bab": 6, "pembicara": "tebe", "narasi": "Standar keselamatan yang banyak dipakai: nggak sampai sepuluh detik.", "teks_layar": "< 10 DETIK", "visual": "A stopwatch on screen running 1, 2, 3... lights start returning before it reaches 10.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K8"]},
-    {"no": 111, "bab": 6, "pembicara": "tebe", "narasi": "Tapi sepuluh detik gelap tetap lama. Jadi kamu tambah satu lagi.", "teks_layar": "TAMBAH SATU LAGI", "visual": "Back in the dark atrium, the stopwatch ticks slowly, a shopper trips over a bench; Tebe holds up one finger.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 112, "bab": 6, "pembicara": "tebe", "chip": "SOLUSI: BATERAI SENDIRI", "narasi": "Lampu darurat dan tanda EXIT bawa baterai sendiri.", "teks_layar": "BATERAI SENDIRI", "visual": "See-through view of an emergency light and a green exit sign on the wall, each with a small battery inside.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K9"]},
-    {"no": 113, "bab": 6, "pembicara": "tebe", "narasi": "Begitu listrik putus, mereka langsung nyala dari baterainya.", "teks_layar": "LANGSUNG NYALA", "visual": "Power cuts again; instantly the emergency lights and exit signs glow, batteries pulsing.", "maskot": false, "jenis_visual": "klip", "klaim": ["K9"]},
-    {"no": 114, "bab": 6, "pembicara": "tebe", "narasi": "Jalan keluar tetap kelihatan, walaupun lampu toko mati semua.", "teks_layar": "JALAN KELUAR TERANG", "visual": "Dark shops on both sides, but a lit corridor path leads to the glowing exit sign; shoppers walk calmly along it.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K9"]},
-    {"no": 115, "bab": 6, "pembicara": "tebe", "narasi": "Makanya mal hampir nggak pernah gelap lama.", "teks_layar": "HAMPIR NGGAK GELAP", "visual": "Callback to the teaser shot from the start: the dark atrium, now lights come back in a wave floor by floor.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K8", "K9", "K10"]},
-    {"no": 116, "bab": 6, "pembicara": "tebe", "narasi": "Cahayanya memang dirancang balik dalam hitungan detik.", "teks_layar": "BALIK DALAM DETIK", "visual": "Tebe standing in the re-lit atrium, cowlick flips to '!', crowd relieved.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K8", "K10"]},
-    {"no": 117, "bab": 6, "pembicara": "tebe", "narasi": "Tapi lampu nyala belum cukup. Ribuan orang masih harus keluar.", "teks_layar": "HARUS KELUAR", "visual": "A fire alarm bell on the wall starts shaking; the crowd freezes and looks around.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 118, "bab": 7, "pembicara": "tebe", "chip": "MASALAH: RIBUAN ORANG KELUAR", "narasi": "Alarm kebakaran bunyi. Orang-orang lari ke eskalator dan lift.", "teks_layar": "LARI KE LIFT", "visual": "Cross-section: crowds rush toward escalators and pile up at the elevator doors.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 119, "bab": 7, "pembicara": "nadia", "narasi": "Ya iyalah, naik lift biar cepat!", "teks_layar": "NAIK LIFT?", "visual": "Nadia presses the elevator button repeatedly, confident.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 120, "bab": 7, "pembicara": "tebe", "narasi": "Nah, ini bahayanya. Lift bisa berhenti di lantai yang kebakaran.", "teks_layar": "LIFT BISA BERHENTI", "visual": "Elevator shaft cross-section: the car stops at a smoky floor, doors open onto haze; Tebe pulls Nadia back by the sleeve.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 121, "bab": 7, "pembicara": "tebe", "chip": "SOLUSI: TANGGA DARURAT", "narasi": "Jadi kamu bikin tangga khusus, dindingnya tahan api.", "teks_layar": "TANGGA TAHAN API", "visual": "Tebe builds a separate staircase shaft at the edge of the building with thick walls, shown in cross-section.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 122, "bab": 7, "pembicara": "tebe", "narasi": "Pintunya nutup rapat, biar asap nggak ikut masuk.", "teks_layar": "ASAP TERTAHAN", "visual": "A heavy door swings shut; grey smoke on the corridor side hits the door and stops, the stairwell stays clear.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 123, "bab": 7, "pembicara": "tebe", "narasi": "Nggak ada eskalator, nggak ada toko. Cuma buat keluar.", "teks_layar": "CUMA BUAT KELUAR", "visual": "Plain bright stairwell going down floor after floor, no shops, just arrows pointing down.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 124, "bab": 7, "pembicara": "tebe", "narasi": "Ini namanya tangga darurat. Jalannya ikutin tanda EXIT hijau.", "teks_layar": "TANGGA DARURAT", "visual": "Green exit signs light up in a chain leading from the shop corridor to the stairwell door.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 125, "bab": 7, "pembicara": "tebe", "narasi": "Anehnya, banyak pengunjung mal nggak tahu tangga itu ada di mana.", "teks_layar": "NGGAK TAHU DI MANA", "visual": "Shoppers walk past the stairwell door every day without noticing it, a tiny spotlight on the forgotten door.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 126, "bab": 7, "pembicara": "tebe", "narasi": "Jadi kalau alarm bunyi, ikuti rambu EXIT dan arahan petugas.", "teks_layar": "IKUTI EXIT & PETUGAS", "visual": "A calm security officer waves people toward the green exit sign; Tebe and Nadia follow in line.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K16"]},
-    {"no": 127, "bab": 7, "pembicara": "tebe", "chip": "BONUS: TOKO BESAR DI UJUNG", "narasi": "Satu rahasia terakhir. Toko-toko besar sering ditaruh di ujung.", "teks_layar": "TOKO BESAR DI UJUNG", "visual": "Top-down floor plan: two big anchor stores glow at the far ends of a long corridor lined with small shops.", "maskot": false, "jenis_visual": "gambar", "klaim": ["K14"]},
-    {"no": 128, "bab": 7, "pembicara": "tebe", "narasi": "Buat sampai ke sana, kamu lewat toko-toko lain dulu.", "teks_layar": "LEWAT TOKO LAIN", "visual": "A dotted path from the entrance to the big store passes every small shop window, each lighting up as Tebe walks by.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K14"]},
-    {"no": 129, "bab": 7, "pembicara": "tebe", "narasi": "Persis kayak eskalator tadi. Mal jago banget bikin kamu jalan.", "teks_layar": "MAL BIKIN KAMU JALAN", "visual": "Split screen: the zig-zag escalator path and the anchor-store path, both drawn with the same dotted line; Tebe's step counter spinning.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K2", "K14"]},
-    {"no": 130, "bab": 8, "pembicara": "tebe", "chip": "KAMU YANG BIKIN: MAL", "narasi": "Coba lihat. Dari terpal di lapak kehujanan, kamu udah bikin semuanya.", "teks_layar": "DARI TERPAL", "visual": "Camera pulls back from the tiny blue tarp stall (now inside the mall ground floor as a memorial) to the full mall cross-section.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 131, "bab": 8, "pembicara": "tebe", "narasi": "Eskalator, AC air dingin, parkir berlampu, sprinkler, genset, tangga darurat.", "teks_layar": "6 SOLUSI", "visual": "Each system lights up in the cross-section in sequence with a pop: escalators, blue pipes, green/red slots, sprinkler heads, generator, stairwell.", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 132, "bab": 8, "pembicara": "tebe", "narasi": "Satu masalah, satu solusi, terus muncul masalah baru.", "teks_layar": "MASALAH → SOLUSI", "visual": "Quick domino chain: each fallen domino reveals a new problem icon (rain, stairs, heat, car, fire, darkness).", "maskot": false, "jenis_visual": "gambar", "klaim": []},
-    {"no": 133, "bab": 8, "pembicara": "tebe", "narasi": "Mal itu kayak kota kecil yang kamu masuki tiap weekend.", "teks_layar": "KOTA KECIL", "visual": "The mall cross-section morphs into a tiny city: streets as corridors, power plant as generator room, rivers as pipes; Tebe walks in with a shopping bag.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 134, "bab": 8, "pembicara": "tebe", "narasi": "Lain kali ngemal, coba lirik ke langit-langit.", "teks_layar": "LIRIK KE ATAS", "visual": "Tebe and Nadia on an escalator both tilt their heads up toward the ceiling.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 135, "bab": 8, "pembicara": "tebe", "narasi": "Kalau ada kaca kecil di ujung keran, sekarang kamu tahu dia lagi nunggu apa.", "teks_layar": "NUNGGU PANAS", "visual": "Point of view up at the ceiling: a tiny red sprinkler bulb glints; Tebe winks at it.", "maskot": true, "jenis_visual": "gambar", "klaim": ["K5"]},
-    {"no": 136, "bab": 8, "pembicara": "tebe", "narasi": "Berikutnya, kita bikin rumah yang nggak ambruk waktu gempa.", "teks_layar": "RUMAH TAHAN GEMPA", "visual": "Teaser: Tebe outside with a hard hat in front of a small house frame; the ground shakes and the frame sways, cut before the result.", "maskot": true, "jenis_visual": "gambar", "klaim": []},
-    {"no": 137, "bab": 8, "pembicara": "tebe", "narasi": "Menurutmu, kita mulai dari bagian mana dulu?", "teks_layar": "MULAI DARI MANA?", "visual": "Tebe looks at the camera holding a brick in one hand and a bamboo pole in the other, cowlick back to '?'. End screen area free on the right.", "maskot": true, "jenis_visual": "gambar", "klaim": []}
+    {
+      "no": 1,
+      "bab": 1,
+      "pembicara": "tebe",
+      "chip": "MASALAH: LAPAK KEHUJANAN",
+      "narasi": "Kalau kamu pasang terpal di lapak pas hujan, kamu udah bikin mal.",
+      "teks_layar": "BIKIN MAL DARI NOL",
+      "visual": "Frame 0 already in action: heavy rain on a roadside street stall; Tebe ties the last corner of a blue tarp over a wooden stall of T-shirts and crackers, rain streaks, puddles, camera pushing in.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 2,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Versi paling kecilnya, sih. Tapi anginnya datang dari samping.",
+      "teks_layar": "ANGIN DARI SAMPING",
+      "visual": "Tebe proudly pats the tarp; a gust bends the rain sideways under the tarp, tarp flaps wildly.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 3,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "BYUR! Kaos daganganmu basah, kerupuknya melempem semua.",
+      "teks_layar": "BYUR!",
+      "visual": "A splash of sideways rain soaks the stall; T-shirts dripping, cracker bag sagging limp, Tebe drenched with a deadpan face, comic BYUR splash shape.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 4,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Gimana kalau kita bikin sendiri satu mal, dari nol?",
+      "teks_layar": "BIKIN SENDIRI?",
+      "visual": "Tebe wipes his face, looks at an empty muddy lot behind the stall, cowlick turns from '?' to '!'.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 5,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Sambil jalan, kamu bakal ngerti cara kerja mal yang tiap weekend kamu datengin.",
+      "teks_layar": "CARA KERJA MAL",
+      "visual": "Quick flash-forward montage: escalator, cold air, car park lights, sprinkler bulb, flashing past like pages; Tebe in the middle with a hard hat.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 6,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Dan di ujung video, kamu bakal tahu kenapa mal hampir nggak pernah gelap.",
+      "teks_layar": "HAMPIR NGGAK GELAP?",
+      "visual": "Teaser: a mall atrium at night, lights flicker off, a single green exit sign stays lit; frame freezes on darkness.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K10"
+      ]
+    },
+    {
+      "no": 7,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Walaupun PLN lagi padam.",
+      "teks_layar": "WALAU PLN PADAM",
+      "visual": "City block outside the mall goes dark street by street, the power line pole sparks off.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8",
+        "K9"
+      ]
+    },
+    {
+      "no": 8,
+      "bab": 1,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: TOKO SATU GEDUNG",
+      "narasi": "Oke, mulai. Kamu bikin atap beneran, plus tembok di empat sisi.",
+      "teks_layar": "ATAP + TEMBOK",
+      "visual": "Back to the stall: Tebe stacks bricks into four walls and lays a sheet-metal roof on top, timelapse style.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 9,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Hujan lewat, dagangan aman. Kamu resmi punya toko.",
+      "teks_layar": "PUNYA TOKO",
+      "visual": "Rain bounces off the new roof; inside, dry T-shirts on a rack; Tebe hangs a small blank shop sign.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 10,
+      "bab": 1,
+      "pembicara": "tebe",
+      "chip": "MASALAH: PEMBELI LEWAT AJA",
+      "narasi": "Tapi pembelinya cuma lewat, ngelirik sebentar, terus pergi.",
+      "teks_layar": "PEMBELI LEWAT AJA",
+      "visual": "Pedestrians walk past the tiny shop, glance once, keep walking; a dry leaf rolls by; Tebe waves hopefully.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 11,
+      "bab": 1,
+      "pembicara": "nadia",
+      "narasi": "Gampang! Kasih diskon gede-gedean aja!",
+      "teks_layar": "DISKON GEDE?",
+      "visual": "Nadia pops in from the side with a megaphone and a huge blank red sale banner, confident grin.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 12,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Diskon terus-terusan? Kamu yang bangkrut duluan.",
+      "teks_layar": "BANGKRUT DULUAN",
+      "visual": "Tebe opens his wallet, a moth flies out; empty cash box; Nadia slowly lowers the megaphone.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 13,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Masalahnya, orang males datang jauh-jauh buat satu toko doang.",
+      "teks_layar": "SATU TOKO DOANG",
+      "visual": "A customer on a motorbike looks at a long road with only one tiny shop at the end, shrugs, turns around.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 14,
+      "bab": 1,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: AJAK TETANGGA",
+      "narasi": "Jadi kamu ajak tetangga. Toko sepatu, toko HP, warung makan.",
+      "teks_layar": "AJAK TETANGGA",
+      "visual": "Tebe knocks on doors; a shoe seller, a phone seller and a food stall owner carry their goods over to join him.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 15,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Semuanya kamu jejerin di satu lorong, di bawah satu atap panjang.",
+      "teks_layar": "SATU ATAP",
+      "visual": "Camera tracks along a row of shops side by side, one long roof sliding over them.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 16,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Sekarang orang datang buat beli satu barang, pulangnya nenteng tiga.",
+      "teks_layar": "PULANG BAWA 3",
+      "visual": "A shopper enters empty-handed, exits carrying a shoe box, a phone bag and a food bag, grinning.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 17,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Toko sepatu kecipratan pembeli warung makan. Semua kebagian.",
+      "teks_layar": "SEMUA KEBAGIAN",
+      "visual": "A diner finishing noodles wanders into the shoe shop next door; shop owners high-five.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 18,
+      "bab": 1,
+      "pembicara": "tebe",
+      "chip": "MASALAH: TANAH HABIS",
+      "narasi": "Tapi tanahmu habis. Lorongnya udah mentok ke jalan raya.",
+      "teks_layar": "TANAH HABIS",
+      "visual": "Top-down view: the shop row stretches until it bumps into a busy highway; a new shop owner stands with nowhere to go.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 19,
+      "bab": 1,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: TUMPUK KE ATAS",
+      "narasi": "Jadi kamu tumpuk tokonya ke atas. Satu lantai, dua, sampai lima.",
+      "teks_layar": "TUMPUK KE ATAS",
+      "visual": "Side cross-section: Tebe stacks shop boxes like building blocks, floor 1, 2, 3, 4, 5 popping up with a bounce.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 20,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya mal. Banyak toko, satu gedung, satu atap.",
+      "teks_layar": "INI NAMANYA MAL",
+      "visual": "Camera pulls back: the stacked blocks become a full 5-floor mall building with a glass entrance; Tebe stands proud at the door.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 21,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Tunjungan Plaza di Surabaya juga nggak langsung segede sekarang.",
+      "teks_layar": "TUNJUNGAN PLAZA",
+      "visual": "Original stylized skyline of a city block in Surabaya, one modest mall building (generic, no logos) on a city street.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K11"
+      ]
+    },
+    {
+      "no": 22,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Dia tumbuh bertahap, sampai jadi enam gedung.",
+      "teks_layar": "SAMPAI 6 GEDUNG",
+      "visual": "Growth animation: the single building gains a second, third... up to six connected buildings, each popping in, counter 1→6 on chips.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K11"
+      ]
+    },
+    {
+      "no": 23,
+      "bab": 1,
+      "pembicara": "tebe",
+      "narasi": "Tapi makin tinggi gedungmu, makin sepi lantai paling atas.",
+      "teks_layar": "LANTAI ATAS SEPI",
+      "visual": "Back to Tebe's mall cross-section: ground floor crowded, each higher floor emptier, top floor deserted with a tumbleweed.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 24,
+      "bab": 2,
+      "pembicara": "tebe",
+      "chip": "MASALAH: MALAS NAIK",
+      "narasi": "Orang sampai di lantai satu, lihat tangga, terus balik badan.",
+      "teks_layar": "MALAS NAIK TANGGA",
+      "visual": "A shopper reaches the foot of a long concrete staircase, looks up, sighs, turns around and leaves.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 25,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Lantai lima kosong melompong. Yang jualan di sana cuma bisa bengong.",
+      "teks_layar": "LANTAI 5 KOSONG",
+      "visual": "Top floor: a shopkeeper sits chin in hands behind an empty counter, crickets icon, fan spinning slowly.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 26,
+      "bab": 2,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: TANGGA JALAN SENDIRI",
+      "narasi": "Jadi kamu bikin tangga yang jalan sendiri.",
+      "teks_layar": "TANGGA JALAN SENDIRI",
+      "visual": "Tebe with a wrench attaches a motor to the staircase; the steps start sliding upward.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 27,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Orang tinggal berdiri, tangganya yang ngangkat kamu ke atas.",
+      "teks_layar": "TINGGAL BERDIRI",
+      "visual": "Shoppers stand still holding bags while the moving stairs carry them up; one even scrolls a phone.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 28,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya eskalator.",
+      "teks_layar": "ESKALATOR",
+      "visual": "Clean side view of a shiny escalator between floor 1 and 2, Tebe riding it with a thumbs up.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 29,
+      "bab": 2,
+      "pembicara": "nadia",
+      "narasi": "Berarti di bawahnya ada gudang tangga, dong!",
+      "teks_layar": "GUDANG TANGGA?",
+      "visual": "Nadia on the escalator, thought bubble: a basement warehouse piled with loose steps and a worker tossing new steps onto the escalator.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 30,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Kalau iya, gudangnya kebanjiran tangga tiap hari.",
+      "teks_layar": "KEBANJIRAN TANGGA",
+      "visual": "The imagined warehouse overflows, steps pour out of the door like a landslide, the worker buried to the neck.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 31,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Aslinya, anak tangganya disambung satu-satu, kayak rantai sepeda.",
+      "teks_layar": "KAYAK RANTAI",
+      "visual": "X-ray cross-section of the escalator: steps linked in one loop like a bicycle chain, a bicycle chain shown beside it for comparison, loop moving.",
+      "maskot": false,
+      "jenis_visual": "klip",
+      "klaim": [
+        "K1"
+      ]
+    },
+    {
+      "no": 32,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Di bawah tiap anak tangga ada roda kecil yang jalan di rel.",
+      "teks_layar": "RODA DI REL",
+      "visual": "Close-up under one step: small wheels rolling along a track, highlighted in yellow.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K1"
+      ]
+    },
+    {
+      "no": 33,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Sampai ujung atas, anak tangganya jadi rata, terus belok ke bawah.",
+      "teks_layar": "RATA, LALU BELOK",
+      "visual": "Top end of the cross-section: steps flatten into a flat walkway, then curve and dive underneath.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K1"
+      ]
+    },
+    {
+      "no": 34,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Dia balik lagi lewat perut eskalator. Muter terus, nggak habis-habis.",
+      "teks_layar": "MUTER TERUS",
+      "visual": "One red-marked step travels upside down along the bottom of the loop and reappears at the bottom entrance, arrows circling.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K1"
+      ]
+    },
+    {
+      "no": 35,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Nggak ada gudang tangga. Anak tangganya itu-itu aja.",
+      "teks_layar": "ITU-ITU AJA",
+      "visual": "The red-marked step comes around again under Tebe's feet; Tebe points at it, smug.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K1"
+      ]
+    },
+    {
+      "no": 36,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Gudangnya cuma ada di kepala Nadia.",
+      "teks_layar": "CUMA DI KEPALA",
+      "visual": "Nadia's thought bubble with the warehouse pops like a balloon; she pouts, then laughs.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 37,
+      "bab": 2,
+      "pembicara": "tebe",
+      "chip": "MASALAH: LANGSUNG NAIK LAGI",
+      "narasi": "Tapi muncul masalah baru. Orang turun eskalator, langsung naik eskalator lagi.",
+      "teks_layar": "LANGSUNG NAIK LAGI",
+      "visual": "Cross-section with escalators stacked in one straight column; shoppers step off one and instantly onto the next, rocketing to the top.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2"
+      ]
+    },
+    {
+      "no": 38,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Toko di lantai dua, tiga, empat dilewatin begitu aja.",
+      "teks_layar": "TOKO DILEWATIN",
+      "visual": "Shopkeepers on floors 2, 3, 4 wave from their doors while shoppers whoosh past without looking.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2"
+      ]
+    },
+    {
+      "no": 39,
+      "bab": 2,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: SENGAJA MUTER",
+      "narasi": "Jadi di banyak mal, eskalatornya sengaja dibikin nyeberang atau muter.",
+      "teks_layar": "SENGAJA MUTER",
+      "visual": "Tebe drags the escalators apart like puzzle pieces so each next one starts on the opposite side of the floor, zig-zag pattern.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2"
+      ]
+    },
+    {
+      "no": 40,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Turun dari satu eskalator, kamu harus jalan dulu ke sisi lain.",
+      "teks_layar": "JALAN DULU",
+      "visual": "Top-down view of one floor: a dotted footpath from one escalator end across the floor to the next escalator.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2"
+      ]
+    },
+    {
+      "no": 41,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Bukan biar kamu capek. Biar kamu lewat depan toko-toko dulu.",
+      "teks_layar": "LEWAT DEPAN TOKO",
+      "visual": "The dotted path lights up passing shop windows one by one; a shopper slows and peeks into a window.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2"
+      ]
+    },
+    {
+      "no": 42,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Pantesan! Pernah kan, cari eskalator turun, malah ketemu toko sepatu?",
+      "teks_layar": "PANTESAN!",
+      "visual": "Tebe searching for the down escalator, turns a corner and faces a glowing shoe shop; he ends up holding a shoe box, confused.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2"
+      ]
+    },
+    {
+      "no": 43,
+      "bab": 2,
+      "pembicara": "tebe",
+      "narasi": "Oke, lantai atas mulai ramai. Tapi ramainya bawa masalah yang lebih gerah.",
+      "teks_layar": "MAKIN GERAH",
+      "visual": "Cross-section: all floors now full of people; a thermometer on the wall starts rising, heat shimmer.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 44,
+      "bab": 3,
+      "pembicara": "tebe",
+      "chip": "MASALAH: PANAS & PENGAP",
+      "narasi": "Ribuan orang desak-desakan di gedung tertutup. Lampu toko nyala semua.",
+      "teks_layar": "DESAK-DESAKAN",
+      "visual": "Crowded mall corridor, bright shop lights blazing, red heat waves rising from the crowd.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 45,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Lima menit belanja, keringat netes, bajumu basah.",
+      "teks_layar": "KERINGAT NETES",
+      "visual": "Tebe shopping, sweat drops fall one by one, a dark sweat patch spreads on his hoodie.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 46,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Rambut lepek, kemeja lepek, mood belanja ikut lepek.",
+      "teks_layar": "SEMUA LEPEK",
+      "visual": "Three quick cuts: a limp hairstyle, a limp wet shirt, a shopping bag sagging to the floor; shoppers fanning themselves.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 47,
+      "bab": 3,
+      "pembicara": "nadia",
+      "narasi": "Gampang! Pasang AC rumah seribu biji!",
+      "teks_layar": "AC SERIBU BIJI?",
+      "visual": "Nadia holds up a small home split-AC unit like a trophy, a delivery truck behind her stacked with hundreds more.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 48,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Bayangin tembok mal segede Senayan City ditempelin kotak AC semua.",
+      "teks_layar": "SEGEDE SENAYAN CITY",
+      "visual": "A huge generic mall facade (no logos) completely covered with small AC outdoor boxes like barnacles.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 49,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Berisik, jelek, dan airnya netes ke kepala orang lewat.",
+      "teks_layar": "TES! TES!",
+      "visual": "Street level under the facade: water drips from the boxes onto pedestrians' heads, one opens an umbrella, rattling noise lines.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 50,
+      "bab": 3,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: PABRIK DINGIN",
+      "narasi": "Jadi kamu bikin satu pabrik dingin, di satu tempat aja.",
+      "teks_layar": "PABRIK DINGIN",
+      "visual": "Tebe rips off the boxes; cross-section shows one big cooling machine room at the bottom of the building, Tebe in a hard hat beside it.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 51,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Yang didinginin duluan bukan udara. Tapi AIR.",
+      "teks_layar": "YANG DIDINGININ: AIR",
+      "visual": "Inside the machine: water in a tank turns from orange to icy blue, frost forming on the tank.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 52,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Air dinginnya dipompa lewat pipa, naik ke tiap lantai.",
+      "teks_layar": "LEWAT PIPA",
+      "visual": "Cross-section: blue cold water flows up through pipes from the machine room to every floor, flowing animation.",
+      "maskot": false,
+      "jenis_visual": "klip",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 53,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Di tiap lantai ada kotak besar berisi kipas raksasa.",
+      "teks_layar": "KOTAK KIPAS",
+      "visual": "Zoom into one floor's ceiling: a big metal box with a giant fan inside, blue pipe entering it.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 54,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Kipasnya niup udara mal, lewat pipa-pipa berisi air dingin itu.",
+      "teks_layar": "LEWAT AIR DINGIN",
+      "visual": "See-through box: red warm air arrows pass through a grid of blue cold-water pipes and come out blue.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 55,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Udaranya keluar adem. Airnya jadi agak hangat, terus balik ke pabrik.",
+      "teks_layar": "BALIK KE PABRIK",
+      "visual": "Cool blue air reaches shoppers who smile; the water in the pipe turns light orange and flows back down to the machine room.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 56,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Di pabrik, airnya didinginin lagi. Muter terus, kayak eskalator tadi.",
+      "teks_layar": "MUTER LAGI",
+      "visual": "Full loop diagram: machine → pipes up → fan boxes → pipes down → machine, with a tiny escalator icon looping beside it.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 57,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Terus panasnya ke mana? Dibuang ke atap, lewat menara pendingin.",
+      "teks_layar": "MENARA PENDINGIN",
+      "visual": "Camera tilts up the building to the roof: a cooling tower with big fan blowing warm vapor into the sky.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 58,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya AC sentral. Satu jantung dingin buat satu gedung.",
+      "teks_layar": "AC SENTRAL",
+      "visual": "Whole cross-section glows: machine room pulsing like a blue heart, pipes like veins to every floor.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K3"
+      ]
+    },
+    {
+      "no": 59,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Pantesan masuk mal kerasa kayak masuk kulkas raksasa.",
+      "teks_layar": "KULKAS RAKSASA",
+      "visual": "Tebe walks through the glass doors from a hot street; frost sparkles appear around him, he shivers happily.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 60,
+      "bab": 3,
+      "pembicara": "tebe",
+      "narasi": "Gedungmu adem. Tapi pengunjungmu mulai datang bawa mobil.",
+      "teks_layar": "DATANG BAWA MOBIL",
+      "visual": "Outside the mall, a line of cars appears over the hill, headlights on.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 61,
+      "bab": 4,
+      "pembicara": "tebe",
+      "chip": "MASALAH: MUTER CARI PARKIR",
+      "narasi": "Kamu bikin mal segede PIK Avenue, tapi parkirnya cuma lapangan kecil.",
+      "teks_layar": "SEGEDE PIK AVENUE",
+      "visual": "Aerial view: a huge generic mall (no logos) next to a tiny parking lot with ten slots, already full.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K13"
+      ]
+    },
+    {
+      "no": 62,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Mobil antre sampai jalan raya. Klakson bunyi di mana-mana.",
+      "teks_layar": "TIN! TIN!",
+      "visual": "Car queue stretches onto the main road, drivers honking, comic honk bubbles.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 63,
+      "bab": 4,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: PARKIR BERTINGKAT",
+      "narasi": "Jadi kamu bikin gedung parkir bertingkat, sampai ke bawah tanah.",
+      "teks_layar": "PARKIR BERTINGKAT",
+      "visual": "Cross-section: Tebe digs and stacks parking decks below and beside the mall, ramps spiraling down.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 64,
+      "bab": 4,
+      "pembicara": "tebe",
+      "chip": "MASALAH: SLOT KOSONG DI MANA?",
+      "narasi": "Beres? Belum. Sekarang orang muter-muter nyari slot kosong.",
+      "teks_layar": "MUTER-MUTER",
+      "visual": "Top-down basement: a car's path drawn as a messy scribble looping between full rows.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 65,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Basement satu penuh. Basement dua penuh. Bensin tinggal setengah.",
+      "teks_layar": "PENUH, PENUH",
+      "visual": "Tebe driving a small car down ramps, each level shows FULL rows; fuel gauge needle drops to half.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 66,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Kamu muter tiga kali, lewat mobil yang sama terus.",
+      "teks_layar": "MOBIL YANG SAMA",
+      "visual": "Tebe passes the same pink car three times; the pink car's driver waves at him each time, Tebe's eye twitches.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 67,
+      "bab": 4,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: LAMPU DI SLOT",
+      "narasi": "Jadi di atas tiap slot, kamu pasang lampu kecil.",
+      "teks_layar": "LAMPU DI ATAS SLOT",
+      "visual": "Tebe on a ladder fixes a small round light on the ceiling above each parking slot, row after row.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 68,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Hijau artinya kosong. Merah artinya udah ada mobil.",
+      "teks_layar": "HIJAU = KOSONG",
+      "visual": "Row of slots: green lights above empty slots, red above occupied ones; a car parks and its light flips green to red.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 69,
+      "bab": 4,
+      "pembicara": "nadia",
+      "narasi": "Pasti ada pegawai yang mencetin lampunya satu-satu!",
+      "teks_layar": "PEGAWAI MENCETIN?",
+      "visual": "Nadia's thought bubble: an exhausted attendant running with a ladder from slot to slot pressing light switches.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 70,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Kasihan banget. Ribuan slot, dipencetin satu orang.",
+      "teks_layar": "KASIHAN BANGET",
+      "visual": "The imagined attendant collapses on the floor panting, ladder on top of him, endless rows of slots behind.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 71,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Yang kerja itu sensor kecil, nempel di atas tiap slot.",
+      "teks_layar": "SENSOR KECIL",
+      "visual": "Zoom to the ceiling above one slot: a small sensor box next to the light, highlighted.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 72,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Dia nembak bunyi yang nggak kedengeran ke bawah.",
+      "teks_layar": "BUNYI NGGAK KEDENGERAN",
+      "visual": "Faint sound-wave rings travel down from the sensor toward the empty floor; Tebe cups his ear and hears nothing.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 73,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Bunyinya mantul kena atap mobil. Lampunya langsung merah.",
+      "teks_layar": "MANTUL → MERAH",
+      "visual": "A car rolls in; the rings bounce off its roof back up to the sensor; the light above flips to red.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 74,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Semua sensor lapor ke satu otak, yang ngitung sisa slot.",
+      "teks_layar": "NGITUNG SISA SLOT",
+      "visual": "Glowing lines run from every sensor along the ceiling to one small control box with a counting display.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 75,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Angkanya muncul di papan dekat pintu masuk.",
+      "teks_layar": "PAPAN SISA SLOT",
+      "visual": "At the car park entrance, an LED board counts down as cars enter; Tebe's car pulls in confidently.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 76,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya sistem pemandu parkir.",
+      "teks_layar": "PEMANDU PARKIR",
+      "visual": "Wide shot of the basement: a sea of green and red dots, Tebe parks in a green slot first try.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K4"
+      ]
+    },
+    {
+      "no": 77,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Tapi jujur aja, tetap ada mal yang bikin kita nyasar.",
+      "teks_layar": "TETAP NYASAR",
+      "visual": "Tebe exits the elevator into an identical-looking basement maze, signs pointing in all directions.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 78,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Mal mana di kotamu yang parkirnya paling bikin pusing?",
+      "teks_layar": "PARKIR PALING PUSING?",
+      "visual": "Tebe turns to camera holding a car key, eyebrows raised, a question mark over a stylized basement map.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 79,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Aku sih pernah lupa parkir di lantai berapa. Dua kali.",
+      "teks_layar": "LUPA PARKIR 2X",
+      "visual": "Tebe pressing his car key, the car beeps far away on a different floor; he holds up two fingers, embarrassed.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 80,
+      "bab": 4,
+      "pembicara": "tebe",
+      "narasi": "Oke, mobil aman. Tapi ada satu hal yang bisa bikin mal jadi bahaya.",
+      "teks_layar": "BISA BAHAYA",
+      "visual": "Camera rises from the basement up through the floors to a food court kitchen; a small flame flickers on a stove.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 81,
+      "bab": 5,
+      "pembicara": "tebe",
+      "chip": "MASALAH: API DI DAPUR",
+      "narasi": "Di warung makan lantai tiga, wajan kelupaan di atas kompor.",
+      "teks_layar": "WAJAN KELUPAAN",
+      "visual": "A food stall kitchen on floor 3: the cook is distracted by a customer, a wok with oil sits on a high flame.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 82,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Minyaknya kepanasan. WUSH! Apinya naik nyentuh langit-langit.",
+      "teks_layar": "WUSH!",
+      "visual": "The wok flares up, flames lick the ceiling, comic WUSH shape, the cook jumps back.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 83,
+      "bab": 5,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: KERAN DI ATAS",
+      "narasi": "Jadi di langit-langit, kamu pasang keran air kecil-kecil.",
+      "teks_layar": "KERAN DI ATAS",
+      "visual": "Rewind effect, then Tebe on a ladder installs small sprinkler heads along a water pipe across the ceiling.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 84,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Tiap keran disumbat kaca kecil, isinya cairan.",
+      "teks_layar": "KACA BERISI CAIRAN",
+      "visual": "Macro close-up of one sprinkler head: a tiny glass bulb filled with red liquid plugging the nozzle.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 85,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Kena panas api, cairannya memuai. KREK! Kacanya pecah.",
+      "teks_layar": "KREK!",
+      "visual": "Heat waves rise to the bulb, the liquid swells, a bubble shrinks, glass cracks and shatters in slow motion.",
+      "maskot": false,
+      "jenis_visual": "klip",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 86,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Kerannya kebuka, air langsung nyiram api di bawahnya.",
+      "teks_layar": "LANGSUNG NYIRAM",
+      "visual": "Water sprays down in a cone onto the burning wok, steam puffs, flames shrink.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 87,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Nggak perlu ada yang mencet tombol. Dia nyala sendiri.",
+      "teks_layar": "NYALA SENDIRI",
+      "visual": "A big red button on the wall with nobody near it; the sprinkler keeps spraying on its own.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 88,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Yang kacanya merah, pecah di sekitar enam puluh delapan derajat.",
+      "teks_layar": "MERAH ±68°C",
+      "visual": "A red glass bulb beside a cartoon thermometer rising to 68°C, the bulb cracking right at the mark.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 89,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya sprinkler.",
+      "teks_layar": "SPRINKLER",
+      "visual": "Clean hero shot of a sprinkler head on the ceiling, Tebe giving it a small salute.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 90,
+      "bab": 5,
+      "pembicara": "nadia",
+      "narasi": "Terus semua sprinklernya nyembur bareng, kayak di film!",
+      "teks_layar": "KAYAK DI FILM?",
+      "visual": "Nadia's thought bubble: a movie scene where every sprinkler in the whole mall sprays at once, shoppers soaked, mannequins dripping.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 91,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Kalau gitu, satu wajan gosong bikin seluruh mal kebanjiran.",
+      "teks_layar": "SEMUA KEBANJIRAN",
+      "visual": "In the bubble, water fills the atrium, a shopper floats by on an inflatable ring holding shopping bags.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 92,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Aslinya nggak gitu. Tiap kepala sprinkler kerja sendiri-sendiri.",
+      "teks_layar": "KERJA SENDIRI",
+      "visual": "Bubble pops; real cross-section: a ceiling row of sprinkler heads, each with its own small bulb.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K6"
+      ]
+    },
+    {
+      "no": 93,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Cuma yang kena panas di atas api yang pecah.",
+      "teks_layar": "CUMA DI ATAS API",
+      "visual": "Only the one head directly above the wok is spraying; the heat circle highlights it.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K6"
+      ]
+    },
+    {
+      "no": 94,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Sprinkler di toko sebelah tetap rapat. Bajunya tetap kering.",
+      "teks_layar": "TOKO SEBELAH KERING",
+      "visual": "Camera pans to the clothing shop next door: its sprinkler bulbs intact, clothes dry, shopkeeper sipping tea.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K6"
+      ]
+    },
+    {
+      "no": 95,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Yang basah cuma bagian yang ada apinya.",
+      "teks_layar": "BASAH CUMA DI SITU",
+      "visual": "Top-down: one small wet blue circle around the stall, the rest of the floor dry.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K6"
+      ]
+    },
+    {
+      "no": 96,
+      "bab": 5,
+      "pembicara": "nadia",
+      "narasi": "Berarti kalau ada yang ngerokok, nyembur juga?",
+      "teks_layar": "ROKOK BIKIN NYEMBUR?",
+      "visual": "Nadia points worriedly at a smoke puff drifting up toward a sprinkler head.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K7"
+      ]
+    },
+    {
+      "no": 97,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Nggak. Asap doang nggak bikin sprinkler nyala. Harus panas.",
+      "teks_layar": "HARUS PANAS",
+      "visual": "Smoke swirls around the bulb, the bulb stays intact; a heat wave arrives and only then the bulb glows.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K7"
+      ]
+    },
+    {
+      "no": 98,
+      "bab": 5,
+      "pembicara": "nadia",
+      "narasi": "Ooh… ternyata begitu.",
+      "teks_layar": "OOH…",
+      "visual": "Nadia close-up, eyes wide, slow nod, finger on her chin.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 99,
+      "bab": 5,
+      "pembicara": "tebe",
+      "narasi": "Api beres. Tapi gimana kalau yang mati justru listriknya?",
+      "teks_layar": "LISTRIK MATI?",
+      "visual": "Tebe relaxes; above him a ceiling light flickers ominously.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 100,
+      "bab": 6,
+      "pembicara": "tebe",
+      "chip": "MASALAH: PLN PADAM",
+      "narasi": "Malam Minggu, mal lagi penuh. Tiba-tiba, PLN padam.",
+      "teks_layar": "PLN PADAM",
+      "visual": "Busy Saturday night atrium; power line outside sparks; all lights cut to black with a THUNK.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 101,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Gelap total. Orang nabrak manekin, anak kecil mulai nangis.",
+      "teks_layar": "GELAP TOTAL",
+      "visual": "Dark blue silhouettes: a shopper bumps into a mannequin and screams, a child cries, only eyes visible.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 102,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Kasir panik, mesin kasir mati, antrean bubar.",
+      "teks_layar": "KASIR MATI",
+      "visual": "Cashier tapping a dead register in the dark, queue scattering.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 103,
+      "bab": 6,
+      "pembicara": "nadia",
+      "narasi": "Tenang! Semua nyalain senter HP aja!",
+      "teks_layar": "SENTER HP?",
+      "visual": "Nadia holds her phone flashlight up high like a hero, beam lighting her face.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 104,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Ribuan senter nyorot ke segala arah. Malah tambah silau.",
+      "teks_layar": "TAMBAH SILAU",
+      "visual": "Hundreds of phone beams crisscross wildly, people shield their eyes, Tebe squints blinded.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 105,
+      "bab": 6,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: MESIN LISTRIK SENDIRI",
+      "narasi": "Jadi kamu siapin mesin listrik sendiri di gedungmu.",
+      "teks_layar": "MESIN LISTRIK SENDIRI",
+      "visual": "Cross-section: Tebe rolls a big diesel generator into a machine room of the mall.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8"
+      ]
+    },
+    {
+      "no": 106,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya genset. Tapi genset nggak boleh nunggu dinyalain orang.",
+      "teks_layar": "GENSET",
+      "visual": "The generator sits silent; a sleepy guard dozes next to its start switch.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8"
+      ]
+    },
+    {
+      "no": 107,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Jadi kamu pasang sakelar otomatis yang terus ngawasin listrik PLN.",
+      "teks_layar": "SAKELAR OTOMATIS",
+      "visual": "Tebe installs a cabinet between the PLN cable and the generator; a small eye icon on it watches the PLN line.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8"
+      ]
+    },
+    {
+      "no": 108,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Begitu PLN putus, sakelarnya ngerasa. Gensetnya langsung dinyalain.",
+      "teks_layar": "LANGSUNG NYALA",
+      "visual": "PLN line goes dark; the cabinet's eye blinks red; the generator coughs and roars to life, smoke puff.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8"
+      ]
+    },
+    {
+      "no": 109,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Terus aliran listriknya dipindah ke genset. Tanpa tangan manusia.",
+      "teks_layar": "TANPA TANGAN",
+      "visual": "A big switch inside the cabinet flips by itself from PLN to generator; the sleeping guard does not even wake up.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8"
+      ]
+    },
+    {
+      "no": 110,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Standar keselamatan yang banyak dipakai: nggak sampai sepuluh detik.",
+      "teks_layar": "< 10 DETIK",
+      "visual": "A stopwatch on screen running 1, 2, 3... lights start returning before it reaches 10.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8"
+      ]
+    },
+    {
+      "no": 111,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Tapi sepuluh detik gelap tetap lama. Jadi kamu tambah satu lagi.",
+      "teks_layar": "TAMBAH SATU LAGI",
+      "visual": "Back in the dark atrium, the stopwatch ticks slowly, a shopper trips over a bench; Tebe holds up one finger.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 112,
+      "bab": 6,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: BATERAI SENDIRI",
+      "narasi": "Lampu darurat dan tanda EXIT bawa baterai sendiri.",
+      "teks_layar": "BATERAI SENDIRI",
+      "visual": "See-through view of an emergency light and a green exit sign on the wall, each with a small battery inside.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K9"
+      ]
+    },
+    {
+      "no": 113,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Begitu listrik putus, mereka langsung nyala dari baterainya.",
+      "teks_layar": "LANGSUNG NYALA",
+      "visual": "Power cuts again; instantly the emergency lights and exit signs glow, batteries pulsing.",
+      "maskot": false,
+      "jenis_visual": "klip",
+      "klaim": [
+        "K9"
+      ]
+    },
+    {
+      "no": 114,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Jalan keluar tetap kelihatan, walaupun lampu toko mati semua.",
+      "teks_layar": "JALAN KELUAR TERANG",
+      "visual": "Dark shops on both sides, but a lit corridor path leads to the glowing exit sign; shoppers walk calmly along it.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K9"
+      ]
+    },
+    {
+      "no": 115,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Makanya mal hampir nggak pernah gelap lama.",
+      "teks_layar": "HAMPIR NGGAK GELAP",
+      "visual": "Callback to the teaser shot from the start: the dark atrium, now lights come back in a wave floor by floor.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8",
+        "K9",
+        "K10"
+      ]
+    },
+    {
+      "no": 116,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Cahayanya memang dirancang balik dalam hitungan detik.",
+      "teks_layar": "BALIK DALAM DETIK",
+      "visual": "Tebe standing in the re-lit atrium, cowlick flips to '!', crowd relieved.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K8",
+        "K10"
+      ]
+    },
+    {
+      "no": 117,
+      "bab": 6,
+      "pembicara": "tebe",
+      "narasi": "Tapi lampu nyala belum cukup. Ribuan orang masih harus keluar.",
+      "teks_layar": "HARUS KELUAR",
+      "visual": "A fire alarm bell on the wall starts shaking; the crowd freezes and looks around.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 118,
+      "bab": 7,
+      "pembicara": "tebe",
+      "chip": "MASALAH: RIBUAN ORANG KELUAR",
+      "narasi": "Alarm kebakaran bunyi. Orang-orang lari ke eskalator dan lift.",
+      "teks_layar": "LARI KE LIFT",
+      "visual": "Cross-section: crowds rush toward escalators and pile up at the elevator doors.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 119,
+      "bab": 7,
+      "pembicara": "nadia",
+      "narasi": "Ya iyalah, naik lift biar cepat!",
+      "teks_layar": "NAIK LIFT?",
+      "visual": "Nadia presses the elevator button repeatedly, confident.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 120,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Nah, ini bahayanya. Lift bisa berhenti di lantai yang kebakaran.",
+      "teks_layar": "LIFT BISA BERHENTI",
+      "visual": "Elevator shaft cross-section: the car stops at a smoky floor, doors open onto haze; Tebe pulls Nadia back by the sleeve.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 121,
+      "bab": 7,
+      "pembicara": "tebe",
+      "chip": "SOLUSI: TANGGA DARURAT",
+      "narasi": "Jadi kamu bikin tangga khusus, dindingnya tahan api.",
+      "teks_layar": "TANGGA TAHAN API",
+      "visual": "Tebe builds a separate staircase shaft at the edge of the building with thick walls, shown in cross-section.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 122,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Pintunya nutup rapat, biar asap nggak ikut masuk.",
+      "teks_layar": "ASAP TERTAHAN",
+      "visual": "A heavy door swings shut; grey smoke on the corridor side hits the door and stops, the stairwell stays clear.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 123,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Nggak ada eskalator, nggak ada toko. Cuma buat keluar.",
+      "teks_layar": "CUMA BUAT KELUAR",
+      "visual": "Plain bright stairwell going down floor after floor, no shops, just arrows pointing down.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 124,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Ini namanya tangga darurat. Jalannya ikutin tanda EXIT hijau.",
+      "teks_layar": "TANGGA DARURAT",
+      "visual": "Green exit signs light up in a chain leading from the shop corridor to the stairwell door.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 125,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Anehnya, banyak pengunjung mal nggak tahu tangga itu ada di mana.",
+      "teks_layar": "NGGAK TAHU DI MANA",
+      "visual": "Shoppers walk past the stairwell door every day without noticing it, a tiny spotlight on the forgotten door.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 126,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Jadi kalau alarm bunyi, ikuti rambu EXIT dan arahan petugas.",
+      "teks_layar": "IKUTI EXIT & PETUGAS",
+      "visual": "A calm security officer waves people toward the green exit sign; Tebe and Nadia follow in line.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K16"
+      ]
+    },
+    {
+      "no": 127,
+      "bab": 7,
+      "pembicara": "tebe",
+      "chip": "BONUS: TOKO BESAR DI UJUNG",
+      "narasi": "Satu rahasia terakhir. Toko-toko besar sering ditaruh di ujung.",
+      "teks_layar": "TOKO BESAR DI UJUNG",
+      "visual": "Top-down floor plan: two big anchor stores glow at the far ends of a long corridor lined with small shops.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K14"
+      ]
+    },
+    {
+      "no": 128,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Buat sampai ke sana, kamu lewat toko-toko lain dulu.",
+      "teks_layar": "LEWAT TOKO LAIN",
+      "visual": "A dotted path from the entrance to the big store passes every small shop window, each lighting up as Tebe walks by.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K14"
+      ]
+    },
+    {
+      "no": 129,
+      "bab": 7,
+      "pembicara": "tebe",
+      "narasi": "Persis kayak eskalator tadi. Mal jago banget bikin kamu jalan.",
+      "teks_layar": "MAL BIKIN KAMU JALAN",
+      "visual": "Split screen: the zig-zag escalator path and the anchor-store path, both drawn with the same dotted line; Tebe's step counter spinning.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K2",
+        "K14"
+      ]
+    },
+    {
+      "no": 130,
+      "bab": 8,
+      "pembicara": "tebe",
+      "chip": "KAMU YANG BIKIN: MAL",
+      "narasi": "Coba lihat. Dari terpal di lapak kehujanan, kamu udah bikin semuanya.",
+      "teks_layar": "DARI TERPAL",
+      "visual": "Camera pulls back from the tiny blue tarp stall (now inside the mall ground floor as a memorial) to the full mall cross-section.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 131,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Eskalator, AC air dingin, parkir berlampu, sprinkler, genset, tangga darurat.",
+      "teks_layar": "6 SOLUSI",
+      "visual": "Each system lights up in the cross-section in sequence with a pop: escalators, blue pipes, green/red slots, sprinkler heads, generator, stairwell.",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 132,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Satu masalah, satu solusi, terus muncul masalah baru.",
+      "teks_layar": "MASALAH → SOLUSI",
+      "visual": "Quick domino chain: each fallen domino reveals a new problem icon (rain, stairs, heat, car, fire, darkness).",
+      "maskot": false,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 133,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Mal itu kayak kota kecil yang kamu masuki tiap weekend.",
+      "teks_layar": "KOTA KECIL",
+      "visual": "The mall cross-section morphs into a tiny city: streets as corridors, power plant as generator room, rivers as pipes; Tebe walks in with a shopping bag.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 134,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Lain kali ngemal, coba lirik ke langit-langit.",
+      "teks_layar": "LIRIK KE ATAS",
+      "visual": "Tebe and Nadia on an escalator both tilt their heads up toward the ceiling.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 135,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Kalau ada kaca kecil di ujung keran, sekarang kamu tahu dia lagi nunggu apa.",
+      "teks_layar": "NUNGGU PANAS",
+      "visual": "Point of view up at the ceiling: a tiny red sprinkler bulb glints; Tebe winks at it.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": [
+        "K5"
+      ]
+    },
+    {
+      "no": 136,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Berikutnya, kita bikin rumah yang nggak ambruk waktu gempa.",
+      "teks_layar": "RUMAH TAHAN GEMPA",
+      "visual": "Teaser: Tebe outside with a hard hat in front of a small house frame; the ground shakes and the frame sways, cut before the result.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    },
+    {
+      "no": 137,
+      "bab": 8,
+      "pembicara": "tebe",
+      "narasi": "Menurutmu, rumah tahan gempa itu kita mulai dari bagian mana dulu?",
+      "teks_layar": "MULAI DARI MANA?",
+      "visual": "Tebe looks at the camera holding a brick in one hand and a bamboo pole in the other, cowlick back to '?'. End screen area free on the right.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "klaim": []
+    }
   ]
 }
