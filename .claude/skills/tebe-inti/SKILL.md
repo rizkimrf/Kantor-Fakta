@@ -2,6 +2,14 @@
 name: tebe-inti
 description: Inti merek & aturan wajib channel Ternyata Begitu (penonton, Tebe, gaya, gerbang mutu). Baca sekali di awal setiap tugas konten sebelum skill peran.
 ---
+
+## HEMAT KUOTA (Bos 30 Nov 2026 19.33) — MENGALAHKAN aturan lain di semua file bila bertentangan
+Kualitas tetap terbaik; yang dipangkas hanya kerja AI yang berulang.
+1. **Video panjang maksimal 1 per minggu** (mesin `scripts/rakit_panjang.py` sudah jadi — pakai ulang, jangan dibangun ulang). Bila kuota menipis: Shorts 1/hari tetap jalan, video panjang digeser ke akhir pekan dan dilaporkan.
+2. **Cetakan Shorts tetap:** Kiki memakai cetakan `studio-aset/cetakan-shorts/` (set, gerak Tebe & Nadia, chip bab, transisi, outro) dan hanya mengisi naskah, aset objek baru, dan waktu. Dilarang menulis ulang animasi/mesin dari nol. Cetakan dibuat SEKALI dari video yang sudah lulus (S-1 eskalator / cegukan); setiap perbaikan cetakan berlaku untuk semua video berikutnya. Perbaikan kemulusan maks 2 putaran per video; lewat itu → laporkan, jangan terus mengulang.
+3. **Alur dipadatkan:** `lembar_tim.md` + paraf 5 orang DIHAPUS (tidak wajib lagi). Tahap `cek_seo` DIGABUNG ke `pilih`: Rudi menulis `seo.md` lengkap (kata kunci, judul, caption, arahan suara) sebelum naskah, lalu naskah langsung ke `cek_fakta` Ken (Ken sekalian mencocokkan dengan `seo.md`). Serah-terima cukup lewat `status.json` + `riwayat`. Agent lain tidak dipanggil hanya untuk "memberi masukan".
+Tetap wajib: riset READY + tabel klaim, cek_standar LULUS, cek fakta Ken, cek_mulus LULUS, QC Dimas PASS, persetujuan Bos.
+
 # Tebe Inti — 1 halaman yang wajib diingat semua orang
 **Misi:** konten yang ditonton sampai habis, dibagikan, diingat. Urutan nilai: benar → jelas → menarik → mudah ditemukan.
 **Penonton:** Indonesia 17–35 th, suka "wah, baru tahu". Tidak kekanakan, tidak menggurui.
