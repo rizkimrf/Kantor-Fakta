@@ -45,7 +45,7 @@ for cid in sorted(set(yt) | set(tt) | set(ig) | set(fb)):
     tv = angka(t.get("views"))
     video.append({
         "content_id": cid, "judul": judul or cid, "format": y.get("format") or t.get("format") or "",
-        "umur_jam": angka(y.get("umur_jam") or t.get("umur_jam")), "diiklankan": bool(s.get("diiklankan")),
+        "umur_jam": angka(y.get("umur_jam") or t.get("umur_jam")), "diiklankan": bool(s.get("diiklankan")), "diiklankan_tiktok": bool(s.get("diiklankan_tiktok")),
         "yt": {"views": yv, "persen_ditonton": angka(y.get("persen_ditonton")), "rata_dtk": angka(y.get("rata_durasi_dtk")),
                "subs_per_1000": per_seribu(angka(y.get("subscriber_didapat")), yv), "share_per_1000": per_seribu(angka(y.get("share")), yv),
                "komentar": angka(y.get("komentar"))},
@@ -56,7 +56,7 @@ for cid in sorted(set(yt) | set(tt) | set(ig) | set(fb)):
 
 
 def median(kunci, sub="yt"):
-    xs = [v[sub][kunci] for v in video if v[sub][kunci] is not None and not v["diiklankan"] and (v["umur_jam"] or 0) >= 24]
+    xs = [v[sub][kunci] for v in video if v[sub][kunci] is not None and not v["diiklankan"] and not (sub == "tiktok" and v["diiklankan_tiktok"]) and (v["umur_jam"] or 0) >= 24]
     return round(statistics.median(xs), 1) if xs else None
 
 
