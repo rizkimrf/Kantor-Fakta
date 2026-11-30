@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "topik": "l 1 kamu yang bikin mal",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "panjang",
@@ -59,6 +59,13 @@
       "waktu": "2026-11-30T19:30+08:00",
       "siapa": "Bos (chat)",
       "teks": "Slot 19.00 Sen terlewat; Bos: tayang besok saja → Sel 1 Des 19.00 WITA, unggah manual."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-11-30T20:10+08:00",
+      "catatan": "review.md Ken LULUS + qc.md Dimas PASS (SHA256 4c5a6fa7…). Kantor Visual: pratinjau 480p (pemutar) + 9 bagian byte video asli 1080p (digabung tombol 'Unduh video ASLI'). Tayang Sel 1 Des 19.00, unggah manual Bos."
     }
   ],
   "masalah": null,
@@ -67,5 +74,28 @@
   "pilar": "Benda & kebiasaan sehari-hari",
   "jadwal_tayang": "2026-12-01T19:00:00+08:00",
   "agen": null,
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "video_asset_id": "4b518377a35b14f6c7d81f9929c255e7",
+  "video_url": "/_blob/4b518377a35b14f6c7d81f9929c255e7",
+  "thumb_asset_id": "f5b060cf1be145e67bd4fa71817de7a0",
+  "thumb_url": "/_blob/f5b060cf1be145e67bd4fa71817de7a0",
+  "video_bagian": [
+    "/_blob/2c9e79a2026f97a302759f163ab1613e",
+    "/_blob/8bb2e94451b3b3c1f526f3677dc4c594",
+    "/_blob/2d87ec6efede3c147e8b14b64ac455cb",
+    "/_blob/47ef8a319d10ade80da0f21b6fab410a",
+    "/_blob/59ab5bec4691186ae73898b2300f7845",
+    "/_blob/bd599f091d0036248a5a868567e55c53",
+    "/_blob/00948a8a9a77b187d678a1f3c4898712",
+    "/_blob/8983d43feb1f133b93b8b329a8f6b128",
+    "/_blob/2bf2cb0275941cccaf2f3408e800f57c"
+  ],
+  "video_mb": 143,
+  "durasi": "8:53",
+  "sha256_final": "4c5a6fa7d848cf18deab7f7ea85e8c8e786677621a31006790a651b8e8bd1c2f",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    }
+  }
 }

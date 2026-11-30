@@ -1,13 +1,18 @@
-KEPUTUSAN: BELUM — DRAF TAHAP 1 (Dimas, 30 Nov ±16.20 WITA; keputusan final menunggu render final + cek_mulus)
-SHA256: belum dikunci (render sementara yang diaudit: 508ba88d52de7d4d1614c145016f0c283cc5762f2cc49ffee1b9224dfad69f1e, 532,7 dtk, 1920x1080 30 fps)
-KEPATUHAN: REVISI — panduan/kebijakan-youtube.md diperiksa 19 Nov 2026 (11 hari, masih berlaku)
-CQS (diagnostik, BUKAN syarat lulus): akurasi 16/20 (klaim inti K1–K9, K11 ≥2 sumber; sprinkler di atas wajan minyak menyesatkan) · ide 13/15 (tema & set mal baru, jembatan S-1 eskalator wajar) · naskah & cerita 21/25 (rantai masalah→solusi rapat, nada kawan, Nadia lucu) · visual & editing UNKNOWN (render belum final) · kemasan 12/15 (judul jujur, sampul "MAL KOK NGGAK GELAP?" dibayar di bab 6) · teknis UNKNOWN (cek_mulus tahap 2)
-Fakta: semua kalimat naskah_baca.txt sesuai riset.md; K15, eskalator saat padam, genset→AC, angka parkir/lantai/tenant, tahun mal TIDAK dipakai; K8 "standar yang banyak dipakai", K10 "hampir… lama" ter-hedge. cek_fakta.md Ken konsisten. cek_standar.py: "video panjang, resep Shorts tidak berlaku".
-Aset: musik belanja-ceria + 26 SFX = sintesis sendiri (aset/sfx/SUMBER.md + scripts/buat_*.py); studio-aset/aset-mal.js SVG orisinal, tanpa gambar luar/merek; TP diberi label "ilustrasi". Label AI = true di unggah.json. Deskripsi 00:00 + 8 bab cocok dengan sambungan 90/168/236/312/380/448/492.
-TEMUAN
-1. [PENGHALANG keselamatan] ±317–345 dtk (kalimat 83–88): api WAJAN MINYAK lalu sprinkler menyiram AIR dan api padam — mengajarkan air memadamkan minyak terbakar (berbahaya; tak ada di riset). Perbaikan tanpa suara baru: ganti visual sumber api jadi kardus/korsleting di gudang toko, ATAU tambah teks layar ±4 dtk "Minyak terbakar di rumah? JANGAN disiram air — matikan kompor, tutup wajan." → Kiki (teks: Putri, sumber 2 lembaga pemadam: Laras).
-2. [REVISI] aset_manifest.md TIDAK ADA di folder (wajib). Daftar musik, 26 SFX (+skrip pembuatnya), studio-aset, suara ElevenLabs Tebe+Nadia, font Poppins → Kiki. klang.wav & tok.wav belum tercatat di aset/sfx/SUMBER.md (skrip ada: buat_sfx_nyamuk.py, buat_sfx_suara.py) → Kiki.
-3. [Minor] K14 "toko besar di ujung" (kalimat 129) & K16 "banyak pengunjung nggak tahu tangga darurat" (127) hanya 1 sumber independen; sudah ter-hedge "sering/banyak". Tambah 1 sumber atau terima sebagai klaim sampingan → Laras. Catatan: semua verifikasi Laras dari ringkasan pencarian (WebFetch diblokir) — risiko sisa kecil.
-4. [Saran] Komentar tersemat menyebut Sency/PIK/TP dalam konteks "paling bikin pusing" — cukup "mal di kotamu" agar tak terkesan menjelekkan merek → Rudi.
-5. [Saran] dtk 0–3 hampir diam (Tebe berdiri di bawah terpal); naskah menjanjikan Tebe mengikat terpal → beri aksi ikat/tarik tali sejak frame 0 → Kiki.
-Tahap 2 (belum): cek_mulus render final · frame tiap 10 dtk + 10 dtk tiap sambungan · ditonton penuh · kunci SHA256.
+KEPUTUSAN: PASS
+SHA256: 4c5a6fa7d848cf18deab7f7ea85e8c8e786677621a31006790a651b8e8bd1c2f
+KEPATUHAN: CLEAR — panduan/kebijakan-youtube.md diperiksa 19 Nov 2026 (12 hari, masih berlaku)
+CQS (diagnostik, BUKAN syarat lulus): akurasi 18/20 (klaim inti K1–K9, K11 ≥2 sumber; K14/K16-kebiasaan 1 sumber tapi ter-hedge) · ide 13/15 (tema & set mal baru; bab eskalator sengaja setema Shorts S-1) · naskah & cerita 21/25 (rantai masalah→solusi rapat, nada kawan, Nadia 7x; 3 dtk awal masih tenang) · visual & editing 17/20 (8 set berbeda, mekanisme diperagakan, sambungan mulus) · kemasan 12/15 (judul jujur, sampul "MAL KOK NGGAK GELAP?" dibayar di bab 6) · teknis 5/5 (cek_mulus LULUS, tanpa galat dekode)
+Ditonton penuh: ya — cara jujur: seluruh 532,7 dtk didekode berurutan sekali (ffmpeg, video+audio): 0 galat dekode, 0 layar hitam ≥0,3 dtk, 0 gambar beku ≥2,5 dtk, 0 hening ≥1,2 dtk; isi dilihat lewat lembar frame tiap 10 dtk (53 frame) + 4 fps di 3 dtk pertama. Bukan ditonton manusia secara real-time.
+Sambungan bab (dicek 10 dtk, 1 fps): 90 · 168 · 236 · 312 · 380 · 448 · 492 dtk — semuanya bersambung tanpa frame hitam/lompat/glitch; chip bab ganti tepat.
+cek_mulus.py (dijalankan Dimas pada render ini): LULUS, 92 transisi. cek_standar.py: video panjang, resep Shorts tidak berlaku (diganti pembacaan manual).
+Fakta: semua kalimat sesuai riset.md; K15, eskalator saat padam, genset→AC, angka parkir/lantai/tenant, tahun mal TIDAK dipakai; K8 "standar yang banyak dipakai", K10 "hampir… lama" ter-hedge.
+Aset: aset_manifest.md lengkap; musik belanja-ceria + 26 SFX sintesis sendiri (klang & tok kini tercatat di aset/sfx/SUMBER.md); SVG orisinal, TP berlabel "ilustrasi"; narasi ElevenLabs berlisensi. label_ai = true.
+Paket: judul jujur; deskripsi 00:00 + 8 bab cocok dengan sambungan; komentar tersemat netral (tanpa nama mal); jadwal 1 Des 19.00.
+TEMUAN TAHAP 1 — semua terpenuhi
+1. Keselamatan minyak terbakar: teks "Minyak terbakar di rumah? JANGAN disiram air. Matikan kompor, tutup wajan." tampil ±332–338 dtk, terbaca di atas peragaan → BERES (Kiki).
+2. aset_manifest.md + SUMBER.md → BERES (Kiki). 4. Komentar tersemat netral → BERES (Rudi).
+SISA (tidak menghalangi, untuk video berikutnya)
+- 3 dtk pertama: Tebe masih hampir diam di bawah terpal; video panjang berikutnya buka dengan aksi besar sejak frame 0 → Kiki.
+- K14 & K16 (kalimat naskah 129 "toko besar di ujung" dan 127 "banyak pengunjung nggak tahu tangga") baru 1 sumber independen; tambahkan sumber kedua di riset.md untuk arsip → Laras.
+- Sekilas Tebe terpotong di tepi kiri saat bab 4 (lampu di slot, _kerja/cek_zona_aman.jpg); kecil, bukan wajah tertutup → Kiki, catatan saja.
+Catatan: status.json TIDAK diubah Dimas (kontrak koordinasi: Dimas hanya mengubah qc.md) → Ken memindahkan ke menunggu_persetujuan.
