@@ -51,7 +51,22 @@ for (const b of BAB) {
   (F.efek || []).forEach((e) => EFEK.push({ ...e, t: b.a + e.u }));
 }
 window.EFEK = EFEK;
-const SUB = KP.teks(W, { maks: 4, tekan: [] });
+// Subtitle memakai ejaan tulis (naskah suara memakai ejaan bunyi: "pe el en" → PLN, "a se" → AC, dst.). Animasi bab tetap memakai W asli.
+const EJAAN = [[["pe", "el", "en"], "PLN"], [["a", "se"], "AC"], [["ha", "pe"], "HP"], [["senayan", "siti"], "Senayan City"], [["pik", "evenyu"], "PIK Avenue"],
+  [["besmen"], "Basement"], [["eksit"], "exit"], [["wiken"], "weekend"]];
+function ejaanTulis(L) {
+  const bersih = (s) => String(s).toLowerCase().replace(/[^a-z]/g, ""), out = [];
+  for (let i = 0; i < L.length; i++) {
+    let cocok = null;
+    for (const [pola, ganti] of EJAAN) if (pola.every((p, j) => L[i + j] && bersih(L[i + j].kata) === p)) { cocok = [pola.length, ganti]; break; }
+    if (!cocok) { out.push(L[i]); continue; }
+    const akhir = L[i + cocok[0] - 1], tanda = (String(akhir.kata).match(/[.,!?…]+$/) || [""])[0];
+    let teks = cocok[1]; if (/^[A-Z][a-z]/.test(L[i].kata) && /^[a-z]/.test(teks)) teks = teks[0].toUpperCase() + teks.slice(1);
+    out.push({ ...L[i], kata: teks + tanda, selesai: akhir.selesai }); i += cocok[0] - 1;
+  }
+  return out;
+}
+const SUB = KP.teks(KP.waktu(ejaanTulis(window.WAKTU_KATA || []), []), { maks: 4, tekan: [] });
 window.render = function (T) {
   document.getElementById("V").innerHTML = KP.komposisi(T, ADEGAN)
     + KP.chipBab(T, CHIP) + KP.subtitle(T, SUB, { durasi: window.DURASI }) + KP.watermark(T, 1 - lin(T, window.DURASI - 20, window.DURASI - 19.5))

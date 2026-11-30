@@ -180,7 +180,7 @@
     if (T < b) { x = lerp(-200, 1700, halus(lin(T, a, b)) * 0.6 + lin(T, a, b) * 0.4); y = Y1; }
     else if (T < c2) { const k = halus(lin(T, b, c2)); x = lerp(1700, 2000, Math.sin(k * Math.PI / 2)); y = lerp(Y1, Y2, k); ar = k > 0.5 ? -1 : 1; }
     else { x = lerp(2000, 200, halus(lin(T, c2, d))); y = Y2; ar = -1; }
-    const cam = { cx: Math.min(1700, Math.max(560, x)), cy: (y + (T > b && T < c2 ? 0 : 0)) - 140, z: 1.25 };
+    const cam = { cx: Math.min(1700, Math.max(560, x)), cy: y - 200, z: 1.2 };
     let s = `<rect x="-800" y="-400" width="3600" height="1800" fill="#2C3150"/>`;
     s += deck(900, Y1, 1, T, { n: 8, isi, label: "B1", benih: 1 }) + deck(900, Y2, 1, T, { n: 8, isi, label: "B2", benih: 4 });
     s += `<path d="M1900 ${Y1} Q2050 ${(Y1 + Y2) / 2} 1950 ${Y2}" fill="none" stroke="${C.plat}" stroke-width="30"/>`;
@@ -354,7 +354,7 @@
   // P15 lupa parkir di lantai berapa (dua kali)
   const tebeP15 = animAbs([{ t: t.aku - 0.3, pose: "menjelaskan", bicara: [t.aku, t.dua + 1.0] }, { t: t.lupa, pose: "berpikir" }, { t: t.berapa, pose: "bingung" }, { t: t.dua - 0.1, pose: "angkatBahu" }], 15);
   function p15(T) {
-    const c = KP.jalur(T, { cx: 560, cy: 300, z: 1.45 }, [[t.lupa - 0.2, t.berapa, { cx: 1000, cy: 560, z: 0.92 }], [t.dua - 0.3, t.oke, { cx: 760, cy: 420, z: 1.15 }, (x) => x]]);
+    const c = KP.jalur(T, { cx: 560, cy: 300, z: 1.45 }, [[t.lupa - 0.2, t.berapa, { cx: 1000, cy: 680, z: 0.86 }], [t.dua - 0.3, t.oke, { cx: 760, cy: 420, z: 1.15 }, (x) => x]]);
     const S = 0.66, Ys = [400, 720, 1040], isi = (j) => (j * 7 + 2) % 3 !== 0;
     let s = `<rect x="-600" y="-400" width="3200" height="1900" fill="#2C3150"/>` + Ys.map((Y, i) => deck(1000, Y, S, T, { n: 8, isi: (j) => (i === 2 && j === 6 ? false : isi(j + i)), label: "B" + (i + 1), benih: i * 2 })).join("");
     const fl = lin(T, t.lupa + 0.4, t.lupa + 0.6) * (0.5 + 0.5 * Math.sign(Math.sin(T * 14)));
