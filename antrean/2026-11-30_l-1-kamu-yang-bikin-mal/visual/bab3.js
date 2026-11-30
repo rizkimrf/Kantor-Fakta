@@ -4,6 +4,8 @@
  * close-up (tangki, AHU tembus pandang, diagram putaran) disisipkan dengan transisi dorong 0,5 dtk.
  * adegan/fase/efek = getter → dihitung setelah BAB (video.html) siap, jadi u relatif selalu benar walau batas bab bergeser. */
 (function () {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
   const C = M.C, mix = M.mix;
   const nrm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
   const kt = (kata, kira, akhir) => { let b = null; for (const k of W.kata) if (nrm(k.kata) === nrm(kata) && Math.abs(k.m - kira) < 5 && (!b || Math.abs(k.m - kira) < Math.abs(b.m - kira))) b = k; return b ? (akhir ? b.s : b.m) : kira; };

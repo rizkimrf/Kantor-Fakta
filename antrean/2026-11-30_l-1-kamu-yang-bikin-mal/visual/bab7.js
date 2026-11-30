@@ -3,6 +3,8 @@
  * Helper dibungkus IIFE (tidak bentrok dengan bab lain). window.K78 dipakai bersama bab8.js (denah toko besar bersambung lintas bab).
  * Nasihat umum keselamatan: tanpa korban, tanpa api besar (asap & cahaya jingga samar saja). */
 (function () {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
   const C = M.C, mix = M.mix, oBack = KS.oBack;
   const f1 = (v) => Math.round(v * 10) / 10, f2 = (v) => Math.round(v * 100) / 100;
   // waktu kata (detik video global): kata pertama yang cocok setelah t0; cadangan = angka dari audio/waktu_kata.json

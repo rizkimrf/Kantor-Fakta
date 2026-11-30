@@ -2,6 +2,8 @@
  * Memakai window.K78 dari bab7.js (denah toko besar bersambung tanpa potong di batas bab). Waktu = detik global dari waktu kata.
  * 20 dtk terakhir (≥ DURASI−20): kanan bawah (x > 1150, y > 620) DIKOSONGKAN untuk end screen YouTube. Gempa: rumah bergoyang, tanpa korban/runtuh. */
 (function () {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
   const C = M.C, mix = M.mix, { tk, pop, R, G, denahBesar, f1, f2 } = window.K78;
   const t = {
     persis: tk("Persis", 494, 494.45), mal: tk("Mal", 496, 496.37), coba: tk("Coba", 498.4, 498.69), dari: tk("Dari", 499.3, 499.57),

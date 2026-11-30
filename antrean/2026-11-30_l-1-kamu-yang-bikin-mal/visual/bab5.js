@@ -3,6 +3,8 @@
  * Satu dunia "lantai 3": warung makan (x 0–1700) + toko baju sebelah (x 1760–3300), plafon dengan pipa & kepala sprinkler.
  * Dibungkus IIFE supaya nama lokal tidak bentrok dengan file bab lain. */
 (() => {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
   const N = 5, C = M.C;
   const f1 = (v) => (Math.round(v * 10) / 10).toString();
   const nm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
@@ -228,7 +230,10 @@
       const c = KP.jalur(T, { cx: 820, cy: 380, z: 1.45 }, [[m(k.kerannya), m(k.air), { cx: 860, cy: 560, z: 1.05 }], [m(k.nggak) - 0.2, m(k.tombol) - 0.2, { cx: 380, cy: 600, z: 1.6 }], [m(k.dia) - 0.1, m(k.sendiri) + 0.3, { cx: 840, cy: 430, z: 1.25 }]]);
       const isi = svgW(dunia(T, { api: 1 - 0.0 * pd, padam: pd, pecah: [0, 1, 0, 0, 0, 0], panas: [0, 1], koki: { x: 1300, y: 900 }, uap: uapK, sarang: 1, basah: halus(lin(T, m(k.nyiram), m(k.sendiri))), jelaga: 1,
         cincin: [0, halus(lin(T, m(k.dia) - 0.1, m(k.dia) + 0.3)) * (1 - lin(T, m(k.sendiri) + 0.6, m(k.sendiri) + 1.0))], cincinW: C.kuning }));
-      return kam(isi, c) + KP.efekKata(T, m(k.nyiram) + 0.05, "CESSS!", 1150, 380, { warna: "#BFE8FF", uk: 100 });
+      const aK = m(k.kerannya) + 0.3, bK = m(k.yang) - 0.55, opK = halus(lin(T, aK, aK + 0.4)) * (1 - halus(lin(T, bK - 0.4, bK)));
+      // pesan keselamatan (QC Dimas): zona aman atas-tengah, tidak menutupi wajan/sprinkler
+      const aman = opK > 0.002 ? `<div style="position:absolute;left:50%;top:96px;transform:translateX(-50%) translateY(${(10 * (1 - opK)).toFixed(1)}px);opacity:${opK.toFixed(3)};background:rgba(20,26,48,.82);color:#FFF4DC;border:3px solid #FFC93C;border-radius:22px;padding:14px 30px;font:700 34px/1.3 Poppins,'Baloo 2',sans-serif;text-align:center;white-space:nowrap">Minyak terbakar di rumah? <span style="color:#FFC93C">JANGAN disiram air.</span><br>Matikan kompor, tutup wajan.</div>` : "";
+      return kam(isi, c) + KP.efekKata(T, m(k.nyiram) + 0.05, "CESSS!", 1150, 380, { warna: "#BFE8FF", uk: 100 }) + aman;
     } });
     // 8. termometer: kaca merah pecah di ±68 °C
     A.push({ t: m(k.yang) - 0.25, f: (T) => {

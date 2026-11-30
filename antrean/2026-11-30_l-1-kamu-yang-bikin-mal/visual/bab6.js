@@ -3,6 +3,8 @@
  * Sesuai riset: TIDAK menampilkan eskalator saat padam, TIDAK menampilkan AC dari genset (genset hanya → lampu).
  * Dibungkus IIFE supaya nama lokal tidak bentrok dengan file bab lain. */
 (() => {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
   const N = 6, C = M.C;
   const f1 = (v) => (Math.round(v * 10) / 10).toString(), fx = (v) => v.toFixed(3);
   const nm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
@@ -165,7 +167,7 @@
     } });
     // 1. malam Minggu, mal penuh → percik di tiang → JEGLEG! gelap
     A.push({ t: m(k.malam) - 0.3, f: (T) => {
-      const g = halus(lin(T, padamT - 0.05, padamT + 0.2)), pr = Math.sin(Math.PI * lin(T, m(k.pe) - 0.1, padamT + 0.1));
+      const g = halus(lin(T, padamT - 0.15, padamT + 0.4)), pr = Math.sin(Math.PI * lin(T, m(k.pe) - 0.1, padamT + 0.1));
       const c = KP.jalur(T, { cx: 1000, cy: 560, z: 0.92 }, [[m(k.malam), m(k.penuh) + 0.3, { cx: 1060, cy: 540, z: 1.0 }], [m(k.tiba) - 0.1, m(k.pe), { cx: 640, cy: 470, z: 1.15 }], [padamT + 0.2, m(k.gelap) + 0.4, { cx: 900, cy: 520, z: 1.05 }]]);
       let s = M.langitKota(2400, 1300, T, { malam: 1 }).replace("<svg", "<g").replace("</svg>", "") + `<rect x="-400" y="900" width="3200" height="600" fill="#2A2F45"/>`;
       s = `<g transform="translate(-240 -110)">${M.langitKota(2400, 1300, T, { malam: 1 })}</g><rect x="-600" y="900" width="3400" height="700" fill="#2A2F45"/>`;

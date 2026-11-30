@@ -182,7 +182,7 @@
   function posTebeMal(T) { // lokal mal
     if (T < TNAIK[0][0]) return { x: lerp(-560, -170, halus(lin(T, t.tapi - 0.1, TNAIK[0][0]))), y: 0, jalan: T > t.tapi - 0.1 && T < TNAIK[0][0], op: 1 };
     if (T < t.jadi2 - 0.2) {
-      for (let k = TNAIK.length - 1; k >= 0; k--) { const [a, i] = TNAIK[k]; if (T >= a) { const q = cl((T - a) / 1.2); const [x, y] = naikEsk(i, q, T); return { x, y, jalan: 0, op: 1 }; } }
+      for (let k = TNAIK.length - 1; k >= 0; k--) { const [a, i] = TNAIK[k]; if (T >= a) { const nx = k + 1 < TNAIK.length ? TNAIK[k + 1][0] : a + 1.2, q = cl((T - a) / (nx - a)); const [x, y] = naikEsk(i, q, T); return { x, y, jalan: 0, op: 1 }; } }
     }
     if (T < JJ[0]) { const [x, y] = naikEsk(3, 1, T); return { x, y, jalan: 0, op: 1 - nk(T, t.jadi2 - 0.2, 0.4) + nk(T, JJ[0] - 0.8, 0.4), alt: T > JJ[0] - 0.8 }; }
     if (T < JJ[1]) { const [x, y] = naikEsk(0, cl((T - JJ[0]) / (JJ[1] - JJ[0])), T); return { x, y, jalan: 0, op: 1 }; }
@@ -201,7 +201,7 @@
     let c = KP.jalur(T, { cx: 960, cy: 640, z: 0.98 }, [[t.dua - 0.4, t.dua + 0.5, { cx: 960, cy: 640, z: 0.98 }], [t.oke - 0.1, t.oke + 1.0, { cx: 960, cy: 620, z: 0.96 }]]);
     const ikut = nk(T, t.turun - 0.9, 1.4) * (1 - nk(T, t.dua - 0.4, 0.8)) + nk(T, t.turun2 - 0.6, 1.4) * (1 - nk(T, t.oke - 0.2, 1.0));
     const zI = T < t.jadi2 ? 1.7 : T < t.pantesan - 0.3 ? 2.0 : 2.0 + 0.4 * nk(T, t.pantesan - 0.3, 0.6);
-    if (ikut > 0) c = { cx: lerp(c.cx, TX, ikut), cy: lerp(c.cy, TY - 60, ikut), z: lerp(c.z, zI, ikut) };
+    if (ikut > 0) c = { cx: lerp(c.cx, TX, ikut), cy: lerp(c.cy, TY - 60, ikut), z: lerp(c.z, zI, ikut) * (1 + 0.12 * halus(lin(T, t.turun - 0.6, t.dua + 0.6))) };  // dorong pelan selama naik zig-zag (tanpa tersendat di belokan)
     const sepi = 0.6 * (1 - nk(T, t.oke, 1.2));
     let isi = M.gedungMal(0, 0, 1, T, { lantai: 5, maks: 5, penampang: 1, ramai: 0.7 + 0.3 * nk(T, t.oke, 1.2), sepiAtas: sepi });
     // toko yang dilewatin (lantai 2,3,4) meredup
