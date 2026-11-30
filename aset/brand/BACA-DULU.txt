@@ -10,3 +10,4 @@ maskot/tebe-*.png             Tebe seluruh badan, latar transparan, 7 pose
 maskot/tebe-*.svg             versi vektor tiap pose
 Warna: kuning #FFC93C · teal #1F8A8A · krem #FFF4DC · hitam #1E1E1E   Font: Poppins Bold
 Aturan Tebe: jangan ubah warna/proporsi; jambul "?" selalu ada; beri ruang kosong di sekelilingnya.
+banner-tiktok-3000x1200.png   latar profil TikTok (isi di pita tengah atas; bawah dibiarkan polos untuk nama & foto profil) — dibuat alat/buat-banner-tiktok.py
