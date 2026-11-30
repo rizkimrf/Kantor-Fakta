@@ -1,0 +1,59 @@
+{
+  "label_ai": true,
+  "label_konten_ai": true,
+  "youtube": {
+    "judul": "Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?",
+    "deskripsi": "Cara kerja mal ternyata gampang dipahami kalau kamu coba bikin sendiri dari nol, mulai dari lapak yang kehujanan.\nKirim ke teman yang hobi ngemal dan selalu nyasar cari parkir.\nParkir mal mana yang paling bikin kamu pusing? Tulis di komentar.\n\n00:00 Lapak kehujanan jadi toko\n01:30 Eskalator\n02:48 AC sentral\n03:56 Parkir berlampu\n05:12 Sprinkler\n06:20 PLN padam, mal tetap terang\n07:28 Tangga darurat\n08:12 Mal itu kota kecil\n\n#TernyataBegitu #CaraKerjaMal #KamuYangBikin",
+    "tag": [
+      "cara kerja mal",
+      "kenapa mal dingin",
+      "cara kerja eskalator",
+      "sprinkler kebakaran",
+      "genset mal",
+      "parkir mal",
+      "AC sentral",
+      "kamu yang bikin",
+      "ternyata begitu"
+    ],
+    "kategori": "Pendidikan",
+    "kategori_id": "27",
+    "playlist": "Kamu yang Bikin",
+    "komentar_tersemat": "Parkir mal mana yang paling bikin kamu pusing: Senayan City, PIK Avenue, Tunjungan Plaza, atau mal di kotamu? Tulis nama mal + lantai tempat kamu terakhir lupa parkir.",
+    "kartu": [
+      {
+        "waktu": "01:45",
+        "ke": "Shorts Eskalator (2026-11-30_s-1-eskalator)",
+        "teks_kartu": "Anak tangga eskalator ke mana?",
+        "catatan": "Tambahkan kartu video di Studio setelah S-1 tayang (±18.30); jam 01:45 = bab Eskalator (mulai 01:30)."
+      }
+    ],
+    "end_screen": {
+      "mulai": "detik 20 terakhir (±08:33)",
+      "elemen": [
+        "Video: Shorts Eskalator (2026-11-30_s-1-eskalator)",
+        "Video: Pintu minimarket (Shorts, 81,5% ditonton)",
+        "Tombol Subscribe"
+      ],
+      "catatan": "Layar akhir YouTube minimal 5 detik; pilih elemen Video untuk 2 tautan di atas."
+    },
+    "terkait": {
+      "folder": "2026-11-30_s-1-eskalator",
+      "judul": "Eskalator, kok anak tangganya nggak pernah habis?",
+      "url": null,
+      "catatan": "Isi URL Shorts setelah tayang 18.30."
+    },
+    "judul_final": "Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?",
+    "judul_cadangan_ab": "Cara Kerja Mal: Kalau Kamu Bikin dari Nol, Ini yang Bikin Pusing",
+    "label_ai": true
+  },
+  "komentar_sematan": "Parkir mal mana yang paling bikin kamu pusing: Senayan City, PIK Avenue, Tunjungan Plaza, atau mal di kotamu? Tulis nama mal + lantai tempat kamu terakhir lupa parkir.",
+  "jadwal_tayang": "2026-11-30T19:00:00+08:00",
+  "jadwal_tayang_usulan": "2026-11-30T19:00:00+08:00",
+  "jadwal_cadangan": [],
+  "platform": [
+    "youtube"
+  ],
+  "sampul": "thumbnail.png teks 'MAL KOK NGGAK GELAP?' (beda kata dari judul); upload sebagai thumbnail khusus video panjang.",
+  "musik_catatan": "Narasi ElevenLabs (suara AI) + SFX/musik sintesis sendiri; tanpa lagu berhak cipta.",
+  "_catatan": "Hanya YouTube (video panjang tidak ke TikTok/IG/FB). Label konten AI WAJIB: 'Konten diubah atau sintetis' = Ya. Deskripsi tanpa daftar sumber (Bos 29 Nov). Bab final dari Ken (durasi 8:53); 00:00 baris pertama bab. Unggah MANUAL Bos."
+}

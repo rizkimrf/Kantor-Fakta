@@ -14,3 +14,4 @@ Janji konten (1 kalimat): Dari terpal di lapak kehujanan, kamu sendiri yang memb
   Masukan: editor video.html — chip bab 2 baru muncul di 90 dtk padahal "Tapi makin tinggi…" mulai 87,4 dtk; bila batas bab 2 dipindah ke K("Tapi",…) bab2.js otomatis ikut (u memakai getter babA).
 - Ken (manajer)     : (belum diisi)
 ## Paraf setelah produksi
+- Paraf Rudi (paket unggah, 30 Nov): paket_unggah.md + unggah.json siap (YouTube saja, 19.00, 8 bab final 00:00-08:12, kartu 01:45, end screen, komentar parkir). Ukur dulu, baru yakin: catat retensi 0:30/1:30/3:00/6:40.

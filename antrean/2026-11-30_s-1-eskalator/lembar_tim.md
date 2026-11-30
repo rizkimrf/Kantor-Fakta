@@ -11,7 +11,7 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - Paraf Laras: (menunggu hasil akhir)
 
 ## Rudi (marketing)
--
+- Paraf paket (30 Nov): paket_unggah.md + unggah.json siap (YouTube, TikTok, IG, Facebook, 18.30). Komentar tersemat 2 tahap: link L-1 disunting setelah 19.00. Ukur "tetap menonton" 24 jam.
 
 ## Putri (naskah) — diisi 30 Nov
 - Format A dipadatkan: 129 kata, ±54 dtk, 9 adegan. Hook "Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS." (9 kata). Jawaban tegas "itu-itu aja, muter kayak rantai sepeda" ±9–10 dtk (Nadia ±2,5 dtk di depannya; hook "tangga bekas" sudah membocorkan jawabannya di ±3 dtk). 4 Tapi→Jadi: motor, terguling→dua rel, nabrak lantai→rel landai, celah→sisir; garis kuning; kejutan "lewat di bawah kakimu"; "Pantesan nggak pernah habis."; penutup tanya AC mal → L-1.
