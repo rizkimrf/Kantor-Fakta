@@ -8,7 +8,8 @@ const { spawn } = require("child_process");
 const { chromium } = require("playwright");
 
 const K = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
-const W = 1080, H = 1920;
+// 16:9 (video panjang, 30 Nov): K.lebar=true → 1920x1080; K.lebar=null → ikut window.LEBAR di halaman.
+let W = K.lebar ? 1920 : 1080, H = K.lebar ? 1080 : 1920;
 
 async function bukaHalaman(browser) {
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: K.skala });
@@ -51,7 +52,10 @@ async function pekerja(browser, idx, f0, f1) {
   const info = {};
   try {
     const { page } = await bukaHalaman(browser);
-    Object.assign(info, await page.evaluate(() => ({ durasi: window.DURASI ?? null, efek: window.EFEK ?? null, musik: window.MUSIK ?? null, jeda: window.JEDA ?? null })));
+    Object.assign(info, await page.evaluate(() => ({ durasi: window.DURASI ?? null, efek: window.EFEK ?? null, musik: window.MUSIK ?? null, jeda: window.JEDA ?? null,
+      lebar: !!window.LEBAR, bab: window.BAB_RENDER ?? null })));
+    if (K.lebar == null && info.lebar) { W = 1920; H = 1080; }
+    info.ukuran = [W, H];
     if (K.thumbnail) { // sampul = frame 0, ukuran penuh PNG
       const p2 = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
       await p2.goto(K.url, { waitUntil: "load" });

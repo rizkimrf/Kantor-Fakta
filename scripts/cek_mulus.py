@@ -14,7 +14,8 @@ import subprocess, sys
 from pathlib import Path
 import numpy as np
 
-folder = Path(sys.argv[1]); v = folder / "final.mp4"; kerja = folder / "_kerja"; kerja.mkdir(exist_ok=True)
+folder = Path(sys.argv[1]); v = Path(sys.argv[2]) if len(sys.argv) > 2 else folder / "final.mp4";  # arg ke-2 opsional: file video lain (mis. visual/uji.mp4)
+kerja = folder / "_kerja"; kerja.mkdir(exist_ok=True)
 masalah = []
 
 def baca(cmd):
@@ -136,7 +137,9 @@ if titik:
     pil = "+".join(f"between(n\\,{t - 2}\\,{t + 3})" for t in titik)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", f"select='{pil}',scale=150:-1,tile=6x{len(titik)}", "-frames:v", "1", str(kerja / "cek_transisi.jpg")])
 zona = "drawbox=x=0:y=0:w=1080:h=220:color=red@0.35:t=fill,drawbox=x=0:y=1480:w=1080:h=440:color=red@0.35:t=fill,drawbox=x=900:y=800:w=180:h=680:color=red@0.35:t=fill"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", f"select='not(mod(n\\,{max(1, len(f) // 4)}))',{zona},scale=270:-1,tile=4x1", "-frames:v", "1", str(kerja / "cek_zona_aman.jpg")])
+if LEBAR:  # 16:9 (30 Nov): tepi 5% + zona end screen kanan bawah (x > 1150, y > 620) — jangan ada teks penting di sana
+    zona = "drawbox=x=0:y=0:w=1920:h=54:color=red@0.35:t=fill,drawbox=x=0:y=1026:w=1920:h=54:color=red@0.35:t=fill,drawbox=x=0:y=54:w=96:h=972:color=red@0.35:t=fill,drawbox=x=1824:y=54:w=96:h=972:color=red@0.35:t=fill,drawbox=x=1150:y=620:w=674:h=406:color=orange@0.3:t=fill"
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", f"select='not(mod(n\\,{max(1, len(f) // 4)}))',{zona},scale={480 if LEBAR else 270}:-1,tile={'2x2' if LEBAR else '4x1'}", "-frames:v", "1", str(kerja / "cek_zona_aman.jpg")])
 
 print(f"Durasi {D:.1f} dtk · transisi terdeteksi {len(grup)}")
 if masalah:

@@ -18,6 +18,14 @@ Script <script src> yang menunjuk .../studio-aset/... atau .../aset/... (termasu
 diarahkan ke folder repo ini. Font: Poppins dari aset/font/; Lora tidak terpasang → diganti Liberation Serif Italic.
 Audio: narasi (audio/narasi.mp3) + musik (diredam otomatis saat narasi) + efek → loudnorm −14 LUFS, AAC 48 kHz.
 Video: H.264 yuv420p, -crf 23 -maxrate 3M -bufsize 6M, faststart. Bila > 18 MB dikompres ulang (crf 26, lalu 28).
+
+VIDEO PANJANG 16:9 (Kiki, 30 Nov 2026) — otomatis bila status.json "format": "panjang", window.LEBAR = true, atau --lebar:
+  viewport 1920x1080, 30 fps konstan, H.264 high yuv420p crf 22 (-maxrate 12M), GOP tetap 60 (-g 60 -keyint_min 60 -sc_threshold 0),
+  AAC 48 kHz, faststart, TANPA batas 18 MB / kompres ulang. Opsi tambahan:
+  --keluar <file>   tulis hasil ke file ini (bawaan: final.mp4, atau visual/uji.mp4 saat uji)
+  --video-saja      tanpa audio (untuk potongan bab yang nanti digabung -c copy oleh scripts/rakit_panjang.py)
+  --crf N           ubah crf (bawaan 22 untuk 16:9) · --tanpa-sampul   jangan menimpa thumbnail.png
+  Render per bab + gabung tanpa sendat: lihat scripts/rakit_panjang.py.
 """
 import argparse, json, os, re, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
@@ -61,7 +69,7 @@ def siapkan_html(html: Path) -> Path:
     if wk.exists():
         css += "<script>window.WAKTU_KATA=" + json.dumps(json.loads(wk.read_text(encoding="utf-8")).get("kata", []), ensure_ascii=False) + ";</script>"
     teks = teks.replace("<head>", "<head>" + css, 1) if "<head>" in teks else css + teks
-    tmp = html.parent / f".render_{html.stem}.html"
+    tmp = html.parent / f".render_{html.stem}_{os.getpid()}.html"  # unik per proses: aman dirender paralel oleh beberapa editor
     tmp.write_text(teks, encoding="utf-8")
     return tmp
 
@@ -201,6 +209,29 @@ def kode_video(antara: Path, audio: Path, out: Path, crf: int, maxrate: str, buf
            "-maxrate", maxrate, "-bufsize", bufsize, "-g", "60", "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out)])
 
 
+# Setelan video 16:9 — SAMA PERSIS untuk render utuh maupun setiap potongan bab (syarat gabung -c copy tanpa sendat).
+def setelan_panjang(crf: int = 22, fps: int = 30):
+    return ["-c:v", "libx264", "-preset", "medium", "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p",
+            "-crf", str(crf), "-maxrate", "12M", "-bufsize", "24M", "-r", str(fps), "-fps_mode", "cfr",
+            "-g", str(2 * fps), "-keyint_min", str(2 * fps), "-sc_threshold", "0", "-bf", "2",
+            "-x264-params", "open-gop=0", "-video_track_timescale", "15360"]
+
+
+def kode_panjang(antara: Path, audio, out: Path, crf: int = 22, fps: int = 30, durasi: float = None):
+    """audio=None → video saja (potongan bab). Tanpa -shortest (bisa membuang frame terakhir); dipotong tepat -t durasi."""
+    inp = ["-i", str(antara)] + (["-i", str(audio)] if audio else [])
+    peta = ["-map", "0:v"] + (["-map", "1:a", "-c:a", "copy"] if audio else ["-an"]) + (["-t", f"{durasi:.4f}"] if durasi else [])
+    jalan(["ffmpeg", "-y", "-loglevel", "error", *inp, *peta, *setelan_panjang(crf, fps), "-movflags", "+faststart", str(out)])
+
+
+def status_panjang(folder: Path) -> bool:
+    st = folder / "status.json"
+    try:
+        return json.loads(st.read_text(encoding="utf-8")).get("format") == "panjang"
+    except Exception:
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("folder")
@@ -213,6 +244,11 @@ def main():
     ap.add_argument("--musik", default=None)
     ap.add_argument("--musik-vol", type=float, default=0.14)
     ap.add_argument("--tanpa-sfx", action="store_true")
+    ap.add_argument("--lebar", action="store_true", help="paksa 16:9 1920x1080")
+    ap.add_argument("--keluar", default=None)
+    ap.add_argument("--video-saja", action="store_true")
+    ap.add_argument("--crf", type=int, default=None)
+    ap.add_argument("--tanpa-sampul", action="store_true")
     a = ap.parse_args()
 
     folder = Path(a.folder).resolve()
@@ -220,17 +256,20 @@ def main():
     if not html.exists():
         raise SystemExit(f"HTML tidak ditemukan: {html}")
     uji = a.mulai > 0 or a.durasi is not None or a.skala != 1.0
-    out = folder / ("visual/uji.mp4" if uji else "final.mp4")
+    out = Path(a.keluar).resolve() if a.keluar else folder / ("visual/uji.mp4" if uji else "final.mp4")
+    lebar = True if (a.lebar or status_panjang(folder)) else None  # None → ikut window.LEBAR
     out.parent.mkdir(parents=True, exist_ok=True)
     kerja = Path(tempfile.mkdtemp(prefix="render_", dir=str(folder / "visual") if (folder / "visual").exists() else None))
     t_awal = time.time()
     tmp_html = siapkan_html(html)
     try:
         base = {"url": tmp_html.as_uri(), "fps": a.fps, "skala": a.skala, "mulai": a.mulai, "fonts": FONTS,
-                "ffmpeg": shutil.which("ffmpeg"), "info": str(kerja / "info.json")}
-        # 1) baca info halaman (DURASI, EFEK, MUSIK) + sampul frame 0
-        thumb = None if uji else str(folder / "thumbnail.png")
+                "ffmpeg": shutil.which("ffmpeg"), "info": str(kerja / "info.json"), "lebar": lebar}
+        # 1) baca info halaman (DURASI, EFEK, MUSIK, LEBAR) + sampul frame 0
+        thumb = None if (uji or a.tanpa_sampul or a.keluar) else str(folder / "thumbnail.png")
         info = jalankan_pekerja({**base, "hanyaInfo": True, "thumbnail": thumb, "potongan": [], "frame": 0}, kerja)
+        lebar = bool(lebar or info.get("lebar"))
+        base["lebar"] = lebar
         narasi = folder / "audio/narasi.mp3"
         if a.durasi is not None:
             D = a.durasi
@@ -243,7 +282,7 @@ def main():
         frame = max(1, round(D * a.fps))
         D = frame / a.fps
         n = max(1, min(a.pekerja, frame // 15 or 1))
-        print(f"Render {html.name}: {D:.2f} dtk, {frame} frame, {n} pekerja, skala {a.skala}")
+        print(f"Render {html.name}: {D:.2f} dtk, {frame} frame, {n} pekerja, skala {a.skala}, {'16:9 1920x1080' if lebar else '9:16 1080x1920'}")
         # 2) tangkap frame paralel → potongan perantara → gabung
         potongan = [str(kerja / f"pot_{i}.mp4") for i in range(n)]
         info2 = jalankan_pekerja({**base, "thumbnail": None, "potongan": potongan, "frame": frame}, kerja)
@@ -254,6 +293,11 @@ def main():
         antara = kerja / "antara.mp4"
         jalan(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(daftar), "-c", "copy", str(antara)])
         t_tangkap = time.time() - t_awal
+        if lebar and a.video_saja:  # potongan bab: video saja, setelan identik
+            kode_panjang(antara, None, out, a.crf or 22, a.fps, D)
+            print(f"Selesai (video saja): {out} | {D:.2f} dtk | {frame} frame | {out.stat().st_size / 1e6:.1f} MB")
+            print(f"Waktu: tangkap frame {t_tangkap:.0f} dtk ({t_tangkap / D:.1f} dtk per dtk video), total {time.time() - t_awal:.0f} dtk")
+            return
         # 3) audio
         efek = None if a.tanpa_sfx else info.get("efek")
         if not a.tanpa_sfx and (folder / "visual/efek.json").exists():
@@ -261,7 +305,9 @@ def main():
         musik = pilih_musik(a.musik or info.get("musik"))
         audio = rakit_audio(folder, kerja, D, a.mulai, efek, musik, a.musik_vol, info.get("jeda"))
         # 4) kode akhir (+ kompres ulang bila terlalu besar)
-        for crf, mx, bf in ((23, "3M", "6M"), (26, "2.2M", "4.4M"), (28, "1.6M", "3.2M")):
+        for crf, mx, bf in (((a.crf or 22, "", ""),) if lebar else ((a.crf or 23, "3M", "6M"), (26, "2.2M", "4.4M"), (28, "1.6M", "3.2M"))):
+            if lebar:  # video panjang: tanpa batas 18 MB, tanpa kompres ulang
+                kode_panjang(antara, audio, out, crf, a.fps, D); break
             kode_video(antara, audio, out, crf, mx, bf)
             mb = out.stat().st_size / 1e6
             if mb <= BATAS_MB or uji:
@@ -271,8 +317,8 @@ def main():
         print(f"Selesai: {out.relative_to(ROOT) if out.is_relative_to(ROOT) else out} | {D:.1f} dtk | {out.stat().st_size / 1e6:.1f} MB | "
               f"musik: {musik.name if musik else '-'} | efek: {len(efek or [])}")
         print(f"Waktu: tangkap frame {t_tangkap:.0f} dtk ({t_tangkap / D:.1f} dtk per dtk video), total {total:.0f} dtk")
-        if not uji:
-            print(f"Sampul: {folder / 'thumbnail.png'}")
+        if thumb:
+            print(f"Sampul: {thumb}")
     finally:
         tmp_html.unlink(missing_ok=True)
         shutil.rmtree(kerja, ignore_errors=True)

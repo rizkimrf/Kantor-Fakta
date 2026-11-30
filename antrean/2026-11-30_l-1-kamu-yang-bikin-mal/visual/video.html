@@ -1,7 +1,7 @@
 <!doctype html><html><head><meta charset="utf-8">
 <!-- L-1 "Kamu yang Bikin Mal" — VIDEO PANJANG 16:9 (Kiki, 30 Nov 2026). Satu render(T) global; isi tiap bab di file terpisah supaya 3–4 editor
      bisa bekerja paralel TANPA saling menimpa:
-       bab0.js = HOOK (lapak kehujanan) · bab1.js … bab7.js = 7 bab · bab8.js = PENUTUP (+ logo YouTube, zona end screen 20 dtk terakhir)
+       bab1.js … bab7.js = 7 bab (HOOK ada di awal bab1, sesuai naskah.json) · bab8.js = PENUTUP "kota kecil" (+ logo YouTube, zona end screen 20 dtk terakhir)
      File ini (pemilik: Kiki) hanya berisi: daftar BAB (waktu mutlak dari audio/waktu_kata.json), subtitle, chip, watermark, efek global.
      Kontrak file bab:  BABF[n] = { judul, sorot, fase:[{u, label:"MASALAH"|"SOLUSI", judul?, sorot?}], adegan:[{u, tr, d, f:(T,u)=>html}], efek:[{u, sfx, vol}] }
        u = detik RELATIF terhadap awal bab (jadi bab tidak rusak bila bab sebelumnya bergeser). f menerima T global & u relatif.
@@ -22,21 +22,22 @@ window.JEDA = W.JEDA;
 // pembantu bersama untuk file bab
 const svg = (s) => `<svg width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible">${s}</svg>`;
 const tokoh = (html, d) => (d.op > 0.01 ? `<div style="position:absolute;left:${d.dx.toFixed(1)}px;top:${d.dy.toFixed(1)}px;width:1920px;height:1080px;opacity:${d.op.toFixed(3)}">${html}</div>` : "");
+const babA = (n) => (BAB.find((b) => b.n === n) || { a: 0 }).a;  // awal bab n (detik global)
 const kartuSementara = (teks, u) => `<div style="position:absolute;left:0;width:1920px;top:470px;text-align:center;font:700 44px Poppins;color:#FFF4DC;opacity:.85">${teks}</div>`;
 </script>
-<script src="bab0.js"></script><script src="bab1.js"></script><script src="bab2.js"></script><script src="bab3.js"></script><script src="bab4.js"></script>
+<script src="bab1.js"></script><script src="bab2.js"></script><script src="bab3.js"></script><script src="bab4.js"></script>
 <script src="bab5.js"></script><script src="bab6.js"></script><script src="bab7.js"></script><script src="bab8.js"></script>
 </head><body><div id="V"></div>
 <script>
 // ===== DAFTAR BAB (waktu mutlak, detik video). SEMENTARA dari brief; setelah audio jadi ganti dengan penanda kata, mis. a: W.cari("atap").m - 0.3
 const K = (kata, ke = 1, geser = -0.3) => (W.kata.length ? W.cari(kata, ke).m + geser : null);
+// Batas bab dari Ken (30 Nov, narasi 530,3 dtk). Editor utama boleh mengganti dengan penanda kata, mis. { n: 2, a: K("kata_pertama_bab2") }.
 const BAB = [
-  { n: 0, a: 0 },          // hook
-  { n: 1, a: K("atap") ?? 30 },
-  { n: 2, a: 100 }, { n: 3, a: 170 }, { n: 4, a: 240 }, { n: 5, a: 310 }, { n: 6, a: 380 }, { n: 7, a: 450 },
-  { n: 8, a: 515 },        // penutup
+  { n: 1, a: 0 },          // hook + bab 1 (chip langsung kecil di frame 0, tanpa kartu besar)
+  { n: 2, a: 90 }, { n: 3, a: 167 }, { n: 4, a: 235 }, { n: 5, a: 311 }, { n: 6, a: 379 }, { n: 7, a: 447 },
+  { n: 8, a: 493 },        // penutup "kota kecil"
 ];
-const AKHIR = W.kata.length ? W.kata[W.kata.length - 1].s : 535;
+const AKHIR = W.kata.length ? W.kata[W.kata.length - 1].s : 499;
 window.DURASI = +(AKHIR + 1.6).toFixed(2);
 BAB.forEach((b, i) => (b.b = i + 1 < BAB.length ? BAB[i + 1].a : window.DURASI));
 window.BAB_RENDER = BAB.map((b) => ({ n: b.n, a: b.a }));   // potongan render (dibulatkan ke 2 dtk oleh rakit_panjang.py)
@@ -44,9 +45,9 @@ window.MUSIK = "belanja-ceria";
 // adegan global (waktu mutlak) & chip
 const ADEGAN = [], CHIP = [], EFEK = [];
 for (const b of BAB) {
-  const F = window.BABF[b.n] || { adegan: [{ u: 0, f: (T, u) => kartuSementara(`bab${b.n}.js belum diisi`, u) }] };
-  (F.adegan || []).forEach((ad, k) => ADEGAN.push({ a: b.a + ad.u, tr: k === 0 && b.n === 0 ? "tanpa" : ad.tr || "dorong", d: ad.d, f: (T) => ad.f(T, T - b.a) }));
-  if (b.n >= 1 && b.n <= 7) CHIP.push({ n: b.n, a: b.a, b: b.b, judul: F.judul || `Bab ${b.n}`, sorot: F.sorot, fase: (F.fase || []).map((f) => ({ ...f, t: b.a + f.u })) });
+  const F = window.BABF[b.n] || { adegan: [{ u: 0, f: (T, u) => svg(M.langitKota(1920, 1080, T, {})) + kartuSementara(`bab${b.n}.js belum diisi`, u) }] };
+  (F.adegan || []).forEach((ad, k) => ADEGAN.push({ a: b.a + ad.u, tr: k === 0 && b.n === 1 ? "tanpa" : ad.tr || "dorong", d: ad.d, f: (T) => ad.f(T, T - b.a) }));
+  if (b.n >= 1 && b.n <= 7) CHIP.push({ n: b.n, a: b.a, b: b.b, kartu: b.n !== 1, judul: F.judul || `Bab ${b.n}`, sorot: F.sorot, fase: (F.fase || []).map((f) => ({ ...f, t: b.a + f.u })) });
   (F.efek || []).forEach((e) => EFEK.push({ ...e, t: b.a + e.u }));
 }
 window.EFEK = EFEK;

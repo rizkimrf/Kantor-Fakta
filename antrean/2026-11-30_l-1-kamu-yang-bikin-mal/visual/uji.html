@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- UJI MESIN 16:9 (Kiki, 30 Nov 2026) — 10 dtk tanpa narasi: aset-mal.js + kerangka-panjang.js + Tebe & Nadia + chip bab + subtitle.
+     Render per potongan: python scripts/rakit_panjang.py antrean/2026-11-30_l-1-kamu-yang-bikin-mal --html antrean/2026-11-30_l-1-kamu-yang-bikin-mal/visual/uji.html --bagian semua -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/tokoh-nadia.js"></script>
+<script src="../../../studio-aset/aset-set.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<script src="../../../studio-aset/kerangka-panjang.js"></script>
+<script src="../../../studio-aset/aset-mal.js"></script>
+<style>*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;background:#2E3A78}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+window.LEBAR = true;
+window.DURASI = 10;
+window.BAB_RENDER = [{ n: 1, a: 0 }, { n: 2, a: 6 }];  // 2 potongan → uji sambungan di 6 dtk
+window.MUSIK = "tanpa";
+const { lin, ioS, halus, lerp, cl } = KP, M = MAL;
+// waktu kata palsu (uji subtitle)
+const KATA = "Hujan deras, daganganmu basah semua. Gimana kalau kita bikin sendiri satu mal, dari nol? Tumpuk tokonya jadi lima lantai. Tapi yang di atas sepi.".split(" ");
+const WK = KATA.map((k, i) => ({ kata: k, mulai: 0.15 + i * 0.38, selesai: 0.15 + i * 0.38 + 0.3 }));
+const W = KP.waktu(WK, []), SUB = KP.teks(W, { tekan: ["mal,", "lima", "sepi."], maks: 4 });
+const BAB = [{ n: 1, a: 3.6, b: 10.2, judul: "Tumpuk tokonya", sorot: "Tumpuk", fase: [{ t: 3.6, label: "MASALAH" }, { t: 7.2, label: "SOLUSI", judul: "Pasang eskalator", sorot: "eskalator" }] }];
+const tebeA = tebeAnimasi([{ t: 0, pose: "sedih" }, { t: 1.6, pose: "kaget", loncat: true }, { t: 2.6, pose: "menjelaskan", bicara: [2.6, 3.4] }, { t: 6.2, pose: "berpikir" }, { t: 8.0, pose: "bangga", tanda: "!" }]);
+const nadA = KP.nadiaAnimasi([{ t: 0, ekspresi: "yakin", bicara: [4.6, 5.6] }, { t: 6.4, ekspresi: "kaget" }, { t: 7.6, ekspresi: "paham" }]);
+const svg = (s) => `<svg width="1920" height="1080" style="position:absolute;left:0;top:0;overflow:visible">${s}</svg>`;
+const svgD = (s, w = 5200, h = 3600) => `<svg width="${w}" height="${h}" style="position:absolute;left:-1600px;top:-1800px;overflow:visible"><g transform="translate(1600 1800)">${s}</g></svg>`;
+
+const ADEGAN = [
+  { a: 0, f: (T) => { // lapak kehujanan (kamera dorong pelan)
+      const c = KP.jalur(T, { cx: 900, cy: 600, z: 1.0 }, [[0, 3.6, { cx: 1000, cy: 560, z: 1.12 }, (x) => x]]);
+      return svg(M.langitKota(1920, 1080, T, { senja: 0.6, hujan: 1 })) + KP.kamera(svg(`<rect y="860" width="1920" height="300" fill="${M.C.jalan}"/>` + M.riak(200, 1700, 900, T, { n: 14 }) + M.lapakHujan(960, 880, 1.05, T, { basah: lin(T, 0, 3), angin: 1, bocor: 1 }))
+        + KP.tebe(tebeA(T), 1240, 900, 300, { gelap: 0.3 }), c) + svg(M.hujan(1920, 1080, T, { deras: 1 }));
+    } },
+  { a: 3.6, tr: "dorong", f: (T) => { // mal tumbuh + eskalator penampang + Nadia
+      const tumbuh = lerp(1, 5, halus(lin(T, 3.6, 6.4))), c = KP.jalur(T, { cx: 960, cy: 520, z: 0.92 }, [[3.6, 10, { cx: 1000, cy: 470, z: 1.0 }, (x) => x]]);
+      const d = KP.masuk(T, 4.3, 7.4, { dari: "kanan", jarak: 600 });
+      return svg(M.langitKota(1920, 1080, T, { senja: 0.4 })) + KP.kamera(svg(M.gedungMal(960, 960, 0.92, T, { lantai: tumbuh, maks: 5, tinggiLantai: 150, penampang: halus(lin(T, 5.2, 6.4)), sepiAtas: 1 - halus(lin(T, 7.6, 9)) , ramai: 0.8 }))
+        + svg(`<g opacity="${halus(lin(T, 7.0, 7.8)).toFixed(3)}">${M.eskalator(560, 820, 0.9, T, { naik: 300, laju: 1.4, penampang: 1, orang: 1 })}</g>`), c)
+        + KP.tebe(tebeA(T), 300, 1000, 280) + (d.op > 0.01 ? `<div style="position:absolute;left:${d.dx.toFixed(1)}px;top:0;width:1920px;height:1080px;opacity:${d.op.toFixed(3)}">${KP.nadia(nadA(T), 1620, 1000, 290)}</div>` : "");
+    } },
+];
+window.render = function (T) {
+  document.getElementById("V").innerHTML = KP.komposisi(T, ADEGAN)
+    + KP.efekKata(T, 1.62, "BYUR!", 760, 360, { warna: "#9FE3FF" })
+    + KP.chipBab(T, BAB) + KP.subtitle(T, SUB, { durasi: window.DURASI + 60 }) + KP.watermark(T) + KP.vinyet(T)
+    + (location.hash === "#zona" ? KP.zonaAman() : "");
+};
+</script></body></html>
