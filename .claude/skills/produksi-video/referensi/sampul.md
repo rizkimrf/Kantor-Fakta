@@ -12,6 +12,9 @@ Rotasi konsep di bawah, dipilih yang paling cocok dengan ISI konten. Yang paling
 5. **Benda tak terduga** — benda sehari-hari Indonesia di tempat yang aneh.
 6. **Wajah reaksi + misteri** — Tebe besar bereaksi pada sesuatu yang separuh tersembunyi (di balik tirai, bayangan).
 
+## Tebe + Nadia di sampul (Bos 1 Des 2026)
+Sesekali (±1 dari 3 sampul, terutama video yang ada Nadia-nya) tampilkan DUA tokoh: Nadia dengan tebakan "sok tau"-nya (yakin/bangga) vs Tebe yang kaget/menggeleng — kontras emosi ini jadi pemicu "siapa yang benar?". Aturan: satu fokus tetap jelas (objek/benda di tengah), kedua wajah besar & terbaca di ukuran kecil, teks tetap 2–4 kata, tidak menutupi wajah. Catat di riwayat.md supaya tidak berturut-turut.
+
 ## Teks sampul
 Pakai bahasa masyarakat yang sudah relate (sama dengan hook): "MICIN BIKIN BODOH?" lebih kuat daripada "GENERASI MICIN DARI 1 SURAT?". Fakta ahli disimpan untuk isi video.
 

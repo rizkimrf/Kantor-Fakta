@@ -7,7 +7,7 @@
 - Aturan: ≤ 60 karakter (terpotong di HP), kata yang dicari orang di depan, bahasa sehari-hari, tanpa HURUF BESAR semua, wajib ditepati isi.
 
 ## Sampul 16:9 (video panjang)
-- SATU fokus: subjek besar (40–60% bingkai) + Tebe/Nadia dengan emosi JELAS (kaget, takut, curiga, kagum) — bukan senyum biasa.
+- SATU fokus: subjek besar (40–60% bingkai) + Tebe/Nadia (boleh berdua: Nadia yakin vs Tebe kaget — Bos 1 Des) dengan emosi JELAS (kaget, takut, curiga, kagum) — bukan senyum biasa.
 - Dua hal bertabrakan (versi aman keluarga): benda biasa vs skala raksasa · aman vs bahaya · rapi vs kacau · terang separuh, gelap separuh.
 - Teks 2–5 kata (bukan judul), tebal (Montserrat Black/sejenis), kuning atau putih + garis hitam tebal + sedikit bayangan, di KIRI atas / kiri tengah.
 - Pojok KANAN BAWAH dikosongkan (tertutup label durasi YouTube).
