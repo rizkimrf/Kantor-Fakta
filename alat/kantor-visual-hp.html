@@ -479,19 +479,30 @@ bangun();
 const PAKET = {};
 const NAMA_PLAT = {youtube:"YouTube", tiktok:"TikTok", instagram:"Instagram", facebook:"Facebook"};
 function kartuManual(x){
-  const id = idDoc(x.folder); PAKET[id] = x.paket || {};
+  const id = idDoc(x.folder); PAKET[id] = x.paket || {}; KOMEN[id] = String(x.komentar_sematan || ""); BAGIAN[id] = (x.video_bagian || []).filter(u => /^\/_blob\/[0-9a-f]+$/.test(u));
   const tombol = (x.manual || []).map(pl => { const p = PAKET[id][pl] || {}; const ada = SUDAH[id + "_" + pl];
     return `<div style="margin-top:10px"><b>${NAMA_PLAT[pl] || esc(pl)}</b> ${ada ? '<span class="pill hijau">sudah diunggah</span>' : ""}
       <div class="baris">${p.judul ? `<button onclick="salinPaket('${id}','${pl}','judul')">Salin judul</button>` : ""}<button onclick="salinPaket('${id}','${pl}','${p.deskripsi ? "deskripsi" : "caption"}')">Salin ${p.deskripsi ? "deskripsi" : "caption"}</button>${ada ? "" : `<button class="ya" onclick="tandaiUnggah('${id}','${esc(x.folder)}','${pl}')">Sudah saya unggah</button>`}</div></div>`; }).join("");
   return `<div class="kartu"><div class="vjudul">${esc(x.judul || x.folder)}</div><div class="meta">Jadwal tayang: ${esc(x.jadwal_teks || "-")}</div>
-    ${x.video_url ? `<video controls playsinline preload="metadata" src="${esc(x.video_url)}"></video><div class="baris"><button onclick="unduhVideo('${esc(x.video_url)}','${esc(x.folder)}.mp4')">Unduh video</button>${x.thumb_url ? `<button onclick="unduhVideo('${esc(x.thumb_url)}','${esc(x.folder)}-sampul.png')">Unduh sampul</button>` : ""}</div>` : `<div class="kosong">Video belum diunggah ke halaman ini.</div>`}
-    ${tombol}<p class="meta" style="margin-top:8px">YouTube kadang memilih gambar lain sebagai sampul Shorts: unduh sampul lalu pilih/unggah di YouTube (Edit → Thumbnail). Label "konten AI" wajib dinyalakan.</p></div>`;
+    ${x.video_url ? `<video controls playsinline preload="metadata" src="${esc(x.video_url)}"></video><div class="baris">${(x.video_bagian || []).length ? `<button class="ya" onclick="unduhBagian('${id}','${esc(x.folder)}.mp4')">Unduh video ASLI (${x.video_bagian.length} bagian${x.video_mb ? ", ±" + esc(x.video_mb) + " MB" : ""})</button>` : `<button onclick="unduhVideo('${esc(x.video_url)}','${esc(x.folder)}.mp4')">Unduh video</button>`}${x.thumb_url ? `<button onclick="unduhVideo('${esc(x.thumb_url)}','${esc(x.folder)}-sampul.png')">Unduh sampul</button>` : ""}</div>` : `<div class="kosong">Video belum diunggah ke halaman ini.</div>`}
+    ${tombol}<p class="meta" style="margin-top:8px">${(x.video_bagian || []).length ? "Pemutar di atas = pratinjau ringan; tombol kuning mengunduh file ASLI 1080p untuk diunggah. " : ""}YouTube kadang memilih gambar lain sebagai sampul: unduh sampul lalu pilih/unggah di YouTube (Edit → Thumbnail). Label "konten AI" wajib dinyalakan.${x.komentar_sematan ? `</p><div class="baris"><button onclick="salinTeks(KOMEN['${id}'])">Salin komentar tersemat</button></div><p class="meta">` : ""}</p></div>`;
 }
 async function unduhVideo(url, nama){
   const dl = await claude.use("downloads"); if (!dl){ toast("Unduh belum tersedia di tampilan ini. Buka dari aplikasi Claude atau browser."); return; }
   try { toast("Menyiapkan video…"); const blob = await (await fetch(url)).blob(); await dl.save({filename:nama, data:blob}); }
   catch(e){ toast(e && e.code === "dismissed" ? "Unduhan dibatalkan." : "Gagal mengunduh, coba lagi."); }
 }
+const BAGIAN = {}, KOMEN = {};
+// Video panjang (> 20 MB) disimpan sebagai potongan byte berurutan; digabung lagi di sini jadi file .mp4 asli yang utuh.
+async function unduhBagian(id, nama){
+  const dl = await claude.use("downloads"); if (!dl){ toast("Unduh belum tersedia di tampilan ini. Buka dari aplikasi Claude atau browser."); return; }
+  const L = BAGIAN[id] || []; if (!L.length){ toast("Bagian video belum tersedia."); return; }
+  try { const isi = [];
+    for (let i = 0; i < L.length; i++){ toast(`Mengambil bagian ${i + 1} dari ${L.length}…`); const r = await fetch(L[i]); if (!r.ok) throw new Error("bagian " + (i + 1)); isi.push(await r.blob()); }
+    toast("Menggabungkan video…"); await dl.save({filename:nama, data:new Blob(isi, {type:"video/mp4"})}); }
+  catch(e){ toast(e && e.code === "dismissed" ? "Unduhan dibatalkan." : "Gagal mengunduh, coba lagi."); }
+}
+function salinTeks(t){ try { navigator.clipboard.writeText(t).then(() => toast("Tersalin."), () => toast("Tekan lama untuk menyalin.")); } catch(_){ toast("Tekan lama untuk menyalin."); } }
 function salinPaket(id, pl, kunci){ const t = ((PAKET[id] || {})[pl] || {})[kunci] || ""; if (!t){ toast("Teks belum tersedia."); return; }
   try { navigator.clipboard.writeText(t).then(() => toast("Tersalin."), () => toast("Tekan lama untuk menyalin.")); } catch(_){ toast("Tekan lama untuk menyalin."); } }
 const SUDAH = {};
