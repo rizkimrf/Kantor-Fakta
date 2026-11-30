@@ -1,0 +1,7 @@
+# Cek fakta — S-1 Eskalator (Ken, Sen 30 Nov) — LULUS
+`python scripts/cek_standar.py` → HASIL: LULUS (semua butir U/J/A/K). Dibaca keras: nada kawan, iseng ("tangga BEKAS"), bukan pelajaran.
+- Klaim: K1 rantai anak tangga muter (VERIFIED) · K2 digerakkan motor (VERIFIED) · K3 roda di dua rel, rel melandai → tangga rata (VERIFIED) · K4 balik terbalik lewat bawah, tanpa gudang (VERIFIED) · K5 pelat bergigi/sisir masuk alur (VERIFIED) · K10 berdiri di dalam garis kuning (VERIFIED, satu-satunya batas aman). Tanpa K7/K8/K12/zig-zag/merek/angka.
+- Judul jujur. Tidak ada nasihat berbahaya; kalimat keselamatan hangat, tidak menakuti.
+- Resep (A): T1 benda yang diinjak hampir semua orang Indonesia di mal/stasiun – ya · T2 misteri "kok nggak habis" – ya · T3 tema baru (belum pernah di channel) – ya · U2 kalimat pertama 9 kata – ya · U3 ≤ 14 kata – ya · U4 satu cerita (eskalator saja) – ya · U6 celah ≤ 14 dtk – ya · U8 tanpa perintah – ya · U10 kejutan "lewat di bawah kakimu" – ya · U11 0 angka – ya · A1 "kalo kamu … kamu udah …" – ya · A2 tapi/jadi 4x – ya · A3 "makanya" – ya · A4 "selamat" + tanya – ya. R1 di cek_seo.md (Rudi).
+- Catatan: jawaban "muter kayak rantai" selesai ±9 dtk (Nadia di depan) — diterima karena bocoran "tangga bekas" sudah di dtk 0–3. Penutup = jembatan ke video panjang Mal (chip "BERIKUTNYA: KAMU YANG BIKIN MAL").
+Keputusan: LULUS → produksi SETELAH video panjang L-1 masuk Kantor Visual (urutan kuota Bos).

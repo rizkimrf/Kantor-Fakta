@@ -13,8 +13,11 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 ## Rudi (marketing)
 -
 
-## Putri (naskah)
--
+## Putri (naskah) — diisi 30 Nov
+- Format A dipadatkan: 129 kata, ±54 dtk, 9 adegan. Hook "Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS." (9 kata). Jawaban tegas "itu-itu aja, muter kayak rantai sepeda" ±9–10 dtk (Nadia ±2,5 dtk di depannya; hook "tangga bekas" sudah membocorkan jawabannya di ±3 dtk). 4 Tapi→Jadi: motor, terguling→dua rel, nabrak lantai→rel landai, celah→sisir; garis kuning; kejutan "lewat di bawah kakimu"; "Pantesan nggak pernah habis."; penutup tanya AC mal → L-1.
+- cek_standar.py TIDAK bisa saya jalankan (sesi tanpa terminal); saya hitung manual tiap batas (U2/U3/U6/U8/U10/J1/J4/J6/A1–A5/K/U13) → semua masuk. [Putri -> Ken] mohon jalankan skripnya sekali sebelum cek_fakta.
+- [Putri -> Kiki] anak tangga BERBINTANG kuning di adegan 3 wajib sama dengan yang lewat terbalik di bawah sepatu Tebe di adegan 7 (bukti "itu-itu aja") + calon sampul. Terguling/nabrak = benda, bukan orang. [Putri -> Rudi] "nggak pernah habis" baru terucap ±45 dtk (di layar sejak detik 0); "kok bisa" tidak diucapkan agar lolos A1 — silakan nilai di cek_seo.
+- Paraf Putri: (menunggu hasil akhir)
 
 ## Kiki (editor)
 -
