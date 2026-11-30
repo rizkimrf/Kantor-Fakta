@@ -3,7 +3,7 @@
  * 20 dtk terakhir (≥ DURASI−20): kanan bawah (x > 1150, y > 620) DIKOSONGKAN untuk end screen YouTube. Gempa: rumah bergoyang, tanpa korban/runtuh. */
 (function () {
   // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
-  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.07 + 0.04 * Math.sin(T * 1.3) + 0.025 * Math.sin(T * 2.1 + 1)); return v; } });
   const C = M.C, mix = M.mix, { tk, pop, R, G, denahBesar, f1, f2 } = window.K78;
   const t = {
     persis: tk("Persis", 494, 494.45), mal: tk("Mal", 496, 496.37), coba: tk("Coba", 498.4, 498.69), dari: tk("Dari", 499.3, 499.57),
@@ -70,7 +70,8 @@
       s += M.gedungMal(470, 800, 0.66, T, { lantai: 4, maks: 4, penampang: 1, ramai: 0.6, lebar: 1100 }) + M.jalurZigzag(470, 800, 0.66, T, { k: kz, lantai: 4, lebar: 1000, tinggiLantai: 150 });
       s += G(1440, 500, 0.56, denahBesar(T, { anchor: 1, jalan: 0.35 + 0.65 * kz, semuaTerang: 0 }));
       for (let i = 0; i < 10; i++) { const a = t.mal + i * 0.17, k = pop(T, a, 0.25); if (k > 0) s += G(330 + i * 140, 905 - (i % 2) * 26, k, `<ellipse cx="0" cy="0" rx="16" ry="26" fill="${C.kuning}" opacity=".9"/><circle cx="0" cy="-36" r="9" fill="${C.kuning}" opacity=".9"/>`); }
-      return svg(s) + KP.tebe(tebe1(T), 960, 870, 250);
+      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.0 }, [[t.persis - 0.4, t.mal + 1.8, { cx: 860, cy: 520, z: 1.14 }, (x) => x]]);  // dorong pelan terus
+      return KP.kamera(svg(s) + KP.tebe(tebe1(T), 960, 870, 250), c);
     },
     s2: (T) => { // dari terpal di lapak → mundur ke penampang mal lengkap, sistem menyala satu per satu
       const c = KP.jalur(T, { cx: 700, cy: 700, z: 2.4 }, [[t.dari - 0.2, t.esk - 0.2, { cx: 1190, cy: 400, z: 0.65 }]]);
@@ -109,7 +110,7 @@
       return KP.kamera(svg(w) + KP.nadia(nad5(T), xx + 60, yy - 6, 250) + KP.tebe(tebe5(T), xx - 70, yy + 34, 240), c);
     },
     s6: (T) => { // sudut pandang ke langit-langit: kaca kecil merah di ujung keran sprinkler, berkilau, "lagi nunggu"
-      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.0 }, [[t.kalau, t.nunggu + 0.8, { cx: 930, cy: 500, z: 1.12 }, (x) => x]]);
+      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.0 }, [[t.kalau - 0.2, t.nunggu + 0.8, { cx: 930, cy: 500, z: 1.32 }, (x) => x]]);
       let w = R(-200, -200, 2400, 1500, "#EDE6DA");
       for (let i = 0; i < 9; i++) w += R(-200 + i * 300, -200, 4, 1500, "#D6CCBC");
       for (let j = 0; j < 6; j++) w += R(-200, -200 + j * 300, 2400, 4, "#D6CCBC");
@@ -135,7 +136,7 @@
       const kb = pop(T, t.menurut + 0.3, 0.45), km = pop(T, t.menurut + 1.4, 0.45);
       if (kb > 0) s += `<g transform="translate(250 600) scale(${f2(kb)}) translate(-250 -600)">${bata(250, 600 + Math.sin(T * 2.2) * 10, -10 + Math.sin(T * 1.3) * 4)}</g>`;
       if (km > 0) s += `<g transform="translate(1010 440) scale(${f2(km)}) translate(-1010 -440)">${bambu(1010, 440 + Math.sin(T * 2 + 1) * 10, 14 + Math.sin(T * 1.1) * 3)}</g>`;
-      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.0 }, [[t.menurut - 0.2, t.dulu + 1, { cx: 900, cy: 560, z: 1.05 }, (x) => x]]);
+      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.0 }, [[t.menurut - 0.2, t.dulu + 1, { cx: 860, cy: 540, z: 1.2 }, (x) => x]]);
       return KP.kamera(svg(s) + KP.tebe(tebe8(T), 620, 1110, 720), c);
     },
   };

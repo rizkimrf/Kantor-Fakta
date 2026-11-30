@@ -4,7 +4,7 @@
  * Dibungkus IIFE supaya nama lokal tidak bentrok dengan file bab lain. */
 (() => {
   // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
-  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.07 + 0.04 * Math.sin(T * 1.3) + 0.025 * Math.sin(T * 2.1 + 1)); return v; } });
   const N = 6, C = M.C;
   const f1 = (v) => (Math.round(v * 10) / 10).toString(), fx = (v) => v.toFixed(3);
   const nm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
@@ -270,7 +270,7 @@
     // 13–14. lampu darurat & tanda keluar tembus pandang: baterai di dalam → listrik putus → langsung nyala
     A.push({ t: m(k.lampu) - 0.3, f: (T) => {
       const pt = m(k.putus2), pl = 1 - halus(lin(T, pt - 0.2, pt + 0.3)), ny = halus(lin(T, pt - 0.05, pt + 0.45)), bt = halus(lin(T, m(k.baterai) - 0.2, m(k.baterai) + 0.3));
-      const c = KP.jalur(T, { cx: 960, cy: 460, z: 1.0 }, [[m(k.lampu) - 0.3, m(k.darurat) + 0.2, { cx: 720, cy: 400, z: 1.35 }], [m(k.eksit) - 0.2, m(k.baterai) - 0.1, { cx: 1250, cy: 420, z: 1.35 }], [m(k.baterai) + 0.4, m(k.begitu2) + 0.2, { cx: 960, cy: 460, z: 1.1 }], [pt + 0.3, m(k.baterainya) + 0.3, { cx: 960, cy: 520, z: 1.0 }]]);
+      const c = KP.jalur(T, { cx: 960, cy: 460, z: 1.0 }, [[m(k.lampu) - 0.3, m(k.darurat) + 0.2, { cx: 720, cy: 400, z: 1.35 }], [m(k.eksit) - 0.2, m(k.baterai) - 0.1, { cx: 1250, cy: 420, z: 1.35 }], [m(k.baterai) + 0.4, m(k.begitu2) + 0.2, { cx: 960, cy: 460, z: 1.1 }], [pt + 0.3, m(k.baterainya) + 0.3, { cx: 960, cy: 520, z: 1.0 }], [m(k.baterainya) + 0.1, m(k.baterainya) + 5, { cx: 920, cy: 500, z: 1.22 }, (x) => x]]);
       let s = `<rect x="-400" y="-400" width="2720" height="1880" fill="${C.dinding}"/><rect x="-400" y="-400" width="2720" height="560" fill="#E9DCC8"/><rect x="-400" y="860" width="2720" height="800" fill="#CDB89A"/>`;
       s += M.kabelAlir([[-300, 120], [620, 120], [620, 250]], T, { k: pl, warna: C.kuning }) + M.kabelAlir([[620, 120], [1300, 120], [1300, 280]], T, { k: pl, warna: C.kuning });
       const gel = `<rect x="-400" y="-400" width="2720" height="1880" fill="${GELAP}" opacity="${fx(0.82 * (1 - pl))}"/>`;
@@ -285,7 +285,7 @@
     } });
     // 15. lorong gelap, jalur terang ke tanda keluar
     A.push({ t: m(k.jalan) - 0.3, f: (T) => {
-      const c = KP.jalur(T, { cx: 960, cy: 560, z: 1.0 }, [[m(k.jalan) - 0.3, m(k.makanya), { cx: 960, cy: 500, z: 1.2 }, (x) => x]]);
+      const c = KP.jalur(T, { cx: 960, cy: 560, z: 1.0 }, [[m(k.jalan) - 0.3, m(k.makanya), { cx: 1000, cy: 470, z: 1.42 }, (x) => x]]);
       const sor = halus(lin(T, m(k.walaupun) - 0.1, m(k.semua))) * 0.6;
       return kam(svgW(koridor(T, { nyala: 1, t0: m(k.jalan) - 2 }) + `<g opacity="${fx(sor)}"><path d="M60 300 L700 420 L700 900 L60 1080Z" fill="none" stroke="${C.merah}" stroke-width="6" stroke-dasharray="16 12"/><path d="M1860 300 L1220 420 L1220 900 L1860 1080Z" fill="none" stroke="${C.merah}" stroke-width="6" stroke-dasharray="16 12"/></g>`), c);
     } });

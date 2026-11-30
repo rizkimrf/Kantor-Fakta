@@ -4,7 +4,7 @@
  * Dibungkus IIFE supaya nama lokal tidak bentrok dengan file bab lain. */
 (() => {
   // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-9%) supaya layar tidak monoton/tersendat (cek_mulus)
-  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.045 + 0.045 * Math.sin(T * 1.1)); return v; } });
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.07 + 0.04 * Math.sin(T * 1.3) + 0.025 * Math.sin(T * 2.1 + 1)); return v; } });
   const N = 5, C = M.C;
   const f1 = (v) => (Math.round(v * 10) / 10).toString();
   const nm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
@@ -212,7 +212,7 @@
     // 4–5. makro: bohlam kaca berisi cairan → memuai → KREK pecah (gerak lambat)
     A.push({ t: m(k.tiap) - 0.2, f: (T) => {
       const pn = halus(lin(T, m(k.kena) + 0.1, m(k.krek) - 0.1)), pc = lin(T, m(k.krek), m(k.pecah) + 0.9);
-      const c = KP.jalur(T, { cx: 960, cy: 520, z: 1.0 }, [[m(k.tiap) - 0.2, m(k.cairan) + 0.4, { cx: 960, cy: 470, z: 1.18 }], [m(k.kena), m(k.krek), { cx: 960, cy: 500, z: 1.3 }], [m(k.krek), m(k.pecah) + 0.8, { cx: 960, cy: 600, z: 1.0 }]]);
+      const c = KP.jalur(T, { cx: 960, cy: 520, z: 1.0 }, [[m(k.tiap) - 0.2, m(k.kena) + 0.2, { cx: 960, cy: 470, z: 1.32 }, (x) => x], [m(k.kena), m(k.krek), { cx: 960, cy: 500, z: 1.45 }], [m(k.krek), m(k.pecah) + 0.8, { cx: 960, cy: 600, z: 1.0 }]]);
       let s = `<defs><linearGradient id="b5mk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B3F5E"/><stop offset=".55" stop-color="#5A5470"/><stop offset="1" stop-color="${mix("#6A5A5A", "#E8603C", pn)}"/></linearGradient></defs><rect x="-400" y="-400" width="2720" height="1880" fill="url(#b5mk)"/>`;
       s += `<rect x="-400" y="-400" width="2720" height="580" fill="#E9DCC8" opacity=".25"/><rect x="-400" y="150" width="2720" height="46" fill="#C94A3A"/>`;
       s += `<ellipse cx="960" cy="1200" rx="900" ry="${f1(200 + 300 * pn)}" fill="${C.api}" opacity="${(0.45 * pn).toFixed(3)}"/>`;

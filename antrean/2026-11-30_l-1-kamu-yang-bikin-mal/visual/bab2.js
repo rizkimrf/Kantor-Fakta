@@ -198,10 +198,12 @@
   ]);
   function malZigzag(T) {
     const pT = posTebeMal(T), TX = GX + GS * pT.x, TY = GY + GS * pT.y;
+    // kamera mengikuti posisi Tebe yang dihaluskan (rata-rata ±0,3 dtk) supaya belokan zig-zag tidak patah
+    let sX = 0, sY = 0; for (let j = -3; j <= 3; j++) { const q = posTebeMal(T + j * 0.1); sX += q.x; sY += q.y; } const CX = GX + GS * sX / 7, CY = GY + GS * sY / 7;
     let c = KP.jalur(T, { cx: 960, cy: 640, z: 0.98 }, [[t.dua - 0.4, t.dua + 0.5, { cx: 960, cy: 640, z: 0.98 }], [t.oke - 0.1, t.oke + 1.0, { cx: 960, cy: 620, z: 0.96 }]]);
     const ikut = nk(T, t.turun - 0.9, 1.4) * (1 - nk(T, t.dua - 0.4, 0.8)) + nk(T, t.turun2 - 0.6, 1.4) * (1 - nk(T, t.oke - 0.2, 1.0));
     const zI = T < t.jadi2 ? 1.7 : T < t.pantesan - 0.3 ? 2.0 : 2.0 + 0.4 * nk(T, t.pantesan - 0.3, 0.6);
-    if (ikut > 0) c = { cx: lerp(c.cx, TX, ikut), cy: lerp(c.cy, TY - 60, ikut), z: lerp(c.z, zI, ikut) * (1 + 0.12 * halus(lin(T, t.turun - 0.6, t.dua + 0.6))) };  // dorong pelan selama naik zig-zag (tanpa tersendat di belokan)
+    if (ikut > 0) c = { cx: lerp(c.cx, CX, ikut), cy: lerp(c.cy, CY - 60, ikut), z: lerp(c.z, zI * (1 + 0.12 * halus(lin(T, t.turun - 0.6, t.dua + 0.6))), ikut) };  // dorong pelan selama naik zig-zag (tanpa tersendat di belokan)
     const sepi = 0.6 * (1 - nk(T, t.oke, 1.2));
     let isi = M.gedungMal(0, 0, 1, T, { lantai: 5, maks: 5, penampang: 1, ramai: 0.7 + 0.3 * nk(T, t.oke, 1.2), sepiAtas: sepi });
     // toko yang dilewatin (lantai 2,3,4) meredup

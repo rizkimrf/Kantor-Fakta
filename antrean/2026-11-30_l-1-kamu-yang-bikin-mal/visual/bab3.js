@@ -308,7 +308,7 @@
   // S9–S10 pipa air dingin naik ke tiap lantai, AHU muncul
   function s9(T) {
     const yF = dW(0, lerp(60, -NL * TL - 40, pAC(T).naik)).y;
-    const c = KP.jalur(T, { cx: 760, cy: 900, z: 1.7 }, [[t.dipompa - 0.3, t.lantai + 0.3, { cx: 700, cy: 560, z: 1.15 }], [t.diTiap, t.kotak + 0.3, { cx: 960, cy: 540, z: 1.0 }]]);
+    const c = KP.jalur(T, { cx: 760, cy: 900, z: 1.7 }, [[t.dipompa - 0.3, t.lantai + 0.3, { cx: 700, cy: 560, z: 1.15 }], [t.lantai - 0.1, t.kotak + 0.3, { cx: 960, cy: 540, z: 1.0 }]]);
     c.cy = lerp(c.cy, Math.min(c.cy, yF + 160), lin(T, t.dipompa, t.naik) * (1 - lin(T, t.lantai, t.lantai + 0.5)));
     return KP.kamera(svg(duniaAC(T)), c);
   }
