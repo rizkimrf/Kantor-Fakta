@@ -150,14 +150,14 @@
     ]), { benih: 7 });
     const tb = (T, over) => { const p = tebeA(T - B); return over ? Object.assign({}, p, over) : p; };
     const nadA = KP.nadiaAnimasi([{ t: m(k.tenang) - 0.6, ekspresi: "yakin", bicara: [m(k.tenang), k.aja.s] }, { t: m(k.malah), ekspresi: "kaget" }, { t: k.silau.s + 0.15, ekspresi: "malu" }]);
-    const getar = (T, t0, amp = 14, lama = 0.5) => { const x = (T - t0) / lama; if (x < 0 || x > 1) return { dx: 0, dy: 0 }; const a = amp * (1 - x) * (1 - x); return { dx: a * Math.sin(T * 71), dy: a * Math.cos(T * 53) }; };
+    const getar = (T, t0, amp = 14, lama = 0.5) => { const x = (T - t0) / lama; if (x < 0 || x > 1) return { dx: 0, dy: 0 }; const a = amp * (1 - x) * (1 - x); return { dx: 0, dy: -0.6 * amp * Math.sin(Math.PI * x) }; };  // hentakan mulus 1 arah (tanpa getar per frame)
     const kam = (isi, c, g = { dx: 0, dy: 0 }) => KP.kamera(isi, { ...c, cx: c.cx - g.dx, cy: c.cy - g.dy });
     const padamT = m(k.padam), cahayaRuang = (dalamGelap) => `<div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 60%, rgba(0,0,0,0) 30%, rgba(5,8,20,${dalamGelap}) 100%)"></div>`;
     const A = [];
 
     // 0. lampu plafon berkedip, Tebe mendongak
     A.push({ t: B, f: (T) => {
-      const kd = 0.5 + 0.3 * Math.sin(T * 6), lp = kd + (0.9 - kd) * halus(lin(T, k.listrik.s - 0.25, k.listrik.s + 0.35));  // lampu meredup-terang mulus (tanpa kedip biner)
+      const lp = 0.5 + 0.4 * halus(lin(T, B - 1.2, k.listrik.s + 0.35));  // lampu meredup-terang mulus (tanpa kedip biner)
       const c = KP.jalur(T, { cx: 960, cy: 520, z: 1.0 }, [[B, m(k.malam), { cx: 960, cy: 470, z: 1.12 }, (x) => x]]);
       let s = `<rect x="-400" y="-400" width="2720" height="1880" fill="${mix("#3A3F5E", "#F3E4CF", lp)}"/><rect x="-400" y="-400" width="2720" height="640" fill="${mix("#2E3350", "#E9DCC8", lp)}"/>`;
       s += `<rect x="760" y="240" width="400" height="34" rx="10" fill="${mix("#8C8478", "#FFF6D8", lp)}"/><path d="M760 274 L420 1180 L1500 1180 L1160 274Z" fill="#FFF6D8" opacity="${fx(0.22 * lp)}"/><circle cx="960" cy="257" r="${f1(60 + 40 * lp)}" fill="#FFF6D8" opacity="${fx(0.35 * lp)}"/>`;

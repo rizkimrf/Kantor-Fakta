@@ -1,6 +1,8 @@
 /* bab2.js — BAB 2: LANTAI ATAS SEPI → ESKALATOR (penampang: rantai anak tangga muter lewat perut) → JALUR ZIG-ZAG LEWAT TOKO (1:30–2:47). Pemilik: Kiki.
  * Semua waktu = penanda kata dari audio/waktu_kata.json (kt("kata", perkiraan)). f(T,u) memakai T global. Helper di dalam IIFE. */
 (() => {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-10%) supaya layar tidak monoton > 3 dtk (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.05 + 0.05 * Math.sin(T * 1.1)); return v; } });
   const NB = 2, C = M.C, mix = M.mix;
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
   const kt = (w, kira) => { const n = norm(w); let b = null; for (const q of W.kata) if (norm(q.kata) === n && (!b || Math.abs(q.m - kira) < Math.abs(b.m - kira))) b = q; return b && Math.abs(b.m - kira) < 2.5 ? b.m : kira; };
@@ -197,7 +199,7 @@
   function malZigzag(T) {
     const pT = posTebeMal(T), TX = GX + GS * pT.x, TY = GY + GS * pT.y;
     let c = KP.jalur(T, { cx: 960, cy: 640, z: 0.98 }, [[t.dua - 0.4, t.dua + 0.5, { cx: 960, cy: 640, z: 0.98 }], [t.oke - 0.1, t.oke + 1.0, { cx: 960, cy: 620, z: 0.96 }]]);
-    const ikut = nk(T, t.turun - 0.6, 0.6) * (1 - nk(T, t.dua - 0.4, 0.8)) + nk(T, t.turun2 - 0.4, 0.8) * (1 - nk(T, t.oke - 0.2, 1.0));
+    const ikut = nk(T, t.turun - 0.9, 1.4) * (1 - nk(T, t.dua - 0.4, 0.8)) + nk(T, t.turun2 - 0.6, 1.4) * (1 - nk(T, t.oke - 0.2, 1.0));
     const zI = T < t.jadi2 ? 1.7 : T < t.pantesan - 0.3 ? 2.0 : 2.0 + 0.4 * nk(T, t.pantesan - 0.3, 0.6);
     if (ikut > 0) c = { cx: lerp(c.cx, TX, ikut), cy: lerp(c.cy, TY - 60, ikut), z: lerp(c.z, zI, ikut) };
     const sepi = 0.6 * (1 - nk(T, t.oke, 1.2));

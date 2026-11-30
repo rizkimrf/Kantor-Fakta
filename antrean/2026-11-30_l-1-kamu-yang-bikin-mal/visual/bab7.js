@@ -243,7 +243,7 @@
     },
     s9: (T) => { // alarm → ikuti rambu & arahan petugas: antre tenang menuju pintu
       const c = KP.jalur(T, { cx: 1900, cy: 560, z: 0.95 }, [[t.jadi2 - 0.3, t.petugas + 0.9, { cx: 2050, cy: 560, z: 1.02 }, (x) => x]]);
-      const maju = (d) => lerp(0, 420, lin(T, t.jadi2 - 0.2, t.satu)) + d;
+      const maju = (d) => lerp(0, 420 * (t.satu + 0.6 - t.jadi2 + 0.2) / (t.satu - t.jadi2 + 0.2), lin(T, t.jadi2 - 0.2, t.satu + 0.6)) + d;
       let isi = koridor(T, { tanda: [1500, 1900, 2250], nyalaPintu: 1, sorot: 0.5 }) + petugas(2120, 832, 1.35, T, halus(lin(T, t.rambu || t.jadi2 + 1, t.jadi2 + 1.6)));
       for (let i = 0; i < 4; i++) isi += M.pengunjung(1420 + i * 120 + maju(0), 830, 1.15, T, { warna: i + 3, jalan: 0.6, arah: 1 });
       isi += bel(1700, 260, 0.5, T, 0.4);
@@ -251,7 +251,7 @@
       return KP.kamera(svg(isi) + KP.nadia(nad9(T), nx, 880, 300) + KP.tebe(tebe9(T), tx, 880, 290), c);
     },
     s10: (T) => { // rahasia terakhir: toko besar ditaruh di ujung, kamu lewat toko-toko lain dulu (denah tampak atas)
-      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.25 }, [[t.satu - 0.2, t.toko2 + 0.3, { cx: 960, cy: 540, z: 0.98 }], [t.buat - 0.2, t.dulu + 0.6, { cx: 1080, cy: 520, z: 1.06 }]]);
+      const c = KP.jalur(T, { cx: 960, cy: 540, z: 1.25 }, [[t.satu - 0.5, t.toko2 + 0.3, { cx: 960, cy: 540, z: 0.98 }], [t.buat - 0.2, t.dulu + 0.6, { cx: 1080, cy: 520, z: 1.06 }]]);
       const isi = G(960, 540, 1, denahBesar(T, { anchor: halus(lin(T, t.toko2 + 0.2, t.toko2 + 0.8)), tAnchor: t.toko2 + 0.2, jalan: lin(T, t.buat, t.dulu + 0.2), gelap: 1 - halus(lin(T, t.satu - 0.1, t.satu + 1.0)) }));
       return svg(R(0, 0, 1920, 1080, "#2B3360")) + KP.kamera(svg(isi), c) + KP.tebe(tebe10(T), 150, 1070, 260);
     },

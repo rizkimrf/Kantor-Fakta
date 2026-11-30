@@ -176,7 +176,7 @@
       { t: m(k.n2) - 0.6, ekspresi: "yakin", bicara: [m(k.n2), k.juga.s] }, { t: m(k.tidak) + 0.05, ekspresi: "kaget" },
       { t: m(k.ooh) - 0.15, ekspresi: "kaget", bicara: [m(k.ooh), k.ooh.s - 0.3] }, { t: m(k.ternyata) - 0.1, ekspresi: "paham", bicara: [m(k.ternyata), k.begitu.s] }, { t: k.begitu.s + 0.4, ekspresi: "senang" },
     ]);
-    const getar = (T, t0, amp = 14, lama = 0.5) => { const x = (T - t0) / lama; if (x < 0 || x > 1) return { dx: 0, dy: 0 }; const a = amp * (1 - x) * (1 - x); return { dx: a * Math.sin(T * 71), dy: a * Math.cos(T * 53) }; };
+    const getar = (T, t0, amp = 14, lama = 0.5) => { const x = (T - t0) / lama; if (x < 0 || x > 1) return { dx: 0, dy: 0 }; const a = amp * (1 - x) * (1 - x); return { dx: 0, dy: -0.6 * amp * Math.sin(Math.PI * x) }; };  // hentakan mulus 1 arah (tanpa getar per frame)
     const kam = (isi, c, g = { dx: 0, dy: 0 }) => KP.kamera(isi, { ...c, cx: c.cx - g.dx, cy: c.cy - g.dy });
 
     const A = [];
@@ -303,8 +303,8 @@
     // 19. Api beres; Tebe santai, lampu plafon mulai berkedip
     A.push({ t: m(k.api) - 0.3, f: (T) => {
       const kd = halus(lin(T, m(k.tapi) - 0.3, m(k.tapi) + 0.3));  // redup mulus 18 frame (tanpa kedip biner)
-      const lampu = 1 - kd * (0.42 + 0.18 * Math.sin(T * 9));
-      const c = KP.jalur(T, { cx: 1120, cy: 560, z: 1.05 }, [[m(k.api), m(k.tapi), { cx: 1260, cy: 520, z: 1.12 }], [m(k.tapi), m(k.tapi) + 3, { cx: 1380, cy: 360, z: 1.3 }]]);
+      const lampu = 1 - 0.5 * halus(lin(T, m(k.tapi) - 0.3, m(k.tapi) + 1.2));
+      const c = KP.jalur(T, { cx: 1120, cy: 560, z: 1.05 }, [[m(k.api), m(k.tapi) + 0.3, { cx: 1260, cy: 520, z: 1.12 }], [m(k.tapi) - 0.4, m(k.tapi) + 3, { cx: 1380, cy: 360, z: 1.3 }]]);
       const isi = svgW(dunia(T, { padam: 1, pecah: [0, 1], panas: [0, 1], koki: { x: 1050, y: 900 }, basah: 1, jelaga: 1, lampu, sembur: 1 - halus(lin(T, m(k.api) - 0.3, m(k.api) + 0.9)) })) + KP.tebe(tb(T), 1420, 905, 340);
       return kam(isi, c) + `<div style="position:absolute;inset:0;background:#10152B;opacity:${((1 - lampu) * 0.25).toFixed(3)}"></div>`;
     } });

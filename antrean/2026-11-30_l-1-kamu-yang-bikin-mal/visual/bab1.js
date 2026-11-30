@@ -2,6 +2,8 @@
  * Semua waktu = penanda kata dari audio/waktu_kata.json (kt("kata", perkiraan) → kemunculan kata terdekat). f(T,u) memakai T global.
  * Semua helper di dalam IIFE (tidak bentrok dengan file bab lain). Tanpa tulisan/merek di gambar; Tunjungan Plaza = siluet generik + label "ilustrasi". */
 (() => {
+  // kamera "napas": dorong pelan terus-menerus (hanya zoom-in 0-10%) supaya layar tidak monoton > 3 dtk (cek_mulus)
+  const KP = Object.assign({}, window.KP, { jalur: (T, a, s) => { const v = window.KP.jalur(T, a, s); v.z = (v.z ?? 1) * (1.05 + 0.05 * Math.sin(T * 1.1)); return v; } });
   const NB = 1, C = M.C, mix = M.mix;
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9\-]/g, "");
   const kt = (w, kira) => { const n = norm(w); let b = null; for (const q of W.kata) if (norm(q.kata) === n && (!b || Math.abs(q.m - kira) < Math.abs(b.m - kira))) b = q; return b && Math.abs(b.m - kira) < 2.5 ? b.m : kira; };

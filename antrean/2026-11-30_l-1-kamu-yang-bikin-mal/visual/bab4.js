@@ -235,7 +235,7 @@
     return KP.kamera(html, c);
   }
   function gelembungPikir(T) {
-    const a = t.pasti + 0.25, b = t.yang + 0.1, k = pop(T, a, 0.45), op = cl(lin(T, a, a + 0.2)) * (1 - lin(T, b - 0.25, b));
+    const a = t.pasti + 0.05, b = t.yang + 0.1, k = halus(lin(T, a, a + 0.5)), op = cl(lin(T, a, a + 0.2)) * (1 - lin(T, b - 0.25, b));
     if (op <= 0.001) return "";
     const lebar = lerp(1, 0.55, halus(lin(T, t.ribuan - 0.2, t.ribuan + 0.8))); // zoom out: deret slot tak berujung
     const runK = lin(T, a + 0.3, t.dipencetin), jatuh = halus(lin(T, t.dipencetin, t.dipencetin + 0.35));
