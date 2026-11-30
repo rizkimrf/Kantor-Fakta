@@ -1,123 +1,128 @@
 {
-  "tahap": "tayang",
-  "topik": "I-004 asal nama Indonesia",
-  "dibuat": "2026-11-15T07:58",
-  "riwayat": [
-    {
-      "tahap": "ide",
-      "oleh": "Laras (riset)",
-      "waktu": "2026-11-15",
-      "hasil": "riset.md selesai. Skor Faktor Ternyata 9/10. Klaim inti didukung 2+ sumber (Jones, Archipel 1973; Ballard, ANU 2008; NLB Singapura). Catatan: pindaian BHL jurnal 1850 tidak bisa dibuka dari sesi ini (domain diblokir), jadi kutipan Inggris Logan kata per kata belum dicocokkan ke pindaian dan hanya boleh diparafrasekan."
-    },
-    {
-      "tahap": "pilih",
-      "oleh": "Raka (marketing)",
-      "waktu": "2026-11-15",
-      "hasil": "LANJUT, skor 18/20, slot Sel 17 Nov 12.00 WITA. rencana_marketing.md + seo.md selesai."
-    },
-    {
-      "tahap": "naskah",
-      "oleh": "Nadia (copywriting)",
-      "waktu": "2026-11-15",
-      "hasil": "naskah.json + naskah_baca.txt + naskah_suara.txt selesai. Hook (teka-teki): 'Asal nama Indonesia dari mana, sih? Yang pertama nulis, ternyata BUKAN orang kita.' Judul: 'Asal Nama Indonesia: Ditulis Orang Inggris di Singapura'. 9 adegan, 142 kata, ±65 dtk, 2 klip. Skor naskah 9/9, skor viral 9/10. Logan diparafrasekan (tanpa kutipan, tanpa 'catatan kaki/hlm. 254'); kredit Earl/Logan ditulis sebagai debat; Malayunesia sebagai andaian. Lanjut ke cek_seo (Raka)."
-    },
-    {
-      "tahap": "naskah (revisi 1)",
-      "oleh": "Nadia (copywriting)",
-      "waktu": "2026-11-15",
-      "hasil": "2 butir WAJIB Laras dikerjakan: 'orang Inggris' → 'orang BRITANIA' (narasi adegan 2, judul, opsi judul, deskripsi); 'hampir beda/jadi lain/bernama' → 'bisa saja'. Judul: 'Asal Nama Indonesia: Ditulis Orang Britania di Singapura' (57 huruf). Sampul: 'SIAPA YANG NAMAIN INDONESIA?'. Saran Laras dipakai (pola Polinesia, nama dari penjajah, buku ilmiah generik). Raka: tidak ada WAJIB; caption TikTok 141 huruf. 139 kata, ±64 dtk. Skor naskah 9/9, viral 9/10. naskah_baca/suara, unggah.json, paket_unggah.md diselaraskan. Lanjut ke cek_fakta."
-    },
-    {
-      "dari": "cek_fakta",
-      "ke": "produksi",
-      "waktu": "2026-11-15T22:03",
-      "oleh": "Pak Bima",
-      "hasil": "cek_fakta LULUS, skor manajer 8/9, viral 8/10"
-    },
-    {
-      "tahap": "naskah (penyesuaian harian 17 Nov)",
-      "oleh": "Nadia (copywriting)",
-      "waktu": "2026-11-17",
-      "hasil": "Langkah 2 & 3 laporan/harian.md dikerjakan, tanpa fakta baru. Judul: 'Asal Nama Indonesia: Siapa yang Pertama Menulisnya?' (jawaban tidak dibocorkan). Caption TikTok/IG + awal deskripsi YouTube jadi pertanyaan pancingan; ringkasan dipindah ke bagian spoiler. Adegan 2: tahun 1850 tidak diucapkan (tetap teks layar) → 'kok bisa' mulai ±13,4 dtk; celah 'namanya bisa saja BEDA' di ±11–13 dtk. CTA: 'Indonesia atau Malayunesia, kamu pilih mana?' → 'Kirim ke teman yang paling kencang teriak INDONESIA di stadion, terus tanya dia...' (loop ke kalimat pertama). Pertanyaan Indonesia/Malayunesia pindah ke komentar tersemat. 140 kata, ±65 dtk. Hook tidak diubah. naskah.json, naskah_baca.txt, naskah_suara.txt, unggah.json, paket_unggah.md diselaraskan. Tahap tetap produksi."
-    },
-    {
-      "dari": "produksi",
-      "ke": "review",
-      "waktu": "2026-11-16T22:41",
-      "oleh": "Yoga (editor)",
-      "hasil": "final.mp4 68,0 dtk / 13,0 MB, thumbnail.png (misteri: jurnal + tangan tanpa wajah, amber, tanpa Tebe). Suara Dakocan eleven_v4 sekali (998 huruf, ±519 kredit). 9 set baru (meja lilin, pelabuhan 1850, ruang peta, halaman Yunani, ruang Victoria, meja editor, perpustakaan hujan, aula 1928, stadion) + outro pendek berkalimat menggantung. cek_mulus LULUS, cek_video LULUS. Tidak ada jeda > 0,3 dtk selain intro 2,4 dtk."
-    },
-    {
-      "dari": "review",
-      "ke": "menunggu_persetujuan",
-      "waktu": "2026-11-17T08:30",
-      "oleh": "Pak Bima",
-      "hasil": "Review LULUS: cek_video & cek_mulus LULUS, sampul misteri amber, 10 butir gerbang mutu ya."
-    },
-    {
-      "dari": "menunggu_persetujuan",
-      "ke": "disetujui",
-      "waktu": "2026-11-17T12:50",
-      "oleh": "Bos (Kantor Visual HP)",
-      "hasil": "Disetujui Bos lewat tombol Setujui (keputusan diterapkan Pak Bima)."
-    },
-    {
-      "dari": "disetujui",
-      "ke": "terjadwal",
-      "waktu": "2026-11-17T12:55",
-      "oleh": "Raka (marketing)",
-      "hasil": "Jadwal 2026-11-17T13:00:00+08:00 ; TikTok masuk inbox, Instagram GAGAL 1x, YouTube unggah manual"
-    },
-    {
-      "dari": "terjadwal",
-      "ke": "tayang",
-      "waktu": "2026-11-17T17:50",
-      "oleh": "Raka (marketing)",
-      "hasil": "YouTube & Instagram diunggah manual oleh Bos (Kantor Visual), TikTok lewat kotak masuk."
-    }
-  ],
-  "masalah": null,
-  "skor_manajer": 8,
-  "catatan_bos": null,
-  "video_asset_id": "b0721e3455e03e636966ea5d45554b93",
-  "thumb_asset_id": "ee67f327da03a194ff19a14fce5372a6",
-  "video_url": "/_blob/b0721e3455e03e636966ea5d45554b93",
-  "thumb_url": "/_blob/ee67f327da03a194ff19a14fce5372a6",
-  "jadwal_tayang": "2026-11-17T13:00:00+08:00",
-  "terbit": {
-    "youtube": {
-      "catatan": "audit YouTube belum lolos - unggah manual dari YouTube Studio",
-      "id": "MuE4HxtJkUE",
-      "waktu": "2026-11-17T05:18:40.480Z",
-      "url": "https://youtube.com/shorts/MuE4HxtJkUE",
-      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
-    },
-    "tiktok": {
-      "id": "v_inbox_file~v2.7708997452331370504",
-      "waktu": "2026-11-17T12:49+08:00",
-      "catatan": "masuk kotak masuk TikTok - Bos tekan Posting di aplikasi"
-    },
-    "instagram": {
-      "gagal": 1,
-      "error": "400 https://rupload.facebook.com/ig-api-upload/v27.0/18073563692685502: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
-      "catatan": "otomatis gagal 1x (ProcessingFailedError rupload, non-retriable) - unggah manual oleh Bos",
-      "id": "manual",
-      "waktu": "2026-11-17T05:13:55.628Z"
-    }
+ "tahap": "tayang",
+ "topik": "I-004 asal nama Indonesia",
+ "dibuat": "2026-11-15T07:58",
+ "riwayat": [
+  {
+   "tahap": "ide",
+   "oleh": "Laras (riset)",
+   "waktu": "2026-11-15",
+   "hasil": "riset.md selesai. Skor Faktor Ternyata 9/10. Klaim inti didukung 2+ sumber (Jones, Archipel 1973; Ballard, ANU 2008; NLB Singapura). Catatan: pindaian BHL jurnal 1850 tidak bisa dibuka dari sesi ini (domain diblokir), jadi kutipan Inggris Logan kata per kata belum dicocokkan ke pindaian dan hanya boleh diparafrasekan."
   },
-  "performa": {
-    "youtube": {
-      "diambil_utc": "2026-11-29T10:19+00:00",
-      "video_id": "MuE4HxtJkUE",
-      "umur_jam": 293.1,
-      "views": 1400,
-      "likes": 24,
-      "komentar": 0,
-      "menit_ditonton": 635,
-      "rata_durasi_dtk": 44,
-      "persen_ditonton": 66.12,
-      "subscriber_didapat": 2,
-      "share": 3
-    }
+  {
+   "tahap": "pilih",
+   "oleh": "Raka (marketing)",
+   "waktu": "2026-11-15",
+   "hasil": "LANJUT, skor 18/20, slot Sel 17 Nov 12.00 WITA. rencana_marketing.md + seo.md selesai."
+  },
+  {
+   "tahap": "naskah",
+   "oleh": "Nadia (copywriting)",
+   "waktu": "2026-11-15",
+   "hasil": "naskah.json + naskah_baca.txt + naskah_suara.txt selesai. Hook (teka-teki): 'Asal nama Indonesia dari mana, sih? Yang pertama nulis, ternyata BUKAN orang kita.' Judul: 'Asal Nama Indonesia: Ditulis Orang Inggris di Singapura'. 9 adegan, 142 kata, ±65 dtk, 2 klip. Skor naskah 9/9, skor viral 9/10. Logan diparafrasekan (tanpa kutipan, tanpa 'catatan kaki/hlm. 254'); kredit Earl/Logan ditulis sebagai debat; Malayunesia sebagai andaian. Lanjut ke cek_seo (Raka)."
+  },
+  {
+   "tahap": "naskah (revisi 1)",
+   "oleh": "Nadia (copywriting)",
+   "waktu": "2026-11-15",
+   "hasil": "2 butir WAJIB Laras dikerjakan: 'orang Inggris' → 'orang BRITANIA' (narasi adegan 2, judul, opsi judul, deskripsi); 'hampir beda/jadi lain/bernama' → 'bisa saja'. Judul: 'Asal Nama Indonesia: Ditulis Orang Britania di Singapura' (57 huruf). Sampul: 'SIAPA YANG NAMAIN INDONESIA?'. Saran Laras dipakai (pola Polinesia, nama dari penjajah, buku ilmiah generik). Raka: tidak ada WAJIB; caption TikTok 141 huruf. 139 kata, ±64 dtk. Skor naskah 9/9, viral 9/10. naskah_baca/suara, unggah.json, paket_unggah.md diselaraskan. Lanjut ke cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "waktu": "2026-11-15T22:03",
+   "oleh": "Pak Bima",
+   "hasil": "cek_fakta LULUS, skor manajer 8/9, viral 8/10"
+  },
+  {
+   "tahap": "naskah (penyesuaian harian 17 Nov)",
+   "oleh": "Nadia (copywriting)",
+   "waktu": "2026-11-17",
+   "hasil": "Langkah 2 & 3 laporan/harian.md dikerjakan, tanpa fakta baru. Judul: 'Asal Nama Indonesia: Siapa yang Pertama Menulisnya?' (jawaban tidak dibocorkan). Caption TikTok/IG + awal deskripsi YouTube jadi pertanyaan pancingan; ringkasan dipindah ke bagian spoiler. Adegan 2: tahun 1850 tidak diucapkan (tetap teks layar) → 'kok bisa' mulai ±13,4 dtk; celah 'namanya bisa saja BEDA' di ±11–13 dtk. CTA: 'Indonesia atau Malayunesia, kamu pilih mana?' → 'Kirim ke teman yang paling kencang teriak INDONESIA di stadion, terus tanya dia...' (loop ke kalimat pertama). Pertanyaan Indonesia/Malayunesia pindah ke komentar tersemat. 140 kata, ±65 dtk. Hook tidak diubah. naskah.json, naskah_baca.txt, naskah_suara.txt, unggah.json, paket_unggah.md diselaraskan. Tahap tetap produksi."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "waktu": "2026-11-16T22:41",
+   "oleh": "Yoga (editor)",
+   "hasil": "final.mp4 68,0 dtk / 13,0 MB, thumbnail.png (misteri: jurnal + tangan tanpa wajah, amber, tanpa Tebe). Suara Dakocan eleven_v4 sekali (998 huruf, ±519 kredit). 9 set baru (meja lilin, pelabuhan 1850, ruang peta, halaman Yunani, ruang Victoria, meja editor, perpustakaan hujan, aula 1928, stadion) + outro pendek berkalimat menggantung. cek_mulus LULUS, cek_video LULUS. Tidak ada jeda > 0,3 dtk selain intro 2,4 dtk."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "waktu": "2026-11-17T08:30",
+   "oleh": "Pak Bima",
+   "hasil": "Review LULUS: cek_video & cek_mulus LULUS, sampul misteri amber, 10 butir gerbang mutu ya."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "waktu": "2026-11-17T12:50",
+   "oleh": "Bos (Kantor Visual HP)",
+   "hasil": "Disetujui Bos lewat tombol Setujui (keputusan diterapkan Pak Bima)."
+  },
+  {
+   "dari": "disetujui",
+   "ke": "terjadwal",
+   "waktu": "2026-11-17T12:55",
+   "oleh": "Raka (marketing)",
+   "hasil": "Jadwal 2026-11-17T13:00:00+08:00 ; TikTok masuk inbox, Instagram GAGAL 1x, YouTube unggah manual"
+  },
+  {
+   "dari": "terjadwal",
+   "ke": "tayang",
+   "waktu": "2026-11-17T17:50",
+   "oleh": "Raka (marketing)",
+   "hasil": "YouTube & Instagram diunggah manual oleh Bos (Kantor Visual), TikTok lewat kotak masuk."
   }
+ ],
+ "masalah": null,
+ "skor_manajer": 8,
+ "catatan_bos": null,
+ "video_asset_id": "b0721e3455e03e636966ea5d45554b93",
+ "thumb_asset_id": "ee67f327da03a194ff19a14fce5372a6",
+ "video_url": "/_blob/b0721e3455e03e636966ea5d45554b93",
+ "thumb_url": "/_blob/ee67f327da03a194ff19a14fce5372a6",
+ "jadwal_tayang": "2026-11-17T13:00:00+08:00",
+ "terbit": {
+  "youtube": {
+   "catatan": "audit YouTube belum lolos - unggah manual dari YouTube Studio",
+   "id": "MuE4HxtJkUE",
+   "waktu": "2026-11-17T05:18:40.480Z",
+   "url": "https://youtube.com/shorts/MuE4HxtJkUE",
+   "dicocokkan": "judul (otomatis, statistik_youtube.py)"
+  },
+  "tiktok": {
+   "id": "v_inbox_file~v2.7708997452331370504",
+   "waktu": "2026-11-17T12:49+08:00",
+   "catatan": "masuk kotak masuk TikTok - Bos tekan Posting di aplikasi"
+  },
+  "instagram": {
+   "gagal": 1,
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v27.0/18073563692685502: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
+   "catatan": "otomatis gagal 1x (ProcessingFailedError rupload, non-retriable) - unggah manual oleh Bos",
+   "id": "manual",
+   "waktu": "2026-11-17T05:13:55.628Z"
+  }
+ },
+ "performa": {
+  "youtube": {
+   "diambil_utc": "2026-11-29T10:19+00:00",
+   "video_id": "MuE4HxtJkUE",
+   "umur_jam": 293.1,
+   "views": 1400,
+   "likes": 24,
+   "komentar": 0,
+   "menit_ditonton": 635,
+   "rata_durasi_dtk": 44,
+   "persen_ditonton": 66.12,
+   "subscriber_didapat": 2,
+   "share": 3
+  }
+ },
+ "diiklankan_tiktok": {
+  "mulai": "≤ 2026-11-30",
+  "sampul": "SIAPA YANG NAMAIN INDONESIA? 1:07",
+  "catatan": "Promosi TikTok Bos (tujuan pengikut). Angka TikTok video ini dikeluarkan dari median organik."
+ }
 }
