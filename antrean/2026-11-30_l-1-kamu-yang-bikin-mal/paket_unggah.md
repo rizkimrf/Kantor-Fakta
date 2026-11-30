@@ -27,7 +27,7 @@ Sampul: thumbnail.png, teks "MAL KOK NGGAK GELAP?" (tidak mengulang kata judul).
 Catatan bab: nama bab dirapikan dari chip `naskah.json` (LAPAK KEHUJANAN, LANTAI ATAS SEPI = Eskalator, PANAS & PENGAP = AC sentral, MUTER CARI PARKIR, API DI DAPUR = Sprinkler, PLN PADAM, HARUS KELUAR = Tangga darurat, KOTA KECIL). Waktu = final dari Ken. Bila render berubah, geser waktu bab.
 
 ## Komentar tersemat (akun channel, Bos manual, segera setelah tayang)
-Parkir mal mana yang paling bikin kamu pusing: Senayan City, PIK Avenue, Tunjungan Plaza, atau mal di kotamu? Tulis nama mal + lantai tempat kamu terakhir lupa parkir.
+Mal mana di kotamu yang parkirnya paling bikin pusing? Tulis nama malnya + lantai tempat kamu terakhir lupa parkir 😅  (netral: tanpa menyebut mal tertentu — catatan QC Dimas)
 Balas komentar di jam pertama (target 3-5 balasan); balasan terbaik jadi bahan ide berikutnya.
 
 ## Kartu & layar akhir (YouTube Studio, setelah S-1 tayang)
