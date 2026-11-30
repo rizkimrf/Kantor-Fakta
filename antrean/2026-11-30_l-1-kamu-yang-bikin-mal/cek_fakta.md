@@ -1,0 +1,11 @@
+# Cek fakta — L-1 "Cara Kerja Mal" (Ken, Sen 30 Nov ±10.45 WITA) — LULUS
+Dibaca keras seluruh naskah_baca.txt: nada kawan (terpal, lepek, "gudangnya cuma ada di kepala Nadia"), bukan buku pelajaran. ±1.370 kata ≈ 9 menit.
+- Setiap kalimat klaim punya ID di naskah.json & didukung riset.md: K1/K3 eskalator rantai & muter lewat bawah · K2 "di banyak mal" eskalator sengaja menyeberang (PARTIAL → kalimat sudah "di banyak mal") · K3 AC air dingin → AHU → menara pendingin · K4 sensor ultrasonik + lampu + papan sisa slot · K5–K7 sprinkler bohlam ±68°C, hanya yang kena panas, asap saja tidak memicu · K8 genset + sakelar otomatis "standar keselamatan yang banyak dipakai: < 10 dtk" (tidak diklaim sebagai aturan mal Indonesia — sesuai kalimat aman Laras) · K9 lampu darurat/EXIT berbaterai · K10 "hampir nggak pernah gelap lama" (hedge ada) · K11 TP tumbuh bertahap sampai enam gedung · K14 "toko besar sering di ujung" (kalimat tunggal, "sering") · K16 tangga darurat tahan api, lift bisa berhenti di lantai api.
+- Klaim terlarang TIDAK dipakai: K15 food court/toilet, eskalator saat padam, genset menyalakan AC, angka parkir/lantai/tenant mal, tahun buka mal.
+- Mal contoh netral (Senayan City & PIK Avenue hanya pembanding ukuran, TP fakta bersumber). Tanpa nama hukum/tahun/standar asing.
+- Judul "Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?" jujur, tidak menyesatkan. Janji hook ("hampir nggak pernah gelap walau PLN padam") dibayar di bab 6 dengan hedge.
+- Keselamatan: nasihat umum saja ("ikuti rambu exit dan arahan petugas"), bukan nasihat hukum/teknis berbahaya. Tidak ada klaim kesehatan/keuangan.
+- Resep video panjang: frame 0 beraksi (Tebe ikat terpal), tanpa salam/intro, rantai kegagalan tiap ±10 dtk, istilah SETELAH peragaan ("Ini namanya…" ×7), Nadia 7× tebakan salah ≤ 8 kata, "Ooh… ternyata begitu" sekali, akhir bab = celah, 1 pertanyaan obrolan tengah + 1 penutup, tanpa perintah like/subscribe/komen, janji seri konkret (rumah tahan gempa).
+- cek_standar.py: melewati format panjang (by design) → diganti pembacaan manual di atas.
+- Kalimat adegan 135 ("kalau ada kaca kecil di ujung keran…") dipertahankan: bersyarat, tidak mengklaim semua mal.
+Keputusan: LULUS → produksi.

@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "cek_seo",
   "topik": "l 1 kamu yang bikin mal",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "panjang",
@@ -28,6 +28,13 @@
       "oleh": "Ken",
       "waktu": "2026-11-30T10:20+08:00",
       "catatan": "rencana_marketing.md + seo.md Rudi ada (LANJUT). Ken memindahkan ke naskah."
+    },
+    {
+      "dari": "naskah",
+      "ke": "cek_seo",
+      "oleh": "Putri",
+      "waktu": "2026-11-30T11:10+08:00",
+      "catatan": "naskah.json (137 adegan, 4 klip) + naskah_baca.txt + naskah_suara.txt (137 baris, 6 tag). ±1.205 kata, perkiraan ±8:19 narasi pada 145 kata/menit (±8:40 dengan jeda). Bab: 1 Lapak kehujanan→toko satu gedung 0:00 (207 kata) · 2 Eskalator 1:26 (183) · 3 AC sentral 2:41 (152) · 4 Parkir 3:44 (177) · 5 Sprinkler 4:57 (149) · 6 PLN padam 5:58 (153) · 7 Tangga darurat + toko besar di ujung 7:02 (108) · 8 Penutup kota kecil + janji rumah tahan gempa 7:48 (76). Judul: 'Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?'. cek_standar.py tidak dijalankan (tanpa akses Bash; skrip juga melewati video panjang), batas dicek manual."
     }
   ],
   "masalah": null,
