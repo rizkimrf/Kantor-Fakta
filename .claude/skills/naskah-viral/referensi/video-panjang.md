@@ -43,3 +43,6 @@ Shorts = uji pasar. Video panjang = pendalaman BARU dari tema Shorts yang menang
 ## Produksi hemat (cek kuota tiap Jumat)
 - Narasi: ≥ 70% baru (± 7.000–9.000 huruf ElevenLabs ≈ 3.600–4.700 kredit per video). Aset/set visual dari Shorts boleh dipakai ulang untuk hemat waktu render; ceritanya yang baru.
 - Setiap Shorts diberi tautan "video terkait" ke video panjang setemanya supaya penonton Shorts mengalir ke video panjang.
+
+## Retensi berlapis (Bos 1 Des, skill dna-channel §4)
+Belokan baru tiap 60–90 dtk · momen terkuat KEDUA di menit 2–3 (titik rawan 0:30, 1:00, 2–3) · di setiap pergantian bab buka pertanyaan baru sebelum menutup yang lama · pertanyaan hook dijawab di akhir + janji video berikutnya · judul & sampul: `dna-channel/referensi/kemasan.md`.

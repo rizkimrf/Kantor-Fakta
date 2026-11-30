@@ -30,6 +30,13 @@ Kualitas tetap terbaik; yang dipangkas hanya kerja AI yang berulang.
 3. **Alur dipadatkan:** `lembar_tim.md` + paraf 5 orang DIHAPUS (tidak wajib lagi). Tahap `cek_seo` DIGABUNG ke `pilih`: Rudi menulis `seo.md` lengkap (kata kunci, judul, caption, arahan suara) sebelum naskah, lalu naskah langsung ke `cek_fakta` Ken (Ken sekalian mencocokkan dengan `seo.md`). Serah-terima cukup lewat `status.json` + `riwayat`. Agent lain tidak dipanggil hanya untuk "memberi masukan".
 Tetap wajib: riset READY + tabel klaim, cek_standar LULUS, cek fakta Ken, cek_mulus LULUS, QC Dimas PASS, persetujuan Bos.
 
+## DNA CHANNEL (Bos 1 Des 2026) — dari ebook Bos, bagian yang aman saja
+Skill `.claude/skills/dna-channel` (perbandingan lengkap: `laporan/2026-12-01/bedah-ebook-dna.md`). Intinya: tiga mesin KLIK (judul+sampul) → TAHAN (hook+retensi berlapis) → PERCAYA (jadwal tetap).
+- **Jumat:** `scripts/radar_pola.py` (channel kecil yang meledak minggu ini) → setiap kartu usulan wajib `bukti pola`.
+- **Sesi 18.17:** `scripts/peta_retensi.py` → kalimat tempat penonton pergi → aturan di `laporan/harian.md`.
+- **Video panjang:** 3 calon judul + 2 konsep sampul + `scripts/uji_sampul.py`; hari & jam tayang tetap tiap minggu.
+- **GARIS MERAH:** tanpa video/film/naskah orang lain, tanpa mengakali Content ID, tanpa sampul menyesatkan — 100% orisinal.
+
 ## Target produksi & strategi monetisasi (disetujui Bos, 15 Nov 2026)
 **BERLAKU MULAI Sen 30 Nov (Bos 29 Nov 22.19): 1 Shorts per hari (wajib). Video panjang 16:9 (8–10 menit) TIDAK harus tiap hari — dibuat bila Bos menyetujuinya di `kantor/usulan`; temanya selalu BARU (bukan tema Shorts yang sudah dibuat) dan Shorts hari itu menjadi jembatan setema ke video panjang. Semua video diunggah MANUAL oleh Bos.** Video panjang bergaya "kamu yang bikin" ala Kalau Boleh Tau (`laporan/2026-11-29/bedah-3-akun-seniche.md`). Kredit ElevenLabs dipantau; sisa < 15% → video panjang ditunda dan dilaporkan.
 **Tujuan utama: lolos monetisasi YouTube secepat mungkin** dengan syarat yang berlaku untuk pendaftar baru mulai 1 Feb 2027:

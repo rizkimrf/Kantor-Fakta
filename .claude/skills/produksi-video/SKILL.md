@@ -63,3 +63,5 @@ Gaya acuan seperti channel animasi edukasi besar: satu ADEGAN ilustrasi yang men
 
 ## Selesai bila
 `cek_mulus.py` LULUS, `cek_video.py` LULUS, ukuran ≤ 18 MB, lembar cek sudah dilihat, paraf di lembar_tim.md.
+
+**Sampul video panjang 16:9 (Bos 1 Des):** ikuti `.claude/skills/dna-channel/referensi/kemasan.md` (teks kiri, kanan bawah kosong, emosi jelas, kontras kuat) lalu `python scripts/uji_sampul.py antrean/<folder>` → lihat 3 gambar `_kerja/uji_sampul_*.png`; tenggelam di grid = ganti konsep. Aset hanya buatan sendiri/berlisensi (GARIS MERAH dna-channel §6).

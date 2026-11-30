@@ -30,6 +30,9 @@ Kata kunci utama (cara orang Indonesia mengetik di pencarian) + 3 turunan · cel
 ## cek_seo.md
 Kata kunci terucap di 5 dtk pertama & tertulis di teks layar hook · judul ≤60 karakter, kata kunci di depan, memancing rasa ingin tahu tanpa menipu · sampul & judul saling melengkapi (tidak mengulang kata yang sama).
 
+## Radar & kemasan (skill dna-channel, Bos 1 Des)
+Jumat sebelum usulan: `python scripts/radar_pola.py --hari 7` → setiap kartu usulan wajib `bukti pola` (struktur yang sedang meledak di channel kecil, atau angka rapor/peta retensi kita). Video panjang: 3 calon judul + 2 konsep sampul, checklist `dna-channel/referensi/kemasan.md`, uji `scripts/uji_sampul.py`.
+
 ## Sampul (bersama Kiki)
 Ikut menilai konsep sampul: apakah orang di grid profil/beranda berhenti? Bandingkan dengan 2 sampul terakhir: harus beda konsep visual & warna dominan.
 

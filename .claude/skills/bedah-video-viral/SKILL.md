@@ -4,6 +4,7 @@ description: Cara tim Ternyata Begitu membedah video referensi yang viral (atau 
 ---
 # Bedah Video Viral (Ken & Rudi) — metode 28 Nov 2026
 Dipakai saat Bos mengirim video referensi, saat laporan Senin, dan untuk membandingkan video kita dengan video viral.
+0. **Cari bahan (Bos 1 Des):** `python scripts/radar_pola.py --hari 7` → pilih video dari channel KECIL yang meledak (≥ 2 video), bukan hanya akun besar.
 1. **Ukur:** `python scripts/bedah_video.py <video.mp4> <folder_keluar>` → `hook.jpg`, `lembar_*.jpg`, `ringkasan.json`.
    Lihat `hook.jpg` dan semua lembar dengan Read. Bila ada subtitle/teks besar, ulangi dengan `--ocr atas,bawah` (pita tinggi layar, mis. 0.60,0.72).
 2. **Tulis per video:** 3 detik pertama (kalimat + apa yang terlihat) · struktur (rantai "tapi → jadi", pertanyaan kedua, nama/jawaban disebut kapan)

@@ -20,6 +20,8 @@ Tebe itu teman yang barusan nemu hal seru lalu buru-buru cerita ke kamu, bukan g
 Contoh — guru: "Sensor jarak adalah komponen yang memancarkan cahaya inframerah." · kawan: "Eh, di atas layarmu ada mata kecil. Dia nembak cahaya yang nggak kelihatan ke pipimu."
 Dicek otomatis: J1 ragu, J4 kapital, J5 jargon, J6 nada guru (`scripts/cek_standar.py`).
 
+Template hook 5 detik & jebakan retensi: `.claude/skills/dna-channel/referensi/kemasan.md` · kalimat yang membuat penonton pergi di video sebelumnya: `antrean/<folder>/peta_retensi.md` (jangan ulangi polanya).
+
 ## Urutan kerja
 1. Baca `riset.md` (Laras sudah mengunci rantai & istilah) dan `seo.md` (Rudi).
 2. Pilih format di `naskah.json` → `"format_resep"`:

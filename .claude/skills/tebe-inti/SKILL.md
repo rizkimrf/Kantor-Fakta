@@ -27,10 +27,12 @@ Tetap wajib: riset READY + tabel klaim, cek_standar LULUS, cek fakta Ken, cek_mu
 | Kiki (editor) | `produksi-video` | final.mp4, thumbnail.png |
 | Ken | `gerbang-mutu` | cek_fakta.md, review.md |
 
+**DNA channel (Bos 1 Des):** `.claude/skills/dna-channel` — tiga mesin KLIK·TAHAN·PERCAYA, radar pola (Jumat), kemasan judul+sampul, peta retensi per kalimat, GARIS MERAH hak cipta. Wajib dibaca Rudi & Laras (usulan), Kiki (sampul), Ken & Dimas (gerbang); Putri cukup §4 + `referensi/kemasan.md` §Hook.
+
 ## Hemat token (wajib)
 - Baca HANYA skill ini + skill peranmu. Folder `panduan/` adalah arsip rinci; buka satu file hanya bila skill menyuruh.
 - Jangan membaca ulang file yang tidak berubah. Jangan menempel isi file panjang ke laporan; tulis ringkasan 1–3 baris.
 - `lembar_tim.md`: tiap orang menulis maks 4 baris.
 
 ## Tidak boleh
-Judul menyesatkan · klaim tanpa 2 sumber · nasihat kesehatan/keuangan berbahaya · meniru karakter channel lain · status `disetujui` tanpa Bos · menampilkan kunci/token.
+Memakai video/film/gambar/naskah orang lain atau mengakali Content ID · sampul menyesatkan/sensual · judul menyesatkan · klaim tanpa 2 sumber · nasihat kesehatan/keuangan berbahaya · meniru karakter channel lain · status `disetujui` tanpa Bos · menampilkan kunci/token.
