@@ -1,5 +1,5 @@
 {
-  "tahap": "cek_seo",
+  "tahap": "produksi",
   "topik": "s 1 eskalator",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "shorts",
@@ -28,6 +28,20 @@
       "oleh": "Putri",
       "waktu": "2026-11-30T10:50+08:00",
       "catatan": "naskah.json R0 format A (kamu-yang-bikin) 129 kata ±54 dtk, 9 adegan, Tebe + Nadia (2 baris). Hook 'Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.' Klaim K1-K5, K10 saja. naskah_baca.txt + naskah_suara.txt (NADIA:) dibuat. cek_standar.py dihitung manual (sesi tanpa terminal) - Ken mohon jalankan."
+    },
+    {
+      "dari": "cek_seo",
+      "ke": "cek_fakta",
+      "oleh": "Rudi",
+      "waktu": "2026-11-30T11:05+08:00",
+      "catatan": "cek_seo.md: tanpa butir WAJIB. Saran: teks sampul 'TANGGA BEKAS?' (hindari ulang 'anak tangga' dari judul), R1 setara pemenang A, komentar tersemat + sunting link L-1 setelah 19.00. Tahap tidak diubah."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-11-30T11:30+08:00",
+      "catatan": "cek_fakta.md LULUS, cek_standar LULUS, cek_seo tanpa WAJIB. Sampul 'TANGGA BEKAS?' (saran Rudi). Produksi menunggu L-1 masuk Kantor Visual."
     }
   ],
   "masalah": null,

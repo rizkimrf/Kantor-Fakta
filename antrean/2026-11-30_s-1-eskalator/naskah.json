@@ -1,214 +1,300 @@
 {
- "format": "shorts",
- "format_resep": "kamu-yang-bikin",
- "topik_tubuh": false,
- "revisi": "R0 (Putri, 30 Nov 2026): mengikuti brief Ken (frame 0 Tebe di eskalator mal, Nadia 'Pasti ada gudang tangga di bawah!', jawaban tegas 'itu-itu aja, muter kayak rantai sepeda', peragaan rel -> landai -> sisir -> balik terbalik lewat bawah, kejutan 'tangga yang barusan kamu injak lewat di bawah kakimu', satu batas aman garis kuning, 'Ooh… ternyata begitu.', penutup tanya konkret ke video panjang Mal (bab AC)). Format A dipadatkan ke 129 kata (Revisi 29 Nov: <= 130 kata, <= 58 dtk). Tanpa angka, tanpa merek, tanpa tahun, tanpa alasan zig-zag, tanpa angka pegangan (K7/K8), tanpa fakta khusus mal Indonesia (K12).",
- "judul": "Eskalator, kok anak tangganya nggak pernah habis?",
- "judul_opsi": [
-  "Eskalator, kok anak tangganya nggak pernah habis?",
-  "Kenapa Anak Tangga Eskalator Nggak Pernah Habis?",
-  "Eskalator Itu Sebenarnya Rantai: Anak Tangga ke Mana?"
- ],
- "judul_catatan": "Utama = pilihan Rudi (50 huruf, rumus '[Benda], kok …?', kata kunci di depan). Jujur: video memang menjawab ke mana anak tangga 'pergi'.",
- "thumbnail_teks": "ANAK TANGGA KE MANA?",
- "thumbnail_visual": "Side-view cutaway of a generic shopping-mall escalator, the whole closed loop of steps visible like a giant bicycle chain: upper run with flat-topped steps carrying Tebe (chibi, mustard hoodie, '?' cowlick) near the top landing, and the lower return run where steps travel back upside down under the floor; one step at the top is caught exactly as it slips under the landing comb plate and starts to flip; Tebe looks down between his feet at that step with eyes wide and mouth open in shock; one red arrow pointing to the flipping step; steel blue-grey metal tones with bright yellow step edge lines and a yellow accent; empty space in the upper third for the text; flat cartoon without black outlines; no letters, numbers, store signs or brand logos inside the illustration.",
- "deskripsi": "Kenapa anak tangga eskalator nggak pernah habis padahal terus naik? Ternyata tangganya itu-itu aja, muter kayak rantai sepeda lalu balik lewat bawah.\nKirim ke teman yang selalu penasaran kenapa eskalator di mal begitu.\nKamu pernah naik eskalator yang rasanya paling panjang? Tulis di komentar.\n\n#Shorts #Eskalator #TernyataBegitu",
- "deskripsi_catatan": "Keputusan Bos 29 Nov: deskripsi pendek TANPA daftar sumber (sumber tetap di riset.md). Dasar dari seo.md Rudi + 1 kalimat jawaban. Ajakan kirim/komentar hanya di deskripsi, tidak diucapkan di video.",
- "caption_komentar": "Eskalator mana yang paling lama kamu naikin, di mal atau di stasiun?",
- "caption_komentar_catatan": "Dari rencana_marketing.md Rudi (dipendekkan). Setelah L-1 tayang 19.00, Bos menambah kalimat kedua berisi link video panjang Mal.",
- "caption_dasar": "Eskalator, kok anak tangganya nggak pernah habis?",
- "tag": [
-  "eskalator",
-  "cara kerja eskalator",
-  "anak tangga eskalator",
-  "kenapa eskalator tidak habis",
-  "tangga berjalan",
-  "cara kerja tangga berjalan",
-  "eskalator mal",
-  "ternyata begitu"
- ],
- "pola_hook": "konsekuensi personal ('Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.') dibungkus pembuka seri format A. Beda dari 5 video terakhir: layar mati (pertanyaan pengalaman), cegukan (pertanyaan pengalaman), otak beku (kamu-salah), remote TV (mustahil di mata), pedas panjang (pilih kubu). Terakhir dipakai 17 Nov (Toba).",
- "tiga_detik_pertama": [
-  {"teks": "Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.", "tanpa_suara": "Frame 0: Tebe sudah melangkah ke eskalator, anak tangga terus muncul dari lantai; teks 'ANAK TANGGA NGGAK HABIS?'", "dipilih": true, "alasan": "9 kata, 'eskalator' terucap ±1,5 dtk, 'tangga BEKAS' bikin 'hah, bekas siapa?' dan sekaligus jawaban yang belum dibuka. Lolos A1 (kalo kamu … kamu udah …)."},
-  {"teks": "Eskalator itu anak tangganya nggak pernah habis, kok bisa?", "tanpa_suara": "sama", "dipilih": false, "alasan": "Usulan seo.md, kata kunci lengkap, tapi pertanyaan datar yang sudah ada di judul; gagal A1 format A."},
-  {"teks": "Kalo kamu naik eskalator, kamu udah muter-muter tanpa sadar.", "tanpa_suara": "sama", "dipilih": false, "alasan": "Lucu, tapi menyesatkan (yang muter tangganya, bukan kamu)."}
- ],
- "hook_kandidat": [
-  {"teks": "Kamu udah nginjek tangga BEKAS.", "skor": 9, "alasan": "TERPILIH (inti kalimat 1). Konsekuensi personal, aneh tapi benar (anak tangga yang sama berputar), terbayang gambarnya."},
-  {"teks": "Anak tangga eskalator nggak pernah habis.", "skor": 8, "alasan": "Kata kunci lengkap, tapi sekadar mengulang judul. Dipakai di teks layar + 'Pantesan nggak pernah habis.'"},
-  {"teks": "Tangga ini muncul terus dari lantai.", "skor": 7, "alasan": "Visual kuat, kurang taruhan personal."},
-  {"teks": "Ke mana anak tangga eskalator pergi?", "skor": 8, "alasan": "Pertanyaan mustahil, sama dengan teks sampul; dipakai di sampul, bukan suara."},
-  {"teks": "Di bawah kakimu ada tangga terbalik.", "skor": 8, "alasan": "Membakar kejutan kedua di detik 0; disimpan untuk adegan 7."},
-  {"teks": "Eskalator itu sebenarnya rantai sepeda raksasa.", "skor": 7, "alasan": "Perumpamaan bagus, tapi langsung buka jawaban; dipakai sebagai jawaban tegas di adegan 3."},
-  {"teks": "Nggak ada gudang tangga di mal.", "skor": 6, "alasan": "Membantah sebelum mitosnya diucapkan Nadia."},
-  {"teks": "Tangga yang kamu injak udah keliling.", "skor": 7, "alasan": "Mirip terpilih, tapi 'keliling' kurang jelas tanpa gambar."},
-  {"teks": "Eskalator mal nggak pernah kehabisan tangga.", "skor": 6, "alasan": "Datar, tanpa 'kamu'."},
-  {"teks": "Kamu yang bikin eskalator, yuk.", "skor": 5, "alasan": "Ajakan, bukan aksi; frame 0 jadi pembawa acara (melanggar U12)."}
- ],
- "peta_retensi": "0,0-3,8 dtk -> HOOK konsekuensi personal: Tebe sudah di eskalator mal, 'tangga BEKAS' (taruhan: kakimu sendiri)\n3,8-6,4 dtk -> PATTERN INTERRUPT Nadia sok tau: 'Pasti ada gudang tangga di bawah!' (gudang khayalan muncul)\n6,4-11,0 dtk -> JAWABAN TEGAS: gudang dicoret, penampang loop 'itu-itu aja, muter kayak rantai sepeda'\n11,0-14,7 dtk -> OPEN LOOP mata rantai 1: 'Tapi siapa yang narik?' -> motor listrik\n14,7-21,4 dtk -> MASALAH 2 (kegagalan lucu): tangga oleng, TERGULING -> dua rel\n21,4-27,7 dtk -> MASALAH 3 (kegagalan): tangga berundak nabrak lantai, BRUK -> rel melandai, tangga rata sendiri\n27,7-36,9 dtk -> MASALAH 4: celah di ujung -> SISIR; sambungan dunia nyata 'Makanya' garis kuning (batas aman)\n36,9-47,3 dtk -> KEJUTAN KEDUA: tangga nyelip ke bawah, terbalik, lewat di bawah kakimu (REAKSI TEBE: melongo ke bawah) -> payoff 'Pantesan nggak pernah habis.'\n47,3-49,1 dtk -> Nadia 'Ooh… ternyata begitu.'\n49,1-54,5 dtk -> PENUTUP seri 'Selamat…' + janji konkret ke video panjang: 'Terus, mal segede ini, AC-nya dari mana?' + chip 'BERIKUTNYA: KAMU YANG BIKIN MAL'",
- "durasi_target": "129 kata, ±54 dtk (2,4 kata/dtk, lancar). Bila audio asli > 58 dtk, potong berurutan: (1) 'biar datar' -> visual saja; (2) 'Gampang,' -> 'Pasang motor.'. JANGAN buang: 'tangga BEKAS', Nadia, 'itu-itu aja, muter kayak rantai sepeda', 4 'Tapi … Jadi …', garis kuning, kejutan di bawah kakimu, 'Pantesan…', penutup.",
- "jumlah_kata": 129,
- "skor_naskah": {"hook": 2, "taruhan": 2, "penahan": 2, "kejutan_kedua": 2, "bahasa_lisan": 1, "payoff": 1, "total": 10},
- "skor_naskah_catatan": "Catatan saja, bukan syarat lulus. Hook nilai 2 karena 'tangga BEKAS' aneh + personal + benar. Payoff 1: janji hook dibayar di 'Pantesan nggak pernah habis', tapi kata kunci 'nggak pernah habis' baru terucap ±45 dtk (di layar sejak detik 0).",
- "pelafalan": {
-  "eskalator": "es-ka-la-tor",
-  "nginjek": "ngin-jek",
-  "landaiin": "lan-da-i-in",
-  "berundak": "be-run-dak",
-  "AC-nya": "a-se-nya (naskah_suara: 'ase-nya')"
- },
- "seo": {
-  "kata_kunci_utama": "cara kerja eskalator (anak tangga eskalator nggak pernah habis)",
-  "kata_kunci_turunan": ["eskalator kok tidak habis", "cara kerja tangga berjalan", "eskalator berputar", "anak tangga eskalator ke mana"],
-  "catatan": "'eskalator' terucap ±1,5 dtk; 'anak tangga' ±7 dtk; 'nggak pernah habis' di teks layar adegan 1 (detik 0) + judul, terucap ±45 dtk ('Pantesan nggak pernah habis.'). 'Kok bisa' tidak diucapkan supaya kalimat 1 lolos A1; perannya diambil 'tangga BEKAS' + teks layar bertanda tanya. 'Zig-zag' sengaja tidak diucapkan (belum terverifikasi)."
- },
- "catatan_fakta": "Hanya K1-K6, K9-K10 riset.md. K1: anak tangga disambung jadi satu lingkaran (rantai) yang diputar motor listrik ('itu-itu aja, muter kayak rantai sepeda' = perumpamaan K1). K2: ada motor yang menarik rantai (lokasi 'ujung atas' TIDAK diucapkan karena riset 'umumnya'; Kiki boleh menggambar motor di atas). K3: dua pasang roda di dua rel menjaga tangga datar; di ujung rel melandai/mendatar, tangga meratakan diri jadi lantai. K4: tangga nyelip ke bawah, terbalik, jalan balik lewat bawah ('tangga BEKAS' = tangga yang sama sudah pernah lewat; 'sebentar lagi' tanpa angka detik). K5: pelat bergigi kayak sisir, masuk alur tangga. K10: garis kuning = area yang dihindari, berdiri di dalamnya ('kalau ada' karena tidak semua eskalator punya). Mitos gudang hanya diucapkan Nadia lalu dibantah. 'Oleng, terguling' dan 'nabrak lantai' = peragaan kegagalan desain khayalan dalam rantai 'kamu yang bikin' (riset rantai no. 3-4), BUKAN klaim kecelakaan. Penutup AC = pertanyaan saja, tanpa klaim. Tidak dipakai: K6 pegangan (cadangan komentar tersemat), K7/K8, K9 sikat (dipotong demi durasi), K11, K12, zig-zag, angka apa pun.",
- "sfx": "Buatan sendiri/berlisensi (catat di aset/sfx/SUMBER.md): dengung mesin eskalator pelan + 'klak-klak' anak tangga (adegan 1, terus di bawah narasi); 'pof' gudang khayalan muncul & 'bzzt' dicoret (adegan 2-3); 'krek-krek' rantai di roda gigi (adegan 3); 'gedebuk' tangga terguling (adegan 4); 'BRUK!' tangga nabrak lantai (adegan 5); 'tik' gigi sisir masuk alur (adegan 6); 'wus' tangga terbalik lewat bawah (adegan 7); 'ting' halus Nadia (adegan 8); hembusan angin sejuk (adegan 9).",
- "adegan": [
-  {
-   "no": 1,
-   "pembicara": "narator",
-   "narasi": "Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.",
-   "teks_layar": "ANAK TANGGA NGGAK HABIS?",
-   "chip_bab": "KAMU YANG BIKIN: ESKALATOR",
-   "klaim": ["K1", "K4"],
-   "aksi": "0,0 Tebe SUDAH melangkah dari lantai mal ke eskalator naik; di kakinya anak tangga terus muncul dari celah lantai, satu demi satu (klak-klak); 1,5 'eskalator' kamera bergerak dari samping sambil ikut naik; 2,5 'nginjek' close-up sepatu Tebe di anak tangga, anak tangga berikutnya muncul lagi dari lantai; 3,2 'BEKAS' Tebe menatap anak tangga di kakinya, jambul '?' melonjak, ekspresi 'hah?'",
-   "visual": "Frame 0 already in motion: interior of a generic modern Indonesian shopping mall, steel blue-grey metal escalator with bright yellow step edge lines, glossy floor, blurred generic shop fronts without signs; Tebe (chibi, mustard hoodie, '?' cowlick) is already stepping from the floor onto the rising escalator; under his feet new steps keep sliding out of the floor gap one after another; camera tracks alongside him going up; close-up of his sneaker on a step while the next step emerges; Tebe stares down at the step with a puzzled 'huh?' face, cowlick jumping; flat cartoon without black outlines; no text, letters, store names or brand logos in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 3.8,
-   "set": "set BARU `mal-eskalator-baja`: interior mal generik, eskalator baja abu-biru, garis kuning di tepi anak tangga, toko buram tanpa papan nama (dipakai lagi di L-1 bab 2)",
-   "tebe": "pelaku: sedang naik eskalator, bingung melihat tangga muncul terus",
-   "catatan_kiki": "Narasi mulai <= 0,2 dtk, TANPA intro/logo. Anak tangga MUNCUL dari lantai wajib bergerak di frame 0-0,3. Teks layar 4 kata = frame 0. Tanpa merek eskalator/mal."
+  "format": "shorts",
+  "format_resep": "kamu-yang-bikin",
+  "topik_tubuh": false,
+  "revisi": "R0 (Putri, 30 Nov 2026): mengikuti brief Ken (frame 0 Tebe di eskalator mal, Nadia 'Pasti ada gudang tangga di bawah!', jawaban tegas 'itu-itu aja, muter kayak rantai sepeda', peragaan rel -> landai -> sisir -> balik terbalik lewat bawah, kejutan 'tangga yang barusan kamu injak lewat di bawah kakimu', satu batas aman garis kuning, 'Ooh… ternyata begitu.', penutup tanya konkret ke video panjang Mal (bab AC)). Format A dipadatkan ke 129 kata (Revisi 29 Nov: <= 130 kata, <= 58 dtk). Tanpa angka, tanpa merek, tanpa tahun, tanpa alasan zig-zag, tanpa angka pegangan (K7/K8), tanpa fakta khusus mal Indonesia (K12).",
+  "judul": "Eskalator, kok anak tangganya nggak pernah habis?",
+  "judul_opsi": [
+    "Eskalator, kok anak tangganya nggak pernah habis?",
+    "Kenapa Anak Tangga Eskalator Nggak Pernah Habis?",
+    "Eskalator Itu Sebenarnya Rantai: Anak Tangga ke Mana?"
+  ],
+  "judul_catatan": "Utama = pilihan Rudi (50 huruf, rumus '[Benda], kok …?', kata kunci di depan). Jujur: video memang menjawab ke mana anak tangga 'pergi'.",
+  "thumbnail_teks": "TANGGA BEKAS?",
+  "thumbnail_visual": "Side-view cutaway of a generic shopping-mall escalator, the whole closed loop of steps visible like a giant bicycle chain: upper run with flat-topped steps carrying Tebe (chibi, mustard hoodie, '?' cowlick) near the top landing, and the lower return run where steps travel back upside down under the floor; one step at the top is caught exactly as it slips under the landing comb plate and starts to flip; Tebe looks down between his feet at that step with eyes wide and mouth open in shock; one red arrow pointing to the flipping step; steel blue-grey metal tones with bright yellow step edge lines and a yellow accent; empty space in the upper third for the text; flat cartoon without black outlines; no letters, numbers, store signs or brand logos inside the illustration.",
+  "deskripsi": "Kenapa anak tangga eskalator nggak pernah habis padahal terus naik? Ternyata tangganya itu-itu aja, muter kayak rantai sepeda lalu balik lewat bawah.\nKirim ke teman yang selalu penasaran kenapa eskalator di mal begitu.\nKamu pernah naik eskalator yang rasanya paling panjang? Tulis di komentar.\n\n#Shorts #Eskalator #TernyataBegitu",
+  "deskripsi_catatan": "Keputusan Bos 29 Nov: deskripsi pendek TANPA daftar sumber (sumber tetap di riset.md). Dasar dari seo.md Rudi + 1 kalimat jawaban. Ajakan kirim/komentar hanya di deskripsi, tidak diucapkan di video.",
+  "caption_komentar": "Eskalator mana yang paling lama kamu naikin, di mal atau di stasiun?",
+  "caption_komentar_catatan": "Dari rencana_marketing.md Rudi (dipendekkan). Setelah L-1 tayang 19.00, Bos menambah kalimat kedua berisi link video panjang Mal.",
+  "caption_dasar": "Eskalator, kok anak tangganya nggak pernah habis?",
+  "tag": [
+    "eskalator",
+    "cara kerja eskalator",
+    "anak tangga eskalator",
+    "kenapa eskalator tidak habis",
+    "tangga berjalan",
+    "cara kerja tangga berjalan",
+    "eskalator mal",
+    "ternyata begitu"
+  ],
+  "pola_hook": "konsekuensi personal ('Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.') dibungkus pembuka seri format A. Beda dari 5 video terakhir: layar mati (pertanyaan pengalaman), cegukan (pertanyaan pengalaman), otak beku (kamu-salah), remote TV (mustahil di mata), pedas panjang (pilih kubu). Terakhir dipakai 17 Nov (Toba).",
+  "tiga_detik_pertama": [
+    {
+      "teks": "Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.",
+      "tanpa_suara": "Frame 0: Tebe sudah melangkah ke eskalator, anak tangga terus muncul dari lantai; teks 'ANAK TANGGA NGGAK HABIS?'",
+      "dipilih": true,
+      "alasan": "9 kata, 'eskalator' terucap ±1,5 dtk, 'tangga BEKAS' bikin 'hah, bekas siapa?' dan sekaligus jawaban yang belum dibuka. Lolos A1 (kalo kamu … kamu udah …)."
+    },
+    {
+      "teks": "Eskalator itu anak tangganya nggak pernah habis, kok bisa?",
+      "tanpa_suara": "sama",
+      "dipilih": false,
+      "alasan": "Usulan seo.md, kata kunci lengkap, tapi pertanyaan datar yang sudah ada di judul; gagal A1 format A."
+    },
+    {
+      "teks": "Kalo kamu naik eskalator, kamu udah muter-muter tanpa sadar.",
+      "tanpa_suara": "sama",
+      "dipilih": false,
+      "alasan": "Lucu, tapi menyesatkan (yang muter tangganya, bukan kamu)."
+    }
+  ],
+  "hook_kandidat": [
+    {
+      "teks": "Kamu udah nginjek tangga BEKAS.",
+      "skor": 9,
+      "alasan": "TERPILIH (inti kalimat 1). Konsekuensi personal, aneh tapi benar (anak tangga yang sama berputar), terbayang gambarnya."
+    },
+    {
+      "teks": "Anak tangga eskalator nggak pernah habis.",
+      "skor": 8,
+      "alasan": "Kata kunci lengkap, tapi sekadar mengulang judul. Dipakai di teks layar + 'Pantesan nggak pernah habis.'"
+    },
+    {
+      "teks": "Tangga ini muncul terus dari lantai.",
+      "skor": 7,
+      "alasan": "Visual kuat, kurang taruhan personal."
+    },
+    {
+      "teks": "Ke mana anak tangga eskalator pergi?",
+      "skor": 8,
+      "alasan": "Pertanyaan mustahil, sama dengan teks sampul; dipakai di sampul, bukan suara."
+    },
+    {
+      "teks": "Di bawah kakimu ada tangga terbalik.",
+      "skor": 8,
+      "alasan": "Membakar kejutan kedua di detik 0; disimpan untuk adegan 7."
+    },
+    {
+      "teks": "Eskalator itu sebenarnya rantai sepeda raksasa.",
+      "skor": 7,
+      "alasan": "Perumpamaan bagus, tapi langsung buka jawaban; dipakai sebagai jawaban tegas di adegan 3."
+    },
+    {
+      "teks": "Nggak ada gudang tangga di mal.",
+      "skor": 6,
+      "alasan": "Membantah sebelum mitosnya diucapkan Nadia."
+    },
+    {
+      "teks": "Tangga yang kamu injak udah keliling.",
+      "skor": 7,
+      "alasan": "Mirip terpilih, tapi 'keliling' kurang jelas tanpa gambar."
+    },
+    {
+      "teks": "Eskalator mal nggak pernah kehabisan tangga.",
+      "skor": 6,
+      "alasan": "Datar, tanpa 'kamu'."
+    },
+    {
+      "teks": "Kamu yang bikin eskalator, yuk.",
+      "skor": 5,
+      "alasan": "Ajakan, bukan aksi; frame 0 jadi pembawa acara (melanggar U12)."
+    }
+  ],
+  "peta_retensi": "0,0-3,8 dtk -> HOOK konsekuensi personal: Tebe sudah di eskalator mal, 'tangga BEKAS' (taruhan: kakimu sendiri)\n3,8-6,4 dtk -> PATTERN INTERRUPT Nadia sok tau: 'Pasti ada gudang tangga di bawah!' (gudang khayalan muncul)\n6,4-11,0 dtk -> JAWABAN TEGAS: gudang dicoret, penampang loop 'itu-itu aja, muter kayak rantai sepeda'\n11,0-14,7 dtk -> OPEN LOOP mata rantai 1: 'Tapi siapa yang narik?' -> motor listrik\n14,7-21,4 dtk -> MASALAH 2 (kegagalan lucu): tangga oleng, TERGULING -> dua rel\n21,4-27,7 dtk -> MASALAH 3 (kegagalan): tangga berundak nabrak lantai, BRUK -> rel melandai, tangga rata sendiri\n27,7-36,9 dtk -> MASALAH 4: celah di ujung -> SISIR; sambungan dunia nyata 'Makanya' garis kuning (batas aman)\n36,9-47,3 dtk -> KEJUTAN KEDUA: tangga nyelip ke bawah, terbalik, lewat di bawah kakimu (REAKSI TEBE: melongo ke bawah) -> payoff 'Pantesan nggak pernah habis.'\n47,3-49,1 dtk -> Nadia 'Ooh… ternyata begitu.'\n49,1-54,5 dtk -> PENUTUP seri 'Selamat…' + janji konkret ke video panjang: 'Terus, mal segede ini, AC-nya dari mana?' + chip 'BERIKUTNYA: KAMU YANG BIKIN MAL'",
+  "durasi_target": "129 kata, ±54 dtk (2,4 kata/dtk, lancar). Bila audio asli > 58 dtk, potong berurutan: (1) 'biar datar' -> visual saja; (2) 'Gampang,' -> 'Pasang motor.'. JANGAN buang: 'tangga BEKAS', Nadia, 'itu-itu aja, muter kayak rantai sepeda', 4 'Tapi … Jadi …', garis kuning, kejutan di bawah kakimu, 'Pantesan…', penutup.",
+  "jumlah_kata": 129,
+  "skor_naskah": {
+    "hook": 2,
+    "taruhan": 2,
+    "penahan": 2,
+    "kejutan_kedua": 2,
+    "bahasa_lisan": 1,
+    "payoff": 1,
+    "total": 10
   },
-  {
-   "no": 2,
-   "pembicara": "pendamping",
-   "narasi": "Pasti ada gudang tangga di bawah!",
-   "teks_layar": "GUDANG TANGGA?",
-   "chip_bab": "KAMU YANG BIKIN: ESKALATOR",
-   "klaim": [],
-   "mitos": "anggapan umum di riset.md (gudang tangga), diucapkan Nadia lalu dibantah adegan 3",
-   "aksi": "3,8 Nadia berdiri satu anak tangga di bawah Tebe, menunjuk ke lantai dengan yakin; 4,6 'gudang tangga' gelembung khayalan: ruang bawah tanah penuh tumpukan anak tangga baru, petugas kecil tanpa wajah melempar tangga ke atas satu per satu (pof); 6,0 Nadia mengangguk puas",
-   "visual": "Nadia (young adult woman, long loose hair, cheerful 'know-it-all' look, from studio-aset/tokoh-nadia.js) stands one step below Tebe on the escalator, pointing confidently at the floor; a cartoon thought bubble shows an imaginary basement warehouse stacked with brand-new escalator steps, a tiny faceless worker tossing steps upward one by one; Nadia nods smugly; same steel blue-grey mall escalator with yellow edges, flat style without black outlines; no text in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 2.6,
-   "set": "mal-eskalator-baja + gelembung khayalan gudang",
-   "tebe": "melirik Nadia, alis naik ragu",
-   "catatan_kiki": "Suara Nadia = Cahaya (baris NADIA:). Gudang khayalan jelas ditandai gelembung pikiran (bukan kenyataan)."
+  "skor_naskah_catatan": "Catatan saja, bukan syarat lulus. Hook nilai 2 karena 'tangga BEKAS' aneh + personal + benar. Payoff 1: janji hook dibayar di 'Pantesan nggak pernah habis', tapi kata kunci 'nggak pernah habis' baru terucap ±45 dtk (di layar sejak detik 0).",
+  "pelafalan": {
+    "eskalator": "es-ka-la-tor",
+    "nginjek": "ngin-jek",
+    "landaiin": "lan-da-i-in",
+    "berundak": "be-run-dak",
+    "AC-nya": "a-se-nya (naskah_suara: 'ase-nya')"
   },
-  {
-   "no": 3,
-   "pembicara": "narator",
-   "narasi": "Nggak ada gudang. Anak tangganya itu-itu aja, muter kayak rantai sepeda. Tapi siapa yang narik rantainya? Gampang, pasang motor listrik.",
-   "teks_layar": "MUTER KAYAK RANTAI",
-   "chip_bab": "KAMU YANG BIKIN: ESKALATOR",
-   "klaim": ["K1", "K4", "K2"],
-   "aksi": "6,4 'Nggak ada gudang' gelembung gudang dicoret oranye lalu pecah (bzzt); 7,4 kamera menembus lantai: penampang samping eskalator, semua anak tangga tersambung satu lingkaran panjang; 8,6 'itu-itu aja' satu anak tangga diberi tanda bintang kuning, terus berputar keliling lingkaran; 9,6 'rantai sepeda' sisipan kecil rantai sepeda berputar di gir, bentuknya sama; 11,0 'Tapi siapa yang narik' lingkaran berhenti, Tebe kecil di penampang mendorong-dorong rantai, tidak bergerak; 13,0 'motor listrik' Tebe menaruh motor listrik generik di roda gigi ujung atas, rantai jalan lagi (krek-krek)",
-   "visual": "The imaginary warehouse bubble gets slashed by an orange cross and pops; the camera dives through the mall floor into a clean side-view cutaway of the whole escalator inside its steel truss: all steps linked into one long closed loop like a giant bicycle chain, upper run going up, lower run coming back; one step marked with a small yellow star travels around the whole loop; small inset of a bicycle chain turning on a sprocket, same shape; the loop stops, tiny Tebe inside the cutaway pushes the chain, nothing moves; he drops a generic electric motor onto the big sprocket at the top end and the loop starts moving again; steel blue-grey with yellow accents, flat style without black outlines; no text, letters or brand logos in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 8.3,
-   "set": "aset BARU `penampang-eskalator`: penampang samping rangka baja, lingkaran anak tangga, roda gigi atas & bawah, dua rel; dipakai adegan 3-7",
-   "tebe": "pelaku 'kamu yang bikin': mendorong rantai, lalu memasang motor",
-   "catatan_kiki": "Jawaban 'itu-itu aja, muter kayak rantai' harus selesai ±9,6 dtk (setelah Nadia). Anak tangga berbintang = penanda yang dipakai lagi di adegan 7 (kejutan)."
+  "seo": {
+    "kata_kunci_utama": "cara kerja eskalator (anak tangga eskalator nggak pernah habis)",
+    "kata_kunci_turunan": [
+      "eskalator kok tidak habis",
+      "cara kerja tangga berjalan",
+      "eskalator berputar",
+      "anak tangga eskalator ke mana"
+    ],
+    "catatan": "'eskalator' terucap ±1,5 dtk; 'anak tangga' ±7 dtk; 'nggak pernah habis' di teks layar adegan 1 (detik 0) + judul, terucap ±45 dtk ('Pantesan nggak pernah habis.'). 'Kok bisa' tidak diucapkan supaya kalimat 1 lolos A1; perannya diambil 'tangga BEKAS' + teks layar bertanda tanya. 'Zig-zag' sengaja tidak diucapkan (belum terverifikasi)."
   },
-  {
-   "no": 4,
-   "pembicara": "narator",
-   "narasi": "Tapi kalo cuma ditarik, tangganya oleng, TERGULING. Jadi kamu kasih roda di dua rel, biar datar.",
-   "teks_layar": "MASALAH: TERGULING",
-   "chip_bab": "SOLUSI: DUA REL",
-   "klaim": ["K3"],
-   "aksi": "14,7 'Tapi kalo cuma ditarik' close-up penampang: anak tangga hanya digantung di rantai, mulai miring; 16,2 'oleng, TERGULING' satu anak tangga jungkir terguling (gedebuk), Tebe kecil menutup mata; 17,8 'Jadi kamu kasih roda' Tebe memasang dua pasang roda kecil di sisi anak tangga; 19,4 'dua rel' dua jalur rel menyala kuning bergantian (depan & belakang); 20,6 'biar datar' anak tangga melaju tegak dan datar di dua rel, Tebe mengacungkan jempol",
-   "visual": "Close-up in the escalator cutaway: a step hangs only from the chain and starts tilting, then flips over and tumbles (comic motion lines), tiny Tebe covers his eyes; next, Tebe fits two pairs of small wheels onto the sides of the step; two separate rail tracks light up yellow one after the other (front-wheel rail and rear-wheel rail); the step now glides level along both rails while Tebe gives a thumbs up; steel blue-grey with yellow accents, flat style without black outlines; no text in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 6.7,
-   "set": "penampang-eskalator (close-up roda & rel)",
-   "tebe": "REAKSI 1: menutup mata saat tangga terguling, lalu jempol",
-   "catatan_kiki": "Terguling = kegagalan lucu benda, BUKAN orang jatuh. Dua rel wajib terlihat beda (roda depan vs roda belakang)."
-  },
-  {
-   "no": 5,
-   "pembicara": "narator",
-   "narasi": "Tapi di ujung, tangga berundak bakal nabrak lantai. Jadi relnya kamu landaiin, tangganya rata sendiri.",
-   "teks_layar": "MASALAH: NABRAK LANTAI",
-   "chip_bab": "SOLUSI: REL MELANDAI",
-   "klaim": ["K3", "K4"],
-   "aksi": "21,4 'Tapi di ujung' kamera meluncur ke ujung atas penampang; 22,4 'berundak bakal nabrak' versi gagal: anak tangga masih berbentuk undakan menghantam tepi lantai atas, BRUK!, debu kartun; 24,6 'Jadi relnya kamu landaiin' Tebe menarik ujung dua rel jadi mendatar; 26,0 'rata sendiri' tiga anak tangga terakhir melandai jadi satu permukaan rata seperti lantai, Tebe melangkah mulus",
-   "visual": "Camera glides to the top end of the escalator cutaway; failed version first: steps still in a staircase shape slam into the edge of the upper floor with a comic BRUK impact and cartoon dust puff; then tiny Tebe bends the ends of the two rails so they run flat; the last few steps level out one by one into a single flat surface like a floor, and Tebe walks across smoothly; steel blue-grey with yellow accents, flat style without black outlines; the word 'BRUK!' is added by the editor, not inside the image; no other text.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 6.3,
-   "set": "penampang-eskalator (ujung atas)",
-   "tebe": "menarik rel, lalu melangkah mulus",
-   "catatan_kiki": "Efek komik 'BRUK!' (U9). Rel melandai = dua rel mendatar di ujung, terlihat jelas tangga meratakan diri."
-  },
-  {
-   "no": 6,
-   "pembicara": "narator",
-   "narasi": "Tapi ujungnya nyisain celah. Jadi kamu pasang pelat bergigi kayak SISIR, masuk alur tangga. Makanya kalau ada garis kuning, berdiri di dalamnya.",
-   "teks_layar": "SOLUSI: SISIR",
-   "chip_bab": "SOLUSI: SISIR",
-   "klaim": ["K5", "K10"],
-   "aksi": "27,7 'Tapi ujungnya nyisain celah' close-up: celah kecil antara lantai diam dan tangga bergerak, disorot lingkaran oranye; 29,4 'pelat bergigi kayak SISIR' Tebe memasang pelat bergigi; sisipan sisir rambut di samping, bentuknya mirip; 31,6 'masuk alur tangga' gigi pelat masuk tepat ke alur-alur anak tangga (tik-tik), celah tertutup; 33,4 'Makanya' kamera keluar ke dunia nyata: eskalator mal dari atas; 34,4 'garis kuning' garis kuning di tepi tiap anak tangga berkedip; 35,6 'berdiri di dalamnya' Tebe menggeser kedua kakinya ke tengah, di dalam garis",
-   "visual": "Close-up of the top landing: a small gap between the still floor and the moving step is circled in orange; tiny Tebe installs a toothed metal comb plate, with a small inset of an ordinary hair comb for comparison; the comb's teeth slot neatly into the grooves of the step surface and the gap closes; then camera pulls back to the real mall escalator seen from above, the yellow lines around each step's edges blink, and Tebe shifts both feet to the middle of the step, inside the yellow lines; steel blue-grey with bright yellow, flat style without black outlines; no text in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 9.2,
-   "set": "penampang-eskalator (ujung atas, sisir) -> mal-eskalator-baja (tampak atas)",
-   "tebe": "memasang sisir, lalu berdiri di tengah garis kuning",
-   "catatan_kiki": "JANGAN gambar sepatu/kaki terjepit atau orang celaka. Batas aman cukup kaki bergeser ke tengah garis, nada ringan."
-  },
-  {
-   "no": 7,
-   "pembicara": "narator",
-   "narasi": "Lewat sisir, tangganya nyelip ke bawah, jalan balik, TERBALIK. Jadi tangga yang barusan kamu injak, sebentar lagi lewat di bawah kakimu. Pantesan nggak pernah habis.",
-   "teks_layar": "BALIK LEWAT BAWAH, TERBALIK",
-   "chip_bab": "TERNYATA: TANGGANYA MUTER",
-   "klaim": ["K4", "K1"],
-   "aksi": "36,9 'Lewat sisir' Tebe turun dari eskalator di lantai atas; anak tangga berbintang kuning (dari adegan 3) yang barusan ia injak meluncur di bawah sisir; 38,4 'nyelip ke bawah' lantai jadi tembus pandang: tangga itu menukik ke bawah lantai, berputar setengah lingkaran; 40,2 'TERBALIK' tangga berbintang kini terbalik, jalan balik ke bawah (wus); 41,6 'di bawah kakimu' kamera turun: Tebe berdiri di lantai atas, tepat di bawah sepatunya tangga berbintang lewat terbalik; Tebe melongo menunduk melihat ke bawah kakinya (REAKSI 2); 45,0 'Pantesan' Tebe menepuk jidat sambil nyengir, jambul '?' berubah jadi '!'",
-   "visual": "Tebe steps off at the top landing; the yellow-star step he just stood on slides under the comb plate; the floor turns see-through: the step dives under the landing, swings around a half circle and travels back down upside down along the lower return run; camera drops to show Tebe standing on the top floor while the upside-down star step passes right beneath his sneakers; Tebe stares down between his feet, jaw dropped; then he slaps his forehead with a grin as his '?' cowlick turns into '!'; steel blue-grey with yellow accents, flat style without black outlines; no text in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 10.4,
-   "set": "mal-eskalator-baja lantai atas + lantai tembus pandang ke penampang-eskalator",
-   "tebe": "REAKSI 2: melongo menunduk, lalu tepuk jidat, jambul '?' -> '!'",
-   "catatan_kiki": "Momen kejutan = kandidat sampul. Tangga berbintang yang sama dari adegan 3 wajib terlihat (bukti 'itu-itu aja'). Jalur balik di bawah, tangga terbalik."
-  },
-  {
-   "no": 8,
-   "pembicara": "pendamping",
-   "narasi": "Ooh… ternyata begitu.",
-   "teks_layar": "OOH… TERNYATA BEGITU",
-   "chip_bab": "TERNYATA: TANGGANYA MUTER",
-   "klaim": [],
-   "aksi": "47,3 Nadia tiba di lantai atas, menunduk melihat lantai tembus pandang, tangga terbalik lewat di bawah; ia tersipu, menggaruk kepala, gelembung gudangnya kempis (ting)",
-   "visual": "Nadia arrives at the top landing, looks down at the see-through floor where an upside-down step passes underneath, smiles sheepishly and scratches her head while her little warehouse thought bubble deflates; steel blue-grey mall with yellow accents, flat style without black outlines; no text in the image.",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 1.8,
-   "set": "mal-eskalator-baja lantai atas",
-   "tebe": "di samping Nadia, senyum menang",
-   "catatan_kiki": "Suara Nadia (Cahaya), pelan tersipu."
-  },
-  {
-   "no": 9,
-   "pembicara": "narator",
-   "narasi": "Selamat, kamu baru aja bikin eskalator. Terus, mal segede ini, AC-nya dari mana?",
-   "teks_layar": "BERIKUTNYA: KAMU YANG BIKIN MAL",
-   "chip_bab": "BERIKUTNYA: MAL",
-   "klaim": [],
-   "aksi": "49,1 'Selamat' kamera mundur jauh: eskalator utuh di tengah mal bertingkat, Tebe di lantai atas mengangkat kedua tangan; 51,0 'Terus, mal segede ini' kamera terus mundur memperlihatkan mal banyak lantai; 52,4 'AC-nya dari mana' rambut & hoodie Tebe tertiup angin sejuk dari kisi-kisi di langit-langit, garis angin biru muda; Tebe menengadah, jambul '?' muncul lagi, menatap kamera; logo YouTube kecil + 'Ternyata Begitu' <= 1 dtk di zona aman",
-   "visual": "Camera pulls far back to reveal the whole escalator in the middle of a tall multi-floor generic mall atrium, Tebe on the top floor raising both arms proudly; as the camera keeps pulling back, a cool breeze from a ceiling vent ruffles his hoodie (light blue wind lines), he looks up at the ceiling vents, '?' cowlick pops up again, then looks at the camera curiously; steel blue-grey with yellow accents, flat style without black outlines; no text, letters, store names or logos in the image (the small YouTube logo and channel name are added by the editor in the safe zone).",
-   "maskot": true,
-   "jenis_visual": "gambar",
-   "durasi": 5.4,
-   "set": "mal-eskalator-baja (atrium bertingkat, kisi AC langit-langit)",
-   "tebe": "bangga, lalu penasaran menatap kisi AC",
-   "catatan_kiki": "Penutup = pertanyaan saja (jawabannya di video panjang L-1 bab AC). Tanpa ajakan like/komen. Jangan tampilkan isi mesin AC (belum diklaim)."
-  }
- ]
+  "catatan_fakta": "Hanya K1-K6, K9-K10 riset.md. K1: anak tangga disambung jadi satu lingkaran (rantai) yang diputar motor listrik ('itu-itu aja, muter kayak rantai sepeda' = perumpamaan K1). K2: ada motor yang menarik rantai (lokasi 'ujung atas' TIDAK diucapkan karena riset 'umumnya'; Kiki boleh menggambar motor di atas). K3: dua pasang roda di dua rel menjaga tangga datar; di ujung rel melandai/mendatar, tangga meratakan diri jadi lantai. K4: tangga nyelip ke bawah, terbalik, jalan balik lewat bawah ('tangga BEKAS' = tangga yang sama sudah pernah lewat; 'sebentar lagi' tanpa angka detik). K5: pelat bergigi kayak sisir, masuk alur tangga. K10: garis kuning = area yang dihindari, berdiri di dalamnya ('kalau ada' karena tidak semua eskalator punya). Mitos gudang hanya diucapkan Nadia lalu dibantah. 'Oleng, terguling' dan 'nabrak lantai' = peragaan kegagalan desain khayalan dalam rantai 'kamu yang bikin' (riset rantai no. 3-4), BUKAN klaim kecelakaan. Penutup AC = pertanyaan saja, tanpa klaim. Tidak dipakai: K6 pegangan (cadangan komentar tersemat), K7/K8, K9 sikat (dipotong demi durasi), K11, K12, zig-zag, angka apa pun.",
+  "sfx": "Buatan sendiri/berlisensi (catat di aset/sfx/SUMBER.md): dengung mesin eskalator pelan + 'klak-klak' anak tangga (adegan 1, terus di bawah narasi); 'pof' gudang khayalan muncul & 'bzzt' dicoret (adegan 2-3); 'krek-krek' rantai di roda gigi (adegan 3); 'gedebuk' tangga terguling (adegan 4); 'BRUK!' tangga nabrak lantai (adegan 5); 'tik' gigi sisir masuk alur (adegan 6); 'wus' tangga terbalik lewat bawah (adegan 7); 'ting' halus Nadia (adegan 8); hembusan angin sejuk (adegan 9).",
+  "adegan": [
+    {
+      "no": 1,
+      "pembicara": "narator",
+      "narasi": "Kalo kamu naik eskalator, kamu udah nginjek tangga BEKAS.",
+      "teks_layar": "ANAK TANGGA NGGAK HABIS?",
+      "chip_bab": "KAMU YANG BIKIN: ESKALATOR",
+      "klaim": [
+        "K1",
+        "K4"
+      ],
+      "aksi": "0,0 Tebe SUDAH melangkah dari lantai mal ke eskalator naik; di kakinya anak tangga terus muncul dari celah lantai, satu demi satu (klak-klak); 1,5 'eskalator' kamera bergerak dari samping sambil ikut naik; 2,5 'nginjek' close-up sepatu Tebe di anak tangga, anak tangga berikutnya muncul lagi dari lantai; 3,2 'BEKAS' Tebe menatap anak tangga di kakinya, jambul '?' melonjak, ekspresi 'hah?'",
+      "visual": "Frame 0 already in motion: interior of a generic modern Indonesian shopping mall, steel blue-grey metal escalator with bright yellow step edge lines, glossy floor, blurred generic shop fronts without signs; Tebe (chibi, mustard hoodie, '?' cowlick) is already stepping from the floor onto the rising escalator; under his feet new steps keep sliding out of the floor gap one after another; camera tracks alongside him going up; close-up of his sneaker on a step while the next step emerges; Tebe stares down at the step with a puzzled 'huh?' face, cowlick jumping; flat cartoon without black outlines; no text, letters, store names or brand logos in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 3.8,
+      "set": "set BARU `mal-eskalator-baja`: interior mal generik, eskalator baja abu-biru, garis kuning di tepi anak tangga, toko buram tanpa papan nama (dipakai lagi di L-1 bab 2)",
+      "tebe": "pelaku: sedang naik eskalator, bingung melihat tangga muncul terus",
+      "catatan_kiki": "Narasi mulai <= 0,2 dtk, TANPA intro/logo. Anak tangga MUNCUL dari lantai wajib bergerak di frame 0-0,3. Teks layar 4 kata = frame 0. Tanpa merek eskalator/mal."
+    },
+    {
+      "no": 2,
+      "pembicara": "pendamping",
+      "narasi": "Pasti ada gudang tangga di bawah!",
+      "teks_layar": "GUDANG TANGGA?",
+      "chip_bab": "KAMU YANG BIKIN: ESKALATOR",
+      "klaim": [],
+      "mitos": "anggapan umum di riset.md (gudang tangga), diucapkan Nadia lalu dibantah adegan 3",
+      "aksi": "3,8 Nadia berdiri satu anak tangga di bawah Tebe, menunjuk ke lantai dengan yakin; 4,6 'gudang tangga' gelembung khayalan: ruang bawah tanah penuh tumpukan anak tangga baru, petugas kecil tanpa wajah melempar tangga ke atas satu per satu (pof); 6,0 Nadia mengangguk puas",
+      "visual": "Nadia (young adult woman, long loose hair, cheerful 'know-it-all' look, from studio-aset/tokoh-nadia.js) stands one step below Tebe on the escalator, pointing confidently at the floor; a cartoon thought bubble shows an imaginary basement warehouse stacked with brand-new escalator steps, a tiny faceless worker tossing steps upward one by one; Nadia nods smugly; same steel blue-grey mall escalator with yellow edges, flat style without black outlines; no text in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 2.6,
+      "set": "mal-eskalator-baja + gelembung khayalan gudang",
+      "tebe": "melirik Nadia, alis naik ragu",
+      "catatan_kiki": "Suara Nadia = Cahaya (baris NADIA:). Gudang khayalan jelas ditandai gelembung pikiran (bukan kenyataan)."
+    },
+    {
+      "no": 3,
+      "pembicara": "narator",
+      "narasi": "Nggak ada gudang. Anak tangganya itu-itu aja, muter kayak rantai sepeda. Tapi siapa yang narik rantainya? Gampang, pasang motor listrik.",
+      "teks_layar": "MUTER KAYAK RANTAI",
+      "chip_bab": "KAMU YANG BIKIN: ESKALATOR",
+      "klaim": [
+        "K1",
+        "K4",
+        "K2"
+      ],
+      "aksi": "6,4 'Nggak ada gudang' gelembung gudang dicoret oranye lalu pecah (bzzt); 7,4 kamera menembus lantai: penampang samping eskalator, semua anak tangga tersambung satu lingkaran panjang; 8,6 'itu-itu aja' satu anak tangga diberi tanda bintang kuning, terus berputar keliling lingkaran; 9,6 'rantai sepeda' sisipan kecil rantai sepeda berputar di gir, bentuknya sama; 11,0 'Tapi siapa yang narik' lingkaran berhenti, Tebe kecil di penampang mendorong-dorong rantai, tidak bergerak; 13,0 'motor listrik' Tebe menaruh motor listrik generik di roda gigi ujung atas, rantai jalan lagi (krek-krek)",
+      "visual": "The imaginary warehouse bubble gets slashed by an orange cross and pops; the camera dives through the mall floor into a clean side-view cutaway of the whole escalator inside its steel truss: all steps linked into one long closed loop like a giant bicycle chain, upper run going up, lower run coming back; one step marked with a small yellow star travels around the whole loop; small inset of a bicycle chain turning on a sprocket, same shape; the loop stops, tiny Tebe inside the cutaway pushes the chain, nothing moves; he drops a generic electric motor onto the big sprocket at the top end and the loop starts moving again; steel blue-grey with yellow accents, flat style without black outlines; no text, letters or brand logos in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 8.3,
+      "set": "aset BARU `penampang-eskalator`: penampang samping rangka baja, lingkaran anak tangga, roda gigi atas & bawah, dua rel; dipakai adegan 3-7",
+      "tebe": "pelaku 'kamu yang bikin': mendorong rantai, lalu memasang motor",
+      "catatan_kiki": "Jawaban 'itu-itu aja, muter kayak rantai' harus selesai ±9,6 dtk (setelah Nadia). Anak tangga berbintang = penanda yang dipakai lagi di adegan 7 (kejutan)."
+    },
+    {
+      "no": 4,
+      "pembicara": "narator",
+      "narasi": "Tapi kalo cuma ditarik, tangganya oleng, TERGULING. Jadi kamu kasih roda di dua rel, biar datar.",
+      "teks_layar": "MASALAH: TERGULING",
+      "chip_bab": "SOLUSI: DUA REL",
+      "klaim": [
+        "K3"
+      ],
+      "aksi": "14,7 'Tapi kalo cuma ditarik' close-up penampang: anak tangga hanya digantung di rantai, mulai miring; 16,2 'oleng, TERGULING' satu anak tangga jungkir terguling (gedebuk), Tebe kecil menutup mata; 17,8 'Jadi kamu kasih roda' Tebe memasang dua pasang roda kecil di sisi anak tangga; 19,4 'dua rel' dua jalur rel menyala kuning bergantian (depan & belakang); 20,6 'biar datar' anak tangga melaju tegak dan datar di dua rel, Tebe mengacungkan jempol",
+      "visual": "Close-up in the escalator cutaway: a step hangs only from the chain and starts tilting, then flips over and tumbles (comic motion lines), tiny Tebe covers his eyes; next, Tebe fits two pairs of small wheels onto the sides of the step; two separate rail tracks light up yellow one after the other (front-wheel rail and rear-wheel rail); the step now glides level along both rails while Tebe gives a thumbs up; steel blue-grey with yellow accents, flat style without black outlines; no text in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 6.7,
+      "set": "penampang-eskalator (close-up roda & rel)",
+      "tebe": "REAKSI 1: menutup mata saat tangga terguling, lalu jempol",
+      "catatan_kiki": "Terguling = kegagalan lucu benda, BUKAN orang jatuh. Dua rel wajib terlihat beda (roda depan vs roda belakang)."
+    },
+    {
+      "no": 5,
+      "pembicara": "narator",
+      "narasi": "Tapi di ujung, tangga berundak bakal nabrak lantai. Jadi relnya kamu landaiin, tangganya rata sendiri.",
+      "teks_layar": "MASALAH: NABRAK LANTAI",
+      "chip_bab": "SOLUSI: REL MELANDAI",
+      "klaim": [
+        "K3",
+        "K4"
+      ],
+      "aksi": "21,4 'Tapi di ujung' kamera meluncur ke ujung atas penampang; 22,4 'berundak bakal nabrak' versi gagal: anak tangga masih berbentuk undakan menghantam tepi lantai atas, BRUK!, debu kartun; 24,6 'Jadi relnya kamu landaiin' Tebe menarik ujung dua rel jadi mendatar; 26,0 'rata sendiri' tiga anak tangga terakhir melandai jadi satu permukaan rata seperti lantai, Tebe melangkah mulus",
+      "visual": "Camera glides to the top end of the escalator cutaway; failed version first: steps still in a staircase shape slam into the edge of the upper floor with a comic BRUK impact and cartoon dust puff; then tiny Tebe bends the ends of the two rails so they run flat; the last few steps level out one by one into a single flat surface like a floor, and Tebe walks across smoothly; steel blue-grey with yellow accents, flat style without black outlines; the word 'BRUK!' is added by the editor, not inside the image; no other text.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 6.3,
+      "set": "penampang-eskalator (ujung atas)",
+      "tebe": "menarik rel, lalu melangkah mulus",
+      "catatan_kiki": "Efek komik 'BRUK!' (U9). Rel melandai = dua rel mendatar di ujung, terlihat jelas tangga meratakan diri."
+    },
+    {
+      "no": 6,
+      "pembicara": "narator",
+      "narasi": "Tapi ujungnya nyisain celah. Jadi kamu pasang pelat bergigi kayak SISIR, masuk alur tangga. Makanya kalau ada garis kuning, berdiri di dalamnya.",
+      "teks_layar": "SOLUSI: SISIR",
+      "chip_bab": "SOLUSI: SISIR",
+      "klaim": [
+        "K5",
+        "K10"
+      ],
+      "aksi": "27,7 'Tapi ujungnya nyisain celah' close-up: celah kecil antara lantai diam dan tangga bergerak, disorot lingkaran oranye; 29,4 'pelat bergigi kayak SISIR' Tebe memasang pelat bergigi; sisipan sisir rambut di samping, bentuknya mirip; 31,6 'masuk alur tangga' gigi pelat masuk tepat ke alur-alur anak tangga (tik-tik), celah tertutup; 33,4 'Makanya' kamera keluar ke dunia nyata: eskalator mal dari atas; 34,4 'garis kuning' garis kuning di tepi tiap anak tangga berkedip; 35,6 'berdiri di dalamnya' Tebe menggeser kedua kakinya ke tengah, di dalam garis",
+      "visual": "Close-up of the top landing: a small gap between the still floor and the moving step is circled in orange; tiny Tebe installs a toothed metal comb plate, with a small inset of an ordinary hair comb for comparison; the comb's teeth slot neatly into the grooves of the step surface and the gap closes; then camera pulls back to the real mall escalator seen from above, the yellow lines around each step's edges blink, and Tebe shifts both feet to the middle of the step, inside the yellow lines; steel blue-grey with bright yellow, flat style without black outlines; no text in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 9.2,
+      "set": "penampang-eskalator (ujung atas, sisir) -> mal-eskalator-baja (tampak atas)",
+      "tebe": "memasang sisir, lalu berdiri di tengah garis kuning",
+      "catatan_kiki": "JANGAN gambar sepatu/kaki terjepit atau orang celaka. Batas aman cukup kaki bergeser ke tengah garis, nada ringan."
+    },
+    {
+      "no": 7,
+      "pembicara": "narator",
+      "narasi": "Lewat sisir, tangganya nyelip ke bawah, jalan balik, TERBALIK. Jadi tangga yang barusan kamu injak, sebentar lagi lewat di bawah kakimu. Pantesan nggak pernah habis.",
+      "teks_layar": "BALIK LEWAT BAWAH, TERBALIK",
+      "chip_bab": "TERNYATA: TANGGANYA MUTER",
+      "klaim": [
+        "K4",
+        "K1"
+      ],
+      "aksi": "36,9 'Lewat sisir' Tebe turun dari eskalator di lantai atas; anak tangga berbintang kuning (dari adegan 3) yang barusan ia injak meluncur di bawah sisir; 38,4 'nyelip ke bawah' lantai jadi tembus pandang: tangga itu menukik ke bawah lantai, berputar setengah lingkaran; 40,2 'TERBALIK' tangga berbintang kini terbalik, jalan balik ke bawah (wus); 41,6 'di bawah kakimu' kamera turun: Tebe berdiri di lantai atas, tepat di bawah sepatunya tangga berbintang lewat terbalik; Tebe melongo menunduk melihat ke bawah kakinya (REAKSI 2); 45,0 'Pantesan' Tebe menepuk jidat sambil nyengir, jambul '?' berubah jadi '!'",
+      "visual": "Tebe steps off at the top landing; the yellow-star step he just stood on slides under the comb plate; the floor turns see-through: the step dives under the landing, swings around a half circle and travels back down upside down along the lower return run; camera drops to show Tebe standing on the top floor while the upside-down star step passes right beneath his sneakers; Tebe stares down between his feet, jaw dropped; then he slaps his forehead with a grin as his '?' cowlick turns into '!'; steel blue-grey with yellow accents, flat style without black outlines; no text in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 10.4,
+      "set": "mal-eskalator-baja lantai atas + lantai tembus pandang ke penampang-eskalator",
+      "tebe": "REAKSI 2: melongo menunduk, lalu tepuk jidat, jambul '?' -> '!'",
+      "catatan_kiki": "Momen kejutan = kandidat sampul. Tangga berbintang yang sama dari adegan 3 wajib terlihat (bukti 'itu-itu aja'). Jalur balik di bawah, tangga terbalik."
+    },
+    {
+      "no": 8,
+      "pembicara": "pendamping",
+      "narasi": "Ooh… ternyata begitu.",
+      "teks_layar": "OOH… TERNYATA BEGITU",
+      "chip_bab": "TERNYATA: TANGGANYA MUTER",
+      "klaim": [],
+      "aksi": "47,3 Nadia tiba di lantai atas, menunduk melihat lantai tembus pandang, tangga terbalik lewat di bawah; ia tersipu, menggaruk kepala, gelembung gudangnya kempis (ting)",
+      "visual": "Nadia arrives at the top landing, looks down at the see-through floor where an upside-down step passes underneath, smiles sheepishly and scratches her head while her little warehouse thought bubble deflates; steel blue-grey mall with yellow accents, flat style without black outlines; no text in the image.",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 1.8,
+      "set": "mal-eskalator-baja lantai atas",
+      "tebe": "di samping Nadia, senyum menang",
+      "catatan_kiki": "Suara Nadia (Cahaya), pelan tersipu."
+    },
+    {
+      "no": 9,
+      "pembicara": "narator",
+      "narasi": "Selamat, kamu baru aja bikin eskalator. Terus, mal segede ini, AC-nya dari mana?",
+      "teks_layar": "BERIKUTNYA: KAMU YANG BIKIN MAL",
+      "chip_bab": "BERIKUTNYA: MAL",
+      "klaim": [],
+      "aksi": "49,1 'Selamat' kamera mundur jauh: eskalator utuh di tengah mal bertingkat, Tebe di lantai atas mengangkat kedua tangan; 51,0 'Terus, mal segede ini' kamera terus mundur memperlihatkan mal banyak lantai; 52,4 'AC-nya dari mana' rambut & hoodie Tebe tertiup angin sejuk dari kisi-kisi di langit-langit, garis angin biru muda; Tebe menengadah, jambul '?' muncul lagi, menatap kamera; logo YouTube kecil + 'Ternyata Begitu' <= 1 dtk di zona aman",
+      "visual": "Camera pulls far back to reveal the whole escalator in the middle of a tall multi-floor generic mall atrium, Tebe on the top floor raising both arms proudly; as the camera keeps pulling back, a cool breeze from a ceiling vent ruffles his hoodie (light blue wind lines), he looks up at the ceiling vents, '?' cowlick pops up again, then looks at the camera curiously; steel blue-grey with yellow accents, flat style without black outlines; no text, letters, store names or logos in the image (the small YouTube logo and channel name are added by the editor in the safe zone).",
+      "maskot": true,
+      "jenis_visual": "gambar",
+      "durasi": 5.4,
+      "set": "mal-eskalator-baja (atrium bertingkat, kisi AC langit-langit)",
+      "tebe": "bangga, lalu penasaran menatap kisi AC",
+      "catatan_kiki": "Penutup = pertanyaan saja (jawabannya di video panjang L-1 bab AC). Tanpa ajakan like/komen. Jangan tampilkan isi mesin AC (belum diklaim)."
+    }
+  ]
 }

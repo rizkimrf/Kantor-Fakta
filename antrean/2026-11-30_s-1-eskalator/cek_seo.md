@@ -1,0 +1,19 @@
+# Cek SEO — S-1 Eskalator (Rudi, 30 Nov, naskah R0)
+**Putusan: LANJUT ke cek_fakta. Tidak ada butir WAJIB.** (Ukur dulu, baru yakin: semua di bawah saran, bukan syarat tayang.)
+
+1. **Kata kunci "nggak pernah habis" baru terucap ±45 dtk: CUKUP.** Algoritma Shorts & pencarian membaca judul, deskripsi, dan teks layar (frasa itu ada di ketiganya sejak dtk 0). Yang terucap di 5 dtk pertama: "eskalator" + "tangga" (dtk 0-3), dan "Pantesan nggak pernah habis" menjadi payoff yang memuaskan. Jangan dipindah: memindahnya membocorkan jawaban.
+2. **Judul (50 huruf): pertahankan** "Eskalator, kok anak tangganya nggak pernah habis?" Kata kunci di depan, pola "[Benda], kok ...?", tidak menyesatkan (naskah memang menjawabnya). Cadangan uji bila < 75% tetap menonton: "Kenapa tangga eskalator nggak pernah habis?" (43).
+3. **Teks layar pertama:** "KAMU NGINJEK TANGGA BEKAS" (selaras hook ucapan) lalu ganti "ANAK TANGGA NGGAK HABIS?" setelah dtk 4 (setelah Nadia). Saran, bukan wajib.
+4. **Teks sampul = frame 0:** seo.md menulis "ANAK TANGGA KE MANA?" tetapi judul sudah memakai "anak tangga" (skill: sampul & judul tidak mengulang kata yang sama). Usul: **"TANGGA BEKAS?"** (2 kata, selaras hook, penasaran). Visual tetap penampang samping abu-biru + kuning (beda dari 2 sampul terakhir).
+5. **Deskripsi YouTube** (di seo.md, sudah sesuai aturan 29 Nov, tanpa sumber/URL, ±230 huruf): baris 1 kata kunci, baris 2 ajakan share spesifik, baris 3 pertanyaan komentar, 3 hashtag `#Shorts #Eskalator #TernyataBegitu`. Dipakai apa adanya. Tag: eskalator, cara kerja eskalator, tangga berjalan, kenapa eskalator nggak habis, ternyata begitu.
+6. **Komentar tersemat (akun channel, ditempel Bos manual):** "Eskalator mana yang paling lama kamu naiki, mal atau stasiun? Tulis namanya." Catatan untuk Bos: **setelah L-1 (video panjang mal) tayang 19.00, sunting/tambah kalimat kedua:** "Kalau kamu bikin satu mal utuh, eskalator cuma bab 2: [link L-1]" (link baru ada setelah 19.00). Balas 3 komentar pertama di jam pertama. Related video diisi ke L-1 bila memungkinkan (`youtube.terkait`).
+7. **R1 uji banding 3 detik pertama vs pemenang A "Pintu minimarket".**
+   - Pintu: aksi tubuh (lewat, melangkah) + kejutan visual ("eh, KEBUKA") di ±5 dtk, celah "Kok tahu?" di dtk 6.
+   - Eskalator: klaim bantahan "kamu udah nginjek tangga BEKAS" (dtk 0-3) + tebakan Nadia "gudang" (dtk 4) + bantah "Nggak ada gudang" (dtk 6). Celah baru "siapa yang NARIK rantainya?" di ±9 dtk (< 18 dtk, lolos).
+   - Hasil: **setara, bukan kalah.** Lebih cepat sampai ke celah, tetapi lebih lemah di "aksi tubuh + kejutan yang bisa dilihat". Syarat visual untuk Kiki: frame 0 Tebe sudah melangkah naik, kamera menunduk ke anak tangga yang bergerak; "BEKAS" ditekan dan teks layar muncul bersamaan. Ini hipotesis; ukur "tetap menonton" 24 jam setelah tayang (target >= 80%).
+8. **Retensi:** risiko ditinggal ada di dtk 15-28 (dua "Tapi...Jadi" teknis: roda/rel, rel landai). Sudah ≤ 7 dtk per bagian; jangan tambah penjelasan. Titik kuat: "TERGULING" (geli) dan "di BAWAH kakimu". Tidak ada saran potong.
+9. **Kalimat layak dikutip/dipotong viral:** "Tangga yang barusan kamu injak, sebentar lagi lewat di bawah kakimu." Jadikan teks layar besar saat diucapkan.
+10. **Penutup:** "Mal segede ini, AC-nya dari MANA?" = pertanyaan spesifik + jembatan ke L-1, tanpa perintah komen. Sesuai resep. Pertanyaan komentar ada di komentar tersemat & deskripsi, bukan di video.
+
+## Arahan suara (ElevenLabs)
+Sudah ada di baris awal `naskah_suara.txt` (santai ngobrol, bukan penyiar). Tambahan: tahan "BEKAS" dan "TERGULING" dengan senyum; "Pantesan" seperti baru ngeh (jeda ±0,3 dtk sebelumnya); Nadia (Cahaya) yakin-sok tau di dtk 4, pelan tersipu di "Ooh... ternyata begitu"; tanpa percepatan buatan; ejaan "nginjek", "landaiin", "AC = a-se" sesuai `pelafalan`.
