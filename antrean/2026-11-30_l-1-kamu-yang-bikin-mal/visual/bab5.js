@@ -222,7 +222,10 @@
       const cr = halus(lin(T, m(k.cairan) - 0.3, m(k.cairan) + 0.2)) * (1 - lin(T, m(k.kena), m(k.kena) + 0.4));
       s += cr > 0.01 ? `<circle cx="960" cy="545" r="${f1(70 + 10 * Math.sin(T * 6))}" fill="${C.merah}" opacity="${(0.25 * cr).toFixed(3)}"/>` : "";
       if (pc > 0 && pc < 0.25) s += `<circle cx="960" cy="545" r="${f1(60 + pc * 900)}" fill="#FFFFFF" opacity="${(0.6 * (1 - pc * 4)).toFixed(3)}"/>`;
-      return kam(svgW(s), c, getar(T, m(k.krek), 18, 0.45)) + KP.efekKata(T, m(k.krek), "KREK!", 1380, 360, { uk: 130, rot: 8 });
+      // denyut hawa panas dari bawah (cahaya api berdenyut pelan) supaya layar tidak diam saat penjelasan kaca
+      const dny = (0.16 + 0.11 * Math.sin(T * 2.6)) * (1 - halus(lin(T, m(k.krek) - 0.2, m(k.krek) + 0.4)));
+      const hawa = dny > 0.002 ? `<div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top, rgba(232,96,60,${dny.toFixed(3)}), rgba(232,96,60,${(dny * 0.35).toFixed(3)}))"></div>` : "";
+      return kam(svgW(s), c, getar(T, m(k.krek), 18, 0.45)) + hawa + KP.efekKata(T, m(k.krek), "KREK!", 1380, 360, { uk: 130, rot: 8 });
     } });
     // 6–7. air nyiram api; tombol merah tak tersentuh (sarang laba-laba); nyala sendiri
     A.push({ t: m(k.kerannya) - 0.25, f: (T) => {

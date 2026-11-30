@@ -119,7 +119,9 @@
       const kl = pop(T, t.kaca, 0.3) * (1 - halus(lin(T, t.kaca + 0.8, t.kaca + 1.4)));
       if (kl > 0) w += `<g transform="translate(910 480) scale(${f2(kl)}) rotate(${f1(T * 40)})"><path d="M0 -60 L10 -10 L60 0 L10 10 L0 60 L-10 10 L-60 0 L-10 -10Z" fill="#fff"/></g>`;
       const gl = halus(lin(T, t.nunggu - 0.2, t.nunggu + 0.5)); if (gl > 0) w += `<circle cx="900" cy="510" r="${f1(90 + 10 * Math.sin(T * 4))}" fill="${C.merah}" opacity="${f2(0.12 * gl)}"/>`;
-      return KP.kamera(svg(w), c) + KP.tebe(tebe6(T), 300, 1070, 430);
+      // sprinkler "menunggu": bayangan tepi berdenyut pelan seperti napas (tanpa elemen baru di kanan bawah)
+      const nps = 0.2 + 0.13 * Math.sin(T * 2.4);
+      return KP.kamera(svg(w), c) + `<div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 47% 45%, rgba(40,30,50,0) 30%, rgba(40,30,50,${nps.toFixed(3)}) 100%)"></div>` + KP.tebe(tebe6(T), 300, 1070, 430);
     },
     s7: (T) => { // teaser: rangka rumah bergoyang saat gempa (dipotong sebelum hasil, tanpa runtuh/korban)
       const gk = halus(lin(T, t.ambruk - 0.1, t.ambruk + 0.4)), dx = gk * (Math.sin(T * 38) * 7 + Math.sin(T * 23) * 4), rot = gk * 3.2 * Math.sin(T * 9);

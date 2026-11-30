@@ -161,8 +161,8 @@
   // parameter dunia AC = fungsi waktu global
   function pAC(T) {
     return {
-      alir: lin(T, t.dipompa - 0.6, t.dipompa), naik: halus(lin(T, t.dipompa, t.lantai + 0.3)), cabang: lin(T, t.naik - 0.6, t.lantai + 0.6),
-      ahu: lin(T, t.diTiap - 0.1, t.kotak + 0.4), hembus: lin(T, t.udaranya, t.adem), balik: halus(lin(T, t.balik - 0.8, t.balik + 0.8)), hangat: lin(T, t.airnya, t.hangat + 0.3),
+      alir: lin(T, t.dipompa - 0.6, t.dipompa), naik: halus(lin(T, t.dipompa, t.lantai + 0.3)), cabang: halus(lin(T, t.naik - 0.6, t.lantai + 1.0)),
+      ahu: halus(lin(T, t.diTiap - 0.6, t.kotak + 0.4)), hembus: lin(T, t.udaranya, t.adem), balik: halus(lin(T, t.balik - 0.8, t.balik + 0.8)), hangat: lin(T, t.airnya, t.hangat + 0.3),
       dingin: lin(T, t.pabrik, t.yang) * (1 - 0.5 * lin(T, t.balik, t.diPabrik)) + 0.5 * lin(T, t.diPabrik, t.lagi + 0.4),
       kond: halus(lin(T, t.dibuang - 0.6, t.atap + 0.6)), panasNaik: lin(T, t.dibuang - 0.4, t.dibuang), atap: lin(T, t.atap - 0.5, t.atap + 0.2), uap: lin(T, t.atap, t.menara),
       panas: 0.9 * (1 - lin(T, t.udaranya, t.adem + 0.4)), denyut: lin(T, t.jantung - 0.5, t.jantung),
@@ -308,8 +308,8 @@
   // S9–S10 pipa air dingin naik ke tiap lantai, AHU muncul
   function s9(T) {
     const yF = dW(0, lerp(60, -NL * TL - 40, pAC(T).naik)).y;
-    const c = KP.jalur(T, { cx: 760, cy: 900, z: 1.7 }, [[t.dipompa - 0.3, t.lantai + 0.3, { cx: 700, cy: 560, z: 1.15 }], [t.lantai - 0.1, t.kotak + 0.3, { cx: 960, cy: 540, z: 1.0 }]]);
-    c.cy = lerp(c.cy, Math.min(c.cy, yF + 160), lin(T, t.dipompa, t.naik) * (1 - lin(T, t.lantai, t.lantai + 0.5)));
+    const c = KP.jalur(T, { cx: 760, cy: 900, z: 1.7 }, [[t.dipompa - 0.3, t.lantai + 1.0, { cx: 700, cy: 560, z: 1.15 }], [t.lantai - 0.3, t.kotak + 0.3, { cx: 960, cy: 540, z: 1.0 }]]);
+    c.cy = lerp(c.cy, Math.min(c.cy, yF + 160), halus(lin(T, t.dipompa, t.naik)) * (1 - halus(lin(T, t.lantai - 0.2, t.lantai + 0.9))));
     return KP.kamera(svg(duniaAC(T)), c);
   }
   // S11 close-up AHU tembus pandang: kipas raksasa, udara panas lewat pipa air dingin → adem
