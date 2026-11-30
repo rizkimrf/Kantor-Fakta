@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "naskah",
   "topik": "l 1 kamu yang bikin mal",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "panjang",
@@ -10,10 +10,24 @@
       "teks": "Folder dibuat dari usulan L-1_mal yang disetujui Bos 29 Nov 22.25. Brief: panduan/brief/L-1-mal.md. Tebe + Nadia. Unggah manual Bos."
     },
     {
+      "dari": "ide",
+      "ke": "pilih",
+      "oleh": "Laras",
+      "waktu": "2026-11-30T10:30+08:00",
+      "catatan": "riset.md READY, 16 klaim. Bab 7 pakai pengganti tangga darurat (food court UNVERIFIED). Angka parkir/lantai/tenant mal contoh dibuang."
+    },
+    {
       "waktu": "2026-11-30T10:15+08:00",
       "siapa": "Rudi",
       "oleh": "Rudi",
       "teks": "Tahap pilih: LANJUT. rencana_marketing.md + seo.md + baris lembar_tim ditulis dari brief (riset Laras paralel). Tahap tidak diubah."
+    },
+    {
+      "dari": "pilih",
+      "ke": "naskah",
+      "oleh": "Ken",
+      "waktu": "2026-11-30T10:20+08:00",
+      "catatan": "rencana_marketing.md + seo.md Rudi ada (LANJUT). Ken memindahkan ke naskah."
     }
   ],
   "masalah": null,
