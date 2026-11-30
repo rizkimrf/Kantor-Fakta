@@ -211,9 +211,9 @@
     // toko lantai 2 menyala saat Tebe lewat
     for (let j = 0; j < 5; j++) { const cx = -700 + 20 + j * 272 + 6 + 130; const q = T > t.biar - 0.2 ? cl((pT.x - cx + 120) / 80) * (1 - nk(T, t.oke, 0.6)) : 0; if (q > 0 && pT.y === -150) isi += R(cx - 120, -150 - 110, 240, 100, "#FFF6C8", `opacity="${f3(q * 0.35)}"`); }
     // eskalator
-    for (let i = 0; i < 4; i++) { const xb = xbEsk(i, T), dir = i % 2 ? -1 : 1; isi += `<g transform="translate(${f1(xb)} ${-i * 150}) scale(${dir} 1)">${M.eskalator(0, 0, 1, T, { naik: 150, datar: 40, laju: 2, penampang: 0, orang: 0 })}</g>`; }
+    for (let i = 0; i < 4; i++) { const xb = xbEsk(i, T), dir = i % 2 ? -1 : 1; isi += `<g transform="translate(${f1(xb)} ${-i * 150}) scale(${dir} 1)">${M.eskalator(0, 0, 1, T, { naik: 150, datar: 40, laju: 2, penampang: 0.85, orang: 0 })}</g>`; }
     // toko sepatu ketemu
-    const sp = kd(T, t.sepatu - 0.5, t.oke + 0.3, 0.3); if (sp > 0) isi += G(550, -240, 0.9 + 0.3 * sp, OP(sp, `<circle r="70" fill="#FFF4DC"/>${SEPATU(C.toko[5])}`));
+    const sp = kd(T, t.sepatu - 0.5, t.oke + 0.3, 0.3); if (sp > 0) isi += G(420, -360, 0.9 + 0.3 * sp, OP(sp, `<circle r="70" fill="#FFF4DC"/>${SEPATU(C.toko[5])}`));
     // gerah: gelombang panas
     const gp = nk(T, t.tapi2, 0.8);
     if (gp > 0) for (let i = 0; i < 5; i++) isi += M.gelombangPanas(-650, -i * 150 - 140, 650, -i * 150 - 10, T + i * 0.3, gp);

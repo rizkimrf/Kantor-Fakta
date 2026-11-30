@@ -136,7 +136,7 @@
     k.jadi2 = q("Jadi"); k.sakelar = q("sakelar"); k.ngawasin = q("ngawasin"); k.en = q("en."); k.begitu = q("Begitu"); k.putus = q("putus,"); k.ngerasa = q("ngerasa.");
     k.gensetnya = q("Gensetnya"); k.dinyalain = q("dinyalain."); k.terus = q("Terus"); k.dipindah = q("dipindah"); k.tanpa = q("Tanpa"); k.manusia = q("manusia.");
     k.standar = q("Standar"); k.sepuluh = q("sepuluh"); k.detik = q("detik."); k.tapi2 = q("Tapi"); k.lama = q("lama."); k.jadi3 = q("Jadi"); k.satu = q("satu"); k.lagi = q("lagi.");
-    k.lampu = q("Lampu"); k.eksit = q("eksit"); k.baterai = q("baterai"); k.begitu2 = q("Begitu"); k.putus2 = q("putus,"); k.nyala = q("nyala"); k.baterainya = q("baterainya.");
+    k.lampu = q("Lampu"); k.darurat = q("darurat"); k.eksit = q("eksit"); k.baterai = q("baterai"); k.begitu2 = q("Begitu"); k.putus2 = q("putus,"); k.nyala = q("nyala"); k.baterainya = q("baterainya.");
     k.jalan = q("Jalan"); k.kelihatan = q("kelihatan,"); k.walaupun = q("walaupun"); k.semua = q("semua."); k.makanya = q("Makanya"); k.gelap2 = q("gelap"); k.lama2 = q("lama.");
     k.cahayanya = q("Cahayanya"); k.dirancang = q("dirancang"); k.detik2 = q("detik.");
     const m = (x) => x.m;
@@ -268,7 +268,7 @@
     // 13–14. lampu darurat & tanda keluar tembus pandang: baterai di dalam → listrik putus → langsung nyala
     A.push({ t: m(k.lampu) - 0.3, f: (T) => {
       const pt = m(k.putus2), pl = 1 - halus(lin(T, pt - 0.05, pt + 0.12)), ny = halus(lin(T, pt + 0.05, pt + 0.3)), bt = halus(lin(T, m(k.baterai) - 0.2, m(k.baterai) + 0.3));
-      const c = KP.jalur(T, { cx: 960, cy: 520, z: 1.0 }, [[m(k.lampu), m(k.eksit), { cx: 720, cy: 480, z: 1.15 }], [m(k.eksit), m(k.baterai) + 0.2, { cx: 1180, cy: 500, z: 1.15 }], [m(k.baterai) + 0.4, m(k.begitu2) + 0.2, { cx: 960, cy: 540, z: 1.0 }], [pt + 0.3, m(k.baterainya) + 0.3, { cx: 960, cy: 600, z: 1.08 }]]);
+      const c = KP.jalur(T, { cx: 960, cy: 460, z: 1.0 }, [[m(k.lampu) - 0.3, m(k.darurat) + 0.2, { cx: 720, cy: 400, z: 1.35 }], [m(k.eksit) - 0.2, m(k.baterai) - 0.1, { cx: 1250, cy: 420, z: 1.35 }], [m(k.baterai) + 0.4, m(k.begitu2) + 0.2, { cx: 960, cy: 460, z: 1.1 }], [pt + 0.3, m(k.baterainya) + 0.3, { cx: 960, cy: 520, z: 1.0 }]]);
       let s = `<rect x="-400" y="-400" width="2720" height="1880" fill="${C.dinding}"/><rect x="-400" y="-400" width="2720" height="560" fill="#E9DCC8"/><rect x="-400" y="860" width="2720" height="800" fill="#CDB89A"/>`;
       s += M.kabelAlir([[-300, 120], [620, 120], [620, 250]], T, { k: pl, warna: C.kuning }) + M.kabelAlir([[620, 120], [1300, 120], [1300, 280]], T, { k: pl, warna: C.kuning });
       const gel = `<rect x="-400" y="-400" width="2720" height="1880" fill="${GELAP}" opacity="${fx(0.82 * (1 - pl))}"/>`;
@@ -301,7 +301,7 @@
     A.push({ t: m(k.cahayanya) - 0.3, f: (T) => {
       const c = KP.jalur(T, { cx: 960, cy: 560, z: 1.0 }, [[m(k.cahayanya) - 0.3, m(k.cahayanya) + 4, { cx: 960, cy: 600, z: 1.1 }, (x) => x]]);
       let s = atrium(T, { terang: 1 }) + M.kerumunan(-100, 2000, 905, 2.1, T, { n: 7, seed: 9, jalan: 0.6 });
-      return kam(svgW(s) + KP.tebe(tb(T), 960, 1060, 470), c);
+      return kam(svgW(s) + KP.tebe(tb(T), 1180, 980, 400), c);
     } });
     k.hampir = null;
     return { A, k };
