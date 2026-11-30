@@ -19,8 +19,11 @@ Format masukan: `- [Nama -> Pemilik] masukan konkret`. Tiap orang maks 4 baris.
 - [Putri -> Kiki] anak tangga BERBINTANG kuning di adegan 3 wajib sama dengan yang lewat terbalik di bawah sepatu Tebe di adegan 7 (bukti "itu-itu aja") + calon sampul. Terguling/nabrak = benda, bukan orang. [Putri -> Rudi] "nggak pernah habis" baru terucap ±45 dtk (di layar sejak detik 0); "kok bisa" tidak diucapkan agar lolos A1 — silakan nilai di cek_seo.
 - Paraf Putri: (menunggu hasil akhir)
 
-## Kiki (editor)
--
+## Kiki (editor) — diisi 30 Nov
+- Satu dunia mal + bengkel "kamu yang bikin": eskalator digambar sebagai SATU lingkaran anak tangga (gir atas/bawah, balik terbalik). Frame 0 Tebe sudah melangkah naik, kamera menunduk ke tangga yang keluar dari sisir ("KLAK!"), "BEKAS" = kata kunci + teks besar "TANGGA BEKAS?!" bersamaan (syarat Rudi).
+- Tangga BERBINTANG = tangga yang Tebe injak sejak frame 0 → ditandai di "itu-itu aja" → menyelip di sisir, TERBALIK di gir, lewat tepat di bawah sepatunya di "kakimu" (waktu dihitung dari waktu kata; catatan Putri). Terguling & BRUK = benda; garis kuning 4 sisi, kaki bergeser ke tengah (K10). Subtitle "AC-nya" (catatan Ken).
+- [Kiki -> Putri/Rudi] "rantai sepeda" sangat kuat di layar (sisipan gir + jejak cahaya keliling); penutup AC terasa jadi pertanyaan visual (angin dari kisi) — cocok untuk komentar tersemat L-1. [Kiki -> Ken/Dimas] mohon cek detik 37–46 (lantai tembus pandang) di HP: apakah tangga terbalik cukup terbaca.
+- Paraf Kiki: final.mp4 57,4 dtk / 14,0 MB, cek_mulus LULUS, cek_video LULUS, sampul "TANGGA BEKAS?" sudah dilihat — 30 Nov.
 
 ## Ken (manajer)
 -

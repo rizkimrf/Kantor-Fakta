@@ -1,0 +1,615 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- S-1 Eskalator (format A "Kamu yang bikin") — Kiki, 30 Nov 2026. Kontrak window.render(T); semua waktu dari audio/waktu_kata.json
+     (narasi SEKALI, celah hening dipadatkan scripts/padatkan_narasi.py --sisa 0.12 tanpa mempercepat suara: 59,1 → 55,9 dtk).
+     Satu dunia mal (dinding salem hangat, toko tanpa papan nama, 3 lantai) + eskalator baja abu-biru bergaris kuning yang BENAR-BENAR satu
+     lingkaran anak tangga (atas naik, balik lewat bawah terbalik, gir atas & bawah). Tebe berdiri di anak tangga BERBINTANG sejak frame 0;
+     tangga yang sama menyelip di sisir lalu lewat terbalik di bawah sepatunya (adegan 7). Bengkel (dunia "kamu yang bikin", Tebe berhelm):
+     motor, terguling → roda + dua rel, nabrak lantai → rel dilandaikan, celah → pelat sisir (tampak atas), garis kuning.
+     Sampul terpisah: visual/video.html#sampul ("TANGGA BEKAS?"). Outro = ikon YouTube kecil + "Ternyata Begitu". -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/tokoh-nadia.js"></script>
+<script src="../../../studio-aset/aset-cegukan.js"></script>
+<script src="../../../studio-aset/aset-mal.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#2A1E33}
+.abs{position:absolute}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS, CG=ASET.CEGUKAN;
+const W=KS.waktu(window.WAKTU_KATA||[],[]);
+window.JEDA=W.JEDA;
+const KK=W.kata, KI=i=>KK[i]||{m:i*0.44,s:i*0.44+0.3};
+const M=i=>KI(i).m, S=i=>KI(i).s;
+const cel=i=>KK[i]&&KK[i-1]?(KK[i-1].s+KK[i].m)/2:i*0.44-0.05;
+const AKHIR=KK.length?KK[KK.length-1].s:56.1;
+window.DURASI=+(AKHIR+1.3).toFixed(2);
+window.MUSIK='eskalator-naik';
+const D=()=>window.DURASI, LIN=x=>x;
+const f1=v=>(Math.round(v*10)/10);
+const jalur=(T,awal,segs)=>{const v=Object.assign({},awal);for(const [a,b,tgt,ease] of segs){const k=(ease||ioS)(lin(T,a,b));if(k<=0)continue;for(const key in tgt)v[key]=lerp(v[key],tgt[key],k)}return v};
+const pegas=(T,a,f=9,r=6)=>T<a?0:Math.exp(-(T-a)*r)*Math.sin((T-a)*f*Math.PI);
+const kick=(T,a,r=6)=>T<a?0:(T<a+.05?halus((T-a)/.05):Math.exp(-(T-a-.05)*r));
+const nadiaBicara=T=>{for(const w of KK){if(w.pembicara!=='nadia')continue;if(T>w.m&&T<w.s+0.05){const n=0.5+0.5*Math.sin(T*19)*Math.sin(T*7.3+1)+0.25*Math.sin(T*31);return cl(n)*Math.min(1,(T-w.m)/0.06,(w.s+0.05-T)/0.06)}}return 0};
+const ngadu=(e1,e2,a,d=0.16)=>({e:e1,e2,k:halus(lin(window.__T,a,a+d))});
+
+// ---------- palet ----------
+const E={dinding:'#F4C9A6',dinding2:'#EDB58F',dindingG:'#D99A78',lantai:'#FBEBD8',lantaiM:'#E3C7A6',lantaiG:'#B98F73',balkon:'#FFE7CF',
+ pit:'#2A1E33',pit2:'#3A2B47',rangka:'#4B4F6E',klad:'#8C9AB6',kladG:'#6F7D9C',kladT:'#AEBBD3',tangga:'#A9B4C8',tanggaT:'#D2DAE6',tanggaG:'#76829C',
+ kuning:'#FFC93C',kuning2:'#FFE38A',teal:'#2EC4B6',oranye:'#FF8A3D',merah:'#E8483B',karet:'#262A3B',kaca:'#CFF0F2',gelap:'#1B1530',putih:'#FFFFFF',
+ bengkel:'#14393F',bengkel2:'#1B4A52',grid:'#22575F',krem:'#FFF4DC',toko:['#E97B5F','#5FB3A8','#F2B84B','#8C7BD1','#E56B8A','#6FA8DC','#9CC86A']};
+
+// ---------- geometri mesin eskalator: SATU lingkaran anak tangga ----------
+// o:{H,F,Ft,U,r,d,la}. Titik jalur = poros roda depan. Lantai bawah y=-30 (permukaan), lantai atas y=-H-30. la 0..1 = rel atas dilandaikan.
+function mesin(o){
+ const H=o.H,F=o.F,Ft=o.Ft,U=o.U,r=o.r,d=o.d,la=o.la??1,R=H*1.7320508,tg=0.57735,xc=F+R+Ft;
+ const yT=-H-(1-la)*Ft*tg, yU=yT+d*la-(1-la)*50*tg, yU2=yU-(1-la)*(U-50)*tg;
+ const up=[[-U,d],[-50,d],[0,0],[F,0],[F+R,-H],[xc,yT],[xc+50,yU],[xc+U,yU2]];
+ const seg=[];
+ const garis=(a,b,bag)=>seg.push({t:'g',a,b,bag,L:Math.hypot(b[0]-a[0],b[1]-a[1])});
+ for(let i=0;i+1<up.length;i++)garis(up[i],up[i+1],'atas');
+ const ta=up[up.length-1];seg.push({t:'b',c:[ta[0],ta[1]+r],r,dir:1,L:Math.PI*r});
+ const dn=up.slice().reverse().map(p=>[p[0],p[1]+2*r]);
+ for(let i=0;i+1<dn.length;i++)garis(dn[i],dn[i+1],'balik');
+ seg.push({t:'b',c:[up[0][0],up[0][1]+r],r,dir:-1,L:Math.PI*r});
+ let L=0;for(const s of seg){s.s0=L;L+=s.L}
+ function at(s){s=((s%L)+L)%L;let i=0;while(i+1<seg.length&&seg[i+1].s0<=s)i++;const g=seg[i],u=(s-g.s0)/g.L;
+  if(g.t==='g')return{x:lerp(g.a[0],g.b[0],u),y:lerp(g.a[1],g.b[1],u),rot:g.bag==='atas'?0:180,bag:g.bag};
+  if(g.dir>0)return{x:g.c[0]+r*Math.sin(Math.PI*u),y:g.c[1]-r*Math.cos(Math.PI*u),rot:180*u,bag:'putar'};
+  return{x:g.c[0]-r*Math.sin(Math.PI*u),y:g.c[1]+r*Math.cos(Math.PI*u),rot:180+180*u,bag:'putar'}}
+ // tinggi riser: 0 di bagian datar, penuh (63) di tanjakan; la=0 → tidak pernah rata di atas
+ const hk=x=>63*halus(lin(x,F-30,F+80))*(1-la*halus(lin(x,F+R-50,F+R+Math.min(Ft,90))));
+ return{H,F,Ft,U,r,d,R,xc,up,dn,L,at,hk,la,seg2:seg[2].s0,sA:seg[2].s0,sComb:seg[5].s0,sSpr:seg[7].s0};
+}
+const DT=110;
+// satu anak tangga, lokal: poros roda depan (0,0); o:{h, bintang, sorot, roda(0..1), redup, gantung}
+function anak(o){
+ const h=o.h||0, c=o.warna||E.tangga, cT=E.tanggaT, cG=E.tanggaG, ry=-30+h;
+ let s=`<path d="M4 -18 L${-DT+6} -18 L${-DT+6} ${f1(Math.max(-18,ry))} L${-DT+20} ${f1(Math.max(-6,ry+6))} L-8 8 Z" fill="${cG}"/>`;
+ s+=`<rect x="${-DT+6}" y="-30" width="${DT}" height="14" rx="3" fill="${c}"/>`;
+ if(h>2)s+=`<path d="M${-DT+6} -18 Q${-DT-2} ${f1(-18+h/2)} ${-DT+6} ${f1(ry+12)}" fill="none" stroke="${cT}" stroke-width="7" stroke-linecap="round"/>`;
+ s+=`<rect x="${-DT+6}" y="-33" width="${DT}" height="6" rx="3" fill="${E.kuning}"/>`;
+ const rk=o.roda??1;
+ if(rk>0.01){s+=`<g opacity="${rk.toFixed(3)}"><circle cx="0" cy="0" r="12" fill="${E.karet}"/><circle cx="0" cy="0" r="5" fill="${cT}"/>`
+  +`<circle cx="${-DT+20}" cy="${f1(Math.max(-8,ry+16))}" r="12" fill="${E.karet}"/><circle cx="${-DT+20}" cy="${f1(Math.max(-8,ry+16))}" r="5" fill="${cT}"/></g>`}
+ if(o.bintang>0.01){const k=o.bintang,cx=-DT/2+6,cy=-4+Math.max(0,h)*0.18;
+  s+=`<circle cx="${cx}" cy="${f1(cy)}" r="${f1(26+40*(o.sorot||0))}" fill="${E.kuning}" opacity="${(0.25*(o.sorot||0)+0.0).toFixed(3)}"/>`
+   +`<g transform="translate(${cx} ${f1(cy)}) scale(${(k*(o.bs||1)).toFixed(3)})"><path d="${BINTANG}" fill="${E.kuning}" stroke="${E.gelap}" stroke-width="4" stroke-linejoin="round"/></g>`}
+ return s}
+const BINTANG=(()=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,r=i%2?8:19;p+=(i?'L':'M')+f1(r*Math.cos(a))+' '+f1(r*Math.sin(a))}return p+'Z'})();
+// gambar seluruh mesin: o:{s0 (posisi tangga ke-0), bintangI, bintang, sorot, pen (penampang 0..1), rel(0..1), relN(0..1 dua rel menyala), tanpa:[]}
+function gambarMesin(m,o){
+ const n=Math.floor(m.L/122),P=m.L/n,pen=o.pen??1;
+ let bel='',dep='',rel='';
+ // rel depan (poros) & rel belakang (roda belakang) di jalur atas
+ if((o.rel||0)>0.01){
+  let a='',b='';for(let s=m.sA-40;s<=m.sComb+40;s+=14){const p=m.at(s);a+=`${f1(p.x)},${f1(p.y+12)} `;const h=m.hk(p.x);b+=`${f1(p.x-DT+20)},${f1(Math.max(-8,-30+h+16)+p.y+12)} `}
+  const nf=o.relN||0,nb=o.relB||0;
+  rel+=`<polyline points="${a}" fill="none" stroke="${E.teal}" stroke-width="${f1(7+6*nf)}" stroke-linecap="round" opacity="${(o.rel).toFixed(3)}"/>`
+   +`<polyline points="${b}" fill="none" stroke="${E.kuning}" stroke-width="${f1(7+6*nb)}" stroke-linecap="round" opacity="${(o.rel).toFixed(3)}"/>`;
+  if(nf>0.01)rel+=`<polyline points="${a}" fill="none" stroke="${E.teal}" stroke-width="26" stroke-linecap="round" opacity="${(0.25*nf).toFixed(3)}"/>`;
+  if(nb>0.01)rel+=`<polyline points="${b}" fill="none" stroke="${E.kuning}" stroke-width="26" stroke-linecap="round" opacity="${(0.25*nb).toFixed(3)}"/>`}
+ // rantai
+ const ch=[...m.up,...m.dn,m.up[0]].map(p=>`${f1(p[0])},${f1(p[1]+4)}`).join(' ');
+ const rantai=`<polyline points="${ch}" fill="none" stroke="#5A6480" stroke-width="6" stroke-dasharray="12 8" stroke-dashoffset="${f1(-(o.s0||0))}" opacity="${(0.3+0.7*pen).toFixed(3)}"/>`;
+ // gir
+ const gir=(cx,cy,r)=>{let t='';for(let k=0;k<12;k++){const a=k/12*Math.PI*2+(o.s0||0)/r;t+=`<rect x="${f1(cx+Math.cos(a)*r-7)}" y="${f1(cy+Math.sin(a)*r-7)}" width="14" height="14" fill="${E.tanggaG}" transform="rotate(${f1(a*57.3)} ${f1(cx+Math.cos(a)*r)} ${f1(cy+Math.sin(a)*r)})"/>`}
+  return t+`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${r}" fill="${E.tangga}"/><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r*.35)}" fill="${E.tanggaG}"/><path d="M${f1(cx)} ${f1(cy)} l${f1(Math.cos((o.s0||0)/r)*r*.8)} ${f1(Math.sin((o.s0||0)/r)*r*.8)}" stroke="${E.rangka}" stroke-width="6"/>`};
+ const ta=m.up[m.up.length-1],tb=m.up[0];
+ const girS=gir(ta[0],ta[1]+m.r,m.r-4)+gir(tb[0],tb[1]+m.r,m.r-4);
+ for(let i=0;i<n;i++){
+  const s=(o.s0||0)+i*P;const p=m.at(s);if(o.batas&&!o.batas(p))continue;
+  const bin=i===o.bintangI?(o.bintang||0):0;
+  let h=p.bag==='atas'?m.hk(p.x):p.bag==='balik'?m.hk(p.x):0;
+  const g=`<g transform="translate(${f1(p.x)} ${f1(p.y)}) rotate(${f1(p.rot)})">${anak({h,bintang:bin,sorot:i===o.bintangI?(o.sorot||0):0,bs:o.bs,warna:i===o.bintangI&&bin>0?'#C3CDE0':null,roda:o.roda??1})}</g>`;
+  if(p.bag==='atas')dep+=g;else bel+=`<g opacity="${(0.25+0.75*pen).toFixed(3)}">${g}</g>`}
+ return{bel,dep,rantai,girS,rel,P,n}}
+function trussPoly(m,ext=170){const a=m.up.map(p=>[p[0],p[1]+4]);const b=m.dn.map(p=>[p[0],p[1]+m.r+28]);
+ const pts=[[m.up[0][0]-m.r-40,m.up[0][1]+m.r],...a,[a[a.length-1][0]+m.r+40,a[a.length-1][1]+m.r],...b];return pts.map(p=>`${f1(p[0])},${f1(p[1])}`).join(' ')}
+function kladPoly(m){ // panel samping (penutup) dari tepi bawah anak tangga sampai bawah rangka
+ const top=[[-170,6],[0,6],[m.F,6],[m.F+m.R,-m.H+6],[m.xc+170,-m.H+6]];const bot=[[m.xc+170,-m.H+220],[m.F+m.R+60,-m.H+220],[m.F+60,220],[-170,220]];
+ return [...top,...bot].map(p=>`${f1(p[0])},${f1(p[1])}`).join(' ')}
+
+// ---------- Tebe & Nadia ----------
+function helm(){return `<g><path d="M96 168 Q96 76 200 70 Q304 76 304 168 Z" fill="${E.oranye}" stroke="#1E1E1E" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M188 72 L188 166 M212 72 L212 166" stroke="#E06A22" stroke-width="10"/><path d="M76 170 Q200 152 324 170" fill="none" stroke="#1E1E1E" stroke-width="22" stroke-linecap="round"/><path d="M76 170 Q200 152 324 170" fill="none" stroke="${E.oranye}" stroke-width="11" stroke-linecap="round"/></g>`}
+function tebeDi(p,cxx,yKaki,w,o={}){ // yKaki = permukaan pijakan
+ let s=root_tebe(p);
+ if(o.helm){const i=s.lastIndexOf(" </g>\n</g></svg>");if(i>0)s=s.slice(0,i)+helm()+s.slice(i)}
+ s=s.replace(/<ellipse cx="200" cy="502"[^>]*\/>/,'');
+ const h=w*1.3,cy=yKaki-0.6*w,x=cxx-w/2,y=cy-h/2;
+ s=s.replace(/<svg [^>]*>/,`<svg x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" viewBox="0 0 400 520" overflow="visible">`);
+ if(o.cermin)s=`<g transform="translate(${f1(2*cxx)} 0) scale(-1 1)">${s}</g>`;
+ return s}
+const root_tebe=p=>window.tebeRigSVG(p);
+const nadiaDi=(e,cxx,yKaki,w,o={})=>CG.nadiaDi(e,cxx,yKaki-0.605*w,w,o);
+const tebeTitik=(px,py,cxx,yKaki,w)=>[cxx-w/2+px*w/400,yKaki-0.6*w-0.65*w+py*w/400];
+
+// ---------- dunia MAL (tampak samping) ----------
+const MM=mesin({H:1000,F:160,Ft:200,U:150,r:60,d:36,la:1});
+const MP=MM.L/Math.floor(MM.L/122);
+const LT1=-30, LT2=-MM.H-30, LT3=-2*MM.H-30, LT4=-3*MM.H-30, XC=MM.xc;
+// posisi tangga BINTANG (yang diinjak Tebe) sepanjang lingkaran: tetap sama dari frame 0 sampai lewat terbalik di bawah sepatunya
+const kLewat=M(88),kNyelip=M(91),kTerbalik=M(96),kBawah=M(107),kKakimu=M(108),kPantes=M(109);
+const S0=MM.seg2+30, TCOMB=kLewat+0.02, V1=(MM.sComb-S0)/TCOMB;
+const SKAKI=MM.sSpr+Math.PI*MM.r+(MM.up[7][0]-(XC+50-49));
+const tR0=kTerbalik+0.15, tR1=tR0+1.0, tK=kKakimu+0.05;
+const sR0=S0+V1*tR0;
+const VL=(SKAKI-sR0-V1*0.5)/((tK-tR1)+0.5);
+function sBintang(T){ // integral kecepatan (pelan sedikit setelah "terbalik" supaya pas di bawah sepatu saat "kakimu")
+ if(T<=tR0)return S0+V1*T;
+ if(T<=tR1){const u=T-tR0,dur=tR1-tR0;return sR0+V1*u+(VL-V1)*(u*u/(2*dur))}
+ const s1=sR0+(V1+VL)/2*(tR1-tR0);const t2=kKakimu+1.6;
+ if(T<=t2)return s1+VL*(T-tR1);
+ const u=Math.min(T-t2,1.2);return s1+VL*(t2-tR1)+VL*u+(V1-VL)*(u*u/2.4)+(T-t2>1.2?V1*(T-t2-1.2):0)}
+const BI=0;
+const sTebe=T=>sBintang(T);
+function pijak(s){const p=MM.at(s);return{x:p.x-DT/2+6,y:p.y-30}}
+// toko & latar
+function deretToko(x0,x1,y,tinggi,t,seed,redup){
+ let s='',i=seed;for(let x=x0;x<x1;x+=430,i++){const w=380,c=E.toko[i%7];
+  s+=`<rect x="${x}" y="${y-tinggi}" width="${w}" height="${tinggi}" fill="${E.dinding2}"/><rect x="${x+18}" y="${y-tinggi+70}" width="${w-36}" height="${tinggi-70}" fill="#FFF1DE"/>`
+   +`<path d="M${x+6} ${y-tinggi+20} h${w-12} l-14 46 h${-(w-40)} z" fill="${c}"/>`;
+  for(let k=0;k<3;k++)s+=`<rect x="${x+40+k*110}" y="${y-tinggi+120+(k%2)*24}" width="${70}" height="${46+((i+k)%3)*20}" rx="8" fill="${E.toko[(i+k+2)%7]}" opacity=".75"/>`;
+  s+=`<rect x="${x+30}" y="${y-110}" width="${w-60}" height="16" rx="6" fill="${E.dindingG}" opacity=".6"/>`}
+ return `<g opacity="${redup}">${s}</g>`}
+function latarMal(T,o={}){
+ let s=`<rect x="-3000" y="${LT4-900}" width="9000" height="6000" fill="${E.dinding}"/>`;
+ // atap kaca atrium
+ s+=`<rect x="-3000" y="${LT4-900}" width="9000" height="900" fill="#FFE2C4"/>`;
+ for(let x=-2900;x<6000;x+=340)s+=`<path d="M${x} ${LT4} L${x+170} ${LT4-300} L${x+340} ${LT4}" fill="#FFF5E6" stroke="${E.dindingG}" stroke-width="12"/>`;
+ // tiga lantai di dinding seberang (latar, lebih pucat)
+ for(const [y,sd] of [[LT1,1],[LT2,4],[LT3,2]]){
+  s+=deretToko(-2800,5600,y-6,560,T,sd,.9);
+  s+=`<rect x="-3000" y="${y-4}" width="9000" height="80" fill="${E.balkon}"/><rect x="-3000" y="${y+76}" width="9000" height="30" fill="${E.dindingG}" opacity=".55"/>`;
+  s+=`<rect x="-3000" y="${y-150}" width="9000" height="12" fill="#FFFFFF" opacity=".5"/>`;
+  s+=MAL.kerumunan(-2600,5400,y-4,2.2,T,{n:18,seed:sd*7,jalan:.8}).replace(/<g /,'<g opacity=".55" ')}
+ // kisi AC di langit-langit (dipakai penutup)
+ for(const x of [XC-500,XC+60,XC+620])s+=`<g><rect x="${x-110}" y="${LT3+70}" width="220" height="40" rx="10" fill="${E.dindingG}"/>${[0,1,2,3].map(k=>`<rect x="${x-92+k*48}" y="${LT3+80}" width="34" height="20" rx="4" fill="${E.lantaiG}"/>`).join('')}</g>`;
+ s+=`<rect x="-3000" y="${LT1-6}" width="9000" height="3000" fill="${E.lantaiM}" opacity=".0"/>`;
+ return s}
+function lantaiBawah(T,tembusB){
+ let s=`<rect x="-3000" y="${LT1}" width="9000" height="2000" fill="${E.lantaiM}" opacity="${(1-0.78*tembusB).toFixed(3)}"/>`;
+ for(let x=-2900;x<6000;x+=180)s+=`<path d="M${x} ${LT1+16} l-60 2000" stroke="${E.lantaiG}" stroke-width="5" opacity="${(0.35*(1-tembusB)).toFixed(3)}"/>`;
+ for(let y=LT1+120;y<2000;y+=150)s+=`<line x1="-3000" y1="${y}" x2="6000" y2="${y}" stroke="${E.lantaiG}" stroke-width="5" opacity="${(0.35*(1-tembusB)).toFixed(3)}"/>`;
+ s+=`<rect x="-3000" y="${LT1}" width="9000" height="16" fill="${E.lantai}"/>`;
+ return s}
+function sisirBawah(){return `<rect x="-60" y="${LT1-4}" width="66" height="18" rx="4" fill="#C9A56A"/>`+[0,1,2,3].map(k=>`<rect x="${-4+k*0}" y="${LT1-4}" width="0" height="0"/>`).join('')}
+function lantaiAtas(T,tembusA){
+ const x0=XC,x1=5800;
+ let s=`<rect x="${x0}" y="${LT2}" width="${x1-x0}" height="240" fill="${E.lantaiM}" opacity="${(1-0.8*tembusA).toFixed(3)}"/>`
+  +`<rect x="${x0}" y="${LT2}" width="${x1-x0}" height="18" fill="${E.lantai}" opacity="${(1-0.35*tembusA).toFixed(3)}"/>`
+  +`<rect x="${x0}" y="${LT2+222}" width="${x1-x0}" height="18" fill="${E.lantaiG}" opacity="${(1-0.8*tembusA).toFixed(3)}"/>`
+  +`<rect x="${x0-6}" y="${LT2-4}" width="66" height="18" rx="4" fill="#C9A56A"/>`;
+ if(tembusA>0.01)s+=`<rect x="${x0}" y="${LT2}" width="${x1-x0}" height="240" fill="none" stroke="${E.kaca}" stroke-width="6" stroke-dasharray="18 12" opacity="${(0.8*tembusA).toFixed(3)}"/>`;
+ return s}
+function lantaiDepan(T,tembusA,tembusB){
+ // lantai dasar (depan): permukaan + muka lantai; tembusB → pit bawah tampak
+ let s=`<rect x="-3000" y="${LT1}" width="9000" height="2000" fill="${E.lantaiM}" opacity="${(1-0.78*tembusB).toFixed(3)}"/>`
+  +`<rect x="-3000" y="${LT1}" width="9000" height="16" fill="${E.lantai}"/>`;
+ // pelat lantai atas (tempat mendarat) — tembusA: jadi tembus pandang
+ const x0=XC,x1=5800;
+ s+=`<rect x="${x0}" y="${LT2}" width="${x1-x0}" height="240" fill="${E.lantaiM}" opacity="${(1-0.8*tembusA).toFixed(3)}"/>`
+  +`<rect x="${x0}" y="${LT2}" width="${x1-x0}" height="18" fill="${E.lantai}" opacity="${(1-0.35*tembusA).toFixed(3)}"/>`
+  +`<rect x="${x0}" y="${LT2+222}" width="${x1-x0}" height="18" fill="${E.lantaiG}" opacity="${(1-0.8*tembusA).toFixed(3)}"/>`;
+ if(tembusA>0.01)s+=`<rect x="${x0}" y="${LT2}" width="${x1-x0}" height="240" fill="none" stroke="${E.kaca}" stroke-width="6" stroke-dasharray="18 12" opacity="${(0.8*tembusA).toFixed(3)}"/>`;
+ // sisir (pelat bergigi) di ujung atas & bawah
+ s+=sisirSamping(XC,LT2)+sisirSamping(0,LT1,true);
+ return s}
+function sisirSamping(x,y,kiri){const d=kiri?1:-1;return `<path d="M${x} ${y} l${-d*0} 0 l${d*-38} 10 l${d*38} 6 Z" fill="${E.tanggaG}"/><rect x="${kiri?x:x}" y="${y}" width="${kiri?-0:0}" height="0"/>`}
+function balustrade(m){
+ const hy=210, pts=[[-110,LT1-hy+30],[m.F,LT1-hy],[m.F+m.R,LT2-hy],[m.xc+110,LT2-hy+30]];
+ const atas=pts.map(p=>`${f1(p[0])},${f1(p[1])}`).join(' ');
+ const kaca=`<path d="M-110 ${LT1} L-110 ${LT1-hy+30} L${m.F} ${LT1-hy} L${m.F+m.R} ${LT2-hy} L${m.xc+110} ${LT2-hy+30} L${m.xc+110} ${LT2} L${m.F+m.R} ${LT2} L${m.F} ${LT1} Z" fill="${E.kaca}" opacity=".32"/>`;
+ return kaca+`<polyline points="${atas}" fill="none" stroke="${E.karet}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>`
+  +`<path d="M-110 ${LT1-hy+30} Q-170 ${LT1-hy+60} -150 ${LT1-40}" fill="none" stroke="${E.karet}" stroke-width="22" stroke-linecap="round"/><path d="M${m.xc+110} ${LT2-hy+30} Q${m.xc+170} ${LT2-hy+60} ${m.xc+150} ${LT2-40}" fill="none" stroke="${E.karet}" stroke-width="22" stroke-linecap="round"/>`}
+function malDunia(T,st){
+ // st:{pen, tembusA, tembusB, cam, tebe:{p,x,y,w,o}, nadia:{e,x,y,w,o}, bintang, sorot, depan, belakang, angin}
+ const pen=st.pen||0, s0=sBintang(T);
+ const G=gambarMesin(MM,{s0,bintangI:BI,bintang:st.bintang||0,sorot:st.sorot||0,bs:st.bs,pen:Math.max(pen,st.tembusA||0,st.tembusB||0),rel:.0,roda:Math.max(pen,st.tembusA||0)});
+ let s=latarMal(T);
+ if(st.belakang)s+=st.belakang;
+ const bk=Math.max(pen,(st.tembusA||0)*.9);
+ // rangka & isi (terlihat bila penampang / lantai tembus)
+ s+=`<polygon points="${trussPoly(MM)}" fill="${E.pit}" opacity="${(0.15+0.85*bk).toFixed(3)}"/>`;
+ const ta0=st.tembusA||0;
+ if(ta0>0.01)s+=`<rect x="${XC-260}" y="${LT2+10}" width="${MM.U+MM.r+330}" height="240" rx="20" fill="${E.pit}" opacity="${ta0.toFixed(3)}"/>`;
+ s+=G.rantai+G.bel+G.girS;
+ const pk=Math.max(pen,ta0*.85);
+ s+=`<polygon points="${kladPoly(MM)}" fill="${E.klad}" opacity="${(1-pk).toFixed(3)}"/>`+`<polyline points="-170,8 0,8 ${MM.F},8 ${MM.F+MM.R},${-MM.H+8} ${MM.xc+170},${-MM.H+8}" fill="none" stroke="${E.kladT}" stroke-width="10" opacity="${(1-pen).toFixed(3)}"/>`;
+ if(pen>0.01)s+=`<polygon points="${kladPoly(MM)}" fill="none" stroke="${E.klad}" stroke-width="8" stroke-dasharray="20 14" opacity="${pen.toFixed(3)}"/>`;
+ s+=lantaiBawah(T,Math.max(st.tembusB||0,pen));
+ s+=`<clipPath id="cdep"><path d="M-3000 -16 L${MM.F+40} -16 L${MM.F+40} 3000 L6000 3000 L6000 -6000 L-3000 -6000 Z"/></clipPath><g clip-path="url(#cdep)">${G.dep}</g>`;
+ s+=sisirBawah();
+ s+=lantaiAtas(T,st.tembusA||0);
+ s+=balustrade(MM);
+ if(st.nadia&&st.nadia.blkg)s+=nadiaDi(st.nadia.e,st.nadia.x,st.nadia.y,st.nadia.w,st.nadia.o||{});
+ if(st.tebe)s+=tebeDi(st.tebe.p,st.tebe.x,st.tebe.y,st.tebe.w,st.tebe.o||{});
+ if(st.nadia&&!st.nadia.blkg)s+=nadiaDi(st.nadia.e,st.nadia.x,st.nadia.y,st.nadia.w,st.nadia.o||{});
+ if(st.depan)s+=st.depan;
+ return dunia(s,st.cam,'#F4C9A6')}
+function dunia(isi,c,bg){return `<svg class="abs" width="1080" height="1920" style="left:0;top:0;background:${bg}"><g transform="translate(540 960) rotate(${f1(c.r||0)}) scale(${c.z.toFixed(4)}) translate(${f1(-c.cx)} ${f1(-c.cy)})">${isi}</g></svg>`}
+
+// ===== BABAK 1 (mal): frame 0 Tebe sudah melangkah naik, kamera menunduk ke anak tangga → Nadia "gudang" → penampang: satu lingkaran =====
+const kEsk=M(3),kNginjek=M(6),kBekas=M(8),kPasti=M(9),kGudang=M(11),kNggak=M(15),kAnak=M(18),kItu=M(20),kMuter=M(22),kRantai=M(24),B2=cel(26);
+const AT1=tebeAnimasi([{t:0,pose:'netral',jalan:[-0.6,0.5]},{t:0.6,pose:'penasaran',transisi:.4},{t:kNginjek,pose:'berpikir',transisi:.35},{t:kBekas-.05,pose:'kaget',transisi:.18},
+ {t:kPasti+.2,pose:'curiga',transisi:.4},{t:kNggak-.05,pose:'menjelaskan',transisi:.3},{t:kItu,pose:'bangga',transisi:.4}],{benih:5});
+function posTebe(T){ // naik di tangga bintang; frame 0 masih melangkah dari lantai
+ const pj=pijak(sTebe(T));let x=pj.x,y=pj.y;
+ if(T<0.5){const k=halus(lin(T,-0.5,0.5));x=lerp(pj.x-120,pj.x,k);y=lerp(LT1,pj.y,k)}
+ return{x,y}}
+function posNadia(T){
+ const pj=pijak(sTebe(T)-2*MP);let x=pj.x,y=pj.y;const tn=2*MP/V1;
+ if(T<tn+0.5){const k=halus(lin(T,tn-1.2,tn+0.5));x=lerp(pj.x-330,pj.x,k);y=lerp(LT1,pj.y,halus(lin(T,tn-0.2,tn+0.5)))}
+ return{x,y}}
+function gelembungGudang(T,x,y,a,coret,pecah){
+ if(a<=0.001)return '';
+ const sk=(0.6+0.4*oBack(cl(a)))*(1-0.5*pecah), op=a*(1-pecah);
+ let g=`<g transform="translate(${f1(x)} ${f1(y)}) scale(${sk.toFixed(3)})" opacity="${op.toFixed(3)}">`;
+ g+=`<circle cx="-150" cy="250" r="16" fill="#fff"/><circle cx="-110" cy="196" r="26" fill="#fff"/>`;
+ g+=`<path d="M-230 40 Q-260 -60 -170 -90 Q-120 -170 -10 -140 Q80 -190 170 -120 Q260 -110 250 -10 Q300 80 210 130 Q170 200 60 170 Q-20 220 -110 170 Q-230 170 -230 40 Z" fill="#fff" stroke="${E.gelap}" stroke-width="8"/>`;
+ g+=`<clipPath id="cgd"><path d="M-200 30 Q-220 -50 -150 -70 Q-110 -140 -10 -115 Q70 -160 150 -100 Q225 -90 220 -10 Q260 70 190 110 Q150 170 60 145 Q-20 190 -100 145 Q-200 140 -200 30 Z"/></clipPath>`;
+ g+=`<g clip-path="url(#cgd)"><rect x="-260" y="-200" width="560" height="420" fill="${E.pit2}"/>`;
+ for(let r=0;r<4;r++)for(let k=0;k<4-r%2;k++)g+=`<g transform="translate(${-150+k*62+(r%2)*30} ${120-r*34})"><rect x="0" y="0" width="56" height="24" rx="4" fill="${E.tangga}"/><rect x="0" y="0" width="56" height="5" fill="${E.kuning}"/></g>`;
+ // petugas tanpa wajah melempar tangga
+ const lt=(T*1.4)%1;
+ g+=`<g transform="translate(130 120)"><rect x="-16" y="-60" width="32" height="56" rx="12" fill="${E.oranye}"/><circle cx="0" cy="-76" r="17" fill="#F2C9A0"/><path d="M-16 -82 q16 -22 32 0z" fill="${E.oranye}"/>`
+  +`<path d="M10 -50 L${f1(30+10*Math.sin(lt*6.28))} -86" stroke="${E.oranye}" stroke-width="12" stroke-linecap="round"/></g>`;
+ g+=`<g transform="translate(${f1(150-120*lt)} ${f1(20-180*lt+260*lt*lt)}) rotate(${f1(lt*300)})"><rect x="-28" y="-12" width="56" height="24" rx="4" fill="${E.tangga}"/><rect x="-28" y="-12" width="56" height="5" fill="${E.kuning}"/></g></g>`;
+ if(coret>0.01){const c=halus(coret);g+=`<path d="M-170 -100 L${f1(-170+370*c)} ${f1(-100+240*c)}" stroke="${E.oranye}" stroke-width="30" stroke-linecap="round"/>`;
+  const c2=halus(lin(coret,.45,1));if(c2>0)g+=`<path d="M200 -100 L${f1(200-370*c2)} ${f1(-100+240*c2)}" stroke="${E.oranye}" stroke-width="30" stroke-linecap="round"/>`}
+ return g+`</g>`}
+function setB1(T){
+ let p=AT1(T);
+ const pt=posTebe(T);
+ // menunduk melihat tangga (lihatY) di "nginjek" & "bekas"
+ if(T>kNginjek-.2&&T<kPasti+.3){const k=halus(lin(T,kNginjek-.2,kNginjek+.2))*(1-halus(lin(T,kPasti,kPasti+.3)));p.lihatY=lerp(p.lihatY,6,k);p.lihatX=lerp(p.lihatX,-2,k)}
+ if(T>kPasti&&T<kNggak){const k=halus(lin(T,kPasti,kPasti+.3));p.lihatX=lerp(p.lihatX,-6,k);p.lihatY=lerp(p.lihatY,5,k)}
+ p.jambul=(p.jambul||0)+22*pegas(T,kBekas,4,4);
+ const pn=posNadia(T);
+ const ne=T<kNggak-.05?{e:T<kPasti+.1?'senang':'yakin'}:ngadu('yakin','kaget',kNggak-.05,.16);
+ const nadia={e:ne.e,x:pn.x,y:pn.y,w:290,o:{e2:ne.e2,k:ne.k,bicara:nadiaBicara(T),sy:1+.01*Math.sin(T*2.2)}};
+ // penampang
+ const pen=halus(lin(T,kAnak-.5,kAnak+.6));
+ const bint=oBack(lin(T,kItu-.05,kItu+.35),2);
+ const sor=Math.sin(Math.PI*lin(T,kItu-.05,kItu+1.2));
+ // gelembung gudang di atas Nadia
+ const ga=halus(lin(T,kPasti+.1,kGudang+.2)), coret=lin(T,kNggak,kNggak+.45), pecah=halus(lin(T,kNggak+.5,kNggak+.85));
+ let dep=gelembungGudang(T,pn.x+230,pn.y-700,ga*.85,coret,pecah);
+ // jejak "muter": cahaya kuning berlari keliling lingkaran
+ const mt=lin(T,kMuter-.1,kRantai+1.2);
+ if(mt>0&&mt<1){for(let j=0;j<14;j++){const pp=MM.at(sBintang(T)+mt*MM.L*1.0-j*40),a=(1-j/14)*Math.sin(Math.PI*mt);dep+=`<circle cx="${f1(pp.x-DT/2)}" cy="${f1(pp.y-10)}" r="${f1(22-j)}" fill="${E.kuning}" opacity="${(a*.9).toFixed(3)}"/>`}}
+ // panah putar di penampang
+ const pa=pen*(1-halus(lin(T,B2-.4,B2)));
+ if(pa>0.01){const cxp=MM.F+MM.R/2,cyp=-MM.H/2+60;dep+=`<g opacity="${pa.toFixed(3)}"><path d="M${cxp-260} ${cyp+250} L${cxp+260} ${cyp-50}" stroke="${E.kuning}" stroke-width="22" stroke-linecap="round" marker-end=""/><path d="M${cxp+260} ${cyp-50} l-70 -6 l40 60 z" fill="${E.kuning}"/>
+  <path d="M${cxp+200} ${cyp+170} L${cxp-320} ${cyp+470}" stroke="${E.teal}" stroke-width="22" stroke-linecap="round"/><path d="M${cxp-320} ${cyp+470} l70 6 l-40 -60 z" fill="${E.teal}"/></g>`}
+ const fx=pt.x, fy=pt.y;
+ const cam=jalur(T,{cx:fx+30,cy:fy-150,z:1.75,r:-2},[[0,kEsk+.3,{cx:fx+60,cy:fy-210,z:1.55,r:0},LIN],[kNginjek-.3,kNginjek+.3,{cx:fx+20,cy:fy-30,z:4.0}],[kNginjek+.3,kBekas-.1,{z:4.2},LIN],[kBekas-.1,kBekas+.4,{cx:fx,cy:fy-200,z:2.0}],
+  [kPasti-.15,kPasti+.45,{cx:fx-90,cy:fy-330,z:1.12}],[kPasti+.45,kNggak,{z:1.18},LIN],[kNggak,kAnak+.1,{cx:fx-40,cy:fy-280,z:1.0}],
+  [kAnak-.2,kItu+.2,{cx:1050,cy:-420,z:.48}],[kItu+.2,B2+.3,{cx:1000,cy:-420,z:.52},LIN]]);
+ // kamera mengikuti Tebe (bergerak bersama tangga) sampai penampang
+ const ik=1-halus(lin(T,kAnak-.2,kItu+.2));
+ const p0=posTebe(T);cam.cx+=0*ik;cam.cy+=0*ik;
+ return malDunia(T,{pen,bintang:bint,sorot:sor,bs:1+1.6*(1-ik),cam,tebe:{p,x:pt.x,y:pt.y,w:300},nadia,depan:dep})}
+function sisipRantai(T){ // sisipan rantai sepeda
+ const a=halus(lin(T,kRantai-.15,kRantai+.25))*(1-halus(lin(T,B2-.45,B2-.1)));if(a<=0.001)return '';
+ const R=170,X=780,Y=1100,o=T*120;
+ let s=`<circle cx="${X}" cy="${Y}" r="${R}" fill="${E.krem}" stroke="${E.kuning}" stroke-width="12"/>`;
+ s+=`<g><circle cx="${X-70}" cy="${Y+10}" r="62" fill="none" stroke="${E.tanggaG}" stroke-width="16"/><circle cx="${X+80}" cy="${Y+10}" r="34" fill="none" stroke="${E.tanggaG}" stroke-width="12"/>`;
+ s+=`<path d="M${X-70} ${Y-52} L${X+80} ${Y-24} A34 34 0 0 1 ${X+80} ${Y+44} L${X-70} ${Y+72} A62 62 0 0 1 ${X-70} ${Y-52}" fill="none" stroke="${E.gelap}" stroke-width="12" stroke-dasharray="10 7" stroke-dashoffset="${f1(-o)}"/>`;
+ for(let k=0;k<6;k++){const an=T*2+k*1.047;s+=`<line x1="${X-70}" y1="${Y+10}" x2="${f1(X-70+Math.cos(an)*55)}" y2="${f1(Y+10+Math.sin(an)*55)}" stroke="${E.tanggaG}" stroke-width="5"/>`}
+ s+=`</g>`;
+ return `<div class="abs" style="inset:0;opacity:${a.toFixed(3)};transform:scale(${(.7+.3*oBack(cl(a))).toFixed(3)});transform-origin:${X}px ${Y}px"><svg width="1080" height="1920">${s}</svg></div>`}
+
+// ===== BABAK 2 (bengkel): siapa yang narik? → motor; lalu (babak 4) nabrak lantai → rel dilandaikan =====
+const kTapi1=M(26),kNarik=M(29),kGampang=M(31),kPasang=M(32),kMotor=M(33),B3=cel(35);
+const kTapi3=M(51),kUjung=M(53),kBerundak=M(55),kNabrak=M(57),kJadi3=M(59),kLandai=M(62),kRata=M(64),kSendiri=M(65),B5=cel(66);
+const tHit=kNabrak+0.1;
+function mesinB(T){const la=halus(lin(T,kLandai-.25,kLandai+.75));return mesin({H:620,F:200,Ft:60,U:130,r:50,d:36,la})}
+const MB0=mesinB(0);
+function sB(T){ // posisi tangga bengkel
+ const vb=70;
+ if(T<kMotor+.2){const dorong=0.5-0.5*Math.cos(Math.PI*2*cl(lin(T,kTapi1+.6,kGampang)))*1;return 40*Math.sin(Math.PI*cl(lin(T,kTapi1+.6,kGampang)))*.5+18*Math.max(0,Math.sin((T-kTapi1)*6))*(T>kTapi1+.4&&T<kGampang?1:0)}
+ if(T<B3+1)return vb*(T-(kMotor+.2))*halus(lin(T,kMotor+.1,kMotor+.7));
+ return 0}
+// fase babak 4: tangga melaju → BRUK (berhenti) → rel dilandaikan → melaju lagi & rata
+function sB4(T){
+ const m=mesinB(0);
+ // tangga ke-k menabrak di x muka pelat: cari s supaya poros salah satu tangga tepat di sana saat tHit
+ const xh=m.xc-6;let sh=0;for(let s=m.sA;s<m.sSpr;s+=2){if(m.at(s).x>=xh){sh=s;break}}
+ const vb=95, sStop=sh-0; // tangga 0 menabrak
+ if(T<tHit)return sStop-vb*(tHit-T);
+ const mundur=-14*kick(T,tHit,5)*(T<kJadi3?1:0);
+ if(T<kLandai+.8)return sStop+mundur;
+ return sStop+vb*0.9*(T-(kLandai+.8))*halus(lin(T,kLandai+.8,kLandai+1.4))}
+function bengkelLatar(m,tanpa){
+ let s=`<rect x="-3000" y="-3000" width="8000" height="6000" fill="${E.bengkel}"/>`;
+ for(let x=-2400;x<4000;x+=120)s+=`<line x1="${x}" y1="-2400" x2="${x}" y2="1800" stroke="${E.grid}" stroke-width="3"/>`;
+ for(let y=-2400;y<1800;y+=120)s+=`<line x1="-2400" y1="${y}" x2="4000" y2="${y}" stroke="${E.grid}" stroke-width="3"/>`;
+ if(!tanpa)s+=`<rect x="-3000" y="-30" width="8000" height="2000" fill="${E.bengkel2}"/><rect x="-3000" y="-30" width="8000" height="14" fill="${E.teal}" opacity=".6"/>`;
+ return s}
+function pelatAtas(m,x0){return `<rect x="${f1(x0)}" y="${-m.H-30}" width="1400" height="260" fill="${E.bengkel2}"/><rect x="${f1(x0)}" y="${-m.H-30}" width="1400" height="14" fill="${E.teal}" opacity=".7"/><rect x="${f1(x0)}" y="${-m.H-30}" width="10" height="260" fill="${E.teal}" opacity=".5"/>`}
+function motorListrik(x,y,k,T,nyala){
+ if(k<=0.001)return '';const yy=y-900*(1-oCub(k))+ (k>=1?0:0);
+ let s=`<g transform="translate(${f1(x)} ${f1(yy)})"><rect x="-90" y="-150" width="180" height="120" rx="20" fill="${E.oranye}" stroke="${E.gelap}" stroke-width="8"/>`;
+ for(let i=0;i<5;i++)s+=`<rect x="${-70+i*30}" y="-136" width="14" height="92" rx="6" fill="#E06A22"/>`;
+ s+=`<path d="M-14 -126 L-34 -86 L-4 -86 L-22 -46 L28 -100 L-2 -100 L14 -126 Z" fill="${E.kuning}" stroke="${E.gelap}" stroke-width="5" opacity="${(0.4+0.6*nyala).toFixed(3)}"/>`;
+ s+=`<line x1="0" y1="-30" x2="0" y2="0" stroke="${E.gelap}" stroke-width="16"/>`;
+ if(nyala>0.01)s+=`<circle cx="0" cy="-90" r="${f1(110+20*Math.sin(T*12))}" fill="${E.kuning}" opacity="${(0.15*nyala).toFixed(3)}"/>`;
+ return s+`</g>`}
+const AT2=tebeAnimasi([{t:0,pose:'penasaran'},{t:kTapi1+.4,pose:'menarikTuas',transisi:.3},{t:kGampang,pose:'semangat',transisi:.3},{t:kMotor+.4,pose:'bangga',transisi:.4},
+ {t:kTapi3,pose:'netral',transisi:.4},{t:kBerundak,pose:'penasaran',transisi:.3},{t:tHit-.02,pose:'kaget',transisi:.12},{t:kJadi3,pose:'menarikTuas',transisi:.3},{t:kRata,pose:'bangga',transisi:.35}],{benih:9});
+function setB2(T){
+ const babak4=T>B5-6.5&&T>kTapi3-.6;
+ const m=mesinB(T);
+ const s0=babak4?sB4(T):sB(T);
+ const pen=1, G=gambarMesin(m,{s0,pen,rel:babak4?1:0.0,bintangI:-1});
+ let s=bengkelLatar(m);
+ s+=`<polygon points="${trussPoly(m)}" fill="#0F2A2F" opacity=".9"/>`;
+ s+=G.rantai+G.bel+G.girS+G.rel+G.dep;
+ const ta=m.up[m.up.length-1];
+ const mk=lin(T,kMotor-.35,kMotor+.15), ny=halus(lin(T,kMotor+.1,kMotor+.4));
+ if(babak4)s+=motorListrik(ta[0],ta[1]+m.r+40,1,T,1);
+ s+=pelatAtas(m,m.xc);
+ if(!babak4)s+=motorListrik(ta[0],ta[1]+m.r-m.r*0.2-10,mk,T,ny);
+ if(mk>0&&mk<1.2&&T<B3+1){}
+ // Tebe berhelm
+ let p=AT2(T), tx, ty, w=270;
+ if(!babak4){tx=-75+30*Math.max(0,Math.sin((T-kTapi1)*6))*(T>kTapi1+.4&&T<kGampang?1:0);ty=-30;
+  if(T>kTapi1+.3&&T<kGampang){p.tanganK=[300,330];p.tanganN=[330,300];p.bentukK='buka';p.bentukN='buka';p.condong=8;p.alisMiringK=.6;p.alisMiringN=.6}
+  if(T>kGampang-.1){const k=halus(lin(T,kGampang-.1,kGampang+.4));tx=lerp(tx,-200,k)}}
+ else{ // babak 4: Tebe di pelat atas, lalu menarik ujung rel
+  tx=m.xc+420;ty=-m.H-30;
+  if(T>kJadi3-.1&&T<kRata){const k=halus(lin(T,kJadi3-.1,kJadi3+.4));tx=lerp(tx,m.xc+170,k);p.tanganN=[330,330];p.tanganK=[310,350];p.condong=6}
+  if(T>kRata){p.jalan=0}}
+ // tutup mata saat BRUK
+ if(babak4&&T>tHit-.05&&T<kJadi3-.1){const k=halus(lin(T,tHit-.05,tHit+.15))*(1-halus(lin(T,kJadi3-.5,kJadi3-.1)));p.mataBuka=lerp(p.mataBuka,0.1,k);p.tanganK=[lerp(p.tanganK[0],160,k),lerp(p.tanganK[1],210,k)];p.tanganN=[lerp(p.tanganN[0],240,k),lerp(p.tanganN[1],210,k)]}
+ s+=tebeDi(p,tx,ty,w,{helm:true,cermin:babak4});
+ // debu BRUK
+ if(babak4){const u=T-tHit;if(u>0&&u<1.1){const pt=[m.xc-6,-m.H-10];for(let i=0;i<7;i++){const an=-Math.PI*(0.15+i*0.11),rr=40+260*oCub(u/1.1);s+=`<circle cx="${f1(pt[0]+Math.cos(an)*rr*.8-60)}" cy="${f1(pt[1]+Math.sin(an)*rr*.6)}" r="${f1(34*(1-u/1.1)+8)}" fill="${E.krem}" opacity="${(0.7*(1-u/1.1)).toFixed(3)}"/>`}}}
+ // panah tarik rel
+ if(babak4){const a=Math.sin(Math.PI*lin(T,kJadi3,kLandai+.9));if(a>0.01)s+=`<g opacity="${a.toFixed(3)}"><path d="M${f1(m.F+m.R+10)} ${-m.H-150} q90 -40 150 40" fill="none" stroke="${E.kuning}" stroke-width="16" stroke-linecap="round"/><path d="M${f1(m.F+m.R+170)} ${-m.H-100} l-6 -52 l-40 34z" fill="${E.kuning}"/></g>`}
+ let cam;
+ if(!babak4)cam=jalur(T,{cx:-60,cy:-40,z:0.95,r:-2},[[B2-.3,kNarik,{cx:90,cy:-130,z:1.25,r:0},oCub],[kNarik,kGampang+.1,{cx:100,cy:-130,z:1.32},LIN],[kGampang+.1,kMotor+.1,{cx:660,cy:-330,z:.56}],[kMotor+.1,B3+.4,{cx:700,cy:-340,z:.6},LIN]]);
+ else cam=jalur(T,{cx:m.xc-200,cy:-m.H+40,z:1.15},[[kTapi3-.5,kBerundak,{cx:m.xc-120,cy:-m.H-20,z:1.05},LIN],[kBerundak,tHit-.05,{cx:m.xc-40,cy:-m.H-60,z:1.3}],[tHit,kJadi3,{z:1.36},LIN],
+  [kJadi3,kLandai+.3,{cx:m.xc-60,cy:-m.H-60,z:1.1}],[kLandai+.3,B5+.4,{cx:m.xc-10,cy:-m.H-40,z:1.2},LIN]]);
+ const g=babak4?kick(T,tHit,6)*16:kick(T,kMotor+.15,6)*10;cam.cx+=g;cam.cy+=g*.5;
+ return dunia(s,cam,E.bengkel)}
+
+// ===== BABAK 3 (bengkel close-up): ditarik → oleng → TERGULING → roda + dua rel → datar =====
+const kTapi2=M(35),kDitarik=M(38),kOleng=M(40),kGuling=M(41),kJadi2=M(42),kKasih=M(44),kRoda=M(45),kDua=M(47),kRel=M(48),kBiar=M(49),kDatar=M(50),B4=cel(51);
+const AT3=tebeAnimasi([{t:0,pose:'penasaran'},{t:kOleng,pose:'kaget',transisi:.2},{t:kJadi2,pose:'menarikTuas',transisi:.3},{t:kDua,pose:'menjelaskan',transisi:.3},{t:kDatar,pose:'bangga',transisi:.35}],{benih:12});
+function setB3(T){
+ // dunia miring 30°: rel di sepanjang tanjakan; satu anak tangga besar
+ const ang=-30, L0=-700;
+ let s=bengkelLatar(MB0,true);
+ const tg=0.57735;
+ // jalur tanjakan (rantai)
+ const lajur=(x)=>-x*tg;
+ const u=T-B3; const vx=T<kGuling?120:(T<kJadi2+.2?0:150*halus(lin(T,kJadi2+.6,kJadi2+1.2)));
+ const px=T<kGuling?-260+120*(T-B3):(-260+120*(kGuling-B3))+(T>kJadi2+.6?150*(T-(kJadi2+.6))*halus(lin(T,kJadi2+.6,kJadi2+1.2)):0)- (T>kJadi2&&T<kJadi2+.6?0:0);
+ const reset=halus(lin(T,kJadi2-.05,kJadi2+.45));
+ const pivot=[px,lajur(px)];
+ // rantai
+ s+=`<line x1="-1400" y1="${f1(1400*tg+4)}" x2="1600" y2="${f1(-1600*tg+4)}" stroke="#5A6480" stroke-width="10" stroke-dasharray="16 10" stroke-dashoffset="${f1(-px*1.15)}"/>`;
+ // dua rel (muncul saat "dua rel")
+ const relA=halus(lin(T,kKasih,kRoda+.3)), nF=Math.sin(Math.PI*lin(T,kDua-.05,kDua+.55)), nB=Math.sin(Math.PI*lin(T,kRel-.05,kRel+.6));
+ if(relA>0.01){s+=`<line x1="-1400" y1="${f1(1400*tg+12)}" x2="1600" y2="${f1(-1600*tg+12)}" stroke="${E.teal}" stroke-width="${f1(10+10*nF)}" stroke-linecap="round" opacity="${relA.toFixed(3)}"/>`;
+  const ox=-DT+20, oy=-30+63+16+12; s+=`<line x1="${-1400+ox}" y1="${f1(1400*tg+oy)}" x2="${1600+ox}" y2="${f1(-1600*tg+oy)}" stroke="${E.kuning}" stroke-width="${f1(10+10*nB)}" stroke-linecap="round" opacity="${relA.toFixed(3)}"/>`;
+  if(nF>0.01)s+=`<line x1="-1400" y1="${f1(1400*tg+12)}" x2="1600" y2="${f1(-1600*tg+12)}" stroke="${E.teal}" stroke-width="40" opacity="${(0.3*nF).toFixed(3)}"/>`;
+  if(nB>0.01)s+=`<line x1="${-1400+ox}" y1="${f1(1400*tg+oy)}" x2="${1600+ox}" y2="${f1(-1600*tg+oy)}" stroke="${E.kuning}" stroke-width="40" opacity="${(0.3*nB).toFixed(3)}"/>`}
+ // anak tangga: oleng → terguling (berputar di poros), lalu kembali tegak dengan roda
+ const ol=lin(T,kOleng-.2,kGuling+.05), gul=oCub(lin(T,kGuling-.05,kGuling+.45));
+ let rot=(T<kGuling-.05?12*Math.sin(T*9)*ol+20*ol*ol:20+160*gul);
+ rot*=(1-reset);
+ const roda=halus(lin(T,kKasih-.1,kRoda+.2));
+ const sc=2.6;
+ s+=`<g transform="translate(${f1(pivot[0])} ${f1(pivot[1])}) scale(${sc}) rotate(${f1(rot)})">${anak({h:63,roda})}</g>`;
+ // pengait tunggal ke rantai (sebelum roda)
+ s+=`<circle cx="${f1(pivot[0])}" cy="${f1(pivot[1])}" r="18" fill="${E.oranye}" stroke="${E.gelap}" stroke-width="6" opacity="${(1-roda).toFixed(3)}"/>`;
+ // garis gerak terguling
+ const gm=Math.sin(Math.PI*lin(T,kGuling-.05,kGuling+.7));
+ if(gm>0.01)for(let i=0;i<3;i++)s+=`<path d="M${f1(pivot[0]-120+i*30)} ${f1(pivot[1]-260-i*30)} q-80 60 -60 150" fill="none" stroke="${E.krem}" stroke-width="12" stroke-linecap="round" opacity="${(gm*.8).toFixed(3)}"/>`;
+ // Tebe kecil berhelm di kiri bawah
+ let p=AT3(T);
+ if(T>kGuling-.1&&T<kJadi2){const k=halus(lin(T,kGuling-.1,kGuling+.1))*(1-halus(lin(T,kJadi2-.3,kJadi2)));p.mataBuka=lerp(p.mataBuka,.08,k);p.tanganK=[lerp(p.tanganK[0],160,k),lerp(p.tanganK[1],210,k)];p.tanganN=[lerp(p.tanganN[0],240,k),lerp(p.tanganN[1],210,k)]}
+ if(T>kDatar){p.tanganN=[300,170];p.bentukN='kepal'}
+ const tx=pivot[0]-330, ty=lajur(pivot[0]-330)+120+0*u;
+ s+=`<rect x="${f1(tx-160)}" y="${f1(ty)}" width="320" height="26" rx="10" fill="${E.bengkel2}"/>`;
+ s+=tebeDi(p,tx,ty,250,{helm:true});
+ const cam={cx:pivot[0]-20,cy:pivot[1]+20,z:1.3+0.08*lin(T,B3,B4)};
+ cam.cx+=kick(T,kGuling+.3,6)*14;
+ return dunia(s,cam,E.bengkel)}
+
+// ===== BABAK 5 (tampak atas): celah → pelat sisir masuk alur → garis kuning, berdiri di dalamnya =====
+const kTapi4=M(66),kCelah=M(69),kJadi4=M(70),kPelat=M(73),kKayak=M(75),kSisir=M(76),kMasuk=M(77),kAlur=M(78),kMakanya=M(80),kGaris=M(83),kKuning=M(84),kBerdiri=M(85),kDalam=M(87),B6=cel(88);
+function tampakAtas(T){
+ // eskalator dari atas: tangga bergerak ke atas layar menuju pelat lantai; lebar 620
+ const X0=230,X1=850,yComb=700,Pt=210,v=90;
+ const pasang=oCub(lin(T,kPelat-.2,kSisir)), masuk=halus(lin(T,kMasuk-.1,kAlur+.3));
+ let s=`<rect x="-400" y="-400" width="1900" height="2800" fill="${E.lantaiM}"/>`;
+ // pegangan kiri-kanan
+ s+=`<rect x="${X0-90}" y="${yComb-200}" width="70" height="2000" rx="30" fill="${E.karet}"/><rect x="${X1+20}" y="${yComb-200}" width="70" height="2000" rx="30" fill="${E.karet}"/>`;
+ s+=`<rect x="${X0-20}" y="${yComb}" width="20" height="2000" fill="${E.klad}"/><rect x="${X1}" y="${yComb}" width="20" height="2000" fill="${E.klad}"/>`;
+ // anak tangga (alur memanjang) + garis kuning
+ const off=(T*v)%Pt;
+ s+=`<clipPath id="cpa"><rect x="${X0}" y="${yComb+(1-masuk)*0}" width="${X1-X0}" height="2000"/></clipPath><g clip-path="url(#cpa)">`;
+ for(let i=-1;i<9;i++){const y=yComb+i*Pt-off;
+  s+=`<rect x="${X0}" y="${f1(y)}" width="${X1-X0}" height="${Pt-8}" fill="${E.tangga}"/>`;
+  for(let x=X0+26;x<X1-14;x+=22)s+=`<rect x="${x}" y="${f1(y+6)}" width="9" height="${Pt-20}" fill="${E.tanggaG}"/>`;
+  s+=`<rect x="${X0}" y="${f1(y)}" width="${X1-X0}" height="14" fill="${E.kuning}"/><rect x="${X0}" y="${f1(y+Pt-26)}" width="${X1-X0}" height="18" fill="${E.kuning}"/><rect x="${X0}" y="${f1(y)}" width="18" height="${Pt-8}" fill="${E.kuning}"/><rect x="${X1-18}" y="${f1(y)}" width="18" height="${Pt-8}" fill="${E.kuning}"/>`}
+ s+=`</g>`;
+ // pelat lantai atas + celah gelap
+ s+=`<rect x="-400" y="-400" width="1900" height="${yComb+400-18}" fill="${E.lantai}"/><rect x="${X0}" y="${yComb-18}" width="${X1-X0}" height="${f1(18*(1-masuk))}" fill="${E.gelap}"/>`;
+ for(let x=-380;x<1500;x+=180)s+=`<line x1="${x}" y1="-400" x2="${x}" y2="${yComb-18}" stroke="${E.lantaiM}" stroke-width="4"/>`;
+ // pelat sisir (gigi masuk alur)
+ if(pasang>0.001){const dx=(1-pasang)*900;
+  let c=`<g transform="translate(${f1(dx)} 0)"><rect x="${X0}" y="${yComb-110}" width="${X1-X0}" height="96" fill="#C9A56A"/>`;
+  for(let x=X0+26;x<X1-14;x+=22)c+=`<path d="M${x-6} ${yComb-16} L${x+15} ${yComb-16} L${x+9} ${f1(yComb-16+60*masuk+10)} L${x} ${f1(yComb-16+60*masuk+10)} Z" fill="#E0BE78"/>`;
+  c+=`<rect x="${X0}" y="${yComb-110}" width="${X1-X0}" height="12" fill="#B08A4E"/></g>`;s+=c}
+ return s}
+const AT5=tebeAnimasi([{t:0,pose:'penasaran'},{t:kJadi4,pose:'menarikTuas',transisi:.3},{t:kMasuk,pose:'bangga',transisi:.35}],{benih:14});
+function setB5(T){
+ let s=tampakAtas(T);
+ const X0=230,X1=850,yComb=700;
+ // lingkaran celah
+ const lc=halus(lin(T,kCelah-.25,kCelah+.2))*(1-halus(lin(T,kJadi4+.3,kJadi4+.7)));
+ if(lc>0.01)s+=`<ellipse cx="540" cy="${yComb-9}" rx="${f1(250+40*(1-lc))}" ry="70" fill="none" stroke="${E.oranye}" stroke-width="14" opacity="${lc.toFixed(3)}"/>`;
+ // Tebe berhelm (tampak samping, gaya kartun) memasang pelat dari kanan
+ let p=AT5(T);
+ const pasang=oCub(lin(T,kPelat-.2,kSisir));
+ const ta=halus(lin(T,kJadi4-.3,kJadi4+.2))*(1-halus(lin(T,kMakanya-.4,kMakanya)));
+ if(ta>0.01){const tx=lerp(1300,940,ta)+(1-pasang)*0+0;s+=`<g opacity="${ta.toFixed(3)}">${tebeDi(p,tx,yComb-130,250,{helm:true,cermin:true})}</g>`}
+ // sepatu Tebe tampak atas di garis kuning → geser ke tengah
+ const ka=halus(lin(T,kMakanya-.3,kMakanya+.2));
+ let cam=jalur(T,{cx:540,cy:760,z:1.05},[[B5-.3,kCelah,{cx:540,cy:700,z:1.35}],[kCelah,kJadi4+.3,{z:1.45},LIN],[kJadi4+.3,kPelat+.2,{cx:620,cy:700,z:1.1}],
+  [kKayak-.1,kMasuk-.1,{cx:540,cy:680,z:1.25}],[kMasuk-.1,kAlur+.5,{cx:540,cy:690,z:2.1}],[kMakanya-.3,kMakanya+.6,{cx:540,cy:1220,z:1.0}],[kMakanya+.6,B6+.3,{cx:540,cy:1240,z:1.08},LIN]]);
+ if(ka>0.01){
+  const Pt=210,off=(T*90)%Pt, yStep=yComb+3*Pt-off-(T-kMakanya)*0; // ikut tangga (naik)
+  const ystep=1200-(T-kMakanya)*90; const geser=halus(lin(T,kBerdiri-.1,kDalam+.2));
+  const cxS=lerp(X0+70,540,geser);
+  const sep=(x,y,r)=>`<g transform="translate(${f1(x)} ${f1(y)}) rotate(${r})"><ellipse cx="0" cy="0" rx="40" ry="78" fill="#fff" stroke="#1E1E1E" stroke-width="7"/><path d="M-30 20 Q0 34 30 20" stroke="${E.teal}" stroke-width="8" fill="none"/><ellipse cx="0" cy="-30" rx="22" ry="26" fill="${E.teal}" opacity=".5"/></g>`;
+  s+=`<g opacity="${ka.toFixed(3)}">${sep(cxS-55,ystep,-4)}${sep(cxS+55,ystep+10,4)}</g>`;
+  const ok=halus(lin(T,kDalam-.05,kDalam+.3));
+  if(ok>0.01)s+=`<g opacity="${ok.toFixed(3)}" transform="translate(${cxS+190} ${f1(ystep-110)}) scale(${(0.7+0.3*oBack(ok)).toFixed(3)})"><circle r="56" fill="#3DBE6E" stroke="#1E1E1E" stroke-width="7"/><path d="M-24 2 L-6 22 L28 -18" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+  if(T<kBerdiri+.4){const w=Math.sin(Math.PI*lin(T,kGaris-.1,kBerdiri+.4));s+=`<rect x="${X0-6}" y="${f1(ystep-120)}" width="30" height="240" fill="none" stroke="${E.oranye}" stroke-width="10" rx="8" opacity="${(w).toFixed(3)}"/>`}
+  cam.cy=lerp(cam.cy,ystep-60,halus(lin(T,kMakanya+.2,kMakanya+.9)));
+ }
+ return dunia(s,cam,E.lantaiM)}
+function sisipSisir(T){
+ const a=halus(lin(T,kKayak-.15,kKayak+.2))*(1-halus(lin(T,kMasuk+.1,kMasuk+.4)));if(a<=0.001)return '';
+ const X=760,Y=1060,R=150;
+ let s=`<circle cx="${X}" cy="${Y}" r="${R}" fill="${E.krem}" stroke="${E.kuning}" stroke-width="12"/><g transform="translate(${X} ${Y}) rotate(-12)"><rect x="-110" y="-40" width="220" height="34" rx="12" fill="#E56B8A"/>`;
+ for(let x=-100;x<=100;x+=16)s+=`<rect x="${x}" y="-10" width="9" height="62" rx="4" fill="#E56B8A"/>`;
+ s+=`</g>`;
+ return `<div class="abs" style="inset:0;opacity:${a.toFixed(3)};transform:scale(${(.7+.3*oBack(cl(a))).toFixed(3)});transform-origin:${X}px ${Y}px"><svg width="1080" height="1920">${s}</svg></div>`}
+
+// ===== BABAK 6 (mal): turun dari eskalator → tangga bintang nyelip, TERBALIK, lewat di bawah sepatu → Nadia "Ooh…" → mundur jauh: AC dari mana? =====
+const kJalan=M(94),kInjak=M(102),kSebentar=M(103),kHabis=M(112),kOoh=M(113),kTernyata=M(114),kSelamat=M(116),kEsk2=M(121),kTerus=M(122),kMal=M(123),kSegede=M(124),kAC=M(126),kMana=M(128);
+const XT=XC+50;
+const AT6=tebeAnimasi([{t:0,pose:'netral'},{t:B6-.5,pose:'penasaran',jalan:[B6-.55,B6+.5],transisi:.3},{t:kNyelip,pose:'kaget',transisi:.25},{t:kJalan,pose:'penasaran',transisi:.35},
+ {t:kBawah-.1,pose:'kaget',transisi:.2},{t:kPantes,pose:'tertawa',transisi:.3,tanda:'!'},{t:kOoh,pose:'bangga',transisi:.4},{t:kSelamat,pose:'sorak',transisi:.3},{t:kMal,pose:'penasaran',transisi:.4},{t:kAC,pose:'berpikir',transisi:.35}],{benih:21});
+function setB6(T){
+ let p=AT6(T);
+ // Tebe turun dari tangga bintang di ujung atas
+ const pr=pijak(sBintang(T)), ko=halus(lin(T,B6-.55,B6+.5));
+ const tx=lerp(pr.x,XT,ko), ty=LT2;
+ // menunduk ke bawah kaki
+ const nd=halus(lin(T,kNyelip-.2,kNyelip+.2))*(1-halus(lin(T,kOoh-.2,kOoh+.2)));
+ p.lihatY=lerp(p.lihatY,7,nd);p.lihatX=lerp(p.lihatX,1,nd);p.kepalaAngguk=(p.kepalaAngguk||0)+8*nd;
+ // tepuk jidat di "Pantesan"
+ const tj=halus(lin(T,kPantes-.05,kPantes+.2))*(1-halus(lin(T,kHabis+.2,kOoh)));
+ if(tj>0.01){p.tanganN=[lerp(p.tanganN[0],236,tj),lerp(p.tanganN[1],150,tj)];p.bentukN='buka';p.mataSenyum=Math.max(p.mataSenyum,tj)}
+ // AC: angin menerpa, jambul kembali "?"
+ const ac=halus(lin(T,kAC-.2,kAC+.4));
+ if(ac>0.01){p.tanda=(p.tanda||0)*(1-ac);p.lihatY=lerp(p.lihatY,-7,ac);p.lihatX=lerp(p.lihatX,1,ac);p.jambul=(p.jambul||0)+10*Math.sin(T*14)*ac}
+ // Nadia turun satu tangga di belakang, lalu berdiri di kanan
+ const nr=pijak(sBintang(T)-2*MP), tn=B6+2*MP/V1, kn=halus(lin(T,tn-.55,tn+.9));
+ const nx=lerp(nr.x,XT+330,kn), ny=LT2;
+ const ne=T<kOoh-.1?{e:T<tn+1?'senang':'kaget'}:ngadu('paham','malu',kTernyata-.1,.2);
+ const nadia={e:T<kOoh-.1?ne.e:ne.e,x:nx,y:ny,w:290,blkg:kn<.99,o:{e2:ne.e2,k:ne.k,bicara:nadiaBicara(T),sy:1+.01*Math.sin(T*2.2)}};
+ const tembusA=halus(lin(T,kNyelip-.6,kNyelip+.1))*(1-0.85*halus(lin(T,kSelamat+.4,kTerus)));
+ const sor=Math.min(1,0.4+0.6*Math.sin(Math.PI*lin(T,kBawah-.4,kHabis+.4)))*halus(lin(T,B6,B6+.4));
+ // efek TERBALIK: panah putar di sekitar gir atas
+ let dep='';
+ const ta=MM.up[7], pa=Math.sin(Math.PI*lin(T,kJalan-.3,kTerbalik+1.1));
+ if(pa>0.01)dep+=`<g opacity="${pa.toFixed(3)}"><path d="M${ta[0]+40} ${ta[1]-60} A110 110 0 0 1 ${ta[0]+40} ${ta[1]+190}" fill="none" stroke="${E.kuning}" stroke-width="18" stroke-linecap="round"/><path d="M${ta[0]+40} ${ta[1]+190} l40 -50 l-62 -14z" fill="${E.kuning}"/></g>`;
+ // garis "di bawah kakimu": panah dari sepatu ke tangga
+ const kb=Math.sin(Math.PI*lin(T,kBawah-.2,kPantes+.6));
+ if(kb>0.01){const st=MM.at(sBintang(T));dep+=`<g opacity="${kb.toFixed(3)}"><path d="M${XT} ${LT2+30} L${XT} ${f1(st.y-30)}" stroke="${E.kuning}" stroke-width="10" stroke-dasharray="16 12"/></g>`}
+ // angin AC dari kisi
+ if(ac>0.01){for(let i=0;i<5;i++){const u=((T*0.9+i/5)%1);const x=XT-160+i*80,y0=LT3+120,yy=lerp(y0,LT2-380,u);dep+=`<path d="M${x} ${f1(yy)} q30 60 0 120 q-30 60 0 120" fill="none" stroke="#9FE3FF" stroke-width="12" stroke-linecap="round" opacity="${(ac*(1-u)*.9).toFixed(3)}"/>`}}
+ const cam=jalur(T,{cx:XC-60,cy:LT2-200,z:1.3},[[B6-.4,kNyelip-.3,{cx:XC+40,cy:LT2-120,z:1.22}],[kNyelip-.3,kJalan,{cx:XC+120,cy:LT2+20,z:1.18}],[kJalan,kTerbalik+.6,{cx:XC+150,cy:LT2+60,z:1.4}],
+  [kTerbalik+.6,kBawah,{cx:XT+20,cy:LT2-10,z:1.3}],[kBawah,kKakimu+.4,{cx:XT,cy:LT2+40,z:1.75}],[kPantes-.2,kHabis,{cx:XT+40,cy:LT2-150,z:1.25}],
+  [kOoh-.3,kTernyata+.2,{cx:XT+260,cy:LT2-170,z:1.2}],[kSelamat-.2,kEsk2+.3,{cx:1500,cy:-1250,z:.42}],[kEsk2+.3,kSegede+.3,{cx:1600,cy:-1550,z:.33}],
+  [kAC-.4,kMana+.2,{cx:XT+80,cy:LT2-520,z:.72}],[kMana+.2,D(),{cx:XT+80,cy:LT2-540,z:.76},LIN]]);
+ return malDunia(T,{pen:0,tembusA,bintang:1,sorot:sor,bs:2.1,cam,tebe:{p,x:tx,y:ty,w:300},nadia,depan:dep})}
+
+// ---------- teks: chip bab, kata kunci besar, subtitle kecil ----------
+const CHIP=[{a:0,b:kTapi1-.06,lbl:'KAMU YANG BIKIN',isi:[['eskalator']]},{a:kTapi1-.06,b:kGampang-.06,lbl:'MASALAH',isi:['siapa yang ',['narik']]},{a:kGampang-.06,b:kTapi2-.06,lbl:'SOLUSI',isi:[['motor'],' listrik']},
+ {a:kTapi2-.06,b:kJadi2-.06,lbl:'MASALAH',isi:['tangga ',['terguling']]},{a:kJadi2-.06,b:kTapi3-.06,lbl:'SOLUSI',isi:['roda + ',['dua rel']]},
+ {a:kTapi3-.06,b:kJadi3-.06,lbl:'MASALAH',isi:[['nabrak'],' lantai']},{a:kJadi3-.06,b:kTapi4-.06,lbl:'SOLUSI',isi:['rel ',['melandai']]},
+ {a:kTapi4-.06,b:kJadi4-.06,lbl:'MASALAH',isi:['ada ',['celah']]},{a:kJadi4-.06,b:kMakanya-.06,lbl:'SOLUSI',isi:['pelat ',['sisir']]},
+ {a:kMakanya-.06,b:B6-.06,lbl:'BATAS AMAN',isi:[['garis kuning']]},{a:B6-.06,b:kSelamat-.06,lbl:'TERNYATA',isi:['tangganya ',['muter']]},{a:kTerus-.06,b:99,lbl:'BERIKUTNYA',isi:['kamu yang bikin ',['mal']]}];
+function chip(T){
+ let h='';
+ for(const c of CHIP){const k=(c.a<=0?1:halus(lin(T,c.a,c.a+.22)))*(c.b<90?1-halus(lin(T,c.b-.12,c.b+.1)):1)*(1-halus(lin(T,AKHIR+.1,AKHIR+.4)));if(k<=0.001)continue;
+  const judul=c.isi.map(x=>Array.isArray(x)?`<span style="display:inline-block;background:${E.teal};color:#fff;border-radius:10px;padding:0 12px 2px;margin-left:2px">${x[0]}</span>`:`<span>${x}</span>`).join('');
+  h+=`<div class="abs" style="left:56px;top:246px;opacity:${k.toFixed(3)};transform:translateX(${((1-k)*-24).toFixed(1)}px);display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+  <span style="font:700 24px Poppins;letter-spacing:3px;color:${E.gelap};background:${E.kuning};padding:6px 14px 4px;border-radius:8px">${c.lbl}</span>
+  <span style="font:700 40px/1.1 Poppins;color:#fff;background:rgba(27,21,48,.74);padding:6px 16px 8px;border-radius:14px;letter-spacing:-.5px">${judul}</span></div>`}
+ return h}
+const HDR=[[0,kBekas-.06,'ANAK TANGGA','NGGAK HABIS?',E.kuning],[kBekas-.04,kPasti-.06,'','TANGGA BEKAS?!',E.kuning],[kPasti-.04,kNggak-.06,'','GUDANG TANGGA?',E.oranye],
+ [kItu-.05,kTapi1-.1,'','MUTER KAYAK RANTAI',E.kuning],[kMotor-.05,kTapi2-.1,'','+ MOTOR LISTRIK',E.kuning],[kGuling-.05,kJadi2-.1,'','TERGULING!',E.oranye],[kDua-.05,kTapi3-.1,'','DUA REL',E.kuning],
+ [kNabrak-.05,kJadi3-.1,'','NABRAK LANTAI!',E.oranye],[kRata-.05,kTapi4-.1,'','RATA SENDIRI',E.kuning],[kCelah-.05,kJadi4-.1,'','ADA CELAH',E.oranye],[kSisir-.05,kMakanya-.1,'','PELAT SISIR',E.kuning],
+ [kKuning-.05,B6-.1,'BERDIRI DI DALAM','GARIS KUNING',E.kuning],[kTerbalik-.05,kInjak-.1,'BALIK LEWAT BAWAH,','TERBALIK',E.kuning],[kSebentar-.05,kHabis+.3,'LEWAT DI BAWAH','KAKIMU!',E.kuning],
+ [kOoh-.02,kSelamat-.1,'','OOH…',E.oranye],[kAC-.05,AKHIR+.1,'BERIKUTNYA:','KAMU YANG BIKIN MAL',E.kuning]];
+function header(T){
+ let h='';
+ for(const [a,b,kc,bs,wr] of HDR){const k=(a<=0?1:halus(lin(T,a,a+.16)))*(1-halus(lin(T,b-.14,b)));if(k<=0.001)continue;
+  const uk=bs.length>15?74:bs.length>12?88:bs.length>9?100:112;
+  h+=`<div class="abs" style="left:60px;width:840px;top:392px;text-align:center;opacity:${k.toFixed(3)};transform:scale(${(a<=0?1:.88+.12*oBack(lin(T,a,a+.22))).toFixed(3)});transform-origin:420px 60px">
+  ${kc?`<div style="font:700 38px Poppins;color:#fff;letter-spacing:1px;-webkit-text-stroke:9px ${E.gelap};paint-order:stroke fill">${kc}</div>`:''}
+  <div style="font:700 ${uk}px/1.02 Poppins;letter-spacing:-2px;color:${wr};-webkit-text-stroke:${Math.round(uk*.17)}px ${E.gelap};paint-order:stroke fill;text-shadow:0 8px 0 rgba(27,21,48,.45)">${bs}</div></div>`}
+ return h}
+const WS={kata:W.kata.map(k=>Object.assign({},k,{kata:k.kata.replace(/^Ooh\.\.\.$/,'Ooh…')}))};
+const GRUP=KS.teks(WS,{ganti:{'ase-nya':'AC-nya'},maks:3,
+ tekan:['eskalator','bekas','gudang','itu-itu','muter','rantai','motor','terguling','roda','rel','nabrak','landaiin','rata','celah','sisir','kuning','dalamnya','nyelip','terbalik','kakimu','habis','ase-nya']});
+const NAD=new Set(KK.filter(k=>k.pembicara==='nadia').map(k=>k.m.toFixed(3)));
+function subtitle(T){
+ const g=GRUP.find(x=>T>=x.a&&T<x.b);if(!g)return '';
+ const pjg=g.kata.map(w=>w.teks).join(' ').length, dua=pjg>24, uk=dua?46:50;
+ const k=lin(T,g.a,g.a+.12),op=k*(1-lin(T,g.b-.1,g.b))*(1-halus(lin(T,AKHIR+.1,AKHIR+.3)));
+ const nd=NAD.has(g.kata[0].m.toFixed(3));
+ const isi=g.kata.map(w=>{const t=w.teks.toUpperCase();return w.tekan?`<span style="display:inline-block;background:${nd?E.oranye:E.teal};border-radius:10px;padding:0 10px 3px;margin:0 6px">${t}</span>`:`<span style="display:inline-block;margin:0 6px;color:${nd?'#FFD7B8':'#fff'};-webkit-text-stroke:7px rgba(27,21,48,.9);paint-order:stroke fill">${t}</span>`}).join('');
+ return `<div class="abs" style="left:80px;width:800px;top:${dua?1318:1372}px;text-align:center;white-space:${dua?'normal':'nowrap'};opacity:${op.toFixed(3)};transform:scale(${(.9+.1*oBack(k)).toFixed(3)});font:700 ${uk}px/1.22 Poppins;color:#fff;text-shadow:0 4px 10px rgba(0,0,0,.4)">${isi}</div>`}
+function efekKata(teks,x,y,s,k,warna,rot=-8){
+ if(k<=0.001)return '';
+ const m=k<0.25?0.6+0.6*halus(k/0.25):1.2-0.2*halus(cl((k-0.25)/0.2)),a=cl(k*6)*(1-halus(cl((k-0.8)/0.2)));
+ return `<div style="position:absolute;left:${f1(x-300)}px;width:600px;top:${f1(y-60)}px;text-align:center;opacity:${a.toFixed(3)};transform:rotate(${rot}deg) scale(${(m*s).toFixed(3)});font:700 104px/1 Poppins;letter-spacing:-2px;color:${warna};-webkit-text-stroke:16px ${E.gelap};paint-order:stroke fill;text-shadow:0 10px 0 rgba(27,21,48,.55)">${teks}</div>`}
+function efek(T){
+ return efekKata('KLAK!',760,1000,.62,lin(T,-.25,.8),E.krem,-6)
+  +efekKata('POF!',300,760,.7,lin(T,kNggak+.45,kNggak+1.2),E.krem,8)
+  +efekKata('BRRM!',720,820,.8,lin(T,kMotor+.05,kMotor+1.0),E.kuning,-8)
+  +efekKata('GLODAK!',600,760,1.0,lin(T,kGuling-.02,kGuling+.95),E.oranye,-9)
+  +efekKata('BRUK!',640,760,1.1,lin(T,tHit-.04,tHit+.95),E.oranye,8)
+  +efekKata('TIK-TIK',700,1060,.7,lin(T,kAlur-.1,kAlur+.8),E.krem,-6)}
+function watermark(T,a){if(a<=.001)return '';return `<div class="abs" style="right:200px;top:240px;opacity:${(.7*a).toFixed(3)};display:flex;align-items:center;gap:8px;font:700 26px Poppins;color:#FFF;text-shadow:0 2px 6px rgba(0,0,0,.55)">${KS.ikon.replace('width="40" height="40"','width="34" height="34"')}TernyataBegitu</div>`}
+
+// ---------- komposisi ----------
+const BABAK=[{a:0,f:setB1},{a:B2,f:setB2,tr:'dorong',d:.5},{a:B3,f:setB3,tr:'geser',d:.5},{a:B4,f:setB2,tr:'geser',d:.5},{a:B5,f:setB5,tr:'dorong',d:.5},{a:B6,f:setB6,tr:'dorong',d:.5}];
+const r2=x=>+x.toFixed(2);
+window.EFEK=[{t:0.02,sfx:'klak',vol:.3},{t:r2(MP/V1),sfx:'klak',vol:.22},{t:r2(kBekas+.05),sfx:'boing',vol:.16},{t:r2(kNggak+.1),sfx:'bzzt',vol:.2},{t:r2(kNggak+.55),sfx:'pop',vol:.2},
+ {t:r2(kItu),sfx:'ding',vol:.18},{t:r2(B2-.25),sfx:'whoosh',vol:.16},{t:r2(kMotor-.05),sfx:'klang',vol:.26},{t:r2(kGuling),sfx:'brak',vol:.3},{t:r2(tHit-.02),sfx:'dug',vol:.34},
+ {t:r2(kAlur),sfx:'tiktik',vol:.22},{t:r2(kDalam),sfx:'ding',vol:.16},{t:r2(kTerbalik-.1),sfx:'wus',vol:.22},{t:r2(kPantes),sfx:'tepuk',vol:.24},{t:r2(kAC-.1),sfx:'fwoosh',vol:.2}];
+
+// ---------- sampul ----------
+function sampul(){
+ const T=45.3;
+ const s0=SKAKI;
+ const G=gambarMesin(MM,{s0:s0,bintangI:BI,bintang:1,sorot:1,bs:2.4,pen:1});
+ let s=latarMal(T);
+ s+=`<polygon points="${trussPoly(MM)}" fill="${E.pit}"/>`+G.rantai+G.bel+G.girS+G.dep;
+ s+=lantaiBawah(T,0)+lantaiAtas(T,1)+balustrade(MM);
+ let p={alisK:1,alisN:1,mataBesar:1,mulutBuka:.75,mulutLebar:.42,senyum:0,lihatX:1,lihatY:7,kepalaAngguk:8,pipi:.8,tanganK:[86,246],tanganN:[314,246],bentukK:'buka',bentukN:'buka',tekukK:-1,tekukN:1,efek:'kaget',efekK:1,jambul:14,condong:2,mataBuka:1};
+ s+=tebeDi(p,XT,LT2,300,{});
+ const st=MM.at(SKAKI);
+ s+=`<path d="M${XT+150} ${LT2-160} Q${XT+250} ${LT2+40} ${f1(st.x+90)} ${f1(st.y+10)}" fill="none" stroke="${E.merah}" stroke-width="22" stroke-linecap="round"/><path d="M${f1(st.x+90)} ${f1(st.y+10)} l52 -10 l-34 -46z" fill="${E.merah}"/>`;
+ const cam={cx:XT+40,cy:LT2-174,z:1.55};
+ const v=dunia(s,cam,E.dinding);
+ const teks=`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 176px/0.98 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${E.gelap};paint-order:stroke fill;text-shadow:0 14px 0 rgba(27,21,48,.5)">TANGGA<br><span style="color:${E.kuning}">BEKAS?</span></div>`;
+ return v+KS.vinyet(0,.5)+teks}
+
+window.render=function(T){
+ window.__T=T;
+ if(location.hash==='#sampul'){document.getElementById('V').innerHTML=sampul();return}
+ let h=KS.komposisi(T,BABAK);
+ h+=KS.vinyet(T,.2);
+ let lap='';
+ lap+=sisipRantai(T)+sisipSisir(T);
+ lap+=chip(T)+header(T)+subtitle(T)+efek(T);
+ lap+=watermark(T,halus(lin(T,2,2.6))*(1-halus(lin(T,AKHIR-.4,AKHIR))));
+ lap+=KS.logoYT(T,AKHIR+.2,D()+.3,{y:1405,x:480,uk:40});
+ h+=`<div class="abs" style="inset:0">${lap}</div>`;
+ document.getElementById('V').innerHTML=h;
+};
+window.render(0);
+</script></body></html>

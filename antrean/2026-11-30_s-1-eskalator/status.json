@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "topik": "s 1 eskalator",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "shorts",
@@ -42,6 +42,13 @@
       "oleh": "Ken",
       "waktu": "2026-11-30T11:30+08:00",
       "catatan": "cek_fakta.md LULUS, cek_standar LULUS, cek_seo tanpa WAJIB. Sampul 'TANGGA BEKAS?' (saran Rudi). Produksi menunggu L-1 masuk Kantor Visual."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Kiki",
+      "waktu": "2026-11-30T15:10+08:00",
+      "catatan": "final.mp4 57,4 dtk / 14,0 MB, 1080x1920 30 fps; cek_mulus LULUS (0 masalah), cek_video LULUS. Narasi TIDAK dibuat ulang: celah hening dipadatkan (padatkan_narasi --sisa 0.12, tanpa dipercepat) 59,1→55,9 dtk. visual/video.html: set baru mal-eskalator-baja + mesin satu lingkaran (tangga berbintang dari frame 0 sampai lewat terbalik di bawah sepatu Tebe), bengkel Tebe berhelm, tampak atas sisir & garis kuning. Musik & SFX baru sintesis sendiri (scripts/buat_sfx_eskalator.py). Sampul terpisah 'TANGGA BEKAS?' (video.html#sampul). Subtitle 'AC-nya' (catatan Ken). aset_manifest.md ditulis."
     }
   ],
   "masalah": null,
