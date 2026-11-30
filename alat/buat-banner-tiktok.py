@@ -4,6 +4,7 @@ from playwright.sync_api import sync_playwright
 R = Path("/home/claude/repo-kantor/aset/brand")
 uri = lambda p: "data:image/png;base64," + base64.b64encode(Path(p).read_bytes()).decode()
 tebe = uri(R / "maskot/tebe-menjelaskan.png")
+NADIA = Path("/home/claude/repo-kantor/studio-aset/tokoh-nadia.js").read_text(encoding="utf-8")
 ikon = uri(R / "logo-ikon-1000.png")
 random.seed(7)
 # pola ikon samar (hindari area teks tengah)
@@ -23,19 +24,19 @@ body{width:1500px;height:600px;overflow:hidden;font-family:Poppins,sans-serif;fo
  -webkit-mask:radial-gradient(circle,#000 0 18%,transparent 48%)}
 .glow{position:absolute;left:450px;top:-60px;width:620px;height:460px;border-radius:50%;background:radial-gradient(rgba(255,201,60,.32),transparent 65%)}
 .pola span{position:absolute;color:#FFF4DC;opacity:.16;font-weight:700}
-.tebe{position:absolute;left:250px;top:48px;height:300px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.22))}
-.teks{position:absolute;left:500px;top:52px;width:690px}
+.tebe{position:absolute;left:360px;top:90px;height:250px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.22))}
+.teks{position:absolute;left:575px;top:52px;width:620px}
 .l1{color:#fff;font-size:40px;line-height:1.1;text-shadow:0 3px 0 rgba(0,0,0,.18)}
-.l2{color:#FFC93C;font-size:72px;line-height:1.05;letter-spacing:.5px;
+.l2{color:#FFC93C;font-size:62px;line-height:1.05;letter-spacing:.5px;
  -webkit-text-stroke:3px #1E1E1E;paint-order:stroke fill;text-shadow:0 6px 0 #1E1E1E}
 .l3{color:#fff;font-size:46px;line-height:1.15;text-shadow:0 3px 0 rgba(0,0,0,.18)}
-.chip{display:inline-block;margin-top:16px;background:#FFF4DC;color:#1F8A8A;font-size:25px;padding:6px 20px 4px;border-radius:40px;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.chip{display:inline-block;margin-top:16px;background:#FFF4DC;color:#1F8A8A;font-size:23px;padding:6px 18px 4px;white-space:nowrap;border-radius:40px;box-shadow:0 4px 0 rgba(0,0,0,.15)}
 .chip b{color:#E0533D}
 """
 BANNER = f"""<div class=b><div class=glow></div><div class=ray></div><div class=pola>{pola}</div>
-<img class=tebe src="{tebe}">
-<div class=teks><div class=l1>Yang kamu pakai tiap hari,</div><div class=l2>TERNYATA BEGINI</div>
-<div class=l3>cara kerjanya!</div><div class=chip><b>▶</b> Video baru setiap hari bareng Tebe</div></div></div>"""
+<div id=nadia style="position:absolute;left:190px;top:96px;width:190px;height:247px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.22))"></div><img class=tebe src="{tebe}">
+<div class=teks><div class=l1>Yang kamu pakai tiap hari,</div><div class=l2>TERNYATA BEGITU</div>
+<div class=l3>cara kerjanya!</div><div class=chip><b>▶</b> Video baru tiap hari bareng Tebe & Nadia</div></div></div><script>{NADIA}document.getElementById('nadia').innerHTML=nadiaSVG({{ekspresi:'katanya'}}).replace('<svg','<svg width=\"190\" height=\"247\"');</script>"""
 # pratinjau: tiru tampilan profil TikTok (skala dari tangkapan layar Bos 1080 px → 1500 px)
 UI = f"""<div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(255,255,255,.85) 75%,#fff 92%)"></div>
 <div style="position:absolute;left:62px;top:40px;font:600 44px Inter,sans-serif;color:#222">00.45</div>
