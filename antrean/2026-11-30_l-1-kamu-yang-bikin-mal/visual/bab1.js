@@ -170,7 +170,7 @@
   }
   function adegan3(T) {
     const c = KP.jalur(T, { cx: 960, cy: 690, z: 1.32 }, [[t.dan, t.walau - 0.2, { cx: 960, cy: 700, z: 1.5 }, (x) => x], [t.walau - 0.1, t.walau + 1.3, { cx: 960, cy: 640, z: 0.74 }]]);
-    const kedip = T < t.gelap - 1.1 ? 1 : T > t.gelap + 0.1 ? 0 : (Math.sin(T * 41) > 0.1 ? 0.75 : 0.15) * (1 - lin(T, t.gelap - 1.1, t.gelap + 0.1));
+    const uKd = halus(lin(T, t.gelap - 1.1, t.gelap + 0.1)), kedip = (1 - uKd) * (1 - 0.3 * Math.sin(Math.PI * uKd) * (0.5 + 0.5 * Math.sin(T * 12)));  // redup mulus (tanpa kedip biner per frame)
     let w = R(-1800, 940, 5600, 1400, "#1E2240");
     const urut = [-5, -4, -3, -2, -1, 1, 2, 3, 4, 5];
     urut.forEach((i, n) => { const d = Math.abs(i); const ny = 1 - nk(T, t.walau + 0.25 + (5 - d) * 0.16, 0.18); w += blokKota(960 + i * 330, 940, 250 + (n % 3) * 30, 240 + ((n * 7) % 5) * 60, ny, 11 + n); });

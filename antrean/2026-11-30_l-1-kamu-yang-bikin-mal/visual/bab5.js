@@ -302,8 +302,8 @@
     } });
     // 19. Api beres; Tebe santai, lampu plafon mulai berkedip
     A.push({ t: m(k.api) - 0.3, f: (T) => {
-      const kd = lin(T, m(k.tapi) - 0.1, m(k.tapi) + 0.1), n = Math.sin(T * 37) + Math.sin(T * 23.3 + 1) + Math.sin(T * 61);
-      const lampu = 1 - kd * (n > 0.6 ? 0.85 : n > -0.4 ? 0.2 : 0.6);
+      const kd = halus(lin(T, m(k.tapi) - 0.3, m(k.tapi) + 0.3));  // redup mulus 18 frame (tanpa kedip biner)
+      const lampu = 1 - kd * (0.42 + 0.18 * Math.sin(T * 9));
       const c = KP.jalur(T, { cx: 1120, cy: 560, z: 1.05 }, [[m(k.api), m(k.tapi), { cx: 1260, cy: 520, z: 1.12 }], [m(k.tapi), m(k.tapi) + 3, { cx: 1380, cy: 360, z: 1.3 }]]);
       const isi = svgW(dunia(T, { padam: 1, pecah: [0, 1], panas: [0, 1], koki: { x: 1050, y: 900 }, basah: 1, jelaga: 1, lampu, sembur: 1 - halus(lin(T, m(k.api) - 0.3, m(k.api) + 0.9)) })) + KP.tebe(tb(T), 1420, 905, 340);
       return kam(isi, c) + `<div style="position:absolute;inset:0;background:#10152B;opacity:${((1 - lampu) * 0.25).toFixed(3)}"></div>`;

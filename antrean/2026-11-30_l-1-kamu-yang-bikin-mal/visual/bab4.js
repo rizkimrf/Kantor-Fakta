@@ -115,7 +115,7 @@
   }
   // P2 tampak atas: mal raksasa, parkir mungil, antre sampai jalan raya
   function p2(T) {
-    const c = KP.jalur(T, { cx: 760, cy: 480, z: 1.05 }, [[t.kamu - 0.3, t.pik + 0.6, { cx: 820, cy: 500, z: 0.95 }, (x) => x], [t.lapangan - 0.3, t.lapangan + 0.8, { cx: 1500, cy: 660, z: 1.55 }], [t.antre - 0.2, t.raya + 0.4, { cx: 620, cy: 760, z: 0.6 }], [t.klakson, t.jadi, { cx: 700, cy: 800, z: 0.68 }, (x) => x]]);
+    const c = KP.jalur(T, { cx: 760, cy: 480, z: 1.05 }, [[t.kamu - 0.3, t.pik + 0.6, { cx: 820, cy: 500, z: 0.95 }, (x) => x], [t.lapangan - 0.3, t.lapangan + 0.8, { cx: 1500, cy: 660, z: 1.55 }], [t.lapangan + 0.75, t.raya + 0.4, { cx: 620, cy: 760, z: 0.6 }], [t.klakson, t.jadi, { cx: 700, cy: 800, z: 0.68 }, (x) => x]]);
     let s = `<rect x="-2600" y="-600" width="6000" height="2400" fill="#7E9A72"/>`;
     for (let i = 0; i < 30; i++) s += `<circle cx="${(i * 397) % 5000 - 2400}" cy="${(i * 211) % 400 + 1080}" r="${40 + (i % 3) * 16}" fill="#5F7F57"/>`;
     s += `<rect x="-2600" y="890" width="6000" height="130" fill="${C.jalan}"/>` + Array.from({ length: 30 }, (_, i) => `<rect x="${i * 200 - 2600}" y="951" width="110" height="8" fill="${C.marka}" opacity=".6"/>`).join("");
@@ -221,7 +221,7 @@
     const parkir = halus(lin(T, t.merah + 0.3, t.mobil - 0.1)), isi = (j) => ISI7[j] || (j === 4 && parkir >= 1), merah = (j) => (ISI7[j] ? 1 : j === 4 ? lin(T, t.mobil, t.mobil + 0.25) : 0);
     const sorot = (j) => { const g = lin(T, t.hijau, t.hijau + 0.3) * (1 - lin(T, t.merah, t.merah + 0.3)), r = lin(T, t.merah, t.merah + 0.3) * (1 - lin(T, t.pasti - 0.5, t.pasti)); return (ISI7[j] ? r : g) * (0.6 + 0.4 * Math.sin(T * 7)); };
     const sens = lin(T, t.yang + 0.2, t.sensor), z = halus(lin(T, t.yang, t.sensor + 0.2));
-    const c = KP.jalur(T, { cx: 980, cy: 600, z: 1.0 }, [[t.jadi2 - 0.3, t.kecil + 0.3, { cx: 960, cy: 580, z: 1.04 }, (x) => x], [t.pasti - 0.4, t.pasti + 0.4, { cx: 1060, cy: 600, z: 1.0 }], [t.yang, t.sensor + 0.3, { cx: xSlot(2) + 50, cy: Y7 - TL7 + 40, z: 2.6 }], [t.nempel, t.dia, { cx: xSlot(2) + 40, cy: Y7 - TL7 + 60, z: 2.3 }, (x) => x]]);
+    const c = KP.jalur(T, { cx: 980, cy: 600, z: 1.0 }, [[t.jadi2 - 0.3, t.kecil + 0.3, { cx: 960, cy: 580, z: 1.04 }, (x) => x], [t.pasti - 0.4, t.yang, { cx: 1060, cy: 600, z: 1.0 }], [t.yang, t.sensor + 0.3, { cx: xSlot(2) + 50, cy: Y7 - TL7 + 40, z: 2.6 }], [t.nempel, t.dia, { cx: xSlot(2) + 40, cy: Y7 - TL7 + 60, z: 2.3 }, (x) => x]]);
     let s = `<rect x="-600" y="-400" width="3200" height="1900" fill="#2C3150"/>` + deck(960, Y7, 1, T, { n: N7, sw: SW7, tl: TL7, isi, lampu, merah, sorot, sensor: lin(T, t.yang - 0.2, t.yang + 0.3), benih: 2 });
     // mobil yang parkir (kanan → slot 4)
     if (parkir > 0 && parkir < 1) s += M.mobil(lerp(2300, xSlot(4), parkir), Y7 - 8, 1, T, { warna: C.toko[(4 * 3 + 2) % 7], lampu: 1, putar: -parkir * 40, arah: -1 });

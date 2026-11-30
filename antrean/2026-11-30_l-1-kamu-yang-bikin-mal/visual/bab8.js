@@ -162,7 +162,7 @@
         { u: a(t.mal), sfx: "langkah", vol: 0.3 }, { u: a(t.dari - 0.2), sfx: "whoosh", vol: 0.35 },
         ...[t.esk, t.ac, t.parkir, t.spr, t.gen, t.tangga].map((q) => ({ u: a(q), sfx: "pop", vol: 0.4 })),
         ...[0, 1, 2, 3, 4, 5].map((i) => ({ u: a(t.satu + 0.2 + i * 0.5), sfx: "tek", vol: 0.3 })),
-        { u: a(t.kaca), sfx: "cring", vol: 0.35 }, { u: a(t.ambruk), sfx: "dug", vol: 0.45 }, { u: a(t.ambruk + 0.5), sfx: "dug", vol: 0.35 },
+        { u: a(t.ac), sfx: "desis", vol: 0.45 }, { u: a(t.kaca), sfx: "cring", vol: 0.35 }, { u: a(t.ambruk), sfx: "dug", vol: 0.45 }, { u: a(t.ambruk + 0.5), sfx: "dug", vol: 0.35 },
       ];
     },
   };

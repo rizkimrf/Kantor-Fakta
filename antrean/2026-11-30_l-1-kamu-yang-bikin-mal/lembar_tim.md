@@ -15,3 +15,4 @@ Janji konten (1 kalimat): Dari terpal di lapak kehujanan, kamu sendiri yang memb
 - Ken (manajer)     : (belum diisi)
 ## Paraf setelah produksi
 - Paraf Rudi (paket unggah, 30 Nov): paket_unggah.md + unggah.json siap (YouTube saja, 19.00, 8 bab final 00:00-08:12, kartu 01:45, end screen, komentar parkir). Ukur dulu, baru yakin: catat retensi 0:30/1:30/3:00/6:40.
+- Paraf Kiki (perbaikan kemulusan, 30 Nov 15.35): 5 titik dari Ken beres (kedip biner bab1 23 dtk → redup mulus; kedip lampu akhir bab5 & awal bab6 → mulus; PLN putus bab6 415 dtk & lampu darurat → fade 15 frame; audio 504,9 → desis AC menutup celah sebelum "dingin"; kamera bab4 243 dtk tanpa berhenti). cek_mulus BELUM LULUS: sisa 270,47 · 378,67 · 379,33 · 380,90 · 487,2 (dobel), 139,67 · 151,40 · 318,27 · 417,63 (patah), monoton bab1–2 (40 · 81,5 · 100 · 108,5 · 111,5). Paraf penuh menyusul setelah LULUS.

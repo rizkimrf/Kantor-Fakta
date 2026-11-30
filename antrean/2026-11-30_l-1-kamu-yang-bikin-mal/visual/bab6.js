@@ -157,7 +157,7 @@
 
     // 0. lampu plafon berkedip, Tebe mendongak
     A.push({ t: B, f: (T) => {
-      const n = Math.sin(T * 37) + Math.sin(T * 23.3 + 1) + Math.sin(T * 61), kd = n > 0.6 ? 0.15 : n > -0.4 ? 0.85 : 0.45, lp = T > k.listrik.s ? 0.9 : kd;
+      const kd = 0.5 + 0.3 * Math.sin(T * 6), lp = kd + (0.9 - kd) * halus(lin(T, k.listrik.s - 0.25, k.listrik.s + 0.35));  // lampu meredup-terang mulus (tanpa kedip biner)
       const c = KP.jalur(T, { cx: 960, cy: 520, z: 1.0 }, [[B, m(k.malam), { cx: 960, cy: 470, z: 1.12 }, (x) => x]]);
       let s = `<rect x="-400" y="-400" width="2720" height="1880" fill="${mix("#3A3F5E", "#F3E4CF", lp)}"/><rect x="-400" y="-400" width="2720" height="640" fill="${mix("#2E3350", "#E9DCC8", lp)}"/>`;
       s += `<rect x="760" y="240" width="400" height="34" rx="10" fill="${mix("#8C8478", "#FFF6D8", lp)}"/><path d="M760 274 L420 1180 L1500 1180 L1160 274Z" fill="#FFF6D8" opacity="${fx(0.22 * lp)}"/><circle cx="960" cy="257" r="${f1(60 + 40 * lp)}" fill="#FFF6D8" opacity="${fx(0.35 * lp)}"/>`;
@@ -230,7 +230,7 @@
     // 6–10. ruang mesin: Tebe dorong genset → satpam ngantuk → sakelar otomatis + mata pengawas → PLN putus → genset nyala → aliran pindah
     A.push({ t: m(k.jadi) - 0.3, f: (T) => {
       const gx = lerp(300, 1500, halus(lin(T, m(k.jadi) + 0.1, m(k.gedungmu) + 0.2))), pnl = halus(lin(T, m(k.sakelar) - 0.1, m(k.sakelar) + 0.45));
-      const putus = m(k.putus), pln = 1 - halus(lin(T, putus - 0.05, putus + 0.15)), mm = halus(lin(T, m(k.ngerasa) - 0.1, m(k.ngerasa) + 0.15)) * (1 - halus(lin(T, m(k.dipindah) + 0.6, m(k.dipindah) + 1)));
+      const putus = m(k.putus), pln = 1 - halus(lin(T, putus - 0.2, putus + 0.35)), mm = halus(lin(T, m(k.ngerasa) - 0.1, m(k.ngerasa) + 0.15)) * (1 - halus(lin(T, m(k.dipindah) + 0.6, m(k.dipindah) + 1)));
       const ny = halus(lin(T, m(k.gensetnya) + 0.15, m(k.dinyalain) + 0.1)), pd = lin(T, m(k.dipindah) - 0.05, m(k.dipindah) + 0.45), mt = Math.max(pln, halus(lin(T, m(k.dipindah) + 0.45, m(k.dipindah) + 0.9)));
       const c = KP.jalur(T, { cx: 700, cy: 560, z: 1.0 }, [
         [m(k.jadi), m(k.gedungmu) + 0.3, { cx: 1300, cy: 560, z: 1.0 }], [m(k.ini) - 0.1, m(k.genset), { cx: 1480, cy: 640, z: 1.25 }], [m(k.tapi) + 0.1, m(k.nunggu) + 0.2, { cx: 2020, cy: 640, z: 1.25 }],
@@ -267,7 +267,7 @@
     } });
     // 13–14. lampu darurat & tanda keluar tembus pandang: baterai di dalam → listrik putus → langsung nyala
     A.push({ t: m(k.lampu) - 0.3, f: (T) => {
-      const pt = m(k.putus2), pl = 1 - halus(lin(T, pt - 0.05, pt + 0.12)), ny = halus(lin(T, pt + 0.05, pt + 0.3)), bt = halus(lin(T, m(k.baterai) - 0.2, m(k.baterai) + 0.3));
+      const pt = m(k.putus2), pl = 1 - halus(lin(T, pt - 0.2, pt + 0.3)), ny = halus(lin(T, pt - 0.05, pt + 0.45)), bt = halus(lin(T, m(k.baterai) - 0.2, m(k.baterai) + 0.3));
       const c = KP.jalur(T, { cx: 960, cy: 460, z: 1.0 }, [[m(k.lampu) - 0.3, m(k.darurat) + 0.2, { cx: 720, cy: 400, z: 1.35 }], [m(k.eksit) - 0.2, m(k.baterai) - 0.1, { cx: 1250, cy: 420, z: 1.35 }], [m(k.baterai) + 0.4, m(k.begitu2) + 0.2, { cx: 960, cy: 460, z: 1.1 }], [pt + 0.3, m(k.baterainya) + 0.3, { cx: 960, cy: 520, z: 1.0 }]]);
       let s = `<rect x="-400" y="-400" width="2720" height="1880" fill="${C.dinding}"/><rect x="-400" y="-400" width="2720" height="560" fill="#E9DCC8"/><rect x="-400" y="860" width="2720" height="800" fill="#CDB89A"/>`;
       s += M.kabelAlir([[-300, 120], [620, 120], [620, 250]], T, { k: pl, warna: C.kuning }) + M.kabelAlir([[620, 120], [1300, 120], [1300, 280]], T, { k: pl, warna: C.kuning });
