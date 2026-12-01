@@ -1,159 +1,159 @@
 {
- "tahap": "tayang",
- "topik": "b-02 jari keriput",
- "seri": "B",
- "dibuat": "2026-11-22T05:43",
- "riwayat": [
-  {
-   "tahap": "ide",
-   "oleh": "Laras",
-   "hasil": "riset.md selesai, skor Faktor Ternyata 9/10",
-   "waktu": "2026-11-21"
+  "tahap": "tayang",
+  "topik": "b-02 jari keriput",
+  "seri": "B",
+  "dibuat": "2026-11-22T05:43",
+  "riwayat": [
+    {
+      "tahap": "ide",
+      "oleh": "Laras",
+      "hasil": "riset.md selesai, skor Faktor Ternyata 9/10",
+      "waktu": "2026-11-21"
+    },
+    {
+      "tahap": "pilih",
+      "oleh": "Raka",
+      "hasil": "LANJUT skor 17/20; rencana_marketing.md + seo.md; slot Min 22 Nov 18.00 (cadangan Sen 18.00)",
+      "waktu": "2026-11-21"
+    },
+    {
+      "tahap": "naskah",
+      "oleh": "Nadia",
+      "waktu": "2026-11-21",
+      "hasil": "naskah.json (seri fakta) + naskah_baca.txt + naskah_suara.txt + unggah.json (terkait i-005 Pedas) + paket_unggah.md selesai. Hook teka-teki 'siapa' (keluarga #6): 'Jarimu keriput kalau kena air? Itu BUKAN karena air masuk. Ada yang NYURUH.' (tanpa intro, kata kunci 0-2 dtk). Judul: 'Kenapa Jari Keriput Kalau Kena Air? Bukan Karena Air Masuk' (58). Sampul 'SIAPA YANG NYURUH?' (konsep dalang aqua + benang kuning). Kejutan 'tubuhmu SENDIRI, lewat saraf' ±15 dtk, bukti saraf rusak tetap mulus <=20 dtk, canda sarung bantal, twist 'ilmuwan masih DEBAT' ±44 dtk, kubu MANDI/NYUCI/SUNGAI + share 'satu rumah nungguin' + loop. 7 adegan, 131 kata, ±55 dtk, 0 angka, 0 klip. Tanpa menit/12%/diagnosis/nama ilmuwan. Skor naskah 8/9, viral 8/10. Lanjut ke cek_seo (Raka)."
+    },
+    {
+      "tahap": "cek_seo",
+      "oleh": "Raka",
+      "waktu": "2026-11-21",
+      "hasil": "cek_seo.md: 0 butir WAJIB, 6 saran opsional. Judul final tetap 'Kenapa Jari Keriput Kalau Kena Air? Bukan Karena Air Masuk' (58). unggah.json & paket_unggah.md tidak berubah. Siap ke cek_fakta (Pak Bima)."
+    },
+    {
+      "tahap": "cek_riset_naskah",
+      "oleh": "Laras",
+      "waktu": "2026-11-21",
+      "hasil": "cek_riset.md: akurat; 1 WAJIB (deskripsi 'sejak 1930-an' hanya 1 sumber, hapus tahun) + 5 saran (visual air memantul, meja kedua tanpa kelereng, jaga tanpa diagnosis). Naskah/unggah.json tidak diubah."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "waktu": "2026-11-22T05:53",
+      "oleh": "Pak Bima",
+      "hasil": "cek_fakta LULUS (cek_seo 0 wajib; 1 WAJIB cek_riset diperbaiki: tahun 1930-an dihapus dari deskripsi), skor manajer 8/9, viral 8/10"
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Yoga",
+      "waktu": "2026-11-22T06:25",
+      "hasil": "final.mp4 58,0 dtk / 15,9 MB, thumbnail.png (sampul 'dalang' aqua + kuning), cek_mulus LULUS, cek_video LULUS; suara ElevenLabs v4 sekali (925 huruf ≈ 481 kredit, tercatat di aset/log_kredit.csv); aset baru studio-aset/aset-jari.js; 13 babak, 6 SFX, musik jenaka-ringan; catatan Pak Bima di cek_fakta.md dipenuhi"
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "waktu": "2026-11-22T06:25",
+      "oleh": "Pak Bima",
+      "hasil": "Review LULUS: cek_video & cek_mulus LULUS (58,0 dtk, 15,9 MB), paraf 5 orang lengkap, uji 3 dtk 8/10. Jadwal Min 22 Nov 18.00 WITA (cadangan Sen 23 Nov 18.00)."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "naskah",
+      "oleh": "Bos (Kantor Visual HP)",
+      "waktu": "2026-11-22T01:43:27Z",
+      "hasil": "Ditolak Bos (naskah): bagian akhir soal sungai tidak relate dengan kehidupan sehari-hari"
+    },
+    {
+      "dari": "naskah",
+      "ke": "cek_fakta",
+      "oleh": "Nadia",
+      "waktu": "2026-11-22",
+      "hasil": "R1 catatan Bos: HANYA adegan 7 diubah. Lama: 'Kamu keriput duluan pas apa: MANDI, NYUCI, atau SUNGAI? ... Nanti pas dia keluar, bilang gini...' -> baru: 'Di rumahmu, jari keriput paling sering pas MANDI, nyuci BAJU, atau cuci PIRING? Kirim ke teman yang kalau mandi, satu rumah NUNGGUIN. Pas dia keluar, bilang gini...' (jawaban 1 kata, loop tetap). Teks layar MANDI / BAJU / PIRING?, kartu sungai -> bak cuci piring. 131 -> 133 kata, perkiraan video ±58,9 dtk (<= 60). Diselaraskan: naskah.json, naskah_baca.txt, naskah_suara.txt, unggah.json (deskripsi, komentar tersemat, TikTok, IG), paket_unggah.md, lembar_tim.md. Adegan 1-6 tidak berubah; Yoga cukup ulang suara & visual adegan 7."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Pak Bima",
+      "waktu": "2026-11-23T06:10+08:00",
+      "hasil": "cek_fakta R1 LULUS: penutup adegan 7 MANDI/BAJU/PIRING memenuhi catatan Bos; ulang suara & visual adegan 7 saja; jadwal Sen 23 Nov 18.00"
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Yoga",
+      "waktu": "2026-11-23T06:40+08:00",
+      "hasil": "R1: final.mp4 59,0 dtk / 16,2 MB; hanya adegan 7 diulang — suara 174 huruf ≈ 90 kredit ElevenLabs v4 (tercatat di aset/log_kredit.csv), disambung di jeda 48,30 dtk tanpa sambungan terdengar; kartu MANDI/BAJU/PIRING (aset baru bakCuciPiring menggantikan sungai); adegan 1–6 & thumbnail.png tidak berubah; cek_mulus LULUS, cek_video LULUS"
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Pak Bima",
+      "waktu": "2026-11-23T06:40+08:00",
+      "hasil": "Review R1 LULUS (59,0 dtk, 16,2 MB); catatan Bos dipenuhi (penutup MANDI/BAJU/PIRING); jadwal Sen 23 Nov 18.00 WITA"
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual HP)",
+      "waktu": "2026-11-23T12:49+08:00"
+    },
+    {
+      "dari": "disetujui",
+      "ke": "terjadwal",
+      "oleh": "Raka",
+      "waktu": "2026-11-23T17:49+08:00",
+      "hasil": "TikTok terkirim ke inbox (Bos tekan Posting + label AI); YouTube manual (audit belum lolos); Instagram GAGAL izin token -> manual"
+    },
+    {
+      "dari": "terjadwal",
+      "ke": "tayang",
+      "oleh": "Bos (unggah manual, Kantor Visual)",
+      "waktu": "2026-11-24T05:45+08:00",
+      "hasil": "YouTube, TikTok, Instagram sudah tayang/terunggah"
+    }
+  ],
+  "masalah": null,
+  "skor_manajer": 8,
+  "jadwal_tayang": "2026-11-23T18:00:00+08:00",
+  "catatan_bos": null,
+  "video_asset_id": "d030e69643d2b98bdbad20c635650bcc",
+  "thumb_asset_id": "737cb4789c5724c21c7a5ca220e66bb2",
+  "video_url": "/_blob/d030e69643d2b98bdbad20c635650bcc",
+  "thumb_url": "/_blob/737cb4789c5724c21c7a5ca220e66bb2",
+  "terbit": {
+    "youtube": {
+      "id": "Pyz-ti2A6iU",
+      "waktu": "2026-11-23T10:06:16.278Z",
+      "url": "https://youtube.com/shorts/Pyz-ti2A6iU",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
+    },
+    "tiktok": {
+      "id": "v_inbox_file~v2.7711301404104280085",
+      "waktu": "2026-11-23T17:49+08:00"
+    },
+    "instagram": {
+      "id": "manual",
+      "waktu": "2026-11-23T10:06:10.556Z"
+    }
   },
-  {
-   "tahap": "pilih",
-   "oleh": "Raka",
-   "hasil": "LANJUT skor 17/20; rencana_marketing.md + seo.md; slot Min 22 Nov 18.00 (cadangan Sen 18.00)",
-   "waktu": "2026-11-21"
+  "diiklankan": "2026-11-27 s.d. 2026-12-01",
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-01T16:07+00:00",
+      "video_id": "Pyz-ti2A6iU",
+      "umur_jam": 198.0,
+      "views": 3912,
+      "likes": 59,
+      "komentar": 0,
+      "menit_ditonton": 2075,
+      "rata_durasi_dtk": 44,
+      "persen_ditonton": 74.39,
+      "subscriber_didapat": 5,
+      "share": 3
+    }
   },
-  {
-   "tahap": "naskah",
-   "oleh": "Nadia",
-   "waktu": "2026-11-21",
-   "hasil": "naskah.json (seri fakta) + naskah_baca.txt + naskah_suara.txt + unggah.json (terkait i-005 Pedas) + paket_unggah.md selesai. Hook teka-teki 'siapa' (keluarga #6): 'Jarimu keriput kalau kena air? Itu BUKAN karena air masuk. Ada yang NYURUH.' (tanpa intro, kata kunci 0-2 dtk). Judul: 'Kenapa Jari Keriput Kalau Kena Air? Bukan Karena Air Masuk' (58). Sampul 'SIAPA YANG NYURUH?' (konsep dalang aqua + benang kuning). Kejutan 'tubuhmu SENDIRI, lewat saraf' ±15 dtk, bukti saraf rusak tetap mulus <=20 dtk, canda sarung bantal, twist 'ilmuwan masih DEBAT' ±44 dtk, kubu MANDI/NYUCI/SUNGAI + share 'satu rumah nungguin' + loop. 7 adegan, 131 kata, ±55 dtk, 0 angka, 0 klip. Tanpa menit/12%/diagnosis/nama ilmuwan. Skor naskah 8/9, viral 8/10. Lanjut ke cek_seo (Raka)."
-  },
-  {
-   "tahap": "cek_seo",
-   "oleh": "Raka",
-   "waktu": "2026-11-21",
-   "hasil": "cek_seo.md: 0 butir WAJIB, 6 saran opsional. Judul final tetap 'Kenapa Jari Keriput Kalau Kena Air? Bukan Karena Air Masuk' (58). unggah.json & paket_unggah.md tidak berubah. Siap ke cek_fakta (Pak Bima)."
-  },
-  {
-   "tahap": "cek_riset_naskah",
-   "oleh": "Laras",
-   "waktu": "2026-11-21",
-   "hasil": "cek_riset.md: akurat; 1 WAJIB (deskripsi 'sejak 1930-an' hanya 1 sumber, hapus tahun) + 5 saran (visual air memantul, meja kedua tanpa kelereng, jaga tanpa diagnosis). Naskah/unggah.json tidak diubah."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "waktu": "2026-11-22T05:53",
-   "oleh": "Pak Bima",
-   "hasil": "cek_fakta LULUS (cek_seo 0 wajib; 1 WAJIB cek_riset diperbaiki: tahun 1930-an dihapus dari deskripsi), skor manajer 8/9, viral 8/10"
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Yoga",
-   "waktu": "2026-11-22T06:25",
-   "hasil": "final.mp4 58,0 dtk / 15,9 MB, thumbnail.png (sampul 'dalang' aqua + kuning), cek_mulus LULUS, cek_video LULUS; suara ElevenLabs v4 sekali (925 huruf ≈ 481 kredit, tercatat di aset/log_kredit.csv); aset baru studio-aset/aset-jari.js; 13 babak, 6 SFX, musik jenaka-ringan; catatan Pak Bima di cek_fakta.md dipenuhi"
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "waktu": "2026-11-22T06:25",
-   "oleh": "Pak Bima",
-   "hasil": "Review LULUS: cek_video & cek_mulus LULUS (58,0 dtk, 15,9 MB), paraf 5 orang lengkap, uji 3 dtk 8/10. Jadwal Min 22 Nov 18.00 WITA (cadangan Sen 23 Nov 18.00)."
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "naskah",
-   "oleh": "Bos (Kantor Visual HP)",
-   "waktu": "2026-11-22T01:43:27Z",
-   "hasil": "Ditolak Bos (naskah): bagian akhir soal sungai tidak relate dengan kehidupan sehari-hari"
-  },
-  {
-   "dari": "naskah",
-   "ke": "cek_fakta",
-   "oleh": "Nadia",
-   "waktu": "2026-11-22",
-   "hasil": "R1 catatan Bos: HANYA adegan 7 diubah. Lama: 'Kamu keriput duluan pas apa: MANDI, NYUCI, atau SUNGAI? ... Nanti pas dia keluar, bilang gini...' -> baru: 'Di rumahmu, jari keriput paling sering pas MANDI, nyuci BAJU, atau cuci PIRING? Kirim ke teman yang kalau mandi, satu rumah NUNGGUIN. Pas dia keluar, bilang gini...' (jawaban 1 kata, loop tetap). Teks layar MANDI / BAJU / PIRING?, kartu sungai -> bak cuci piring. 131 -> 133 kata, perkiraan video ±58,9 dtk (<= 60). Diselaraskan: naskah.json, naskah_baca.txt, naskah_suara.txt, unggah.json (deskripsi, komentar tersemat, TikTok, IG), paket_unggah.md, lembar_tim.md. Adegan 1-6 tidak berubah; Yoga cukup ulang suara & visual adegan 7."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Pak Bima",
-   "waktu": "2026-11-23T06:10+08:00",
-   "hasil": "cek_fakta R1 LULUS: penutup adegan 7 MANDI/BAJU/PIRING memenuhi catatan Bos; ulang suara & visual adegan 7 saja; jadwal Sen 23 Nov 18.00"
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Yoga",
-   "waktu": "2026-11-23T06:40+08:00",
-   "hasil": "R1: final.mp4 59,0 dtk / 16,2 MB; hanya adegan 7 diulang — suara 174 huruf ≈ 90 kredit ElevenLabs v4 (tercatat di aset/log_kredit.csv), disambung di jeda 48,30 dtk tanpa sambungan terdengar; kartu MANDI/BAJU/PIRING (aset baru bakCuciPiring menggantikan sungai); adegan 1–6 & thumbnail.png tidak berubah; cek_mulus LULUS, cek_video LULUS"
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Pak Bima",
-   "waktu": "2026-11-23T06:40+08:00",
-   "hasil": "Review R1 LULUS (59,0 dtk, 16,2 MB); catatan Bos dipenuhi (penutup MANDI/BAJU/PIRING); jadwal Sen 23 Nov 18.00 WITA"
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (Kantor Visual HP)",
-   "waktu": "2026-11-23T12:49+08:00"
-  },
-  {
-   "dari": "disetujui",
-   "ke": "terjadwal",
-   "oleh": "Raka",
-   "waktu": "2026-11-23T17:49+08:00",
-   "hasil": "TikTok terkirim ke inbox (Bos tekan Posting + label AI); YouTube manual (audit belum lolos); Instagram GAGAL izin token -> manual"
-  },
-  {
-   "dari": "terjadwal",
-   "ke": "tayang",
-   "oleh": "Bos (unggah manual, Kantor Visual)",
-   "waktu": "2026-11-24T05:45+08:00",
-   "hasil": "YouTube, TikTok, Instagram sudah tayang/terunggah"
+  "diiklankan_tiktok": {
+    "mulai": "≤ 2026-11-30",
+    "sampul": "SIAPA YANG NYURUH? 0:59",
+    "catatan": "Promosi TikTok Bos (tujuan pengikut). Angka TikTok video ini dikeluarkan dari median organik."
   }
- ],
- "masalah": null,
- "skor_manajer": 8,
- "jadwal_tayang": "2026-11-23T18:00:00+08:00",
- "catatan_bos": null,
- "video_asset_id": "d030e69643d2b98bdbad20c635650bcc",
- "thumb_asset_id": "737cb4789c5724c21c7a5ca220e66bb2",
- "video_url": "/_blob/d030e69643d2b98bdbad20c635650bcc",
- "thumb_url": "/_blob/737cb4789c5724c21c7a5ca220e66bb2",
- "terbit": {
-  "youtube": {
-   "id": "Pyz-ti2A6iU",
-   "waktu": "2026-11-23T10:06:16.278Z",
-   "url": "https://youtube.com/shorts/Pyz-ti2A6iU",
-   "dicocokkan": "judul (otomatis, statistik_youtube.py)"
-  },
-  "tiktok": {
-   "id": "v_inbox_file~v2.7711301404104280085",
-   "waktu": "2026-11-23T17:49+08:00"
-  },
-  "instagram": {
-   "id": "manual",
-   "waktu": "2026-11-23T10:06:10.556Z"
-  }
- },
- "diiklankan": "2026-11-27 s.d. 2026-12-01",
- "performa": {
-  "youtube": {
-   "diambil_utc": "2026-11-29T10:19+00:00",
-   "video_id": "Pyz-ti2A6iU",
-   "umur_jam": 144.2,
-   "views": 3896,
-   "likes": 59,
-   "komentar": 0,
-   "menit_ditonton": 2074,
-   "rata_durasi_dtk": 44,
-   "persen_ditonton": 74.39,
-   "subscriber_didapat": 5,
-   "share": 3
-  }
- },
- "diiklankan_tiktok": {
-  "mulai": "≤ 2026-11-30",
-  "sampul": "SIAPA YANG NYURUH? 0:59",
-  "catatan": "Promosi TikTok Bos (tujuan pengikut). Angka TikTok video ini dikeluarkan dari median organik."
- }
 }

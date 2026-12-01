@@ -109,9 +109,21 @@
   "sha256_final": "4c5a6fa7d848cf18deab7f7ea85e8c8e786677621a31006790a651b8e8bd1c2f",
   "terbit": {
     "youtube": {
-      "id": "manual",
+      "id": "_pFEeaSRUeo",
       "waktu": "2026-12-01T15:27:31Z",
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "url": "https://youtu.be/_pFEeaSRUeo",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-01T16:07+00:00",
+      "video_id": "_pFEeaSRUeo",
+      "umur_jam": 4.0,
+      "views": 5,
+      "likes": 1,
+      "komentar": 1
     }
   }
 }

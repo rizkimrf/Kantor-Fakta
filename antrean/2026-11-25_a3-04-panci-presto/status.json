@@ -72,12 +72,17 @@
   },
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-11-29T10:19+00:00",
+      "diambil_utc": "2026-12-01T16:07+00:00",
       "video_id": "IAB8g5zM-Nw",
-      "umur_jam": 49.3,
-      "views": 1650,
-      "likes": 26,
-      "komentar": 0
+      "umur_jam": 103.1,
+      "views": 1756,
+      "likes": 27,
+      "komentar": 0,
+      "menit_ditonton": 495,
+      "rata_durasi_dtk": 27,
+      "persen_ditonton": 59.260000000000005,
+      "subscriber_didapat": 0,
+      "share": 0
     },
     "tiktok": {
       "diambil_utc": "2026-11-29T10:19+00:00",

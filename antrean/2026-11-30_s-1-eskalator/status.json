@@ -85,8 +85,10 @@
   "thumb_url": "/_blob/d69601498e5057292305eed7b6802f2a",
   "terbit": {
     "youtube": {
-      "id": "manual",
-      "waktu": "2026-11-30T09:06:21Z"
+      "id": "IX4P8r04OV0",
+      "waktu": "2026-11-30T09:06:21Z",
+      "url": "https://youtube.com/shorts/IX4P8r04OV0",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "id": "manual",
@@ -99,6 +101,16 @@
     "facebook": {
       "id": "manual",
       "waktu": "2026-11-30T11:24:56Z"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-01T16:07+00:00",
+      "video_id": "IX4P8r04OV0",
+      "umur_jam": 29.4,
+      "views": 9601,
+      "likes": 76,
+      "komentar": 5
     }
   }
 }
