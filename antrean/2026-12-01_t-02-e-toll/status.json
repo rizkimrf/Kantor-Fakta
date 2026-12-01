@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "naskah",
   "topik": "t 02 e-toll",
   "dibuat": "2026-12-01T09:58+08:00",
   "format": "shorts",
@@ -10,9 +10,21 @@
       "teks": "Folder dibuat dari usulan T-02_e-toll (disetujui Bos, produksi Sel 1 Des). Judul usulan: 'Kartu e-toll, kok bisa jalan tanpa baterai?'. Format B Katanya vs Ternyata 55–75 dtk. Tebe + Nadia. Unggah manual Bos, tayang 18.30."
     },
     {
+      "waktu": "2026-12-01T10:30+08:00",
+      "siapa": "Laras",
+      "teks": "riset.md READY, skor Faktor Ternyata 8/10, 10 klaim bertabel. Inti (kartu pasif, daya dari medan pembaca, jarak <=10 cm, saldo di chip, tol nontunai 31 Okt 2017) VERIFIED. K5/K7 PARTIALLY (pakai kata 'bisa'); K6 offline UNVERIFIED, K9/K10 CONFLICTING dilarang. Halaman penuh tak bisa dibuka (jaringan), verifikasi dari ekstrak pencarian. Janji seri: kartu masuk-keluar tol harus sama."
+    },
+    {
       "waktu": "2026-12-01T10:20+08:00",
       "siapa": "Rudi",
       "teks": "pilih: LANJUT (17/20). rencana_marketing.md + seo.md ditulis (judul final, sampul 'NYALANYA DARI MANA?', caption, arahan suara, komentar tersemat). Tahap tidak diubah (Laras)."
+    },
+    {
+      "dari": "pilih",
+      "ke": "naskah",
+      "oleh": "Ken",
+      "waktu": "2026-12-01T10:25+08:00",
+      "catatan": "riset.md READY (Laras) + rencana_marketing.md & seo.md (Rudi, LANJUT). Ken memindahkan ke naskah."
     }
   ],
   "masalah": null,
