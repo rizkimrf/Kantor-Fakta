@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "topik": "l 1 kamu yang bikin mal",
   "dibuat": "2026-11-30T09:50+08:00",
   "format": "panjang",
@@ -66,6 +66,13 @@
       "oleh": "Ken",
       "waktu": "2026-11-30T20:10+08:00",
       "catatan": "review.md Ken LULUS + qc.md Dimas PASS (SHA256 4c5a6fa7…). Kantor Visual: pratinjau 480p (pemutar) + 9 bagian byte video asli 1080p (digabung tombol 'Unduh video ASLI'). Tayang Sel 1 Des 19.00, unggah manual Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-11-30T20:18+08:00",
+      "catatan": "Bos menekan Setujui di Kantor Visual (diterapkan Ken sesi 1 Des 09.47). Tayang Sel 1 Des 19.00 WITA, unggah manual Bos."
     }
   ],
   "masalah": null,

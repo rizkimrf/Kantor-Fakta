@@ -1,0 +1,26 @@
+{
+  "tahap": "ide",
+  "topik": "t 02 e-toll",
+  "dibuat": "2026-12-01T09:58+08:00",
+  "format": "shorts",
+  "riwayat": [
+    {
+      "waktu": "2026-12-01T09:58+08:00",
+      "siapa": "Ken",
+      "teks": "Folder dibuat dari usulan T-02_e-toll (disetujui Bos, produksi Sel 1 Des). Judul usulan: 'Kartu e-toll, kok bisa jalan tanpa baterai?'. Format B Katanya vs Ternyata 55–75 dtk. Tebe + Nadia. Unggah manual Bos, tayang 18.30."
+    }
+  ],
+  "masalah": null,
+  "usulan_id": "T-02_e-toll",
+  "format_resep": "katanya-vs-ternyata",
+  "pilar": "Benda & kebiasaan sehari-hari",
+  "jadwal_tayang": "2026-12-01T18:30:00+08:00",
+  "agen": null,
+  "unggah_manual_bos": true,
+  "garis_besar": [
+    "Frame 0: kartu ditempel di gerbang tol, palang naik",
+    "Bantah: di dalam kartu tidak ada baterai",
+    "Cara kerja: mesin memancarkan medan magnet, gulungan kawat di kartu 'menyalakan' chipnya sesaat",
+    "Pertanyaan kedua: kenapa kartu yang ditekuk sering tidak terbaca?"
+  ]
+}

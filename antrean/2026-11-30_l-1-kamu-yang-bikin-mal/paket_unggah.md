@@ -1,7 +1,7 @@
 # Paket unggah MANUAL Bos - 2026-11-30_l-1-kamu-yang-bikin-mal
 Rudi, 30 Nov 2026. Video panjang 16:9, 8:53, format "Kamu yang bikin". Isi sama dengan `unggah.json`. Tahap TIDAK diubah. Hanya YouTube (tidak ke TikTok/IG/FB).
 **Label konten AI: NYALA** - YouTube "Konten diubah atau sintetis" = Ya (narasi ElevenLabs + animasi buatan).
-**Jadwal:** Senin 30 Nov 2026, 19.00 WITA (30 menit setelah Shorts eskalator 18.30). Kategori: Pendidikan. Playlist: Kamu yang Bikin (buat bila belum ada, ini video pertamanya).
+**Jadwal:** Selasa 1 Des 2026, 19.00 WITA (digeser Bos 30 Nov malam; Shorts eskalator sudah tayang 30 Nov). Kategori: Pendidikan. Playlist: Kamu yang Bikin (buat bila belum ada, ini video pertamanya).
 
 ## YouTube
 Judul (57 huruf, kata kunci di depan): Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?
