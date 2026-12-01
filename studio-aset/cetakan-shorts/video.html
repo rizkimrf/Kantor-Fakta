@@ -1,0 +1,87 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- CETAKAN SHORTS "Ternyata Begitu" (Kiki, 1 Des 2026; HEMAT KUOTA Bos 30 Nov). Salin ke antrean/<folder>/visual/video.html.
+     Mesin TETAP: kerangka-shorts.js (waktu, transisi, logo YT) + cetakan-shorts/cetakan.js (Tebe/Nadia di dunia, kamera, chip bab,
+     kata kunci besar, subtitle zona aman, efek kata, watermark, outro ikon YouTube + "Ternyata Begitu", sampul #sampul).
+     Yang diisi per video HANYA blok "ISI 1–7" di bawah + file aset topik studio-aset/aset-<topik>.js.
+     Isi contoh di bawah = set JALAN RAYA + palang gerbang sederhana (format B, Tebe + Nadia) — ganti dengan aset & kunci waktu video baru.
+     Header video (ganti): <judul> — format A/B — Kiki, <tanggal>. Sampul: visual/video.html#sampul. -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/tokoh-nadia.js"></script>
+<script src="../../../studio-aset/aset-set.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<script src="../../../studio-aset/cetakan-shorts/cetakan.js"></script>
+<!-- ISI 0: aset topik (muat SETELAH aset-set.js), mis. <script src="../../../studio-aset/aset-etoll.js"></script> -->
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#1B1530}
+.abs{position:absolute}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+// ===================== TETAP (jangan diubah) =====================
+const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS;
+const {f1,jalur,pegas,kick,sentak,LIN}=CS;
+
+// ===================== ISI 1: waktu & musik (aset/musik/<nama>.wav) =====================
+const {KK,M,S,cel,AKHIR,i:IK}=CS.mulai({musik:'jenaka-ringan',ekor:1.3,cadangan:56});
+// M(n)/S(n) = detik mulai/selesai kata ke-n di audio/waktu_kata.json; cel(n) = celah sebelum kata n (titik potong babak).
+// IK('kata',ke) = indeks kata (tanpa menghitung manual). Semua waktu visual mengikuti suara.
+
+// ===================== ISI 2: tema warna (selaraskan dengan set; beda dari 2 video terakhir) =====================
+CS.tema({aksen:'#2EC4B6',label:'#FFC93C',labelTeks:'#1B1530',gelap:'#1B1530',gelapRGB:'27,21,48',nadia:'#FF8A3D',nadiaTeks:'#FFD7B8'});
+const P=ASET.PALET.siang;
+const E={kuning:'#FFC93C',oranye:'#FF8A3D',merah:'#E8483B',teal:'#2EC4B6',krem:'#FFF4DC',gelap:'#1B1530',info:'#14393F',info2:'#1B4A52'};
+
+// ===================== ISI 3: kunci waktu (indeks kata dari waktu_kata.json) =====================
+const kKatanya=M(9), kBantah=M(15), kTernyata=M(18), B2=cel(15), B3=cel(26);
+
+// ===================== ISI 4: set & babak (setiap kalimat = satu aksi terlihat; kamera selalu bergerak) =====================
+// Contoh benda topik sederhana (di video nyata pindahkan ke studio-aset/aset-<topik>.js): palang gerbang tanpa tulisan.
+function palang(x,buka){const r=-80*halus(buka);return `<g><rect x="${x-40}" y="-330" width="80" height="330" rx="10" fill="#3F4A5C"/><rect x="${x-60}" y="-360" width="120" height="50" rx="12" fill="${E.kuning}"/>
+ <circle cx="${x}" cy="-335" r="14" fill="${buka>.5?'#3DBE6E':E.merah}"/><g transform="rotate(${f1(r)} ${x} -230)"><rect x="${x}" y="-246" width="620" height="32" rx="16" fill="#FFFFFF"/>
+ ${[0,1,2,3].map(k=>`<rect x="${x+40+k*150}" y="-246" width="70" height="32" fill="${E.merah}"/>`).join('')}</g></g>`}
+const AT1=tebeAnimasi([{t:0,pose:'penasaran',jalan:[-.5,.6]},{t:kKatanya,pose:'curiga',transisi:.35},{t:kBantah-.05,pose:'menjelaskan',transisi:.25}],{benih:5});
+function setB1(T){ // jalan raya: mobil melaju ke palang, Tebe di bahu jalan, Nadia "katanya"
+ const mobilX=lerp(-900,1100,halus(lin(T,-.4,4.2)));
+ const buka=halus(lin(T,3.0,3.8));
+ const ne=CS.ngadu(T,'katanya','kaget',kBantah-.05,.16);
+ const nadia=CS.nadiaDi(ne.e,1640,60,330,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),rot:3*pegas(T,kBantah,6,5)});
+ const tebe=CS.tebeDi(AT1(T),1230,60,330,{});
+ const blk=palang(1500,buka)+ASET.mobil(mobilX,140,1,P,{warna:'#2E86C1',warnaG:'#1F5F8C'});
+ const cam=jalur(T,{cx:1150,cy:-120,z:.95,r:-1},[[0,kKatanya,{cx:1350,z:1.05,r:0},LIN],[kKatanya,kBantah,{cx:1500,cy:-160,z:1.2}],[kBantah,B2+.3,{z:1.45},oCub]]);
+ cam.cy-=8*pegas(T,kBantah,7,7);
+ return CS.dunia(CS.duniaJalan(T,{P,laju:0,belakang:blk,depan:tebe+nadia}),cam,P.langit[1])}
+const AT2=tebeAnimasi([{t:0,pose:'menjelaskan'}],{benih:9}), AT3=tebeAnimasi([{t:0,pose:'bangga'}],{benih:11});
+function setB2(T){ // format B: infografis polos gelap + penampang di tengah (ganti dengan penampang benda topik)
+ const u=T-B2, k=halus(lin(u,0,.8)), r=180+40*Math.sin(u*2.4);
+ let s=`<rect x="-2000" y="-2000" width="5000" height="5000" fill="${E.info}"/>`;
+ for(let x=-1000;x<2200;x+=120)s+=`<rect x="${x}" y="-1000" width="2" height="4000" fill="${E.info2}"/>`;
+ s+=`<circle cx="540" cy="900" r="${f1(r*k)}" fill="none" stroke="${E.teal}" stroke-width="10" stroke-dasharray="30 20" stroke-dashoffset="${f1(-u*80)}"/>`
+  +`<rect x="${f1(540-200*k)}" y="${f1(900-130*k)}" width="${f1(400*k)}" height="${f1(260*k)}" rx="30" fill="${E.krem}"/>`
+  +CS.tebeDi(AT2(T),820,1300,300,{cermin:true});
+ const cam=jalur(T,{cx:560,cy:960,z:1.12,r:0},[[B2,B3,{cx:540,z:1.0},LIN]]);
+ return CS.dunia(s,cam,E.info)}
+function setB3(T){ // kembali ke jalan: palang terbuka, Nadia paham
+ const nadia=CS.nadiaDi('paham',1640,60,330,{});
+ const tebe=CS.tebeDi(AT3(T),1230,60,330,{});
+ const cam=jalur(T,{cx:1450,cy:-160,z:1.3,r:0},[[B3,B3+6,{cx:1300,z:1.0},LIN]]);
+ return CS.dunia(CS.duniaJalan(T,{P,laju:60,belakang:palang(1500,1),depan:tebe+nadia}),cam,P.langit[1])}
+// transisi: 'dorong' (zoom masuk), 'geser' (whip pan), 'silang'; d 0,4–0,6 dtk di celah antar-kalimat
+const BABAK=[{a:0,f:setB1},{a:B2,f:setB2,tr:'dorong',d:.5},{a:B3,f:setB3,tr:'geser',d:.5}];
+
+// ===================== ISI 5: teks layar (chip bab, kata kunci besar, subtitle, efek kata) =====================
+const CHIP=[{a:0,b:kBantah-.06,lbl:'KATANYA',isi:['pakai ',['baterai']]},{a:kBantah-.06,b:B3-.06,lbl:'TERNYATA',isi:['tanpa ',['baterai']]},
+ {a:B3-.06,b:99,lbl:'BERIKUTNYA',isi:[['contoh']]}];
+const HDR=[[0,kBantah-.08,'KATANYA','ADA BATERAI?',E.kuning],[kBantah-.04,B2+1.2,'','BUKAN!',E.oranye]];
+const GRUP=CS.grup({ganti:{},gabung:[],tekan:['bekas.','gudang','nggak','muter','rantai']});
+const KATA=[['TIT!',760,980,.7,-.25,.8,E.krem,-6],['BRUK!',620,800,1,kBantah-.02,kBantah+.95,E.oranye,8]];
+
+// ===================== ISI 6: efek suara (aset/sfx/<nama>.wav; maks 4–6, mendarat di aksi) =====================
+const r2=x=>+x.toFixed(2);
+window.EFEK=[{t:0.02,sfx:'tit',vol:.3},{t:r2(kBantah),sfx:'dug',vol:.3},{t:r2(B2-.25),sfx:'whoosh',vol:.16},{t:r2(B3-.25),sfx:'wus',vol:.18}];
+
+// ===================== ISI 7: sampul (#sampul) = momen paling dramatis, teks ≤ 4 kata =====================
+function sampul(){
+ const T=3.2;const cam={cx:1500,cy:-200,z:1.35};
+ const v=CS.dunia(CS.duniaJalan(T,{P,belakang:palang(1500,.2)+ASET.mobil(1150,140,1,P,{warna:'#2E86C1'}),depan:CS.tebeDi(AT1(kBantah+.4),1230,60,330,{})}),cam,P.langit[1]);
+ return v+KS.vinyet(0,.5)+`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 170px/0.98 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${E.gelap};paint-order:stroke fill">CONTOH<br><span style="color:${E.kuning}">SAMPUL?</span></div>`}
+
+// ===================== TETAP: pasang =====================
+CS.pasang({BABAK,CHIP,HDR,GRUP,KATA,sampul,sisip:T=>'',vinyet:.2});
+</script></body></html>
