@@ -125,7 +125,7 @@ def main(folder):
         tabel = {}
         for baris in rt.splitlines():
             sel = [s.strip() for s in baris.strip().strip("|").split("|")]
-            if len(sel) >= 3 and re.fullmatch(r"K\d+", sel[0]):
+            if len(sel) >= 3 and re.fullmatch(r"K\d+[a-z]?", sel[0]):
                 tabel[sel[0]] = sel[2].strip("` ").upper()
         cek("K1 tabel klaim ada di riset.md", bool(tabel), f"{len(tabel)} klaim: " + ", ".join(f"{k}={v}" for k, v in list(tabel.items())[:6]))
         dipakai = [(i + 1, k) for i, a in enumerate(adegan) for k in (a.get("klaim") or [])]

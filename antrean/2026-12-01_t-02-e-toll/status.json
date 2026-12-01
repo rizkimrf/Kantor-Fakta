@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "produksi",
   "topik": "t 02 e-toll",
   "dibuat": "2026-12-01T09:58+08:00",
   "format": "shorts",
@@ -25,6 +25,20 @@
       "oleh": "Ken",
       "waktu": "2026-12-01T10:25+08:00",
       "catatan": "riset.md READY (Laras) + rencana_marketing.md & seo.md (Rudi, LANJUT). Ken memindahkan ke naskah."
+    },
+    {
+      "dari": "naskah",
+      "ke": "cek_fakta",
+      "oleh": "Putri",
+      "waktu": "2026-12-01T11:05+08:00",
+      "catatan": "naskah.json R0 + naskah_baca.txt + naskah_suara.txt. Format B, 9 adegan, 129 kata, perkiraan ±55 dtk (2,35 kata/dtk). Klaim hanya K1/K1b/K2/K3/K4/K5/K7 dari kalimat aman (K5 & K7 pakai 'bisa'; K6/K8/K9/K10 tidak dipakai). Bantah 'Bukan.' ±4,6 dtk, 'GERBANGNYA' ±5,3 dtk; pertanyaan kedua 'Terus, kartu ditekuk' ±55%; kejutan kedua kartu masuk-keluar SAMA; penutup janji T-06 sinyal penuh tapi lemot ('Itu besok'). cek_standar.py belum dijalankan Putri (tanpa akses shell) — dicek manual terhadap semua batas skrip; Ken menjalankan."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-01T10:55+08:00",
+      "catatan": "cek_fakta.md LULUS, cek_standar.py LULUS (parser K1b diperbaiki). Kiki: cetakan-shorts + aset-etoll.js; sampul teks jangan bertumpuk kotak lampu."
     }
   ],
   "masalah": null,
