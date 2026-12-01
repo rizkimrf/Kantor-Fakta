@@ -5,7 +5,7 @@
  *  ETOLL.C                                    palet
  *  gerbangTol(x,y,s,t,o)                      gerbang: pulau beton, kios, atap kanopi + tiang, tiang pembaca (kartu ditempel di sini),
  *                                             lampu lalu lintas, palang. o:{buka 0..1, lampu 0..1 (0 merah → 1 hijau), medan 0..1, kartu 0..1
- *                                             (kartu menempel di pembaca), atap:true, kanopiKiri, kanopiKanan}. Titik pembaca: ETOLL.titikPembaca(x,y,s)
+ *                                             (kartu menempel di pembaca), atap:true, kanopiKiri, kanopiKanan, kios:true, tiangAtap:true}. Titik pembaca: ETOLL.titikPembaca(x,y,s)
  *  pembaca(x,y,s,t,o)                         kotak pembaca kartu (layar polos + lampu kecil), o:{nyala 0..1, medan 0..1, kartu 0..1, ok 0..1}
  *  kartu(x,y,s,rot,t,o)                       kartu e-money generik 340x214 (pusat). o:{tembus 0..1 (penampang: kumparan antena + chip),
  *                                             nyala 0..1 (chip menyala), arus 0..1 (arus mengalir di kumparan), jawab 0..1 (kedip balasan/load modulation),
@@ -51,13 +51,13 @@
       g += `<rect x="${kiri}" y="-1100" width="${kanan - kiri}" height="28" fill="${C.PUTIH}"/>`;
       for (let xx = kiri + 120; xx < kanan; xx += 330) g += `<rect x="${xx}" y="-1066" width="190" height="110" rx="12" fill="${C.HIJAU2}"/>`; // panel polos (tanpa tulisan)
       for (let k = 0; k < 4; k++) g += `<circle cx="${f1(kiri + 200 + k * (kanan - kiri - 400) / 3)}" cy="-925" r="16" fill="${C.KUNING2}" opacity=".9"/>`;
-      g += `<rect x="-130" y="-930" width="60" height="930" fill="${C.BETON2}"/><rect x="-130" y="-930" width="16" height="930" fill="${C.PUTIH}" opacity=".35"/>`;
+      if (o.tiangAtap !== false) g += `<rect x="-130" y="-930" width="60" height="930" fill="${C.BETON2}"/><rect x="-130" y="-930" width="16" height="930" fill="${C.PUTIH}" opacity=".35"/>`;
     }
     // pulau beton bergaris oranye-putih
     g += `<rect x="-420" y="-46" width="620" height="60" rx="10" fill="${C.BETON}"/>`;
     for (let xx = -420; xx < 200; xx += 62) g += `<rect x="${xx}" y="-14" width="31" height="28" fill="${(xx / 62) % 2 ? C.ORANYE : C.PUTIH}"/>`;
-    // kios petugas
-    g += `<rect x="-380" y="-560" width="300" height="520" rx="18" fill="${C.KREM}"/><rect x="-360" y="-500" width="260" height="190" rx="12" fill="${C.HIJAUM}" opacity=".55"/>`
+    // kios petugas (o.kios:false bila menutupi mobil)
+    if (o.kios !== false) g += `<rect x="-380" y="-560" width="300" height="520" rx="18" fill="${C.KREM}"/><rect x="-360" y="-500" width="260" height="190" rx="12" fill="${C.HIJAUM}" opacity=".55"/>`
       + `<rect x="-400" y="-600" width="340" height="60" rx="14" fill="${C.HIJAU}"/><rect x="-380" y="-240" width="300" height="20" fill="${C.HIJAU2}" opacity=".4"/>`;
     // tiang pembaca + pembaca
     g += `<rect x="236" y="-560" width="48" height="520" rx="10" fill="${C.ABU}"/><rect x="236" y="-560" width="14" height="520" fill="${C.PUTIH}" opacity=".4"/>`;

@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "topik": "t 02 e-toll",
   "dibuat": "2026-12-01T09:58+08:00",
   "format": "shorts",
@@ -39,6 +39,18 @@
       "oleh": "Ken",
       "waktu": "2026-12-01T10:55+08:00",
       "catatan": "cek_fakta.md LULUS, cek_standar.py LULUS (parser K1b diperbaiki). Kiki: cetakan-shorts + aset-etoll.js; sampul teks jangan bertumpuk kotak lampu."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Kiki",
+      "waktu": "2026-12-01T10:40+08:00",
+      "catatan": "Produksi pertama dengan cetakan-shorts + aset-etoll.js. Suara sekali (Tebe Dakocan + Nadia Cahaya, eleven_v4, 949 huruf ≈ 493 kredit; sisa akun 20.620/40.000 = 51,6%), dipadatkan 59,4→55,9 dtk. final.mp4 57,4 dtk 14,9 MB; cek_mulus LULUS (putaran 2), cek_video LULUS. thumbnail.png = #sampul 'NYALANYA DARI MANA?' (latar hijau gelap, teks tidak di atas lampu). aset_manifest.md + SHA256 ditulis. Belum diunggah ke mana pun."
+    },
+    {
+      "waktu": "2026-12-01T12:45+08:00",
+      "oleh": "Ken",
+      "catatan": "review.md LULUS → QC Dimas; Rudi menyiapkan paket_unggah.md + unggah.json."
     }
   ],
   "masalah": null,
