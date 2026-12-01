@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "topik": "t 02 e-toll",
   "dibuat": "2026-12-01T09:58+08:00",
   "format": "shorts",
@@ -56,6 +56,18 @@
       "waktu": "2026-12-01T13:30+08:00",
       "siapa": "Rudi",
       "teks": "paket_unggah.md + unggah.json siap (YouTube/TikTok/IG/Facebook, label AI, komentar tersemat ke Cara Kerja Mal). Jadwal direvisi Rab 2 Des 18.30 WITA; T-06 ('Itu besok') harus bergeser ke Kam 3 Des. Tahap tidak diubah."
+    },
+    {
+      "waktu": "2026-12-01T14:00+08:00",
+      "oleh": "Dimas",
+      "catatan": "QC PASS (qc.md). SHA256 776bc7d2…2d360 dikunci. cek_mulus & cek_standar LULUS; fakta K1–K5,K7 sesuai riset, K6/K9/K10 tidak muncul; aset buatan tim, tanpa logo bank. 11 SFX = 9 momen, semua di jeda narasi (tidak mengganggu). Syarat: T-06 tayang Kam 3 Des (janji 'besok'), label AI dinyalakan saat unggah manual. Tahap tidak diubah (Ken)."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-02T00:25+08:00",
+      "catatan": "review Ken LULUS + QC Dimas PASS (SHA256 776bc7d2…). Slot Sel 1 Des terlewat (kuota mingguan habis saat QC); tayang Rab 2 Des 18.30, unggah manual Bos. T-06 digeser ke Kam 3 Des agar janji 'Itu besok' benar."
     }
   ],
   "masalah": null,
@@ -70,5 +82,24 @@
     "Bantah: di dalam kartu tidak ada baterai",
     "Cara kerja: mesin memancarkan medan magnet, gulungan kawat di kartu 'menyalakan' chipnya sesaat",
     "Pertanyaan kedua: kenapa kartu yang ditekuk sering tidak terbaca?"
-  ]
+  ],
+  "sha256_final": "776bc7d24e7460a2afea03259d4f6155d7dac04e9959a9817a52e352edc2d360",
+  "video_asset_id": "8cc2a17a3f3d4daa7c0b770370ae1c49",
+  "video_url": "/_blob/8cc2a17a3f3d4daa7c0b770370ae1c49",
+  "thumb_asset_id": "23f46c7e20590d461d4375cf9530c9ad",
+  "thumb_url": "/_blob/23f46c7e20590d461d4375cf9530c9ad",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  }
 }
