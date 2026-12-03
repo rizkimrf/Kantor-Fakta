@@ -1,0 +1,27 @@
+{
+  "tahap": "ide",
+  "topik": "t 06 sinyal penuh lemot",
+  "dibuat": "2026-12-03T09:55+08:00",
+  "format": "shorts",
+  "riwayat": [
+    {
+      "waktu": "2026-12-03T09:55+08:00",
+      "siapa": "Ken",
+      "teks": "Folder dibuat dari usulan T-06_sinyal-penuh-lemot (disetujui Bos, produksi Kam 3 Des). Judul usulan: 'Sinyal penuh, kok internet lemot?'. Format B Katanya vs Ternyata 55–75 dtk, Tebe + Nadia. Menepati janji seri e-toll ('Itu besok', tayang Rab 2 Des). Unggah manual Bos, tayang Kam 3 Des 18.30."
+    }
+  ],
+  "masalah": null,
+  "usulan_id": "T-06_sinyal-penuh-lemot",
+  "format_resep": "katanya-vs-ternyata",
+  "pilar": "Benda & kebiasaan sehari-hari",
+  "jadwal_tayang": "2026-12-03T18:30:00+08:00",
+  "agen": null,
+  "unggah_manual_bos": true,
+  "garis_besar": [
+    "Frame 0: garis sinyal penuh, video muter terus",
+    "Bantah: garis sinyal = seberapa kuat suara tower terdengar, bukan seberapa lebar jalannya",
+    "Cara kerja: satu tower dibagi ke semua HP di sekitarnya; ramai = jatah tiap HP mengecil",
+    "Pertanyaan kedua: kenapa jam 3 pagi internet terasa ngebut?"
+  ],
+  "catatan_bos": null
+}

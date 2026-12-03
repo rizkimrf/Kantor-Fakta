@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "tayang",
   "topik": "t 02 e-toll",
   "dibuat": "2026-12-01T09:58+08:00",
   "format": "shorts",
@@ -68,6 +68,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-02T00:25+08:00",
       "catatan": "review Ken LULUS + QC Dimas PASS (SHA256 776bc7d2…). Slot Sel 1 Des terlewat (kuota mingguan habis saat QC); tayang Rab 2 Des 18.30, unggah manual Bos. T-06 digeser ke Kam 3 Des agar janji 'Itu besok' benar."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-03T09:50+08:00",
+      "catatan": "Bos menyetujui (1 Des 16.11 UTC) dan mengunggah manual YouTube, TikTok, Instagram, Facebook pada 2 Des. ID YouTube diisi statistik_youtube.py sesi 18.17."
     }
   ],
   "masalah": null,
@@ -90,16 +97,25 @@
   "thumb_url": "/_blob/23f46c7e20590d461d4375cf9530c9ad",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-02T09:50:40.918Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-02T09:52:37.600Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-02T09:47:44.907Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-02T09:47:46.173Z"
     }
-  }
+  },
+  "catatan_bos": null
 }
