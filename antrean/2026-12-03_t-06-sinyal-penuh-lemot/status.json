@@ -37,7 +37,7 @@
       "teks": "paket_unggah.md + unggah.json selesai (YouTube, TikTok, Instagram, Facebook; semua catatan 'unggah manual'; jadwal Jum 4 Des 18.30; label AI nyala; komentar tersemat ke Mal _pFEeaSRUeo). Dicocokkan dengan naskah.json final: tanpa klaim di luar K1/K2. Janji seri T-01 selang bensin = Sab 5 Des. Tahap tidak diubah."
     },
     {
-      "waktu": "2026-12-04T15:35+08:00",
+      "waktu": "2026-12-04T13:30+08:00",
       "siapa": "Kiki",
       "teks": "Produksi selesai dari cetakan Shorts: suara SEKALI (eleven_v4, 866 huruf ≈ 450 kredit, 55,4 dtk; 'REBUTAN' terucap 7,6 dtk, di atas target 6,0 — tidak dibuat ulang), aset baru studio-aset/aset-sinyal.js (konser, tower, HP, gelas es teh + sedotan, truk tower, kamar jam 3, bola dunia + grafik, pom bensin; tercatat di katalog-aset.md), final.mp4 56,7 dtk 17,7 MB, cek_mulus LULUS (putaran 2), cek_video LULUS, sampul 'KOK MUTER TERUS?', aset_manifest.md. SHA256 4c9d533f…. Tahap produksi -> review."
     },
@@ -45,6 +45,11 @@
       "waktu": "2026-12-04T13:35+08:00",
       "oleh": "Ken",
       "catatan": "review.md LULUS (cek_video, cek_mulus putaran 2, sampul beda). Diserahkan ke QC Dimas."
+    },
+    {
+      "waktu": "2026-12-04T16:10+08:00",
+      "siapa": "Dimas",
+      "teks": "QC REVISI (ke-1) untuk render SHA256 4c9d533f…: cek_standar GAGAL D2 tempo 2,04 kata/dtk (<2,2) pada final.mp4 (review.md menulis LULUS). Perbaikan tanpa suara baru: rapatkan jeda ke 0,12 dtk + buang 'atau tempat wisata' & 'Towernya sama persis.' → 110 kata/±49,3 dtk = 2,23. Juga: 0–2,7 dtk nyaris diam, K4 butuh sumber ke-2 selain Opensignal, catatan sampul di paket_unggah salah, teras-malam.wav belum di SUMBER.md. Fakta, hak aset, label AI, kepatuhan: CLEAR. Tahap tidak diubah."
     }
   ],
   "masalah": null,
