@@ -15,7 +15,7 @@ Kamu pernah sinyal penuh tapi video muter terus? Tulis di komentar.
 #Shorts #Internet #TernyataBegitu
 ```
 Tag: sinyal penuh tapi internet lemot, sinyal full internet lemot, kenapa internet lemot padahal sinyal full, kenapa internet lemot saat ramai, kenapa jam 3 pagi internet ngebut, cara kerja sinyal HP, tower BTS, ternyata begitu
-Sampul: frame 0 "KOK MUTER TERUS?" (thumbnail.png sama, dipakai bila YouTube menerima sampul khusus).
+Sampul: unggah `thumbnail.png` sebagai sampul khusus ("KOK MUTER TERUS?"). Frame 0 video bertuliskan "SINYAL PENUH, KOK LEMOT?" — bila sampul khusus Shorts belum tersedia di akun, pilih frame sampul dari editor YouTube.
 Cadangan uji judul (bila 72 jam < median): Sinyal full tapi internet lemot, kenapa sih? (41 huruf).
 
 ### Komentar tersemat (akun channel, Bos manual, YouTube saja)
@@ -27,18 +27,18 @@ Di YouTube Studio pasang "Video terkait" Shorts ini ke "Cara Kerja Mal: Gimana K
 
 ## TikTok (kata kunci di awal, tanpa ajakan pindah platform)
 Sinyal penuh tapi internet lemot? Ini alasannya. Kirim ke yang langganan bilang "providernya jelek" #sinyal #internetlemot #caraKerja #TernyataBegitu
-Teks sampul = frame 0 "KOK MUTER TERUS?". Label "Konten buatan AI" nyala. Caption disalin dari sini (API inbox tidak membawa caption). Komentar tersemat: tanpa tautan, hanya pertanyaan pengalaman.
+Sampul: pilih `thumbnail.png` ("KOK MUTER TERUS?") sebagai sampul/cover. Label "Konten buatan AI" nyala. Caption disalin dari sini (API inbox tidak membawa caption). Komentar tersemat: tanpa tautan, hanya pertanyaan pengalaman.
 
 ## Instagram Reels (tanpa ajakan pindah platform)
 Sinyal penuh tapi video muter terus? Ternyata garis itu bukan ukuran kecepatan.
 Simpan buat jawab teman yang nanya, dan kirim ke yang selalu salahin provider.
 Kamu pernah mengalaminya di tempat ramai?
 #sinyal #internetlemot #ternyatabegitu #faktaunik #caraKerja
-Teks sampul = frame 0. Nyalakan "Label AI" manual.
+Sampul: pakai `thumbnail.png` ("KOK MUTER TERUS?") sebagai cover. Nyalakan "Label AI" manual.
 
 ## Facebook (Halaman)
 Sinyal penuh tapi video muter terus? Ternyata garis sinyal bukan ukuran kecepatan. Kamu pernah mengalaminya di tempat ramai? #internetlemot #faktaunik #TernyataBegitu
-Teks sampul = frame 0. Nyalakan label AI bila tersedia.
+Sampul: pakai `thumbnail.png` ("KOK MUTER TERUS?") sebagai cover. Nyalakan label AI bila tersedia.
 
 ## Jam tayang
 18.30 WITA semua platform, Jumat 4 Des (dugaan, belum ada data jam sendiri). Setelah tayang: balas komentar jam pertama; ukur "tetap menonton" 24 jam (R2, target >= 80%).
