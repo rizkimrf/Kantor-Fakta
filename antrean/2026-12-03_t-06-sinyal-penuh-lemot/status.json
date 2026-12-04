@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "topik": "t 06 sinyal penuh lemot",
   "dibuat": "2026-12-03T09:55+08:00",
   "format": "shorts",
@@ -60,6 +60,18 @@
       "waktu": "2026-12-04T16:56+08:00",
       "siapa": "Kiki",
       "teks": "Catatan urutan riwayat (temuan QC Dimas no. 6): entri produksi Kiki 13.30 & review Ken 13.35 tercatat di bawah paket Rudi 15.00; urutan kerja yang benar: cek_fakta Ken 14.05 → produksi Kiki → review Ken → QC Dimas 16.10. Jam pada kedua entri itu tidak dapat dipastikan ulang, jadi entri lama dibiarkan (catatan sejarah) dan diluruskan di sini."
+    },
+    {
+      "waktu": "2026-12-04T17:20+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ULANG PASS untuk render SHA256 4b267cac…051d (49,9 dtk): cek_standar LULUS (D2 2,20 tepat batas), cek_mulus LULUS, naskah_suara = audio 110/110 kata, frame 0 bergerak, 'rebutan' 6,76 dtk, sambungan potongan 25,6/39,7/5,4 dtk tanpa klik/sisa suku kata (analisis spektrum, BELUM didengar telinga — Ken/Bos dengarkan saat pratinjau), K4 dua lembaga, paket sampul & SUMBER.md beres. Kepatuhan CLEAR. Tahap tidak diubah."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-04T14:20+08:00",
+      "catatan": "review Ken LULUS + QC ulang Dimas PASS (SHA256 4b267cac…051d). Tayang Jum 4 Des 18.30, unggah manual Bos."
     }
   ],
   "masalah": null,
@@ -75,5 +87,9 @@
     "Cara kerja: satu tower dibagi ke semua HP di sekitarnya; ramai = jatah tiap HP mengecil",
     "Pertanyaan kedua: kenapa jam 3 pagi internet terasa ngebut?"
   ],
-  "catatan_bos": null
+  "catatan_bos": null,
+  "video_asset_id": "9145b48c7f1cc5933cf097b3833a3094",
+  "video_url": "/_blob/9145b48c7f1cc5933cf097b3833a3094",
+  "thumb_asset_id": "5adfb5d39c7d423b9d99554ac351a94c",
+  "thumb_url": "/_blob/5adfb5d39c7d423b9d99554ac351a94c"
 }
