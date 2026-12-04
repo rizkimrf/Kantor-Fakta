@@ -1,3 +1,9 @@
+# Aturan dari peta retensi — Jum 4 Des 2026 (Ken)
+Sumber: `antrean/2026-11-30_s-1-eskalator/peta_retensi.md` (YouTube IX4P8r04OV0, akhir 57%, skor 0,85 di atas rata-rata). E-toll & Mal: kurva belum tersedia.
+1. Kalimat pertama = kejadian yang sedang terlihat di layar, bukan pengandaian "Kalo kamu…" (bocor −10,8 poin di 0:02).
+2. Tanpa kalimat "selamat/nah, kamu baru…" sebelum akhir — terdengar seperti penutup (bocor −5,8 poin di 0:51–0:54). Setelah jawaban terakhir ≤ 4 dtk sampai selesai.
+Catatan: evaluasi harian 18.17 belum berjalan sejak 29 Nov (harian.md tidak diperbarui) — dilaporkan ke Bos.
+
 # Evaluasi harian — Min 29 Nov 2026, 18.19 WITA (Rudi; diperiksa Ken)
 Sumber: `scripts/statistik_youtube.py` (YouTube Data + **Analytics kini OK**, snapshot 10.19 UTC; % ditonton & subscriber telat ±2 hari) + `scripts/statistik_sosial.py` (**TikTok kini OK**: 26 video, 17 cocok folder). Instagram: UNKNOWN (IG_USER_ID tidak dikenali sebagai akun IG). Facebook: daftar Reels terbaca, insight belum (izin pages_read_engagement).
 Pengganggu: Rem motor, Jari keriput, Barcode **diiklankan 27 Nov–1 Des** → di luar median. Jam tayang lama berbeda-beda (13.00/18.00/19.45). Layar HP (T-07) baru ±1 jam tayang (unggah manual Bos ±17.30 WITA). Kedutan belum terlihat di TikTok (mungkin masih di inbox).

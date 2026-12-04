@@ -98,8 +98,10 @@
   "terbit": {
     "youtube": {
       "catatan": "unggah manual",
-      "id": "manual",
-      "waktu": "2026-12-02T09:50:40.918Z"
+      "id": "hKuN0M6Hhh0",
+      "waktu": "2026-12-02T09:50:40.918Z",
+      "url": "https://youtube.com/shorts/hKuN0M6Hhh0",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "catatan": "unggah manual",
@@ -117,5 +119,15 @@
       "waktu": "2026-12-02T09:47:46.173Z"
     }
   },
-  "catatan_bos": null
+  "catatan_bos": null,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-04T05:06+00:00",
+      "video_id": "hKuN0M6Hhh0",
+      "umur_jam": 43.3,
+      "views": 1180,
+      "likes": 9,
+      "komentar": 0
+    }
+  }
 }
