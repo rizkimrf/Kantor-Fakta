@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "pilih",
   "topik": "t 06 sinyal penuh lemot",
   "dibuat": "2026-12-03T09:55+08:00",
   "format": "shorts",
@@ -13,6 +13,11 @@
       "waktu": "2026-12-03T10:20+08:00",
       "siapa": "Rudi",
       "teks": "rencana_marketing.md + seo.md selesai: LANJUT 17/20. Judul 'Sinyal penuh, kok internet lemot?', sampul 'KOK MUTER TERUS?' (malam, ungu/magenta/kuning, beda dari e-toll & eskalator), penutup janji seri T-01 selang pom bensin, komentar tersemat ke Mal (_pFEeaSRUeo). Tahap tidak diubah."
+    },
+    {
+      "waktu": "2026-12-03T11:00+08:00",
+      "siapa": "Laras",
+      "teks": "riset.md READY: 9 klaim (K1-K9), skor Faktor Ternyata 9/10. Klaim inti K1 garis=kekuatan bukan kecepatan, K2 tower dibagi banyak HP, K3 tempat ramai, K6 operator tambah BTS bergerak: VERIFIED. K4 jam sepi lebih kencang hanya data luar negeri (PARTIALLY), K5 backhaul & K7 angka Nataru sebaiknya tidak dipakai. Situs penerbit tidak bisa dibuka langsung, bukti dari hasil pencarian. Tahap ide -> pilih (seo.md sudah ada)."
     }
   ],
   "masalah": null,
