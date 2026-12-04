@@ -122,7 +122,7 @@
           const hx = 34 + Math.sin(t * 2 + xx) * 4, hy = -96;
           s += `<path d="M26 60 L${f1(hx)} ${f1(hy + 20)}" stroke="${warna}" stroke-width="22" stroke-linecap="round"/>`;
           s += `<rect x="${f1(hx - 15)}" y="${f1(hy - 26)}" width="30" height="52" rx="6" fill="${C.GELAP}"/><rect x="${f1(hx - 11)}" y="${f1(hy - 21)}" width="22" height="42" rx="3" fill="${C.LAYAR2}"/>`;
-          if (mu > 0.01) s += spinner(hx, hy, 7, t + xx * 0.01, mu);
+          if (mu > 0.01) s += spinner(hx, hy, 9, t + xx * 0.01, mu);
           if ((o.bar ?? 0) > 0) for (let i = 0; i < 4; i++) s += `<rect x="${f1(hx + 1 + i * 3)}" y="${f1(hy - 17 - i * 2)}" width="2" height="${3 + i * 2}" fill="${C.KUNING}"/>`;
           s += `<rect x="${f1(hx - 26)}" y="${f1(hy - 40)}" width="52" height="80" rx="14" fill="${C.LAYAR2}" opacity="${(0.18 + 0.1 * Math.sin(t * 3 + xx)).toFixed(2)}"/>`;
           hpTitik.push([xx + hx * sc, yy + bob + hy * sc, sc]);
