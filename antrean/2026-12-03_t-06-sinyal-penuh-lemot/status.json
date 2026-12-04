@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "topik": "t 06 sinyal penuh lemot",
   "dibuat": "2026-12-03T09:55+08:00",
   "format": "shorts",
@@ -35,6 +35,16 @@
       "waktu": "2026-12-04T15:00+08:00",
       "siapa": "Rudi",
       "teks": "paket_unggah.md + unggah.json selesai (YouTube, TikTok, Instagram, Facebook; semua catatan 'unggah manual'; jadwal Jum 4 Des 18.30; label AI nyala; komentar tersemat ke Mal _pFEeaSRUeo). Dicocokkan dengan naskah.json final: tanpa klaim di luar K1/K2. Janji seri T-01 selang bensin = Sab 5 Des. Tahap tidak diubah."
+    },
+    {
+      "waktu": "2026-12-04T15:35+08:00",
+      "siapa": "Kiki",
+      "teks": "Produksi selesai dari cetakan Shorts: suara SEKALI (eleven_v4, 866 huruf ≈ 450 kredit, 55,4 dtk; 'REBUTAN' terucap 7,6 dtk, di atas target 6,0 — tidak dibuat ulang), aset baru studio-aset/aset-sinyal.js (konser, tower, HP, gelas es teh + sedotan, truk tower, kamar jam 3, bola dunia + grafik, pom bensin; tercatat di katalog-aset.md), final.mp4 56,7 dtk 17,7 MB, cek_mulus LULUS (putaran 2), cek_video LULUS, sampul 'KOK MUTER TERUS?', aset_manifest.md. SHA256 4c9d533f…. Tahap produksi -> review."
+    },
+    {
+      "waktu": "2026-12-04T13:35+08:00",
+      "oleh": "Ken",
+      "catatan": "review.md LULUS (cek_video, cek_mulus putaran 2, sampul beda). Diserahkan ke QC Dimas."
     }
   ],
   "masalah": null,

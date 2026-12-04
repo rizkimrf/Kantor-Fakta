@@ -1,0 +1,256 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- T-06 Sinyal penuh, kok internet lemot? (format B "Katanya vs Ternyata", Tebe + Nadia) — Kiki, 4 Des 2026. Dibuat dari studio-aset/cetakan-shorts (HEMAT KUOTA).
+     Semua waktu dari audio/waktu_kata.json (narasi SEKALI, 55,4 dtk). Palet malam ungu + magenta + kuning (tanpa hijau/teal).
+     Dunia konser malam (HP Tebe garis penuh + loading → Nadia "provider jelek" → garis kuning dari semua HP ke SATU tower) → infografis HP besar
+     (garis = kuat nangkep, speedometer loyo) → konser: tower jadi gelas es teh, sedotan dari semua HP, isinya turun, sedotan Tebe tinggal tetes →
+     pantai senja: garis penuh tapi lautan loading → truk tower keliling, video jalan lagi → kamar jam 3 → bola dunia + grafik puncak dini hari →
+     kompleks rumah tidur: tower sama → gelas, sedotan lain tidur, Tebe menyeruput sendiri, Nadia "Ooh…" → pom bensin (janji seri).
+     Sampul terpisah: visual/video.html#sampul ("KOK MUTER TERUS?"). Outro = ikon YouTube kecil + "Ternyata Begitu". -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/tokoh-nadia.js"></script>
+<script src="../../../studio-aset/aset-set.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<script src="../../../studio-aset/cetakan-shorts/cetakan.js"></script>
+<script src="../../../studio-aset/aset-sinyal.js"></script>
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#140B2B}
+.abs{position:absolute}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+// ===================== TETAP (jangan diubah) =====================
+const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS;
+const {f1,jalur,pegas,kick,sentak,LIN}=CS;
+
+// ===================== ISI 1: waktu & musik =====================
+const {KK,M,S,cel,AKHIR}=CS.mulai({musik:'teras-malam',ekor:1.3,cadangan:55.4});
+
+// ===================== ISI 2: tema (ungu malam + magenta + kuning) =====================
+CS.tema({aksen:'#D6338A',label:'#FFC93C',labelTeks:'#1E1033',gelap:'#1E1033',gelapRGB:'30,16,51',nadia:'#FF8A3D',nadiaTeks:'#FFD7B8'});
+const X=SINYAL, XC=X.C;
+const E={kuning:'#FFC93C',oranye:'#FF8A3D',merah:'#FF4D5E',magenta:'#FF6FB5',krem:'#FFF4DC',gelap:'#1E1033',bg:'#25123F',bg2:'#331A55'};
+
+// ===================== ISI 3: kunci waktu =====================
+const kPenuh=M(1),kLemot=M(4),kKok=M(5),kPasti=M(7),kJelek=M(9),kBukan=M(10),kTawer=M(11),kRebut=M(12),kGaris=M(13),kKuat=M(18),kBukan2=M(22),kKenceng=M(24),
+ kMasalah=M(26),kSatu=M(27),kSemua=M(31),kKayak=M(35),kGelas=M(37),kSedot=M(40),kMakin=M(42),kJatah=M(46),kKecil=M(50),kPantes=M(51),kKonser=M(53),
+ kGaris2=M(57),kMuter=M(62),kMakanya=M(64),kLibur=M(66),kTower2=M(70),kKeliling=M(71),kNambah=M(73),kTerus=M(75),kPagi=M(79),kNgebut=M(81),
+ kDi=M(82),kUkur=M(86),kDini=M(88),kKencang=M(91),kSama=M(92),kBeda=M(95),kTidur=M(100),kEs=M(101),kSendiri=M(105),kOoh=M(106),kBesok=M(109),kSelang=M(110),kPenuh2=M(115);
+const B2=cel(13), B3=cel(26), B4=cel(54), B5=cel(75), B6=cel(82), B7=cel(92), B8=cel(109);
+
+// ===================== ISI 4: set & babak =====================
+// pose tambahan (angka saja, bentuk Tebe tidak berubah)
+function campurPose(p,o,k){if(k<=0.001)return p;const q=Object.assign({},p);for(const key in o){const v=o[key];if(typeof v==='number')q[key]=lerp(p[key]??0,v,k);else if(Array.isArray(v))q[key]=[lerp(p[key][0],v[0],k),lerp(p[key][1],v[1],k)];else if(k>.5)q[key]=v}return q}
+const ANGKAT={tanganN:[345,85],tekukN:1,bentukN:'kepal'};
+const NYEDOT={mataBuka:.12,mataSenyum:0,mulutBuka:.12,mulutLebar:.02,senyum:-.2,pipi:1,alisK:.9,alisN:.9,alisMiringK:.7,alisMiringN:.7};
+const SRUPUT={mataSenyum:1,mulutBuka:.1,mulutLebar:.04,senyum:.3,pipi:.95};
+const tangan=(p,cx,y,w)=>CS.titikTebe(p.tanganN[0],p.tanganN[1],cx,y,w);
+const mulutTebe=(p,cx,y,w)=>CS.titikTebe(200,244+(p.kepalaAngguk||0),cx,y,w);
+const titikNadia=(px,py,cx,yKaki,w)=>{const cy=yKaki-0.605*w,h=w*1.3;return[cx-w/2+px*w/400,cy-h/2+py*w/400]};
+
+// ---------- DUNIA KONSER (B1, B3): tanah y=0, panggung x 500–1700, tower x 2300 ----------
+const TX=2300, TS=1.4, PUN=X.puncakTower(TX,TS);
+const TBX=1100, TBY=560, TBW=330, NDX=1390, NDY=560, NDW=320;
+const GS=1.5, MG=X.mulutGelas(TX,0,GS);
+function konser(T,st){
+ let s=X.langit(-1600,-3400,5600,3400,T,{benih:3});
+ s+=X.panggung(500,1200,T,{diam:st.diam||0,tBeku:st.tBeku||0});
+ const tw=st.tower??1; if(tw>0.01)s+=`<g transform="translate(${TX} 0) scale(${f1(1+.0*(1-tw))} ${(tw).toFixed(3)}) translate(${-TX} 0)" opacity="${cl(tw*1.5).toFixed(3)}">${X.tower(TX,TS,T,{gelombang:st.gelombang||0})}</g>`;
+ if((st.gelas||0)>0.01)s+=`<g transform="translate(${TX} 0) scale(${(.6+.4*halus(st.gelas)).toFixed(4)}) translate(${-TX} 0)">${X.gelas(TX,0,GS,T,{isi:st.isi??.9,a:cl(st.gelas*1.4)})}</g>`;
+ s+=`<rect x="-1600" y="0" width="5600" height="2400" fill="#1A0E30"/>`;
+ const kr=X.kerumunan(-700,3100,330,T,{baris:3,benih:21,angkat:.6,muter:st.muter||0,bar:st.bar||0});
+ // garis "rebutan" dari setiap HP ke puncak tower
+ const gr=st.garis||0; let lg='';
+ if(gr>0.01)kr.hp.forEach(([x,y],i)=>{const k=halus(cl(gr*1.6-(i%9)*.07));if(k<=0.01)return;const ex=lerp(x,PUN[0],k),ey=lerp(y,PUN[1],k);
+  lg+=`<path d="M${f1(x)} ${f1(y)} L${f1(ex)} ${f1(ey)}" stroke="${E.kuning}" stroke-width="${f1(4+2*Math.sin(T*6+i))}" opacity="${(.75*(st.garisA??1)).toFixed(2)}" stroke-linecap="round"/>`});
+ // sedotan dari HP ke gelas
+ let sd=''; const sdA=st.sedotan||0;
+ if(sdA>0.01)kr.hp.forEach(([x,y],i)=>{const urut=(i*7)%kr.hp.length/kr.hp.length, muncul=i%2===0?sdA:cl(st.tambah||0)*sdA;const k=halus(cl(muncul*1.5-urut*.5));if(k<=0.01)return;
+  const mx=MG[0]-MG[2]*.42+((i*53)%100)/100*MG[2]*.84, my=MG[1]+30;const ex=lerp(x,mx,k),ey=lerp(y,my,k);
+  sd+=X.sedotan(x,y-20,ex,ey,T,{alir:(st.alir??0)*k,lebar:12,warna:i%3?XC.MAGENTA2:E.kuning,a:st.sdRedup??1})});
+ s+=kr.svg+lg+sd+(st.depan||'');
+ return CS.dunia(s,st.cam,'#140B2B')}
+
+// ===== BABAK 1: konser — frame 0 HP Tebe garis penuh + loading → Nadia "provider jelek" → "Bukan. Towernya REBUTAN." =====
+const AT1=tebeAnimasi([{t:0,pose:'curiga'},{t:kKok-.1,pose:'bingung',transisi:.3},{t:kPasti+.2,pose:'kaget',transisi:.2},{t:kBukan,pose:'menjelaskan',transisi:.3}],{benih:5});
+function setB1(T){
+ const ang=1-halus(lin(T,kPasti-.1,kPasti+.3)); // tangan Tebe turun setelah HP direbut
+ const p=campurPose(AT1(T),ANGKAT,ang);
+ const [hx,hy]=tangan(p,TBX,TBY,TBW);
+ // HP: di tangan Tebe → direbut Nadia (tangan "yakin" ke atas), digoyang-goyang, membeku saat "Bukan"
+ const rb=halus(lin(T,kPasti-.05,kPasti+.4));
+ const [nx,ny]=titikNadia(330,230,NDX,NDY,NDW);
+ const goy=T<kBukan?Math.sin((T-kPasti)*14)*halus(lin(T,kPasti+.3,kPasti+.6)):0;
+ const px=lerp(hx+12,nx+6,rb)+goy*26, py=lerp(hy-82,ny-80,rb)-90*Math.sin(Math.PI*rb)+Math.abs(goy)*-14;
+ const phone=X.hp(px,py,.8,T,{bar:4,muter:1,cahaya:1,rot:lerp(-6,8,rb)+goy*14});
+ const ne=T<kBukan-.05?{e:T<kPasti-.15?'senang':'yakin'}:CS.ngadu(T,'yakin','kaget',kBukan-.05,.16);
+ const nadia=CS.nadiaDi(ne.e,NDX,NDY,NDW,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),rot:3*pegas(T,kBukan,6,5)});
+ const tebe=CS.tebeDi(p,TBX,TBY,TBW,{});
+ const cam=jalur(T,{cx:1185,cy:240,z:2.35,r:-1},[[0,kLemot,{cx:1180,cy:250,z:2.2,r:0},LIN],[kKok-.25,kPasti,{cx:1210,cy:220,z:1.55}],[kPasti,kBukan,{cx:1290,cy:190,z:1.45},LIN],
+  [kBukan-.05,kBukan+.25,{z:1.62},oCub],[kTawer-.05,kTawer+.75,{cx:1700,cy:-560,z:.62}],[kTawer+.75,B2+.3,{cx:1740,cy:-600,z:.58},LIN]]);
+ cam.cy-=8*pegas(T,kBukan,7,7);
+ const gr=lin(T,kTawer+.1,kRebut+.5);
+ return konser(T,{cam,diam:halus(lin(T,kBukan-.05,kBukan+.1))*(1-halus(lin(T,kTawer,kTawer+.4))),tBeku:kBukan,garis:gr,gelombang:gr,depan:tebe+nadia+phone})}
+
+// ===== BABAK 2: infografis — garis sinyal = seberapa KUAT nangkep, bukan seberapa KENCENG =====
+const AT2=tebeAnimasi([{t:0,pose:'menjelaskan'},{t:kKuat,pose:'bangga',transisi:.3},{t:kBukan2,pose:'curiga',transisi:.3},{t:kKenceng+.3,pose:'angkatBahu',transisi:.35}],{benih:9});
+function latarInfo(T,w){let s=`<rect x="-2000" y="-2000" width="5200" height="6000" fill="${w||E.bg}"/>`;for(let x=-1000;x<2200;x+=120)s+=`<rect x="${x}" y="-1200" width="2" height="4400" fill="${E.bg2}"/>`;for(let y=-1200;y<3200;y+=120)s+=`<rect x="-1200" y="${y}" width="4400" height="2" fill="${E.bg2}"/>`;return s}
+const tebeLayar=(p,x=540,w=210,o={})=>`<svg class="abs" width="1080" height="1920" style="left:0;top:0;overflow:visible">${CS.tebeDi(p,x,1300,w,o)}</svg>`;
+function setB2(T){
+ let s=latarInfo(T);
+ const bar=4*halus(lin(T,kGaris+.2,kKuat+.4));
+ s+=`<g transform="translate(170 1250)">${X.tower(0,.72,T,{gelombang:.9})}</g>`;
+ // gelombang dari tower ke HP (titik kuning berjalan)
+ const gk=halus(lin(T,B2,B2+.6));
+ for(let i=0;i<6;i++){const ph=(T*.9+i/6)%1,x=lerp(190,520,ph),y=lerp(560,820,ph);s+=`<path d="M${f1(x)} ${f1(y-40)} q30 40 0 80" fill="none" stroke="${E.kuning}" stroke-width="12" stroke-linecap="round" opacity="${(gk*.9*Math.sin(Math.PI*ph)).toFixed(2)}"/>`}
+ const sp=halus(lin(T,kBukan2-.1,kBukan2+.4)), jr=.65-.55*halus(lin(T,kKenceng-.2,kKenceng+.5))+.04*Math.sin(T*9)*sp;
+ s+=X.hp(640,880,2.3,T,{bar,muter:halus(lin(T,kKenceng,kKenceng+.4)),cahaya:1,speedo:sp,jarum:jr});
+ if(T>kKuat-.1&&T<kBukan2)s+=`<rect x="${640+12*2.3-14}" y="${880-94*2.3}" width="${f1(48*2.3)}" height="${f1(40*2.3)}" rx="18" fill="none" stroke="${E.kuning}" stroke-width="8" opacity="${(halus(lin(T,kKuat-.1,kKuat+.2))*(1-halus(lin(T,kBukan2-.3,kBukan2)))).toFixed(2)}"/>`;
+ const cam=jalur(T,{cx:560,cy:960,z:1.12,r:0},[[B2,kKuat,{cx:600,cy:880,z:1.2},LIN],[kBukan2-.1,kKenceng,{cx:640,cy:980,z:1.32}],[kKenceng,B3+.3,{cx:640,cy:990,z:1.38},LIN]]);
+ cam.cy+=6*pegas(T,kBukan2,7,7);
+ return CS.dunia(s,cam,E.bg)+tebeLayar(AT2(T),805,180,{cermin:true})}
+
+// ===== BABAK 3: konser — satu tower dipakai semua HP → gelas es teh, sedotan rame-rame, jatah Tebe makin kecil → "Pantesan" =====
+const AT3=tebeAnimasi([{t:0,pose:'menjelaskan'},{t:kKayak,pose:'semangat',transisi:.3},{t:kMakin,pose:'penasaran',transisi:.3},{t:kPantes,pose:'kaget',transisi:.18,tanda:'!'}],{benih:12});
+function setB3(T){
+ const morph=halus(lin(T,kKayak-.1,kGelas+.3));
+ const p0=AT3(T), ny=halus(lin(T,kJatah-.2,kJatah+.2))*(1-halus(lin(T,kPantes-.1,kPantes+.1)));
+ const p=campurPose(campurPose(p0,ANGKAT,(1-halus(lin(T,kKayak,kKayak+.4)))*0),NYEDOT,ny);
+ const isi=lerp(.92,.62,halus(lin(T,kSedot,kSedot+1.2)))-.32*halus(lin(T,kMakin,kKecil+.3));
+ const [mx,my]=mulutTebe(p,TBX,TBY,TBW);
+ const sdA=halus(lin(T,kGelas,kSedot))*(1-halus(lin(T,kPantes,kPantes+.5)));
+ const alirT=lerp(1,.08,halus(lin(T,kJatah,kKecil)));
+ const tebeSd=sdA>0.01?X.sedotan(MG[0]-80,MG[1]+40,lerp(MG[0]-80,mx+6,sdA),lerp(MG[1]+40,my-2,sdA),T,{alir:halus(lin(T,kSedot,kSedot+.3))*alirT,lebar:16,warna:E.kuning}):'';
+ // tetes terakhir di ujung sedotan Tebe saat "makin kecil"
+ const tts=ny>0.1?`<circle cx="${f1(mx+6)}" cy="${f1(my-12+((T*2)%1)*-30)}" r="7" fill="${XC.TEH2}" opacity="${(ny*.9).toFixed(2)}"/>`:'';
+ const tebe=CS.tebeDi(p,TBX,TBY,TBW,{});
+ const nadia=CS.nadiaDi('kaget',NDX,NDY,NDW,{a:1-halus(lin(T,B3,B3+.6))});
+ const cam=jalur(T,{cx:1760,cy:-620,z:.58,r:0},[[B3,kSatu,{cx:1720,cy:-560,z:.62},LIN],[kSatu,kSemua+.6,{cx:1500,cy:-420,z:.6}],[kKayak-.1,kGelas+.4,{cx:2080,cy:-480,z:.62}],
+  [kGelas+.4,kMakin,{cx:2020,cy:-440,z:.66},LIN],[kMakin,kJatah,{cx:1500,cy:-300,z:.78}],[kJatah,kKecil+.2,{cx:1170,cy:180,z:1.75}],[kKecil+.25,kPantes+1.0,{cx:1250,cy:-60,z:.7}],[kPantes+.6,B4+.3,{cx:1220,cy:-80,z:.66},LIN]]);
+ return konser(T,{cam,tower:1-morph,gelas:morph,isi,garis:lin(T,kSatu-.2,kSemua+.4),garisA:1-morph,gelombang:.6*(1-morph),sedotan:sdA,tambah:halus(lin(T,kMakin,kNyedot()+.6)),alir:halus(lin(T,kSedot,kSedot+.3)),
+  sdRedup:1-.6*halus(lin(T,kJatah-.2,kJatah+.3)),bar:T>kPantes?4:0,depan:tebeSd+tebe+nadia+tts})}
+function kNyedot(){return M(45)}
+
+// ===== BABAK 4: pantai senja — garis penuh tapi lautan loading → truk tower keliling, video jalan lagi =====
+const AT4=tebeAnimasi([{t:0,pose:'penasaran'},{t:kMuter,pose:'sedih',transisi:.35},{t:kMakanya+.4,pose:'kaget',transisi:.2},{t:kKeliling,pose:'semangat',transisi:.3},{t:kNambah+.3,pose:'sorak',transisi:.35}],{benih:14});
+function setB4(T){
+ const P={senja:true};
+ let s=X.langit(-1600,-3200,5000,3200,T,{senja:true,benih:5,bintang:24});
+ s+=`<circle cx="1500" cy="-260" r="260" fill="#FFB36B" opacity=".9"/><rect x="-1600" y="-300" width="5000" height="250" fill="#5A2A7A"/>`;
+ for(let i=0;i<5;i++){const yy=-260+i*46,o=(T*40*(i%2?1:-1))%200;s+=`<path d="M${-1600+o} ${yy} ${Array.from({length:40},(_,k)=>`q50 -14 100 0`).join(' ')}" fill="none" stroke="#B4497A" stroke-width="6" opacity=".6"/>`}
+ s+=`<rect x="-1600" y="-60" width="5000" height="2600" fill="#7A3E78"/><rect x="-1600" y="-60" width="5000" height="40" fill="#9A5A8E"/>`;
+ s+=X.tower(2100,1.15,T,{gelombang:.4});
+ const tk=halus(lin(T,kMakanya-.1,kLibur+.8)), tx=lerp(-1300,250,tk);
+ const naik=halus(lin(T,kTower2-.2,kKeliling+.5)), lega=halus(lin(T,kNambah,kNambah+.6));
+ s+=X.truk(tx,1,T,{naik,laju:tk<1?600:0,gelombang:lega});
+ const muter=halus(lin(T,kMuter-.15,kMuter+.2))*(1-lega);
+ const kr=X.kerumunan(-700,2900,300,T,{baris:3,benih:33,angkat:.65,muter,bar:4});
+ s+=kr.svg;
+ const p=campurPose(AT4(T),ANGKAT,1-halus(lin(T,kMakanya+.3,kMakanya+.7))*(1-halus(lin(T,kNambah,kNambah+.4))));
+ const TX4=900,TY4=520,TW4=300;
+ const [hx,hy]=tangan(p,TX4,TY4,TW4);
+ s+=CS.tebeDi(p,TX4,TY4,TW4,{})+X.hp(hx+4,hy-62,.72,T,{bar:4,muter,main:lega,cahaya:1});
+ // sorot garis penuh di HP Tebe saat "garisnya tetap penuh"
+ const gp=halus(lin(T,kGaris2-.1,kGaris2+.2))*(1-halus(lin(T,kMuter,kMuter+.3)));
+ if(gp>0.01)s+=`<circle cx="${f1(hx+4+26*.72)}" cy="${f1(hy-62-80*.72)}" r="34" fill="none" stroke="${E.kuning}" stroke-width="7" opacity="${gp.toFixed(2)}"/>`;
+ const cam=jalur(T,{cx:1100,cy:-60,z:.66,r:0},[[B4,kGaris2,{cx:1000,cy:60,z:.8},LIN],[kGaris2,kMuter+.4,{cx:920,cy:260,z:1.25}],[kMuter+.4,kMakanya,{cx:940,cy:250,z:1.3},LIN],
+  [kMakanya,kLibur+.6,{cx:520,cy:-200,z:.72}],[kTower2-.2,kKeliling+.6,{cx:500,cy:-420,z:.66}],[kNambah,B5+.3,{cx:680,cy:-200,z:.74}]]);
+ return CS.dunia(s,cam,'#2A1145')}
+
+// ===== BABAK 5: kamar jam tiga pagi — video Tebe ngebut =====
+const AT5=tebeAnimasi([{t:0,pose:'berpikir'},{t:kNgebut,pose:'kaget',transisi:.2},{t:kNgebut+.5,pose:'bangga',transisi:.35}],{benih:16});
+function setB5(T){
+ let s=X.kamar(T);
+ const p=campurPose(AT5(T),ANGKAT,1);
+ const [hx,hy]=tangan(p,640,1140,360);
+ s+=CS.tebeDi(p,640,1140,360,{})+X.selimut(300,1010,760,T);
+ const ng=halus(lin(T,kNgebut-.1,kNgebut+.2));
+ s+=X.hp(hx+4,hy-70,.8,T,{bar:4,main:ng,cahaya:1});
+ if(ng>0.01)for(let i=0;i<4;i++){const ph=(T*2.2+i/4)%1;s+=`<path d="M${f1(hx+80+ph*90)} ${f1(hy-120+i*30)} l60 0" stroke="${E.kuning}" stroke-width="8" stroke-linecap="round" opacity="${(ng*(1-ph)).toFixed(2)}"/>`}
+ const cam=jalur(T,{cx:260,cy:520,z:1.55,r:0},[[B5,kPagi,{cx:300,cy:540,z:1.6},LIN],[kPagi-.1,kNgebut,{cx:640,cy:830,z:1.25}],[kNgebut,B6+.3,{cx:700,cy:800,z:1.4}]]);
+ return CS.dunia(s,cam,XC.UNGU)}
+
+// ===== BABAK 6: bola dunia + grafik — di banyak negara, dini hari paling kencang =====
+const AT6=tebeAnimasi([{t:0,pose:'menjelaskan'},{t:kDini,pose:'bangga',transisi:.35}],{benih:18});
+function setB6(T){
+ let s=latarInfo(T,'#211038');
+ const gp=halus(lin(T,kUkur-.2,kUkur+.6));
+ s+=X.bola(lerp(540,300,gp),lerp(860,720,gp),lerp(230,130,gp),T,{titik:lin(T,kDi,kUkur)});
+ if(gp>0.01)s+=`<g opacity="${gp.toFixed(3)}">${X.grafik(160,880,760,300,T,{gambar:lin(T,kUkur,kDini+.4)})}</g>`;
+ const cam=jalur(T,{cx:540,cy:900,z:1.06,r:0},[[B6,kUkur,{cx:540,cy:880,z:1.0},LIN],[kDini-.1,B7+.3,{cx:420,cy:960,z:1.12}]]);
+ return CS.dunia(s,cam,'#211038')+tebeLayar(AT6(T),805,170,{cermin:true})}
+
+// ===== BABAK 7: kompleks rumah tidur — tower sama persis → gelas, sedotan lain TIDUR, Tebe menyeruput sendiri, Nadia "Ooh…" =====
+const AT7=tebeAnimasi([{t:0,pose:'penasaran'},{t:kBeda,pose:'berbisik',transisi:.3},{t:kEs-.1,pose:'haru',transisi:.3}],{benih:20});
+function setB7(T){
+ let s=X.langit(-1600,-3000,4400,3000,T,{benih:9,bulan:[1250,-1350]});
+ const mo=halus(lin(T,kBeda-.1,kBeda+.6));
+ if(mo<.99)s+=`<g opacity="${(1-mo).toFixed(3)}">${X.tower(540,1,T,{})}</g>`;
+ if(mo>.01)s+=`<g transform="translate(540 0) scale(${(.6+.4*mo).toFixed(4)}) translate(-540 0)">${X.gelas(540,0,1.05,T,{isi:.9,a:cl(mo*1.4)})}</g>`;
+ s+=X.rumahTidur(540,1,T)+`<rect x="-1600" y="0" width="4400" height="2000" fill="#1A0E30"/>`;
+ // sedotan-sedotan lain tidur (bertopi, zzz)
+ const st=halus(lin(T,kTidur-.6,kTidur+.2));
+ [[-300,30],[-80,60],[160,40],[330,70],[-520,50]].forEach(([x,y],i)=>{s+=X.sedotanTidur(x,y,1.7,T,{a:st,fase:i*.23})});
+ const TXc=980,TYc=60,TWc=320;
+ const p=campurPose(AT7(T),SRUPUT,halus(lin(T,kEs-.1,kEs+.3)));
+ const [mx,my]=mulutTebe(p,TXc,TYc,TWc);
+ const sr=halus(lin(T,kEs-.4,kEs+.1)), Mg=X.mulutGelas(540,0,1.05);
+ if(sr>0.01)s+=X.sedotan(Mg[0]+90,Mg[1]+50,lerp(Mg[0]+90,mx+8,sr),lerp(Mg[1]+50,my-2,sr),T,{alir:halus(lin(T,kEs,kEs+.3)),lebar:16,warna:E.kuning});
+ s+=CS.tebeDi(p,TXc,TYc,TWc,{});
+ const nk=halus(lin(T,kOoh-.7,kOoh+.1));
+ if(nk>0.01){const ne=CS.ngadu(T,'malu','paham',kOoh+1.3,.3);s+=CS.nadiaDi(ne.e,lerp(1650,1330,nk),TYc,310,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),a:nk})}
+ const cam=jalur(T,{cx:540,cy:-560,z:.92,r:0},[[B7,kBeda+.4,{cx:560,cy:-520,z:.98},LIN],[kBeda-.2,kTidur+.4,{cx:420,cy:-300,z:.86}],[kEs-.3,kSendiri,{cx:860,cy:-260,z:1.12}],[kOoh-.5,kOoh+.6,{cx:1060,cy:-280,z:1.0}],[kOoh+.6,B8+.3,{cx:1100,cy:-290,z:1.06},LIN]]);
+ return CS.dunia(s,cam,'#140B2B')}
+
+// ===== BABAK 8: pom bensin malam (janji seri) — nosel "klik" berhenti sendiri =====
+const AT8=tebeAnimasi([{t:0,pose:'penasaran'},{t:kPenuh2,pose:'kaget',transisi:.15},{t:kPenuh2+.5,pose:'penasaran',transisi:.35}],{benih:22});
+function setB8(T){
+ let s=X.langit(-1600,-3000,4400,3000,T,{benih:11,bintang:30});
+ s+=`<rect x="-1600" y="-900" width="4400" height="60" fill="${XC.MAGENTA}"/><rect x="-1600" y="-840" width="4400" height="24" fill="${XC.UNGU3}"/>`;
+ for(let i=0;i<6;i++)s+=`<circle cx="${-800+i*420}" cy="-800" r="160" fill="${XC.KUNING2}" opacity=".1"/><rect x="${-830+i*420}" y="-816" width="60" height="16" rx="6" fill="${XC.KUNING2}"/>`;
+ s+=`<rect x="-1600" y="0" width="4400" height="2000" fill="#2A1A40"/>`;
+ s+=X.pompa(300,1,T,{klik:lin(T,kPenuh2,kPenuh2+.8)});
+ s+=CS.tebeDi(AT8(T),820,40,300,{});
+ const cam=jalur(T,{cx:420,cy:-360,z:1.0,r:0},[[B8,kPenuh2,{cx:470,cy:-330,z:1.12},LIN],[kPenuh2,AKHIR+1.5,{cx:520,cy:-320,z:1.2}]]);
+ cam.cx+=6*pegas(T,kPenuh2,8,6);
+ return CS.dunia(s,cam,'#140B2B')}
+
+const BABAK=[{a:0,f:setB1},{a:B2,f:setB2,tr:'dorong',d:.5},{a:B3,f:setB3,tr:'dorong',d:.5},{a:B4,f:setB4,tr:'geser',d:.5},{a:B5,f:setB5,tr:'silang',d:.5},
+ {a:B6,f:setB6,tr:'dorong',d:.5},{a:B7,f:setB7,tr:'silang',d:.5},{a:B8,f:setB8,tr:'geser',d:.5}];
+
+// ===================== ISI 5: teks layar =====================
+const CHIP=[{a:0,b:kBukan-.06,lbl:'KATANYA',isi:['provider ',['jelek']]},{a:kBukan-.06,b:B5-.06,lbl:'TERNYATA',isi:['towernya ',['rebutan']]},
+ {a:B5-.06,b:kOoh-.06,lbl:'TERUS, KENAPA?',isi:['jam 3 pagi ',['ngebut']]},{a:kOoh-.06,b:B8-.06,lbl:'OOH…',isi:['ternyata ',['begitu']]},{a:B8-.06,b:99,lbl:'BERIKUTNYA',isi:['selang ',['bensin']]}];
+const HDR=[[0,kPasti-.08,'SINYAL PENUH,','KOK LEMOT?',E.kuning],[kPasti-.04,kBukan-.08,'KATANYA','PROVIDER JELEK?',E.oranye],[kBukan-.04,B2-.08,'BUKAN!','TOWERNYA REBUTAN',E.kuning],
+ [B2+.15,kBukan2-.08,'GARIS SINYAL =','KUAT NANGKEP',E.kuning],[kBukan2-.04,B3-.08,'BUKAN','SEBERAPA KENCENG',E.oranye],
+ [kSatu-.05,kKayak-.08,'SATU TOWER,','SEMUA HP',E.kuning],[kKayak-.04,kMakin-.08,'KAYAK','SATU ES TEH',E.kuning],[kMakin-.04,kPantes-.08,'MAKIN RAMAI,','MAKIN KECIL',E.oranye],
+ [kGaris2-.05,kMakanya-.08,'GARIS PENUH,','VIDEO MUTER',E.oranye],[kTower2-.05,B5-.08,'LIBUR PANJANG:','TOWER KELILING',E.kuning],
+ [B5+.15,B6-.08,'JAM 3 PAGI,','KOK NGEBUT?',E.kuning],[kUkur-.05,B7-.08,'DI BANYAK NEGARA:','DINI HARI',E.kuning,'PALING KENCANG'],
+ [B7+.1,kBeda-.08,'','TOWER SAMA',E.kuning],[kBeda-.04,kEs-.08,'BEDANYA:','PADA TIDUR',E.oranye],[kEs-.04,kOoh-.08,'ES TEHNYA','PUNYA SENDIRI',E.kuning],[kOoh-.02,B8-.1,'','OOH…',E.oranye],
+ [B8+.1,AKHIR+.1,'BESOK:','SELANG BENSIN',E.kuning,'KOK TAHU PENUH?']];
+const GRUP=CS.grup({ganti:{'tawernya':'towernya','tawer':'tower','hape-mu':'HP-mu','hape':'HP','provaidernya':'providernya'},
+ tekan:['lemot','jelek','rebutan','kuat','kenceng','satu','es','teh','kecil','muter','keliling','ngebut','negara','dini','persis','tidur','sendiri','bensin']});
+const KATA=[['JEDUG!',540,780,.9,kBukan,kBukan+.9,E.oranye,-8],['SRUUUT!',560,720,.85,kSedot,kSedot+1.1,E.kuning,-6],['BREM!',420,760,.8,kLibur,kLibur+.9,E.krem,6],
+ ['WUSS!',700,760,.8,kNgebut,kNgebut+.9,E.kuning,-6],['SRUPUT!',520,720,.85,kEs+.1,kEs+1.1,E.kuning,6],['KLIK!',560,760,1,kPenuh2-.02,kPenuh2+.9,E.oranye,-8]];
+
+// ===================== ISI 6: efek suara =====================
+const r2=x=>+x.toFixed(2);
+window.EFEK=[{t:0.02,sfx:'tiktik',vol:.22},{t:r2(kBukan),sfx:'dug',vol:.3},{t:r2(B2-.25),sfx:'whoosh',vol:.14},{t:r2(kSedot),sfx:'gelembung',vol:.2},{t:r2(B4-.25),sfx:'wus',vol:.16},
+ {t:r2(kLibur),sfx:'wus',vol:.14},{t:r2(kNgebut),sfx:'ping',vol:.2},{t:r2(kEs+.1),sfx:'gelembung',vol:.18},{t:r2(kPenuh2),sfx:'klik',vol:.3}];
+
+// ===================== ISI 7: sampul =====================
+function sampul(){
+ const T=4.2;
+ let s=X.langit(-200,-200,1500,2400,T,{benih:4});
+ s+=`<g transform="translate(-120 1500) scale(.55)">${X.panggung(0,2200,T,{})}</g>`;
+ s+=`<g transform="translate(860 1240) scale(.62)">${X.tower(0,1,T,{gelombang:.6})}</g>`;
+ s+=`<g transform="translate(0 0)">${X.kerumunan(-100,1200,1640,T,{baris:3,benih:8,angkat:.75,muter:1}).svg}</g>`;
+ // HP raksasa: 4 garis menyala, loading besar berputar
+ s+=X.hp(540,1050,4.1,T,{bar:4,muter:1,cahaya:1,rot:-5});
+ s+=`<circle cx="${540+33*4.1}" cy="${1050-80*4.1}" r="78" fill="none" stroke="${E.kuning}" stroke-width="12"/>`;
+ // tangan Tebe (lengan hoodie mustard) memegang HP + wajah kesal kecil di kiri bawah
+ s+=`<path d="M560 1700 L560 1500" stroke="#1E1E1E" stroke-width="120" stroke-linecap="round"/><path d="M560 1700 L560 1500" stroke="#FFC93C" stroke-width="96" stroke-linecap="round"/><circle cx="560" cy="1480" r="58" fill="#F4C9A1"/>`;
+ const p={alisK:-.6,alisN:.8,alisMiringK:-.5,mataBuka:.5,lihatX:5,lihatY:-4,senyum:-.4,mulutLebar:.35,kepalaMiring:-8,tanganK:[134,412],tanganN:[266,412],pipi:.4};
+ s+=CS.tebeDi(p,200,1780,330,{});
+ const v=CS.dunia(s,{cx:540,cy:960,z:1},'#140B2B');
+ return v+KS.vinyet(0,.45)+`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 160px/0.98 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${E.gelap};paint-order:stroke fill;text-shadow:0 14px 0 rgba(0,0,0,.45)">KOK MUTER<br><span style="color:${E.kuning}">TERUS?</span></div>`}
+
+// ===================== TETAP: pasang =====================
+CS.pasang({BABAK,CHIP,HDR,GRUP,KATA,sampul,sisip:T=>'',vinyet:.2});
+</script></body></html>
