@@ -109,9 +109,9 @@
   },
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-04T05:06+00:00",
+      "diambil_utc": "2026-12-04T10:18+00:00",
       "video_id": "S_UJc6HDEHE",
-      "umur_jam": 115.5,
+      "umur_jam": 120.7,
       "views": 4025,
       "likes": 40,
       "komentar": 0,
@@ -122,13 +122,13 @@
       "share": 1
     },
     "tiktok": {
-      "diambil_utc": "2026-11-29T10:19+00:00",
+      "diambil_utc": "2026-12-04T10:18+00:00",
       "platform_id": "7713523779099430152",
-      "umur_jam": 0.8,
-      "views": 44,
-      "likes": 7,
-      "komentar": 0,
-      "share": 0
+      "umur_jam": 120.8,
+      "views": 735,
+      "likes": 48,
+      "komentar": 2,
+      "share": 2
     }
   }
 }

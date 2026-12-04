@@ -1,31 +1,67 @@
 {
- "diperbarui": "2026-11-29T10:19+00:00",
+ "diperbarui": "2026-12-04T10:19+00:00",
  "median": {
-  "persen_ditonton": 54.4,
-  "subs_per_1000": 1.4,
-  "views": 1461.0,
-  "tiktok_views": 1314.5,
+  "persen_ditonton": 55.2,
+  "subs_per_1000": 1.3,
+  "views": 1536.5,
+  "tiktok_views": 889.0,
   "instagram_views": null,
   "facebook_views": null,
-  "tiktok_share_per_1000": 2.7
+  "tiktok_share_per_1000": 3.2
  },
  "video": [
+  {
+   "content_id": "2026-11-30_l-1-kamu-yang-bikin-mal",
+   "judul": "Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?",
+   "format": "kamu-yang-bikin-panjang",
+   "umur_jam": 70.2,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 54.0,
+    "persen_ditonton": 45.1,
+    "rata_dtk": 240.0,
+    "subs_per_1000": 18.5,
+    "share_per_1000": 37.0,
+    "komentar": 2.0
+   },
+   "tiktok": {
+    "views": null,
+    "share_per_1000": null,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 6.18,
+   "nilai": "juara",
+   "alasan": "% ditonton 45.1 vs median 55.2; subscriber/1.000 18.5 vs median 1.3"
+  },
   {
    "content_id": "2026-11-24_a3-02-pintu-minimarket",
    "judul": "Pintu Minimarket Kok Tahu Kamu Mau Masuk?",
    "format": "A",
-   "umur_jam": 98.7,
-   "diiklankan": false,
+   "umur_jam": 218.6,
+   "diiklankan": true,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1431.0,
-    "persen_ditonton": 81.33,
-    "rata_dtk": 43.0,
-    "subs_per_1000": 2.1,
+    "views": 1467.0,
+    "persen_ditonton": 81.05,
+    "rata_dtk": 42.0,
+    "subs_per_1000": 2.0,
     "share_per_1000": 0.0,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 2460.0,
+    "views": 2493.0,
     "share_per_1000": 0.0,
     "simpan_per_1000": null
    },
@@ -42,25 +78,61 @@
    },
    "skor": 1.5,
    "nilai": "juara",
-   "alasan": "% ditonton 81.33 vs median 54.4; subscriber/1.000 2.1 vs median 1.4"
+   "alasan": "% ditonton 81.05 vs median 55.2; subscriber/1.000 2.0 vs median 1.3 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-15_i-008-mitos-micin-bikin-bodoh",
    "judul": "Micin Bikin Bodoh? Awalnya dari Surat yang Cuma Menebak",
    "format": "lama",
-   "umur_jam": 220.9,
+   "umur_jam": 340.8,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1637.0,
-    "persen_ditonton": 50.21,
+    "views": 1652.0,
+    "persen_ditonton": 50.29,
     "rata_dtk": 45.0,
     "subs_per_1000": 2.4,
     "share_per_1000": 0.6,
     "komentar": 2.0
    },
    "tiktok": {
-    "views": 940.0,
+    "views": 948.0,
     "share_per_1000": 3.2,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.29,
+   "nilai": "juara",
+   "alasan": "% ditonton 50.29 vs median 55.2; subscriber/1.000 2.4 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-30_s-1-eskalator",
+   "judul": "Eskalator, kok anak tangganya nggak pernah habis?",
+   "format": "kamu-yang-bikin",
+   "umur_jam": 95.6,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 27127.0,
+    "persen_ditonton": 94.06,
+    "rata_dtk": 54.0,
+    "subs_per_1000": 0.7,
+    "share_per_1000": 0.1,
+    "komentar": 5.0
+   },
+   "tiktok": {
+    "views": 1603.0,
+    "share_per_1000": 3.1,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -76,17 +148,53 @@
    },
    "skor": 1.24,
    "nilai": "juara",
-   "alasan": "% ditonton 50.21 vs median 54.4; subscriber/1.000 2.4 vs median 1.4"
+   "alasan": "% ditonton 94.06 vs median 55.2; subscriber/1.000 0.7 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-29_t-07-layar-mati-telinga",
+   "judul": "Layar HP, kok mati sendiri pas nelpon?",
+   "format": "katanya-ternyata",
+   "umur_jam": 120.7,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 4025.0,
+    "persen_ditonton": 69.5,
+    "rata_dtk": 37.0,
+    "subs_per_1000": 1.5,
+    "share_per_1000": 0.2,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 735.0,
+    "share_per_1000": 2.7,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.22,
+   "nilai": "juara",
+   "alasan": "% ditonton 69.5 vs median 55.2; subscriber/1.000 1.5 vs median 1.3"
   },
   {
    "content_id": "2026-11-22_b-02-jari-keriput",
    "judul": "Kenapa Jari Keriput Kalau Kena Air? Bukan Karena Air Masuk",
    "format": "B",
-   "umur_jam": 144.2,
+   "umur_jam": 264.2,
    "diiklankan": true,
+   "diiklankan_tiktok": true,
    "yt": {
-    "views": 3896.0,
-    "persen_ditonton": 74.39,
+    "views": 3932.0,
+    "persen_ditonton": 74.49,
     "rata_dtk": 44.0,
     "subs_per_1000": 1.3,
     "share_per_1000": 0.8,
@@ -108,19 +216,20 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.19,
-   "nilai": "rata-rata",
-   "alasan": "% ditonton 74.39 vs median 54.4; subscriber/1.000 1.3 vs median 1.4 · DIIKLANKAN (tidak dibandingkan)"
+   "skor": 1.21,
+   "nilai": "juara",
+   "alasan": "% ditonton 74.49 vs median 55.2; subscriber/1.000 1.3 vs median 1.3 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-15_i-004-asal-nama-indonesia",
    "judul": "Asal Nama Indonesia: Siapa yang Pertama Menulisnya?",
    "format": "lama",
-   "umur_jam": 293.1,
+   "umur_jam": 413.1,
    "diiklankan": false,
+   "diiklankan_tiktok": true,
    "yt": {
-    "views": 1400.0,
-    "persen_ditonton": 66.12,
+    "views": 1419.0,
+    "persen_ditonton": 66.08,
     "rata_dtk": 44.0,
     "subs_per_1000": 1.4,
     "share_per_1000": 2.1,
@@ -142,60 +251,27 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.13,
+   "skor": 1.15,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 66.12 vs median 54.4; subscriber/1.000 1.4 vs median 1.4"
-  },
-  {
-   "content_id": "2026-11-24_a3-01-barcode-kasir",
-   "judul": "Barcode Kasir: Harganya Ternyata Nggak Ada di Garis Itu",
-   "format": "A",
-   "umur_jam": 118.6,
-   "diiklankan": true,
-   "yt": {
-    "views": 2884.0,
-    "persen_ditonton": 76.95,
-    "rata_dtk": 43.0,
-    "subs_per_1000": 1.0,
-    "share_per_1000": 1.4,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 625.0,
-    "share_per_1000": 1.6,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 1.13,
-   "nilai": "rata-rata",
-   "alasan": "% ditonton 76.95 vs median 54.4; subscriber/1.000 1.0 vs median 1.4 · DIIKLANKAN (tidak dibandingkan)"
+   "alasan": "% ditonton 66.08 vs median 55.2; subscriber/1.000 1.4 vs median 1.3"
   },
   {
    "content_id": "2026-11-15_i-018-ketchup-dari-kecap",
    "judul": "Asal Usul Kecap dan Ketchup: Siapa Pinjam Nama Siapa?",
    "format": "lama",
-   "umur_jam": 288.2,
+   "umur_jam": 408.2,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1267.0,
-    "persen_ditonton": 38.33,
+    "views": 1281.0,
+    "persen_ditonton": 39.32,
     "rata_dtk": 31.0,
-    "subs_per_1000": 2.4,
+    "subs_per_1000": 2.3,
     "share_per_1000": 1.6,
     "komentar": 2.0
    },
    "tiktok": {
-    "views": 720.0,
+    "views": 727.0,
     "share_per_1000": 6.9,
     "simpan_per_1000": null
    },
@@ -210,21 +286,57 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.11,
+   "skor": 1.14,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 38.33 vs median 54.4; subscriber/1.000 2.4 vs median 1.4"
+   "alasan": "% ditonton 39.32 vs median 55.2; subscriber/1.000 2.3 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-24_a3-01-barcode-kasir",
+   "judul": "Barcode Kasir: Harganya Ternyata Nggak Ada di Garis Itu",
+   "format": "A",
+   "umur_jam": 238.6,
+   "diiklankan": true,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 2926.0,
+    "persen_ditonton": 76.95,
+    "rata_dtk": 43.0,
+    "subs_per_1000": 1.0,
+    "share_per_1000": 1.4,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 637.0,
+    "share_per_1000": 1.6,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.14,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 76.95 vs median 55.2; subscriber/1.000 1.0 vs median 1.3 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-25_b3-10-nyamuk-pilih-pilih",
    "judul": "Kenapa Nyamuk Suka Gigit Kamu? Ini Bukan Kebetulan",
    "format": "B",
-   "umur_jam": 71.0,
+   "umur_jam": 191.0,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1457.0,
-    "persen_ditonton": 63.580000000000005,
-    "rata_dtk": 34.0,
-    "subs_per_1000": 1.4,
+    "views": 1527.0,
+    "persen_ditonton": 66.25,
+    "rata_dtk": 36.0,
+    "subs_per_1000": 1.3,
     "share_per_1000": 0.7,
     "komentar": 2.0
    },
@@ -244,27 +356,28 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.1,
+   "skor": 1.12,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 63.580000000000005 vs median 54.4; subscriber/1.000 1.4 vs median 1.4"
+   "alasan": "% ditonton 66.25 vs median 55.2; subscriber/1.000 1.3 vs median 1.3"
   },
   {
    "content_id": "2026-11-24_b3-09-lagu-nyangkut",
    "judul": "Kenapa Lagu Nyangkut di Kepala? Pemicunya Bisa Sepele",
    "format": "B",
-   "umur_jam": 117.2,
+   "umur_jam": 237.2,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1276.0,
-    "persen_ditonton": 57.330000000000005,
-    "rata_dtk": 32.0,
-    "subs_per_1000": 1.6,
+    "views": 1306.0,
+    "persen_ditonton": 57.92,
+    "rata_dtk": 33.0,
+    "subs_per_1000": 1.5,
     "share_per_1000": 3.1,
     "komentar": 6.0
    },
    "tiktok": {
-    "views": 559.0,
-    "share_per_1000": 5.4,
+    "views": 569.0,
+    "share_per_1000": 5.3,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -280,25 +393,26 @@
    },
    "skor": 1.09,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 57.330000000000005 vs median 54.4; subscriber/1.000 1.6 vs median 1.4"
+   "alasan": "% ditonton 57.92 vs median 55.2; subscriber/1.000 1.5 vs median 1.3"
   },
   {
-   "content_id": "2026-11-17_i-013-danau-toba-letusan-super",
-   "judul": "Danau Toba Terbentuk dari Apa? Kamu Berenang di Atas Lubang",
+   "content_id": "2026-11-18_i-005-pedas-itu-rasa-sakit",
+   "judul": "Pedas Itu Rasa Apa? Kenapa Sambal Bikin Keringetan?",
    "format": "lama",
-   "umur_jam": 265.8,
+   "umur_jam": 334.7,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1313.0,
-    "persen_ditonton": 54.08,
-    "rata_dtk": 45.0,
-    "subs_per_1000": 1.5,
-    "share_per_1000": 0.8,
-    "komentar": 0.0
+    "views": 2714.0,
+    "persen_ditonton": 48.76,
+    "rata_dtk": 34.0,
+    "subs_per_1000": 1.8,
+    "share_per_1000": 1.1,
+    "komentar": 2.0
    },
    "tiktok": {
-    "views": 817.0,
-    "share_per_1000": 18.4,
+    "views": 505.0,
+    "share_per_1000": 2.0,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -312,19 +426,90 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.03,
+   "skor": 1.08,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 54.08 vs median 54.4; subscriber/1.000 1.5 vs median 1.4"
+   "alasan": "% ditonton 48.76 vs median 55.2; subscriber/1.000 1.8 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-28_b4-01-kedutan-mata",
+   "judul": "Kedutan mata kamu kira rezeki? Ternyata bukan",
+   "format": "katanya-ternyata",
+   "umur_jam": 142.2,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1528.0,
+    "persen_ditonton": 62.19,
+    "rata_dtk": 35.0,
+    "subs_per_1000": 1.3,
+    "share_per_1000": 2.0,
+    "komentar": 2.0
+   },
+   "tiktok": {
+    "views": null,
+    "share_per_1000": null,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.08,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 62.19 vs median 55.2; subscriber/1.000 1.3 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-17_i-013-danau-toba-letusan-super",
+   "judul": "Danau Toba Terbentuk dari Apa? Kamu Berenang di Atas Lubang",
+   "format": "lama",
+   "umur_jam": 385.8,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1332.0,
+    "persen_ditonton": 54.2,
+    "rata_dtk": 45.0,
+    "subs_per_1000": 1.5,
+    "share_per_1000": 0.8,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 830.0,
+    "share_per_1000": 18.1,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.05,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 54.2 vs median 55.2; subscriber/1.000 1.5 vs median 1.3"
   },
   {
    "content_id": "2026-11-18_i-016-gunting-sjafruddin",
    "judul": "Gunting Sjafruddin: Uang Dipotong Dua, Kanannya Jadi Apa?",
    "format": "lama",
-   "umur_jam": 239.3,
+   "umur_jam": 359.3,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1953.0,
-    "persen_ditonton": 53.06999999999999,
+    "views": 1971.0,
+    "persen_ditonton": 53.18000000000001,
     "rata_dtk": 40.0,
     "subs_per_1000": 1.5,
     "share_per_1000": 0.0,
@@ -346,19 +531,20 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.01,
+   "skor": 1.04,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 53.06999999999999 vs median 54.4; subscriber/1.000 1.5 vs median 1.4"
+   "alasan": "% ditonton 53.18000000000001 vs median 55.2; subscriber/1.000 1.5 vs median 1.3"
   },
   {
    "content_id": "2026-11-15_i-009-bau-durian",
    "judul": "Kenapa Durian Bau Banget? Jawabannya Ada di DNA-nya",
    "format": "lama",
-   "umur_jam": 311.0,
+   "umur_jam": 431.0,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1461.0,
-    "persen_ditonton": 50.970000000000006,
+    "views": 1475.0,
+    "persen_ditonton": 50.91,
     "rata_dtk": 36.0,
     "subs_per_1000": 1.4,
     "share_per_1000": 0.0,
@@ -380,53 +566,20 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.96,
+   "skor": 0.98,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 50.970000000000006 vs median 54.4; subscriber/1.000 1.4 vs median 1.4"
-  },
-  {
-   "content_id": "2026-11-18_i-005-pedas-itu-rasa-sakit",
-   "judul": "Pedas Itu Rasa Apa? Kenapa Sambal Bikin Keringetan?",
-   "format": "lama",
-   "umur_jam": 214.8,
-   "diiklankan": false,
-   "yt": {
-    "views": 2691.0,
-    "persen_ditonton": 47.95,
-    "rata_dtk": 33.0,
-    "subs_per_1000": 1.5,
-    "share_per_1000": 1.1,
-    "komentar": 2.0
-   },
-   "tiktok": {
-    "views": 497.0,
-    "share_per_1000": 2.0,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 0.96,
-   "nilai": "rata-rata",
-   "alasan": "% ditonton 47.95 vs median 54.4; subscriber/1.000 1.5 vs median 1.4"
+   "alasan": "% ditonton 50.91 vs median 55.2; subscriber/1.000 1.4 vs median 1.3"
   },
   {
    "content_id": "2026-11-23_b3-04-suara-rekaman",
    "judul": "Suara Sendiri di Rekaman Aneh? Temanmu Dengar yang Mirip",
    "format": "B",
-   "umur_jam": 146.8,
+   "umur_jam": 266.8,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1476.0,
-    "persen_ditonton": 63.42,
+    "views": 1508.0,
+    "persen_ditonton": 63.45,
     "rata_dtk": 36.0,
     "subs_per_1000": 0.7,
     "share_per_1000": 2.0,
@@ -448,27 +601,98 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.9,
+   "skor": 0.91,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 63.45 vs median 55.2; subscriber/1.000 0.7 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-29_b4-02-cegukan",
+   "judul": "Cegukan katanya ada yang ngomongin? Ternyata bukan",
+   "format": "katanya-ternyata",
+   "umur_jam": 118.9,
+   "diiklankan": false,
+   "diiklankan_tiktok": true,
+   "yt": {
+    "views": 1645.0,
+    "persen_ditonton": 62.25999999999999,
+    "rata_dtk": 34.0,
+    "subs_per_1000": 0.6,
+    "share_per_1000": 0.0,
+    "komentar": 2.0
+   },
+   "tiktok": {
+    "views": 7498.0,
+    "share_per_1000": 10.9,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 0.86,
    "nilai": "lemah",
-   "alasan": "% ditonton 63.42 vs median 54.4; subscriber/1.000 0.7 vs median 1.4"
+   "alasan": "% ditonton 62.25999999999999 vs median 55.2; subscriber/1.000 0.6 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-25_a3-05-sabun-minyak-piring",
+   "judul": "Cara Kerja Sabun Menghilangkan Minyak? Ternyata Dibungkus",
+   "format": "A",
+   "umur_jam": 193.0,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1587.0,
+    "persen_ditonton": 57.99999999999999,
+    "rata_dtk": 31.0,
+    "subs_per_1000": 0.6,
+    "share_per_1000": 0.0,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 2021.0,
+    "share_per_1000": 9.9,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 0.82,
+   "nilai": "lemah",
+   "alasan": "% ditonton 57.99999999999999 vs median 55.2; subscriber/1.000 0.6 vs median 1.3"
   },
   {
    "content_id": "2026-11-22_a-06-rem-motor",
    "judul": "Rem Motor Kok Bisa Berhenti dengan Satu Jari?",
    "format": "A",
-   "umur_jam": 166.3,
+   "umur_jam": 286.3,
    "diiklankan": true,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1756.0,
-    "persen_ditonton": 57.46,
+    "views": 1780.0,
+    "persen_ditonton": 57.43000000000001,
     "rata_dtk": 43.0,
     "subs_per_1000": 0.6,
     "share_per_1000": 3.4,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 1775.0,
-    "share_per_1000": 9.0,
+    "views": 1829.0,
+    "share_per_1000": 8.7,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -484,51 +708,18 @@
    },
    "skor": 0.81,
    "nilai": "lemah",
-   "alasan": "% ditonton 57.46 vs median 54.4; subscriber/1.000 0.6 vs median 1.4 · DIIKLANKAN (tidak dibandingkan)"
-  },
-  {
-   "content_id": "2026-11-25_a3-05-sabun-minyak-piring",
-   "judul": "Cara Kerja Sabun Menghilangkan Minyak? Ternyata Dibungkus",
-   "format": "A",
-   "umur_jam": 73.0,
-   "diiklankan": false,
-   "yt": {
-    "views": 1510.0,
-    "persen_ditonton": 55.22,
-    "rata_dtk": 29.0,
-    "subs_per_1000": 0.7,
-    "share_per_1000": 0.0,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 1989.0,
-    "share_per_1000": 10.1,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 0.81,
-   "nilai": "lemah",
-   "alasan": "% ditonton 55.22 vs median 54.4; subscriber/1.000 0.7 vs median 1.4"
+   "alasan": "% ditonton 57.43000000000001 vs median 55.2; subscriber/1.000 0.6 vs median 1.3 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-25_b3-03-lupa-di-ambang-pintu",
    "judul": "Lupa Mau Ngapain Pas Masuk Kamar: Gara-gara Pintu?",
    "format": "B",
-   "umur_jam": 95.0,
-   "diiklankan": false,
+   "umur_jam": 215.0,
+   "diiklankan": true,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1274.0,
-    "persen_ditonton": 72.33,
+    "views": 1309.0,
+    "persen_ditonton": 72.56,
     "rata_dtk": 38.0,
     "subs_per_1000": 0.0,
     "share_per_1000": 0.0,
@@ -550,27 +741,28 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.8,
+   "skor": 0.79,
    "nilai": "lemah",
-   "alasan": "% ditonton 72.33 vs median 54.4; subscriber/1.000 0.0 vs median 1.4"
+   "alasan": "% ditonton 72.56 vs median 55.2; subscriber/1.000 0.0 vs median 1.3 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
-   "content_id": "2026-11-21_b-01-sambal-pendatang",
-   "judul": "Cabai Asli Indonesia atau Bukan? Namanya Ternyata Dipinjam",
-   "format": "B",
-   "umur_jam": 192.0,
+   "content_id": "2026-11-17_i-019-odol-merek-jerman",
+   "judul": "Odol Itu Apa? Kamu Sebut Tiap Pagi Tanpa Tahu",
+   "format": "lama",
+   "umur_jam": 361.6,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1386.0,
-    "persen_ditonton": 70.17,
-    "rata_dtk": 38.0,
-    "subs_per_1000": 0.0,
-    "share_per_1000": 0.7,
+    "views": 1165.0,
+    "persen_ditonton": 45.1,
+    "rata_dtk": 32.0,
+    "subs_per_1000": 0.9,
+    "share_per_1000": 0.0,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 3019.0,
-    "share_per_1000": 0.7,
+    "views": 1495.0,
+    "share_per_1000": 6.7,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -586,25 +778,26 @@
    },
    "skor": 0.77,
    "nilai": "lemah",
-   "alasan": "% ditonton 70.17 vs median 54.4; subscriber/1.000 0.0 vs median 1.4"
+   "alasan": "% ditonton 45.1 vs median 55.2; subscriber/1.000 0.9 vs median 1.3"
   },
   {
-   "content_id": "2026-11-17_i-019-odol-merek-jerman",
-   "judul": "Odol Itu Apa? Kamu Sebut Tiap Pagi Tanpa Tahu",
-   "format": "lama",
-   "umur_jam": 241.7,
-   "diiklankan": false,
+   "content_id": "2026-11-21_b-01-sambal-pendatang",
+   "judul": "Cabai Asli Indonesia atau Bukan? Namanya Ternyata Dipinjam",
+   "format": "B",
+   "umur_jam": 312.0,
+   "diiklankan": true,
+   "diiklankan_tiktok": true,
    "yt": {
-    "views": 1150.0,
-    "persen_ditonton": 44.73,
-    "rata_dtk": 31.0,
-    "subs_per_1000": 0.9,
-    "share_per_1000": 0.0,
+    "views": 1408.0,
+    "persen_ditonton": 70.24,
+    "rata_dtk": 38.0,
+    "subs_per_1000": 0.0,
+    "share_per_1000": 0.7,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 1482.0,
-    "share_per_1000": 6.7,
+    "views": 4306.0,
+    "share_per_1000": 0.9,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -618,22 +811,23 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.75,
+   "skor": 0.76,
    "nilai": "lemah",
-   "alasan": "% ditonton 44.73 vs median 54.4; subscriber/1.000 0.9 vs median 1.4"
+   "alasan": "% ditonton 70.24 vs median 55.2; subscriber/1.000 0.0 vs median 1.3 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-23_a3-06-layar-hp-tangan-basah",
    "judul": "Kenapa Layar HP Error Saat Tangan Basah? Tebak Dulu",
    "format": "A",
-   "umur_jam": 126.9,
+   "umur_jam": 246.9,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1753.0,
-    "persen_ditonton": 51.22,
+    "views": 1779.0,
+    "persen_ditonton": 52.27,
     "rata_dtk": 30.0,
     "subs_per_1000": 0.6,
-    "share_per_1000": 2.3,
+    "share_per_1000": 2.2,
     "komentar": 4.0
    },
    "tiktok": {
@@ -652,26 +846,62 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.74,
+   "skor": 0.75,
    "nilai": "lemah",
-   "alasan": "% ditonton 51.22 vs median 54.4; subscriber/1.000 0.6 vs median 1.4"
+   "alasan": "% ditonton 52.27 vs median 55.2; subscriber/1.000 0.6 vs median 1.3"
+  },
+  {
+   "content_id": "2026-11-25_a3-04-panci-presto",
+   "judul": "Cara Kerja Panci Presto: Kenapa Daging Cepat Empuk?",
+   "format": "A",
+   "umur_jam": 169.3,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1814.0,
+    "persen_ditonton": 59.92000000000001,
+    "rata_dtk": 28.0,
+    "subs_per_1000": 0.0,
+    "share_per_1000": 0.0,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 1215.0,
+    "share_per_1000": 3.3,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 0.65,
+   "nilai": "lemah",
+   "alasan": "% ditonton 59.92000000000001 vs median 55.2; subscriber/1.000 0.0 vs median 1.3"
   },
   {
    "content_id": "2026-11-15_i-015-harga-99900",
    "judul": "Kenapa Harga Rp 99.900 Terasa Murah? Coba Tes Otakmu",
    "format": "lama",
-   "umur_jam": 318.5,
+   "umur_jam": 438.4,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1522.0,
-    "persen_ditonton": 54.67999999999999,
-    "rata_dtk": 37.0,
+    "views": 1545.0,
+    "persen_ditonton": 55.17999999999999,
+    "rata_dtk": 38.0,
     "subs_per_1000": 0.0,
     "share_per_1000": 1.3,
     "komentar": 2.0
    },
    "tiktok": {
-    "views": 3320.0,
+    "views": 3327.0,
     "share_per_1000": 0.9,
     "simpan_per_1000": null
    },
@@ -688,24 +918,25 @@
    },
    "skor": 0.6,
    "nilai": "lemah",
-   "alasan": "% ditonton 54.67999999999999 vs median 54.4; subscriber/1.000 0.0 vs median 1.4"
+   "alasan": "% ditonton 55.17999999999999 vs median 55.2; subscriber/1.000 0.0 vs median 1.3"
   },
   {
    "content_id": "2026-11-21_a-02-rice-cooker",
    "judul": "Rice Cooker Kok Bisa Mati Sendiri? Ini Rahasia Bunyi Klik",
    "format": "A",
-   "umur_jam": 195.2,
+   "umur_jam": 315.2,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1639.0,
-    "persen_ditonton": 49.89,
-    "rata_dtk": 38.0,
+    "views": 1665.0,
+    "persen_ditonton": 50.75999999999999,
+    "rata_dtk": 39.0,
     "subs_per_1000": 0.0,
-    "share_per_1000": 4.3,
+    "share_per_1000": 4.2,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 1447.0,
+    "views": 1456.0,
     "share_per_1000": 2.1,
     "simpan_per_1000": null
    },
@@ -722,14 +953,15 @@
    },
    "skor": 0.55,
    "nilai": "lemah",
-   "alasan": "% ditonton 49.89 vs median 54.4; subscriber/1.000 0.0 vs median 1.4"
+   "alasan": "% ditonton 50.75999999999999 vs median 55.2; subscriber/1.000 0.0 vs median 1.3"
   },
   {
    "content_id": "2026-11-15_i-007-bau-hujan",
    "judul": "Bau Hujan Ternyata \"Dibuat\" Bakteri, Ini Alasannya",
    "format": "lama",
-   "umur_jam": 335.0,
+   "umur_jam": 455.0,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
     "views": null,
     "persen_ditonton": null,
@@ -739,41 +971,8 @@
     "komentar": null
    },
    "tiktok": {
-    "views": 488.0,
+    "views": 503.0,
     "share_per_1000": 0.0,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "nilai": "belum ada data",
-   "alasan": "angka retensi YouTube belum masuk"
-  },
-  {
-   "content_id": "2026-11-25_a3-04-panci-presto",
-   "judul": "Cara Kerja Panci Presto: Kenapa Daging Cepat Empuk?",
-   "format": "A",
-   "umur_jam": 49.3,
-   "diiklankan": false,
-   "yt": {
-    "views": 1650.0,
-    "persen_ditonton": null,
-    "rata_dtk": null,
-    "subs_per_1000": null,
-    "share_per_1000": null,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 1182.0,
-    "share_per_1000": 3.4,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -794,8 +993,9 @@
    "content_id": "2026-11-25_b3-05-tersentak-mau-tidur",
    "judul": "Kaget Pas Mau Tidur: Kenapa Badan Kayak Jatuh?",
    "format": "B",
-   "umur_jam": 51.8,
+   "umur_jam": 171.8,
    "diiklankan": false,
+   "diiklankan_tiktok": true,
    "yt": {
     "views": null,
     "persen_ditonton": null,
@@ -805,8 +1005,8 @@
     "komentar": null
    },
    "tiktok": {
-    "views": 1890.0,
-    "share_per_1000": 0.5,
+    "views": 9042.0,
+    "share_per_1000": 1.5,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -824,46 +1024,14 @@
    "alasan": "angka retensi YouTube belum masuk"
   },
   {
-   "content_id": "2026-11-28_b4-01-kedutan-mata",
-   "judul": "Kedutan mata kamu kira rezeki? Ternyata bukan",
-   "format": "katanya-ternyata",
-   "umur_jam": 22.2,
+   "content_id": "2026-12-01_t-02-e-toll",
+   "judul": "Kartu e-toll, kok bisa jalan tanpa baterai?",
+   "format": "katanya-vs-ternyata",
+   "umur_jam": 48.5,
    "diiklankan": false,
+   "diiklankan_tiktok": false,
    "yt": {
-    "views": 1318.0,
-    "persen_ditonton": null,
-    "rata_dtk": null,
-    "subs_per_1000": null,
-    "share_per_1000": null,
-    "komentar": 2.0
-   },
-   "tiktok": {
-    "views": null,
-    "share_per_1000": null,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "nilai": "baru",
-   "alasan": "belum 24 jam - belum dinilai"
-  },
-  {
-   "content_id": "2026-11-29_t-07-layar-mati-telinga",
-   "judul": "Layar HP, kok mati sendiri pas nelpon?",
-   "format": "katanya-ternyata",
-   "umur_jam": 0.7,
-   "diiklankan": false,
-   "yt": {
-    "views": 638.0,
+    "views": 1180.0,
     "persen_ditonton": null,
     "rata_dtk": null,
     "subs_per_1000": null,
@@ -871,8 +1039,8 @@
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 44.0,
-    "share_per_1000": 0.0,
+    "views": 766.0,
+    "share_per_1000": 7.8,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -886,8 +1054,8 @@
     "share": null,
     "rata_dtk": null
    },
-   "nilai": "baru",
-   "alasan": "belum 24 jam - belum dinilai"
+   "nilai": "belum ada data",
+   "alasan": "angka retensi YouTube belum masuk"
   }
  ]
 }

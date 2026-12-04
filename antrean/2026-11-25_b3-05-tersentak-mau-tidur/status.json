@@ -1,77 +1,77 @@
 {
- "tahap": "tayang",
- "topik": "b3-05 tersentak mau tidur",
- "seri": "B",
- "pilar": "Sains & tubuh manusia",
- "dibuat": "2026-11-25T21:43",
- "riwayat": [
-  "ide: riset.md selesai (Laras, 2026-11-25), skor Faktor Ternyata 8/10",
-  "pilih: LANJUT 18/20 (Raka, 2026-11-25); rencana_marketing.md + seo.md; slot Kam 26 Nov 19.45",
-  "naskah: R0 selesai (Nadia, 2026-11-25) — naskah.json + naskah_baca.txt + naskah_suara.txt, 8 adegan, 115 kata (±51-52 dtk), hook #9 mulai dari akhir, skor naskah 8/9, viral 8/10 → cek_seo",
-  {
-   "waktu": "2026-11-26T08:00+08:00",
-   "oleh": "Pak Bima",
-   "catatan": "cek_fakta LULUS (R1) -> produksi"
+  "tahap": "tayang",
+  "topik": "b3-05 tersentak mau tidur",
+  "seri": "B",
+  "pilar": "Sains & tubuh manusia",
+  "dibuat": "2026-11-25T21:43",
+  "riwayat": [
+    "ide: riset.md selesai (Laras, 2026-11-25), skor Faktor Ternyata 8/10",
+    "pilih: LANJUT 18/20 (Raka, 2026-11-25); rencana_marketing.md + seo.md; slot Kam 26 Nov 19.45",
+    "naskah: R0 selesai (Nadia, 2026-11-25) — naskah.json + naskah_baca.txt + naskah_suara.txt, 8 adegan, 115 kata (±51-52 dtk), hook #9 mulai dari akhir, skor naskah 8/9, viral 8/10 → cek_seo",
+    {
+      "waktu": "2026-11-26T08:00+08:00",
+      "oleh": "Pak Bima",
+      "catatan": "cek_fakta LULUS (R1) -> produksi"
+    },
+    {
+      "waktu": "2026-11-25T23:30+08:00",
+      "oleh": "Yoga",
+      "catatan": "produksi selesai: final.mp4 53,3 dtk 14,3 MB, cek_mulus & cek_video LULUS, thumbnail.png = frame 0; suara ElevenLabs 1x ±429 kredit -> review"
+    },
+    {
+      "waktu": "2026-11-26T09:30+08:00",
+      "oleh": "Pak Bima",
+      "catatan": "review LULUS -> menunggu_persetujuan"
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual HP)",
+      "waktu": "2026-11-26T02:31:06Z"
+    },
+    {
+      "waktu": "2026-11-27T17:50+08:00",
+      "oleh": "Pak Bima",
+      "catatan": "Bos unggah manual 3 platform -> tayang"
+    }
+  ],
+  "masalah": null,
+  "jadwal_tayang": "2026-11-26T19:45:00+08:00",
+  "skor_manajer": 8,
+  "video_asset_id": "045ac191072a226ee90a6d66fa88b71d",
+  "thumb_asset_id": "7ecf2766203d805942f14a26d26da83c",
+  "video_url": "/_blob/045ac191072a226ee90a6d66fa88b71d",
+  "thumb_url": "/_blob/7ecf2766203d805942f14a26d26da83c",
+  "terbit": {
+    "youtube": {
+      "id": "manual",
+      "waktu": "2026-11-27T08:49:32Z"
+    },
+    "tiktok": {
+      "id": "manual",
+      "waktu": "2026-11-27T06:35:52Z",
+      "video_id": "7712735438494027026",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7712735438494027026?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
+    },
+    "instagram": {
+      "id": "manual",
+      "waktu": "2026-11-27T06:35:51Z"
+    }
   },
-  {
-   "waktu": "2026-11-25T23:30+08:00",
-   "oleh": "Yoga",
-   "catatan": "produksi selesai: final.mp4 53,3 dtk 14,3 MB, cek_mulus & cek_video LULUS, thumbnail.png = frame 0; suara ElevenLabs 1x ±429 kredit -> review"
+  "performa": {
+    "tiktok": {
+      "diambil_utc": "2026-12-04T10:18+00:00",
+      "platform_id": "7712735438494027026",
+      "umur_jam": 171.8,
+      "views": 9042,
+      "likes": 505,
+      "komentar": 27,
+      "share": 14
+    }
   },
-  {
-   "waktu": "2026-11-26T09:30+08:00",
-   "oleh": "Pak Bima",
-   "catatan": "review LULUS -> menunggu_persetujuan"
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (Kantor Visual HP)",
-   "waktu": "2026-11-26T02:31:06Z"
-  },
-  {
-   "waktu": "2026-11-27T17:50+08:00",
-   "oleh": "Pak Bima",
-   "catatan": "Bos unggah manual 3 platform -> tayang"
+  "diiklankan_tiktok": {
+    "mulai": "≤ 2026-11-30",
+    "sampul": "KAYAK JATUH? 0:53",
+    "catatan": "Promosi TikTok Bos (tujuan pengikut). Angka TikTok video ini dikeluarkan dari median organik."
   }
- ],
- "masalah": null,
- "jadwal_tayang": "2026-11-26T19:45:00+08:00",
- "skor_manajer": 8,
- "video_asset_id": "045ac191072a226ee90a6d66fa88b71d",
- "thumb_asset_id": "7ecf2766203d805942f14a26d26da83c",
- "video_url": "/_blob/045ac191072a226ee90a6d66fa88b71d",
- "thumb_url": "/_blob/7ecf2766203d805942f14a26d26da83c",
- "terbit": {
-  "youtube": {
-   "id": "manual",
-   "waktu": "2026-11-27T08:49:32Z"
-  },
-  "tiktok": {
-   "id": "manual",
-   "waktu": "2026-11-27T06:35:52Z",
-   "video_id": "7712735438494027026",
-   "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7712735438494027026?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
-  },
-  "instagram": {
-   "id": "manual",
-   "waktu": "2026-11-27T06:35:51Z"
-  }
- },
- "performa": {
-  "tiktok": {
-   "diambil_utc": "2026-11-29T10:19+00:00",
-   "platform_id": "7712735438494027026",
-   "umur_jam": 51.8,
-   "views": 1890,
-   "likes": 218,
-   "komentar": 6,
-   "share": 1
-  }
- },
- "diiklankan_tiktok": {
-  "mulai": "≤ 2026-11-30",
-  "sampul": "KAYAK JATUH? 0:53",
-  "catatan": "Promosi TikTok Bos (tujuan pengikut). Angka TikTok video ini dikeluarkan dari median organik."
- }
 }

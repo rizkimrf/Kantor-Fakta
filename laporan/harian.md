@@ -1,3 +1,33 @@
+# Evaluasi harian — Jum 4 Des 2026, 18.18 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC; % ditonton & subscriber telat ±2 hari) · `statistik_sosial.py` (TikTok OK 29 video/20 cocok; Instagram GAGAL — masalah IG_USER_ID yang sama dengan 29 Nov, sudah dilaporkan; Facebook tanpa insight) · `peta_retensi.py` (pertama kali jalan: 26 video; e-toll belum ada kurva; CTR sampul tidak bisa lewat API → UNKNOWN).
+Pengganggu: Pintu, Cabai, Lupa (E4) & Rem, Jari, Barcode (E3) diiklankan → di luar median. Cegukan, Jari, Asal nama, Cabai, Tersentak ikut **promosi TikTok Bos (E5)** → TikTok-nya di luar median; follower TikTok 48 → 706 (29 Nov → 4 Des) sebagian besar kemungkinan dari promosi. Eskalator tayang Senin (hari kerja) & topik mal/liburan Desember. ±24 jam: tidak ada (T-06 tayang malam ini).
+
+## FAKTA (angka asli)
+| Umur | Video (format) | YT views | YT % ditonton | YT subs/1.000 | TikTok views / share / simpan |
+|---|---|---|---|---|---|
+| ±24 jam | — (tidak ada video tayang 3 Des) | — | — | — | — |
+| 48 jam | E-toll (B resep) | 1.180 | UNKNOWN (belum masuk) | UNKNOWN | 766 / 6 / UNKNOWN |
+| ±72 jam (70 j) | Mal (video panjang 8:53) | 54 | 45,1% (±4 menit) | 18,5 (1/54) — n sangat kecil | belum di TikTok |
+| 96 jam | Eskalator (A resep) | **27.127** | **94,1%** | 0,7 (18/27.127) | 1.603 / 5 / UNKNOWN |
+| ±7 hari (169 j) | Panci presto (A pra-resep) | 1.814 | 59,9% | 0 (0/1.814) | 1.215 / 4 / UNKNOWN |
+| ±30 hari | — (video tertua 18 hari) | — | — | — | — |
+Median rapor (organik): % ditonton 55,2% · subs/1.000 1,3 · views 1.537 · TikTok views 889, share/1.000 3,2. Video resep yang sudah ada % ditonton: Kedutan 62,2 · Cegukan 62,3 · Layar HP 69,5 · Eskalator 94,1 → median 65,9% (n=4). Eskalator views berhenti tumbuh (27.121 → 27.127 dalam 5 jam). Subscriber YouTube **90** (61 pada 1 Des, 41 pada 29 Nov).
+
+## ATURAN DARI PETA RETENSI (pola di ≥ 2 video)
+1. **Penutup berisi perintah = titik bocor terbesar** di 6 video: Presto 0:44 "Kirim ke teman…", Sabun 0:50 "Kirim ke teman…", Jari 0:56 "Kirim ke teman…", Nyamuk 0:52 "Tag dia…", Barcode 0:50 "Komen suhu.", Cabai 0:50 "Satu kata aja." → aturan: setelah jawaban terakhir langsung 1 kalimat janji seri; tanpa kirim/tag/komen (menguatkan resep, bukan aturan baru).
+2. **Kalimat keterangan (tahun/nama orang/tempat/"katanya") di detik 5–8 = bocor terbesar** di 10 video format lama: Gunting 0:08 "Maret seribu sembilan ratus lima puluh" (−8,5 poin), Indonesia 0:08 "orang Britania, di jurnal terbitan Singapura", Durian 0:08 "Sriwijaya Er dari Bengkulu", Toba 0:08 "Katanya, gara-gara Toba…", Odol, Ketchup, Micin, Pedas, Rice cooker 0:07 → aturan: detik 5–10 harus kelanjutan masalah yang terlihat di layar, bukan latar/angka/nama.
+3. **Kalimat ragu atau satu kata yang menggantung di 10 detik pertama** ikut bocor: Cegukan 0:06 "Bukan." (−4,8), Layar basah 0:08 "Tekanan, panas, atau…", Kedutan 0:13 "Diduga, sebagian seratnya…", Lagu 0:05 "Kamu nggak lagi dengerin apa-apa." → bantahan "Bukan" langsung digabung dengan alasannya dalam satu napas.
+(Tafsiran, belum aturan: hook "Kalo kamu…/Kamu …" bocor di 0:01–0:02 di Eskalator, Layar HP, Suara rekaman — tapi Eskalator tetap juara, jadi bisa jadi geser biasa.)
+
+## TAFSIRAN (belum bukti)
+- Resep viral mulai terlihat di % ditonton (median 65,9% vs 55,2%), tapi n=4 dan "tetap menonton" Studio belum ada → E1 belum diputuskan.
+- Eskalator membuktikan Shorts organik bisa tembus kolam uji (27 rb) — namun subs/1.000 rendah (0,7): penonton suka videonya, belum alasan ikut channel.
+
+## 3 langkah untuk produksi besok (09.47, pom bensin T-01)
+1. Detik 0–10: hanya aksi + masalah di layar (selang, tangki), tanpa angka/nama/"katanya"; "Bukan" digabung dengan alasannya.
+2. Penutup: jawaban terakhir → 1 kalimat janji seri (token listrik besok), tanpa kirim/tag/komen.
+3. Sampul & hook mengikuti Eskalator (94,1% ditonton): pertanyaan "kok …?" atas benda yang sedang dipakai, durasi 50–60 dtk.
+
 # Aturan dari peta retensi — Jum 4 Des 2026 (Ken)
 Sumber: `antrean/2026-11-30_s-1-eskalator/peta_retensi.md` (YouTube IX4P8r04OV0, akhir 57%, skor 0,85 di atas rata-rata). E-toll & Mal: kurva belum tersedia.
 1. Kalimat pertama = kejadian yang sedang terlihat di layar, bukan pengandaian "Kalo kamu…" (bocor −10,8 poin di 0:02).

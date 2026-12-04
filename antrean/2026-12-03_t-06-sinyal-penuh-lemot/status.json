@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "topik": "t 06 sinyal penuh lemot",
   "dibuat": "2026-12-03T09:55+08:00",
   "format": "shorts",
@@ -72,6 +72,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-04T14:20+08:00",
       "catatan": "review Ken LULUS + QC ulang Dimas PASS (SHA256 4b267cac…051d). Tayang Jum 4 Des 18.30, unggah manual Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-04T14:34+08:00",
+      "catatan": "Disetujui Bos di Kantor Visual. Ken cek 18.17: SHA256 aset Kantor Visual = 4b267cac…051d (sama dengan kunci QC Dimas). Unggah manual Bos semua platform, slot Jum 4 Des 18.30."
     }
   ],
   "masalah": null,
@@ -91,5 +98,19 @@
   "video_asset_id": "9145b48c7f1cc5933cf097b3833a3094",
   "video_url": "/_blob/9145b48c7f1cc5933cf097b3833a3094",
   "thumb_asset_id": "5adfb5d39c7d423b9d99554ac351a94c",
-  "thumb_url": "/_blob/5adfb5d39c7d423b9d99554ac351a94c"
+  "thumb_url": "/_blob/5adfb5d39c7d423b9d99554ac351a94c",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  }
 }
