@@ -1,5 +1,5 @@
 {
-  "tahap": "pilih",
+  "tahap": "produksi",
   "topik": "t 06 sinyal penuh lemot",
   "dibuat": "2026-12-03T09:55+08:00",
   "format": "shorts",
@@ -18,13 +18,25 @@
       "waktu": "2026-12-03T11:00+08:00",
       "siapa": "Laras",
       "teks": "riset.md READY: 9 klaim (K1-K9), skor Faktor Ternyata 9/10. Klaim inti K1 garis=kekuatan bukan kecepatan, K2 tower dibagi banyak HP, K3 tempat ramai, K6 operator tambah BTS bergerak: VERIFIED. K4 jam sepi lebih kencang hanya data luar negeri (PARTIALLY), K5 backhaul & K7 angka Nataru sebaiknya tidak dipakai. Situs penerbit tidak bisa dibuka langsung, bukti dari hasil pencarian. Tahap ide -> pilih (seo.md sudah ada)."
+    },
+    {
+      "waktu": "2026-12-04T10:30+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_baca.txt + naskah_suara.txt selesai (format B, 116 kata, +-51 dtk, 9 adegan, 2 klip). Hook in medias res 'Sinyal penuh tapi internet lemot, kok bisa?' (kejadian yang sedang terlihat, bukan 'Kalo kamu'); Nadia 'Pasti providernya jelek!'; 'Bukan. Towernya REBUTAN.' +-5,5 dtk; perumpamaan satu gelas es teh disedot rame-rame; pertanyaan kedua jam tiga pagi (+-65%) dijawab 'di banyak negara' (K4); penutup 'Besok, selang bensin kok tahu tangkinya penuh?' (T-01). Klaim dipakai: K1, K2, K3, K4, K6 (tanpa K5/K7/K9, tanpa angka). cek_standar.py BELUM dijalankan (Putri tanpa Bash; dicek manual terhadap aturan script) -> Ken mohon jalankan. Tahap pilih -> cek_fakta."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-04T14:05+08:00",
+      "catatan": "cek_fakta.md LULUS (K1–K4,K6; K4 dengan \"di banyak negara\"). Tayang digeser ke Jum 4 Des 18.30 (unggah manual Bos)."
     }
   ],
   "masalah": null,
   "usulan_id": "T-06_sinyal-penuh-lemot",
   "format_resep": "katanya-vs-ternyata",
   "pilar": "Benda & kebiasaan sehari-hari",
-  "jadwal_tayang": "2026-12-03T18:30:00+08:00",
+  "jadwal_tayang": "2026-12-04T18:30:00+08:00",
   "agen": null,
   "unggah_manual_bos": true,
   "garis_besar": [
