@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "produksi",
   "topik": "t 01 pom bensin",
   "dibuat": "2026-12-05T09:52+08:00",
   "format": "shorts",
@@ -49,6 +49,20 @@
       "oleh": "Ken",
       "waktu": "2026-12-05T10:05+08:00",
       "catatan": "Rudi: rencana_marketing.md LANJUT + seo.md (judul \"Selang bensin, kok tahu tangki sudah penuh?\"). Janji seri disamakan Ken dengan judul T-03 token listrik. Riset READY (Laras): K1–K3, K8, K10 VERIFIED; sumber hanya dari ringkasan pencarian (situs tak terbuka dari jaringan sesi)."
+    },
+    {
+      "dari": "naskah",
+      "ke": "cek_fakta",
+      "oleh": "Putri",
+      "waktu": "2026-12-05T11:00+08:00",
+      "catatan": "naskah.json + naskah_baca.txt + naskah_suara.txt (format B, 122 kata, ±53 dtk @2,3 kata/dtk, 9 adegan, klip 2). Hook: 'Selang bensin berhenti sendiri, kok tahu tangkinya penuh?' → Nadia 'Pasti ada sensornya!' → 'Bukan, lubang kecil yang nyedot udara.' (±5,5 dtk). Mekanisme ikut koreksi Laras (selaput → kait → tuas lepas → pegas nutup katup). Klaim K1–K6 saja; tanpa Pertamina, tanpa 'semua nozel', tanpa klik nominal rupiah. Janji seri dipendekkan jadi 'Besok, dua puluh angka token, kok jadi listrik?' supaya ekor ≤ ~4,5 dtk (versi seo.md tersimpan di janji_seri_catatan, Ken pilih). cek_standar dihitung manual (alat Bash tidak tersedia untuk Putri) — Ken mohon jalankan."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-05T10:35+08:00",
+      "catatan": "cek_fakta.md LULUS; cek_standar LULUS (121 kata). Janji seri versi pendek Putri disetujui."
     }
   ]
 }
