@@ -4,8 +4,9 @@ Channel Ternyata Begitu diganti total menjadi Radio Kentongan. Tebe dan Nadia TI
 Blueprint lengkap: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD
 
 - Nama: Radio Kentongan · handle @radiokentongan (cadangan @kentonganfm, @siarankentongan)
-- Tagline: "Siaran untuk yang belum tidur." · Frekuensi fiksi 101,3 FM · jam studio selalu macet di 01.13
-- Tiga edisi: Kiriman Pendengar (KIRIMAN #001–#1000 + provinsi) · Berkas Terbuka (BERKAS 01…) · Siaran Terakhir (Musim 1, Bagian x/12)
+- Tagline: "Siaran untuk kamu yang belum tidur." · Frekuensi fiksi 101,3 FM · jam studio selalu macet di 01.13
+- Tiga playlist: Ceritamu Jadi Animasi (CERITAMU #001–#1000 + provinsi) · Misteri Buat Kamu Tebak (MISTERI #01…) · Kamu Pendengar Terakhir (Musim 1, Bagian x/12)
+- **SUDUT PANDANG PENONTON (Bos 5 Des):** semua teks yang dibaca penonton (nama playlist, judul, deskripsi, bio, ajakan, kit) ditulis dari sisi mereka: "kamu", "ceritamu". Contoh benar: "Ceritamu kami ubah jadi animasi". Salah: "Kami membuat animasi dari kiriman pendengar".
 - **Semua cerita berlatar Indonesia** (Bos 5 Des). Kiriman Pendengar hanya dari kiriman asli dengan izin.
 
 ## Tokoh — SET B "Kampung Hangat" (dipilih Bos 5 Des 2026)
@@ -31,16 +32,22 @@ logo-ikon-1000.png · header-youtube-2560x1440.png · banner-tiktok-3000x1200.pn
 
 ## Deskripsi channel YouTube
 ```
-Radio Kentongan 101,3 FM. Siaran untuk yang belum tidur.
+Buat kamu yang belum tidur.
 
-Tiap malam, Kak Ratih dan kru studio kecil kami membawakan cerita seram dari seluruh Indonesia:
-- Kiriman Pendengar: kisah horor yang kalian kirim, kami perankan dalam animasi.
-- Berkas Terbuka: misteri di Indonesia yang sampai sekarang belum terpecahkan.
-- Siaran Terakhir: rahasia studio kami sendiri, bersambung. Perhatikan latarnya, petunjuknya sering sudah muncul dari awal.
+Pernah ngalamin kejadian seram yang sampai sekarang belum bisa kamu jelaskan? Ceritain ke kami. Ceritamu kami ubah jadi animasi dan kami putar di Radio Kentongan 101,3 FM.
 
-Shorts baru tiap hari jam 18.30 WITA.
-Punya cerita seram? Kirim lewat link di bawah. Nama kalian kami samarkan.
+- Ceritamu Jadi Animasi: kisah seram dari kamu dan pendengar lain di seluruh Indonesia.
+- Misteri Buat Kamu Tebak: kejadian nyata di Indonesia yang belum terjawab. Tulis tebakanmu di komentar.
+- Kamu Pendengar Terakhir: cerita bersambung tentang siaran yang tidak seharusnya kamu dengar. Perhatikan latarnya, petunjuknya sering sudah muncul dari awal.
 
-Tokoh di channel ini fiksi. Cerita kiriman diadaptasi dengan izin pengirim.
+Tiap malam jam 18.30 WITA ada cerita baru buat kamu.
+Kirim ceritamu lewat link di bawah. Namamu kami samarkan.
+
+Tokoh di channel ini fiksi. Cerita kiriman diadaptasi dengan izin pengirimnya.
 ```
-Bio TikTok/Instagram: `Siaran untuk yang belum tidur. Kirim cerita seram kalian lewat link.`
+Bio TikTok/Instagram: `Punya cerita seram? Ceritamu kami ubah jadi animasi. Kirim lewat link.`
+
+## Deskripsi playlist
+- **Ceritamu Jadi Animasi:** Kejadian seram yang kamu alami, kami ubah jadi animasi. Dari kampungmu, kosmu, sampai jalan pulangmu. Namamu tetap kami samarkan.
+- **Misteri Buat Kamu Tebak:** Kejadian nyata di Indonesia yang sampai sekarang belum terjawab. Lihat petunjuknya, lalu tulis tebakanmu di komentar.
+- **Kamu Pendengar Terakhir:** Malam itu kamu menyetel 101,3 FM, dan kamu mendengar siaran yang tidak seharusnya kamu dengar. Tonton berurutan, petunjuknya tersembunyi sejak episode pertama.
