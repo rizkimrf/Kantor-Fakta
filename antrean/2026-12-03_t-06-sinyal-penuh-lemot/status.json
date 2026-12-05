@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "topik": "t 06 sinyal penuh lemot",
   "dibuat": "2026-12-03T09:55+08:00",
   "format": "shorts",
@@ -79,6 +79,13 @@
       "oleh": "Bos (Kantor Visual)",
       "waktu": "2026-12-04T14:34+08:00",
       "catatan": "Disetujui Bos di Kantor Visual. Ken cek 18.17: SHA256 aset Kantor Visual = 4b267cac…051d (sama dengan kunci QC Dimas). Unggah manual Bos semua platform, slot Jum 4 Des 18.30."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-05T09:50+08:00",
+      "catatan": "Bos mengunggah manual YouTube, TikTok, Instagram, Facebook pada 4 Des ±18.30 WITA. ID YouTube diisi statistik_youtube.py sesi 18.17."
     }
   ],
   "masalah": null,
@@ -101,16 +108,24 @@
   "thumb_url": "/_blob/5adfb5d39c7d423b9d99554ac351a94c",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-04T10:36:03.195Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-04T10:33:05.109Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-04T10:30:03.712Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-04T10:30:07.910Z"
     }
   }
 }
