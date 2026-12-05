@@ -1,0 +1,236 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- T-01 Selang bensin, kok tahu tangki sudah penuh? (format B "Katanya vs Ternyata", Tebe + Nadia) — Kiki, 5 Des 2026. Dibuat dari studio-aset/cetakan-shorts (HEMAT KUOTA).
+     Semua waktu dari audio/waktu_kata.json (narasi SEKALI 55,1 dtk). Palet SORE HANGAT oranye + merah + kuning, penampang di latar merah tua (beda dari e-toll hijau & sinyal ungu).
+     SPBU sore (isi bensin → KLIK → Tebe angkat nozel → Nadia "pasti ada sensornya" + gelembung chip) → PENAMPANG nozel + tangki (lubang kecil nyedot udara,
+     chip jatuh putus, jalur menyempit → hisapan → pipa kecil ke lubang; bensin naik nutup lubang → selaput narik kait → tuas lepas → pegas nutup katup) →
+     SPBU: KLIK, "Pantesan", penggaris dicoret → close-up lubang berwajah kelelep → SPBU: klik padahal setengah → penampang: muncrat/berbusa nyiprat,
+     nozel miring → lubang ketipu pingsan, Tebe ketawa → SPBU: Nadia "Ooh…" → teras malam meteran token (janji seri).
+     Sampul terpisah: visual/video.html#sampul ("KOK TAHU PENUH?"). Outro = ikon YouTube kecil + "Ternyata Begitu". -->
+<script src="../../../studio-aset/tebe-rig.js"></script>
+<script src="../../../studio-aset/tokoh-nadia.js"></script>
+<script src="../../../studio-aset/aset-set.js"></script>
+<script src="../../../studio-aset/kerangka-shorts.js"></script>
+<script src="../../../studio-aset/cetakan-shorts/cetakan.js"></script>
+<script src="../../../studio-aset/aset-pom-bensin.js"></script>
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#3A1218}
+.abs{position:absolute}#V{position:absolute;inset:0;overflow:hidden}</style></head><body><div id="V"></div>
+<script>
+// ===================== TETAP (jangan diubah) =====================
+const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS;
+const {f1,jalur,pegas,kick,sentak,LIN}=CS;
+
+// ===================== ISI 1: waktu & musik =====================
+const {KK,M,S,cel,AKHIR}=CS.mulai({musik:'warung-koral',ekor:0.5,cadangan:55.1});
+
+// ===================== ISI 2: tema (sore hangat: merah + oranye + kuning) =====================
+CS.tema({aksen:'#E8483B',label:'#FFC93C',labelTeks:'#3A1218',gelap:'#3A1218',gelapRGB:'58,18,24',nadia:'#FF8A3D',nadiaTeks:'#FFD7B8'});
+const X=POM, XC=X.C;
+const E={kuning:'#FFC93C',oranye:'#FF8A3D',merah:'#FF4D5E',krem:'#FFF4DC',gelap:'#3A1218',bg:'#4A161E',bg2:'#5A1E28'};
+
+// ===================== ISI 3: kunci waktu =====================
+const kBerhenti=M(2),kKok=M(4),kPasti=M(8),kBukan=M(11),kLubang=M(12),kNyedot=M(15),kModel=M(17),kListrik=M(22),kDi=M(23),kSempit=M(29),kBensin=M(30),
+ kHisap=M(35),kNyedot2=M(36),kUjung=M(41),kTapi=M(42),kNaik=M(45),kNutup=M(47),kUdara=M(50),kHisap2=M(54),kSelaput=M(56),kNarik=M(60),kTuas=M(63),kLepas=M(64),
+ kPegas=M(65),kKatup=M(67),kKlik=M(68),kPantes=M(69),kNgukur=M(72),kDia=M(75),kKelelep=M(79),kTerus=M(80),kKlik2=M(83),kMuncrat=M(89),kBusa=M(91),kNyiprat=M(92),
+ kPosisi=M(96),kMiring=M(99),kGitu=M(103),kKetipu=M(104),kOoh=M(110),kBesok=M(113),kToken=M(117),kListrik2=M(120);
+const B2=cel(12),B3=cel(68),B4=cel(75),B5=cel(80),B6=cel(88),B6b=cel(104),B7=cel(110),B8=cel(113);
+const tKlik0=kBerhenti+.07, tKlikB6=kNyiprat+.75, tKlikB6b=kGitu+.15;
+
+// ===================== ISI 4: set & babak =====================
+function campurPose(p,o,k){if(k<=0.001)return p;const q=Object.assign({},p);for(const key in o){const v=o[key];if(typeof v==='number')q[key]=lerp(p[key]??0,v,k);else if(Array.isArray(v))q[key]=[lerp(p[key]?p[key][0]:v[0],v[0],k),lerp(p[key]?p[key][1]:v[1],v[1],k)];else if(k>.5)q[key]=v}return q}
+const TBX=860,TBW=330,NDX=1820,NDW=320,SX=1350,SS=.7,NS=.2;
+const MUL=X.mulut(SX,SS);
+const keRig=(gx,gy)=>[(gx-(TBX-TBW/2))*400/TBW,(gy-(-1.25*TBW))*400/TBW];
+// penempatan nozel lewat titik genggam G (lokal 1000,100) + sudut
+function nozelDi(G,rot,cermin){const a=rot*Math.PI/180,lx=(cermin?-1000:1000)*NS,ly=100*NS;return {x:G[0]-(lx*Math.cos(a)-ly*Math.sin(a)),y:G[1]-(lx*Math.sin(a)+ly*Math.cos(a)),rot,cermin}}
+const tipIsi=[MUL[0]+8,MUL[1]+14], rotIsi=10;
+const GISI=(()=>{const a=rotIsi*Math.PI/180,v=[-1760*NS,100*NS];return [tipIsi[0]+v[0]*Math.cos(a)-v[1]*Math.sin(a),tipIsi[1]+v[0]*Math.sin(a)+v[1]*Math.cos(a)]})();
+const GANGKAT=[975,-300], rotAngkat=-58;
+function spbu(T,st){
+ let s=X.langit(-1600,-2700,4800,2700,T,{suryaX:2300});
+ s+=X.latarKota(-1600,4800,T);
+ s+=`<rect x="-1600" y="0" width="4800" height="2600" fill="#C99A7C"/><rect x="-1600" y="0" width="4800" height="20" fill="#B5876A"/>`;
+ for(let x=-1500;x<3200;x+=520)s+=`<rect x="${x}" y="420" width="260" height="22" rx="11" fill="#FFE3B8" opacity=".6"/>`;
+ s+=X.kanopi(-1000,2800,T,{tiang:[-560,2380]});
+ s+=X.pulau(170,560)+X.pompa(450,T);
+ s+=X.skuter(SX,SS,T,{isi:st.isi??.6,tembus:st.tembus??0,ukur:st.ukur||0,coret:st.coret||0});
+ const nz=st.nozel; let nzs='';
+ if(nz){const inlet=X.titikNozel(nz.x,nz.y,NS,nz.rot,nz.cermin,1240,0);const pk=X.pangkal(450);
+  s+=X.selang(pk[0],pk[1],inlet[0],inlet[1],T);nzs=X.nozel(nz.x,nz.y,NS,nz.rot,T,{cermin:nz.cermin,klik:nz.klik??-1,aliran:nz.aliran||0});
+  if((nz.klik??-1)>0&&nz.klik<1){const tp=X.titikNozel(nz.x,nz.y,NS,nz.rot,nz.cermin,700,150);s+='';nzs+=`<circle cx="${f1(tp[0])}" cy="${f1(tp[1])}" r="${f1(40+170*nz.klik)}" fill="none" stroke="${E.kuning}" stroke-width="12" opacity="${(1-nz.klik).toFixed(2)}"/>`}}
+ else {const pk=X.pangkal(450);s+=`<path d="M${pk[0]} ${pk[1]} q40 300 -10 380" fill="none" stroke="#3A1218" stroke-width="30" stroke-linecap="round"/>`}
+ s+=(st.belakang||'')+(st.tebe||'')+nzs+(st.depan||'');
+ return CS.dunia(s,st.cam,'#7A2E3A')}
+
+// ===== BABAK 1: SPBU sore — isi bensin, KLIK berhenti sendiri, Tebe angkat nozel, Nadia "pasti ada sensornya!" =====
+const AT1=tebeAnimasi([{t:0,pose:'penasaran'},{t:tKlik0,pose:'kaget',transisi:.12},{t:kKok-.1,pose:'penasaran',transisi:.35},{t:kPasti+.3,pose:'curiga',transisi:.3},{t:kBukan,pose:'menjelaskan',transisi:.25}],{benih:5});
+function setB1(T){
+ const ang=halus(lin(T,kKok-.25,kKok+.45));
+ const G=[lerp(GISI[0],GANGKAT[0],ang),lerp(GISI[1],GANGKAT[1],ang)];
+ const nz=Object.assign(nozelDi(G,lerp(rotIsi,rotAngkat,ang),true),{klik:T<tKlik0?-1:lin(T,tKlik0,tKlik0+1.1),aliran:T<tKlik0?1:0});
+ const p=campurPose(AT1(T),{tanganN:keRig(G[0],G[1]),bentukN:'kepal',tekukN:1,lihatX:lerp(0,5,ang),lihatY:lerp(0,-4,ang)},1);
+ const isi=lerp(.62,.93,halus(lin(T,0,tKlik0)));
+ const ne=T<kBukan-.05?{e:T<kPasti-.15?'senang':'yakin'}:CS.ngadu(T,'yakin','kaget',kBukan-.05,.16);
+ const nadia=CS.nadiaDi(ne.e,NDX,0,NDW,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),rot:3*pegas(T,kBukan,6,5)});
+ const bub=X.pikiranChip(1880,-740,1.0,T,{a:halus(lin(T,kPasti-.1,kPasti+.3)),letus:lin(T,kBukan,kBukan+.35)});
+ const cam=jalur(T,{cx:1130,cy:-290,z:1.5,r:-1},[[0,tKlik0,{cx:1140,cy:-290,z:1.6,r:0},LIN],[kKok-.3,kKok+.5,{cx:1060,cy:-420,z:1.6}],[kPasti-.25,kPasti+.45,{cx:1380,cy:-420,z:.84}],
+  [kPasti+.45,kBukan-.05,{cx:1400,cy:-420,z:.88},LIN],[kBukan+.2,B2+.3,{cx:1130,cy:-590,z:2.6}]]);
+ cam.cx+=7*pegas(T,tKlik0,9,6);cam.cy-=8*pegas(T,kBukan,7,7);
+ return spbu(T,{cam,isi,tembus:1-halus(lin(T,kKok-.2,kKok+.3)),nozel:nz,tebe:CS.tebeDi(p,TBX,0,TBW,{}),depan:nadia+bub})}
+
+// ---------- dunia PENAMPANG (B2, B6) ----------
+function latarInfo(w){let s=`<rect x="-3000" y="-3000" width="7000" height="7000" fill="${w||E.bg}"/>`;for(let x=-2600;x<2800;x+=140)s+=`<rect x="${x}" y="-3000" width="3" height="7000" fill="${E.bg2}"/>`;for(let y=-2600;y<3000;y+=140)s+=`<rect x="-3000" y="${y}" width="7000" height="3" fill="${E.bg2}"/>`;return s}
+const O0={rot:-28,nx:0,ny:0};
+const H0=X.tp(O0,-700,46), V0=X.tp(O0,475,0), D0=X.tp(O0,560,170), K0=X.tp(O0,760,40), MID=X.tp(O0,-120,30);
+const LV_RENDAH=1010, LV_PENUH=330;
+const tebeLayar=(p,x,yk,w,o={})=>`<svg class="abs" width="1080" height="1920" style="left:0;top:0;overflow:visible">${CS.tebeDi(p,x,yk,w,o)}</svg>`;
+
+// ===== BABAK 2: penampang — lubang kecil nyedot udara → jalur menyempit → hisapan → bensin naik nutup lubang → selaput → kait → tuas → pegas → katup =====
+function setB2(T){
+ const lv=lerp(LV_RENDAH,LV_PENUH,halus(lin(T,kNaik-.6,kNutup+.35)));
+ const tutup=halus(lin(T,kNutup+.05,kNutup+.35));
+ const sel=halus(lin(T,kSelaput,kSelaput+.6)), kait=halus(lin(T,kNarik+.1,kNarik+.7)), tuas=halus(lin(T,kLepas-.05,kLepas+.35)), katup=halus(lin(T,kPegas+.1,kKatup+.3));
+ const alir=1-halus(lin(T,kKatup-.1,kKatup+.5));
+ const o={t:T,rot:-28,nx:0,ny:0,isi:lv,alir,udara:1-halus(lin(T,kKatup,kKatup+.4)),tUdara:Math.min(T,kNutup+.3),tutup,
+  sorot:halus(lin(T,kLubang-.05,kLubang+.25))*(1-halus(lin(T,kModel,kModel+.4)))+halus(lin(T,kUjung-.2,kUjung+.2))*(1-halus(lin(T,kTapi,kTapi+.3)))+halus(lin(T,kNutup,kNutup+.2))*(1-halus(lin(T,kHisap2-.2,kHisap2+.1))),
+  sorotSempit:halus(lin(T,kSempit-.4,kSempit))*(1-halus(lin(T,kHisap+.4,kHisap+.8))),hisap:halus(lin(T,kHisap,kHisap+.4))*(1-halus(lin(T,kNutup,kNutup+.4)))+halus(lin(T,kHisap2,kHisap2+.3))*(1-halus(lin(T,kKatup,kKatup+.4))),
+  selaput:sel,kait,tuas,katup,sorotSelaput:halus(lin(T,kSelaput-.2,kSelaput+.1))*(1-halus(lin(T,kNarik+.6,kNarik+.9))),sorotKatup:halus(lin(T,kPegas-.1,kPegas+.2))*(1-halus(lin(T,B3-.2,B3)))};
+ let s=latarInfo()+X.penampang(o);
+ s+=X.chipJatuh(H0[0]+240,H0[1]-560,.9,lin(T,kModel-.05,kListrik+.75));
+ const cam=jalur(T,{cx:H0[0]+60,cy:H0[1]-60,z:2.3,r:0},[[B2,kNyedot+.6,{cx:H0[0]+30,cy:H0[1]-30,z:2.7},LIN],[kModel-.1,kModel+.7,{cx:H0[0]+180,cy:H0[1]-230,z:1.45}],
+  [kDi-.1,kSempit+.2,{cx:V0[0],cy:V0[1]+40,z:2.0}],[kSempit+.2,kHisap,{cx:V0[0]+20,cy:V0[1]+50,z:2.15},LIN],[kNyedot2-.1,kUjung+.3,{cx:MID[0],cy:MID[1]+80,z:.82}],
+  [kTapi-.1,kNaik+.1,{cx:-820,cy:520,z:.78}],[kUdara-.25,kUdara+.4,{cx:H0[0]+10,cy:H0[1]+10,z:2.3}],[kHisap2-.2,kSelaput-.1,{cx:D0[0]+40,cy:D0[1]-70,z:1.6}],
+  [kSelaput-.1,kTuas-.3,{cx:D0[0]+60,cy:D0[1]-80,z:1.7},LIN],[kTuas-.3,kPegas+.1,{cx:(D0[0]+K0[0])/2+60,cy:(D0[1]+K0[1])/2-90,z:1.3}],[kPegas+.1,B3+.3,{cx:K0[0]+20,cy:K0[1]-130,z:1.45}]]);
+ cam.cy+=6*pegas(T,kTuas,8,7);
+ return CS.dunia(s,cam,E.bg)}
+
+// ===== BABAK 3: SPBU — KLIK, "Pantesan", nozel nggak ngukur isi tangki (penggaris dicoret) =====
+const AT3=tebeAnimasi([{t:0,pose:'penasaran'},{t:kKlik+.1,pose:'bangga',transisi:.3},{t:kPantes,pose:'kaget',transisi:.18,tanda:'!'},{t:kPantes+.8,pose:'menjelaskan',transisi:.4}],{benih:12});
+function setB3(T){
+ const nz=Object.assign(nozelDi(GISI,rotIsi,true),{klik:T<kKlik?-1:lin(T,kKlik,kKlik+1.1),aliran:T<kKlik?1:0});
+ const tp=halus(lin(T,kPantes-.05,kPantes+.25))*(1-halus(lin(T,kPantes+.9,kPantes+1.3)));
+ const p=campurPose(campurPose(AT3(T),{tanganN:keRig(GISI[0],GISI[1]),bentukN:'kepal',tekukN:1},1),{tanganK:[178,112],bentukK:'buka',tekukK:-1,mataSenyum:.8},tp);
+ const angguk=Math.sin((T-kKlik)*9)*halus(lin(T,kKlik+.2,kKlik+.4))*(1-halus(lin(T,kPantes-.2,kPantes)));
+ p.kepalaAngguk=(p.kepalaAngguk||0)+8*angguk;
+ const cam=jalur(T,{cx:1160,cy:-300,z:1.55,r:0},[[B3,kPantes,{cx:1120,cy:-320,z:1.6},LIN],[kPantes-.1,kPantes+.4,{cx:1000,cy:-340,z:1.5}],[kNgukur-.7,kNgukur,{cx:1250,cy:-420,z:1.2}],[kNgukur,B4+.3,{cx:1270,cy:-430,z:1.28},LIN]]);
+ cam.cx+=7*pegas(T,kKlik+.02,9,6);
+ return spbu(T,{cam,isi:.95,tembus:halus(lin(T,kNgukur-.8,kNgukur-.3)),ukur:halus(lin(T,kNgukur-.6,kNgukur-.1)),coret:lin(T,kNgukur+.15,kNgukur+.9),nozel:nz,tebe:CS.tebeDi(p,TBX,0,TBW,{}),depan:CS.nadiaDi('kaget',NDX,0,NDW,{})})}
+
+// ===== BABAK 4: close-up lubang berwajah — cuma ngerasa lubangnya KELELEP =====
+function setB4(T){
+ const u=T-B4;
+ let s=latarInfo(E.bg);
+ s+=X.lubangWajah(540,960,.82,T,{naik:.64*halus(lin(T,kKelelep-.75,kKelelep+.15)),tahan:halus(lin(T,kKelelep-.05,kKelelep+.15)),sorot:halus(lin(T,B4+.1,B4+.4))*(1-halus(lin(T,kKelelep-.6,kKelelep-.3)))});
+ const cam={cx:540,cy:lerp(980,940,halus(lin(u,0,2.2))),z:lerp(1.0,1.18,halus(lin(u,0,2.2))),r:lerp(-2,1,lin(u,0,2.2))};
+ return CS.dunia(s,cam,E.bg)}
+
+// ===== BABAK 5: SPBU — isi lagi, KLIK padahal tangki baru setengah =====
+const AT5=tebeAnimasi([{t:0,pose:'penasaran'},{t:kKlik2,pose:'kaget',transisi:.15},{t:kKlik2+.7,pose:'bingung',transisi:.4}],{benih:14});
+function setB5(T){
+ const nz=Object.assign(nozelDi(GISI,rotIsi,true),{klik:T<kKlik2?-1:lin(T,kKlik2,kKlik2+1.1),aliran:T<kKlik2?1:0});
+ const p=campurPose(AT5(T),{tanganN:keRig(GISI[0],GISI[1]),bentukN:'kepal',tekukN:1,lihatX:4,lihatY:2},1);
+ const isi=lerp(.3,.5,halus(lin(T,B5,kKlik2)));
+ const cam=jalur(T,{cx:1150,cy:-330,z:1.25,r:0},[[B5,kKlik2-.1,{cx:1200,cy:-300,z:1.4},LIN],[kKlik2+.2,kKlik2+1.0,{cx:1290,cy:-230,z:1.95}],[kKlik2+1.0,B6+.3,{cx:1300,cy:-225,z:2.05},LIN]]);
+ cam.cx+=7*pegas(T,kKlik2+.02,9,6);
+ const tanya=halus(lin(T,kKlik2+.6,kKlik2+1.0));
+ const tq=tanya>0.01?`<g opacity="${tanya.toFixed(2)}" transform="translate(${MUL[0]+20} ${-335-10*Math.sin(T*4)})"><circle r="46" fill="${E.krem}"/><path d="M-14 -12 Q-14 -30 2 -30 Q18 -30 18 -14 Q18 -2 4 4 L4 14" fill="none" stroke="${E.gelap}" stroke-width="10" stroke-linecap="round"/><circle cx="4" cy="28" r="6" fill="${E.gelap}"/></g>`:'';
+ return spbu(T,{cam,isi,tembus:1,nozel:nz,tebe:CS.tebeDi(p,TBX,0,TBW,{}),depan:tq})}
+
+// ===== BABAK 6: penampang — muncrat & berbusa nyiprat ke lubang (KLIK), nozel miring makin gampang kena (KLIK) =====
+function setB6(T){
+ const LV=880;
+ const m1=halus(lin(T,kNyiprat-.2,kNyiprat+.25)), r1=halus(lin(T,kPosisi,kPosisi+.5));
+ const m2=halus(lin(T,kGitu-.35,kGitu+.05));
+ const hit=Math.max(m1*(1-r1),m2);
+ const sel=halus(lin(hit,.0,.5)), kait=halus(lin(hit,.3,.8)), tuas=halus(lin(hit,.55,.9)), katup=halus(lin(hit,.7,1));
+ const mir=halus(lin(T,kPosisi+.1,kMiring+.5));
+ const rot=lerp(-28,-48,mir), nx=lerp(0,-109,mir), ny=lerp(0,-128,mir);
+ const o={t:T,rot,nx,ny,isi:LV,alir:1-katup,udara:1-hit,tutup:hit>.2?1:0,muncrat:halus(lin(T,kMuncrat-.2,kMuncrat+.2))*(1-.5*hit),busa:halus(lin(T,kBusa-.1,kBusa+.4)),kena:lerp(.35,.8,mir),
+  sorot:halus(lin(T,kNyiprat-.3,kNyiprat))*(1-halus(lin(T,kPosisi-.3,kPosisi))),selaput:sel,kait,tuas,katup,rot0:-28};
+ let s=latarInfo()+X.penampang(o);
+ const Hn=X.tp(o,-700,46);
+ const cam=jalur(T,{cx:-700,cy:620,z:.9,r:0},[[B6,kBusa,{cx:-700,cy:650,z:.98},LIN],[kNyiprat-.3,kNyiprat+.3,{cx:-650,cy:480,z:1.35}],[kPosisi-.1,kMiring+.4,{cx:-640,cy:560,z:1.05}],[kGitu-.5,kGitu+.2,{cx:Hn[0],cy:Hn[1]+40,z:1.5}],[kGitu+.2,B6b+.3,{cx:Hn[0]+10,cy:Hn[1]+40,z:1.6},LIN]]);
+ cam.cx+=6*pegas(T,tKlikB6,9,6)+6*pegas(T,tKlikB6b,9,6);
+ return CS.dunia(s,cam,E.bg)}
+
+// ===== BABAK 6b: lubang ketipu → pingsan, Tebe ketawa =====
+const AT6=tebeAnimasi([{t:0,pose:'bingung'},{t:kKetipu+.2,pose:'tertawa',transisi:.3}],{benih:16});
+function setB6b(T){
+ const u=T-B6b;
+ let s=latarInfo(E.bg);
+ s+=X.lubangWajah(540,880,.74,T,{ciprat:lin(T,kKetipu-.1,kKetipu+.6),pingsan:halus(lin(T,kKetipu+.15,kKetipu+.35)),naik:.0});
+ const gy=8*Math.sin(T*2.2)*halus(lin(T,kKetipu+.3,kKetipu+.8));
+ const cam={cx:540,cy:lerp(900,870,halus(lin(u,0,3.5)))+gy,z:lerp(1.02,1.14,halus(lin(u,0,3.5))),r:lerp(0,-3,halus(lin(T,kKetipu+.3,kKetipu+.9)))};
+ return CS.dunia(s,cam,E.bg)+tebeLayar(AT6(T),800,1300,230,{cermin:true})}
+
+// ===== BABAK 7: SPBU — Nadia pegang nozel, mengintip ujungnya: "Ooh… ternyata begitu." =====
+const AT7=tebeAnimasi([{t:0,pose:'tertawa'},{t:kOoh+.8,pose:'bangga',transisi:.4}],{benih:18});
+function setB7(T){
+ const tn=(px,py)=>{const cy=-0.605*NDW,h=NDW*1.3;return[NDX-NDW/2+px*NDW/400,cy-h/2+py*NDW/400]};
+ const G=tn(302,150);
+ const ne=CS.ngadu(T,'malu','paham',kOoh+1.6,.35);
+ const nz={...(()=>{const a=48*Math.PI/180,lx=1000*NS,ly=100*NS;return {x:G[0]-(lx*Math.cos(a)-ly*Math.sin(a)),y:G[1]-(lx*Math.sin(a)+ly*Math.cos(a))}})(),rot:48,cermin:false,klik:-1};
+ const nadia=CS.nadiaDi(ne.e,NDX,0,NDW,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),a:1});
+ const pk=X.pangkal(450),inlet=X.titikNozel(nz.x,nz.y,NS,nz.rot,false,1240,0);
+ const depan=nadia+X.selang(pk[0],pk[1],inlet[0],inlet[1],T)+X.nozel(nz.x,nz.y,NS,nz.rot,T,{klik:-1});
+ const cam=jalur(T,{cx:1470,cy:-430,z:1.12,r:0},[[B7,kOoh+1.2,{cx:1520,cy:-440,z:1.22},LIN],[kOoh+1.2,B8+.3,{cx:1450,cy:-430,z:1.1}]]);
+ return spbu(T,{cam,isi:.95,tembus:0,nozel:null,tebe:CS.tebeDi(AT7(T),TBX+260,0,TBW,{}),depan})}
+
+// ===== BABAK 8: teras malam — janji seri token listrik =====
+const AT8=tebeAnimasi([{t:0,pose:'penasaran'},{t:kListrik2-.05,pose:'kaget',transisi:.15},{t:kListrik2+.5,pose:'penasaran',transisi:.35}],{benih:20});
+function setB8(T){
+ const ny=halus(lin(T,kListrik2-.05,kListrik2+.6));
+ const ketik=T>B8+.3&&T<kToken+.6?(T-B8)*6:0;
+ let s=X.terasMalam(T,{nyala:ny})+X.meteran(700,-280,.7,T,{ketik,nyala:ny});
+ const lihat=halus(lin(T,kListrik2+.3,kListrik2+.7));
+ const p=campurPose(AT8(T),{tanganN:[330+8*Math.sin(T*18)*(ketik>0?1:0),190],bentukN:'tunjuk',tekukN:1,lihatX:lerp(5,0,lihat),lihatY:lerp(1,0,lihat)},1-lihat*.0);
+ s+=CS.tebeDi(p,500,0,340,{});
+ const cam=jalur(T,{cx:620,cy:-420,z:1.25,r:0},[[B8,kListrik2,{cx:600,cy:-440,z:1.38},LIN],[kListrik2,AKHIR+1,{cx:560,cy:-460,z:1.3}]]);
+ return CS.dunia(s,cam,'#1F2740')}
+
+const BABAK=[{a:0,f:setB1},{a:B2,f:setB2,tr:'dorong',d:.5},{a:B3,f:setB3,tr:'geser',d:.45},{a:B4,f:setB4,tr:'dorong',d:.45},{a:B5,f:setB5,tr:'geser',d:.45},
+ {a:B6,f:setB6,tr:'dorong',d:.5},{a:B6b,f:setB6b,tr:'silang',d:.45},{a:B7,f:setB7,tr:'geser',d:.45},{a:B8,f:setB8,tr:'silang',d:.5}];
+
+// ===================== ISI 5: teks layar =====================
+const CHIP=[{a:0,b:kBukan-.06,lbl:'KATANYA',isi:['ada ',['sensornya']]},{a:kBukan-.06,b:B5-.06,lbl:'TERNYATA',isi:['lubang ',['kecil']]},
+ {a:B5-.06,b:kOoh-.06,lbl:'TERUS, KENAPA?',isi:['klik ',['duluan']]},{a:kOoh-.06,b:B8-.06,lbl:'OOH…',isi:['ternyata ',['begitu']]},{a:B8-.06,b:99,lbl:'BERIKUTNYA',isi:['token ',['listrik']]}];
+const HDR=[[0,kPasti-.08,'KLIK! KOK','BERHENTI SENDIRI?',E.kuning],[kPasti-.04,kBukan-.08,'KATANYA','ADA SENSOR?',E.oranye],[kBukan-.04,kModel-.1,'BUKAN!','LUBANG KECIL',E.kuning],
+ [kModel-.06,kDi-.1,'MODEL KLASIK','TANPA LISTRIK',E.oranye],[kDi-.06,kHisap-.1,'DI DALAM NOZEL','JALUR SEMPIT',E.kuning],[kHisap-.06,kTapi-.1,'BENSIN LEWAT =','HISAPAN',E.kuning],
+ [kNutup-.1,kHisap2-.1,'LUBANG KETUTUP','UDARA STOP',E.oranye],[kHisap2-.06,kTuas-.1,'SELAPUT','NARIK KAIT',E.kuning],[kTuas-.06,B3-.1,'TUAS LEPAS,','KATUP NUTUP',E.oranye],
+ [kNgukur-.6,B4-.08,'NGGAK NGUKUR','ISI TANGKI',E.oranye],[B4+.1,B5-.08,'CUMA NGERASA','KELELEP',E.kuning],[B5+.1,B6-.08,'KLIK, PADAHAL','BELUM PENUH?',E.kuning],
+ [kMuncrat-.1,kPosisi-.1,'MUNCRAT, BERBUSA','NYIPRAT',E.oranye],[kPosisi-.06,B6b-.1,'POSISI NOZEL','MIRING',E.kuning],[B6b+.1,B7-.1,'NOZELNYA','KETIPU!',E.kuning],
+ [kOoh-.02,B8-.1,'','OOH…',E.oranye],[B8+.1,AKHIR+.1,'BESOK:','TOKEN LISTRIK',E.kuning,'KOK JADI LISTRIK?']];
+const GRUP=CS.grup({ganti:{},tekan:['penuh?','sensornya!','lubang','udara.','listrik.','menyempit.','hisapan,','nutup','selaput','kait','pegas','katup.','klik.','kelelep.','muncrat','berbusa,','miring','ketipu,','token,']});
+const KATA=[['KLIK!',600,760,1,tKlik0-.02,tKlik0+.9,E.kuning,-8],['POP!',760,720,.85,kBukan,kBukan+.8,E.krem,8],['SSSP!',420,760,.8,kNyedot,kNyedot+.9,E.krem,-6],
+ ['PRET!',640,760,.8,kListrik+.25,kListrik+1.0,E.oranye,6],['KLIK!',600,760,1,kKlik-.02,kKlik+.9,E.kuning,-8],['BLUB!',560,700,.9,kKelelep,kKelelep+.9,E.krem,6],
+ ['KLIK!',600,760,1,kKlik2-.02,kKlik2+.9,E.kuning,-8],['CPRAT!',600,740,.85,kNyiprat,kNyiprat+.9,E.oranye,-6],['KLIK!',620,760,.9,tKlikB6b-.02,tKlikB6b+.8,E.kuning,8]];
+
+// ===================== ISI 6: efek suara =====================
+const r2=x=>+x.toFixed(2);
+window.EFEK=[{t:r2(tKlik0),sfx:'klik',vol:.32},{t:r2(kBukan),sfx:'pop',vol:.25},{t:r2(B2-.25),sfx:'whoosh',vol:.14},{t:r2(kNyedot),sfx:'gelembung',vol:.18},
+ {t:r2(kKlik),sfx:'klik',vol:.32},{t:r2(kKelelep),sfx:'gelembung',vol:.2},{t:r2(kKlik2),sfx:'klik',vol:.3},{t:r2(kNyiprat),sfx:'tetes',vol:.22},{t:r2(tKlikB6b),sfx:'klik',vol:.26},{t:r2(B8-.25),sfx:'wus',vol:.14}];
+
+// ===================== ISI 7: sampul =====================
+function sampul(){
+ const T=1.2;
+ let s=X.langit(-400,-1200,2000,2400,T,{suryaX:950,suryaY:200});
+ s+=`<g transform="translate(-300 760) scale(.5)">${X.kanopi(-400,3400,T,{tiang:[2900]})}</g>`;
+ s+=`<rect x="-400" y="1240" width="2000" height="1200" fill="#C99A7C"/>`;
+ // penampang: bensin nyaris menelan lubang di ujung nozel; gagang KLIK (burst tanpa huruf)
+ const o={t:T,rot:-28,nx:0,ny:0,isi:400,alir:1,udara:1,tutup:0,sorot:1,muncrat:.4,busa:.6};
+ const TX=560,TY=1150,SC=.46;
+ s+=`<g transform="translate(${TX} ${TY}) scale(${SC})">${X.penampang(o)}</g>`;
+ const W=(lx,ly)=>{const q=X.tp(o,lx,ly);return[TX+SC*q[0],TY+SC*q[1]]};
+ const g=W(900,210), h=W(-700,46);
+ s+=`<circle cx="${f1(g[0])}" cy="${f1(g[1])}" r="120" fill="${E.kuning}" opacity=".25"/>`;
+ for(let i=0;i<12;i++){const a=i/12*Math.PI*2;s+=`<path d="M${f1(g[0]+Math.cos(a)*85)} ${f1(g[1]+Math.sin(a)*85)} L${f1(g[0]+Math.cos(a)*(135+(i%2)*45))} ${f1(g[1]+Math.sin(a)*(135+(i%2)*45))}" stroke="${E.kuning}" stroke-width="18" stroke-linecap="round"/>`}
+ s+=`<circle cx="${f1(h[0])}" cy="${f1(h[1])}" r="44" fill="none" stroke="#FF4D5E" stroke-width="12"/>`;
+ const p={alisK:1,alisN:1,mataBesar:1,mulutBuka:.85,mulutLebar:.42,senyum:0,tanganK:[86,246],tanganN:[314,246],bentukK:'buka',bentukN:'buka',tekukK:-1,tekukN:1,efek:'kaget',tanda:'!',lihatX:-5,lihatY:-3,kepalaMiring:-8};
+ s+=CS.tebeDi(p,700,1720,400,{rot:-6});
+ const v=CS.dunia(s,{cx:540,cy:960,z:1},'#7A2E3A');
+ return v+KS.vinyet(0,.45)+`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 160px/0.98 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${E.gelap};paint-order:stroke fill;text-shadow:0 14px 0 rgba(0,0,0,.45)">KOK TAHU<br><span style="color:${E.kuning}">PENUH?</span></div>`}
+
+// ===================== TETAP: pasang =====================
+const LOGO={y:1455,x:480,uk:34};
+const logoAwal=T=>KS.logoYT(T,AKHIR-.45,AKHIR+.45,LOGO);
+CS.pasang({BABAK,CHIP,HDR,GRUP,KATA,sampul,sisip:T=>'',atas:logoAwal,logo:LOGO,vinyet:.2});
+</script></body></html>

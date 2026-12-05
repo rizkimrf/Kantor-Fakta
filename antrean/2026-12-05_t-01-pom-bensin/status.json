@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "topik": "t 01 pom bensin",
   "dibuat": "2026-12-05T09:52+08:00",
   "format": "shorts",
@@ -63,6 +63,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-05T10:35+08:00",
       "catatan": "cek_fakta.md LULUS; cek_standar LULUS (121 kata). Janji seri versi pendek Putri disetujui."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Kiki",
+      "waktu": "2026-12-05T12:10+08:00",
+      "catatan": "Suara sekali (eleven_v4, 873 huruf ≈ 454 kredit, 55,1 dtk). Cetakan Shorts + aset baru studio-aset/aset-pom-bensin.js (SPBU sore oranye-merah-kuning, penampang nozel: jalur menyempit, pipa kecil ke lubang ujung, selaput, kait, tuas, pegas, katup). final.mp4 55,6 dtk 15,5 MB; cek_mulus LULUS (putaran ke-1: transisi lampu menyala di 54,4 dtk dihaluskan), cek_video LULUS. Sampul 'KOK TAHU PENUH?' (Tebe tengah-bawah, beda dari e-toll kanan-bawah & sinyal kiri-bawah). aset_manifest.md ditulis, katalog-aset dicatat."
     }
   ]
 }
