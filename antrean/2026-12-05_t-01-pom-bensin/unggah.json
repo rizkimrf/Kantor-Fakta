@@ -1,0 +1,61 @@
+{
+  "label_ai": true,
+  "label_konten_ai": true,
+  "catatan": "unggah manual",
+  "youtube": {
+    "judul": "Selang bensin, kok tahu tangki sudah penuh?",
+    "deskripsi": "Kenapa selang pom bensin bisa berhenti sendiri saat tangki penuh? Ternyata bukan sensor listrik, tapi lubang kecil yang nyedot udara.\nKirim ke temanmu yang selalu penasaran kenapa selang itu bunyi klik.\nKamu pernah selang bensin klik padahal tangki belum penuh? Tulis di komentar.\n\n#Shorts #Otomotif #TernyataBegitu",
+    "tag": [
+      "selang bensin berhenti sendiri",
+      "kenapa nozzle SPBU bisa berhenti sendiri",
+      "cara kerja nozzle SPBU",
+      "kenapa bensin klik padahal belum penuh",
+      "bunyi klik nozzle bensin",
+      "nozzle SPBU",
+      "pom bensin",
+      "tangki penuh",
+      "ternyata begitu"
+    ],
+    "komentar_tersemat": "Kamu pernah selang bensin klik padahal tangkimu belum penuh? Di pom mana kejadiannya? Ceritain di sini. Kalau mau lihat cara kerja benda lain dirakit dari nol, ada video panjang 'Cara Kerja Mal' di sini: https://youtu.be/_pFEeaSRUeo",
+    "terkait": {
+      "folder": "2026-11-30_l-1-kamu-yang-bikin-mal",
+      "judul": "Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendiri dari Nol?",
+      "url": "https://youtu.be/_pFEeaSRUeo",
+      "catatan": "Di YouTube Studio pasang 'Video terkait' ke video itu (kalau fitur belum tersedia di Shorts, pakai komentar tersemat). Bukan video setema selang bensin; belum ada video panjang setema.",
+      "id": "_pFEeaSRUeo"
+    },
+    "judul_final": "Selang bensin, kok tahu tangki sudah penuh?",
+    "judul_cadangan_ab": "Kenapa selang bensin klik padahal belum penuh?",
+    "catatan": "unggah manual",
+    "label_ai": true
+  },
+  "tiktok": {
+    "caption": "Selang bensin kok bisa berhenti sendiri? Jawabannya bukan sensor. Kirim ke yang suka ngotot isi sampai penuh #pombensin #caraKerja #otomotif #TernyataBegitu",
+    "catatan": "unggah manual",
+    "label_ai": true
+  },
+  "instagram": {
+    "caption": "Selang bensin kok tahu tangki sudah penuh? Ternyata cuma lubang kecil yang menghisap udara.\nSimpan buat jawab teman yang nanya, kirim ke yang selalu penasaran sama bunyi klik itu.\nKamu pernah klik padahal belum penuh?\n#pombensin #caraKerja #otomotif #ternyatabegitu #faktaunik",
+    "catatan": "unggah manual",
+    "label_ai": true
+  },
+  "facebook": {
+    "caption": "Selang bensin kok bisa berhenti sendiri pas tangki penuh? Ternyata bukan sensor, tapi lubang kecil yang menghisap udara. Kamu pernah klik padahal belum penuh? #pombensin #faktaunik #TernyataBegitu",
+    "catatan": "unggah manual",
+    "label_ai": true
+  },
+  "komentar_sematan": "Kamu pernah selang bensin klik padahal tangkimu belum penuh? Di pom mana kejadiannya? Ceritain di sini. Kalau mau lihat cara kerja benda lain dirakit dari nol, ada video panjang 'Cara Kerja Mal' di sini: https://youtu.be/_pFEeaSRUeo",
+  "balasan_siap_pakai": {
+    "klik_padahal_belum_penuh": "Bensin yang muncrat atau berbusa bisa nyiprat ke lubang kecil itu, dan nozel yang miring juga bisa bikin begitu. Nozelnya 'ketipu', dikira tangki sudah penuh.",
+    "setelah_klik_tambah_lagi": "Begitu klik pas tangki memang sudah penuh, jangan dipaksa tambah lagi. Nozel berhenti karena ada alasannya.",
+    "klik_nominal_rupiah": "Klik saat nominal rupiah atau liter yang kamu beli tercapai itu kerja dispenser (alat penghitung di pompa), bukan lubang di nozel. Dua hal berbeda.",
+    "tombol_speed": "Tombol speed hanya mengatur kecepatan aliran, bukan takaran."
+  },
+  "jadwal_tayang": "2026-12-05T18:30:00+08:00",
+  "jadwal_tayang_usulan": "2026-12-05T18:30:00+08:00",
+  "jadwal_cadangan": [],
+  "sampul": "thumbnail.png ('KOK TAHU PENUH?') diunggah sebagai sampul/cover di semua platform; frame 0 video bertuliskan 'KLIK! KOK BERHENTI SENDIRI?'.",
+  "musik_catatan": "Narasi ElevenLabs (suara AI) + SFX buatan sendiri; tanpa lagu berhak cipta.",
+  "catatan_seri": "Penutup video menjanjikan 'Besok: dua puluh angka token, kok jadi listrik?'. Karena tayang Sab 5 Des, T-03 harus tayang Min 6 Des 18.30; bila bergeser, ganti kalimat penutup.",
+  "_catatan": "Label konten AI WAJIB: YouTube 'Konten diubah atau sintetis' = Ya; TikTok 'Konten buatan AI' nyala; Instagram 'Label AI' manual; Facebook label AI bila tersedia. Deskripsi tanpa daftar sumber (Bos 29 Nov). Unggah MANUAL Bos, jangan diunggah otomatis."
+}
