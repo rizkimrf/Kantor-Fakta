@@ -12,3 +12,12 @@ ID = voice ID dari Voice Library ElevenLabs. Setelah Bos memilih, suara ditambah
 | Nek Ijah | Bunaya – Mysterious, Clear and Chilling | wanita tua, khusus konten horor | 13,9 rb | dvWFQHCY2Y64dYruqGaE |
 | Upik | Kak Ceria – Cute Kids Storyteller | suara "kakak" ceria (tidak ada suara anak Indonesia di library) | 36,8 rb | d15jrIAARvF899pDoC6T |
 | Penelepon 01.13 | memakai suara Nek Ijah atau Dodi + efek telepon, statis, diperlambat | – | – | – |
+
+## Update 5 Des 15.48 — Bos suka semua kandidat; Nek Ijah dicari ulang (Bunaya kurang menyeramkan)
+Pilihan sementara (pilihan pertama tiap tokoh, menunggu konfirmasi Bos): Ratih = Antari · Dodi = Jonathan – News Anchor · Upik = Kak Ceria.
+Kandidat baru Nek Ijah:
+| Kandidat | Ciri | Dipakai | Voice ID |
+|---|---|---|---|
+| Purni – Spine-Chilling Horror | wanita, pelan, berbisik, mencekam pelan-pelan, jeda panjang | 2,9 rb | LuqP7aL2xycOjWn1nlOK |
+| Ningsih – Warm and Witty | wanita tua, serak, berat, jenaka (cocok "lucu tapi bikin merinding") | 360 | bJDJ2culDF5curzpPboT |
+| (opsi) Voice Design | suara dibuat khusus dari deskripsi: nenek 75 th, serak, bergetar, terkekeh | – | – |
