@@ -1,10 +1,10 @@
 {
-  "_catatan": "Suara tokoh Radio Kentongan (dipilih Bos 5 Des 2026, sudah di My Voices ElevenLabs). Voice ID bukan rahasia. Baris naskah_suara.txt diawali 'NAMA:' memakai suara tokoh itu; baris tanpa awalan memakai 'bawaan'.",
+  "_catatan": "Stability rendah (0,35-0,45) supaya tag emosi [whispers]/[shouting] terdengar jelas. Suara tokoh Radio Kentongan (dipilih Bos 5 Des 2026, sudah di My Voices ElevenLabs). Voice ID bukan rahasia. Baris naskah_suara.txt diawali 'NAMA:' memakai suara tokoh itu; baris tanpa awalan memakai 'bawaan'.",
   "bawaan": "ratih",
   "tokoh": {
-    "ratih":     {"nama": "Kak Ratih", "suara": "Antari - Storyteller", "voice_id": "Wqclo0zByd49jo8dSPFk", "stability": 0.45, "similarity_boost": 0.8},
+    "ratih":     {"nama": "Kak Ratih", "suara": "Antari - Storyteller", "voice_id": "Wqclo0zByd49jo8dSPFk", "stability": 0.38, "similarity_boost": 0.8},
     "dodi":      {"nama": "Dodi", "suara": "Jonathan - News Anchor", "voice_id": "QC3gSHMyKh8m20lGyUNZ", "stability": 0.55, "similarity_boost": 0.75},
-    "nek":       {"nama": "Nek Ijah", "suara": "Bunaya - Mysterious, Clear and Chilling", "voice_id": "dvWFQHCY2Y64dYruqGaE", "stability": 0.4, "similarity_boost": 0.8},
+    "nek":       {"nama": "Nek Ijah", "suara": "Bunaya - Mysterious, Clear and Chilling", "voice_id": "dvWFQHCY2Y64dYruqGaE", "stability": 0.35, "similarity_boost": 0.8},
     "upik":      {"nama": "Upik", "suara": "Kak Ceria - Cute Kids Storyteller", "voice_id": "d15jrIAARvF899pDoC6T", "stability": 0.4, "similarity_boost": 0.75},
     "penelepon": {"nama": "Penelepon 01.13", "suara": "suara ELEVENLABS_VOICE_ID (Dakocan) + efek telepon", "voice_id": "ENV:ELEVENLABS_VOICE_ID", "stability": 0.3, "similarity_boost": 0.7, "efek": "telepon"}
   },

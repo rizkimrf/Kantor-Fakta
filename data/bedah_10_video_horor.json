@@ -1,0 +1,192 @@
+{
+ "rithverse": {
+  "durasi": 93.0,
+  "potongan": 0,
+  "potongan_per_menit": 0.0,
+  "rata_shot_dtk": 93.02,
+  "potongan_pertama": null,
+  "cut_5dtk_awal": 0,
+  "loudness_I": "-16.7",
+  "LRA": "2.5",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -29.1,
+  "loud_p90": -14.8,
+  "puncak_waktu": [
+   0.7,
+   17.1,
+   17.2
+  ]
+ },
+ "kelir_malam": {
+  "durasi": 84.4,
+  "potongan": 12,
+  "potongan_per_menit": 8.5,
+  "rata_shot_dtk": 6.49,
+  "potongan_pertama": 6.7,
+  "cut_5dtk_awal": 0,
+  "loudness_I": "-13.9",
+  "LRA": "5.0",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -24.3,
+  "loud_p90": -10.9,
+  "puncak_waktu": [
+   34.9,
+   59.8,
+   59.9
+  ]
+ },
+ "kelir_malam_1": {
+  "durasi": 90.1,
+  "potongan": 9,
+  "potongan_per_menit": 6.0,
+  "rata_shot_dtk": 9.01,
+  "potongan_pertama": 19.9,
+  "cut_5dtk_awal": 0,
+  "loudness_I": "-14.0",
+  "LRA": "6.0",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -25.4,
+  "loud_p90": -10.8,
+  "puncak_waktu": [
+   14.2,
+   14.3,
+   14.1
+  ]
+ },
+ "lorong_sebelas": {
+  "durasi": 176.6,
+  "potongan": 3,
+  "potongan_per_menit": 1.0,
+  "rata_shot_dtk": 44.16,
+  "potongan_pertama": 37.5,
+  "cut_5dtk_awal": 0,
+  "loudness_I": "-16.7",
+  "LRA": "4.0",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -24.8,
+  "loud_p90": -14.1,
+  "puncak_waktu": [
+   35.0,
+   36.0,
+   35.1
+  ]
+ },
+ "lorong_sebelas_1": {
+  "durasi": 174.7,
+  "potongan": 0,
+  "potongan_per_menit": 0.0,
+  "rata_shot_dtk": 174.72,
+  "potongan_pertama": null,
+  "cut_5dtk_awal": 0,
+  "loudness_I": "-16.6",
+  "LRA": "3.8",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -23.0,
+  "loud_p90": -14.1,
+  "puncak_waktu": [
+   31.7,
+   31.8,
+   31.6
+  ]
+ },
+ "nadia_omara": {
+  "durasi": 27.7,
+  "potongan": 0,
+  "potongan_per_menit": 0.0,
+  "rata_shot_dtk": 27.73,
+  "potongan_pertama": null,
+  "cut_5dtk_awal": 0,
+  "loudness_I": "-16.5",
+  "LRA": "3.1",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -23.6,
+  "loud_p90": -14.3,
+  "puncak_waktu": [
+   21.5,
+   6.1,
+   22.0
+  ]
+ },
+ "nadia_omara_1": {
+  "durasi": 158.1,
+  "potongan": 19,
+  "potongan_per_menit": 7.2,
+  "rata_shot_dtk": 7.91,
+  "potongan_pertama": 0.1,
+  "cut_5dtk_awal": 2,
+  "loudness_I": "-14.3",
+  "LRA": "10.0",
+  "jeda_hening": 2,
+  "total_hening": 1.0,
+  "loud_p10": -25.5,
+  "loud_p90": -10.9,
+  "puncak_waktu": [
+   136.2,
+   87.9,
+   136.3
+  ]
+ },
+ "kacaurus": {
+  "durasi": 109.1,
+  "potongan": 25,
+  "potongan_per_menit": 13.7,
+  "rata_shot_dtk": 4.2,
+  "potongan_pertama": 4.1,
+  "cut_5dtk_awal": 1,
+  "loudness_I": "-14.0",
+  "LRA": "3.3",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -25.7,
+  "loud_p90": -11.6,
+  "puncak_waktu": [
+   57.2,
+   0.7,
+   49.8
+  ]
+ },
+ "kacaurus_2": {
+  "durasi": 88.7,
+  "potongan": 24,
+  "potongan_per_menit": 16.2,
+  "rata_shot_dtk": 3.55,
+  "potongan_pertama": 3.6,
+  "cut_5dtk_awal": 1,
+  "loudness_I": "-13.9",
+  "LRA": "3.3",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -24.2,
+  "loud_p90": -11.4,
+  "puncak_waktu": [
+   0.7,
+   62.5,
+   14.6
+  ]
+ },
+ "kacaurus_3": {
+  "durasi": 111.9,
+  "potongan": 31,
+  "potongan_per_menit": 16.6,
+  "rata_shot_dtk": 3.5,
+  "potongan_pertama": 2.5,
+  "cut_5dtk_awal": 1,
+  "loudness_I": "-13.9",
+  "LRA": "3.5",
+  "jeda_hening": 0,
+  "total_hening": 0,
+  "loud_p10": -23.3,
+  "loud_p90": -11.2,
+  "puncak_waktu": [
+   0.8,
+   15.2,
+   0.7
+  ]
+ }
+}

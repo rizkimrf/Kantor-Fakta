@@ -37,13 +37,37 @@ Semua teks yang dibaca/didengar penonton (judul, deskripsi, caption, bio, playli
 - Benar: "Kalau malam ini kamu masih terjaga, berarti kita ada di frekuensi yang sama." · Penutup: RATIH: "Makasih udah nelpon. Line masih kebuka." · Belum Terjawab: "Sampai sekarang, belum ada yang tahu bunyi itu datang dari mana."
 - Kiriman cerita lewat DM; di teks publik disebut "telepon ke studio" (mis. "Telepon studio lewat DM.").
 
-## Aturan naskah horor (Shorts 100–130 kata, ≤ 58 dtk, `scripts/cek_standar.py` LULUS)
+## DNA VIRAL HOROR (bedah 10 video viral, Bos 5 Des — `laporan/2026-12-05/bedah-10-video-horor.md`)
+- **Durasi cerita 70–120 dtk** (pemenang niche 85–177 dtk). Pendengar Terakhir & Telepon Masuk: 150–260 kata. Belum Terjawab: 100–180 kata. Batas ≤ 58 dtk channel fakta lama TIDAK berlaku.
+- **Kalimat pertama = cerita sudah jalan:** waktu/tempat konkret + satu keganjilan ("Malam itu jam studio berhenti di satu lewat tiga belas."). Tanpa salam/judul.
+- **Dekat:** sudut pandang tokoh tetap atau "aku" penelepon; benda & kebiasaan Indonesia (ronda, warung, malam Jumat, toa masjid, sarung di jemuran).
+- **Unsur modern** minimal 1 tiap 2 episode: layar HP/WA/peta/ojol/rating ulasan dengan merek FIKTIF.
+- **Campur rasa:** tiap episode 1 momen hangat atau lucu (Nek Ijah, Upik) di tengah teror.
+- **Puncak visual:** warna berubah (merah/gelap), jam, wajah tak utuh. Hantu tetap tidak tampil utuh.
+- **Teks layar:** besar per frasa di tengah, 1 kata kunci oranye/merah; dialog diberi nama tokoh kecil berwarna; label seri tipis di atas ("PENDENGAR TERAKHIR · BAGIAN 2"); handle kecil di pojok.
+- **Penonton jadi detektif tanpa disuruh:** detail kecil yang bisa "ditemukan" (keceplos, benda di latar) — tidak pernah ditunjuk.
+
+## SUARA EMOSI (wajib, Bos 5 Des) — tag ElevenLabs di `naskah_suara.txt`
+Setiap kalimat penting diberi tag emosi di depannya (tag tidak ikut terbaca/terhitung di teks layar):
+| Momen | Tag | Cara |
+|---|---|---|
+| merinding / mendekati teror / bocoran | `[whispers]` | pelan, dekat mikrofon, kalimat pendek |
+| takut, gemetar | `[scared]` `[trembling]` `[nervous]` | napas pendek, terputus "..." |
+| teriak / kaget / panik | `[shouting]` `[gasps]` | kalimat 1–4 kata, tanda seru |
+| sedih / haru | `[sad]` `[sighs]` | lambat |
+| lucu (Nek Ijah, Upik) | `[laughs]` `[chuckles]` `[playful]` | ringan |
+| Penelepon 01.13 | `[whispers]` atau `[flat]` + efek telepon otomatis | sangat lambat |
+- Minimal 4 tag per Shorts dan wajib ada minimal 1 `[whispers]` sebelum puncak dan 1 tag kaget/takut di puncak (dicek `cek_standar.py` H8).
+- Tempo: narasi biasa sedang; bagian merinding lebih lambat dengan "..." ; puncak cepat & pendek.
+- Volume akhir -14 LUFS dengan kompresi ringan supaya bisikan tetap jelas di HP (LRA ≤ 6). Jeda narasi tidak pernah hening total: isi hujan/dengung lampu/desis radio.
+
+## Aturan naskah horor (`scripts/cek_standar.py` LULUS)
 1. Kalimat pendek; satu kalimat satu gambar. Kalimat pertama ≤ 12 kata dan sudah ganjil (tanpa salam).
 2. Lebih banyak dialog daripada narasi. Narator tidak menjelaskan perasaan ("seram", "mengerikan" dilarang).
 3. Teror naik minimal 3 tahap (malam 1-2-3, jauh-dekat-di dalam rumah).
 4. Detail konkret Indonesia: bunyi, bau, benda (sarung di jemuran, genteng kaca, toa masjid, lampu teras).
 5. Satu momen hangat/lucu (Nek Ijah, Upik) supaya penonton bernapas.
-6. Jeda hening 0,6–1,2 dtk sebelum kejutan (`"jeda": true` di adegan; musik ikut berhenti).
+6. Jeda 0,6–1,2 dtk sebelum kejutan (`"jeda": true` di adegan): musik turun, suasana (hujan/dengung/desis radio) tetap terdengar — bukan hening total.
 7. Kalimat terakhir ≤ 10 kata, menggantung. Pendengar Terakhir: tiap bagian **menanam ≥ 1** dan **membayar ≥ 1** easter egg lama; catat di `naskah.json` `easter_egg: {tanam, bayar}` dan di buku besar `data/easter_egg.json`. Cliffhanger dirotasi (kalimat membalik / benda yang tak seharusnya ada / suara tanpa sumber / pertanyaan / pengungkapan setengah) dan selalu menjawab 1 pertanyaan lama.
 8. `naskah.json` wajib: `format_resep`, `latar` (tempat di Indonesia), `adegan[].pembicara` (ratih/dodi/nek/upik/penelepon/narator), `teks_layar` adegan 1 = tanda episode.
 9. Nada kawan tetap berlaku: bahasa lisan, tanpa istilah pelajaran.

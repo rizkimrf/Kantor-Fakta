@@ -22,9 +22,10 @@ FORMAT = {
     # Pemenang (pintu minimarket 81%, barcode 77%, jari keriput 74%) = 124-126 kata, 53-60 dtk. Batas lama 170-300 kata DICABUT.
     "kamu-yang-bikin": {"kata": (105, 300), "nama": "A KAMU YANG BIKIN"},  # >130 kata hanya sah dengan rantai kegagalan (A5),
     "katanya-ternyata": {"kata": (105, 130), "nama": "B KATANYA vs TERNYATA"},
-    "pendengar-terakhir": {"kata": (100, 130), "nama": "PENDENGAR TERAKHIR (fiksi bersambung)"},
-    "telepon-masuk": {"kata": (100, 130), "nama": "TELEPON MASUK (kiriman penonton)"},
-    "belum-terjawab": {"kata": (100, 130), "nama": "BELUM TERJAWAB (misteri nyata)"},
+    # Bedah 10 video viral horor (Bos 5 Des): pemenang niche cerita 85-177 dtk -> cerita 150-260 kata (70-120 dtk)
+    "pendengar-terakhir": {"kata": (150, 260), "nama": "PENDENGAR TERAKHIR (fiksi bersambung)"},
+    "telepon-masuk": {"kata": (150, 260), "nama": "TELEPON MASUK (kiriman penonton)"},
+    "belum-terjawab": {"kata": (100, 180), "nama": "BELUM TERJAWAB (misteri nyata)"},
 }
 
 
@@ -100,7 +101,7 @@ def main(folder):
     if sumber:
         try:
             d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", sumber], capture_output=True, text=True).stdout.strip())
-            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else DURASI_MAKS_DTK
+            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else 120 if fmt in HOROR else DURASI_MAKS_DTK
             cek(f"D1 durasi <= {batas} dtk", d <= batas, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
             cek(f"D2 tempo >= {TEMPO_MIN} kata/dtk", total / d >= TEMPO_MIN, f"{total / d:.2f} kata/dtk")
         except Exception as e:
@@ -135,6 +136,11 @@ def main(folder):
         hening = any(a.get("jeda") or "(hening)" in (a.get("narasi") or "").lower() or "[pause]" in (a.get("suara") or "").lower() for a in adegan)
         cek("H2 ada jeda hening sebelum kejutan (adegan \"jeda\": true)", hening, "ada" if hening else "tidak ada")
         latar = n.get("latar") or status.get("latar") or ""
+        ns = f / "naskah_suara.txt"
+        tsuara = ns.read_text(encoding="utf-8") if ns.exists() else ""
+        tag = re.findall(r"\[([a-z ]+)\]", tsuara.lower())
+        bisik = any(t in ("whispers", "whispering") for t in tag); kaget = any(t in ("shouting", "gasps", "scared", "screams", "trembling", "panicked") for t in tag)
+        cek("H8 SUARA EMOSI: >= 4 tag, ada [whispers] & tag kaget/takut", len(tag) >= 4 and bisik and kaget, f"{len(tag)} tag: {sorted(set(tag))[:8]}" if ns.exists() else "naskah_suara.txt belum ada")
         cek("H6 latar Indonesia diisi (kota/kampung/tempat)", bool(latar.strip()), f"\"{latar}\"")
         if fmt == "pendengar-terakhir":
             ee = n.get("easter_egg") or {}
