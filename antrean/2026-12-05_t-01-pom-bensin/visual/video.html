@@ -20,7 +20,7 @@ const {cl,lin,oExp,ioS,oCub,oBack,sinIO,lerp,halus}=KS;
 const {f1,jalur,pegas,kick,sentak,LIN}=CS;
 
 // ===================== ISI 1: waktu & musik =====================
-const {KK,M,S,cel,AKHIR}=CS.mulai({musik:'warung-koral',ekor:0.5,cadangan:55.1});
+const {KK,M,S,cel,AKHIR}=CS.mulai({musik:'warung-koral',ekor:-0.14,cadangan:53.47});
 
 // ===================== ISI 2: tema (sore hangat: merah + oranye + kuning) =====================
 CS.tema({aksen:'#E8483B',label:'#FFC93C',labelTeks:'#3A1218',gelap:'#3A1218',gelapRGB:'58,18,24',nadia:'#FF8A3D',nadiaTeks:'#FFD7B8'});
@@ -70,11 +70,10 @@ function setB1(T){
  const p=campurPose(AT1(T),{tanganN:keRig(G[0],G[1]),bentukN:'kepal',tekukN:1,lihatX:lerp(0,5,ang),lihatY:lerp(0,-4,ang)},1);
  const isi=lerp(.62,.93,halus(lin(T,0,tKlik0)));
  const ne=T<kBukan-.05?{e:T<kPasti-.15?'senang':'yakin'}:CS.ngadu(T,'yakin','kaget',kBukan-.05,.16);
- const nadia=CS.nadiaDi(ne.e,NDX,0,NDW,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),rot:3*pegas(T,kBukan,6,5)});
- const bub=X.pikiranChip(1880,-740,1.0,T,{a:halus(lin(T,kPasti-.1,kPasti+.3)),letus:lin(T,kBukan,kBukan+.35)});
- const cam=jalur(T,{cx:1130,cy:-290,z:1.5,r:-1},[[0,tKlik0,{cx:1140,cy:-290,z:1.6,r:0},LIN],[kKok-.3,kKok+.5,{cx:1060,cy:-420,z:1.6}],[kPasti-.25,kPasti+.45,{cx:1380,cy:-420,z:.84}],
-  [kPasti+.45,kBukan-.05,{cx:1400,cy:-420,z:.88},LIN],[kBukan+.2,B2+.3,{cx:1130,cy:-590,z:2.6}]]);
- cam.cx+=7*pegas(T,tKlik0,9,6);cam.cy-=8*pegas(T,kBukan,7,7);
+ const nadia=CS.nadiaDi(ne.e,NDX,0,NDW,{e2:ne.e2,k:ne.k,bicara:CS.nadiaBicara(T),rot:3*pegas(T,kBukan,6,5)+2.5*Math.sin(T*3.4)*halus(lin(T,kPasti-.2,kPasti+.2))*(1-halus(lin(T,kBukan-.2,kBukan))),sy:1+.02*Math.sin(T*6.8)});
+ const bub=X.pikiranChip(1880+10*Math.sin(T*2.6),-740+16*Math.sin(T*3.1),1.0+.04*Math.sin(T*5),T,{a:halus(lin(T,kPasti-.1,kPasti+.3)),letus:lin(T,kBukan,kBukan+.35)});
+ const cam=jalur(T,{cx:1130,cy:-290,z:1.5,r:-1},[[0,tKlik0,{cx:1140,cy:-290,z:1.6,r:0},LIN],[kKok-.3,kKok+.5,{cx:1060,cy:-420,z:1.6}],[kPasti-.25,kBukan-.05,{cx:1450,cy:-460,z:.96},oCub],[kBukan+.2,B2+.3,{cx:1130,cy:-590,z:2.6}]]);
+ cam.cx+=7*pegas(T,tKlik0,9,6);cam.cy-=8*pegas(T,kBukan,7,7);cam.cx+=7*Math.sin(T*1.9);cam.cy+=5*Math.sin(T*1.4+1);
  return spbu(T,{cam,isi,tembus:1-halus(lin(T,kKok-.2,kKok+.3)),nozel:nz,tebe:CS.tebeDi(p,TBX,0,TBW,{}),depan:nadia+bub})}
 
 // ---------- dunia PENAMPANG (B2, B6) ----------
@@ -157,10 +156,10 @@ const AT6=tebeAnimasi([{t:0,pose:'bingung'},{t:kKetipu+.2,pose:'tertawa',transis
 function setB6b(T){
  const u=T-B6b;
  let s=latarInfo(E.bg);
- s+=X.lubangWajah(540,880,.74,T,{ciprat:lin(T,kKetipu-.1,kKetipu+.6),pingsan:halus(lin(T,kKetipu+.15,kKetipu+.35)),naik:.0});
+ const ol=halus(lin(T,kKetipu+.2,kKetipu+.6));s+=`<g transform="rotate(${(ol*7*Math.sin((T-kKetipu)*3.2)).toFixed(2)} 540 960)">`+X.lubangWajah(540,880+ol*14*Math.sin((T-kKetipu)*4.4),.74,T,{ciprat:lin(T,kKetipu-.1,kKetipu+.6),pingsan:halus(lin(T,kKetipu+.15,kKetipu+.35)),naik:.0})+'</g>';
  const gy=8*Math.sin(T*2.2)*halus(lin(T,kKetipu+.3,kKetipu+.8));
  const cam={cx:540,cy:lerp(900,870,halus(lin(u,0,3.5)))+gy,z:lerp(1.02,1.14,halus(lin(u,0,3.5))),r:lerp(0,-3,halus(lin(T,kKetipu+.3,kKetipu+.9)))};
- return CS.dunia(s,cam,E.bg)+tebeLayar(AT6(T),800,1300,230,{cermin:true})}
+ return CS.dunia(s,cam,E.bg)+tebeLayar(AT6(T),800,1300-ol*12*Math.abs(Math.sin((T-kKetipu)*7)),230,{cermin:true,rot:ol*5*Math.sin((T-kKetipu)*7)})}
 
 // ===== BABAK 7: SPBU — Nadia pegang nozel, mengintip ujungnya: "Ooh… ternyata begitu." =====
 const AT7=tebeAnimasi([{t:0,pose:'tertawa'},{t:kOoh+.8,pose:'bangga',transisi:.4}],{benih:18});
@@ -228,7 +227,11 @@ function sampul(){
  const TKx=tip[0]-200,TKy=tip[1]+40,TKw=330,TKh=250;
  const tk=`<rect x="${f1(TKx)}" y="${f1(TKy)}" width="${TKw}" height="${TKh}" rx="34"/>`;
  const nk=`<g transform="${tf}"><rect x="-930" y="-110" width="420" height="220" rx="20"/></g>`;
- s+=`<rect x="${f1(TKx-40)}" y="${f1(TKy-30)}" width="${TKw+80}" height="${TKh+70}" rx="50" fill="${XC.SKUTER}"/>`;
+ const bx=TKx-150,by=TKy-40;
+ s+=`<circle cx="${f1(TKx+90)}" cy="${f1(TKy+TKh+95)}" r="92" fill="${XC.RODA}"/><circle cx="${f1(TKx+90)}" cy="${f1(TKy+TKh+95)}" r="48" fill="${XC.LOGAM2}"/>`;
+ s+=`<path d="M${f1(bx)} ${f1(by+40)} Q${f1(bx)} ${f1(by)} ${f1(bx+60)} ${f1(by)} L${f1(TKx+TKw+70)} ${f1(by)} Q${f1(TKx+TKw+150)} ${f1(by+30)} ${f1(TKx+TKw+130)} ${f1(by+150)} L${f1(TKx+TKw+90)} ${f1(TKy+TKh+60)} L${f1(bx+40)} ${f1(TKy+TKh+60)} Q${f1(bx)} ${f1(TKy+TKh+40)} ${f1(bx)} ${f1(TKy+TKh)}Z" fill="${XC.SKUTER}"/>`;
+ s+=`<rect x="${f1(TKx+TKw+100)}" y="${f1(by+40)}" width="34" height="60" rx="12" fill="${E.kuning}"/><path d="M${f1(bx+20)} ${f1(TKy+TKh+50)} L${f1(TKx+TKw+80)} ${f1(TKy+TKh+50)}" stroke="${XC.SKUTER2}" stroke-width="22" stroke-linecap="round"/>`;
+ s+=`<g transform="rotate(58 ${f1(TKx+TKw+70)} ${f1(by)})"><path d="M${f1(TKx-120)} ${f1(by)} Q${f1(TKx-120)} ${f1(by-60)} ${f1(TKx-50)} ${f1(by-60)} L${f1(TKx+TKw+60)} ${f1(by-50)} Q${f1(TKx+TKw+90)} ${f1(by-40)} ${f1(TKx+TKw+70)} ${f1(by)}Z" fill="${XC.KARET}"/></g>`;
  s+=`<g fill="${XC.MARUN3}">${tk}${nk}</g>`;
  const lv=hole[1]+22;
  s+=`<clipPath id="tkS">${tk}${nk}</clipPath><g clip-path="url(#tkS)"><rect x="${f1(TKx-300)}" y="${f1(lv)}" width="900" height="600" fill="${XC.BBM}"/><rect x="${f1(TKx-300)}" y="${f1(lv)}" width="900" height="12" fill="${XC.BBM2}"/>`;
@@ -252,6 +255,6 @@ function sampul(){
 
 // ===================== TETAP: pasang =====================
 const LOGO={y:1455,x:480,uk:34};
-const logoAwal=T=>KS.logoYT(T,AKHIR-.45,AKHIR+.45,LOGO);
+const logoAwal=T=>KS.logoYT(T,AKHIR-.65,AKHIR+.45,LOGO);
 CS.pasang({BABAK,CHIP,HDR,GRUP,KATA,sampul,sisip:T=>'',atas:logoAwal,logo:LOGO,vinyet:.2});
 </script></body></html>

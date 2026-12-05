@@ -6,3 +6,5 @@
 - Tema oranye/merah tua — beda dari e-toll (hijau) & sinyal (ungu). Set baru SPBU + penampang nozel (aset-pom-bensin.js).
 - Catatan kecil (tidak menghalangi): chip "KATANYA ada sensornya" muncul di frame 0 sebelum Nadia bicara; kantong katup sesekali dekat teks kata kunci 24–29 dtk (masih terbaca); Nadia tidak tampil di inset adegan 3 (diganti chip khayalan putus — tetap sesuai kalimat).
 - Sampul: v1 lemah (nozel tipis, tangki terpotong), v2 ditolak (balok kuning), **v3 diterima**: nozel utuh besar + klik di tuas, corong di mulut tangki dengan lingkar merah, Tebe kaget kiri-bawah (beda dari e-toll kanan-bawah & sinyal), kanan bawah bebas teks.
+
+- **Revisi-1 (QC Dimas):** jeda dirapatkan tanpa kredit baru → 53,5 dtk, "lubang" ±5,5 dtk, tempo 2,26; ekor ±5,8 dtk setelah jawaban terakhir **DITERIMA Ken sebagai pengecualian** (baris Nadia "Ooh… ternyata begitu" + janji seri wajib resep; memendekkan = suara baru). Sampul: tangki kini berbadan skuter.

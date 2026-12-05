@@ -252,12 +252,12 @@
     return `<g transform="translate(${f1(x)} ${f1(y)}) scale(${s})">${b}</g>`;
   }
   // ---------- gelembung khayalan chip ----------
-  function chipGambar(k) { return `<rect x="-60" y="-60" width="120" height="120" rx="14" fill="#5A2A30"/><rect x="-36" y="-36" width="72" height="72" rx="8" fill="${C.KUNING}"/>${[-40, -14, 14, 40].map((v) => `<rect x="-84" y="${v - 5}" width="24" height="10" fill="${C.LOGAM2}"/><rect x="60" y="${v - 5}" width="24" height="10" fill="${C.LOGAM2}"/>`).join("")}<circle cx="0" cy="0" r="14" fill="${k > 0.5 ? "#FF5A4A" : "#7A2A2A"}"/>`; }
+  function chipGambar(k) { return `<rect x="-60" y="-60" width="120" height="120" rx="14" fill="#5A2A30"/><rect x="-36" y="-36" width="72" height="72" rx="8" fill="${C.KUNING}"/>${[-40, -14, 14, 40].map((v) => `<rect x="-84" y="${v - 5}" width="24" height="10" fill="${C.LOGAM2}"/><rect x="60" y="${v - 5}" width="24" height="10" fill="${C.LOGAM2}"/>`).join("")}<circle cx="0" cy="0" r="14" fill="#7A2A2A"/><circle cx="0" cy="0" r="14" fill="#FF5A4A" opacity="${f2(cl(k))}"/>`; }
   function pikiranChip(x, y, s, t, o = {}) {
     const a = cl(o.a ?? 1), le = cl(o.letus || 0); if (a <= 0.01 || le >= 1) return "";
     const sk = le > 0 ? 1 + le * 0.5 : 1, op = a * (1 - halus(le));
     let b = `<circle cx="-150" cy="200" r="20" fill="${C.KREM}"/><circle cx="-100" cy="140" r="32" fill="${C.KREM}"/><ellipse cx="0" cy="0" rx="230" ry="160" fill="${C.KREM}"/>`;
-    b += `<path d="M-160 40 Q-80 -60 0 20 T 160 -10" fill="none" stroke="${C.MERAH}" stroke-width="10" stroke-linecap="round"/>` + `<g transform="translate(30 -10)">${chipGambar(Math.sin(t * 12) > 0 ? 1 : 0)}</g>`;
+    b += `<path d="M-160 40 Q-80 -60 0 20 T 160 -10" fill="none" stroke="${C.MERAH}" stroke-width="10" stroke-linecap="round"/>` + `<g transform="translate(30 -10)">${chipGambar(0.5 + 0.5 * Math.sin(t * 7))}</g>`;
     if (le > 0.01) for (let i = 0; i < 8; i++) { const an = (i / 8) * Math.PI * 2; b += `<path d="M${f1(Math.cos(an) * 200)} ${f1(Math.sin(an) * 150)} l${f1(Math.cos(an) * 80 * le)} ${f1(Math.sin(an) * 60 * le)}" stroke="${C.KUNING}" stroke-width="12" stroke-linecap="round"/>`; }
     return `<g transform="translate(${f1(x)} ${f1(y)}) scale(${f2(s * sk)})" opacity="${f2(op)}">${b}</g>`;
   }

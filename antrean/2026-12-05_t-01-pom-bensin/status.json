@@ -92,6 +92,11 @@
       "waktu": "2026-12-05T13:40+08:00",
       "siapa": "Dimas",
       "teks": "QC ke-1: REVISI (qc.md, SHA d7193547…). cek_standar final.mp4 GAGAL D2 (2,18 kata/dtk); 'lubang kecil' terucap > 6 dtk; ekor setelah jawaban 7,2 dtk (aturan 4 Des ≤ 4). Perbaikan = rapatkan jeda narasi tanpa kredit baru, render ulang, QC ulang. Fakta K1–K3 & aset OK, kepatuhan CLEAR. Tahap tidak diubah."
+    },
+    {
+      "waktu": "2026-12-05T14:00+08:00",
+      "siapa": "Kiki",
+      "teks": "Revisi QC Dimas REVISI-1 (putaran ke-2, tanpa kredit baru): 6 jeda narasi dirapatkan (asli disimpan audio/narasi_asli.mp3 + waktu_kata_asli.json, waktu_kata.json digeser), render ulang 53,5 dtk 15,0 MB. 'lubang' mulai ±5,53 dtk (waveform), diam akhir ±0,25 dtk, logo ±0,5 dtk, ekor setelah jawaban terakhir ±5,8 dtk (pengecualian Ken). cek_standar LULUS (D2 2,26), cek_mulus LULUS, cek_video LULUS. Gerak ditambah di adegan Nadia (gelembung melayang, Nadia bergoyang, kamera) & 'ketipu' (lubang oleng, Tebe ketawa bergoyang). Sampul: bodi skuter + jok terangkat + roda di sekitar tangki. Perlu QC ulang (SHA baru)."
     }
   ]
 }
