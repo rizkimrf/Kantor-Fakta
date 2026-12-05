@@ -19,7 +19,8 @@
     if (kaca === "kotak") m += `<rect x="${ox - 17 * s}" y="${cy - 12 * s}" width="${34 * s}" height="${24 * s}" rx="${4 * s}" fill="rgba(255,255,255,.12)" ${g(5)}/><rect x="${kx - 17 * s}" y="${cy - 12 * s}" width="${34 * s}" height="${24 * s}" rx="${4 * s}" fill="rgba(255,255,255,.12)" ${g(5)}/><path d="M${ox + 17 * s} ${cy} h${10 * s}" ${g(5)}/>`;
     m += `<path d="M${cx + 2 * s} ${cy + 6 * s} Q${cx - 6 * s} ${cy + 22 * s} ${cx + 4 * s} ${cy + 24 * s}" fill="none" ${g(4)}/>`;
     const my = cy + 42 * s;
-    m += e === "senyum" ? `<path d="M${cx - 16 * s} ${my - 3 * s} Q${cx} ${my + 12 * s} ${cx + 16 * s} ${my - 3 * s}" fill="none" ${g(5)}/>`
+    m += e === "kaget" ? `<ellipse cx="${cx}" cy="${my + 4 * s}" rx="${9 * s}" ry="${12 * s}" fill="#5A1E24" ${g(5)}/>`
+      : e === "senyum" ? `<path d="M${cx - 16 * s} ${my - 3 * s} Q${cx} ${my + 12 * s} ${cx + 16 * s} ${my - 3 * s}" fill="none" ${g(5)}/>`
       : `<path d="M${cx - 13 * s} ${my} Q${cx} ${my + 4 * s} ${cx + 13 * s} ${my - 2 * s}" fill="none" ${g(5)}/>`;
     return m;
   }
