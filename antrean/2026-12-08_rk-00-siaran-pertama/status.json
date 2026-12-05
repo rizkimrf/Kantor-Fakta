@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "judul": "Siaran pertama kami. Katanya bukan.",
  "format_resep": "pembuka",
  "latar": "studio radio komunitas di gedung bekas kantor pos, kota kecil",
@@ -21,6 +21,29 @@
    "waktu": "2026-12-05T22:25+08:00",
    "siapa": "Ken",
    "teks": "Cek bingkai: tokoh konsisten, gerak mulut sinkron, tanpa tulisan aneh. Dikirim langsung ke Bos di chat untuk ditonton."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (chat)",
+   "waktu": "2026-12-05T22:15+08:00",
+   "catatan": "Bos: 'saya setuju dengan kontennya, masukan ke kantor visual'. Kartu Siap diunggah manual dibuat; tayang Sel 8 Des 18.30 WITA."
   }
- ]
+ ],
+ "video_asset_id": "130536aff368527ed4dd8522707b2997",
+ "thumb_asset_id": "22ec008b87750601cff1359e74fb9a51",
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ }
 }
