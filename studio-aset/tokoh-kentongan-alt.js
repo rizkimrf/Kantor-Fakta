@@ -10,8 +10,15 @@
   const bayang = (w = 110) => `<ellipse cx="200" cy="978" rx="${w}" ry="16" fill="rgba(0,0,0,.28)"/>`;
 
   function mata(cx, cy, s, e, kaca) {
+    // e boleh berakhiran "@1"/"@2" (mulut terbuka untuk gerak bicara) dan/atau "!" (mata berkedip)
+    let buka = 0, kedip = false;
+    e = e || "tenang";
+    if (e.endsWith("!")) { kedip = true; e = e.slice(0, -1); }
+    if (e.includes("@")) { buka = +e.split("@")[1]; e = e.split("@")[0]; }
     const ox = cx - 22 * s, kx = cx + 22 * s;
-    let m = e === "kaget"
+    let m = kedip
+      ? `<path d="M${ox - 7 * s} ${cy} h${14 * s} M${kx - 7 * s} ${cy} h${14 * s}" ${g(5)}/>`
+      : e === "kaget"
       ? `<circle cx="${ox}" cy="${cy}" r="${8 * s}" fill="#fff" ${g(3.5)}/><circle cx="${kx}" cy="${cy}" r="${8 * s}" fill="#fff" ${g(3.5)}/><circle cx="${ox}" cy="${cy}" r="${3 * s}" fill="${K}"/><circle cx="${kx}" cy="${cy}" r="${3 * s}" fill="${K}"/>`
       : `<ellipse cx="${ox}" cy="${cy}" rx="${5.5 * s}" ry="${7.5 * s}" fill="${K}"/><ellipse cx="${kx}" cy="${cy}" rx="${5.5 * s}" ry="${7.5 * s}" fill="${K}"/><circle cx="${ox + 2 * s}" cy="${cy - 3 * s}" r="${1.8 * s}" fill="#fff"/><circle cx="${kx + 2 * s}" cy="${cy - 3 * s}" r="${1.8 * s}" fill="#fff"/>`;
     const ay = cy - 20 * s;
@@ -19,7 +26,8 @@
     if (kaca === "kotak") m += `<rect x="${ox - 17 * s}" y="${cy - 12 * s}" width="${34 * s}" height="${24 * s}" rx="${4 * s}" fill="rgba(255,255,255,.12)" ${g(5)}/><rect x="${kx - 17 * s}" y="${cy - 12 * s}" width="${34 * s}" height="${24 * s}" rx="${4 * s}" fill="rgba(255,255,255,.12)" ${g(5)}/><path d="M${ox + 17 * s} ${cy} h${10 * s}" ${g(5)}/>`;
     m += `<path d="M${cx + 2 * s} ${cy + 6 * s} Q${cx - 6 * s} ${cy + 22 * s} ${cx + 4 * s} ${cy + 24 * s}" fill="none" ${g(4)}/>`;
     const my = cy + 42 * s;
-    m += e === "kaget" ? `<ellipse cx="${cx}" cy="${my + 4 * s}" rx="${9 * s}" ry="${12 * s}" fill="#5A1E24" ${g(5)}/>`
+    m += buka ? `<ellipse cx="${cx}" cy="${my + 3 * s}" rx="${(buka > 1 ? 11 : 10) * s}" ry="${(buka > 1 ? 11 : 6) * s}" fill="#5A1E24" ${g(5)}/><path d="M${cx - 6 * s} ${my + (buka > 1 ? 10 : 6) * s} q${6 * s} ${-3 * s} ${12 * s} 0" fill="none" stroke="#C8505A" stroke-width="${3 * s}"/>`
+      : e === "kaget" ? `<ellipse cx="${cx}" cy="${my + 4 * s}" rx="${9 * s}" ry="${12 * s}" fill="#5A1E24" ${g(5)}/>`
       : e === "senyum" ? `<path d="M${cx - 16 * s} ${my - 3 * s} Q${cx} ${my + 12 * s} ${cx + 16 * s} ${my - 3 * s}" fill="none" ${g(5)}/>`
       : `<path d="M${cx - 13 * s} ${my} Q${cx} ${my + 4 * s} ${cx + 13 * s} ${my - 2 * s}" fill="none" ${g(5)}/>`;
     return m;

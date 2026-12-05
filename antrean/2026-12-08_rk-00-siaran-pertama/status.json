@@ -1,16 +1,26 @@
 {
-  "tahap": "produksi",
-  "judul": "Siaran pertama kami. Katanya bukan.",
-  "format_resep": "pembuka",
-  "latar": "studio radio komunitas di gedung bekas kantor pos, kota kecil",
-  "rencana_tayang": "2026-12-08 18:30 WITA",
-  "naskah_disetujui_bos": "2026-12-05 21:42 WITA",
-  "masalah": null,
-  "riwayat": [
-    {
-      "waktu": "2026-12-05T21:45+08:00",
-      "siapa": "Ken",
-      "teks": "Video pembuka 'Siaran Pertama' — naskah disetujui Bos. Easter egg abadi (tidak pernah dijawab): siaran semalam, gelas/kursi kelima, Pendengar: 1, kentongan 4 ketukan, gelas kelima setengah."
-    }
-  ]
+ "tahap": "menunggu_persetujuan",
+ "judul": "Siaran pertama kami. Katanya bukan.",
+ "format_resep": "pembuka",
+ "latar": "studio radio komunitas di gedung bekas kantor pos, kota kecil",
+ "rencana_tayang": "2026-12-08 18:30 WITA",
+ "naskah_disetujui_bos": "2026-12-05 21:42 WITA",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-05T21:45+08:00",
+   "siapa": "Ken",
+   "teks": "Video pembuka 'Siaran Pertama' — naskah disetujui Bos. Easter egg abadi (tidak pernah dijawab): siaran semalam, gelas/kursi kelima, Pendengar: 1, kentongan 4 ketukan, gelas kelima setengah."
+  },
+  {
+   "waktu": "2026-12-05T22:20+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara ElevenLabs 5 tokoh (743 huruf, ±386 kredit). Render alat/buat-pembuka.py: 66 dtk 9:16, gerak mulut ikut amplitudo suara + kedip, -14,2 LUFS. Easter egg A1–A5 terpasang."
+  },
+  {
+   "waktu": "2026-12-05T22:25+08:00",
+   "siapa": "Ken",
+   "teks": "Cek bingkai: tokoh konsisten, gerak mulut sinkron, tanpa tulisan aneh. Dikirim langsung ke Bos di chat untuk ditonton."
+  }
+ ]
 }

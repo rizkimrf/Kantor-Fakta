@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset=utf-8><style>/*FONTS*/
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05090B}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden}
+.L{position:absolute;inset:0;opacity:0;overflow:hidden}
+.cam{position:absolute;inset:0;transform-origin:50% 40%}
+.full{position:absolute;inset:0}
+.tok{position:absolute;filter:drop-shadow(0 24px 24px rgba(0,0,0,.55))}
+.tok>div{display:none}.tok>div.on{display:block}
+.tok svg{width:100%;height:auto;display:block}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 2px,transparent 2px 6px)}
+.vign{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 42%,rgba(0,0,0,.8) 100%)}
+.bawah{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,transparent,rgba(4,7,9,.94) 55%)}
+.merah{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(215,38,61,.25),rgba(80,8,16,.65));mix-blend-mode:multiply;opacity:0}
+.cap{position:absolute;left:60px;right:60px;top:1430px;text-align:center}
+.nama{display:inline-block;font-family:P;font-size:32px;letter-spacing:.12em;color:#0A1418;padding:5px 20px;border-radius:12px;margin-bottom:16px}
+.teks{font-family:P;font-size:62px;line-height:1.2;color:#F4EEE2;text-shadow:0 4px 0 #05090B,0 0 24px rgba(0,0,0,.85)}
+.teks.bisik{font-family:PI;font-size:58px;color:#DCD5C8}
+.teks.teriak{font-size:80px;color:#FFE3C2;text-shadow:0 5px 0 #4A0E16,0 0 30px rgba(215,38,61,.8)}
+.teks.telp{font-family:M;font-size:54px;color:#FF8A96;text-shadow:0 0 18px rgba(215,38,61,.9)}
+.teks span{opacity:0}
+.label{position:absolute;left:0;right:0;top:96px;text-align:center;font-family:M;font-size:30px;letter-spacing:.18em;color:#EDE6D6;opacity:.75;text-shadow:0 2px 6px #000}
+.handle{position:absolute;left:0;right:0;top:140px;text-align:center;font-family:P;font-size:24px;color:#EDE6D6;opacity:.45}
+.judul{font-family:L;font-weight:700;color:#EDE6D6;letter-spacing:.05em;text-align:center;text-shadow:0 0 40px rgba(232,145,58,.45),0 6px 0 #05090B}
+.frek{font-family:M;color:#D7263D;text-align:center;text-shadow:0 0 30px rgba(215,38,61,.7)}
+</style></head><body><div id=v>
+<div class=L id=S_lebar><div class=cam><div class=bg></div>
+ <div class=tok data-s=ratih data-e=tenang style="left:20px;top:640px;width:560px"></div>
+ <div class=tok data-s=dodi data-e=tenang style="left:520px;top:660px;width:540px"></div>
+ <div class=meja></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_dodi><div class=cam><div class="bg blur"></div>
+ <div class=glow style="left:200px;top:500px;background:radial-gradient(circle,rgba(120,200,255,.4),transparent 65%)"></div>
+ <div class=tok data-s=dodi data-e=tenang style="left:60px;top:200px;width:980px"></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_telepon><div class=cam><div class="bg blur"></div><div class=meja></div>
+ <div id=telp style="position:absolute;left:190px;top:820px;width:700px"></div>
+ <div id=lampu1 style="position:absolute;left:820px;top:880px;width:46px;height:46px;border-radius:50%;background:#D7263D;box-shadow:0 0 50px #D7263D"></div></div>
+ <div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_ratih><div class=cam><div class="bg blur"></div>
+ <div class=glow id=ratihglow style="left:-100px;top:200px;background:radial-gradient(circle,rgba(232,145,58,.35),transparent 65%)"></div>
+ <div class=tok data-s=ratih data-e=tenang style="left:40px;top:190px;width:1000px"></div></div><div class=merah id=ratihmerahtint></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_penelepon><div class=cam style="background:radial-gradient(ellipse at 50% 55%,#4A0E16 0%,#1C0709 55%,#050203 100%)">
+ <div class=tok id=pnl style="left:230px;top:40px;width:620px"></div></div><div class=scan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_pintu><div class=cam><div class=bg></div>
+ <div id=pintu style="position:absolute;left:40px;top:560px;width:260px;height:820px;background:#05090B;border:10px solid #2A1E16"><div id=celah style="position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#E8913A,#7A4A2A)"></div></div>
+ <div class=meja></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_nek><div class=cam><div class="bg blur"></div>
+ <div class=glow style="left:120px;top:300px;background:radial-gradient(circle,rgba(232,145,58,.4),transparent 62%)"></div>
+ <div class=tok data-s=nek data-e=senyum style="left:90px;top:200px;width:900px"></div>
+ <div class=nampan style="left:250px;top:1080px;width:580px"></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_upik><div class=cam><div class="bg blur"></div>
+ <div class=tok data-s=upik data-e=senyum style="left:0;top:-420px;width:1080px"></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_kursi><div class=cam><div class=bg></div>
+ <div id=kursi style="position:absolute;left:290px;top:760px;width:500px"></div><div class=meja style="opacity:.0"></div></div>
+ <div class=bawah style="height:500px"></div><div class=vign></div>
+ <div id=sampulteks class=judul style="position:absolute;left:0;right:0;top:1380px;font-size:130px;display:none">KURSI<br>KELIMA</div></div>
+<div class=L id=S_dodimerah><div class=cam><div class="bg blur"></div>
+ <div class=tok data-s=dodi data-e=kaget style="left:60px;top:200px;width:980px"></div>
+ <div id=layar style="position:absolute;left:120px;top:230px;width:840px;height:470px;border-radius:22px;background:#0A1418;border:8px solid #3E4950;box-shadow:0 0 80px rgba(120,200,255,.35);opacity:0">
+  <div style="font-family:M;font-size:30px;color:#8FC4E8;padding:28px 34px;letter-spacing:.1em">● LIVE · 101,3 FM</div>
+  <div style="font-family:M;font-size:44px;color:#EDE6D6;padding:0 34px">PENDENGAR:</div>
+  <div id=angka style="font-family:M;font-size:190px;line-height:1;color:#D7263D;padding:0 34px;text-shadow:0 0 30px rgba(215,38,61,.8)">1</div>
+  <svg id=gel style="position:absolute;left:330px;top:250px" width=470 height=160></svg></div></div>
+ <div class=merah id=dodimerahtint style="opacity:1"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_ratihmerah><div class=cam><div class="bg blur"></div>
+ <div class=tok data-s=ratih data-e=kaget style="left:40px;top:190px;width:1000px"></div></div>
+ <div class=merah style="opacity:1"></div><div class=scan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_akhir style="background:#030506">
+ <div id=akhirjudul style="position:absolute;left:0;right:0;top:640px;opacity:0">
+  <div class=judul style="font-size:112px;line-height:1.04">RADIO<br>KENTONGAN</div>
+  <div class=frek style="font-size:80px;margin-top:20px">101,3 FM</div>
+  <div class=teks style="font-family:PI;font-size:60px;color:#EDE6D6;text-align:center;margin-top:120px">Masih ada yang belum tidur?</div></div>
+ <div id=akhirgelas style="position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse at 50% 55%,#1E1A18,#030506 70%)">
+  <div class=nampan id=nampan5 style="left:220px;top:780px;width:640px"></div></div>
+</div>
+<div class=label>101,3 FM · SIARAN PERTAMA</div><div class=handle>@radiokentongan</div>
+<div id=capwrap class=cap></div>
+<div id=flash class=full style="background:#fff;opacity:0"></div>
+</div>
+<script>/*JS*/
+/*DATA*/
+const $=id=>document.getElementById(id), B=TOKOH_ALT.B;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+// ---------- set studio ----------
+function jam(cx,cy,r){const ah=(1+13/60)*30,am=13*6;const h=(a,l,w)=>`<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(a*Math.PI/180)*l}" y2="${cy-Math.cos(a*Math.PI/180)*l}" stroke="#0A1418" stroke-width="${w}" stroke-linecap="round"/>`;
+ let t='';for(let i=0;i<12;i++){const a=i*30*Math.PI/180;t+=`<line x1="${cx+Math.sin(a)*r*.78}" y1="${cy-Math.cos(a)*r*.78}" x2="${cx+Math.sin(a)*r*.9}" y2="${cy-Math.cos(a)*r*.9}" stroke="#0A1418" stroke-width="5"/>`}
+ return `<circle cx="${cx}" cy="${cy}" r="${r+10}" fill="#0A1418"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#E9E1CF"/>${t}${h(ah,r*.5,12)}${h(am,r*.75,8)}<circle cx="${cx}" cy="${cy}" r="9" fill="#D7263D"/>`}
+function kursiSVG(){return `<svg viewBox="0 0 400 560"><g stroke="#0A1418" stroke-width="10" stroke-linejoin="round">
+ <rect x="80" y="20" width="240" height="250" rx="40" fill="#3A3A44"/><rect x="110" y="50" width="180" height="190" rx="28" fill="#4A4A56"/>
+ <rect x="60" y="270" width="280" height="70" rx="30" fill="#3A3A44"/><path d="M200 340 V450" fill="none"/>
+ <path d="M200 450 L70 500 M200 450 L330 500 M200 450 L130 530 M200 450 L270 530 M200 450 L200 540" fill="none"/></g>
+ <g fill="#0A1418"><circle cx="70" cy="505" r="16"/><circle cx="330" cy="505" r="16"/><circle cx="130" cy="535" r="16"/><circle cx="270" cy="535" r="16"/><circle cx="200" cy="545" r="16"/></g></svg>`}
+const STUDIO=`<svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;inset:0">
+ <defs><radialGradient id=lampu cx="30%" cy="22%" r="70%"><stop offset=0 stop-color="#5A4030"/><stop offset=".45" stop-color="#23201E"/><stop offset=1 stop-color="#0B0D0E"/></radialGradient></defs>
+ <rect width=1080 height=1920 fill="url(#lampu)"/>
+ ${[0,1,2,3].map(r=>[0,1,2,3,4].map(c=>`<rect x="${70+c*190}" y="${330+r*190}" width="170" height="170" rx="10" fill="#1A1C1E" opacity=".55"/>`).join('')).join('')}
+ <rect x="700" y="150" width="300" height="300" rx="10" fill="#0F2A33" stroke="#0A1418" stroke-width="14"/><path d="M850 150 V450 M700 300 H1000" stroke="#0A1418" stroke-width="10"/>
+ <circle cx="760" cy="200" r="3" fill="#EDE6D6"/><circle cx="930" cy="240" r="2.5" fill="#EDE6D6"/><circle cx="800" cy="380" r="2" fill="#EDE6D6"/>
+ ${jam(250,260,105)}
+ <g id=kursi5bg transform="translate(820 820) scale(.42)" opacity=".85">${kursiSVG().replace('<svg viewBox="0 0 400 560">','').replace('</svg>','')}</g>
+ </svg><div class=onair style="position:absolute;left:470px;top:190px;font-family:P;font-size:42px;color:#fff;padding:10px 26px;border-radius:14px;border:5px solid #0A1418">ON AIR</div>`;
+const MEJA=`<svg viewBox="0 0 1080 600" width=1080 style="position:absolute;left:0;top:1320px"><rect x="-20" y="40" width="1120" height="600" fill="#3A2A1E" stroke="#0A1418" stroke-width="12"/><rect x="-20" y="40" width="1120" height="40" fill="#5A4030"/>
+ <path d="M760 40 V-160" stroke="#0A1418" stroke-width="18"/><rect x="715" y="-330" width="90" height="180" rx="45" fill="#3A3A44" stroke="#0A1418" stroke-width="10"/></svg>`;
+document.querySelectorAll('.bg').forEach(e=>{e.className=e.className.replace('bg','full');e.innerHTML=STUDIO;if(e.classList.contains('blur'))e.style.filter='blur(6px) brightness(.75)'});
+document.querySelectorAll('.meja').forEach(e=>{e.innerHTML=MEJA});
+document.querySelectorAll('.glow').forEach(e=>Object.assign(e.style,{position:'absolute',width:'900px',height:'900px',borderRadius:'50%'}));
+function nampan(setengah){const g=i=>{const x=60+i*108,isi=(setengah&&i==4)?.5:1;return `<g transform="translate(${x} 40)"><path d="M0 0 L12 150 Q42 162 72 150 L84 0 Z" fill="rgba(220,235,240,.18)" stroke="#0A1418" stroke-width="7"/>
+ <path d="M${6+ (1-isi)*6} ${150-140*isi} L12 150 Q42 162 72 150 L${78-(1-isi)*6} ${150-140*isi} Z" fill="#B8742E" opacity=".9"/><path d="M${6+(1-isi)*6} ${150-140*isi} H${78-(1-isi)*6}" stroke="#E2A55A" stroke-width="5"/>${(!setengah)?`<path class=uap d="M30 -10 q-14 -30 0 -60 q14 -30 0 -60 M54 -14 q-12 -26 0 -52" fill="none" stroke="#EDE6D6" stroke-width="5" opacity=".35"/>`:''}</g>`};
+ return `<svg viewBox="0 0 640 260"><ellipse cx="320" cy="210" rx="310" ry="42" fill="#7A4A2A" stroke="#0A1418" stroke-width="10"/>${[0,1,2,3,4].map(g).join('')}</svg>`}
+document.querySelectorAll('.nampan').forEach(e=>{e.style.position='absolute';e.innerHTML=nampan(e.id=='nampan5')});
+$('kursi').innerHTML=kursiSVG();
+$('telp').innerHTML=`<svg viewBox="0 0 400 300"><g stroke="#0A1418" stroke-width="10" stroke-linejoin="round">
+ <path d="M50 280 Q60 150 200 146 Q340 150 350 280 Z" fill="#B21E30"/><circle cx="200" cy="218" r="62" fill="#EDE6D6"/><circle cx="200" cy="218" r="20" fill="#B21E30"/>
+ <path id=gagang d="M30 120 Q14 80 60 66 L340 66 Q386 80 370 120 L336 136 Q320 104 286 104 L114 104 Q80 104 64 136 Z" fill="#B21E30"/></g>
+ ${[0,1,2,3,4,5,6,7,8,9].map(i=>{const a=(-60+i*30)*Math.PI/180;return `<circle cx="${200+Math.cos(a)*42}" cy="${218+Math.sin(a)*42}" r="8" fill="#0A1418"/>`}).join('')}</svg>`;
+$('pnl').innerHTML=TOKOH_RK.penelepon();
+// ---------- tokoh dengan 4 keadaan mulut ----------
+const FN={ratih:B.penyiar,dodi:B.produser,nek:B.penjaga,upik:B.anak};
+document.querySelectorAll('.tok[data-s]').forEach(el=>{const f=FN[el.dataset.s],e=el.dataset.e;
+ el.innerHTML=[e,e+'@1',e+'@2',e+'!'].map((x,i)=>`<div class="${i?'':'on'}">${f(x)}</div>`).join('')});
+function setMulut(el,lv,kedip){const c=el.children,k=kedip?3:lv;for(let i=0;i<4;i++)c[i].classList.toggle('on',i==k)}
+// ---------- render ----------
+let capNow=-1;
+function render(t,mode){
+ const fi=Math.min(D.mulut.length-1,Math.max(0,Math.round(t*30))), M=D.mulut[fi]||{s:null,v:0};
+ let aktif='akhir';
+ for(const s of D.seg){const el=$('S_'+s[0]); }
+ document.querySelectorAll('.L').forEach(e=>e.style.opacity=0);
+ for(const s of D.seg){if(t>=s[1]&&t<s[2]){aktif=s[0];const el=$('S_'+s[0]);el.style.opacity=1;el.dataset.u=(t-s[1])/(s[2]-s[1]);el.dataset.t=t-s[1];}}
+ if(mode=='sampul'){aktif='kursi';document.querySelectorAll('.L').forEach(e=>e.style.opacity=0);$('S_kursi').style.opacity=1;$('sampulteks').style.display='block';}
+ const el=$('S_'+aktif), lt=+(el.dataset.t||0), u=+(el.dataset.u||0);
+ // mulut & kedip
+ el.querySelectorAll('.tok[data-s]').forEach(tk=>{const s=tk.dataset.s, bicara=(M.s==s);
+   const ph=(t+({ratih:0,dodi:1.3,nek:2.1,upik:.7})[s]*1.0)%3.4; setMulut(tk,bicara?M.v:0,!bicara&&ph<.13);
+   tk.style.transform=`translateY(${Math.sin(t*2.1+s.length)*5}px)`+(bicara?` scale(${1+.008*(M.a||0)})`:'');tk.style.transformOrigin='50% 30%'});
+ // kamera per adegan
+ const cam=el.querySelector('.cam'); let sc=1,tx=0,ty=0;
+ const onair=$('S_'+aktif).querySelector('.onair');
+ document.querySelectorAll('.onair').forEach(o=>{o.style.background=(t>=D.ev.onair||mode=='sampul')?'#D7263D':'#3A2226';o.style.boxShadow=(t>=D.ev.onair||mode=='sampul')?'0 0 70px rgba(215,38,61,.95)':'none';o.style.color=(t>=D.ev.onair||mode=='sampul')?'#fff':'#6A4A4E'});
+ if(aktif=='lebar'){sc=1+.08*eio(u)}
+ if(aktif=='dodi'){sc=1.02+.04*u;tx=(1-eo(lt/.5))*60}
+ if(aktif=='telepon'){sc=1+.05*u;const r=(t>=D.ev.dering&&(t<D.ev.dering+.7||t>D.ev.dering+1.0));$('telp').style.transform=r?`translate(${Math.sin(t*120)*7}px,${Math.cos(t*97)*4}px)`:'';$('lampu1').style.opacity=(Math.floor(t*6)%2)?1:.2}
+ if(aktif=='ratih'){sc=1+.05*u;$('ratihglow').style.background=t>D.ev.angkat?'radial-gradient(circle,rgba(215,38,61,.35),transparent 65%)':'radial-gradient(circle,rgba(232,145,58,.35),transparent 65%)'}
+ if(aktif=='penelepon'){const a=M.s=='penelepon'?(M.a||0):0, g=Math.sin(t*61)*Math.sin(t*17);
+   $('pnl').style.transform=`translateX(${(g>.6?26:g<-.65?-20:0)*(.4+a)}px) scale(${1.02+.03*u})`;el.querySelector('.cam').style.filter=`brightness(${.8+.5*a}) hue-rotate(${g>.75?35:0}deg)`}
+ if(aktif=='pintu'){sc=1.0+.04*u;$('celah').style.width=(eo((lt-.2)/1.2)*200)+'px'}
+ if(aktif=='nek'||aktif=='upik'){sc=1.01+.03*u}
+ if(aktif=='kursi'){const sp=Math.max(0,1-lt/2.8);const ang=t*2.2*sp+lt*1.3;$('kursi').style.transform=mode=='sampul'?'':`scaleX(${Math.cos(ang)})`;sc=1+.1*eio(u);ty=-40*u}
+ if(aktif=='dodimerah'){const b11=D.baris[11]; const sh=(t-D.ev.onair)<.8?1:0; tx=sh*Math.sin(t*90)*10; ty=sh*Math.cos(t*80)*8; sc=1.03;
+   const on=cl((t-b11.t0+.15)/.3); $('layar').style.opacity=on; $('layar').style.transform=`scale(${.9+.1*eo(on)})`;
+   const tk=el.querySelector('.tok'); tk.style.top=(200+on*560)+'px';
+   const a=(M.s=='dodi'?(M.a||0):0)*.8+.2; let p='M0 80';for(let i=0;i<=47;i++)p+=` L${i*10} ${80+Math.sin(i*1.7+t*20)*a*60*Math.sin(i*.31+t*3)}`;$('gel').innerHTML=`<path d="${p}" fill="none" stroke="#8FC4E8" stroke-width="5"/>`;
+   $('dodimerahtint').style.opacity=.85+.15*Math.sin(t*9)}
+ if(aktif=='ratihmerah'){sc=1.02+.12*eio(u);ty=-30*u}
+ if(cam)cam.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;
+ // akhir
+ if(aktif=='akhir'){$('akhirjudul').style.opacity=cl((t-D.ev.judul)/.6)*(t<D.ev.gelas?1:cl(1-(t-D.ev.gelas)/.2));$('akhirgelas').style.opacity=cl((t-D.ev.gelas)/.25)}
+ // kilat saat ON AIR menyala
+ $('flash').style.opacity=(t>=D.ev.onair&&t<D.ev.onair+.15)?.55*(1-(t-D.ev.onair)/.15):0;
+ // teks layar
+ const w=$('capwrap'); if(mode=='sampul'){w.innerHTML='';return}
+ const idx=D.cap.findIndex(c=>t>=c.a&&t<c.b);
+ if(idx!==capNow){capNow=idx;if(idx<0)w.innerHTML='';else{const c=D.cap[idx];w.innerHTML=`<div class=nama style="background:${c.warna}">${c.nama}</div><div class="teks ${c.gaya}">${c.kata.map(x=>`<span>${x}</span>`).join(' ')}</div>`}}
+ if(idx>=0){const c=D.cap[idx];w.querySelectorAll('.teks span').forEach((s,k)=>s.style.opacity=cl((t-c.w[k]+.05)/.08));
+   w.style.opacity=cl((c.b-t)/.2)*cl((t-c.a)/.08); w.style.transform=c.gaya=='teriak'?`translate(${Math.sin(t*80)*6}px,${Math.cos(t*70)*5}px)`:''}
+}
+window.render=render; render(0);
+</script></body></html>
