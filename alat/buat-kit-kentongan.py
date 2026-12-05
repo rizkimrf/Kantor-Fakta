@@ -10,7 +10,9 @@ from playwright.sync_api import sync_playwright
 R = Path(__file__).resolve().parents[1]
 OUT = R / "aset" / "brand-rk"
 (OUT / "tokoh").mkdir(parents=True, exist_ok=True)
-JS = (R / "studio-aset" / "tokoh-kentongan.js").read_text(encoding="utf-8")
+JS = (R / "studio-aset" / "tokoh-kentongan.js").read_text(encoding="utf-8") + (R / "studio-aset" / "tokoh-kentongan-alt.js").read_text(encoding="utf-8")
+# SET TERPILIH (Bos 5 Des 2026): B "Kampung Hangat"
+PILIH = {"penyiar": "TOKOH_ALT.B.penyiar", "produser": "TOKOH_ALT.B.produser", "penjaga": "TOKOH_ALT.B.penjaga", "anak": "TOKOH_ALT.B.anak", "penelepon": "TOKOH_RK.penelepon"}
 F = lambda n: "data:font/ttf;base64," + base64.b64encode(Path(n).read_bytes()).decode()
 GF = "/usr/share/fonts/truetype/google-fonts/"
 FONTS = f"""@font-face{{font-family:P;src:url({F(GF+'Poppins-Bold.ttf')})}}
@@ -77,9 +79,9 @@ def kota(w, h, skala=1.0):
       <rect x='{int(w*.78)+int(90*s)}' y='{int(290*s)}' width='{int(26*s)}' height='{int(34*s)}'/>
     </g>
     <!-- tiang lampu -->
-    <circle cx='{int(w*.27)}' cy='{int(150*s)}' r='{int(150*s)}' fill='url(#lmp)'/>
-    <path d='M{int(w*.27)-int(4*s)} {int(380*s)} V{int(150*s)} h{int(40*s)}' fill='none' stroke='#0A1418' stroke-width='{max(4,int(10*s))}'/>
-    <rect x='{int(w*.27)+int(26*s)}' y='{int(142*s)}' width='{int(34*s)}' height='{int(18*s)}' rx='{int(6*s)}' fill='#FFD58A'/>
+    <circle cx='{int(w*.17)}' cy='{int(150*s)}' r='{int(150*s)}' fill='url(#lmp)'/>
+    <path d='M{int(w*.17)-int(4*s)} {int(380*s)} V{int(150*s)} h{int(40*s)}' fill='none' stroke='#0A1418' stroke-width='{max(4,int(10*s))}'/>
+    <rect x='{int(w*.17)+int(26*s)}' y='{int(142*s)}' width='{int(34*s)}' height='{int(18*s)}' rx='{int(6*s)}' fill='#FFD58A'/>
     </svg>"""
 
 
@@ -89,7 +91,8 @@ def tok(nama, x, y, h, ekspresi=None):
 
 
 SKRIP = f"""<script>{JS}
-document.querySelectorAll('[data-t]').forEach(d=>{{const a=d.dataset.a?eval('('+d.dataset.a+')'):{{}};d.innerHTML=TOKOH_RK[d.dataset.t](a);
+const PILIH={__import__('json').dumps(PILIH)};
+document.querySelectorAll('[data-t]').forEach(d=>{{const a=d.dataset.a?eval('('+d.dataset.a+')'):{{}};d.innerHTML=eval(PILIH[d.dataset.t])(a.ekspresi);
 const s=d.querySelector('svg');s.setAttribute('width','100%');s.setAttribute('height','100%')}});</script>"""
 
 
@@ -106,7 +109,7 @@ def logo():
         <path d='M300 300 Q240 450 300 600' stroke-width='22' opacity='.95'/><path d='M230 250 Q140 450 230 650' stroke-width='20' opacity='.6'/><path d='M165 205 Q45 450 165 695' stroke-width='18' opacity='.3'/>
         <path d='M700 300 Q760 450 700 600' stroke-width='22' opacity='.95'/><path d='M770 250 Q860 450 770 650' stroke-width='20' opacity='.6'/><path d='M835 205 Q955 450 835 695' stroke-width='18' opacity='.3'/>
       </g></svg>
-    <img src='{KENT_URI}' style='position:absolute;left:385px;top:170px;width:230px'>
+    <img src='{KENT_URI}' style='position:absolute;left:385px;top:215px;width:215px'>
     <div style='position:absolute;left:0;right:0;top:92px;text-align:center'><span class=onair style='font-size:44px;padding:10px 26px'>ON AIR</span></div>
     <div class=frek style='position:absolute;left:0;right:0;top:760px;text-align:center;font-size:96px;text-shadow:0 0 24px rgba(215,38,61,.6),0 5px 0 #0A1418'>101,3</div>"""
     return w, h, halaman(w, h, isi)
@@ -117,8 +120,8 @@ def header_youtube():
     # area aman 1546x423 di tengah: x 507-2053, y 508-931
     isi = langit(w, h, 220, kosong=(700, 480, 1860, 960)) + kota(w, h, 1.4) + f"""
     <div style='position:absolute;left:1280px;top:720px;width:1500px;height:700px;margin:-350px -750px;background:radial-gradient(ellipse,rgba(10,20,24,.75),transparent 70%)'></div>
-    {tok('juna', 560, 512, 418)}{tok('sekar', 700, 520, 410)}
-    {tok('kai', 1690, 514, 416)}{tok('bintang', 1830, 520, 410)}
+    {tok('penyiar', 560, 512, 418)}{tok('produser', 700, 520, 410)}
+    {tok('penjaga', 1690, 514, 416)}{tok('anak', 1830, 520, 410)}
     <div style='position:absolute;left:880px;top:540px;width:800px;text-align:center'>
       <span class=onair style='font-size:30px;padding:6px 18px'>ON AIR · 101,3 FM</span>
       <div class=judul style='font-size:112px;line-height:1.05;margin-top:18px'>RADIO<br>KENTONGAN</div>
@@ -138,8 +141,8 @@ def banner_tiktok():
     # isi penting di pita tengah atas (y 120-640); bawah polos untuk nama & foto profil
     isi = langit(w, h, 240, seed=3, kosong=(900, 100, 2100, 660)) + f"""
     <div style='position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(transparent,#0A1418 70%)'></div>
-    {tok('juna', 700, 150, 470)}{tok('sekar', 870, 160, 460)}
-    {tok('kai', 1960, 150, 470)}{tok('bintang', 2130, 170, 450)}
+    {tok('penyiar', 700, 150, 470)}{tok('produser', 870, 160, 460)}
+    {tok('penjaga', 1960, 150, 470)}{tok('anak', 2130, 170, 450)}
     <div style='position:absolute;left:1080px;top:170px;width:840px;text-align:center'>
       <span class=onair style='font-size:30px;padding:6px 18px'>ON AIR · 101,3 FM</span>
       <div class=judul style='font-size:116px;line-height:1.05;margin-top:16px'>RADIO<br>KENTONGAN</div>
@@ -149,10 +152,10 @@ def banner_tiktok():
 
 
 TOKOH = [
-    ("juna", "Bang Juna", "Penyiar · 32", "\"Masih ada yang belum tidur?\"", "Headphone merah"),
-    ("sekar", "Sekar", "Produser & operator · 26", "\"Cek dulu, baru percaya.\"", "Papan klip, kacamata bulat"),
-    ("kai", "Kai Amat", "Penjaga malam · ±70", "\"Pamali, Nak. Jangan dijawab.\"", "Kopiah putih, termos, senter"),
-    ("bintang", "Bintang", "Cucu Kai Amat · 10", "\"Bang, ini kerekam sendiri!\"", "Perekam kaset kuning"),
+    ("penyiar", "Kak Ratih", "Penyiar · 30", "\"Masih ada yang belum tidur?\"", "Hijab marun, headphone merah"),
+    ("produser", "Dodi", "Produser & operator · 27", "\"Cek dulu, baru percaya.\"", "Laptop, kacamata kotak, hoodie"),
+    ("penjaga", "Nek Ijah", "Penjual wedang · ±75", "\"Pamali, Nak. Jangan dijawab.\"", "Kebaya, kain batik, lentera"),
+    ("anak", "Upik", "Cucu Nek Ijah · 9", "\"Kak, radionya nyala sendiri!\"", "Radio saku kuning"),
     ("penelepon", "Penelepon 01.13", "Tidak pernah terlihat", "\"…\"", "Telepon putar merah"),
 ]
 
@@ -172,7 +175,7 @@ def lembar():
     isi = f"""<div class=malam></div>
     <div style='position:absolute;left:60px;top:46px'><span class=onair style='font-size:26px;padding:5px 16px'>101,3 FM</span>
       <span class=judul style='font-size:64px;margin-left:22px;vertical-align:middle'>RADIO KENTONGAN — Lembar Tokoh</span></div>
-    <div class=sub style='position:absolute;right:60px;top:70px;font-size:24px;color:#9FB4BA'>Musim 1 · versi 5 Des 2026</div>
+    <div class=sub style='position:absolute;right:60px;top:70px;font-size:24px;color:#9FB4BA'>Set B Kampung Hangat · Musim 1 · 5 Des 2026</div>
     {kol}"""
     return w, h, halaman(w, h, isi)
 
