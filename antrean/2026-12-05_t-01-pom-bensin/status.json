@@ -87,6 +87,11 @@
       "oleh": "Ken",
       "waktu": "2026-12-05T10:55+08:00",
       "catatan": "review.md LULUS (cek_video & cek_mulus LULUS, sampul v3 diterima) → QC Dimas."
+    },
+    {
+      "waktu": "2026-12-05T13:40+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ke-1: REVISI (qc.md, SHA d7193547…). cek_standar final.mp4 GAGAL D2 (2,18 kata/dtk); 'lubang kecil' terucap > 6 dtk; ekor setelah jawaban 7,2 dtk (aturan 4 Des ≤ 4). Perbaikan = rapatkan jeda narasi tanpa kredit baru, render ulang, QC ulang. Fakta K1–K3 & aset OK, kepatuhan CLEAR. Tahap tidak diubah."
     }
   ]
 }
