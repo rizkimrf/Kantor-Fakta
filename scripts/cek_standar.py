@@ -2,22 +2,29 @@
 Pakai: python scripts/cek_standar.py antrean/<folder>
 Aturan lengkap: .claude/skills/naskah-viral/referensi/resep-viral.md (keputusan Bos 28 Nov 2026)
 naskah.json wajib punya "format_resep": "kamu-yang-bikin" (format A) atau "katanya-ternyata" (format B).
+RADIO KENTONGAN (Bos 5 Des 2026): format horor "pendengar-terakhir" (fiksi bersambung), "telepon-masuk" (kiriman penonton),
+"belum-terjawab" (misteri nyata, tetap wajib tabel klaim). Aturan: .claude/skills/kentongan-inti/SKILL.md
 """
 import json, re, sys, pathlib
 
-KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4}  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
+KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4, "pendengar-terakhir": 2.2, "telepon-masuk": 2.2, "belum-terjawab": 2.3}
+HOROR = ("pendengar-terakhir", "telepon-masuk", "belum-terjawab")
+FIKSI = ("pendengar-terakhir", "telepon-masuk")  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
 CELAH_MAKS_DTK = 18  # video viral: masalah/celah baru tiap 8-18 dtk
 DURASI_MAKS_DTK = 58     # 29 Nov: pemenang 0:53-1:00
 TEMPO_MIN = 2.2          # kata/dtk; T-07 2,0 kata/dtk terasa lambat/ngantuk, pemenang ±2,3-2,4
 RAGU = r"\b(umumnya|biasanya|tergantung|ada yang|kira-kira|dugaan|diduga|menduga|mungkin|sebagian|kadang|tiap hp beda|bisa jadi)\b"
-TERLARANG = r"\b(subscribe|like|follow|komen|komentar|kirim ke|share|bagikan)\b"
-BELOKAN = ("tapi", "terus", "masalahnya", "padahal", "anehnya", "kenapa", "gimana", "bukan", "ternyata", "makanya", "kok", "lho", "eh", "tiba-tiba")
+TERLARANG = r"\b(subscribe|like|follow|komen|komentar|kirim ke|share|bagikan|kirim cerita|kirim ceritamu|jangan lewatkan|easter egg|perhatikan petunjuk|part selanjutnya|tonton sampai habis)\b"
+BELOKAN = ("malam", "pelan", "sejak", "lalu", "pagi", "sampai", "dari", "...", "tapi", "terus", "masalahnya", "padahal", "anehnya", "kenapa", "gimana", "bukan", "ternyata", "makanya", "kok", "lho", "eh", "tiba-tiba")
 FORMAT = {
     # Data Studio 29 Nov (25 Shorts, 28 hari): rata-rata DITONTON ±38 dtk di semua video.
     # Video <=1:00 median 64% (5 dari 5 video >70% ada di sini); video >=1:08 median 51%, tidak ada yang >66%.
     # Pemenang (pintu minimarket 81%, barcode 77%, jari keriput 74%) = 124-126 kata, 53-60 dtk. Batas lama 170-300 kata DICABUT.
     "kamu-yang-bikin": {"kata": (105, 300), "nama": "A KAMU YANG BIKIN"},  # >130 kata hanya sah dengan rantai kegagalan (A5),
     "katanya-ternyata": {"kata": (105, 130), "nama": "B KATANYA vs TERNYATA"},
+    "pendengar-terakhir": {"kata": (100, 130), "nama": "PENDENGAR TERAKHIR (fiksi bersambung)"},
+    "telepon-masuk": {"kata": (100, 130), "nama": "TELEPON MASUK (kiriman penonton)"},
+    "belum-terjawab": {"kata": (100, 130), "nama": "BELUM TERJAWAB (misteri nyata)"},
 }
 
 
@@ -66,19 +73,25 @@ def main(folder):
     cek("U11 angka maks 3", len(angka) <= 3, f"{len(angka)} angka: {angka[:6]}")
     # U6: celah baru paling lambat tiap 18 dtk (kecepatan bicara per format)
     posisi = [i for i, x in enumerate(w) if x.lower().strip(",") in BELOKAN]
+    if fmt in HOROR:  # horor: pergantian pembicara juga celah baru
+        i0, prev = 0, None
+        for p_, t_ in narasi_semua:
+            if prev is not None and p_ != prev: posisi.append(i0)
+            prev = p_; i0 += len(kata(t_))
+        posisi = sorted(set(posisi))
     titik = [0] + posisi + [total]
     jarak = max((b - a for a, b in zip(titik, titik[1:])), default=total)
     cek(f"U6 celah baru tiap <= {CELAH_MAKS_DTK} dtk", jarak / kpd <= CELAH_MAKS_DTK, f"jarak terpanjang {jarak} kata (±{jarak / kpd:.0f} dtk), {len(posisi)} belokan")
     # 29 Nov (keluhan Bos: ambigu & bikin ngantuk)
-    ragu = re.findall(RAGU, narasi.lower())
+    ragu = re.findall(RAGU, narasi.lower()) if fmt not in FIKSI else []
     cek("J1 kata ragu maks 2 (jawaban harus tegas)", len(ragu) <= 2, f"{len(ragu)}: {ragu[:6]}")
     kapital = re.findall(r"\b[A-Z]{3,}\b", narasi)
     cek("J4 penekanan KAPITAL maks 1 per 2 kalimat (anti monoton)", len(kapital) <= max(2, len(ks) // 2), f"{len(kapital)} kapital di {len(ks)} kalimat")
-    jargon = re.findall(r"\b(hukum \w+|prinsip \w+|titik \w+|efek \w+|teori \w+)\b", narasi.lower())
+    jargon = [] if fmt in HOROR else re.findall(r"\b(hukum \w+|prinsip \w+|titik \w+|efek \w+|teori \w+)\b", narasi.lower())
     cek("J5 tanpa nama hukum/prinsip/teori", not jargon, f"{jargon[:3]}" if jargon else "ok")
     guru = re.findall(r"\b(adalah|merupakan|disebut|perlu diketahui|secara ilmiah|prinsipnya|kesimpulannya|hal ini|dengan kata lain|proses ini|berfungsi|fungsinya untuk|yaitu|yakni)\b", narasi.lower())
     cek("J6 nada KAWAN, bukan guru (Bos 29 Nov)", len(guru) == 0, f"{guru[:5]}" if guru else "ok")
-    tahun = re.findall(r"\b(seribu|dua ribu|1[5-9]\d\d|20\d\d)\b", narasi.lower())
+    tahun = [] if fmt in HOROR else re.findall(r"\b(seribu|dua ribu|1[5-9]\d\d|20\d\d)\b", narasi.lower())
     cek("J3 tanpa tahun/nama sejarah (pelajaran, bukan cerita)", not tahun, f"{tahun[:3]}" if tahun else "ok")
     import subprocess, glob
     aud = sorted(glob.glob(str(f / "audio" / "*.mp3")) + glob.glob(str(f / "audio" / "*.wav")), key=lambda x: pathlib.Path(x).stat().st_size)
@@ -116,9 +129,24 @@ def main(folder):
         if n.get("topik_tubuh") or status.get("topik_tubuh"):
             cek("B5 kalimat batas aman (topik tubuh)", re.search(r"hati-hati", narasi.lower()), "ada" if "hati-hati" in narasi.lower() else "tidak ada")
 
+    elif fmt in HOROR:
+        ak = ks[-1] if ks else ""
+        cek("H1 kalimat terakhir pendek & menggantung (<= 10 kata)", 0 < len(kata(ak)) <= 10, f"\"{ak}\"")
+        hening = any(a.get("jeda") or "(hening)" in (a.get("narasi") or "").lower() or "[pause]" in (a.get("suara") or "").lower() for a in adegan)
+        cek("H2 ada jeda hening sebelum kejutan (adegan \"jeda\": true)", hening, "ada" if hening else "tidak ada")
+        latar = n.get("latar") or status.get("latar") or ""
+        cek("H6 latar Indonesia diisi (kota/kampung/tempat)", bool(latar.strip()), f"\"{latar}\"")
+        if fmt == "pendengar-terakhir":
+            ee = n.get("easter_egg") or {}
+            cek("H5 easter egg ditanam & dicatat (naskah.json easter_egg.tanam)", bool(ee.get("tanam")), f"tanam {ee.get('tanam')}, bayar {ee.get('bayar')}")
+        if fmt == "telepon-masuk":
+            cek("H7 izin penelepon tercatat (status.json izin_penelepon: true)", status.get("izin_penelepon") is True, str(status.get("izin_penelepon")))
+
     # Klaim: setiap fakta di naskah menunjuk ke tabel klaim riset.md yang terverifikasi (28 Nov, dari paket skill ChatGPT)
     riset = f / "riset.md"
-    if riset.exists():
+    if fmt in FIKSI:
+        pass  # fiksi/kiriman: tidak ada klaim fakta; Ken tetap cek latar & sopan santun
+    elif riset.exists():
         rt = riset.read_text(encoding="utf-8")
         m = re.search(r"Status riset:\s*`?([A-Z_]+)", rt)
         cek("K0 riset berstatus READY", m and m.group(1) == "READY", m.group(1) if m else "baris 'Status riset:' tidak ada")

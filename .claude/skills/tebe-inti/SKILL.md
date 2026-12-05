@@ -1,6 +1,6 @@
 ---
 name: tebe-inti
-description: Inti merek & aturan wajib channel Ternyata Begitu (penonton, Tebe, gaya, gerbang mutu). Baca sekali di awal setiap tugas konten sebelum skill peran.
+description: ARSIP (tidak dipakai sejak 5 Des 2026, diganti kentongan-inti). Inti merek lama channel Ternyata Begitu (penonton, Tebe, gaya, gerbang mutu). Baca sekali di awal setiap tugas konten sebelum skill peran.
 ---
 
 ## HEMAT KUOTA (Bos 30 Nov 2026 19.33) — MENGALAHKAN aturan lain di semua file bila bertentangan

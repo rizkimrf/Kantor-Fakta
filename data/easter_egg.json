@@ -1,0 +1,30 @@
+{
+  "_catatan": "Buku besar easter egg Pendengar Terakhir Musim 1 (rancangan awal dari blueprint, 5 Des 2026). Putri memperbarui saat menulis tiap bagian; Ken memeriksa tidak ada yang belum dibayar > 6 bagian. Status: rencana | ditanam | dibayar. JANGAN disebut di teks publik.",
+  "musim": 1,
+  "telur": [
+    {"id": "E01", "isi": "jam studio macet di 01.13", "tanam": 1, "bayar": 7, "status": "rencana"},
+    {"id": "E02", "isi": "gantungan kentongan kecil di radio saku Upik", "tanam": 1, "bayar": 12, "status": "rencana"},
+    {"id": "E03", "isi": "halaman buku log yang sobek", "tanam": 2, "bayar": 8, "status": "rencana"},
+    {"id": "E04", "isi": "lentera Nek Ijah bertuliskan tahun lama", "tanam": 3, "bayar": 6, "status": "rencana"},
+    {"id": "E05", "isi": "Upik menyenandungkan lagu yang belum diputar", "tanam": 4, "bayar": 5, "status": "rencana"},
+    {"id": "E06", "isi": "bisikan di bawah musik", "tanam": 5, "bayar": 11, "status": "rencana"},
+    {"id": "E07", "isi": "nama di belakang foto peresmian terpotong", "tanam": 6, "bayar": 10, "status": "rencana"},
+    {"id": "E08", "isi": "kalender studio menunjuk tahun yang salah", "tanam": 7, "bayar": 10, "status": "rencana"},
+    {"id": "E09", "isi": "suara latar di rekaman Laila mirip suara Nek Ijah", "tanam": 8, "bayar": 12, "status": "rencana"},
+    {"id": "E10", "isi": "goresan angka di kursi penyiar", "tanam": 9, "bayar": 10, "status": "rencana"}
+  ],
+  "alur": {
+    "1": "Penelepon 01.13 menyebut nama Ratih padahal Ratih belum memperkenalkan diri -> 'Laila titip salam.'",
+    "2": "Dodi cek buku log: tidak ada nomor masuk, tapi rekamannya ada -> di rekaman terdengar suara Upik yang sedang tidur",
+    "3": "Nek Ijah: gedung ini bekas kantor pos, ada surat yang tak terkirim -> amplop beralamat ke radio, bertanggal besok",
+    "4": "Isi amplop: daftar lagu siaran malam ini, persis -> baris terakhir '01.13 - Upik'",
+    "5": "Upik hilang dari warung, radio sakunya menyala sendiri -> 'Kak, aku di bawah.'",
+    "6": "Ruang bawah tanah: Upik tertidur memeluk radio -> foto peresmian: Nek Ijah dengan wajah yang sama",
+    "7": "Ratih mendesak Nek Ijah; pamali 'jangan angkat panggilan dari jam yang macet' -> jam bergerak lalu macet lagi di 01.13",
+    "8": "Dodi menemukan halaman log sobek: rekaman Laila 7 th lalu -> 'Jangan biarkan dia jadi penyiar.'",
+    "9": "Siapa 'dia'? Ratih curiga pada dirinya -> 'Kamu sudah duduk di kursiku.'",
+    "10": "Penyiar sebelumnya juga hilang, tiap 7 tahun -> tahun ini tepat 7 tahun",
+    "11": "Semua telepon berdering bersamaan -> suara Penelepon berubah jadi suara Ratih",
+    "12": "Ratih mengangkat telepon, Laila menjawab, separuh rahasia terungkap -> gantungan kentongan Upik ada di foto lama (benih Musim 2)"
+  }
+}

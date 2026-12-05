@@ -1,0 +1,66 @@
+---
+name: kentongan-inti
+description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
+---
+
+# Radio Kentongan — 1 halaman yang wajib diingat semua orang
+Blueprint lengkap: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD · identitas & teks profil: `panduan/identitas-radio-kentongan.md`.
+Channel Ternyata Begitu sudah diganti total. **Tebe & Nadia tidak dipakai lagi dan tidak disebut.**
+
+**Dunia:** radio komunitas kecil 101,3 FM di gedung bekas kantor pos, ujung pasar sebuah kota kecil. Siaran 23.00–02.00. Jam studio selalu macet di **01.13**. Semua cerita **berlatar Indonesia** (Bos 5 Des).
+**Tagline:** "Masih ada yang belum tidur?"
+
+## Tokoh tetap (set B "Kampung Hangat", dipilih Bos 5 Des) — gambar `studio-aset/tokoh-kentongan-alt.js` → `TOKOH_ALT.B.*`
+| Kode suara | Tokoh | Peran | Ciri tetap | Rahasia (dibuka pelan di Pendengar Terakhir) |
+|---|---|---|---|---|
+| `RATIH:` | Kak Ratih (30) | penyiar, pembawa utama | hijab marun, headphone merah; hangat, agak jahil, serius saat cerita berat; "aku/kalian" | adiknya Laila hilang 7 th lalu setelah menelepon radio ini |
+| `DODI:` | Dodi (27) | produser & operator, pembawa Belum Terjawab | laptop, kacamata kotak, hoodie abu; skeptis; "Cek dulu, baru percaya." | laptopnya menyimpan rekaman telepon yang tak tercatat |
+| `NEK IJAH:` | Nek Ijah (±75) | penjual wedang jahe depan studio | kebaya cokelat, kain batik, lentera; lucu tapi bikin merinding, hafal pamali; logat Melayu-Banjar ringan | wajahnya ada di foto peresmian radio puluhan tahun lalu, tak bertambah tua |
+| `UPIK:` | Upik (9) | cucu Nek Ijah | radio saku kuning, kuncir berpita merah; polos, cerewet | radio sakunya menangkap siaran yang belum disiarkan |
+| `PENELEPON:` | Penelepon 01.13 | suara misterius, tak pernah terlihat | telepon putar merah; satu kalimat per episode | identitasnya benang merah Musim 1 |
+Suara: `data/suara_tokoh.json` (Antari, Jonathan, Bunaya, Kak Ceria; Penelepon = suara lama + efek telepon otomatis). `scripts/suara.py` membaca awalan nama di `naskah_suara.txt`; baris tanpa awalan = Ratih.
+Hantu tidak pernah jadi tokoh tetap dan hampir tidak pernah tampil utuh (siluet, sebagian tubuh, bayangan; wajah maks 1 dtk di puncak). Tanpa darah/luka/kekerasan grafis. Upik boleh takut, tidak pernah terluka.
+
+## Tiga playlist
+| Playlist | `format_resep` | Isi | Tanda episode |
+|---|---|---|---|
+| **Telepon Masuk** | `telepon-masuk` | cerita kiriman penonton dibacakan Ratih seperti telepon masuk, lalu diperankan | TELEPON MASUK #001 + provinsi |
+| **Belum Terjawab** | `belum-terjawab` | misteri nyata di Indonesia yang belum terpecahkan; Dodi menelusuri, Ratih bertanya | BELUM TERJAWAB #01 |
+| **Pendengar Terakhir** | `pendengar-terakhir` | cerita bersambung buatan sendiri tentang rahasia studio (Musim 1 = 12 bagian, alur di blueprint) | Pendengar Terakhir 1/12 |
+- **Telepon Masuk HANYA dari kiriman asli** (formulir "saluran telepon studio") dengan izin adaptasi; `status.json` `izin_penelepon: true`. Tidak pernah mengarang kiriman. Sebelum ada kiriman, slotnya diisi Pendengar Terakhir. Nama & tempat yang bisa mengenali orang disamarkan.
+- **Belum Terjawab** = alur fakta biasa: riset READY + tabel klaim, min 2 sumber kredibel, tanpa menuduh orang hidup, korban dihormati, tanpa foto asli korban.
+
+## SUARA PUBLIK = SIARAN YANG SEDANG BERJALAN (Bos 5 Des) — WAJIB
+Semua teks yang dibaca/didengar penonton (judul, deskripsi, caption, bio, playlist, sampul, komentar tersemat, penutup video) ditulis seolah siaran radio sedang berlangsung dan penonton **sudah** menjadi pendengarnya — mereka ikut terlibat tanpa sadar.
+- DILARANG ajakan frontal: "kirim ceritamu", "tulis di komentar", "follow/subscribe/like", "tonton sampai habis", "jangan lewatkan part berikutnya".
+- DILARANG menyebut strategi: easter egg, cliffhanger, petunjuk tersembunyi, seri, "perhatikan latarnya".
+- Benar: "Kalau malam ini kamu masih terjaga, berarti kita ada di frekuensi yang sama." · Penutup: RATIH: "Makasih udah nelpon. Line masih kebuka." · Belum Terjawab: "Sampai sekarang, belum ada yang tahu bunyi itu datang dari mana."
+- Formulir kiriman selalu disebut "saluran telepon studio".
+
+## Aturan naskah horor (Shorts 100–130 kata, ≤ 58 dtk, `scripts/cek_standar.py` LULUS)
+1. Kalimat pendek; satu kalimat satu gambar. Kalimat pertama ≤ 12 kata dan sudah ganjil (tanpa salam).
+2. Lebih banyak dialog daripada narasi. Narator tidak menjelaskan perasaan ("seram", "mengerikan" dilarang).
+3. Teror naik minimal 3 tahap (malam 1-2-3, jauh-dekat-di dalam rumah).
+4. Detail konkret Indonesia: bunyi, bau, benda (sarung di jemuran, genteng kaca, toa masjid, lampu teras).
+5. Satu momen hangat/lucu (Nek Ijah, Upik) supaya penonton bernapas.
+6. Jeda hening 0,6–1,2 dtk sebelum kejutan (`"jeda": true` di adegan; musik ikut berhenti).
+7. Kalimat terakhir ≤ 10 kata, menggantung. Pendengar Terakhir: tiap bagian **menanam ≥ 1** dan **membayar ≥ 1** easter egg lama; catat di `naskah.json` `easter_egg: {tanam, bayar}` dan di buku besar `data/easter_egg.json`. Cliffhanger dirotasi (kalimat membalik / benda yang tak seharusnya ada / suara tanpa sumber / pertanyaan / pengungkapan setengah) dan selalu menjawab 1 pertanyaan lama.
+8. `naskah.json` wajib: `format_resep`, `latar` (tempat di Indonesia), `adegan[].pembicara` (ratih/dodi/nek/upik/penelepon/narator), `teks_layar` adegan 1 = tanda episode.
+9. Nada kawan tetap berlaku: bahasa lisan, tanpa istilah pelajaran.
+
+## Visual (Kiki)
+Kartun 2D datar, garis tebal, proporsi semi-realistis. Palet: malam #0F2A33/#16384A, lampu natrium #E8913A, merah ON AIR #D7263D, bayangan #0A1418. Ciri tiap video: lampu ON AIR menyala di pembuka, jam 01.13 di latar, tanda episode di pojok. Kolom `visual` (English) selalu diawali: *flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain*. Logo suara: 3 ketukan kentongan + klik ON AIR (< 2 dtk). Desis radio samar di latar. Musik hanya YouTube Audio Library/berlisensi. Kit: `aset/brand-rk/`.
+
+## Peran & skill (proses tetap sama seperti sebelumnya)
+| Siapa | Skill | Hasil |
+|---|---|---|
+| Laras (riset) | `riset-fakta` (Belum Terjawab) · saring kiriman & latar | riset.md / kiriman.md |
+| Rudi (marketing) | `seo-distribusi` + aturan SUARA PUBLIK di atas | seo.md, paket unggah |
+| Putri (naskah) | `naskah-viral` §GAYA BICARA + aturan horor di atas | naskah.json, naskah_suara.txt |
+| Kiki (editor) | `produksi-video` + visual di atas | final.mp4, thumbnail.png |
+| Ken | `gerbang-mutu` + cek SUARA PUBLIK, buku besar easter egg, orisinalitas | cek_fakta.md, review.md |
+| Dimas (QC) | audit independen + privasi kiriman + ramah iklan | qc.md |
+Resep format lama Tebe (A "Kamu yang bikin", B "Katanya vs Ternyata") TIDAK dipakai lagi.
+
+## GARIS MERAH
+Naskah, cerita, tokoh, sampul 100% orisinal. Tidak menyalin/menyadur naskah atau cerita channel lain (Nadia Omara, Kelir Malam, Lorong Sebelas, dll.) dan tidak memakai potongan video mereka — yang dipelajari hanya POLA (format, durasi, cara membuka, sistem seri). Tidak mengakali Content ID. Sampul tidak menyesatkan. Setiap video "Tidak dibuat untuk anak-anak". Deskripsi Pendengar Terakhir: "Cerita fiksi. Semua tokoh dan kejadian rekaan." Telepon Masuk: "Diadaptasi dari cerita kiriman penonton dengan izin, nama disamarkan." Tidak ada video tayang tanpa status `disetujui` dari Bos.
