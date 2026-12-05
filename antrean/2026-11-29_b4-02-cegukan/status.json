@@ -131,26 +131,26 @@
   },
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-04T10:18+00:00",
+      "diambil_utc": "2026-12-05T10:17+00:00",
       "video_id": "oaknYr5V9pk",
-      "umur_jam": 118.9,
-      "views": 1645,
+      "umur_jam": 142.9,
+      "views": 1646,
       "likes": 13,
       "komentar": 2,
-      "menit_ditonton": 631,
+      "menit_ditonton": 641,
       "rata_durasi_dtk": 34,
-      "persen_ditonton": 62.25999999999999,
+      "persen_ditonton": 62.49,
       "subscriber_didapat": 1,
       "share": 0
     },
     "tiktok": {
-      "diambil_utc": "2026-12-04T10:18+00:00",
+      "diambil_utc": "2026-12-05T10:17+00:00",
       "platform_id": "7713551116759207175",
-      "umur_jam": 119.0,
-      "views": 7498,
-      "likes": 240,
-      "komentar": 31,
-      "share": 82
+      "umur_jam": 143.0,
+      "views": 8045,
+      "likes": 256,
+      "komentar": 33,
+      "share": 84
     }
   }
 }

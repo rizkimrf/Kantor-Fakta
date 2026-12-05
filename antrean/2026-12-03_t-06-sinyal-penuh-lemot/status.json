@@ -109,13 +109,17 @@
   "terbit": {
     "youtube": {
       "catatan": "unggah manual",
-      "id": "manual",
-      "waktu": "2026-12-04T10:36:03.195Z"
+      "id": "ZNQpBDUn834",
+      "waktu": "2026-12-04T10:36:03.195Z",
+      "url": "https://youtube.com/shorts/ZNQpBDUn834",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "catatan": "unggah manual",
       "id": "manual",
-      "waktu": "2026-12-04T10:33:05.109Z"
+      "waktu": "2026-12-04T10:33:05.109Z",
+      "video_id": "7715395438160923912",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7715395438160923912?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "catatan": "unggah manual",
@@ -126,6 +130,25 @@
       "catatan": "unggah manual",
       "id": "manual",
       "waktu": "2026-12-04T10:30:07.910Z"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-05T10:17+00:00",
+      "video_id": "ZNQpBDUn834",
+      "umur_jam": 23.7,
+      "views": 1480,
+      "likes": 13,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-05T10:17+00:00",
+      "platform_id": "7715395438160923912",
+      "umur_jam": 23.7,
+      "views": 447,
+      "likes": 29,
+      "komentar": 3,
+      "share": 0
     }
   }
 }

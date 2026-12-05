@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "topik": "t 01 pom bensin",
   "dibuat": "2026-12-05T09:52+08:00",
   "format": "shorts",
@@ -109,6 +109,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-05T11:00+08:00",
       "catatan": "review Ken LULUS + QC Dimas PASS (QC ke-2, SHA256 879c8ba3…). Ekor ±5,8 dtk pengecualian Ken. Terkirim ke Kantor Visual; tayang Sab 5 Des 18.30, unggah manual Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-05T11:10+08:00",
+      "catatan": "Setujui Bos dari HP (03:10 UTC), diterapkan Ken sesi 18.17. SHA256 aset video di Kantor Visual = 879c8ba3… = SHA QC PASS Dimas → tidak perlu QC ulang. Unggah manual Bos 4 platform."
     }
   ],
   "video_asset_id": "3baba91e319e66a46eb704571b0e79f2",

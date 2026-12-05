@@ -1,9 +1,10 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-04 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-05 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-02 | Kartu e-toll, kok bisa jalan tanpa baterai? | 0:58 | 114% | 49% | 31% | 0.64 | – | 0:02 Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |
 | 2026-12-01 | Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendi | 8:53 | 103% | 45% | 34% | 0.81 | – | 0:16 Tebe: "Sambil jalan, kamu bakal ngerti cara kerja mal yang tiap wiken  |
 | 2026-11-30 | Eskalator, kok anak tangganya nggak pernah ha | 0:58 | 129% | 92% | 57% | 0.85 | – | 0:02 Tebe: "Kalo kamu naik eskalator, kamu udah nginjek tangga bekas." |
 | 2026-11-29 | Cegukan katanya ada yang ngomongin? Ternyata  | 0:56 | 110% | 62% | 29% | 0.6 | – | 0:06 Tebe: "Bukan." |

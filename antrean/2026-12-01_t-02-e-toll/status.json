@@ -124,18 +124,23 @@
   "catatan_bos": null,
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-04T10:18+00:00",
+      "diambil_utc": "2026-12-05T10:17+00:00",
       "video_id": "hKuN0M6Hhh0",
-      "umur_jam": 48.5,
-      "views": 1180,
+      "umur_jam": 72.5,
+      "views": 1201,
       "likes": 9,
-      "komentar": 0
+      "komentar": 0,
+      "menit_ditonton": 354,
+      "rata_durasi_dtk": 32,
+      "persen_ditonton": 56.61000000000001,
+      "subscriber_didapat": 0,
+      "share": 0
     },
     "tiktok": {
-      "diambil_utc": "2026-12-04T10:18+00:00",
+      "diambil_utc": "2026-12-05T10:17+00:00",
       "platform_id": "7714642517345553672",
-      "umur_jam": 48.4,
-      "views": 766,
+      "umur_jam": 72.4,
+      "views": 778,
       "likes": 46,
       "komentar": 2,
       "share": 6
