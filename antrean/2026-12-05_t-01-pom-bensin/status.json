@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "naskah",
   "topik": "t 01 pom bensin",
   "dibuat": "2026-12-05T09:52+08:00",
   "format": "shorts",
@@ -37,6 +37,18 @@
       "waktu": "2026-12-05T09:52+08:00",
       "siapa": "Ken",
       "teks": "Folder dibuat dari usulan T-01_pom-bensin (disetujui Bos, produksi Sab 5 Des). Menepati janji seri T-06 ('Besok, selang bensin kok tahu tangkinya PENUH?'). Format B 55–75 dtk, Tebe + Nadia, cetakan Shorts. Tayang Sab 5 Des 18.30, unggah manual Bos. Janji seri penutup → token listrik (Min 6 Des)."
+    },
+    {
+      "waktu": "2026-12-05T10:20+08:00",
+      "siapa": "Laras",
+      "teks": "riset.md READY, skor Faktor Ternyata 8/10, 11 klaim (K1-K3, K8, K10 VERIFIED; K4-K7, K9 PARTIALLY_SUPPORTED; K11 FALSE). Catatan: WebFetch semua situs sumber diblokir jaringan, kutipan dari ringkasan pencarian, belum membuka halaman penuh. Koreksi garis besar: yang bergerak diafragma yang melepas kait tuas, bukan hisapan menarik katup langsung. Tahap -> pilih."
+    },
+    {
+      "dari": "pilih",
+      "ke": "naskah",
+      "oleh": "Ken",
+      "waktu": "2026-12-05T10:05+08:00",
+      "catatan": "Rudi: rencana_marketing.md LANJUT + seo.md (judul \"Selang bensin, kok tahu tangki sudah penuh?\"). Janji seri disamakan Ken dengan judul T-03 token listrik. Riset READY (Laras): K1–K3, K8, K10 VERIFIED; sumber hanya dari ringkasan pencarian (situs tak terbuka dari jaringan sesi)."
     }
   ]
 }
