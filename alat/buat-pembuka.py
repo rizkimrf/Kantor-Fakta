@@ -121,21 +121,15 @@ def add(buf, x, start, g=1.0):
     i0 = int(start * SR); n = min(len(x), N - i0)
     if n > 0 and i0 >= 0: buf[i0:i0 + n] += x[:n] * g
 nz = rng.standard_normal(N)
-# dasar: desis radio + dengung lampu (tidak pernah hening)
-fx += bp(nz, 1500, 7000) * 0.018 + np.sin(2 * np.pi * 50 * tt) * 0.010 + lp(nz, 250) * 0.03
-# drone pelan, naik di akhir
-drone = (np.sin(2 * np.pi * 55 * tt) + .5 * np.sin(2 * np.pi * 82.4 * tt + 1)) * (0.6 + .4 * np.sin(2 * np.pi * .15 * tt))
-fx += drone * (0.03 + 0.05 * np.clip((tt - EV["onair"]) / 6, 0, 1)) * (tt < EV["hitam"])
+# latar (hujan, jam, angin, dengung, drone) dari scripts/suasana.py — desis radio tipis saja (Bos 5 Des)
 # dering telepon putar
 ring = (np.sin(2 * np.pi * 900 * tt) + .6 * np.sin(2 * np.pi * 1350 * tt)) * (np.sin(2 * np.pi * 22 * tt) > 0)
-d0 = EV["dering"]; fx += bp(ring, 500, 4000) * 0.22 * (env(d0, d0 + .7, .01, .03) + env(d0 + 1.0, EV["angkat"] - .05, .01, .02))
+d0 = EV["dering"]; fx += bp(ring, 500, 4000) * 0.07 * (env(d0, d0 + .7, .01, .03) + env(d0 + 1.0, EV["angkat"] - .05, .01, .02))
 def klik(g=1.0, f=2500):
     n = int(.08 * SR); x = np.arange(n) / SR
     return (bp(rng.standard_normal(n), 300, f) * np.exp(-x / .012) + np.sin(2 * np.pi * 180 * x) * np.exp(-x / .02)) * g
 add(fx, klik(.9), EV["angkat"]); add(fx, klik(1.0), EV["tutup"])
-fx += bp(nz, 400, 3500) * 0.16 * env(EV["tutup"] + .05, EV["tutup"] + 1.0, .02, .3)
-# desis telepon selama penelepon
-for k in (4, 6): fx += bp(nz, 400, 3200) * 0.05 * env(baris[k]["t0"] - .2, baris[k]["t1"] + .1, .1, .1)
+fx += bp(nz, 400, 3500) * 0.035 * env(EV["tutup"] + .05, EV["tutup"] + .7, .02, .25)
 # pintu berderit
 p0 = EV["pintu"]; n = int(1.1 * SR); x = np.arange(n) / SR
 f = 380 + 160 * np.sin(2 * np.pi * 1.2 * x) + 60 * np.sin(2 * np.pi * 7 * x)
@@ -148,7 +142,7 @@ add(fx, bp(sq, 600, 3000) * 0.05 * np.hanning(n), k0)
 # ON AIR menyala: klak + dentum
 n = int(1.5 * SR); x = np.arange(n) / SR
 add(fx, klik(1.2, 5000), EV["onair"])
-add(fx, (np.sin(2 * np.pi * (55 - 20 * x) * x) * np.exp(-x / .5) + bp(rng.standard_normal(n), 100, 1200) * np.exp(-x / .1) * .5) * .8, EV["onair"] + .02)
+add(fx, bp(rng.standard_normal(n), 100, 1200) * np.exp(-x / .1) * .35, EV["onair"] + .02)
 # kentongan 4 ketukan
 def tok(g=1.0):
     n = int(.6 * SR); x = np.arange(n) / SR
@@ -157,18 +151,29 @@ def tok(g=1.0):
 for j, kt in enumerate(EV["ketuk"]): add(fx, tok(.75 if j < 3 else .6), kt)
 # whoosh pindah adegan
 for s_ in SEG[1:]:
-    add(fx, bp(rng.standard_normal(int(.22 * SR)), 500, 6000) * np.hanning(int(.22 * SR)) * .05, s_[1] - .11)
-# suara tokoh
+    add(fx, bp(rng.standard_normal(int(.22 * SR)), 500, 6000) * np.hanning(int(.22 * SR)) * .025, s_[1] - .11)
+# suara tokoh di panggung stereo + latar per playlist
+sys.path.insert(0, str(R)); from scripts.suasana import Suasana
+PLAYLIST = json.loads((FOLDER / "status.json").read_text()).get("playlist", "pendengar-terakhir")
+sua = Suasana(DUR, PLAYLIST, seed=11)
 for b in baris:
     seg = suara[int(b["cut0"] * SR):int(b["cut1"] * SR)].astype(np.float64)
     fade = min(len(seg) // 4, int(.03 * SR))
     if fade: seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
-    add(vo, seg, b["t0"])
-# ducking efek saat ada suara
-duck = np.convolve((np.abs(vo) > 1e-3).astype(float), np.ones(int(.2 * SR)) / int(.2 * SR), "same")
-mix = vo * 1.0 + fx * (1 - .45 * np.clip(duck * 3, 0, 1))
-mix = mix / (np.max(np.abs(mix)) + 1e-9) * .9
-wf.write(tmp / "mix.wav", SR, (np.stack([mix, mix], 1) * 32767).astype(np.int16))
+    sua.suara(seg, b["t0"], b["siapa"])
+    if b["siapa"] == "penelepon": sua.penelepon(b["t0"] - .15, b["t1"] + .1)
+sua.vo += np.stack([fx, fx], 1)                      # efek kejadian (dering, pintu, kursi, ON AIR, kentongan)
+sua.puncak(EV["onair"])                              # latar ditarik turun + detak jantung sebelum ON AIR menyala
+sua.jeda(baris[12]["t0"] - 1.1, baris[12]["t1"], sisa=.45)
+sua.jeda(DUR - 1.3, DUR + 2, sisa=0.2)
+mix = sua.campur()
+wf.write(tmp / "mix.wav", SR, (mix * 32767).astype(np.int16))
+if "--audio-saja" in sys.argv:   # pakai gambar final.mp4 yang sudah ada, ganti suaranya saja
+    lama = FOLDER / "final.mp4"; baru = tmp / "final.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(lama), "-i", str(tmp / "mix.wav"), "-map", "0:v", "-map", "1:a",
+                    "-af", "acompressor=threshold=-20dB:ratio=3:attack=10:release=200,loudnorm=I=-14:TP=-1.5:LRA=7",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(baru)], check=True)
+    import shutil; shutil.move(str(baru), str(lama)); print("suara diganti:", lama); sys.exit()
 
 # ---------- 5. halaman animasi ----------
 JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text()

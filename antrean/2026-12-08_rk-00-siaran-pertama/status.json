@@ -28,9 +28,14 @@
    "oleh": "Bos (chat)",
    "waktu": "2026-12-05T22:15+08:00",
    "catatan": "Bos: 'saya setuju dengan kontennya, masukan ke kantor visual'. Kartu Siap diunggah manual dibuat; tayang Sel 8 Des 18.30 WITA."
+  },
+  {
+   "waktu": "2026-12-05T22:58+08:00",
+   "siapa": "Kiki",
+   "teks": "Versi 2 atas permintaan Bos: suara diganti ke suasana baru (scripts/suasana.py, pendengar-terakhir, stereo), gambar & suara tokoh sama, tanpa kredit tambahan. Dering diturunkan. -13,9 LUFS. Kartu Kantor Visual diperbarui."
   }
  ],
- "video_asset_id": "130536aff368527ed4dd8522707b2997",
+ "video_asset_id": "400cd242fbc682dc6c3e59fe24bc92b6",
  "thumb_asset_id": "22ec008b87750601cff1359e74fb9a51",
  "terbit": {
   "youtube": {
@@ -45,5 +50,6 @@
   "facebook": {
    "catatan": "unggah manual"
   }
- }
+ },
+ "playlist": "pendengar-terakhir"
 }
