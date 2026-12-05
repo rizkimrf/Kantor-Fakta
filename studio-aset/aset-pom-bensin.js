@@ -15,7 +15,7 @@
  *                                         ukur 0..1 (penggaris khayalan), coret 0..1 (silang merah), warna}. Mulut tangki: POM.mulut(x,s)
  *  penampang(o)                           PENAMPANG BESAR nozel + leher & tangki (dunia 'lab'): jalur menyempit, pipa kecil ke lubang ujung,
  *                                         selaput, kait, tuas, pegas, katup. o:{t, rot, nx, ny, isi(y permukaan), alir, udara, hisap, sorot,
- *                                         sorotSempit, tutup, selaput, kait, tuas, katup, muncrat, busa, rot0}. Titik: POM.tp(o,lx,ly)
+ *                                         sorotSempit, tutup, selaput, kait, tuas, katup, muncrat, busa, rot0, tangkiDX}. Titik: POM.tp(o,lx,ly)
  *  lubangWajah(x,y,s,t,o)                 close-up ujung nozel tampak luar, lubang kecil = mulut berwajah: o:{naik (permukaan 0..1),
  *                                         tahan (menahan napas), pingsan, ciprat, sorot}
  *  pikiranChip(x,y,s,t,o)                 gelembung khayalan Nadia: chip + kabel + lampu kedip, o:{a, letus 0..1}
@@ -153,7 +153,7 @@
     const N = [[-1000, -120], [-330, -120], [-330, 120], [-1000, 120]].map(([a, b]) => tp0(o, a, b));
     const leher = `M${N.map((p) => f1(p[0]) + " " + f1(p[1])).join(" L")}Z`;
     const ujungLeher = tp0(o, -1000, 0);
-    const TK = { x: ujungLeher[0] - 520, y: ujungLeher[1] - 40, w: 900, h: 700 };
+    const TK = { x: ujungLeher[0] - 520 + (o.tangkiDX || 0), y: ujungLeher[1] - 40, w: 900, h: 700 };
     const tangki = `M${f1(TK.x)} ${f1(TK.y + 60)} Q${f1(TK.x)} ${f1(TK.y)} ${f1(TK.x + 60)} ${f1(TK.y)} L${f1(TK.x + TK.w - 60)} ${f1(TK.y)} Q${f1(TK.x + TK.w)} ${f1(TK.y)} ${f1(TK.x + TK.w)} ${f1(TK.y + 60)} L${f1(TK.x + TK.w)} ${f1(TK.y + TK.h - 60)} Q${f1(TK.x + TK.w)} ${f1(TK.y + TK.h)} ${f1(TK.x + TK.w - 60)} ${f1(TK.y + TK.h)} L${f1(TK.x + 60)} ${f1(TK.y + TK.h)} Q${f1(TK.x)} ${f1(TK.y + TK.h)} ${f1(TK.x)} ${f1(TK.y + TK.h - 60)}Z`;
     s += `<path d="${tangki}" fill="${C.MARUN3}" opacity=".9"/><path d="${leher}" fill="${C.MARUN3}" opacity=".9"/>`;
     const lv = o.isi ?? TK.y + TK.h - 120, idc = uid("bb");

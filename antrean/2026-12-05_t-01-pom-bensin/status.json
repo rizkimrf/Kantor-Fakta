@@ -75,6 +75,18 @@
       "waktu": "2026-12-05T12:40+08:00",
       "siapa": "Kiki",
       "teks": "Perbaikan sampul 1 putaran (permintaan Ken, final.mp4 tidak dirender ulang): penampang nozel diperbesar (skala 1,05, sudut -65°) dengan ujung masuk mulut tangki yang utuh terlihat di tengah, bensin hampir menelan lubang kecil (lingkar merah tetap), Tebe kaget di tengah-bawah, teks 'KOK TAHU PENUH?' tetap. Aset: opsi baru tangkiDX di POM.penampang (kompatibel)."
+    },
+    {
+      "waktu": "2026-12-05T13:05+08:00",
+      "siapa": "Kiki",
+      "teks": "Sampul putaran terakhir (arahan Ken): nozel UTUH besar (gagang ±40% lebar) di tengah, corong masuk mulut tangki skuter cutaway kecil (±30% lebar), bensin nyaris menutup lubang kecil (lingkar merah), ledakan klik di tuas, Tebe kaget kiri-bawah (tidak memegang gagang), latar SPBU sore, teks 'KOK TAHU PENUH?' utuh, kanan bawah kosong. Lebih baik dari versi 1, dipakai. final.mp4 tidak dirender ulang."
+    },
+    {
+      "dari": "review",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-05T10:55+08:00",
+      "catatan": "review.md LULUS (cek_video & cek_mulus LULUS, sampul v3 diterima) → QC Dimas."
     }
   ]
 }

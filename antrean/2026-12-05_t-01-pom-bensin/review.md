@@ -5,4 +5,4 @@
 - U5 peragaan persis kalimat: jalur sempit (14 dtk) → lubang tertutup "UDARA STOP" (22) → "TUAS LEPAS, KATUP NUTUP" (27) → klik dini nozel miring + busa (42) → janji token listrik (53). U9/U12: penutup 1 kalimat janji seri + logo, tanpa perintah.
 - Tema oranye/merah tua — beda dari e-toll (hijau) & sinyal (ungu). Set baru SPBU + penampang nozel (aset-pom-bensin.js).
 - Catatan kecil (tidak menghalangi): chip "KATANYA ada sensornya" muncul di frame 0 sebelum Nadia bicara; kantong katup sesekali dekat teks kata kunci 24–29 dtk (masih terbaca); Nadia tidak tampil di inset adegan 3 (diganti chip khayalan putus — tetap sesuai kalimat).
-- Sampul awal lemah (nozel tipis, tangki terpotong) → diperbesar Kiki (lihat riwayat).
+- Sampul: v1 lemah (nozel tipis, tangki terpotong), v2 ditolak (balok kuning), **v3 diterima**: nozel utuh besar + klik di tuas, corong di mulut tangki dengan lingkar merah, Tebe kaget kiri-bawah (beda dari e-toll kanan-bawah & sinyal), kanan bawah bebas teks.

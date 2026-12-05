@@ -211,21 +211,42 @@ window.EFEK=[{t:r2(tKlik0),sfx:'klik',vol:.32},{t:r2(kBukan),sfx:'pop',vol:.25},
 
 // ===================== ISI 7: sampul =====================
 function sampul(){
- const T=1.2;
- let s=X.langit(-400,-1200,2000,2400,T,{suryaX:950,suryaY:200});
- s+=`<g transform="translate(-300 760) scale(.5)">${X.kanopi(-400,3400,T,{tiang:[2900]})}</g>`;
- s+=`<rect x="-400" y="1240" width="2000" height="1200" fill="#C99A7C"/>`;
- // penampang: bensin nyaris menelan lubang di ujung nozel; gagang KLIK (burst tanpa huruf)
- const o={t:T,rot:-28,nx:0,ny:0,isi:400,alir:1,udara:1,tutup:0,sorot:1,muncrat:.4,busa:.6};
- const TX=560,TY=1150,SC=.46;
- s+=`<g transform="translate(${TX} ${TY}) scale(${SC})">${X.penampang(o)}</g>`;
- const W=(lx,ly)=>{const q=X.tp(o,lx,ly);return[TX+SC*q[0],TY+SC*q[1]]};
- const g=W(900,210), h=W(-700,46);
- s+=`<circle cx="${f1(g[0])}" cy="${f1(g[1])}" r="120" fill="${E.kuning}" opacity=".25"/>`;
- for(let i=0;i<12;i++){const a=i/12*Math.PI*2;s+=`<path d="M${f1(g[0]+Math.cos(a)*85)} ${f1(g[1]+Math.sin(a)*85)} L${f1(g[0]+Math.cos(a)*(135+(i%2)*45))} ${f1(g[1]+Math.sin(a)*(135+(i%2)*45))}" stroke="${E.kuning}" stroke-width="18" stroke-linecap="round"/>`}
- s+=`<circle cx="${f1(h[0])}" cy="${f1(h[1])}" r="44" fill="none" stroke="#FF4D5E" stroke-width="12"/>`;
- const p={alisK:1,alisN:1,mataBesar:1,mulutBuka:.85,mulutLebar:.42,senyum:0,tanganK:[86,246],tanganN:[314,246],bentukK:'buka',bentukN:'buka',tekukK:-1,tekukN:1,efek:'kaget',tanda:'!',lihatX:-5,lihatY:-3,kepalaMiring:-8};
- s+=CS.tebeDi(p,700,1720,400,{rot:-6});
+ const T=1.2, HZ=1250;
+ // latar SPBU sore (koordinat layar)
+ let s=X.langit(-200,-400,1500,HZ+400,T,{suryaX:880,suryaY:980});
+ s+=`<g transform="translate(0 ${HZ})">${X.latarKota(-200,1500,T)}</g>`;
+ s+=`<g transform="translate(-120 ${HZ}) scale(.62)">${X.kanopi(-400,2400,T,{tiang:[150,2050],y:-1350})}</g>`;
+ s+=`<rect x="-200" y="${HZ}" width="1500" height="800" fill="#C99A7C"/><rect x="-200" y="${HZ}" width="1500" height="16" fill="#B5876A"/>`;
+ // nozel UTUH besar (gagang ±40% lebar), corong ke kanan-bawah
+ const sN=.42, rot=35, G=[250,700];
+ const a=rot*Math.PI/180, gl=[-1000*sN,100*sN];
+ const O=[G[0]-(gl[0]*Math.cos(a)-gl[1]*Math.sin(a)),G[1]-(gl[0]*Math.sin(a)+gl[1]*Math.cos(a))];
+ const P=(lx,ly)=>X.titikNozel(O[0],O[1],sN,rot,true,lx,ly);
+ const tip=P(-760,0), hole=P(-690,16);
+ const tf=`translate(${f1(O[0])} ${f1(O[1])}) rotate(${rot}) scale(${-sN} ${sN})`;
+ // tangki skuter dipotong (cutaway kecil ±30% lebar) + leher searah corong
+ const TKx=tip[0]-200,TKy=tip[1]+40,TKw=330,TKh=250;
+ const tk=`<rect x="${f1(TKx)}" y="${f1(TKy)}" width="${TKw}" height="${TKh}" rx="34"/>`;
+ const nk=`<g transform="${tf}"><rect x="-930" y="-110" width="420" height="220" rx="20"/></g>`;
+ s+=`<rect x="${f1(TKx-40)}" y="${f1(TKy-30)}" width="${TKw+80}" height="${TKh+70}" rx="50" fill="${XC.SKUTER}"/>`;
+ s+=`<g fill="${XC.MARUN3}">${tk}${nk}</g>`;
+ const lv=hole[1]+22;
+ s+=`<clipPath id="tkS">${tk}${nk}</clipPath><g clip-path="url(#tkS)"><rect x="${f1(TKx-300)}" y="${f1(lv)}" width="900" height="600" fill="${XC.BBM}"/><rect x="${f1(TKx-300)}" y="${f1(lv)}" width="900" height="12" fill="${XC.BBM2}"/>`;
+ for(let i=0;i<7;i++)s+=`<circle cx="${f1(TKx+20+i*48)}" cy="${f1(lv+4)}" r="${12+(i%3)*5}" fill="${E.krem}" opacity=".85"/>`;
+ s+=`</g><g fill="none" stroke="${XC.KUNING2}" stroke-width="8">${tk}</g><g transform="${tf}"><rect x="-930" y="-110" width="420" height="220" rx="20" fill="none" stroke="${XC.KUNING2}" stroke-width="${f1(8/sN)}"/></g>`;
+ // selang keluar kiri-atas
+ const inl=P(1240,0);
+ s+=`<path d="M${f1(inl[0])} ${f1(inl[1])} C${f1(inl[0]-80)} ${f1(inl[1]-60)} -60 640 -120 560" fill="none" stroke="${XC.GELAP}" stroke-width="40" stroke-linecap="round"/>`;
+ s+=X.nozel(O[0],O[1],sN,rot,T,{cermin:true,klik:.08});
+ // lubang kecil di ujung corong + lingkar merah
+ s+=`<circle cx="${f1(hole[0])}" cy="${f1(hole[1])}" r="9" fill="${XC.GELAP}"/><circle cx="${f1(hole[0])}" cy="${f1(hole[1])}" r="46" fill="none" stroke="#FF3B3B" stroke-width="12"/>`;
+ // ledakan klik di tuas (tanpa huruf)
+ const g=P(760,210);
+ s+=`<circle cx="${f1(g[0])}" cy="${f1(g[1])}" r="110" fill="${E.kuning}" opacity=".22"/>`;
+ for(let i=0;i<12;i++){const b=i/12*Math.PI*2;s+=`<path d="M${f1(g[0]+Math.cos(b)*80)} ${f1(g[1]+Math.sin(b)*80)} L${f1(g[0]+Math.cos(b)*(125+(i%2)*40))} ${f1(g[1]+Math.sin(b)*(125+(i%2)*40))}" stroke="${E.kuning}" stroke-width="16" stroke-linecap="round"/>`}
+ // Tebe kaget kiri-bawah
+ const p={alisK:1,alisN:1,mataBesar:1,mulutBuka:.85,mulutLebar:.42,senyum:0,tanganK:[86,246],tanganN:[314,200],bentukK:'buka',bentukN:'buka',tekukK:-1,tekukN:1,efek:'kaget',tanda:'!',lihatX:4,lihatY:-3,kepalaMiring:-6};
+ s+=CS.tebeDi(p,250,1760,400,{});
  const v=CS.dunia(s,{cx:540,cy:960,z:1},'#7A2E3A');
  return v+KS.vinyet(0,.45)+`<div class="abs" style="left:0;width:1080px;top:262px;text-align:center;font:700 160px/0.98 Poppins;letter-spacing:-5px;color:#FFFFFF;-webkit-text-stroke:26px ${E.gelap};paint-order:stroke fill;text-shadow:0 14px 0 rgba(0,0,0,.45)">KOK TAHU<br><span style="color:${E.kuning}">PENUH?</span></div>`}
 
