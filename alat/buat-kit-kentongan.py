@@ -125,13 +125,13 @@ def header_youtube():
     <div style='position:absolute;left:880px;top:540px;width:800px;text-align:center'>
       <span class=onair style='font-size:30px;padding:6px 18px'>ON AIR · 101,3 FM</span>
       <div class=judul style='font-size:112px;line-height:1.05;margin-top:18px'>RADIO<br>KENTONGAN</div>
-      <div class=sub style='font-size:36px;margin-top:14px'>Siaran untuk kamu yang belum tidur.</div>
+      <div class=sub style='font-size:36px;margin-top:14px'>Masih ada yang belum tidur?</div>
     </div>
     <div style='position:absolute;left:0;right:0;top:968px;text-align:center'>
-      <span class=chip style='font-size:27px;padding:9px 24px;margin:0 6px'>Ceritamu Jadi Animasi</span>
-      <span class=chip style='font-size:27px;padding:9px 24px;margin:0 6px'>Misteri Buat Kamu Tebak</span>
-      <span class=chip style='font-size:27px;padding:9px 24px;margin:0 6px'>Kamu Pendengar Terakhir</span>
-      <div class=sub style='font-size:30px;margin-top:22px;color:#EDE6D6;opacity:.85'>Ceritamu kami putar tiap malam · 18.30 WITA</div>
+      <span class=chip style='font-size:27px;padding:9px 24px;margin:0 6px'>Telepon Masuk</span>
+      <span class=chip style='font-size:27px;padding:9px 24px;margin:0 6px'>Belum Terjawab</span>
+      <span class=chip style='font-size:27px;padding:9px 24px;margin:0 6px'>Pendengar Terakhir</span>
+      <div class=sub style='font-size:30px;margin-top:22px;color:#EDE6D6;opacity:.85'>ON AIR tiap malam · 18.30 WITA</div>
     </div>"""
     return w, h, halaman(w, h, isi)
 
@@ -146,7 +146,7 @@ def banner_tiktok():
     <div style='position:absolute;left:1080px;top:170px;width:840px;text-align:center'>
       <span class=onair style='font-size:30px;padding:6px 18px'>ON AIR · 101,3 FM</span>
       <div class=judul style='font-size:116px;line-height:1.05;margin-top:16px'>RADIO<br>KENTONGAN</div>
-      <div class=sub style='font-size:38px;margin-top:14px'>Siaran untuk kamu yang belum tidur.</div>
+      <div class=sub style='font-size:38px;margin-top:14px'>Masih ada yang belum tidur?</div>
     </div>"""
     return w, h, halaman(w, h, isi)
 

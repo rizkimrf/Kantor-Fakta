@@ -4,10 +4,10 @@ Channel Ternyata Begitu diganti total menjadi Radio Kentongan. Tebe dan Nadia TI
 Blueprint lengkap: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD
 
 - Nama: Radio Kentongan · handle @radiokentongan (cadangan @kentonganfm, @siarankentongan)
-- Tagline: "Siaran untuk kamu yang belum tidur." · Frekuensi fiksi 101,3 FM · jam studio selalu macet di 01.13
-- Tiga playlist: Ceritamu Jadi Animasi (CERITAMU #001–#1000 + provinsi) · Misteri Buat Kamu Tebak (MISTERI #01…) · Kamu Pendengar Terakhir (Musim 1, Bagian x/12)
-- **SUDUT PANDANG PENONTON (Bos 5 Des):** semua teks yang dibaca penonton (nama playlist, judul, deskripsi, bio, ajakan, kit) ditulis dari sisi mereka: "kamu", "ceritamu". Contoh benar: "Ceritamu kami ubah jadi animasi". Salah: "Kami membuat animasi dari kiriman pendengar".
-- **Semua cerita berlatar Indonesia** (Bos 5 Des). Kiriman Pendengar hanya dari kiriman asli dengan izin.
+- Tagline: "Masih ada yang belum tidur?" · Frekuensi fiksi 101,3 FM · jam studio selalu macet di 01.13
+- Tiga playlist: **Telepon Masuk** (TELEPON MASUK #001–#1000 + provinsi) · **Belum Terjawab** (BELUM TERJAWAB #01…) · **Pendengar Terakhir** (Musim 1, Bagian x/12)
+- **Semua cerita berlatar Indonesia** (Bos 5 Des). Telepon Masuk hanya dari kiriman asli dengan izin.
+- **SUARA PUBLIK = SIARAN YANG SEDANG BERJALAN (Bos 5 Des 15.50):** semua teks publik (judul, deskripsi, bio, playlist, caption, penutup video, banner) ditulis seolah siaran radio sedang berlangsung dan penonton sudah menjadi pendengarnya. DILARANG ajakan frontal ("kirim ceritamu", "tulis di komentar", "follow", "perhatikan petunjuk") dan DILARANG menyebut strategi (easter egg, cliffhanger, seri, "jangan lewatkan"). Penonton harus ikut terlibat tanpa sadar. Formulir kiriman disebut "saluran telepon studio". Penutup video = kalimat wajar dari dalam siaran (mis. Ratih: "Makasih udah nelpon. Line masih kebuka.").
 
 ## Tokoh — SET B "Kampung Hangat" (dipilih Bos 5 Des 2026)
 Gambar: `studio-aset/tokoh-kentongan-alt.js` → `TOKOH_ALT.B.*`; Penelepon: `studio-aset/tokoh-kentongan.js` → `TOKOH_RK.penelepon`.
@@ -32,22 +32,22 @@ logo-ikon-1000.png · header-youtube-2560x1440.png · banner-tiktok-3000x1200.pn
 
 ## Deskripsi channel YouTube
 ```
-Buat kamu yang belum tidur.
+Radio Kentongan, 101,3 FM.
+Siaran tiap malam dari studio kecil di ujung pasar.
 
-Pernah ngalamin kejadian seram yang sampai sekarang belum bisa kamu jelaskan? Ceritain ke kami. Ceritamu kami ubah jadi animasi dan kami putar di Radio Kentongan 101,3 FM.
+Kak Ratih membacakan cerita-cerita yang masuk lewat telepon studio. Kadang dari kampung sebelah, kadang dari kota yang jauh. Kadang dari seseorang yang ternyata sedang mendengarkan juga.
 
-- Ceritamu Jadi Animasi: kisah seram dari kamu dan pendengar lain di seluruh Indonesia.
-- Misteri Buat Kamu Tebak: kejadian nyata di Indonesia yang belum terjawab. Tulis tebakanmu di komentar.
-- Kamu Pendengar Terakhir: cerita bersambung tentang siaran yang tidak seharusnya kamu dengar. Perhatikan latarnya, petunjuknya sering sudah muncul dari awal.
+Lampu ON AIR menyala jam 18.30 WITA.
+Kalau malam ini kamu masih terjaga, berarti kita ada di frekuensi yang sama.
 
-Tiap malam jam 18.30 WITA ada cerita baru buat kamu.
-Kirim ceritamu lewat link di bawah. Namamu kami samarkan.
+Saluran telepon studio:
+[link formulir]
 
-Tokoh di channel ini fiksi. Cerita kiriman diadaptasi dengan izin pengirimnya.
+Tokoh di siaran ini rekaan. Cerita yang masuk lewat telepon diputar dengan izin peneleponnya, dan nama mereka tidak pernah kami sebut.
 ```
-Bio TikTok/Instagram: `Punya cerita seram? Ceritamu kami ubah jadi animasi. Kirim lewat link.`
+Bio TikTok/Instagram: `Masih ada yang belum tidur? 101,3 FM. Telepon studio di bawah.`
 
 ## Deskripsi playlist
-- **Ceritamu Jadi Animasi:** Kejadian seram yang kamu alami, kami ubah jadi animasi. Dari kampungmu, kosmu, sampai jalan pulangmu. Namamu tetap kami samarkan.
-- **Misteri Buat Kamu Tebak:** Kejadian nyata di Indonesia yang sampai sekarang belum terjawab. Lihat petunjuknya, lalu tulis tebakanmu di komentar.
-- **Kamu Pendengar Terakhir:** Malam itu kamu menyetel 101,3 FM, dan kamu mendengar siaran yang tidak seharusnya kamu dengar. Tonton berurutan, petunjuknya tersembunyi sejak episode pertama.
+- **Telepon Masuk:** Cerita yang masuk ke studio lewat telepon, dari berbagai kota di Indonesia. Nama penelepon tidak pernah disebut.
+- **Belum Terjawab:** Kejadian yang benar-benar terjadi di Indonesia. Sampai sekarang belum ada yang bisa menjelaskannya.
+- **Pendengar Terakhir:** Malam itu ada telepon masuk jam 01.13. Sejak itu, siaran Radio Kentongan tidak pernah sama lagi.
