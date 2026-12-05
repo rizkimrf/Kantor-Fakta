@@ -1,13 +1,13 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Kantor Ternyata Begitu</title>
+<title>Kantor Radio Kentongan</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* Tata letak: gedung kantor berpotongan vertikal (satu lantai = satu ruangan) di atas, panel kendali Bos di bawah. Satu tampilan malam-biru yang disengaja. */
 :root{
-  --bg:#141C2B; --panel:#1C2638; --panel2:#243149; --garis:#33425E;
-  --teks:#EEF1F6; --redup:#A9B4C8; --kuning:#FFC93C; --teal:#2BA6A6; --merah:#E58A78; --hijau:#7BC79A;
+  --bg:#0B1A21; --panel:#13282F; --panel2:#1B3640; --garis:#284752;
+  --teks:#EDE6D6; --redup:#9FB4BA; --kuning:#E8913A; --teal:#2F8F8A; --merah:#E2566A; --hijau:#7BC79A; --onair:#D7263D;
   --f-judul:'Poppins',system-ui,sans-serif; --f-teks:'Inter',system-ui,sans-serif;
   color-scheme:dark;
 }
@@ -15,7 +15,16 @@ body{background:var(--bg);color:var(--teks);font-family:var(--f-teks);font-size:
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
 .bungkus{max-width:560px;margin:0 auto;padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px));padding-block:0 40px}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;align-items:center;gap:10px;padding-block:10px;border-bottom:1px solid var(--garis)}
-.logo{width:34px;height:34px;border-radius:50%;background:var(--kuning);color:#1E1E1E;display:grid;place-items:center;font:700 22px/1 var(--f-judul);border:2px solid #1E1E1E;flex:none}
+.logo{width:34px;height:34px;border-radius:50%;background:var(--onair);color:#fff;display:grid;place-items:center;font:700 10px/1 var(--f-judul);box-shadow:0 0 14px rgba(215,38,61,.55);flex:none}
+.nav{position:sticky;top:calc(55px + env(safe-area-inset-top,0px));z-index:4;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav button{flex:none;border-radius:20px;padding:8px 14px;font-size:14px;background:var(--panel)}
+.nav button[aria-pressed="true"]{background:var(--kuning);border-color:var(--kuning);color:#1A1208}
+.nav sup{font-size:11px;margin-left:4px;background:var(--onair);color:#fff;border-radius:10px;padding:0 6px}
+[data-tab][hidden]{display:none!important}
+.tim{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.tim div{background:var(--panel);border-radius:10px;padding:8px 10px;font-size:13px}
+.tim b{display:block;font-size:14px}
 header h1{font:700 16px/1.15 var(--f-judul);margin:0}
 header small{display:block;font:500 12px var(--f-teks);color:var(--redup)}
 .live{margin-left:auto;display:flex;align-items:center;gap:6px;font:600 12px var(--f-teks);color:var(--redup);white-space:nowrap}
@@ -26,12 +35,8 @@ header small{display:block;font:500 12px var(--f-teks);color:var(--redup)}
 .status b{color:var(--teks)}
 .adegan{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--garis);background:#0F1624}
 canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
-@media (min-width:960px){
-  .bungkus{max-width:1320px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:22px;align-items:start}
-  .bungkus>header{grid-column:1 / -1}
-  .bungkus>*{grid-column:2}
-  .bungkus>.adegan{grid-column:1;grid-row:2 / span 30;position:sticky;top:calc(64px + env(safe-area-inset-top,0px));margin-top:10px}
-}
+@media (min-width:960px){.bungkus{max-width:720px}}
+
 .kendali{position:absolute;right:8px;bottom:8px;display:flex;gap:6px}
 .kendali button{padding:7px 11px;font-size:14px;border-radius:10px;background:rgba(20,28,43,.82);border-color:rgba(255,255,255,.18)}
 .angka{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}
@@ -50,7 +55,7 @@ video{width:100%;max-height:60vh;border-radius:10px;background:#000;display:bloc
 a.tombol{display:inline-block;text-decoration:none;font:600 14px var(--f-teks);border-radius:10px;border:1px solid var(--garis);background:var(--panel2);color:var(--teks);padding:10px 14px}
 button{font:600 14px var(--f-teks);border-radius:10px;border:1px solid var(--garis);background:var(--panel2);color:var(--teks);padding:10px 14px;cursor:pointer}
 button:focus-visible,textarea:focus-visible{outline:2px solid var(--kuning);outline-offset:2px}
-button.ya{background:var(--kuning);color:#1E1E1E;border-color:var(--kuning)}
+button.ya{background:var(--kuning);color:#1A1208;border-color:var(--kuning)}
 button.tidak{background:transparent;border-color:var(--merah);color:var(--merah)}
 button[disabled]{opacity:.5}
 .chip{padding:7px 11px;font-size:13px;border-radius:20px}
@@ -89,64 +94,53 @@ table.ab{width:100%;border-collapse:collapse;font-size:12px}table.ab th,table.ab
 
 <div class="bungkus">
   <header>
-    <div class="logo" aria-hidden="true">?</div>
-    <div><h1>Kantor Ternyata Begitu</h1><small>Ken · Laras · Putri · Rudi · Kiki</small></div>
+    <div class="logo" aria-hidden="true">ON<br>AIR</div>
+    <div><h1>Kantor Radio Kentongan</h1><small>101,3 FM · siaran tiap malam</small></div>
     <div class="live mati" id="live"><i></i><span id="jam">--.--</span></div>
   </header>
 
-  <div class="status" id="status">Menghubungkan ke kantor…</div>
-
-  <div class="adegan"><canvas id="kanvas" aria-label="Kantor 3D Ternyata Begitu dengan lima karyawan"></canvas>
-    <div class="kendali"><button onclick="putar(-1)" aria-label="Putar kiri">⟲</button><button onclick="putar(1)" aria-label="Putar kanan">⟳</button><button onclick="zum(1.35)" aria-label="Perbesar">＋</button><button onclick="zum(1/1.35)" aria-label="Perkecil">－</button><button onclick="lihatSemua()">Semua</button></div></div>
-  <div class="catatan">Geser ke samping untuk memutar kantor. Ketuk karyawan atau ruangan untuk mendekat.</div>
-
   <div class="angka">
-    <div><b id="aTunggu">0</b><span>Menunggu Bos</span></div>
-    <div><b id="aProses">0</b><span>Dikerjakan</span></div>
+    <div><b id="aPerdana">-</b><span id="lPerdana">menuju tayang</span></div>
+    <div><b id="aTunggu">0</b><span>Perlu keputusan</span></div>
+    <div><b id="aManual">0</b><span>Siap diunggah</span></div>
     <div><b id="aStok">0</b><span>Stok (hari)</span></div>
-    <div><b id="aIde">0</b><span>Bank ide</span></div>
   </div>
 
-  <section>
-    <h2>Laporan & perbaikan <span class="hit" id="hLap">-</span></h2>
+  <nav class="nav" id="nav" aria-label="Menu kantor"></nav>
+  <div class="status" id="status" hidden></div>
+
+  <section data-tab="kantor">
+    <div class="adegan"><canvas id="kanvas" aria-label="Kantor 3D Radio Kentongan dan tim"></canvas>
+      <div class="kendali"><button onclick="putar(-1)" aria-label="Putar kiri">⟲</button><button onclick="putar(1)" aria-label="Putar kanan">⟳</button><button onclick="zum(1.35)" aria-label="Perbesar">＋</button><button onclick="zum(1/1.35)" aria-label="Perkecil">－</button><button onclick="lihatSemua()">Semua</button></div></div>
+    <div class="tim" id="tim"></div>
+  </section>
+
+  <section data-tab="keputusan" hidden>
+    <div id="tinjau"></div>
+  </section>
+
+  <section data-tab="unggah" hidden>
+    <div id="manualBos"></div>
+  </section>
+
+  <section data-tab="produksi" hidden>
+    <div id="papan"></div>
+  </section>
+
+  <section data-tab="laporan" hidden>
     <div class="kartu">
       <div class="tab" role="tablist" id="tabLap"></div>
       <div id="isiLap"></div>
       <div class="catatan" id="lapWaktu"></div>
     </div>
+    <h2 style="margin-top:16px">Rapor video <span class="hit" id="hRapor">-</span></h2>
+    <div id="rapor"><div class="kosong">Belum ada data.</div></div>
   </section>
 
-  <section>
-    <h2>Rapor konten <span class="hit" id="hRapor">-</span></h2>
-    <div id="rapor"><div class="kosong">Rapor muncul setelah sesi 18.17 menarik data YouTube, TikTok &amp; Instagram.</div></div>
-  </section>
-
-  <section>
-    <h2>Perlu disetujui Bos <span class="hit" id="hTinjau">0</span></h2>
-    <div id="tinjau"></div>
-  </section>
-
-  <section>
-    <h2>Siap diunggah manual <span class="hit" id="hManual">0</span></h2>
-    <div id="manualBos"></div>
-  </section>
-
-  <section>
-    <h2>Papan produksi <span class="hit" id="hPapan">0</span></h2>
-    <div id="papan"></div>
-  </section>
-
-  <section>
-    <h2>Aktivitas terbaru</h2>
-    <ul class="log" id="log"></ul>
-  </section>
-
-  <section>
-    <h2>Pesan ke Ken</h2>
+  <section data-tab="pesan" hidden>
     <div class="kartu">
-      <label for="teksPesan" class="meta">Ditampung di sini, lalu dikerjakan Ken saat sesi berikutnya dibuka di claude.ai/code.</label>
-      <textarea id="teksPesan" placeholder="Mis. Minta Laras cari 5 fakta soal laut Indonesia"></textarea>
-      <div class="baris"><button class="ya" id="kirimPesan">Kirim pesan</button></div>
+      <textarea id="teksPesan" aria-label="Pesan untuk Ken" placeholder="Tulis pesan untuk Ken…"></textarea>
+      <div class="baris"><button class="ya" id="kirimPesan">Kirim</button></div>
       <ul class="log" id="daftarPesan"></ul>
     </div>
   </section>
@@ -283,12 +277,12 @@ function bangun(){
   payung(18.3, 9.9, "#F58A7A"); payung(18.6, 13, "#2BA6A6"); B(STATIS, 12, 0, 13.4, 1.6, .4, .5, "#B98A5A"); B(STATIS, 12, .4, 13.62, 1.6, .4, .08, "#8A6A4A");
   for (const [x, z] of [[10, 9], [20, 9], [10, 14], [20, 14], [15, 8.9]]) lampuTaman(x, z);
   for (const [x, z] of [[10.3, 12], [19.9, 11.3], [16.6, 14]]) tanaman(x, z, 1.1);
-  // patung "?" ikon channel
-  B(STATIS, 15.9, 0, 13.6, .7, .3, .7, "#F2ECE1"); Sf(STATIS, 15.9, .8, 13.6, .5, "#FFC93C", {e:true}); Tx(STATIS, 15.9, .8, 13.6, "?", .7, "#1E1E1E");
+  // tugu kentongan + lampu ON AIR (ikon channel)
+  B(STATIS, 15.9, 0, 13.6, .8, .3, .8, "#2B3446"); B(STATIS, 15.9, .3, 13.6, .42, 1.3, .42, "#C9A24A"); B(STATIS, 15.9, .55, 13.37, .1, .8, .02, "#1E1E1E"); Sf(STATIS, 15.9, 1.85, 13.6, .2, "#D7263D", {e:true}); LAMPU.push([15.9, 13.6, 1.6]);
   // --- luar: pohon, gerbang, papan nama
   for (const [x, z, s] of [[-3, 2, 1.3], [-4, 12, 1.1], [-3, 21, 1.4], [33.5, 3, 1.2], [34, 13, 1.4], [33, 21, 1.1], [6, -4, 1.2], [24, -4.5, 1.3], [8, 26.5, 1.2], [22, 27, 1.1]]) pohon(x, z, s);
   B(STATIS, 12.4, 0, 23.4, .4, 1.7, .4, "#3A4356"); B(STATIS, 17.6, 0, 23.4, .4, 1.7, .4, "#3A4356"); B(STATIS, 15, 1.7, 23.4, 5.8, .9, .3, "#1E2533");
-  Tx(STATIS, 15, 2.15, 23.6, "TERNYATA BEGITU", .4, "#FFC93C"); datar(13.4, 23.4, 16.6, 28, "#CFC7B4");
+  Tx(STATIS, 15, 2.15, 23.6, "RADIO KENTONGAN 101,3", .36, "#E8913A"); datar(13.4, 23.4, 16.6, 28, "#CFC7B4");
   for (const x of [11, 19]) lampuTaman(x, 24.2);
 }
 
@@ -483,9 +477,9 @@ function kartuManual(x){
   const tombol = (x.manual || []).map(pl => { const p = PAKET[id][pl] || {}; const ada = SUDAH[id + "_" + pl];
     return `<div style="margin-top:10px"><b>${NAMA_PLAT[pl] || esc(pl)}</b> ${ada ? '<span class="pill hijau">sudah diunggah</span>' : ""}
       <div class="baris">${p.judul ? `<button onclick="salinPaket('${id}','${pl}','judul')">Salin judul</button>` : ""}<button onclick="salinPaket('${id}','${pl}','${p.deskripsi ? "deskripsi" : "caption"}')">Salin ${p.deskripsi ? "deskripsi" : "caption"}</button>${ada ? "" : `<button class="ya" onclick="tandaiUnggah('${id}','${esc(x.folder)}','${pl}')">Sudah saya unggah</button>`}</div></div>`; }).join("");
-  return `<div class="kartu"><div class="vjudul">${esc(x.judul || x.folder)}</div><div class="meta">Jadwal tayang: ${esc(x.jadwal_teks || "-")}</div>
+  return `<div class="kartu"><div class="vjudul">${esc(x.judul || x.folder)}</div><div class="meta">Tayang ${esc(x.jadwal_teks || "-")}</div>
     ${x.video_url ? `<video controls playsinline preload="metadata" src="${esc(x.video_url)}"></video><div class="baris">${(x.video_bagian || []).length ? `<button class="ya" onclick="unduhBagian('${id}','${esc(x.folder)}.mp4')">Unduh video ASLI (${x.video_bagian.length} bagian${x.video_mb ? ", ±" + esc(x.video_mb) + " MB" : ""})</button>` : `<button onclick="unduhVideo('${esc(x.video_url)}','${esc(x.folder)}.mp4')">Unduh video</button>`}${x.thumb_url ? `<button onclick="unduhVideo('${esc(x.thumb_url)}','${esc(x.folder)}-sampul.png')">Unduh sampul</button>` : ""}</div>` : `<div class="kosong">Video belum diunggah ke halaman ini.</div>`}
-    ${tombol}<p class="meta" style="margin-top:8px">${(x.video_bagian || []).length ? "Pemutar di atas = pratinjau ringan; tombol kuning mengunduh file ASLI 1080p untuk diunggah. " : ""}YouTube kadang memilih gambar lain sebagai sampul: unduh sampul lalu pilih/unggah di YouTube (Edit → Thumbnail). Label "konten AI" wajib dinyalakan.${x.komentar_sematan ? `</p><div class="baris"><button onclick="salinTeks(KOMEN['${id}'])">Salin komentar tersemat</button></div><p class="meta">` : ""}</p></div>`;
+    ${tombol}${x.komentar_sematan ? `<div class="baris"><button onclick="salinTeks(KOMEN['${id}'])">Salin komentar tersemat</button></div>` : ""}<p class="meta" style="margin-top:8px">Nyalakan label konten AI · atur "Tidak dibuat untuk anak-anak".</p></div>`;
 }
 async function unduhVideo(url, nama){
   const dl = await claude.use("downloads"); if (!dl){ toast("Unduh belum tersedia di tampilan ini. Buka dari aplikasi Claude atau browser."); return; }
@@ -508,7 +502,7 @@ function salinPaket(id, pl, kunci){ const t = ((PAKET[id] || {})[pl] || {})[kunc
 const SUDAH = {};
 async function tandaiUnggah(id, folder, pl){
   if (!db){ toast("Belum terhubung ke penyimpanan kantor."); return; }
-  try { await db.collection("unggah_manual").doc(id + "_" + pl).set({folder, platform:pl, waktu:new Date().toISOString(), diproses:false}); SUDAH[id + "_" + pl] = true; renderPanel(); toast("Dicatat. Rudi akan memperbarui statusnya."); }
+  try { await db.collection("unggah_manual").doc(id + "_" + pl).set({folder, platform:pl, waktu:new Date().toISOString(), diproses:false}); SUDAH[id + "_" + pl] = true; renderPanel(); toast("Dicatat."); }
   catch(e){ toast("Gagal menyimpan, coba lagi."); }
 }
 /* ================== PANEL BOS ================== */
@@ -517,68 +511,73 @@ function relatif(iso){ if (!iso) return "belum pernah"; const s = (Date.now() - 
 function idDoc(folder){ return String(folder).replace(/[^A-Za-z0-9_-]/g, "-").slice(0, 120); }
 const PILIHAN_TOLAK = [["naskah","Perbaiki naskah"],["visual","Ganti visual"],["suara","Suara ulang"],["rakit","Rakit ulang"],["thumbnail","Thumbnail baru"],["tunda","Tunda dulu"]];
 const DRAF = {};
+const PERDANA = Date.UTC(2026, 11, 10, 10, 30); // Kam 10 Des 2026 18.30 WITA
+const TABS = [["kantor","Kantor"],["keputusan","Keputusan"],["unggah","Upload"],["produksi","Produksi"],["laporan","Laporan"],["pesan","Pesan"]];
+let TAB = "kantor"; try { TAB = localStorage.getItem("tabRK") || "kantor"; } catch(_){}
+function gantiMenu(t){ TAB = t; try { localStorage.setItem("tabRK", t); } catch(_){}
+  document.querySelectorAll("[data-tab]").forEach(el => el.hidden = el.dataset.tab !== t); renderNav(); if (t === "kantor") tata(); scrollTo({top:0}); }
+let BADGE = {};
+function renderNav(){ document.getElementById("nav").innerHTML = TABS.map(([k, n]) => `<button aria-pressed="${TAB === k}" onclick="gantiMenu('${k}')">${n}${BADGE[k] ? `<sup>${BADGE[k]}</sup>` : ""}</button>`).join(""); }
+function usulanMenunggu(u){ return u.status === "menunggu" || u.status === "usulan"; }
 function renderPanel(){
   const v = DATA.video || [];
   const tunggu = v.filter(x => x.tahap === "menunggu_persetujuan");
-  const proses = v.filter(x => !["menunggu_persetujuan","disetujui","terjadwal","tayang","ditunda"].includes(x.tahap));
-  document.getElementById("aTunggu").textContent = tunggu.length;
-  document.getElementById("aProses").textContent = proses.length;
-  document.getElementById("aStok").textContent = DATA.stokHari ?? 0;
-  document.getElementById("aIde").textContent = DATA.bankIde ?? 0;
-  document.getElementById("hTinjau").textContent = tunggu.length + ((USULAN && USULAN.daftar) || []).filter(u => u.status === "menunggu" && !KEP_IDE[idDoc(u.id)]).length;
-  document.getElementById("hPapan").textContent = v.length;
-  const st = document.getElementById("status");
-  if (!terhubung) st.innerHTML = db === false ? "Penyimpanan kantor tidak tersedia di tampilan ini. Buka halaman ini dari akun Claude Anda." : "Menghubungkan ke kantor…";
-  else if (!DATA.diperbarui) st.innerHTML = "<b>Belum ada laporan dari Ken.</b> Laporan muncul di sini setelah sesi berikutnya di claude.ai/code.";
-  else st.innerHTML = `<b>Laporan Ken</b> · ${relatif(DATA.diperbarui)} (${jamTeks(DATA.diperbarui)} WITA)${DATA.ringkasan ? "<br>" + esc(DATA.ringkasan) : ""}`;
-  // tinjau
-  const el = document.getElementById("tinjau");
-  // Kartu unggah manual juga muncul segera setelah Bos menekan Setujui (tanpa menunggu sesi kantor berikutnya)
+  const ide = ((USULAN && USULAN.daftar) || []).filter(u => usulanMenunggu(u) && !KEP_IDE[idDoc(u.id)]);
   const manual = v.filter(x => (["disetujui","terjadwal"].includes(x.tahap) || (KEPUTUSAN[idDoc(x.folder)] || {}).aksi === "setujui") && (x.manual || []).length);
-  let isi = blokUsulan() + (tunggu.length ? tunggu.map(x => kartuTinjau(x)).join("") : `<div class="kosong">Belum ada video yang menunggu persetujuan. Video yang lolos review Ken muncul di sini lengkap dengan pemutarnya.</div>`);
-  el.innerHTML = isi;
-  document.getElementById("hManual").textContent = manual.length;
-  document.getElementById("manualBos").innerHTML = manual.length ? manual.map(x => kartuManual(x)).join("") : `<div class="kosong">Belum ada video yang perlu diunggah manual. Video yang Bos setujui untuk unggah manual muncul di sini lengkap dengan tombol unduh & salin teks.</div>`;
+  const sisa = PERDANA - Date.now();
+  document.getElementById("aPerdana").textContent = sisa > 0 ? (sisa > 86400000 ? Math.floor(sisa / 86400000) + " hari" : Math.ceil(sisa / 3600000) + " jam") : "ON AIR";
+  document.getElementById("lPerdana").textContent = sisa > 0 ? "menuju tayang perdana" : "sudah tayang";
+  document.getElementById("aTunggu").textContent = tunggu.length + ide.length;
+  document.getElementById("aManual").textContent = manual.filter(x => (x.manual || []).some(pl => !SUDAH[idDoc(x.folder) + "_" + pl])).length;
+  document.getElementById("aStok").textContent = DATA.stokHari ?? 0;
+  BADGE = {keputusan: tunggu.length + ide.length, unggah: manual.filter(x => (x.manual || []).some(pl => !SUDAH[idDoc(x.folder) + "_" + pl])).length}; renderNav();
+  const st = document.getElementById("status");
+  if (db === false){ st.hidden = false; st.textContent = "Buka halaman ini dari akun Claude Bos supaya data kantor tampil."; }
+  else if (DATA.ringkasan){ st.hidden = false; st.innerHTML = `<b>Ken:</b> ${esc(DATA.ringkasan)} <span class="meta">· ${relatif(DATA.diperbarui)}</span>`; }
+  else st.hidden = true;
+  // tim
+  document.getElementById("tim").innerHTML = Object.keys(TIM).concat(["dimas"]).map(k => { const p = TIM[k] || {nama:"Dimas", peran:"QC"}, a = infoAgen(k);
+    return `<div><b>${p.nama}</b><span class="meta">${p.peran}${a.status === "kerja" && a.tugas ? " · " + esc(a.tugas) : a.status === "kerja" ? " · bekerja" : ""}</span></div>`; }).join("");
+  // keputusan
+  document.getElementById("tinjau").innerHTML = blokUsulan() + (tunggu.length ? `<h2 style="margin-top:14px">Video menunggu persetujuan</h2>` + tunggu.map(x => kartuTinjau(x)).join("") : "")
+    + (!tunggu.length && !((USULAN && USULAN.daftar) || []).length ? `<div class="kosong">Tidak ada yang perlu diputuskan.</div>` : "");
+  // upload
+  document.getElementById("manualBos").innerHTML = manual.length ? manual.map(x => kartuManual(x)).join("") : `<div class="kosong">Belum ada video yang siap diunggah.</div>`;
   // papan
   const pp = document.getElementById("papan");
-  if (!v.length) pp.innerHTML = `<div class="kosong">Belum ada video di antrean. Mulai dengan perintah <b>/isi-bank-ide 20</b> lalu <b>/video-baru 2</b>.</div>`;
+  if (!v.length) pp.innerHTML = `<div class="kosong">Belum ada video di produksi.</div>`;
   else pp.innerHTML = v.map(x => { const i = TAHAP.indexOf(x.tahap);
-    return `<div class="kartu"><div class="vjudul">${esc(x.judul || x.folder)}</div><div class="meta">${esc(x.format || "")} · ${esc(x.folder)}</div>
+    return `<div class="kartu"><div class="vjudul">${esc(x.judul || x.folder)}</div>
       <div style="margin-top:6px"><span class="pill ${x.tahap === "menunggu_persetujuan" ? "kuning" : x.tahap === "tayang" || x.tahap === "terjadwal" ? "hijau" : x.masalah ? "merah" : ""}">${NAMA_TAHAP[x.tahap] || esc(x.tahap)}</span>${x.masalah ? ` <span class="pill merah">${esc(x.masalah)}</span>` : ""}</div>
       <div class="alur">${TAHAP.map((t, j) => `<i class="${j < i ? "ok" : j === i ? "kini" : ""}"></i>`).join("")}</div></div>`; }).join("");
-  // log
-  const lg = document.getElementById("log"); const L = (DATA.log || []).slice(0, 15);
-  lg.innerHTML = L.length ? L.map(l => `<li><time>${jamTeks(l.waktu)}</time><b>${esc(l.siapa || "")}</b> ${esc(l.teks || "")}</li>`).join("") : `<li class="meta">Belum ada aktivitas.</li>`;
   renderPesan();
 }
 // ===== Usulan konten: Bos memilih ide SEBELUM produksi (perintah Bos 29 Nov 2026) =====
 function blokUsulan(){
   const L = ((USULAN && USULAN.daftar) || []).slice().sort((a, b) => String(a.produksi).localeCompare(String(b.produksi)));
   if (!L.length) return "";
-  const belum = L.filter(u => u.status === "menunggu" && !KEP_IDE[u.id]).length;
-  return `<h3 style="margin:4px 0 6px">Usulan konten — pilih yang diproduksi (${belum} menunggu)</h3>
-    <p class="meta" style="margin:0 0 8px">Ide yang Bos tolak diganti tim dengan ide baru di sesi berikutnya. Ide yang belum diputuskan sampai jam produksi tidak dibuat (slot memakai cadangan yang sudah disetujui).</p>` + L.map(kartuIde).join("") + `<h3 style="margin:18px 0 6px">Video menunggu persetujuan</h3>`;
+  return `<h2>Usulan cerita</h2>` + L.filter(u => !["ditolak", "tayang"].includes(u.status)).map(kartuIde).join("");
 }
 function kartuIde(u){
   const id = idDoc(u.id), k = KEP_IDE[id], d = DRAF_IDE[id] || (DRAF_IDE[id] = {tolak:false, catatan:""});
-  const pillSt = {menunggu:["kuning","Menunggu Bos"], disetujui:["hijau","Disetujui · masuk produksi"], ditolak:["merah","Ditolak · dicarikan pengganti"], cadangan:["","Cadangan"], dibuat:["hijau","Sudah diproduksi"]}[u.status] || ["", u.status || ""];
+  const pillSt = {usulan:["kuning","Menunggu Bos"], menunggu:["kuning","Menunggu Bos"], disetujui:["hijau","Disetujui · masuk produksi"], ditolak:["merah","Ditolak · dicarikan pengganti"], cadangan:["","Cadangan"], dibuat:["hijau","Sudah diproduksi"]}[u.status] || ["", u.status || ""];
   let aksi;
-  if (k && !k.diproses) aksi = `<p><span class="pill ${k.aksi === "setuju" ? "hijau" : "merah"}">${k.aksi === "setuju" ? "Bos: produksi" : "Bos: tolak"}</span> <span class="meta">dicatat, diproses tim di sesi berikutnya</span></p><div class="baris"><button onclick="batalIde('${id}')">Batalkan</button></div>`;
-  else if (u.status !== "menunggu" && u.status !== "cadangan") aksi = "";
-  else if (d.tolak) aksi = `<label class="meta" for="ci-${id}" style="display:block;margin-top:6px">Kenapa ditolak? (membantu tim mencari pengganti)</label><textarea id="ci-${id}" oninput="DRAF_IDE['${id}'].catatan=this.value" placeholder="Mis. kurang menarik, terlalu mirip video lain">${esc(d.catatan)}</textarea>
+  if (k && !k.diproses) aksi = `<p><span class="pill ${k.aksi === "setuju" ? "hijau" : "merah"}">${k.aksi === "setuju" ? "Diproduksi" : "Ditolak"}</span></p><div class="baris"><button onclick="batalIde('${id}')">Batalkan</button></div>`;
+  else if (!usulanMenunggu(u) && u.status !== "cadangan") aksi = "";
+  else if (d.tolak) aksi = `<label class="meta" for="ci-${id}" style="display:block;margin-top:6px">Alasan (opsional)</label><textarea id="ci-${id}" oninput="DRAF_IDE['${id}'].catatan=this.value" placeholder="Mis. kurang seram">${esc(d.catatan)}</textarea>
       <div class="baris"><button class="tidak" onclick="putuskanIde('${id}','tolak')">Tolak & minta pengganti</button><button onclick="DRAF_IDE['${id}'].tolak=false;renderPanel()">Batal</button></div>`;
   else aksi = `<div class="baris"><button class="ya" onclick="putuskanIde('${id}','setuju')">Produksi</button><button class="tidak" onclick="DRAF_IDE['${id}'].tolak=true;renderPanel()">Tolak</button></div>`;
   const gb = Array.isArray(u.garis_besar) ? `<ol style="margin:6px 0 6px 18px;padding:0">${u.garis_besar.map(g => `<li>${esc(g)}</li>`).join("")}</ol>` : `<p>${esc(u.garis_besar || "")}</p>`;
   return `<div class="kartu"><div class="vjudul">${esc(u.judul)}</div>
-    <div class="meta">${esc(u.format || "")} · produksi ${esc(u.produksi || "-")} · tayang ${esc(u.tayang || "-")}${u.ganti ? " · pengganti untuk: " + esc(u.ganti) : ""}</div>
+    <div class="meta">Tayang ${esc(u.tayang || "-")}</div>
     <div style="margin-top:6px"><span class="pill ${pillSt[0]}">${esc(pillSt[1])}</span></div>${gb}
-    <p class="meta"><b>Kenapa dibuat:</b> ${esc(u.alasan || "")}</p>${u.catatan_ken ? `<p class="meta">${esc(u.catatan_ken)}</p>` : ""}${aksi}</div>`;
+    ${aksi}</div>`;
 }
 async function putuskanIde(id, aksi){
   if (!db){ toast("Belum terhubung ke penyimpanan kantor."); return; }
   const u = ((USULAN && USULAN.daftar) || []).find(x => idDoc(x.id) === id) || {};
   try { await db.collection("keputusan_ide").doc(id).set({id:u.id || id, judul:u.judul || "", aksi, catatan:aksi === "tolak" ? (DRAF_IDE[id].catatan || "").slice(0, 500) : "", waktu:new Date().toISOString(), diproses:false});
-    DRAF_IDE[id] = {tolak:false, catatan:""}; toast(aksi === "setuju" ? "Dicatat: ide ini diproduksi." : "Ditolak. Tim mencarikan ide pengganti.");
+    DRAF_IDE[id] = {tolak:false, catatan:""}; toast(aksi === "setuju" ? "Masuk produksi." : "Ditolak. Tim siapkan pengganti.");
   } catch(e){ toast(e && e.code === "invalid_argument" ? "Anda tidak punya izin menulis di kantor ini." : "Gagal menyimpan, coba lagi."); }
 }
 async function batalIde(id){ try { await db.collection("keputusan_ide").doc(id).delete(); toast("Keputusan dibatalkan."); } catch(e){ toast("Gagal membatalkan."); } }
@@ -592,26 +591,26 @@ function renderRapor(){
   document.getElementById("hRapor").textContent = V.filter(v => v.nilai === "juara").length + " juara";
   const warna = {juara:"hijau", "rata-rata":"", lemah:"merah", baru:"kuning"};
   const kep = (RAPOR.keputusan || []).map(k => `<li><b>${esc(k.teks)}</b>${k.bukti ? `<div class="meta">${esc(k.bukti)}</div>` : ""}</li>`).join("");
-  el.innerHTML = `${kep ? `<div class="kartu"><div class="vjudul">Keputusan dari data</div><ol style="margin:6px 0 0 18px;padding:0">${kep}</ol></div>` : ""}
-    <div class="kartu"><div class="meta">Median channel: ${fmt(m.persen_ditonton, "%")} ditonton · ${fmt(m.subs_per_1000)} subscriber/1.000 views · ${fmt(m.views)} views YouTube · data ${jamTeks(RAPOR.diperbarui)} WITA</div>
+  el.innerHTML = `${kep ? `<div class="kartu"><div class="vjudul">Yang diubah dari data</div><ol style="margin:6px 0 0 18px;padding:0">${kep}</ol></div>` : ""}
+    <div class="kartu"><div class="meta">Rata-rata: ${fmt(m.persen_ditonton, "%")} ditonton · ${fmt(m.views)} views</div>
     <div style="overflow-x:auto;margin-top:8px"><table style="width:100%;border-collapse:collapse;font-size:13px">
       <tr style="text-align:left"><th>Video</th><th>Nilai</th><th>YT views</th><th>% ditonton</th><th>Subs/1rb</th><th>TikTok</th><th>IG</th><th>FB</th></tr>
       ${V.slice(0, 20).map(v => `<tr style="border-top:1px solid var(--garis,#3333)"><td style="padding:6px 6px 6px 0">${esc((v.judul || "").slice(0, 48))}${v.diiklankan ? ' <span class="pill kuning">iklan</span>' : ""}</td>
         <td><span class="pill ${warna[v.nilai] || ""}" title="${esc(v.alasan || "")}">${esc(v.nilai || "")}</span></td><td>${fmt(v.yt.views)}</td><td>${fmt(v.yt.persen_ditonton, "%")}</td>
         <td>${fmt(v.yt.subs_per_1000)}</td><td>${fmt(v.tiktok.views)}</td><td>${fmt((v.instagram || {}).views)}</td><td>${fmt((v.facebook || {}).views)}</td></tr>`).join("")}
-    </table></div><p class="meta" style="margin-top:6px">Kolom TikTok/IG/FB = views. Nilai = % ditonton YouTube (bobot 60%) + subscriber per 1.000 views (40%) dibanding median. Juara ≥ 1,2× median · lemah < 0,9×. Video &lt; 24 jam belum dinilai.</p></div>`;
+    </table></div></div>`;
 }
 function kartuTinjau(x){
   const id = idDoc(x.folder), k = KEPUTUSAN[id], d = DRAF[id] || (DRAF[id] = {mode:null, pilihan:[], catatan:""});
   let aksi;
-  if (k && !k.diproses) aksi = `<p><span class="pill ${k.aksi === "setujui" ? "hijau" : "merah"}">${k.aksi === "setujui" ? "Disetujui Bos" : "Ditolak Bos"}</span> <span class="meta">menunggu diproses Ken</span></p>
+  if (k && !k.diproses) aksi = `<p><span class="pill ${k.aksi === "setujui" ? "hijau" : "merah"}">${k.aksi === "setujui" ? "Disetujui Bos" : "Ditolak Bos"}</span> </p>
       <div class="baris"><button onclick="batalKeputusan('${id}')">Batalkan keputusan</button></div>`;
-  else if (d.mode === "setujui") aksi = `<p>Setujui video ini untuk diupload dan dijadwalkan Rudi?</p><div class="baris"><button class="ya" onclick="putuskan('${id}','setujui')">Ya, setujui</button><button onclick="mode('${id}',null)">Batal</button></div>`;
+  else if (d.mode === "setujui") aksi = `<p>Setujui video ini?</p><div class="baris"><button class="ya" onclick="putuskan('${id}','setujui')">Ya, setujui</button><button onclick="mode('${id}',null)">Batal</button></div>`;
   else if (d.mode === "tolak") aksi = `<p class="meta">Apa yang perlu diperbaiki?</p><div class="baris">${PILIHAN_TOLAK.map(([v, n]) => `<button class="chip" aria-pressed="${d.pilihan.includes(v)}" onclick="pilih('${id}','${v}')">${n}</button>`).join("")}</div>
-      <label class="meta" for="cat-${id}" style="display:block;margin-top:8px">Catatan untuk tim</label><textarea id="cat-${id}" oninput="DRAF['${id}'].catatan=this.value" placeholder="Mis. hook kurang nendang, suara terlalu cepat">${esc(d.catatan)}</textarea>
+      <label class="meta" for="cat-${id}" style="display:block;margin-top:8px">Catatan untuk tim</label><textarea id="cat-${id}" oninput="DRAF['${id}'].catatan=this.value" placeholder="Mis. bagian seramnya kurang terasa">${esc(d.catatan)}</textarea>
       <div class="baris"><button class="tidak" onclick="putuskan('${id}','tolak')" ${d.pilihan.length || d.catatan ? "" : "disabled"}>Kirim penolakan</button><button onclick="mode('${id}',null)">Batal</button></div>`;
   else aksi = `<div class="baris"><button class="ya" onclick="mode('${id}','setujui')">Setujui</button><button class="tidak" onclick="mode('${id}','tolak')">Tolak / minta revisi</button></div>`;
-  return `<div class="kartu" data-folder="${esc(x.folder)}"><div class="vjudul">${esc(x.judul || x.folder)}</div><div class="meta">${esc(x.format || "")}${x.skor ? " · skor naskah " + esc(x.skor) : ""}${x.durasi ? " · " + esc(x.durasi) : ""}</div>
+  return `<div class="kartu" data-folder="${esc(x.folder)}"><div class="vjudul">${esc(x.judul || x.folder)}</div><div class="meta">${esc(x.durasi || "")}</div>
     ${x.video_url ? `<video controls playsinline preload="metadata" src="${esc(x.video_url)}" ${x.thumb_url ? `poster="${esc(x.thumb_url)}"` : ""}></video>` : x.thumb_url ? `<img src="${esc(x.thumb_url)}" alt="Thumbnail ${esc(x.judul || "")}" style="border-radius:10px;margin:8px 0">` : `<div class="kosong" style="margin:8px 0">Video belum diunggah ke halaman ini.</div>`}
     ${x.review ? `<div class="meta">Catatan Ken: ${esc(x.review)}</div>` : ""}${aksi}</div>`;
 }
@@ -621,18 +620,18 @@ async function putuskan(id, aksi){
   if (!db){ toast("Belum terhubung ke penyimpanan kantor."); return; }
   const v = (DATA.video || []).find(x => idDoc(x.folder) === id), d = DRAF[id];
   try { await db.collection("keputusan").doc(id).set({folder:v ? v.folder : id, judul:v ? (v.judul || "") : "", aksi, pilihan:aksi === "tolak" ? d.pilihan.slice() : [], catatan:aksi === "tolak" ? (d.catatan || "") : "", waktu:new Date().toISOString(), diproses:false});
-    DRAF[id] = {mode:null, pilihan:[], catatan:""}; toast(aksi === "setujui" ? "Disetujui. Rudi akan mengupload di sesi berikutnya." : "Penolakan terkirim ke tim.");
+    DRAF[id] = {mode:null, pilihan:[], catatan:""}; toast(aksi === "setujui" ? "Disetujui." : "Catatan terkirim ke tim.");
   } catch(e){ toast(e && e.code === "invalid_argument" ? "Anda tidak punya izin menulis di kantor ini." : "Gagal menyimpan, coba lagi."); }
 }
 async function batalKeputusan(id){ try { await db.collection("keputusan").doc(id).delete(); toast("Keputusan dibatalkan."); } catch(e){ toast("Gagal membatalkan."); } }
 function renderPesan(){
   const ul = document.getElementById("daftarPesan");
-  ul.innerHTML = PESAN.slice(0, 6).map(p => `<li><time>${jamTeks(p.waktu)}</time>${esc(p.teks)} <span class="pill ${p.diproses ? "hijau" : "kuning"}">${p.diproses ? "dikerjakan" : "menunggu sesi"}</span></li>`).join("");
+  ul.innerHTML = PESAN.slice(0, 6).map(p => `<li><time>${jamTeks(p.waktu)}</time>${esc(p.teks)} <span class="pill ${p.diproses ? "hijau" : "kuning"}">${p.diproses ? "dibaca" : "terkirim"}</span></li>`).join("");
 }
 document.getElementById("kirimPesan").addEventListener("click", async () => {
   const el = document.getElementById("teksPesan"), t = el.value.trim(); if (!t) return;
   if (!db){ toast("Belum terhubung ke penyimpanan kantor."); return; }
-  try { await db.collection("pesan").add({teks:t.slice(0, 1000), waktu:new Date().toISOString(), diproses:false}); el.value = ""; toast("Pesan disimpan untuk Ken."); }
+  try { await db.collection("pesan").add({teks:t.slice(0, 1000), waktu:new Date().toISOString(), diproses:false}); el.value = ""; toast("Terkirim ke Ken."); }
   catch(e){ toast("Gagal mengirim pesan."); }
 });
 
@@ -640,22 +639,22 @@ document.getElementById("kirimPesan").addEventListener("click", async () => {
 /* ================== LAPORAN & PERBAIKAN ================== */
 let LAP = null, TAB_LAP = "fokus";
 try { TAB_LAP = localStorage.getItem("tabLap") || "fokus"; } catch(_){}
-const TABS_LAP = [["fokus","Fokus sekarang"],["harus","Harus diperbaiki"],["sudah","Sudah dikerjakan"],["angka","Angka & target"]];
+const TABS_LAP = [["fokus","Fokus"],["harus","Perbaikan"],["sudah","Selesai"],["angka","Angka"]];
 function gantiTab(t){ TAB_LAP = t; try { localStorage.setItem("tabLap", t); } catch(_){} renderLaporan(); }
 function daftarLap(arr, kosong, fn){ return (arr && arr.length) ? `<ul class="lap">${arr.map(fn).join("")}</ul>` : `<div class="kosong">${kosong}</div>`; }
 function renderLaporan(){
   document.getElementById("tabLap").innerHTML = TABS_LAP.map(([k, n]) => `<button class="chip" role="tab" aria-pressed="${TAB_LAP === k}" onclick="gantiTab('${k}')">${n}</button>`).join("");
   const el = document.getElementById("isiLap"), L = LAP || {};
-  document.getElementById("hLap").textContent = (L.harus || []).filter(x => !x.selesai).length + " perbaikan";
-  document.getElementById("lapWaktu").textContent = L.diperbarui ? `Diperbarui Rudi & Ken ${relatif(L.diperbarui)} (${jamTeks(L.diperbarui)} WITA). Data dari YouTube dulu, TikTok & Instagram sebagai jaring.` : "";
-  if (!LAP){ el.innerHTML = `<div class="kosong">Laporan marketing muncul di sini setelah sesi berikutnya (evaluasi harian 17.47, laporan mingguan Senin pagi).</div>`; return; }
+  
+  document.getElementById("lapWaktu").textContent = L.diperbarui ? `Diperbarui ${relatif(L.diperbarui)}` : "";
+  if (!LAP){ el.innerHTML = `<div class="kosong">Belum ada laporan.</div>`; return; }
   if (TAB_LAP === "fokus"){
-    el.innerHTML = `${L.ringkasan ? `<p style="margin-top:0">${esc(L.ringkasan)}</p>` : ""}<div class="meta" style="margin-bottom:4px">Langkah yang dipakai tim untuk produksi berikutnya</div>`
-      + daftarLap(L.fokus, "Belum ada langkah.", (x, i) => `<li><b>${i + 1}.</b> ${esc(x.teks || x)}${x.ukur ? `<div class="meta">Diukur dari: ${esc(x.ukur)}</div>` : ""}</li>`)
+    el.innerHTML = `${L.ringkasan ? `<p style="margin-top:0">${esc(L.ringkasan)}</p>` : ""}`
+      + daftarLap(L.fokus, "Belum ada langkah.", (x, i) => `<li><b>${i + 1}.</b> ${esc(x.teks || x)}${""}</li>`)
       + (L.mingguan ? `<div class="meta" style="margin:12px 0 4px">Laporan mingguan ${esc(L.mingguan.tanggal || "")}</div>` + daftarLap(L.mingguan.poin, "-", x => `<li>${esc(x)}</li>`) : "");
   } else if (TAB_LAP === "harus"){
     const a = (L.harus || []).filter(x => !x.selesai).sort((p, q) => (p.prioritas || 9) - (q.prioritas || 9));
-    el.innerHTML = daftarLap(a, "Tidak ada perbaikan yang menunggu.", x => `<li><span class="pill ${x.prioritas === 1 ? "merah" : x.prioritas === 2 ? "kuning" : ""}">P${esc(x.prioritas || 3)}</span> ${esc(x.teks)}${x.alasan ? `<div class="meta">Kenapa: ${esc(x.alasan)}</div>` : ""}${x.pemilik ? `<div class="meta">Dikerjakan: ${esc(x.pemilik)}</div>` : ""}</li>`);
+    el.innerHTML = daftarLap(a, "Tidak ada perbaikan yang menunggu.", x => `<li><span class="pill ${x.prioritas === 1 ? "merah" : x.prioritas === 2 ? "kuning" : ""}">P${esc(x.prioritas || 3)}</span> ${esc(x.teks)}${x.alasan ? `<div class="meta">Kenapa: ${esc(x.alasan)}</div>` : ""}</li>`);
   } else if (TAB_LAP === "sudah"){
     const a = (L.sudah || []).slice().sort((p, q) => String(q.tanggal).localeCompare(String(p.tanggal)));
     el.innerHTML = daftarLap(a, "Belum ada catatan.", x => `<li><span class="tgl">${esc(x.tanggal || "")}</span>${esc(x.teks)}${x.hasil ? `<div class="meta">Hasil: ${esc(x.hasil)}</div>` : `<div class="meta">Hasil: menunggu data</div>`}</li>`);
@@ -683,7 +682,7 @@ async function hubungkan(){
   db.collection("pesan").orderBy("waktu", "desc").limit(10).onSnapshot(q => { PESAN = q.docs.map(x => x.data()); renderPesan(); }, () => {});
 }
 function jam(){ const m = waktuWITA(); document.getElementById("jam").textContent = String(Math.floor(m / 60)).padStart(2, "0") + "." + String(m % 60).padStart(2, "0") + " WITA"; }
-tata(); addEventListener("resize", tata); jam(); setInterval(jam, 20000); renderPanel(); renderLaporan(); requestAnimationFrame(frame);
+tata(); addEventListener("resize", tata); jam(); setInterval(jam, 20000); renderPanel(); renderLaporan(); gantiMenu(TAB); requestAnimationFrame(frame); setInterval(renderPanel, 60000);
 if (window.claude && claude.use) hubungkan(); else { db = false; renderPanel(); }
 </script>
 

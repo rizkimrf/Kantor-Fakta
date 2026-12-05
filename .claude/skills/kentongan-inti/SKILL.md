@@ -27,7 +27,7 @@ Hantu tidak pernah jadi tokoh tetap dan hampir tidak pernah tampil utuh (siluet,
 | **Telepon Masuk** | `telepon-masuk` | cerita kiriman penonton dibacakan Ratih seperti telepon masuk, lalu diperankan | TELEPON MASUK #001 + provinsi |
 | **Belum Terjawab** | `belum-terjawab` | misteri nyata di Indonesia yang belum terpecahkan; Dodi menelusuri, Ratih bertanya | BELUM TERJAWAB #01 |
 | **Pendengar Terakhir** | `pendengar-terakhir` | cerita bersambung buatan sendiri tentang rahasia studio (Musim 1 = 12 bagian, alur di blueprint) | Pendengar Terakhir 1/12 |
-- **Telepon Masuk HANYA dari kiriman asli** (formulir "saluran telepon studio") dengan izin adaptasi; `status.json` `izin_penelepon: true`. Tidak pernah mengarang kiriman. Sebelum ada kiriman, slotnya diisi Pendengar Terakhir. Nama & tempat yang bisa mengenali orang disamarkan.
+- **Telepon Masuk HANYA dari kiriman asli** (DM ke akun YouTube/TikTok/Instagram — Bos 5 Des: tanpa formulir; tim membalas DM untuk minta izin adaptasi & penyamaran nama, izin dicatat di kiriman.md) dengan izin adaptasi; `status.json` `izin_penelepon: true`. Tidak pernah mengarang kiriman. Sebelum ada kiriman, slotnya diisi Pendengar Terakhir. Nama & tempat yang bisa mengenali orang disamarkan.
 - **Belum Terjawab** = alur fakta biasa: riset READY + tabel klaim, min 2 sumber kredibel, tanpa menuduh orang hidup, korban dihormati, tanpa foto asli korban.
 
 ## SUARA PUBLIK = SIARAN YANG SEDANG BERJALAN (Bos 5 Des) — WAJIB
@@ -35,7 +35,7 @@ Semua teks yang dibaca/didengar penonton (judul, deskripsi, caption, bio, playli
 - DILARANG ajakan frontal: "kirim ceritamu", "tulis di komentar", "follow/subscribe/like", "tonton sampai habis", "jangan lewatkan part berikutnya".
 - DILARANG menyebut strategi: easter egg, cliffhanger, petunjuk tersembunyi, seri, "perhatikan latarnya".
 - Benar: "Kalau malam ini kamu masih terjaga, berarti kita ada di frekuensi yang sama." · Penutup: RATIH: "Makasih udah nelpon. Line masih kebuka." · Belum Terjawab: "Sampai sekarang, belum ada yang tahu bunyi itu datang dari mana."
-- Formulir kiriman selalu disebut "saluran telepon studio".
+- Kiriman cerita lewat DM; di teks publik disebut "telepon ke studio" (mis. "Telepon studio lewat DM.").
 
 ## Aturan naskah horor (Shorts 100–130 kata, ≤ 58 dtk, `scripts/cek_standar.py` LULUS)
 1. Kalimat pendek; satu kalimat satu gambar. Kalimat pertama ≤ 12 kata dan sudah ganjil (tanpa salam).

@@ -49,7 +49,7 @@ Tetap wajib: riset READY + tabel klaim (Belum Terjawab), izin penelepon (Telepon
 | Tahap | Dikerjakan | Hasil |
 |---|---|---|
 | `usulan` | Rudi + Laras → **Bos** | kartu di Kantor Visual (`kantor/usulan`). Hanya yang Bos tekan "Produksi" boleh dibuat. |
-| `ide` | riset | Belum Terjawab: `riset.md` (tabel klaim, READY). Telepon Masuk: `kiriman.md` (cerita asli + izin). Pendengar Terakhir: `rencana_bagian.md` dari `data/easter_egg.json`. |
+| `ide` | riset | Belum Terjawab: `riset.md` (tabel klaim, READY). Telepon Masuk: `kiriman.md` (cerita asli dari DM + izin pengirim; DM diteruskan Bos lewat menu Pesan Kantor Visual atau tangkapan layar). Pendengar Terakhir: `rencana_bagian.md` dari `data/easter_egg.json`. |
 | `pilih` | marketing | `rencana_marketing.md` + `seo.md` (judul gaya siaran, tanda episode, caption, arahan suara) |
 | `naskah` | copywriting | `naskah.json` (format_resep, latar, pembicara, easter_egg) + `naskah_suara.txt` (awalan RATIH:/DODI:/NEK IJAH:/UPIK:/PENELEPON:) |
 | `cek_fakta` | **manajer** | `cek_fakta.md`: fakta (Belum Terjawab), SUARA PUBLIK, aturan horor, orisinalitas, easter egg → `produksi` atau kembali ke `naskah` |

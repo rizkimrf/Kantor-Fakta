@@ -7,7 +7,7 @@ Blueprint lengkap: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD
 - Tagline: "Masih ada yang belum tidur?" · Frekuensi fiksi 101,3 FM · jam studio selalu macet di 01.13
 - Tiga playlist: **Telepon Masuk** (TELEPON MASUK #001–#1000 + provinsi) · **Belum Terjawab** (BELUM TERJAWAB #01…) · **Pendengar Terakhir** (Musim 1, Bagian x/12)
 - **Semua cerita berlatar Indonesia** (Bos 5 Des). Telepon Masuk hanya dari kiriman asli dengan izin.
-- **SUARA PUBLIK = SIARAN YANG SEDANG BERJALAN (Bos 5 Des 15.50):** semua teks publik (judul, deskripsi, bio, playlist, caption, penutup video, banner) ditulis seolah siaran radio sedang berlangsung dan penonton sudah menjadi pendengarnya. DILARANG ajakan frontal ("kirim ceritamu", "tulis di komentar", "follow", "perhatikan petunjuk") dan DILARANG menyebut strategi (easter egg, cliffhanger, seri, "jangan lewatkan"). Penonton harus ikut terlibat tanpa sadar. Formulir kiriman disebut "saluran telepon studio". Penutup video = kalimat wajar dari dalam siaran (mis. Ratih: "Makasih udah nelpon. Line masih kebuka.").
+- **SUARA PUBLIK = SIARAN YANG SEDANG BERJALAN (Bos 5 Des 15.50):** semua teks publik (judul, deskripsi, bio, playlist, caption, penutup video, banner) ditulis seolah siaran radio sedang berlangsung dan penonton sudah menjadi pendengarnya. DILARANG ajakan frontal ("kirim ceritamu", "tulis di komentar", "follow", "perhatikan petunjuk") dan DILARANG menyebut strategi (easter egg, cliffhanger, seri, "jangan lewatkan"). Penonton harus ikut terlibat tanpa sadar. Cerita penonton masuk lewat DM (Bos 5 Des: tanpa formulir), di teks publik disebut "telepon ke studio". Penutup video = kalimat wajar dari dalam siaran (mis. Ratih: "Makasih udah nelpon. Line masih kebuka.").
 
 ## Tokoh — SET B "Kampung Hangat" (dipilih Bos 5 Des 2026)
 Gambar: `studio-aset/tokoh-kentongan-alt.js` → `TOKOH_ALT.B.*`; Penelepon: `studio-aset/tokoh-kentongan.js` → `TOKOH_RK.penelepon`.
@@ -40,12 +40,11 @@ Kak Ratih membacakan cerita-cerita yang masuk lewat telepon studio. Kadang dari 
 Lampu ON AIR menyala jam 18.30 WITA.
 Kalau malam ini kamu masih terjaga, berarti kita ada di frekuensi yang sama.
 
-Saluran telepon studio:
-[link formulir]
+Telepon ke studio lewat DM.
 
 Tokoh di siaran ini rekaan. Cerita yang masuk lewat telepon diputar dengan izin peneleponnya, dan nama mereka tidak pernah kami sebut.
 ```
-Bio TikTok/Instagram: `Masih ada yang belum tidur? 101,3 FM. Telepon studio di bawah.`
+Bio TikTok/Instagram: `Masih ada yang belum tidur? 101,3 FM. Telepon studio lewat DM.`
 
 ## Deskripsi playlist
 - **Telepon Masuk:** Cerita yang masuk ke studio lewat telepon, dari berbagai kota di Indonesia. Nama penelepon tidak pernah disebut.
