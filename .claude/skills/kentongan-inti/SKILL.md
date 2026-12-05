@@ -59,7 +59,15 @@ Setiap kalimat penting diberi tag emosi di depannya (tag tidak ikut terbaca/terh
 | Penelepon 01.13 | `[whispers]` atau `[flat]` + efek telepon otomatis | sangat lambat |
 - Minimal 4 tag per Shorts dan wajib ada minimal 1 `[whispers]` sebelum puncak dan 1 tag kaget/takut di puncak (dicek `cek_standar.py` H8).
 - Tempo: narasi biasa sedang; bagian merinding lebih lambat dengan "..." ; puncak cepat & pendek.
-- Volume akhir -14 LUFS dengan kompresi ringan supaya bisikan tetap jelas di HP (LRA ≤ 6). Jeda narasi tidak pernah hening total: isi hujan/dengung lampu/desis radio.
+- Volume akhir -14 LUFS dengan kompresi ringan supaya bisikan tetap jelas di HP (LRA ≤ 6). Jeda narasi tidak pernah hening total: isi hujan/dengung lampu/jam (lihat SUASANA SUARA).
+
+## SUASANA SUARA (Bos 5 Des malam) — wajib di semua video
+Bos: desis/frekuensi radio jangan dominan; suasana harus mencekam tapi nyaman, penonton terasa duduk **di samping** tokoh. Pakai `scripts/suasana.py` (kelas `Suasana`), jangan bikin efek latar sendiri dari nol.
+- **Desis radio** hanya tipis (-46 dB relatif suara) + desis telepon HANYA saat Penelepon bicara (`s.penelepon`). Tidak ada lagi bunyi mencari frekuensi panjang.
+- **Latar per playlist** (`playlist=`): Pendengar Terakhir = hujan di atap seng, detak jam dinding, dengung lampu, angin jendela, derit kayu & guntur jauh sesekali · Telepon Masuk = malam kampung penelepon: jangkrik, kodok sawah, angin, kentongan ronda jauh · Belum Terjawab = ruangan sepi, detak jam lebih jelas, drone rendah, denyut pelan.
+- **Stereo, bukan mono:** tokoh diletakkan kiri/kanan (`POSISI`), latar lebar, gema ruang kecil samar — rasa "ikut duduk di studio". Penelepon di tengah, kering, lewat telepon.
+- Latar 16–25 dB di bawah suara tokoh dan mengalah saat tokoh bicara; **puncak** pakai `s.puncak(t)` (latar ditarik turun, detak jantung, dentum rendah); jeda pakai `s.jeda()` — tidak pernah hening total.
+- Contoh dengar: `aset/brand-rk/contoh-suasana.mp4`. Akhir: loudnorm -14 LUFS.
 
 ## Aturan naskah horor (`scripts/cek_standar.py` LULUS)
 1. Kalimat pendek; satu kalimat satu gambar. Kalimat pertama ≤ 12 kata dan sudah ganjil (tanpa salam).
