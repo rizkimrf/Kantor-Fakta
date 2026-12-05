@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "topik": "t 01 pom bensin",
   "dibuat": "2026-12-05T09:52+08:00",
   "format": "shorts",
@@ -97,6 +97,22 @@
       "waktu": "2026-12-05T14:00+08:00",
       "siapa": "Kiki",
       "teks": "Revisi QC Dimas REVISI-1 (putaran ke-2, tanpa kredit baru): 6 jeda narasi dirapatkan (asli disimpan audio/narasi_asli.mp3 + waktu_kata_asli.json, waktu_kata.json digeser), render ulang 53,5 dtk 15,0 MB. 'lubang' mulai ±5,53 dtk (waveform), diam akhir ±0,25 dtk, logo ±0,5 dtk, ekor setelah jawaban terakhir ±5,8 dtk (pengecualian Ken). cek_standar LULUS (D2 2,26), cek_mulus LULUS, cek_video LULUS. Gerak ditambah di adegan Nadia (gelembung melayang, Nadia bergoyang, kamera) & 'ketipu' (lubang oleng, Tebe ketawa bergoyang). Sampul: bodi skuter + jok terangkat + roda di sekitar tangki. Perlu QC ulang (SHA baru)."
+    },
+    {
+      "waktu": "2026-12-05T14:20+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ke-2: PASS (qc.md, SHA 879c8ba3…). cek_standar LULUS (2,26 kata/dtk), cek_mulus LULUS, 'lubang' 5,53 dtk, ekor ±6,1 dtk = pengecualian Ken, label AI di paket_unggah.md, T-03 besok terjadwal. Tahap tidak diubah."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-05T11:00+08:00",
+      "catatan": "review Ken LULUS + QC Dimas PASS (QC ke-2, SHA256 879c8ba3…). Ekor ±5,8 dtk pengecualian Ken. Terkirim ke Kantor Visual; tayang Sab 5 Des 18.30, unggah manual Bos."
     }
-  ]
+  ],
+  "video_asset_id": "3baba91e319e66a46eb704571b0e79f2",
+  "video_url": "/_blob/3baba91e319e66a46eb704571b0e79f2",
+  "thumb_asset_id": "675d32e9a40fce447d4e54e90ef610a9",
+  "thumb_url": "/_blob/675d32e9a40fce447d4e54e90ef610a9"
 }
