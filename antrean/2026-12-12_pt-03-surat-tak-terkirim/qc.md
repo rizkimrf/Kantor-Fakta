@@ -1,0 +1,16 @@
+Hasil: PASS
+SHA256: ae736518b0d822dfb5fad852605ad109a24be38d7448ed03d454c5ad2025ef76 (PASS hanya untuk render ini; render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 17 hari) · QC Dimas 6 Des 2026 · fiksi Pendengar Terakhir, tanpa klaim fakta
+Bukti dicek sendiri: cek_mulus LULUS · cek_standar LULUS (154 kata, 14 tag emosi) · 1080x1920 30 fps 65,5 dtk · cropdetect 1963/1963 frame crop=1080:1920 (tanpa bingkai hitam) · freezedetect & silencedetect bersih (jeda 60,7 dtk tidak hening) · mpdecimate tanpa frame dobel · -13,9 LUFS, LRA 4,1.
+Frame dicek: lembar tiap 3 dtk, 3 dtk pertama (4 fps), close-up 10–12,6 / 24,6–27 / 52–54,4 / 60,5–65,5 dtk (7,5 fps).
+Standar Bos 6 Des: (1) tanpa bar ✔ (2) tanpa glitch; statis di 63,3 dtk sengaja & singkat ✔ (3) label + garis warna per tokoh, satu pembicara per kotak, tebal & terbaca ✔ (4) close-up tiap benda: jam 10,4 (1,8 dtk, 01.13) · gudang/surat 13,4 · kunci 21,6 · lentera 25,2 (1,6 dtk, 1979) · karung POS 31,6 & 36,1 · amplop 37,3 · amplop belakang 01.13 46,9 · sobekan 52,5 (1,4 dtk) · amplop 59,9 · cap pos 13 DES 61,5 ✔ (5) riser/dentum/detak/guntur + ekspresi takut di bagian tegang; momen konde lembut tidak bocor ✔
+Ramah iklan: tanpa hantu tampil, tanpa darah/kata kasar; Upik takut, tidak terluka ✔. Orisinal (dunia & tokoh sendiri) ✔. Aset digambar kode + suasana.py sintetis + suara Bos ✔.
+Kesinambungan: membayar pertanyaan Bagian 2 (sobekan 01.13 = tulisan amplop), menanam E04 (1979 di lentera, tidak disebut), sesuai alur 3 di data/easter_egg.json; tidak bertentangan dengan Laila hilang 7 th lalu (umur radio tidak disebut) ✔. Cap pos 13 DES = "besok" pas dengan tayang 12 Des.
+SUARA PUBLIK seo.md/unggah.json: tanpa ajakan frontal, tanpa menyebut easter egg/cliffhanger/seri; "Cerita fiksi. Semua tokoh dan kejadian rekaan." ✔. Label AI true, untuk_anak false ✔. Sampul amplop + BELUM TERKIRIM = isi video, tidak menyesatkan ✔.
+CQS (diagnostik, BUKAN syarat lulus): akurasi 19/20 fiksi konsisten dgn dunia · ide 13/15 kantor pos→surat bertanggal besok segar · naskah 21/25 teror naik rapi, ada kerancuan "semalam" · visual 16/20 close-up lengkap, frame 0 statis · kemasan 12/15 sampul jelas tapi tanpa wajah/emosi · teknis 5/5.
+Catatan (tidak menghalangi PASS, perbaiki di bagian berikut/cetakan):
+1. Naskah "semalam" dobel: Nek "semalam ada yang nelpon" (malam Bagian 1) & Ratih "sobekan log semalam" (malam Bagian 2) — tidak mungkin keduanya "semalam". Bagian 4 tetapkan garis waktu malam di rencana_bagian. (Putri/Laras)
+2. Frame 0–3 dtk: eksterior gedung hampir diam, kotak subtitle kosong di frame 0. Untuk berikutnya buka dengan kilat/guntur atau kata pertama sudah tampil di frame 0. (Kiki)
+3. Close-up lentera 25,2–26,8 dtk: latar eksterior (jendela, KANTOR POS) tembus lewat badan lentera; kunci 21,6 dtk di atas gumpalan cokelat yang kurang terbaca sebagai telapak/konde. Beri latar gelap sendiri untuk close-up benda. (Kiki)
+4. Warna label Nek Ijah (emas) & Kak Ratih (oranye) mirip di layar HP; geser Nek ke hijau zaitun/krem agar lebih beda. (Kiki)
+5. Administrasi: status.json masih tahap "naskah" padahal review.md & final.mp4 sudah ada; tidak ada aset_manifest.md (aset semua buatan sendiri). Ken rapikan status saat pindah ke menunggu_persetujuan.

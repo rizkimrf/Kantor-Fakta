@@ -1,32 +1,56 @@
 {
-  "tahap": "naskah",
-  "id_usulan": "PT-03",
-  "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12",
-  "format_resep": "pendengar-terakhir",
-  "playlist": "pendengar-terakhir",
-  "latar": "gedung bekas kantor pos, gudang belakang, malam hujan",
-  "rencana_tayang": "2026-12-12 18:30 WITA",
-  "catatan_bos": "Bos 6 Des: tanpa bingkai hitam, tanpa glitch/patah-patah, subtitle jelas & beda warna per tokoh, tiap benda disebut = close-up benda itu, SFX momen tegang benar-benar mencekam.",
-  "masalah": null,
-  "riwayat": [
-    {
-      "waktu": "2026-12-06T18:25+08:00",
-      "siapa": "Ken",
-      "teks": "Bos minta PT-03 dibuat sekarang (Min 6 Des). Usulan PT-03 sudah disetujui Bos (Produksi, 5 Des). PT-02 disetujui Bos di Kantor Visual."
-    }
-  ],
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "menunggu_persetujuan",
+ "id_usulan": "PT-03",
+ "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "gedung bekas kantor pos, gudang belakang, malam hujan",
+ "rencana_tayang": "2026-12-12 18:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-06T18:25+08:00",
+   "siapa": "Ken",
+   "teks": "Bos minta PT-03 dibuat sekarang (Min 6 Des). Usulan PT-03 sudah disetujui Bos (Produksi, 5 Des). PT-02 disetujui Bos di Kantor Visual."
+  },
+  {
+   "waktu": "2026-12-06T18:35+08:00",
+   "siapa": "Putri",
+   "teks": "Naskah 17 baris, 154 kata; cek_standar LULUS. Cek naskah Ken lolos."
+  },
+  {
+   "waktu": "2026-12-06T18:50+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara 1.274 huruf (±662 kredit). Cetakan horor + 8 adegan baru & varian tokoh berlatar gudang. cek_mulus LULUS di putaran 1."
+  },
+  {
+   "waktu": "2026-12-06T19:05+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS. Catatan: garis waktu 'semalam' perlu ditetapkan di Bagian 4; label warna Nek Ijah & Ratih mirip di HP."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-06T19:10+08:00",
+   "catatan": "Catatan Bos 6 Des dikerjakan. Video & sampul diunggah ke Kantor Visual."
   }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "video_asset_id": "d43cd125a87da11ddfa63d341caa3a19",
+ "thumb_asset_id": "837f3a53fc579d7500c55cb53759bf35"
 }
