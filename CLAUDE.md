@@ -34,6 +34,7 @@ Tetap wajib: riset READY + tabel klaim (Belum Terjawab), izin penelepon (Telepon
 
 ## Target produksi
 - **1 Shorts per hari, tayang 18.30 WITA** (`jam_tayang.json`). Tayang perdana Radio Kentongan: **Kamis 10 Des 2026 (malam Jumat)** dengan Pendengar Terakhir 1/12. Jaga stok 2–3 Shorts siap.
+- **Produksi tetap setiap hari (Bos 6 Des):** tiap sesi 09.47 memproduksi 1 Shorts. Bila di `kantor/usulan` belum ada usulan `disetujui` untuk hari itu, Ken + Rudi + Laras menyiapkan usulan Pendengar Terakhir bagian berikutnya dari alur `data/easter_egg.json` (Telepon Masuk hanya bila ada kiriman asli + izin; Belum Terjawab hanya bila riset READY), menuliskannya di `kantor/usulan` berstatus `disetujui` dengan catatan "atas perintah Bos 6 Des", lalu langsung memproduksinya. Usulan yang Bos tekan Tolak tidak dibuat. Video tetap wajib Bos Setujui sebelum tayang.
 - Rotasi setelah kiriman asli masuk: Sen Pendengar Terakhir · Sel Telepon Masuk · Rab Pendengar Terakhir · Kam Pendengar Terakhir · Jum Belum Terjawab · Sab Pendengar Terakhir · Min Telepon Masuk. Sebelum ada kiriman: slot Telepon Masuk diisi Pendengar Terakhir.
 - Video panjang 16:9 (bila disetujui, tayang 19.00): Kamis = kumpulan 4–6 Telepon Masuk (20–30 mnt); Minggu = rangkuman babak Pendengar Terakhir (15–25 mnt) atau satu kasus Belum Terjawab (12–20 mnt).
 - Tujuan monetisasi tetap: 1.000 subscriber + jam tonton video panjang (syarat pendaftar baru mulai 1 Feb 2027: 8.000 jam/365 hari). Semua video DIUNGGAH MANUAL oleh Bos (kartu "Siap diunggah manual" di Kantor Visual).

@@ -153,7 +153,7 @@ for b in baris:
             x = r / ref; mulut[f] = {"s": b["siapa"], "v": 2 if x > .62 else 1 if x > .28 else 0, "a": round(float(min(1.2, x)), 3)}
 
 # ---------- 4. subtitle per tokoh ----------
-WARNA = {"ratih": "#E8913A", "dodi": "#8FC4E8", "nek": "#C9A24A", "upik": "#FF6B7A", "penelepon": "#D7263D", "narator": "#EDE6D6"}
+WARNA = {"ratih": "#E8913A", "dodi": "#8FC4E8", "nek": "#9FD27E", "upik": "#FF6B7A", "penelepon": "#D7263D", "narator": "#EDE6D6"}
 NAMA = {"ratih": "KAK RATIH", "dodi": "DODI", "nek": "NEK IJAH", "upik": "UPIK", "penelepon": "PENELEPON", "narator": ""}
 CAP = []
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
