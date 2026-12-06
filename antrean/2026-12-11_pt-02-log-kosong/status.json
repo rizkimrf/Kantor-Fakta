@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-02",
  "judul": "Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12",
  "format_resep": "pendengar-terakhir",
@@ -35,6 +35,13 @@
    "oleh": "Ken",
    "waktu": "2026-12-06T18:05+08:00",
    "catatan": "Catatan Bos 6 Des dikerjakan. Video & sampul diunggah ke Kantor Visual."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-06T09:27:52Z",
+   "catatan": "Tombol Setujui di Kantor Visual. Tayang Jum 11 Des 18.30 WITA, unggah manual Bos."
   }
  ],
  "terbit": {

@@ -271,6 +271,8 @@ for E in LIN.get("sfx", []):
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
+    elif j == "derit": sua.derit(t0, .35 * g)
+    elif j == "kunci": add(klik(1.0, 6000), t0, .6 * g); add(klik(.7, 5000), t0 + .09, .5 * g)
     elif j == "sobek": add(sobek(E.get("dur", .9)), t0, .45 * g, pan=E.get("pan", .3))
     elif j == "putar": add(klik(1.0, 4000), t0, .7 * g); add(klik(.6, 3000), t0 + .12, .5 * g)
     elif j == "guntur": sua.guntur(t0, .25 * g)
