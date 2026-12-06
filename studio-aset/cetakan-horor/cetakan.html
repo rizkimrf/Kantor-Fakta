@@ -1,0 +1,241 @@
+<!doctype html><html><head><meta charset=utf-8><style>/*FONTS*/
+/* CETAKAN HOROR Radio Kentongan (Kiki, 6 Des 2026) — dipakai ulang semua Shorts. Jangan tulis ulang dari nol.
+   Adegan = div.L#S_<nama>. Tambah adegan baru di bawah bila cerita butuh benda baru (aturan Bos 6 Des: benda disebut = close-up benda). */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;background:#16384A}
+.L{position:absolute;inset:0;opacity:0;overflow:hidden;background:#16384A}
+.cam{position:absolute;inset:-60px;transform-origin:50% 42%}
+.full{position:absolute;inset:0}
+.tok{position:absolute;filter:drop-shadow(0 24px 24px rgba(0,0,0,.5))}
+.tok>div{display:none}.tok>div.on{display:block}
+.tok svg{width:100%;height:auto;display:block}
+.vign{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 50%,rgba(6,16,22,.55) 100%)}
+.bawah{position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(180deg,rgba(10,20,24,0),rgba(10,20,24,.78) 60%)}
+#tint{z-index:5;position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(215,38,61,.18),rgba(110,10,24,.62));mix-blend-mode:multiply;opacity:0}
+#gelap{z-index:5;position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 35%,rgba(8,14,18,.7) 100%);opacity:0}
+#statis{z-index:6;position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:screen}
+#kilat{z-index:20;position:absolute;inset:0;pointer-events:none;background:#fff;opacity:0}
+.hujan{position:absolute;inset:-200px;pointer-events:none;background:repeating-linear-gradient(100deg,transparent 0 26px,rgba(200,225,235,.16) 26px 28px,transparent 28px 61px)}
+/* subtitle (Bos 6 Des): satu kotak = satu tokoh, warna tokoh di chip + garis kiri, huruf tebal bergaris tepi */
+.cap{z-index:10;position:absolute;left:54px;right:54px;top:1395px;display:flex;flex-direction:column;align-items:center}
+.nama{font-family:P;font-size:34px;letter-spacing:.12em;color:#0A1418;padding:6px 22px;border-radius:12px;margin-bottom:14px;box-shadow:0 4px 0 rgba(0,0,0,.45)}
+.kotak{background:rgba(8,16,20,.72);border-radius:22px;padding:22px 30px;border-left:12px solid #fff;max-width:972px}
+.teks{font-family:P;font-size:60px;line-height:1.18;color:#FFFFFF;text-align:center;-webkit-text-stroke:10px #05090B;paint-order:stroke fill}
+.teks.bisik{font-family:PI;font-style:italic;color:#F1EADC}
+.teks.teriak{font-size:70px;color:#FFE6C8}
+.teks.telp{font-family:M;font-size:56px;color:#FF9AA4}
+.teks span{opacity:0}.teks span.k{color:#E8913A}
+.label{z-index:9;position:absolute;left:0;right:0;top:92px;text-align:center;font-family:M;font-size:30px;letter-spacing:.18em;color:#EDE6D6;opacity:.85;-webkit-text-stroke:6px #05090B;paint-order:stroke fill}
+.handle{z-index:9;position:absolute;right:46px;top:1830px;font-family:P;font-size:26px;color:#EDE6D6;opacity:.5}
+.judul{font-family:L;font-weight:700;color:#EDE6D6;letter-spacing:.05em;text-align:center;text-shadow:0 0 40px rgba(232,145,58,.45),0 6px 0 #05090B}
+.frek{font-family:M;color:#D7263D;text-align:center;text-shadow:0 0 30px rgba(215,38,61,.7)}
+.onair{font-family:P;font-size:42px;color:#fff;padding:10px 26px;border-radius:14px;border:5px solid #0A1418}
+</style></head><body><div id=v>
+
+<!-- ===== studio lebar ===== -->
+<div class=L id=S_lebar><div class=cam><div class=bg></div>
+ <div class=tok data-s=ratih style="left:40px;top:700px;width:560px"></div>
+ <div class=tok data-s=dodi style="left:540px;top:720px;width:540px"></div>
+ <div class=meja></div></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== close-up tokoh di studio ===== -->
+<div class=L id=S_ratih><div class=cam><div class="bg blur"></div>
+ <div class=glow style="left:-60px;top:240px;background:radial-gradient(circle,rgba(232,145,58,.35),transparent 65%)"></div>
+ <div class=tok data-s=ratih style="left:-90px;top:150px;width:1380px"></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_dodi><div class=cam><div class="bg blur"></div>
+ <div class=glow style="left:200px;top:500px;background:radial-gradient(circle,rgba(120,200,255,.38),transparent 65%)"></div>
+ <div class=tok data-s=dodi style="left:-90px;top:150px;width:1380px"></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_penelepon><div class=cam style="background:radial-gradient(ellipse at 50% 50%,#6A1A22 0%,#3A0E14 55%,#22080C 100%)">
+ <div class=tok id=pnl style="left:250px;top:80px;width:640px"></div></div><div class=hujan style="opacity:.25"></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== luar studio: warung Nek Ijah ===== -->
+<div class=L id=S_nek><div class=cam><div class=warung></div>
+ <div class=glow style="left:60px;top:420px;background:radial-gradient(circle,rgba(232,145,58,.42),transparent 62%)"></div>
+ <div class=tok data-s=nek style="left:-40px;top:200px;width:1280px"></div>
+ <div class=nampan style="left:330px;top:1220px;width:600px"></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_upik><div class=cam><div class=warung></div>
+ <div class=tok data-s=upik style="left:40px;top:-260px;width:1040px"></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== close-up benda ===== -->
+<div class=L id=S_jam><div class=cam><div class="bg blur"></div>
+ <svg class=full viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px">
+  <circle cx="540" cy="800" r="520" fill="rgba(232,145,58,.18)"/><g id=jambesar></g></svg></div><div class=vign></div></div>
+<div class=L id=S_telepon><div class=cam><div class="bg blur"></div><div class=meja></div>
+ <div id=telp style="position:absolute;left:220px;top:860px;width:700px"></div>
+ <div id=lampu1 style="position:absolute;left:860px;top:900px;width:50px;height:50px;border-radius:50%;background:#D7263D;box-shadow:0 0 60px #D7263D"></div></div>
+ <div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_log><div class=cam><div class="bg blur"></div><div class=full id=logset></div></div><div class=vign></div></div>
+<div class=L id=S_jahe><div class=cam><div class=warung style="filter:blur(7px) brightness(.8)"></div>
+ <div class=nampan style="left:120px;top:760px;width:900px"></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_radio><div class=cam><div class=warung style="filter:blur(8px) brightness(.7)"></div>
+ <div id=radiobesar style="position:absolute;left:170px;top:420px;width:800px"></div></div><div class=hujan style="opacity:.6"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_kabel><div class=cam><div class=full id=lantai></div>
+ <div id=kabelset style="position:absolute;left:60px;top:300px;width:1020px"></div></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
+<div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
+ <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
+ <div class=onair id=onairakhir style="position:absolute;left:420px;top:250px;font-size:64px">ON AIR</div></div>
+ <div id=akhirjudul style="position:absolute;left:0;right:0;top:1150px;opacity:0;z-index:3">
+  <div class=judul style="font-size:96px;line-height:1.04">RADIO KENTONGAN</div>
+  <div class=frek style="font-size:70px;margin-top:14px">101,3 FM</div>
+  <div class=teks style="font-family:PI;font-size:56px;margin-top:60px">Masih ada yang belum tidur?</div></div><div class=vign></div></div>
+
+<div id=tint></div><div id=gelap></div><canvas id=statis width=270 height=480 style="width:1080px;height:1920px"></canvas>
+<div class=label id=label></div><div class=handle>@radiokentongan</div>
+<div id=capwrap class=cap></div>
+<div id=sampul style="position:absolute;inset:0;display:none;z-index:12"></div>
+<div id=kilat></div>
+</div>
+<script>/*JS*/
+/*DATA*/
+const $=id=>document.getElementById(id), B=TOKOH_ALT.B;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const sm=(t,f)=>Math.sin(t*f)*.6+Math.sin(t*f*1.618+1.3)*.4;   // goyang halus (frekuensi rendah, tidak patah di 30 fps)
+$('label').textContent=D.label||'';
+// ---------- set studio ----------
+function jam(cx,cy,r,detikA){const ah=(1+13/60)*30,am=13*6;const h=(a,l,w,c='#0A1418')=>`<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(a*Math.PI/180)*l}" y2="${cy-Math.cos(a*Math.PI/180)*l}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+ let t='';for(let i=0;i<60;i++){const a=i*6*Math.PI/180,big=i%5==0;t+=`<line x1="${cx+Math.sin(a)*r*(big?.78:.86)}" y1="${cy-Math.cos(a)*r*(big?.78:.86)}" x2="${cx+Math.sin(a)*r*.9}" y2="${cy-Math.cos(a)*r*.9}" stroke="#0A1418" stroke-width="${big?r*.045:r*.015}"/>`}
+ for(let i=1;i<=12;i++){const a=i*30*Math.PI/180;t+=`<text x="${cx+Math.sin(a)*r*.64}" y="${cy-Math.cos(a)*r*.64+r*.06}" font-family="L" font-weight="700" font-size="${r*.17}" text-anchor="middle" fill="#2A2420">${i}</text>`}
+ return `<circle cx="${cx}" cy="${cy}" r="${r*1.1}" fill="#5A3A22" stroke="#0A1418" stroke-width="${r*.05}"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#E9E1CF" stroke="#0A1418" stroke-width="${r*.03}"/>${t}${h(ah,r*.5,r*.07)}${h(am,r*.74,r*.045)}${detikA!=null?h(detikA,r*.82,r*.018,'#D7263D'):''}<circle cx="${cx}" cy="${cy}" r="${r*.06}" fill="#D7263D" stroke="#0A1418" stroke-width="${r*.015}"/>`}
+function kursiSVG(){return `<svg viewBox="0 0 400 560"><g stroke="#0A1418" stroke-width="10" stroke-linejoin="round">
+ <rect x="80" y="20" width="240" height="250" rx="40" fill="#3A3A44"/><rect x="110" y="50" width="180" height="190" rx="28" fill="#4A4A56"/>
+ <rect x="60" y="270" width="280" height="70" rx="30" fill="#3A3A44"/><path d="M200 340 V450" fill="none"/>
+ <path d="M200 450 L70 500 M200 450 L330 500 M200 450 L130 530 M200 450 L270 530 M200 450 L200 540" fill="none"/></g></svg>`}
+const STUDIO=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="position:absolute;inset:0">
+ <defs><radialGradient id=lampu cx="30%" cy="22%" r="75%"><stop offset=0 stop-color="#6A4A32"/><stop offset=".5" stop-color="#2A3438"/><stop offset=1 stop-color="#16384A"/></radialGradient></defs>
+ <rect width=1200 height=2040 fill="url(#lampu)"/>
+ ${[0,1,2,3].map(r=>[0,1,2,3,4,5].map(c=>`<rect x="${70+c*190}" y="${380+r*190}" width="170" height="170" rx="10" fill="#1F2E34" opacity=".6"/>`).join('')).join('')}
+ <rect x="760" y="190" width="320" height="320" rx="10" fill="#0F2A33" stroke="#0A1418" stroke-width="14"/><path d="M920 190 V510 M760 350 H1080" stroke="#0A1418" stroke-width="10"/>
+ <path d="M790 210 l-30 120 M860 230 l-30 120 M1000 220 l-30 120 M950 380 l-26 110" stroke="rgba(200,225,235,.35)" stroke-width="3"/>
+ ${jam(300,310,105)}
+ <g transform="translate(880 900) scale(.42)" opacity=".8">${kursiSVG().replace('<svg viewBox="0 0 400 560">','').replace('</svg>','')}</g>
+ </svg><div class="onair studioonair" style="position:absolute;left:540px;top:330px">ON AIR</div>`;
+const MEJA=`<svg viewBox="0 0 1200 700" width=1200 style="position:absolute;left:0;top:1380px"><rect x="-20" y="40" width="1240" height="700" fill="#3A2A1E" stroke="#0A1418" stroke-width="12"/><rect x="-20" y="40" width="1240" height="40" fill="#5A4030"/>
+ <path d="M820 40 V-160" stroke="#0A1418" stroke-width="18"/><rect x="775" y="-330" width="90" height="180" rx="45" fill="#3A3A44" stroke="#0A1418" stroke-width="10"/></svg>`;
+const WARUNG=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="position:absolute;inset:0">
+ <defs><linearGradient id=langit x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="#0F2A33"/><stop offset=1 stop-color="#16384A"/></linearGradient>
+ <radialGradient id=natrium cx="50%" cy="0%" r="80%"><stop offset=0 stop-color="rgba(232,145,58,.55)"/><stop offset=1 stop-color="rgba(232,145,58,0)"/></radialGradient></defs>
+ <rect width=1200 height=2040 fill="url(#langit)"/>
+ <rect x="80" y="260" width="1040" height="900" fill="#24343A" stroke="#0A1418" stroke-width="12"/>
+ <rect x="640" y="380" width="380" height="300" rx="8" fill="#E8913A" opacity=".75" stroke="#0A1418" stroke-width="12"/><path d="M830 380 V680 M640 530 H1020" stroke="#0A1418" stroke-width="10"/>
+ <rect x="770" y="300" width="160" height="56" rx="10" fill="#D7263D" stroke="#0A1418" stroke-width="6"/><text x="850" y="340" text-anchor="middle" font-family="P" font-size="30" fill="#fff">ON AIR</text>
+ <text x="330" y="360" text-anchor="middle" font-family="L" font-weight="700" font-size="40" fill="#C9B89A" opacity=".7">KANTOR POS</text>
+ <path d="M0 160 L1200 160 L1160 300 L40 300 Z" fill="#7A2A3A" stroke="#0A1418" stroke-width="10"/>${[0,1,2,3,4,5].map(i=>`<path d="M${60+i*190} 300 l40 -140 h95 l-40 140 Z" fill="#EDE6D6" opacity=".85"/>`).join('')}
+ <rect x="0" y="0" width="1200" height="2040" fill="url(#natrium)"/>
+ <rect x="-20" y="1460" width="1240" height="600" fill="#2E2A26" stroke="#0A1418" stroke-width="10"/><rect x="60" y="1380" width="1080" height="60" rx="10" fill="#6B4A2E" stroke="#0A1418" stroke-width="10"/>
+ </svg>`;
+document.querySelectorAll('.bg').forEach(e=>{e.className=e.className.replace('bg','full');e.innerHTML=STUDIO;if(e.classList.contains('blur'))e.style.filter='blur(6px) brightness(.85)'});
+document.querySelectorAll('.warung').forEach(e=>{const f=e.style.filter;e.className='full';e.innerHTML=WARUNG;if(f)e.style.filter=f});
+document.querySelectorAll('.meja').forEach(e=>{e.innerHTML=MEJA});
+document.querySelectorAll('.glow').forEach(e=>Object.assign(e.style,{position:'absolute',width:'900px',height:'900px',borderRadius:'50%'}));
+function nampan(){const g=i=>{const x=60+i*108;return `<g transform="translate(${x} 40)"><path d="M0 0 L12 150 Q42 162 72 150 L84 0 Z" fill="rgba(220,235,240,.22)" stroke="#0A1418" stroke-width="7"/>
+ <path d="M6 10 L12 150 Q42 162 72 150 L78 10 Z" fill="#B8742E" opacity=".9"/><path d="M6 10 H78" stroke="#E2A55A" stroke-width="5"/><path class=uap d="M30 -10 q-14 -30 0 -60 q14 -30 0 -60 M54 -14 q-12 -26 0 -52" fill="none" stroke="#EDE6D6" stroke-width="5" opacity=".45"/></g>`};
+ return `<svg viewBox="0 0 640 260"><ellipse cx="320" cy="210" rx="310" ry="42" fill="#7A4A2A" stroke="#0A1418" stroke-width="10"/>${[0,1,2,3,4].map(g).join('')}</svg>`}
+document.querySelectorAll('.nampan').forEach(e=>{e.style.position='absolute';e.innerHTML=nampan()});
+$('telp').innerHTML=`<svg viewBox="0 0 400 300"><g stroke="#0A1418" stroke-width="10" stroke-linejoin="round">
+ <path d="M50 280 Q60 150 200 146 Q340 150 350 280 Z" fill="#B21E30"/><circle cx="200" cy="218" r="62" fill="#EDE6D6"/><circle cx="200" cy="218" r="20" fill="#B21E30"/>
+ <path d="M30 120 Q14 80 60 66 L340 66 Q386 80 370 120 L336 136 Q320 104 286 104 L114 104 Q80 104 64 136 Z" fill="#B21E30"/></g>
+ ${[0,1,2,3,4,5,6,7,8,9].map(i=>{const a=(-60+i*30)*Math.PI/180;return `<circle cx="${200+Math.cos(a)*42}" cy="${218+Math.sin(a)*42}" r="8" fill="#0A1418"/>`}).join('')}</svg>`;
+// buku log + laptop: baris 01.13 kosong
+$('logset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
+ <g transform="translate(110 560) rotate(-4)"><rect x="0" y="0" width="900" height="1020" rx="16" fill="#EFE6D0" stroke="#0A1418" stroke-width="12"/>
+ <text x="40" y="90" font-family="M" font-size="46" fill="#2A2420">LOG TELEPON · 101,3 FM</text>
+ <text x="40" y="160" font-family="M" font-size="34" fill="#5A4A3A">JAM      NOMOR           PENELEPON</text>
+ ${[0,1,2,3,4,5,6,7,8].map(i=>`<line x1="30" x2="870" y1="${200+i*92}" y2="${200+i*92}" stroke="#9A8A70" stroke-width="3"/>`).join('')}
+ <text x="40" y="260" font-family="M" font-size="38" fill="#2A3A5A">00.41   0812-xxxx-07    Pak Har</text>
+ <text x="40" y="352" font-family="M" font-size="38" fill="#2A3A5A">00.58   0852-xxxx-31    Bu Sri</text>
+ <g id=barislog><rect x="20" y="380" width="860" height="92" fill="rgba(215,38,61,.18)"/><text x="40" y="444" font-family="M" font-size="40" fill="#B21E30">01.13</text>
+ <rect id=kolomkosong x="210" y="392" width="640" height="70" fill="none" stroke="#D7263D" stroke-width="7" stroke-dasharray="22 14" rx="10"/></g></g>
+ <g transform="translate(560 1320) rotate(3)"><rect x="0" y="0" width="560" height="360" rx="20" fill="#2A3438" stroke="#0A1418" stroke-width="12"/><rect x="26" y="26" width="508" height="300" rx="8" fill="#0F2A33"/>
+ <text x="50" y="110" font-family="M" font-size="34" fill="#8FC4E8">PANGGILAN MASUK</text><text x="50" y="190" font-family="M" font-size="44" fill="#EDE6D6">NOMOR:</text>
+ <text id=nomor x="250" y="190" font-family="M" font-size="44" fill="#D7263D">—</text><text x="50" y="270" font-family="M" font-size="34" fill="#8FC4E8">DURASI: 00:00:00</text></g></svg>`;
+// radio saku kuning: tutup baterai terbuka & kosong, gantungan kentongan kecil, lampu skala menyala sendiri
+$('radiobesar').innerHTML=`<svg viewBox="0 0 800 1000"><g stroke="#0A1418" stroke-linejoin="round">
+ <path d="M520 120 l120 -110" stroke-width="12"/><circle cx="640" cy="10" r="12" fill="#3A3A44" stroke-width="6"/>
+ <rect x="120" y="120" width="520" height="700" rx="60" fill="#F2C14E" stroke-width="14"/>
+ <rect x="180" y="180" width="400" height="140" rx="16" fill="#2A2A2A" stroke-width="10"/><rect id=skala x="196" y="196" width="368" height="108" rx="10" fill="#E8913A"/>
+ ${[0,1,2,3,4,5,6,7].map(i=>`<line x1="${220+i*46}" y1="210" x2="${220+i*46}" y2="${i%2?250:270}" stroke-width="5"/>`).join('')}<line id=jarumradio x1="380" y1="200" x2="380" y2="300" stroke="#D7263D" stroke-width="8"/>
+ <circle cx="380" cy="540" r="150" fill="#3A3A44" stroke-width="12"/>${[0,1,2,3,4,5,6].map(r=>`<circle cx="380" cy="540" r="${20+r*20}" fill="none" stroke="#2A2A2A" stroke-width="6"/>`).join('')}
+ <rect x="200" y="700" width="360" height="100" rx="10" fill="#141414" stroke-width="10"/>
+ <rect x="220" y="718" width="150" height="64" rx="8" fill="none" stroke="#4A4A4A" stroke-width="4" stroke-dasharray="10 8"/><rect x="390" y="718" width="150" height="64" rx="8" fill="none" stroke="#4A4A4A" stroke-width="4" stroke-dasharray="10 8"/>
+ <path d="M226 732 q8 18 0 36 M534 732 q-8 18 0 36" fill="none" stroke="#B8B8B8" stroke-width="5"/>
+ <text x="380" y="845" text-anchor="middle" font-family="M" font-size="30" fill="#EDE6D6" stroke="none">KOSONG</text>
+ <path d="M560 800 l150 20 l-10 110 l-150 -16 Z" fill="#E2B040" stroke-width="10"/></g>
+ <g id=gantungan><path d="M640 300 Q700 330 700 400" fill="none" stroke="#D7263D" stroke-width="9"/>
+ <rect x="662" y="400" width="76" height="200" rx="30" fill="#C9A24A" stroke="#0A1418" stroke-width="9"/><rect x="687" y="440" width="26" height="120" rx="11" fill="#0A1418"/><path d="M672 420 h56 M672 580 h56" stroke="#8A6A2A" stroke-width="6"/></g></svg>`;
+// kabel telepon tercabut di lantai, lampu telepon masih berkedip
+$('lantai').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#3A2A1E"/>${[0,1,2,3,4,5,6,7].map(i=>`<rect x="0" y="${i*260}" width="1200" height="250" fill="${i%2?'#4A3424':'#42301F'}" stroke="#2A1E16" stroke-width="8"/>`).join('')}</svg>`;
+$('kabelset').innerHTML=`<svg viewBox="0 0 1000 1300"><g stroke="#0A1418" stroke-linejoin="round" stroke-linecap="round">
+ <rect x="560" y="120" width="300" height="320" rx="20" fill="#EDE6D6" stroke-width="12"/><rect x="650" y="210" width="120" height="90" rx="10" fill="#2A2A2A" stroke-width="8"/>
+ <path d="M120 1250 C 160 1000, 520 1100, 420 850 S 260 640, 420 560" fill="none" stroke="#1E1E24" stroke-width="34"/>
+ <path d="M120 1250 C 160 1000, 520 1100, 420 850 S 260 640, 420 560" fill="none" stroke="#3A3A44" stroke-width="16" stroke-dasharray="6 18"/>
+ <g transform="translate(420 560) rotate(-30)"><rect x="-40" y="-70" width="80" height="90" rx="10" fill="#D9D2C2" stroke-width="10"/><rect x="-24" y="-96" width="48" height="30" fill="#C9A24A" stroke-width="6"/></g></g>
+ <g transform="translate(0 0)"><path d="M40 60 Q40 20 80 20 L300 20 Q340 20 340 60 L330 90 Q300 70 190 70 Q80 70 50 90 Z" fill="#B21E30" stroke="#0A1418" stroke-width="10" opacity=".9"/></g>
+ <circle id=lampu2 cx="300" cy="150" r="30" fill="#D7263D"/></svg>`;
+$('pnl').innerHTML=TOKOH_RK.penelepon();
+// ---------- tokoh: 4 keadaan mulut per ekspresi (dibuat sekali per ekspresi, ganti cepat) ----------
+const FN={ratih:B.penyiar,dodi:B.produser,nek:B.penjaga,upik:B.anak};
+const cache={};
+function tokSVG(s,e){const k=s+'|'+e;if(!cache[k])cache[k]=[e,e+'@1',e+'@2',e+'!'].map((x,i)=>`<div>${FN[s](x)}</div>`).join('');return cache[k]}
+function setTok(el,s,e,lv,kedip){if(el.dataset.e!==e){el.innerHTML=tokSVG(s,e);el.dataset.e=e}
+ const c=el.children,k=kedip?3:lv;for(let i=0;i<4;i++)c[i].classList.toggle('on',i==k)}
+// ---------- statis (pola tetap, digeser halus — bukan acak per frame) ----------
+const sc=$('statis').getContext('2d'),noise=document.createElement('canvas');noise.width=270;noise.height=960;
+{const c=noise.getContext('2d'),im=c.createImageData(270,960);let s=7;for(let i=0;i<im.data.length;i+=4){s=(s*16807)%2147483647;const v=(s%255);im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255}c.putImageData(im,0,0)}
+// ---------- render ----------
+let capNow=-1;
+function segPada(t){let a=null,p=null;for(let i=0;i<D.seg.length;i++){const s=D.seg[i];if(t>=s.a&&t<s.b){a=s;p=i?D.seg[i-1]:null}}return [a||D.seg[D.seg.length-1],p]}
+function nilai(arr,t){const i=Math.max(0,Math.min(arr.length-1,Math.round(t*30)));return arr[i]}
+function gambarAdegan(s,t,op){
+ const el=$('S_'+s.n); el.style.opacity=op; el.style.zIndex=op<1?2:1;
+ const lt=t-s.a, u=cl(lt/Math.max(.1,s.b-s.a)), M=nilai(D.mulut,t)||{s:null,v:0}, teg=nilai(D.teg,t)||0;
+ // tokoh: mulut, kedip, ekspresi dari linimasa
+ el.querySelectorAll('.tok[data-s]').forEach(tk=>{const id=tk.dataset.s, bicara=(M.s==id);
+   const e=(s.eks&&s.eks[id])||'tenang', ph=(t+({ratih:0,dodi:1.3,nek:2.1,upik:.7})[id])%3.4;
+   setTok(tk,id,e,bicara?M.v:0,!bicara&&ph<.13);
+   const gem=e=='takut'||e=='kaget'?teg*6:0;
+   tk.style.transform=`translate(${sm(t,7)*gem}px,${Math.sin(t*2.1+id.length)*5}px)`;tk.style.transformOrigin='50% 30%'});
+ let z=1,tx=0,ty=0; const gerak=s.gerak||'dorong';
+ if(gerak=='dorong'){z=1.02+.07*eio(u)}
+ if(gerak=='tarik'){z=1.12-.08*eio(u)}
+ if(gerak=='geser'){z=1.06;tx=-40+80*eio(u)}
+ if(gerak=='tajam'){z=1.0+.22*eo(lt/1.2)}
+ // goyang kamera saat tegang: halus, frekuensi rendah
+ tx+=sm(t,3.1)*teg*14; ty+=sm(t+5,2.7)*teg*10;
+ const cam=el.querySelector('.cam'); if(cam)cam.style.transform=`translate(${tx}px,${ty}px) scale(${z})`;
+ // ON AIR
+ el.querySelectorAll('.studioonair,#onairakhir').forEach(o=>{const on=t>=D.ev.onair;o.style.background=on?'#D7263D':'#3A2226';o.style.boxShadow=on?'0 0 70px rgba(215,38,61,.95)':'none';o.style.color=on?'#fff':'#8A6A6E'});
+ // per adegan
+ if(s.n=='jam'){let det=D.ev.jamjalan&&t>D.ev.jamjalan[0]&&t<D.ev.jamjalan[1]?(Math.floor((t-D.ev.jamjalan[0])*1)*6):0; const gem=(D.ev.jamgetar&&Math.abs(t-D.ev.jamgetar)<.9)?sm(t,40)*3*(1-Math.abs(t-D.ev.jamgetar)/.9):0;
+   $('jambesar').innerHTML=jam(540,800,430,det+gem)}
+ if(s.n=='akhir'){$('jamakhir').innerHTML=jam(540,740,270,0);$('akhirjudul').style.opacity=cl((t-s.a-.25)/.45)}
+ if(s.n=='telepon'){const r=D.ev.dering.some(d=>t>=d&&t<d+1.1);$('telp').style.transform=r?`translate(${Math.sin(t*Math.PI*15)*8}px,${Math.cos(t*Math.PI*15)*3}px)`:'';$('lampu1').style.opacity=.25+.75*(.5+.5*Math.sin(t*12))}
+ if(s.n=='penelepon'){let a=0;for(let j=-5;j<=5;j++){const m=nilai(D.mulut,t+j/30);if(m&&m.s=='penelepon')a+=(m.a||0)/11};$('pnl').style.transform=`scale(${1.02+.05*u})`;$('pnl').style.opacity=.75+.25*a;el.querySelector('.cam').style.filter=`brightness(${.85+.45*a})`}
+ if(s.n=='log'){$('kolomkosong').setAttribute('stroke-opacity',.45+.55*(.5+.5*Math.sin(t*6)));$('nomor').setAttribute('opacity',.3+.7*(.5+.5*Math.sin(t*5)))}
+ if(s.n=='radio'){$('skala').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*9)));$('jarumradio').setAttribute('transform',`translate(${sm(t,1.7)*40} 0)`);$('gantungan').setAttribute('transform',`rotate(${sm(t,2.2)*9} 640 300)`)}
+ if(s.n=='kabel'){$('lampu2').setAttribute('opacity',(.5+.5*Math.sin(t*10))>.5?1:.25)}
+ if(s.n=='jahe'||s.n=='nek')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
+ el.querySelectorAll('.hujan').forEach(h=>h.style.transform=`translate(${(t*90)%61}px,${(t*420)%240}px)`);
+}
+function render(t,mode){
+ document.querySelectorAll('.L').forEach(e=>{e.style.opacity=0});
+ if(mode=='sampul'){$('capwrap').innerHTML='';const s={n:D.sampul.adegan,a:t-1,b:t+1,eks:D.sampul.eks||{},gerak:'diam'};gambarAdegan(s,t,1);
+   $('tint').style.opacity=.55;$('gelap').style.opacity=.6;$('statis').style.opacity=0;$('kilat').style.opacity=0;$('label').style.display='none';
+   const sp=$('sampul');sp.style.display='block';sp.innerHTML=`<div class=judul style="position:absolute;left:0;right:0;top:1250px;font-size:190px;line-height:1;color:#FFE6C8;-webkit-text-stroke:14px #05090B;paint-order:stroke fill">${D.sampul.teks}</div>
+   <div class=frek style="position:absolute;left:0;right:0;top:1470px;font-size:62px;-webkit-text-stroke:8px #05090B;paint-order:stroke fill">${D.sampul.sub||''}</div>`;return}
+ const [s,p]=segPada(t); const tr=s.tr==null?.45:Math.max(.4,s.tr); const k=cl((t-s.a)/tr);
+ if(p&&k<1){gambarAdegan(p,t,1);gambarAdegan(s,t,.5-.5*Math.cos(Math.PI*k))}else gambarAdegan(s,t,1);
+ const teg=nilai(D.teg,t)||0;
+ $('tint').style.opacity=cl((teg-.35)/.65)*.95;
+ $('gelap').style.opacity=teg*.8;
+ // statis: amplop halus dari mesin (0..1), pola digeser
+ const st=nilai(D.statis,t)||0; $('statis').style.opacity=st*.28;
+ if(st>0){sc.clearRect(0,0,270,480);const off=Math.floor((t*30*137)%480);sc.drawImage(noise,0,off,270,480,0,0,270,480)}
+ $('kilat').style.opacity=(nilai(D.kilat,t)||0)*.6;
+ // subtitle
+ const w=$('capwrap');
+ const idx=D.cap.findIndex(c=>t>=c.a&&t<c.b);
+ if(idx!==capNow){capNow=idx;if(idx<0)w.innerHTML='';else{const c=D.cap[idx];w.innerHTML=`<div class=nama style="background:${c.warna}">${c.nama}</div><div class=kotak style="border-left-color:${c.warna}"><div class="teks ${c.gaya}">${c.kata.map((x,i)=>`<span class="${c.kunci.includes(i)?'k':''}">${x}</span>`).join(' ')}</div></div>`}}
+ if(idx>=0){const c=D.cap[idx];w.querySelectorAll('.teks span').forEach((s,k)=>s.style.opacity=cl((t-c.w[k]+.06)/.1));
+   w.style.opacity=cl((c.b-t)/.15)*cl((t-c.a)/.12);}
+}
+window.render=render; render(0);
+</script></body></html>

@@ -18,16 +18,20 @@
     const ox = cx - 22 * s, kx = cx + 22 * s;
     let m = kedip
       ? `<path d="M${ox - 7 * s} ${cy} h${14 * s} M${kx - 7 * s} ${cy} h${14 * s}" ${g(5)}/>`
+      : e === "takut"
+      ? `<ellipse cx="${ox}" cy="${cy}" rx="${9 * s}" ry="${10 * s}" fill="#fff" ${g(3.5)}/><ellipse cx="${kx}" cy="${cy}" rx="${9 * s}" ry="${10 * s}" fill="#fff" ${g(3.5)}/><circle cx="${ox - 3.5 * s}" cy="${cy - 1 * s}" r="${2.6 * s}" fill="${K}"/><circle cx="${kx - 3.5 * s}" cy="${cy - 1 * s}" r="${2.6 * s}" fill="${K}"/>`
       : e === "kaget"
       ? `<circle cx="${ox}" cy="${cy}" r="${8 * s}" fill="#fff" ${g(3.5)}/><circle cx="${kx}" cy="${cy}" r="${8 * s}" fill="#fff" ${g(3.5)}/><circle cx="${ox}" cy="${cy}" r="${3 * s}" fill="${K}"/><circle cx="${kx}" cy="${cy}" r="${3 * s}" fill="${K}"/>`
       : `<ellipse cx="${ox}" cy="${cy}" rx="${5.5 * s}" ry="${7.5 * s}" fill="${K}"/><ellipse cx="${kx}" cy="${cy}" rx="${5.5 * s}" ry="${7.5 * s}" fill="${K}"/><circle cx="${ox + 2 * s}" cy="${cy - 3 * s}" r="${1.8 * s}" fill="#fff"/><circle cx="${kx + 2 * s}" cy="${cy - 3 * s}" r="${1.8 * s}" fill="#fff"/>`;
     const ay = cy - 20 * s;
-    m += `<path d="M${ox - 12 * s} ${ay} Q${ox} ${ay - 6 * s} ${ox + 12 * s} ${ay}" fill="none" ${g(5)}/><path d="M${kx - 12 * s} ${ay} Q${kx} ${ay - 6 * s} ${kx + 12 * s} ${ay}" fill="none" ${g(5)}/>`;
+    if (e === "takut") m += `<path d="M${ox - 13 * s} ${ay + 2 * s} Q${ox - 2 * s} ${ay + 1 * s} ${ox + 11 * s} ${ay - 9 * s}" fill="none" ${g(5)}/><path d="M${kx + 13 * s} ${ay + 2 * s} Q${kx + 2 * s} ${ay + 1 * s} ${kx - 11 * s} ${ay - 9 * s}" fill="none" ${g(5)}/>`;
+    else m += `<path d="M${ox - 12 * s} ${ay} Q${ox} ${ay - 6 * s} ${ox + 12 * s} ${ay}" fill="none" ${g(5)}/><path d="M${kx - 12 * s} ${ay} Q${kx} ${ay - 6 * s} ${kx + 12 * s} ${ay}" fill="none" ${g(5)}/>`;
     if (kaca === "kotak") m += `<rect x="${ox - 17 * s}" y="${cy - 12 * s}" width="${34 * s}" height="${24 * s}" rx="${4 * s}" fill="rgba(255,255,255,.12)" ${g(5)}/><rect x="${kx - 17 * s}" y="${cy - 12 * s}" width="${34 * s}" height="${24 * s}" rx="${4 * s}" fill="rgba(255,255,255,.12)" ${g(5)}/><path d="M${ox + 17 * s} ${cy} h${10 * s}" ${g(5)}/>`;
     m += `<path d="M${cx + 2 * s} ${cy + 6 * s} Q${cx - 6 * s} ${cy + 22 * s} ${cx + 4 * s} ${cy + 24 * s}" fill="none" ${g(4)}/>`;
     const my = cy + 42 * s;
     m += buka ? `<ellipse cx="${cx}" cy="${my + 3 * s}" rx="${(buka > 1 ? 11 : 10) * s}" ry="${(buka > 1 ? 11 : 6) * s}" fill="#5A1E24" ${g(5)}/><path d="M${cx - 6 * s} ${my + (buka > 1 ? 10 : 6) * s} q${6 * s} ${-3 * s} ${12 * s} 0" fill="none" stroke="#C8505A" stroke-width="${3 * s}"/>`
       : e === "kaget" ? `<ellipse cx="${cx}" cy="${my + 4 * s}" rx="${9 * s}" ry="${12 * s}" fill="#5A1E24" ${g(5)}/>`
+      : e === "takut" ? `<path d="M${cx - 13 * s} ${my + 2 * s} q${4.3 * s} ${-5 * s} ${8.6 * s} 0 q${4.3 * s} ${5 * s} ${8.6 * s} 0 q${4.3 * s} ${-5 * s} ${8.6 * s} 0" fill="none" ${g(5)}/>`
       : e === "senyum" ? `<path d="M${cx - 16 * s} ${my - 3 * s} Q${cx} ${my + 12 * s} ${cx + 16 * s} ${my - 3 * s}" fill="none" ${g(5)}/>`
       : `<path d="M${cx - 13 * s} ${my} Q${cx} ${my + 4 * s} ${cx + 13 * s} ${my - 2 * s}" fill="none" ${g(5)}/>`;
     return m;

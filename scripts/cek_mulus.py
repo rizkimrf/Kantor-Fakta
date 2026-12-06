@@ -126,6 +126,7 @@ _fmt = _n.get("format_resep") or _s.get("format_resep")
 _seri = _s.get("seri") or _n.get("seri")
 if _fmt == "kamu-yang-bikin": _maks = 120
 elif _fmt == "katanya-ternyata": _maks = 75
+elif _fmt in ("pendengar-terakhir", "telepon-masuk", "belum-terjawab"): _maks = 120  # horor Radio Kentongan (Bos 5 Des): 70–120 dtk, sama dengan cek_standar D1
 else: _maks = 90 if _seri in ("cara-kerja", "A") else 60  # video format lama (sebelum 28 Nov)
 if (_s.get("format") or _n.get("format")) != "panjang" and D > _maks + 2:
     masalah.append(f"durasi {D:.1f} dtk > {_maks} dtk (format {_fmt or _seri or 'lama'})")

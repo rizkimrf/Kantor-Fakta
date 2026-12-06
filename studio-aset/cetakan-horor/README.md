@@ -1,0 +1,23 @@
+# Cetakan horor Radio Kentongan (Kiki, 6 Des 2026 — dari PT-01)
+Dipakai ulang untuk SEMUA Shorts. Jangan menulis mesin baru dari nol (HEMAT KUOTA); tambah adegan/benda baru di `cetakan.html` bila cerita butuh.
+
+Pemakaian:
+```
+python scripts/suara.py antrean/<folder>                       # suara 5 tokoh
+python studio-aset/cetakan-horor/mesin.py antrean/<folder> --cek 2 10 30 --sampul   # bingkai uji -> _kerja/
+python studio-aset/cetakan-horor/mesin.py antrean/<folder>                          # final.mp4 + thumbnail.png
+python studio-aset/cetakan-horor/mesin.py antrean/<folder> --audio-saja             # ganti suara saja
+python scripts/cek_mulus.py antrean/<folder>
+```
+Butuh: ffmpeg (dengan rubberband), numpy, scipy, playwright (Python; di cloud memakai Chromium /opt/pw-browsers).
+
+## linimasa.json (per video) — contoh lengkap: `antrean/2026-12-10_pt-01-penelepon-0113/linimasa.json`
+- `label` (tanda episode di atas), `sampul` {adegan, teks, sub}, `cepat` (percepat suara tanpa ubah nada; tempo cek_standar ≥ 2,2 kata/dtk), `jeda` antar baris, `jeda_napas_maks` (napas di dalam kalimat), `onair` (detik lampu ON AIR menyala; 0 = sejak awal).
+- `baris[]` (satu per baris naskah_suara.txt): `adegan`, `eks` {tokoh: tenang|senyum|kaget|takut}, `gerak` (dorong|tarik|geser|tajam), `tegang` 0–1 (warna merah, goyang halus, lapisan suara mencekam), `kunci` (indeks kata berwarna oranye), `cepat`, `jeda`, `tr` (lama transisi; 0 = potong keras untuk kejutan), `lanjut` (tetap di adegan sebelumnya), `sisip` [{adegan, durasi}] gambar benda sebelum baris, `potong` [{kata, adegan, eks}] pindah ke close-up benda tepat saat kata itu diucapkan.
+- `penutup[]` {adegan, durasi, jeda}. `sfx[]` {jenis, baris+kata | sisip | penutup, geser, g}: dering, angkat, dentum, statis, riser, detak, jarum, ketukan, bisik, kabel, guntur, kilat, jeda.
+
+## Adegan tersedia
+Studio: `lebar`, `ratih`, `dodi`, `penelepon`, `akhir` (ON AIR + jam 01.13 + tagline). Warung: `nek`, `upik`. Benda: `jam`, `telepon`, `log`, `jahe`, `radio`, `kabel`.
+
+## Standar Bos 6 Des yang sudah tertanam
+Kamera 60 px lebih besar dari layar (tanpa bingkai hitam saat zoom/goyang) · goyang frekuensi rendah & transisi 0,3 dtk ber-easing (tidak patah) · statis = pola tetap digeser, amplop ≥ 8 frame · subtitle satu kotak per tokoh, chip & garis warna tokoh, huruf bergaris tepi · lapisan tegang (drone + cluster disonan + noise) ≈ -11 dB di bawah suara, latar naik saat tegang, dentum/riser/detak/bisik.

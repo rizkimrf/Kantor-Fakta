@@ -7,14 +7,16 @@
    "isi": "jam studio macet di 01.13",
    "tanam": 1,
    "bayar": 7,
-   "status": "rencana"
+   "status": "ditanam",
+   "ditanam_di": "2026-12-10_pt-01-penelepon-0113"
   },
   {
    "id": "E02",
    "isi": "gantungan kentongan kecil di radio saku Upik",
    "tanam": 1,
    "bayar": 12,
-   "status": "rencana"
+   "status": "ditanam",
+   "ditanam_di": "2026-12-10_pt-01-penelepon-0113"
   },
   {
    "id": "E03",
