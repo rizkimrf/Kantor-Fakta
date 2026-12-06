@@ -6,7 +6,7 @@
  "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12",
  "latar": "gedung bekas kantor pos di ujung pasar kota kecil (studio Radio Kentongan); gudang belakang berisi karung & surat lama; malam hujan",
  "thumbnail_teks": "BELUM TERKIRIM",
- "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, yellowed envelope addressed to Radio Kentongan with a postmark reading 13 DES, oil-lamp light",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, yellowed envelope addressed to Radio Kentongan with a postmark reading 10 DES, oil-lamp light",
  "easter_egg": {
   "tanam": [
    "E04 lentera Nek Ijah bertuliskan tahun lama (ukiran 1979 di alas lentera, tidak disebut)"
@@ -138,7 +138,7 @@
    "no": 17,
    "pembicara": "dodi",
    "narasi": "Cap posnya... besok.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the postmark reading 13 DES",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the postmark reading 10 DES",
    "shot": "cappos",
    "jeda": true
   }

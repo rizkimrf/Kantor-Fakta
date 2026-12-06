@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — PT-03 Surat yang Tidak Pernah Terkirim
 Rudi, 6 Des 2026. Shorts 9:16, 65,5 dtk. Isi sama dengan `unggah.json`.
-**Jadwal:** Sabtu 12 Des 2026, 18.30 WITA. **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 2 (Jum 11 Des).
+**Jadwal:** Kamis 10 Des 2026, 18.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 2 (Rab 9 Des 19.30).
 
 ## YouTube Shorts
 Judul: Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12

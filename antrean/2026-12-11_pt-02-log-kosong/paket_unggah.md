@@ -1,7 +1,7 @@
 # Paket unggah MANUAL Bos — PT-02 Log Itu Kosong, Rekamannya Ada
 Rudi, 6 Des 2026. Shorts 9:16, 67,0 dtk. Isi sama dengan `unggah.json`.
-**Jadwal:** Jumat 11 Des 2026, 18.30 WITA. **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png.
-Unggah SETELAH Bagian 1 (Kam 10 Des).
+**Jadwal:** Rabu 9 Des 2026, 19.30 WITA (sejam setelah Bagian 1) · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png.
+Unggah SETELAH Bagian 1 (Rab 9 Des 18.30).
 
 ## YouTube Shorts
 Judul: Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12

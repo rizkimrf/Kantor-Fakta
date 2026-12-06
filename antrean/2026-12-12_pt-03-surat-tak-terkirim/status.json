@@ -5,7 +5,7 @@
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "gedung bekas kantor pos, gudang belakang, malam hujan",
- "rencana_tayang": "2026-12-12 18:30 WITA",
+ "rencana_tayang": "2026-12-10 18:30 WITA",
  "catatan_bos": "",
  "masalah": null,
  "riwayat": [
@@ -35,6 +35,11 @@
    "oleh": "Ken",
    "waktu": "2026-12-06T19:10+08:00",
    "catatan": "Catatan Bos 6 Des dikerjakan. Video & sampul diunggah ke Kantor Visual."
+  },
+  {
+   "waktu": "2026-12-06T19:50+08:00",
+   "siapa": "Rudi",
+   "teks": "Jadwal dimajukan atas permintaan Bos (6 Des): tayang Kam 10 Des 18.30 WITA."
   }
  ],
  "terbit": {

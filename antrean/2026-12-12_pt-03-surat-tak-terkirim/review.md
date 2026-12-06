@@ -6,3 +6,5 @@ Dilihat: sampul + 8 adegan (6 · 14 · 26 · 38 · 49 · 57 · 61,8 · 63,6 dtk)
 - Tulisan di gambar disengaja & benar (KANTOR POS, POS, Kepada Yth. Radio Kentongan 101,3 FM, 01.13, 13 DES, 1979). ✔
 - Penelepon tidak tampil; tanpa darah. ✔
 - Standar Bos 6 Des: tanpa bingkai hitam/glitch, subtitle per tokoh, close-up tiap benda yang disebut, SFX tegang (riser, dentum, detak, derit pintu gudang, guntur). ✔
+
+Revisi permintaan Bos (6 Des): cap pos diganti "13 DES" -> "10 DES", render ulang; cek_mulus, cek_standar, cek_video LULUS. Frame 62,5 dtk terbaca "10 DES".

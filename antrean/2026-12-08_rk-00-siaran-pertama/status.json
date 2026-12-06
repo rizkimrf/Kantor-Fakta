@@ -3,7 +3,7 @@
  "judul": "Siaran pertama kami. Katanya bukan.",
  "format_resep": "pembuka",
  "latar": "studio radio komunitas di gedung bekas kantor pos, kota kecil",
- "rencana_tayang": "2026-12-08 18:30 WITA",
+ "rencana_tayang": "2026-12-07 18:30 WITA",
  "naskah_disetujui_bos": "2026-12-05 21:42 WITA",
  "masalah": null,
  "riwayat": [
@@ -33,6 +33,11 @@
    "waktu": "2026-12-05T22:58+08:00",
    "siapa": "Kiki",
    "teks": "Versi 2 atas permintaan Bos: suara diganti ke suasana baru (scripts/suasana.py, pendengar-terakhir, stereo), gambar & suara tokoh sama, tanpa kredit tambahan. Dering diturunkan. -13,9 LUFS. Kartu Kantor Visual diperbarui."
+  },
+  {
+   "waktu": "2026-12-06T19:50+08:00",
+   "siapa": "Rudi",
+   "teks": "Jadwal dimajukan atas permintaan Bos (6 Des): tayang Sen 7 Des 18.30 WITA."
   }
  ],
  "video_asset_id": "400cd242fbc682dc6c3e59fe24bc92b6",

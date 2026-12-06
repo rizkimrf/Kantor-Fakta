@@ -335,7 +335,7 @@ function gambarAdegan(s,t,op){
  if(s.n=='laci'){$('bekasradio').setAttribute('stroke-opacity',.4+.5*(.5+.5*Math.sin(t*4)))}
 
  if(s.n=='lentera'){$('api').setAttribute('transform',`translate(${sm(t,5)*6} 0) scale(1 ${1+sm(t,7)*.06})`);$('api').setAttribute('transform-origin','600 980');$('cahayalentera').setAttribute('opacity',.8+.2*sm(t,6))}
- if(s.n=='cappos'){$('tglcap').setAttribute('fill',(t-s.a)>.35?'#B21E30':'#3A2A5A')}
+ if(s.n=='cappos'){$('tglcap').textContent=D.tglcap||'13 DES';$('tglcap').setAttribute('fill',(t-s.a)>.35?'#B21E30':'#3A2A5A')}
  if(s.n=='kabel'){$('lampu2').setAttribute('opacity',(.5+.5*Math.sin(t*10))>.5?1:.25)}
  if(s.n=='jahe'||s.n=='nek')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
  el.querySelectorAll('.hujan').forEach(h=>h.style.transform=`translate(${(t*90)%61}px,${(t*420)%240}px)`);
