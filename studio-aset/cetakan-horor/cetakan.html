@@ -78,6 +78,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
  <div class=full id=sarungset></div>
  <div id=radiodada style="display:none"></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_sobekan><div class=cam><div class="bg blur"></div><div class=full id=sobekanset></div></div><div class=vign></div></div>
+<div class=L id=S_pintu><div class=cam><div class="bg blur"></div><div class=full id=pintuset></div></div><div class=vign></div></div>
+<div class=L id=S_laci><div class=cam><div class=warung style="filter:blur(8px) brightness(.7)"></div><div class=full id=laciset></div></div><div class=hujan style="opacity:.5"></div><div class=bawah></div><div class=vign></div></div>
 <!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
 <div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
  <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
@@ -180,6 +182,21 @@ $('kabelset').innerHTML=`<svg viewBox="0 0 1000 1300"><g stroke="#0A1418" stroke
  <g transform="translate(0 0)"><path d="M40 60 Q40 20 80 20 L300 20 Q340 20 340 60 L330 90 Q300 70 190 70 Q80 70 50 90 Z" fill="#B21E30" stroke="#0A1418" stroke-width="10" opacity=".9"/></g>
  <circle id=lampu2 cx="300" cy="150" r="30" fill="#D7263D"/></svg>`;
 $('pnl').innerHTML=TOKOH_RK.penelepon();
+$('pintuset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g stroke="#0A1418" stroke-linejoin="round">
+ <rect x="230" y="260" width="740" height="1400" rx="10" fill="#5A3A22" stroke-width="16"/>
+ <rect x="300" y="340" width="600" height="520" rx="8" fill="#4A2E1A" stroke-width="10"/><rect x="300" y="940" width="600" height="620" rx="8" fill="#4A2E1A" stroke-width="10"/>
+ <rect x="440" y="420" width="320" height="120" rx="10" fill="#EFE6D0" stroke-width="8"/>
+ <circle cx="860" cy="930" r="30" fill="#C9A24A" stroke-width="8"/>
+ <rect x="760" y="800" width="160" height="40" rx="8" fill="#8A8A8A" stroke-width="8"/><rect id=grendel x="700" y="808" width="120" height="24" rx="6" fill="#BDBDBD" stroke-width="6"/>
+ <rect x="230" y="1660" width="740" height="16" fill="#E8913A" stroke="none" opacity=".5" id="celahpintu"/></g>
+ <text x="600" y="497" text-anchor="middle" font-family="M" font-size="44" fill="#2A2420">STUDIO</text></svg>`;
+$('laciset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g stroke="#0A1418" stroke-linejoin="round">
+ <rect x="60" y="560" width="1080" height="260" fill="#6B4A2E" stroke-width="14"/>
+ <path d="M140 820 L1060 820 L1130 1380 L70 1380 Z" fill="#7A5434" stroke-width="14"/>
+ <path d="M190 880 L1010 880 L1060 1320 L140 1320 Z" fill="#3A2618" stroke-width="10"/>
+ <rect x="470" y="1000" width="260" height="230" rx="18" fill="none" stroke="#C9B89A" stroke-width="6" stroke-dasharray="18 12" opacity=".8" id="bekasradio"/>
+ <rect x="540" y="1390" width="120" height="40" rx="12" fill="#C9A24A" stroke-width="8"/></g></svg>`;
+
 // ---------- PT-02 ----------
 $('laptopset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
  <g transform="translate(150 560) scale(.86)"><rect x="0" y="0" width="1060" height="720" rx="34" fill="#2A3438" stroke="#0A1418" stroke-width="16"/><rect x="40" y="40" width="980" height="640" rx="14" fill="#0B1E26"/>
@@ -193,7 +210,7 @@ function bukuLog(sobek){return `<svg viewBox="0 0 1200 2040" width=1200 height=2
  <text x="60" y="100" font-family="M" font-size="34" fill="#2A2420">LOG TELEPON</text>${[0,1,2,3,4,5,6,7].map(i=>`<line x1="50" x2="510" y1="${150+i*90}" y2="${150+i*90}" stroke="#9A8A70" stroke-width="3"/>`).join('')}
  <text x="60" y="210" font-family="M" font-size="32" fill="#2A3A5A">00.41 Pak Har</text><text x="60" y="300" font-family="M" font-size="32" fill="#2A3A5A">00.58 Bu Sri</text><text x="60" y="390" font-family="M" font-size="32" fill="#B21E30">01.13 —</text>
  ${sobek?`<path d="M550 30 L600 30 L585 90 L610 150 L578 220 L606 300 L572 380 L604 460 L570 540 L600 620 L568 700 L598 780 L575 870 L550 870 Z" fill="#EFE6D0" stroke="#0A1418" stroke-width="8"/>
-   <path d="M600 30 L585 90 L610 150 L578 220 L606 300 L572 380 L604 460 L570 540 L600 620 L568 700 L598 780 L575 870" fill="none" stroke="#D7263D" stroke-width="5" id=tepisobek/>
+   <path d="M600 30 L585 90 L610 150 L578 220 L606 300 L572 380 L604 460 L570 540 L600 620 L568 700 L598 780 L575 870" fill="none" stroke="#D7263D" stroke-width="5" id="tepisobek"/>
    <rect x="640" y="30" width="410" height="840" fill="#3A2A1E" opacity=".55"/>`
   :`<rect x="550" y="30" width="500" height="840" fill="#EFE6D0" stroke="#0A1418" stroke-width="8"/>`}</g></svg>`}
 $('logsobekset').innerHTML=bukuLog(true);
@@ -258,6 +275,9 @@ function gambarAdegan(s,t,op){
  if(s.n=='logsobek'){const e=$('tepisobek');if(e)e.setAttribute('stroke-opacity',.45+.55*(.5+.5*Math.sin(t*5)))}
  if(s.n=='upiktidur'){$('upikbaring').style.transform=`rotate(-90deg) translateX(${Math.sin(t*1.6)*4}px)`;const r=$('radiodada').querySelector('#skala');if(r)r.setAttribute('opacity',.5+.5*(.5+.5*Math.sin(t*7)))}
  if(s.n=='sobekan'){}
+
+ if(s.n=='pintu'){$('celahpintu').setAttribute('opacity',.3+.4*(.5+.5*Math.sin(t*3)))}
+ if(s.n=='laci'){$('bekasradio').setAttribute('stroke-opacity',.4+.5*(.5+.5*Math.sin(t*4)))}
  if(s.n=='kabel'){$('lampu2').setAttribute('opacity',(.5+.5*Math.sin(t*10))>.5?1:.25)}
  if(s.n=='jahe'||s.n=='nek')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
  el.querySelectorAll('.hujan').forEach(h=>h.style.transform=`translate(${(t*90)%61}px,${(t*420)%240}px)`);
@@ -269,7 +289,7 @@ function render(t,mode){
    const sp=$('sampul');sp.style.display='block';sp.innerHTML=`<div style="position:absolute;left:0;right:0;top:1250px;display:flex;flex-direction:column;align-items:center;gap:26px">
    <div class=judul style="font-size:${D.sampul.ukuran||190}px;line-height:1;white-space:nowrap;color:#FFE6C8;-webkit-text-stroke:14px #05090B;paint-order:stroke fill">${D.sampul.teks}</div>
    <div class=frek style="font-size:62px;-webkit-text-stroke:8px #05090B;paint-order:stroke fill">${D.sampul.sub||''}</div></div>`;return}
- const [s,p]=segPada(t); const tr=s.tr==null?.45:Math.max(.4,s.tr); const k=cl((t-s.a)/tr);
+ const [s,p]=segPada(t); const tr=s.tr==null?.45:(s.tr<=0?0:Math.max(.4,s.tr)); const k=tr>0?cl((t-s.a)/tr):1;   // tr 0 = potong keras (kejutan)
  if(p&&k<1){gambarAdegan(p,t,1);gambarAdegan(s,t,.5-.5*Math.cos(Math.PI*k))}else gambarAdegan(s,t,1);
  const teg=nilai(D.teg,t)||0;
  $('tint').style.opacity=cl((teg-.35)/.65)*.95;

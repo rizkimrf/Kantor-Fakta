@@ -103,7 +103,14 @@
    "eks": {
     "dodi": "takut"
    },
-   "tegang": 0.7
+   "tegang": 0.7,
+   "potong": [
+    {
+     "kata": 9,
+     "adegan": "pintu",
+     "gerak": "dorong"
+    }
+   ]
   },
   {
    "adegan": "upiktidur",
@@ -119,16 +126,13 @@
    "tegang": 0.55,
    "potong": [
     {
-     "kata": 2,
+     "kata": 1,
      "adegan": "radio",
      "gerak": "tajam"
     },
     {
-     "kata": 7,
-     "adegan": "nek",
-     "eks": {
-      "nek": "takut"
-     },
+     "kata": 6,
+     "adegan": "laci",
      "gerak": "tajam"
     }
    ]
@@ -356,10 +360,6 @@
    "jenis": "dentum",
    "penutup": 0,
    "g": 0.8
-  },
-  {
-   "jenis": "kilat",
-   "penutup": 0
   },
   {
    "jenis": "ketukan",
