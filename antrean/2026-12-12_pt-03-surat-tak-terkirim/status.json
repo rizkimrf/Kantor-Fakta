@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-03",
  "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12",
  "format_resep": "pendengar-terakhir",
@@ -50,6 +50,13 @@
    "waktu": "2026-12-06T20:05+08:00",
    "siapa": "Ken",
    "teks": "Bos minta cap pos jadi 10 DES. Render ulang (hanya tanggal cap), cek LULUS, QC Dimas ulang PASS. Versi baru menunggu Setujui ulang Bos."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-06T20:15+08:00",
+   "catatan": "Setujui ulang versi cap pos 10 DES. Tayang Kam 10 Des 18.30 WITA, unggah manual Bos."
   }
  ],
  "terbit": {

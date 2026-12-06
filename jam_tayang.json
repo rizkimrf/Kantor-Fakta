@@ -1,8 +1,9 @@
 {
- "_catatan": "Jam tayang WITA. Keputusan Bos 28 Nov 2026: 1 Shorts per hari, kualitas di atas jumlah, tayang 18:30 (tugas terbit 18:17). Produksi harian 09:47 (1 Shorts). Video panjang Minggu 19:00 (diunggah manual Bos selama audit YouTube belum lolos).",
- "shorts_per_hari": 1,
+ "_catatan": "Jam tayang WITA. Bos 6 Des 2026: 2 Shorts per hari mulai Kam 10 Des, tayang 18:30 & 19:30 (tugas terbit 18:17). Produksi 09:47 = 2 Shorts per sesi. Video panjang Minggu 19:00 hanya bila Bos setujui. (Riwayat: 28 Nov 1 Shorts/hari 18:30.)",
+ "shorts_per_hari": 2,
  "shorts": [
-  "18:30"
+  "18:30",
+  "19:30"
  ],
  "panjang": [
   "19:00"
