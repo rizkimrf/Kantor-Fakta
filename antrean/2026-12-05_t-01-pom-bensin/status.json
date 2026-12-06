@@ -1,125 +1,138 @@
 {
-  "tahap": "disetujui",
-  "topik": "t 01 pom bensin",
-  "dibuat": "2026-12-05T09:52+08:00",
-  "format": "shorts",
-  "masalah": null,
-  "usulan_id": "T-01_pom-bensin",
-  "format_resep": "katanya-vs-ternyata",
-  "pilar": "Benda & kebiasaan sehari-hari",
-  "jadwal_tayang": "2026-12-05T18:30:00+08:00",
-  "agen": null,
-  "unggah_manual_bos": true,
-  "judul_usulan": "Selang pom bensin, kok tahu tangki udah penuh?",
-  "garis_besar": [
-    "Frame 0: 'klik!', selang berhenti sendiri",
-    "Bantah: tidak ada sensor listrik di ujung selang",
-    "Cara kerja: ada lubang kecil di ujung selang yang menyedot udara; begitu bensin menutup lubang itu, hisapannya menarik katup sampai menutup",
-    "Pertanyaan kedua: kenapa kadang berhenti padahal tangki belum penuh?"
-  ],
-  "catatan_bos": null,
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "tayang",
+ "topik": "t 01 pom bensin",
+ "dibuat": "2026-12-05T09:52+08:00",
+ "format": "shorts",
+ "masalah": null,
+ "usulan_id": "T-01_pom-bensin",
+ "format_resep": "katanya-vs-ternyata",
+ "pilar": "Benda & kebiasaan sehari-hari",
+ "jadwal_tayang": "2026-12-05T18:30:00+08:00",
+ "agen": null,
+ "unggah_manual_bos": true,
+ "judul_usulan": "Selang pom bensin, kok tahu tangki udah penuh?",
+ "garis_besar": [
+  "Frame 0: 'klik!', selang berhenti sendiri",
+  "Bantah: tidak ada sensor listrik di ujung selang",
+  "Cara kerja: ada lubang kecil di ujung selang yang menyedot udara; begitu bensin menutup lubang itu, hisapannya menarik katup sampai menutup",
+  "Pertanyaan kedua: kenapa kadang berhenti padahal tangki belum penuh?"
+ ],
+ "catatan_bos": null,
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-06T08:57:38.863Z"
   },
-  "riwayat": [
-    {
-      "waktu": "2026-12-05T09:52+08:00",
-      "siapa": "Ken",
-      "teks": "Folder dibuat dari usulan T-01_pom-bensin (disetujui Bos, produksi Sab 5 Des). Menepati janji seri T-06 ('Besok, selang bensin kok tahu tangkinya PENUH?'). Format B 55–75 dtk, Tebe + Nadia, cetakan Shorts. Tayang Sab 5 Des 18.30, unggah manual Bos. Janji seri penutup → token listrik (Min 6 Des)."
-    },
-    {
-      "waktu": "2026-12-05T10:20+08:00",
-      "siapa": "Laras",
-      "teks": "riset.md READY, skor Faktor Ternyata 8/10, 11 klaim (K1-K3, K8, K10 VERIFIED; K4-K7, K9 PARTIALLY_SUPPORTED; K11 FALSE). Catatan: WebFetch semua situs sumber diblokir jaringan, kutipan dari ringkasan pencarian, belum membuka halaman penuh. Koreksi garis besar: yang bergerak diafragma yang melepas kait tuas, bukan hisapan menarik katup langsung. Tahap -> pilih."
-    },
-    {
-      "dari": "pilih",
-      "ke": "naskah",
-      "oleh": "Ken",
-      "waktu": "2026-12-05T10:05+08:00",
-      "catatan": "Rudi: rencana_marketing.md LANJUT + seo.md (judul \"Selang bensin, kok tahu tangki sudah penuh?\"). Janji seri disamakan Ken dengan judul T-03 token listrik. Riset READY (Laras): K1–K3, K8, K10 VERIFIED; sumber hanya dari ringkasan pencarian (situs tak terbuka dari jaringan sesi)."
-    },
-    {
-      "dari": "naskah",
-      "ke": "cek_fakta",
-      "oleh": "Putri",
-      "waktu": "2026-12-05T11:00+08:00",
-      "catatan": "naskah.json + naskah_baca.txt + naskah_suara.txt (format B, 122 kata, ±53 dtk @2,3 kata/dtk, 9 adegan, klip 2). Hook: 'Selang bensin berhenti sendiri, kok tahu tangkinya penuh?' → Nadia 'Pasti ada sensornya!' → 'Bukan, lubang kecil yang nyedot udara.' (±5,5 dtk). Mekanisme ikut koreksi Laras (selaput → kait → tuas lepas → pegas nutup katup). Klaim K1–K6 saja; tanpa Pertamina, tanpa 'semua nozel', tanpa klik nominal rupiah. Janji seri dipendekkan jadi 'Besok, dua puluh angka token, kok jadi listrik?' supaya ekor ≤ ~4,5 dtk (versi seo.md tersimpan di janji_seri_catatan, Ken pilih). cek_standar dihitung manual (alat Bash tidak tersedia untuk Putri) — Ken mohon jalankan."
-    },
-    {
-      "dari": "cek_fakta",
-      "ke": "produksi",
-      "oleh": "Ken",
-      "waktu": "2026-12-05T10:35+08:00",
-      "catatan": "cek_fakta.md LULUS; cek_standar LULUS (121 kata). Janji seri versi pendek Putri disetujui."
-    },
-    {
-      "dari": "produksi",
-      "ke": "review",
-      "oleh": "Kiki",
-      "waktu": "2026-12-05T12:10+08:00",
-      "catatan": "Suara sekali (eleven_v4, 873 huruf ≈ 454 kredit, 55,1 dtk). Cetakan Shorts + aset baru studio-aset/aset-pom-bensin.js (SPBU sore oranye-merah-kuning, penampang nozel: jalur menyempit, pipa kecil ke lubang ujung, selaput, kait, tuas, pegas, katup). final.mp4 55,6 dtk 15,5 MB; cek_mulus LULUS (putaran ke-1: transisi lampu menyala di 54,4 dtk dihaluskan), cek_video LULUS. Sampul 'KOK TAHU PENUH?' (Tebe tengah-bawah, beda dari e-toll kanan-bawah & sinyal kiri-bawah). aset_manifest.md ditulis, katalog-aset dicatat."
-    },
-    {
-      "waktu": "2026-12-05T12:40+08:00",
-      "siapa": "Kiki",
-      "teks": "Perbaikan sampul 1 putaran (permintaan Ken, final.mp4 tidak dirender ulang): penampang nozel diperbesar (skala 1,05, sudut -65°) dengan ujung masuk mulut tangki yang utuh terlihat di tengah, bensin hampir menelan lubang kecil (lingkar merah tetap), Tebe kaget di tengah-bawah, teks 'KOK TAHU PENUH?' tetap. Aset: opsi baru tangkiDX di POM.penampang (kompatibel)."
-    },
-    {
-      "waktu": "2026-12-05T13:05+08:00",
-      "siapa": "Kiki",
-      "teks": "Sampul putaran terakhir (arahan Ken): nozel UTUH besar (gagang ±40% lebar) di tengah, corong masuk mulut tangki skuter cutaway kecil (±30% lebar), bensin nyaris menutup lubang kecil (lingkar merah), ledakan klik di tuas, Tebe kaget kiri-bawah (tidak memegang gagang), latar SPBU sore, teks 'KOK TAHU PENUH?' utuh, kanan bawah kosong. Lebih baik dari versi 1, dipakai. final.mp4 tidak dirender ulang."
-    },
-    {
-      "dari": "review",
-      "ke": "review",
-      "oleh": "Ken",
-      "waktu": "2026-12-05T10:55+08:00",
-      "catatan": "review.md LULUS (cek_video & cek_mulus LULUS, sampul v3 diterima) → QC Dimas."
-    },
-    {
-      "waktu": "2026-12-05T13:40+08:00",
-      "siapa": "Dimas",
-      "teks": "QC ke-1: REVISI (qc.md, SHA d7193547…). cek_standar final.mp4 GAGAL D2 (2,18 kata/dtk); 'lubang kecil' terucap > 6 dtk; ekor setelah jawaban 7,2 dtk (aturan 4 Des ≤ 4). Perbaikan = rapatkan jeda narasi tanpa kredit baru, render ulang, QC ulang. Fakta K1–K3 & aset OK, kepatuhan CLEAR. Tahap tidak diubah."
-    },
-    {
-      "waktu": "2026-12-05T14:00+08:00",
-      "siapa": "Kiki",
-      "teks": "Revisi QC Dimas REVISI-1 (putaran ke-2, tanpa kredit baru): 6 jeda narasi dirapatkan (asli disimpan audio/narasi_asli.mp3 + waktu_kata_asli.json, waktu_kata.json digeser), render ulang 53,5 dtk 15,0 MB. 'lubang' mulai ±5,53 dtk (waveform), diam akhir ±0,25 dtk, logo ±0,5 dtk, ekor setelah jawaban terakhir ±5,8 dtk (pengecualian Ken). cek_standar LULUS (D2 2,26), cek_mulus LULUS, cek_video LULUS. Gerak ditambah di adegan Nadia (gelembung melayang, Nadia bergoyang, kamera) & 'ketipu' (lubang oleng, Tebe ketawa bergoyang). Sampul: bodi skuter + jok terangkat + roda di sekitar tangki. Perlu QC ulang (SHA baru)."
-    },
-    {
-      "waktu": "2026-12-05T14:20+08:00",
-      "siapa": "Dimas",
-      "teks": "QC ke-2: PASS (qc.md, SHA 879c8ba3…). cek_standar LULUS (2,26 kata/dtk), cek_mulus LULUS, 'lubang' 5,53 dtk, ekor ±6,1 dtk = pengecualian Ken, label AI di paket_unggah.md, T-03 besok terjadwal. Tahap tidak diubah."
-    },
-    {
-      "dari": "review",
-      "ke": "menunggu_persetujuan",
-      "oleh": "Ken",
-      "waktu": "2026-12-05T11:00+08:00",
-      "catatan": "review Ken LULUS + QC Dimas PASS (QC ke-2, SHA256 879c8ba3…). Ekor ±5,8 dtk pengecualian Ken. Terkirim ke Kantor Visual; tayang Sab 5 Des 18.30, unggah manual Bos."
-    },
-    {
-      "dari": "menunggu_persetujuan",
-      "ke": "disetujui",
-      "oleh": "Bos (Kantor Visual)",
-      "waktu": "2026-12-05T11:10+08:00",
-      "catatan": "Setujui Bos dari HP (03:10 UTC), diterapkan Ken sesi 18.17. SHA256 aset video di Kantor Visual = 879c8ba3… = SHA QC PASS Dimas → tidak perlu QC ulang. Unggah manual Bos 4 platform."
-    }
-  ],
-  "video_asset_id": "3baba91e319e66a46eb704571b0e79f2",
-  "video_url": "/_blob/3baba91e319e66a46eb704571b0e79f2",
-  "thumb_asset_id": "675d32e9a40fce447d4e54e90ef610a9",
-  "thumb_url": "/_blob/675d32e9a40fce447d4e54e90ef610a9"
+  "tiktok": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-06T08:57:36.419Z"
+  },
+  "instagram": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-06T08:57:37.362Z"
+  },
+  "facebook": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-06T08:57:38.060Z"
+  }
+ },
+ "riwayat": [
+  {
+   "waktu": "2026-12-05T09:52+08:00",
+   "siapa": "Ken",
+   "teks": "Folder dibuat dari usulan T-01_pom-bensin (disetujui Bos, produksi Sab 5 Des). Menepati janji seri T-06 ('Besok, selang bensin kok tahu tangkinya PENUH?'). Format B 55–75 dtk, Tebe + Nadia, cetakan Shorts. Tayang Sab 5 Des 18.30, unggah manual Bos. Janji seri penutup → token listrik (Min 6 Des)."
+  },
+  {
+   "waktu": "2026-12-05T10:20+08:00",
+   "siapa": "Laras",
+   "teks": "riset.md READY, skor Faktor Ternyata 8/10, 11 klaim (K1-K3, K8, K10 VERIFIED; K4-K7, K9 PARTIALLY_SUPPORTED; K11 FALSE). Catatan: WebFetch semua situs sumber diblokir jaringan, kutipan dari ringkasan pencarian, belum membuka halaman penuh. Koreksi garis besar: yang bergerak diafragma yang melepas kait tuas, bukan hisapan menarik katup langsung. Tahap -> pilih."
+  },
+  {
+   "dari": "pilih",
+   "ke": "naskah",
+   "oleh": "Ken",
+   "waktu": "2026-12-05T10:05+08:00",
+   "catatan": "Rudi: rencana_marketing.md LANJUT + seo.md (judul \"Selang bensin, kok tahu tangki sudah penuh?\"). Janji seri disamakan Ken dengan judul T-03 token listrik. Riset READY (Laras): K1–K3, K8, K10 VERIFIED; sumber hanya dari ringkasan pencarian (situs tak terbuka dari jaringan sesi)."
+  },
+  {
+   "dari": "naskah",
+   "ke": "cek_fakta",
+   "oleh": "Putri",
+   "waktu": "2026-12-05T11:00+08:00",
+   "catatan": "naskah.json + naskah_baca.txt + naskah_suara.txt (format B, 122 kata, ±53 dtk @2,3 kata/dtk, 9 adegan, klip 2). Hook: 'Selang bensin berhenti sendiri, kok tahu tangkinya penuh?' → Nadia 'Pasti ada sensornya!' → 'Bukan, lubang kecil yang nyedot udara.' (±5,5 dtk). Mekanisme ikut koreksi Laras (selaput → kait → tuas lepas → pegas nutup katup). Klaim K1–K6 saja; tanpa Pertamina, tanpa 'semua nozel', tanpa klik nominal rupiah. Janji seri dipendekkan jadi 'Besok, dua puluh angka token, kok jadi listrik?' supaya ekor ≤ ~4,5 dtk (versi seo.md tersimpan di janji_seri_catatan, Ken pilih). cek_standar dihitung manual (alat Bash tidak tersedia untuk Putri) — Ken mohon jalankan."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-05T10:35+08:00",
+   "catatan": "cek_fakta.md LULUS; cek_standar LULUS (121 kata). Janji seri versi pendek Putri disetujui."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "oleh": "Kiki",
+   "waktu": "2026-12-05T12:10+08:00",
+   "catatan": "Suara sekali (eleven_v4, 873 huruf ≈ 454 kredit, 55,1 dtk). Cetakan Shorts + aset baru studio-aset/aset-pom-bensin.js (SPBU sore oranye-merah-kuning, penampang nozel: jalur menyempit, pipa kecil ke lubang ujung, selaput, kait, tuas, pegas, katup). final.mp4 55,6 dtk 15,5 MB; cek_mulus LULUS (putaran ke-1: transisi lampu menyala di 54,4 dtk dihaluskan), cek_video LULUS. Sampul 'KOK TAHU PENUH?' (Tebe tengah-bawah, beda dari e-toll kanan-bawah & sinyal kiri-bawah). aset_manifest.md ditulis, katalog-aset dicatat."
+  },
+  {
+   "waktu": "2026-12-05T12:40+08:00",
+   "siapa": "Kiki",
+   "teks": "Perbaikan sampul 1 putaran (permintaan Ken, final.mp4 tidak dirender ulang): penampang nozel diperbesar (skala 1,05, sudut -65°) dengan ujung masuk mulut tangki yang utuh terlihat di tengah, bensin hampir menelan lubang kecil (lingkar merah tetap), Tebe kaget di tengah-bawah, teks 'KOK TAHU PENUH?' tetap. Aset: opsi baru tangkiDX di POM.penampang (kompatibel)."
+  },
+  {
+   "waktu": "2026-12-05T13:05+08:00",
+   "siapa": "Kiki",
+   "teks": "Sampul putaran terakhir (arahan Ken): nozel UTUH besar (gagang ±40% lebar) di tengah, corong masuk mulut tangki skuter cutaway kecil (±30% lebar), bensin nyaris menutup lubang kecil (lingkar merah), ledakan klik di tuas, Tebe kaget kiri-bawah (tidak memegang gagang), latar SPBU sore, teks 'KOK TAHU PENUH?' utuh, kanan bawah kosong. Lebih baik dari versi 1, dipakai. final.mp4 tidak dirender ulang."
+  },
+  {
+   "dari": "review",
+   "ke": "review",
+   "oleh": "Ken",
+   "waktu": "2026-12-05T10:55+08:00",
+   "catatan": "review.md LULUS (cek_video & cek_mulus LULUS, sampul v3 diterima) → QC Dimas."
+  },
+  {
+   "waktu": "2026-12-05T13:40+08:00",
+   "siapa": "Dimas",
+   "teks": "QC ke-1: REVISI (qc.md, SHA d7193547…). cek_standar final.mp4 GAGAL D2 (2,18 kata/dtk); 'lubang kecil' terucap > 6 dtk; ekor setelah jawaban 7,2 dtk (aturan 4 Des ≤ 4). Perbaikan = rapatkan jeda narasi tanpa kredit baru, render ulang, QC ulang. Fakta K1–K3 & aset OK, kepatuhan CLEAR. Tahap tidak diubah."
+  },
+  {
+   "waktu": "2026-12-05T14:00+08:00",
+   "siapa": "Kiki",
+   "teks": "Revisi QC Dimas REVISI-1 (putaran ke-2, tanpa kredit baru): 6 jeda narasi dirapatkan (asli disimpan audio/narasi_asli.mp3 + waktu_kata_asli.json, waktu_kata.json digeser), render ulang 53,5 dtk 15,0 MB. 'lubang' mulai ±5,53 dtk (waveform), diam akhir ±0,25 dtk, logo ±0,5 dtk, ekor setelah jawaban terakhir ±5,8 dtk (pengecualian Ken). cek_standar LULUS (D2 2,26), cek_mulus LULUS, cek_video LULUS. Gerak ditambah di adegan Nadia (gelembung melayang, Nadia bergoyang, kamera) & 'ketipu' (lubang oleng, Tebe ketawa bergoyang). Sampul: bodi skuter + jok terangkat + roda di sekitar tangki. Perlu QC ulang (SHA baru)."
+  },
+  {
+   "waktu": "2026-12-05T14:20+08:00",
+   "siapa": "Dimas",
+   "teks": "QC ke-2: PASS (qc.md, SHA 879c8ba3…). cek_standar LULUS (2,26 kata/dtk), cek_mulus LULUS, 'lubang' 5,53 dtk, ekor ±6,1 dtk = pengecualian Ken, label AI di paket_unggah.md, T-03 besok terjadwal. Tahap tidak diubah."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-05T11:00+08:00",
+   "catatan": "review Ken LULUS + QC Dimas PASS (QC ke-2, SHA256 879c8ba3…). Ekor ±5,8 dtk pengecualian Ken. Terkirim ke Kantor Visual; tayang Sab 5 Des 18.30, unggah manual Bos."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-05T11:10+08:00",
+   "catatan": "Setujui Bos dari HP (03:10 UTC), diterapkan Ken sesi 18.17. SHA256 aset video di Kantor Visual = 879c8ba3… = SHA QC PASS Dimas → tidak perlu QC ulang. Unggah manual Bos 4 platform."
+  },
+  {
+   "waktu": "2026-12-06T18:17+08:00",
+   "oleh": "Ken",
+   "catatan": "Bos menandai sudah diunggah manual (YouTube, TikTok, Instagram, Facebook) 6 Des 08:57 UTC. Tahap -> tayang."
+  }
+ ],
+ "video_asset_id": "3baba91e319e66a46eb704571b0e79f2",
+ "video_url": "/_blob/3baba91e319e66a46eb704571b0e79f2",
+ "thumb_asset_id": "675d32e9a40fce447d4e54e90ef610a9",
+ "thumb_url": "/_blob/675d32e9a40fce447d4e54e90ef610a9"
 }
