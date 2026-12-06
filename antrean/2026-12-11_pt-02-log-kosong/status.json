@@ -1,32 +1,56 @@
 {
-  "tahap": "naskah",
-  "id_usulan": "PT-02",
-  "judul": "Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12",
-  "format_resep": "pendengar-terakhir",
-  "playlist": "pendengar-terakhir",
-  "latar": "studio Radio Kentongan di gedung bekas kantor pos, kota kecil, malam hujan",
-  "rencana_tayang": "2026-12-11 18:30 WITA",
-  "catatan_bos": "Bos 6 Des: tanpa bingkai hitam, tanpa glitch/patah-patah, subtitle jelas & beda warna per tokoh, tiap benda disebut = close-up benda itu, SFX momen tegang benar-benar mencekam (serasi dengan suara & ekspresi tokoh).",
-  "masalah": null,
-  "riwayat": [
-    {
-      "waktu": "2026-12-06T17:10+08:00",
-      "siapa": "Ken",
-      "teks": "Bos minta PT-02 dilanjutkan hari ini (Min 6 Des). Usulan PT-02 sudah disetujui Bos (Produksi, 5 Des). Memakai cetakan horor dari PT-01."
-    }
-  ],
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "menunggu_persetujuan",
+ "id_usulan": "PT-02",
+ "judul": "Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "studio Radio Kentongan di gedung bekas kantor pos, kota kecil, malam hujan",
+ "rencana_tayang": "2026-12-11 18:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-06T17:10+08:00",
+   "siapa": "Ken",
+   "teks": "Bos minta PT-02 dilanjutkan hari ini (Min 6 Des). Usulan PT-02 sudah disetujui Bos (Produksi, 5 Des). Memakai cetakan horor dari PT-01."
+  },
+  {
+   "waktu": "2026-12-06T17:20+08:00",
+   "siapa": "Putri",
+   "teks": "Naskah 17 baris, 155 kata; cek_standar LULUS. Cek naskah Ken lolos."
+  },
+  {
+   "waktu": "2026-12-06T17:35+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara 1.286 huruf (±669 kredit). Cetakan horor dipakai ulang + adegan baru (rekaman, log sobek, Upik tidur, sobekan, pintu, laci). cek_mulus LULUS."
+  },
+  {
+   "waktu": "2026-12-06T17:55+08:00",
+   "siapa": "Dimas",
+   "teks": "QC REVISI: pintu & laci disebut tanpa close-up. Diperbaiki (putaran 2), QC ulang PASS."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-06T18:05+08:00",
+   "catatan": "Catatan Bos 6 Des dikerjakan. Video & sampul diunggah ke Kantor Visual."
   }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "video_asset_id": "675bd787677ffd7dfc2b01a9abcdfe89",
+ "thumb_asset_id": "04187e0d40c1a3c8cafc340f4d81a27a"
 }

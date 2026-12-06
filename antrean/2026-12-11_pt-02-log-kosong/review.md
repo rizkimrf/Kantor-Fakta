@@ -6,3 +6,5 @@ Dilihat: sampul + 10 adegan (2,5 · 14 · 25 · 29 · 32 · 40 · 44,8 · 53 · 
 - Tulisan di gambar disengaja & benar (REKAMAN · 01.13, TELEPON/REKAMAN 00:01:13, LOG TELEPON, KOSONG). ✔
 - Penelepon hanya didengar lewat rekaman; tidak tampil. Tanpa darah. ✔
 - Standar Bos 6 Des: tanpa bingkai hitam, tanpa glitch, subtitle per tokoh, close-up tiap benda, SFX tegang (riser + dentum + detak + bisik + kertas disobek). ✔
+
+Revisi setelah QC Dimas (putaran 2): close-up pintu STUDIO (±36,2 dtk) & laci kosong (±45,5 dtk); penutup potong keras tanpa tumpang-tindih. Semua cek LULUS lagi.
