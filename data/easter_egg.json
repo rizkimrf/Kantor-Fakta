@@ -23,7 +23,8 @@
    "isi": "halaman buku log yang sobek",
    "tanam": 2,
    "bayar": 8,
-   "status": "rencana"
+   "status": "ditanam",
+   "ditanam_di": "2026-12-11_pt-02-log-kosong"
   },
   {
    "id": "E04",

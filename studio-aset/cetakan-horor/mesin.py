@@ -78,6 +78,9 @@ def rapatkan(b):
 for b, L in zip(baris, LIN["baris"]):
     f = L.get("cepat", CEPAT)
     seg = rapatkan(b)
+    if L.get("efek") == "rekaman":   # suara diputar ulang dari laptop: sempit, desis pita, sedikit goyang
+        seg = sg.lfilter(*sg.butter(2, [350 / (SR / 2), 3200 / (SR / 2)], "band"), seg) * 1.6
+        seg = seg + np.random.default_rng(3).standard_normal(len(seg)) * .012
     b["seg"] = regang(seg, f); b["f"] = f
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
     b["kw"] = [(x / f, y / f) for x, y in b["kw"]]
@@ -134,6 +137,7 @@ for E in LIN.get("sfx", []):
         for j in range(12):
             if 0 <= int(tt_ * FPS) + j < NF: kilat[int(tt_ * FPS) + j] = max(kilat[int(tt_ * FPS) + j], np.exp(-j / 3.5))
     if E["jenis"] == "dering": EV["dering"].append(tt_)
+    if E["jenis"] == "rekjalan": EV["rekjalan"] = tt_
     if E["jenis"] == "jarum": EV["jamjalan"] = [tt_, tt_ + E.get("dur", 2.0)]; EV["jamgetar"] = tt_ + E.get("dur", 2.0)
 
 # ---------- 3. gerak mulut ----------
@@ -245,6 +249,15 @@ def pintu_kabel():
     n = int(.5 * SR); x = np.arange(n) / SR
     return serang(lp(rng.standard_normal(n), 900) * np.exp(-x / .06) * 1.2 + np.sin(2 * np.pi * 90 * x) * np.exp(-x / .08), 5)
 
+def sobek(dur=.9):
+    """kertas disobek pelan: rentetan serat (noise bandpass) yang makin rapat"""
+    n = int(dur * SR); x = np.arange(n) / SR; out = np.zeros(n); k = 0.0
+    while k < dur - .03:
+        m = int(.012 * SR); i0 = int(k * SR); seg = bp(rng.standard_normal(m), 1800, 7000) * np.hanning(m)
+        out[i0:i0 + m] += seg * rng.uniform(.4, 1.0); k += rng.uniform(.006, .03) * (1.4 - k / dur)
+    dasar = bp(rng.standard_normal(n), 1500, 6000) * .35          # dasar serat bersambung: tidak ada lompatan volume tajam
+    out = (out + dasar * np.std(out) / (np.std(dasar) + 1e-12)) * np.hanning(n) ** .6
+    return serang(out, 60)
 def rms1(x): return np.sqrt(np.mean(x ** 2)) + 1e-12
 for E in LIN.get("sfx", []):
     j, t0, g = E["jenis"], E["_t"], E.get("g", 1.0)
@@ -258,6 +271,8 @@ for E in LIN.get("sfx", []):
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
+    elif j == "sobek": add(sobek(E.get("dur", .9)), t0, .45 * g, pan=E.get("pan", .3))
+    elif j == "putar": add(klik(1.0, 4000), t0, .7 * g); add(klik(.6, 3000), t0 + .12, .5 * g)
     elif j == "guntur": sua.guntur(t0, .25 * g)
     elif j == "kilat": pass
     elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=E.get("sisa", .3))

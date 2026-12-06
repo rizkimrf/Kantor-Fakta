@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-01",
  "judul": "Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/12",
  "format_resep": "pendengar-terakhir",
@@ -35,6 +35,13 @@
    "oleh": "Ken",
    "waktu": "2026-12-06T16:50+08:00",
    "catatan": "Catatan Bos 6 Des dikerjakan (lihat review.md). Video & sampul diunggah ke Kantor Visual."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-06T08:57:24Z",
+   "catatan": "Tombol Setujui di Kantor Visual. Tayang Kam 10 Des 18.30 WITA, unggah manual Bos."
   }
  ],
  "terbit": {

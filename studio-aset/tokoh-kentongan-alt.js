@@ -15,6 +15,7 @@
     e = e || "tenang";
     if (e.endsWith("!")) { kedip = true; e = e.slice(0, -1); }
     if (e.includes("@")) { buka = +e.split("@")[1]; e = e.split("@")[0]; }
+    if (e === "tidur") kedip = true;   // mata terpejam terus (tidur pulas)
     const ox = cx - 22 * s, kx = cx + 22 * s;
     let m = kedip
       ? `<path d="M${ox - 7 * s} ${cy} h${14 * s} M${kx - 7 * s} ${cy} h${14 * s}" ${g(5)}/>`

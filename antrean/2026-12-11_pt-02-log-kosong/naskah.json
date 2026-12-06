@@ -1,0 +1,147 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "bagian": "2/12",
+ "judul": "Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12",
+ "latar": "studio Radio Kentongan 101,3 FM di gedung bekas kantor pos, kota kecil; malam hujan; warung wedang jahe Nek Ijah di depan studio",
+ "thumbnail_teks": "LOG KOSONG",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, call log book with the last page torn out, laptop waveform glowing red behind",
+ "easter_egg": {
+  "tanam": [
+   "E03 halaman buku log yang sobek"
+  ],
+  "bayar": [
+   "Pertanyaan PT-01 'nomornya nggak masuk log' dijawab: log kosong, tapi rekamannya ada",
+   "E02 (gema, belum dibayar penuh): radio saku Upik menyala sendiri di dadanya padahal disimpan di laci"
+  ],
+  "catatan_bayar": "Telur Musim 1 yang lama hanya E01 (bayar Bagian 7) & E02 (bayar Bagian 12) — belum jatuh tempo. Bagian 2 membayar pertanyaan terbuka Bagian 1 (nomor tak tercatat)."
+ },
+ "cliffhanger": "benda yang tak seharusnya ada (sobekan log di tangan Ratih)",
+ "menjawab_pertanyaan_lama": "Bagian 1: kenapa nomornya tidak tercatat? -> tidak ada nomor, tapi rekamannya ada (dan lebih panjang dari teleponnya)",
+ "momen_hangat": "Nek Ijah: 'tidurnya kayak kerbau habis bajak sawah', menyelimuti Upik pakai sarung",
+ "unsur_modern": "rekaman otomatis & gelombang suara di laptop Dodi",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "dodi",
+   "narasi": "Rekaman semalam masih ada di laptop. Jam satu lewat tiga belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen showing an audio waveform labelled REKAMAN 01.13, recording timer still running",
+   "shot": "rekaman",
+   "teks_layar": "PENDENGAR TERAKHIR · 2/12"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Tapi di buku log nggak ada nomor masuk, Dod. Kolomnya kosong melompong.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the paper call log book, the 01.13 row empty",
+   "shot": "log"
+  },
+  {
+   "no": 3,
+   "pembicara": "dodi",
+   "narasi": "Makanya aku penasaran. Semua telepon kurekam otomatis. Dengar baik-baik, ya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi with square glasses and grey hoodie, laptop glow",
+   "shot": "dodi"
+  },
+  {
+   "no": 4,
+   "pembicara": "penelepon",
+   "narasi": "Ratih. Suaramu malam ini lebih pelan dari biasanya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen showing an audio waveform labelled REKAMAN 01.13, recording timer still running",
+   "shot": "rekaman"
+  },
+  {
+   "no": 5,
+   "pembicara": "ratih",
+   "narasi": "Itu dia. Suaranya datar banget, kayak orang nggak napas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih, maroon hijab, red headphones, frightened",
+   "shot": "ratih"
+  },
+  {
+   "no": 6,
+   "pembicara": "dodi",
+   "narasi": "Bukan itu, Rat. Dengar yang di belakangnya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi with square glasses and grey hoodie, laptop glow",
+   "shot": "dodi"
+  },
+  {
+   "no": 7,
+   "pembicara": "dodi",
+   "narasi": "Suaranya aku kecilkan. Desis di belakangnya aku besarkan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen showing an audio waveform labelled REKAMAN 01.13, recording timer still running",
+   "shot": "rekaman"
+  },
+  {
+   "no": 8,
+   "pembicara": "upik",
+   "narasi": "Kak... Kak Ratih... jangan diangkat. Itu bukan buat Kakak.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen showing an audio waveform labelled REKAMAN 01.13, recording timer still running",
+   "shot": "rekaman"
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Itu suara Upik!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih, maroon hijab, red headphones, frightened",
+   "shot": "ratih"
+  },
+  {
+   "no": 10,
+   "pembicara": "dodi",
+   "narasi": "Upik dari tadi di warung, Rat. Sama Nek Ijah. Pintu studio juga kututup rapat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi with square glasses and grey hoodie, laptop glow",
+   "shot": "dodi"
+  },
+  {
+   "no": 11,
+   "pembicara": "nek",
+   "narasi": "Upik? Tidurnya kayak kerbau habis bajak sawah. Nenek sampai selimuti pakai sarung.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik asleep on the wooden warung bench under a checkered sarung, yellow pocket radio on her chest, rain outside",
+   "shot": "upiktidur"
+  },
+  {
+   "no": 12,
+   "pembicara": "nek",
+   "narasi": "Tapi... radionya kok ada di dadanya? Tadi sudah Nenek simpan di laci.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the yellow pocket radio glowing by itself on Upik's chest, tiny kentongan charm",
+   "shot": "radio"
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Dod, putar lagi. Bagian paling akhir, yang tadi kepotong.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih, maroon hijab, red headphones, frightened",
+   "shot": "ratih"
+  },
+  {
+   "no": 14,
+   "pembicara": "dodi",
+   "narasi": "Rekamannya lebih panjang dari teleponnya. Teleponnya sudah putus, rekamannya jalan terus.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen showing an audio waveform labelled REKAMAN 01.13, recording timer still running",
+   "shot": "rekaman"
+  },
+  {
+   "no": 15,
+   "pembicara": "dodi",
+   "narasi": "Ada suara orang nyobek kertas! Pelan banget.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi with square glasses and grey hoodie, laptop glow",
+   "shot": "dodi"
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Buku log... halaman terakhirnya mana? Tadi masih utuh.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the call log book with its last page torn out, ragged paper edge",
+   "shot": "logsobek"
+  },
+  {
+   "no": 17,
+   "pembicara": "ratih",
+   "narasi": "Dod... sobekannya ada di tanganku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's hand holding a torn scrap of log paper written 01.13",
+   "shot": "sobekan",
+   "jeda": true
+  }
+ ]
+}
