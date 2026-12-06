@@ -62,12 +62,19 @@ Setiap kalimat penting diberi tag emosi di depannya (tag tidak ikut terbaca/terh
 - Volume akhir -14 LUFS dengan kompresi ringan supaya bisikan tetap jelas di HP (LRA ≤ 6). Jeda narasi tidak pernah hening total: isi hujan/dengung lampu/jam (lihat SUASANA SUARA).
 
 ## SUASANA SUARA (Bos 5 Des malam) — wajib di semua video
-Bos: desis/frekuensi radio jangan dominan; suasana harus mencekam tapi nyaman, penonton terasa duduk **di samping** tokoh. Pakai `scripts/suasana.py` (kelas `Suasana`), jangan bikin efek latar sendiri dari nol.
+Bos: desis/frekuensi radio jangan dominan; suasana harus mencekam (di bagian tegang benar-benar mencekam, lihat STANDAR MUTU no. 5 — Bos 6 Des), penonton terasa duduk **di samping** tokoh. Pakai `scripts/suasana.py` (kelas `Suasana`), jangan bikin efek latar sendiri dari nol.
 - **Desis radio** hanya tipis (-46 dB relatif suara) + desis telepon HANYA saat Penelepon bicara (`s.penelepon`). Tidak ada lagi bunyi mencari frekuensi panjang.
 - **Latar per playlist** (`playlist=`): Pendengar Terakhir = hujan di atap seng, detak jam dinding, dengung lampu, angin jendela, derit kayu & guntur jauh sesekali · Telepon Masuk = malam kampung penelepon: jangkrik, kodok sawah, angin, kentongan ronda jauh · Belum Terjawab = ruangan sepi, detak jam lebih jelas, drone rendah, denyut pelan.
 - **Stereo, bukan mono:** tokoh diletakkan kiri/kanan (`POSISI`), latar lebar, gema ruang kecil samar — rasa "ikut duduk di studio". Penelepon di tengah, kering, lewat telepon.
 - Latar 16–25 dB di bawah suara tokoh dan mengalah saat tokoh bicara; **puncak** pakai `s.puncak(t)` (latar ditarik turun, detak jantung, dentum rendah); jeda pakai `s.jeda()` — tidak pernah hening total.
 - Contoh dengar: `aset/brand-rk/contoh-suasana.mp4`. Akhir: loudnorm -14 LUFS.
+
+## STANDAR MUTU VIDEO (Bos 6 Des) — wajib, dicek Ken di review & Dimas di QC
+1. **Tanpa bingkai/pinggiran hitam** di tepi mana pun: gambar penuh 1080x1920 (9:16), tidak ada bar atas/bawah/samping (`cek_mulus.py` cropdetect harus bersih).
+2. **Tanpa glitch** (frame rusak, kedip warna polos, objek meloncat/hilang sekejap) dan **tanpa patah-patah**: 30 fps tetap, tanpa frame dobel/beku, gerak & transisi halus dengan easing. Efek statis/kedip lampu yang disengaja ≤ 6 frame dan hanya di momen cerita, bukan tampak seperti kerusakan.
+3. **Subtitle jelas antar tokoh:** tiap baris subtitle diberi warna/label tokoh yang konsisten (Ratih, Dodi, Nek Ijah, Upik, Penelepon dibedakan), huruf tebal + garis tepi gelap, terbaca di HP, di zona aman, tidak menutupi wajah atau benda yang sedang disorot. Satu baris = satu pembicara; tidak dua tokoh dalam satu kotak.
+4. **Sorot benda = shot benda itu sendiri:** setiap kali naskah menyebut/menunjukkan benda (jam dinding, buku log, telepon, radio saku, amplop, lentera…), adegan pindah ke **close-up benda itu** sampai jelas terlihat (min ±1,2 dtk), bukan sekadar disebut sementara layar menampilkan tokoh/ruangan. Kolom `visual` naskah menuliskan shot close-up-nya; Kiki menggambarnya; Ken mengecek tiap penyebutan benda punya shot-nya.
+5. **Momen mencekam harus benar-benar mencekam:** begitu cerita masuk ketegangan, SFX tidak boleh lembut/lucu/"bercanda" — pakai drone rendah yang naik, dentum (impact) berat, detak jantung, derit/ketukan tanpa sumber, statis tajam, lalu hening-tipis (suasana tetap ada) tepat sebelum kejutan. Naikkan latar suasana di momen ini (hanya 8–12 dB di bawah suara tokoh, bukan 16–25 dB). Suara tokoh (tag emosi) dan **ekspresi wajah tokoh** (mata melebar, tegang, takut) harus serasi dengan SFX — cerita, suara, dan ekspresi membangun suasana bersama. Momen hangat Nek Ijah/Upik tetap boleh lembut, tapi jangan bocor ke bagian tegang.
 
 ## Aturan naskah horor (`scripts/cek_standar.py` LULUS)
 1. Kalimat pendek; satu kalimat satu gambar. Kalimat pertama ≤ 12 kata dan sudah ganjil (tanpa salam).
