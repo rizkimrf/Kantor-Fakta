@@ -1,0 +1,21 @@
+{
+ "dibuat": "2026-12-07T08:30+08:00",
+ "sumber": {
+  "statistik_youtube.py": "DILEWATI - kunci YT_CLIENT_ID kosong di sesi ini",
+  "statistik_sosial.py": "DILEWATI - kunci TikTok/Instagram/Facebook kosong di sesi ini",
+  "radar_pola.py": "DILEWATI - kunci YouTube kosong",
+  "pakai": "data/snapshot_youtube.csv & snapshot_tiktok.csv terakhir 2026-12-06T10:18Z (sesi 18.17 Min 6 Des)"
+ },
+ "radio_kentongan": {
+  "video_tayang": 0,
+  "catatan": "Video Radio Kentongan pertama (Siaran Pertama) dijadwalkan Sen 7 Des; PT-01/PT-02 Rab 9 Des; data mulai 10 Des. Belum ada angka per playlist."
+ },
+ "fakta_lama_snapshot_6des": {
+  "n_video_ada_persen": 28,
+  "median_persen_ditonton": 58.1,
+  "median_views": 1547,
+  "median_subs_per_1000": 1.15,
+  "median_komentar_per_1000": 0.0,
+  "subscriber_channel": "UNKNOWN (tidak tertarik sesi ini; 90 pada 4 Des)"
+ }
+}

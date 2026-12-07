@@ -19,3 +19,14 @@ Tulis juga bukti yang BERTENTANGAN, bukan hanya yang mendukung. Jangan mengubah 
 | L2 | Kalimat perintah di penutup (kirim/tag/komen/satu kata) = titik bocor terbesar video | peta retensi 4 Des: Presto 0:44, Sabun 0:50, Jari 0:56, Nyamuk 0:52, Barcode 0:50, Cabai 0:50 (6 video pra-resep). Bertentangan: belum ada (video resep sudah tanpa perintah, jadi tidak bisa dibandingkan langsung) | 4 Des 2026 | menguatkan resep (bukan aturan baru) |
 | L2 | Kalimat keterangan (tahun/nama/tempat/"katanya") di detik 5–8 = bocor terbesar | peta retensi 4 Des: 10 video format lama bocor terbesar di 0:07–0:08 (Gunting −8,5 poin "Maret 1950", Indonesia, Durian, Toba, Odol, Ketchup, Micin, Pedas, Rice cooker). Bertentangan: Micin tetap 60% sampai akhir; semua video format lama (bisa efek format, bukan kalimat) | 4 Des 2026 | hipotesis → aturan naskah harian |
 | L1 | Retensi sangat tinggi belum tentu subscriber | Eskalator 94,1% ditonton, 27.127 views → 0,7 subs/1.000 (median 1,3). Sejalan dengan L2 29 Nov (Lupa, Cabai) | 4 Des 2026 | pengamatan |
+
+## Radio Kentongan (mulai 10 Des 2026) — tabel baru, data lama tidak dicampur
+Pola channel fakta di atas TIDAK otomatis berlaku. Yang dibawa hanya sebagai hipotesis (L2), harus dibuktikan ulang dengan video Radio Kentongan.
+
+| Tingkat | Pola | Bukti | Tanggal | Status |
+|---|---|---|---|---|
+| L4 | Teks publik gaya siaran, tanpa ajakan frontal/kirim/tag/komen | Keputusan Bos 5 Des (SUARA PUBLIK) + data lama: penutup perintah = titik bocor terbesar di 6 video (peta retensi 4 Des) | 7 Des 2026 | SOP (kentongan-inti) |
+| L2 | Cerita satu rantai tanpa perintah menaikkan % ditonton | Channel fakta: resep median 62,5% (n=5) vs lama ±51%. BERTENTANGAN: subs/1.000 resep turun (0,9 vs 1,15) | 7 Des 2026 | hipotesis dibawa → ukur ulang di E6 |
+| L2 | Retensi tinggi tidak otomatis jadi subscriber | Eskalator 92,9% → 0,9 subs/1.000; Lupa, Cabai (29 Nov). Bertentangan: Pintu minimarket 2,1/1.000 | 7 Des 2026 | hipotesis → E8 (apakah seri/tokoh tetap memperbaikinya) |
+| L1 | Durasi pemenang niche cerita horor 85–177 dtk; tokoh & dunia tetap; detail yang ditemukan penonton memicu komentar | Bedah 10 video akun lain (5 Des) — bukan data channel kita | 7 Des 2026 | pengamatan eksternal |
+| — | Belum ada pola dari video Radio Kentongan sendiri | 0 video tayang ≥ 24 jam per 7 Des | 7 Des 2026 | tunggu laporan 14 Des |

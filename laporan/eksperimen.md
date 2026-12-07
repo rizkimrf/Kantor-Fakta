@@ -17,3 +17,17 @@ Setiap eksperimen juga punya **metrik penjaga** (yang tidak boleh turun) dan **k
 ## E5 — Promosi TikTok (Bos, dicatat 30 Nov 2026 19.24)
 Tangkapan layar Bos: status Aktif · 5 materi terlihat (tersentak mau tidur, cegukan, jari keriput, asal nama Indonesia, cabai/sambal) + "lebih banyak" · **26 pengikut baru · 3.866 tayangan · biaya Rp6.204 · 2,5 jam ditonton · Rp238 per pengikut** · ≈ 6,7 pengikut per 1.000 tayangan.
 Data mentah: `data/iklan_tiktok.csv` (tambah baris setiap Bos kirim tangkapan baru). Video ini ditandai `diiklankan_tiktok` → angka TikTok-nya keluar dari median organik di rapor.
+
+## Penutupan eksperimen channel fakta — Sen 7 Des 2026 (Ken)
+Channel berganti niche ke Radio Kentongan (Bos 5 Des) → E0–E5 ditutup dengan hasil terakhir apa adanya (snapshot 6 Des 10.18 UTC; skrip statistik tidak jalan Senin ini, kunci kosong).
+- **E1 DITUTUP — sebagian berhasil, metrik penjaga GAGAL.** % ditonton video resep: Kedutan 62,4 · Cegukan 62,5 · Layar HP 70,1 · Eskalator 92,9 · E-toll 56,7 → median **62,5% (n=5)** vs format lama ±51%. Views median resep 1.646 vs semua 1.547 (Eskalator satu-satunya yang tembus). Subs/1.000 resep: Kedutan 1,3 · Cegukan 0,6 · Layar HP 1,5 · Eskalator 0,9 · E-toll 0 → median 0,9 vs 1,15 semua → **penjaga turun**. "Tetap menonton" Studio tidak pernah didapat → UNKNOWN. Pelajaran dibawa: tanpa perintah di penutup + cerita satu rantai menaikkan retensi; retensi tidak otomatis jadi subscriber.
+- **E2 DITUTUP — tidak bisa disimpulkan.** A resep n=1 (Eskalator) vs B resep n=4. Tidak pernah mencapai 5 per kelompok.
+- **E3 & E4 DITUTUP — UNKNOWN.** Views berbayar vs organik tidak pernah bisa dipisah; subscriber channel 41 (29 Nov) → 61 (1 Des) → 90 (4 Des) bercampur dengan Eskalator organik & promosi TikTok. Tidak ada kesimpulan sebab-akibat.
+- **E5 (promosi TikTok)** selesai dicatat; tidak ada tangkapan baru.
+
+## Eksperimen Radio Kentongan (mulai 10 Des 2026)
+| ID | Mulai | Hipotesis | Variabel | Kelompok | Metrik sukses | Metrik penjaga | Kriteria gagal | Status / hasil |
+|---|---|---|---|---|---|---|---|---|
+| E6 | 10 Des 2026 | Cerita 70–120 dtk (DNA horor) menahan % ditonton ≥ 60% walau 2× lebih panjang dari Shorts fakta | durasi | PT bagian ±65 dtk vs bagian yang 80–110 dtk | median % ditonton & menit ditonton per video | views 48 jam tidak turun | median % ditonton < 50% setelah 5 video | **belum mulai** (0 video tayang) |
+| E7 | 10 Des 2026 | Tayang 19.30 (bagian kedua hari itu) mendapat views lebih besar karena penonton bagian 1 lanjut | jam tayang | 18.30 vs 19.30, hari yang sama | views 24 jam & subs/1.000 | jam tayang nyata = jadwal (±5 mnt) | selisih < 10% setelah 5 pasang | **belum mulai** |
+| E8 | 10 Des 2026 | Pendengar Terakhir (seri) mendatangkan subs/1.000 lebih tinggi dari Belum Terjawab (satuan) | playlist | PT vs BT (vs TM bila ada kiriman) | subs/1.000 & komentar/1.000 | % ditonton tidak < 50% | selisih < 0,5 subs/1.000 setelah 4 minggu | **belum mulai** (BT-01 diusulkan 18 Des) |
