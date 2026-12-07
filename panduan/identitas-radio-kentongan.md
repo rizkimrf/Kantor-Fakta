@@ -5,7 +5,7 @@ Blueprint lengkap: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD
 
 - Nama: Radio Kentongan · handle @radiokentongan (cadangan @kentonganfm, @siarankentongan)
 - Tagline: "Masih ada yang belum tidur?" · Frekuensi fiksi 101,3 FM · jam studio selalu macet di 01.13
-- Tiga playlist: **Telepon Masuk** (TELEPON MASUK #001–#1000 + provinsi) · **Belum Terjawab** (BELUM TERJAWAB #01…) · **Pendengar Terakhir** (Musim 1, Bagian x/12)
+- Tiga playlist: **Telepon Masuk** (TELEPON MASUK #001–#1000 + provinsi) · **Belum Terjawab** (BELUM TERJAWAB #01…) · **Pendengar Terakhir** (Musim 1 & 2, Bagian x/9)
 - **Semua cerita berlatar Indonesia** (Bos 5 Des). Telepon Masuk hanya dari kiriman asli dengan izin.
 - **SUARA PUBLIK = SIARAN YANG SEDANG BERJALAN (Bos 5 Des 15.50):** semua teks publik (judul, deskripsi, bio, playlist, caption, penutup video, banner) ditulis seolah siaran radio sedang berlangsung dan penonton sudah menjadi pendengarnya. DILARANG ajakan frontal ("kirim ceritamu", "tulis di komentar", "follow", "perhatikan petunjuk") dan DILARANG menyebut strategi (easter egg, cliffhanger, seri, "jangan lewatkan"). Penonton harus ikut terlibat tanpa sadar. Cerita penonton masuk lewat DM (Bos 5 Des: tanpa formulir), di teks publik disebut "telepon ke studio". Penutup video = kalimat wajar dari dalam siaran (mis. Ratih: "Makasih udah nelpon. Line masih kebuka.").
 

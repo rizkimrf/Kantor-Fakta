@@ -26,7 +26,7 @@ Hantu tidak pernah jadi tokoh tetap dan hampir tidak pernah tampil utuh (siluet,
 |---|---|---|---|
 | **Telepon Masuk** | `telepon-masuk` | cerita kiriman penonton dibacakan Ratih seperti telepon masuk, lalu diperankan | TELEPON MASUK #001 + provinsi |
 | **Belum Terjawab** | `belum-terjawab` | misteri nyata di Indonesia yang belum terpecahkan; Dodi menelusuri, Ratih bertanya | BELUM TERJAWAB #01 |
-| **Pendengar Terakhir** | `pendengar-terakhir` | cerita bersambung buatan sendiri tentang rahasia studio (Musim 1 = 12 bagian, alur di blueprint) | Pendengar Terakhir 1/12 |
+| **Pendengar Terakhir** | `pendengar-terakhir` | cerita bersambung buatan sendiri tentang rahasia studio (18 bagian = Musim 1 9 + Musim 2 9, tamat di II 9/9; alur di `data/easter_egg.json`) | Pendengar Terakhir 1/9 · II 1/9 |
 - **Telepon Masuk HANYA dari kiriman asli** (DM ke akun YouTube/TikTok/Instagram — Bos 5 Des: tanpa formulir; tim membalas DM untuk minta izin adaptasi & penyamaran nama, izin dicatat di kiriman.md) dengan izin adaptasi; `status.json` `izin_penelepon: true`. Tidak pernah mengarang kiriman. Sebelum ada kiriman, slotnya diisi Pendengar Terakhir. Nama & tempat yang bisa mengenali orang disamarkan.
 - **Belum Terjawab** = alur fakta biasa: riset READY + tabel klaim, min 2 sumber kredibel, tanpa menuduh orang hidup, korban dihormati, tanpa foto asli korban.
 

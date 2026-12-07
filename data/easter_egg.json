@@ -1,5 +1,5 @@
 {
- "_catatan": "Buku besar easter egg Pendengar Terakhir Musim 1 (rancangan awal dari blueprint, 5 Des 2026). Putri memperbarui saat menulis tiap bagian; Ken memeriksa tidak ada yang belum dibayar > 6 bagian. Status: rencana | ditanam | dibayar. JANGAN disebut di teks publik.",
+ "_catatan": "Buku besar easter egg Pendengar Terakhir. Bos 7 Des: total 18 bagian = Musim 1 (9) + Musim 2 (9), cerita tamat di II 9/9. Status: rencana | ditanam | dibayar | dihapus. JANGAN disebut di teks publik. Easter egg 'abadi' (video pembuka) TIDAK PERNAH disinggung.",
  "musim": 1,
  "telur": [
   {
@@ -14,7 +14,7 @@
    "id": "E02",
    "isi": "gantungan kentongan kecil di radio saku Upik",
    "tanam": 1,
-   "bayar": 12,
+   "bayar": 9,
    "status": "ditanam",
    "ditanam_di": "2026-12-10_pt-01-penelepon-0113"
   },
@@ -22,7 +22,7 @@
    "id": "E03",
    "isi": "halaman buku log yang sobek",
    "tanam": 2,
-   "bayar": 8,
+   "bayar": 7,
    "status": "ditanam",
    "ditanam_di": "2026-12-11_pt-02-log-kosong"
   },
@@ -47,7 +47,7 @@
    "id": "E06",
    "isi": "bisikan di bawah musik",
    "tanam": 5,
-   "bayar": 11,
+   "bayar": 9,
    "status": "ditanam",
    "ditanam_di": "2026-12-11_pt-05-upik-tidak-ada"
   },
@@ -55,7 +55,7 @@
    "id": "E07",
    "isi": "nama di belakang foto peresmian terpotong",
    "tanam": 6,
-   "bayar": 10,
+   "bayar": 8,
    "status": "rencana"
   },
   {
@@ -63,36 +63,34 @@
    "isi": "kalender studio menunjuk tahun yang salah",
    "tanam": 7,
    "bayar": 10,
-   "status": "rencana"
+   "status": "dihapus",
+   "catatan": "Dihapus saat Musim 1 dipadatkan ke 9 bagian (Bos 7 Des)."
   },
   {
    "id": "E09",
    "isi": "suara latar di rekaman Laila mirip suara Nek Ijah",
-   "tanam": 8,
-   "bayar": 12,
+   "tanam": 7,
+   "bayar": 9,
    "status": "rencana"
   },
   {
    "id": "E10",
    "isi": "goresan angka di kursi penyiar",
-   "tanam": 9,
-   "bayar": 10,
+   "tanam": 7,
+   "bayar": 8,
    "status": "rencana"
   }
  ],
  "alur": {
-  "1": "Penelepon 01.13 menyebut nama Ratih padahal Ratih belum memperkenalkan diri -> 'Laila titip salam.'",
-  "2": "Dodi cek buku log: tidak ada nomor masuk, tapi rekamannya ada -> di rekaman terdengar suara Upik yang sedang tidur",
-  "3": "Nek Ijah: gedung ini bekas kantor pos, ada surat yang tak terkirim -> amplop beralamat ke radio, bertanggal besok",
-  "4": "Isi amplop: daftar lagu siaran malam ini, persis -> baris terakhir '01.13 - Upik'",
-  "5": "Upik hilang dari warung, radio sakunya menyala sendiri -> 'Kak, aku di bawah.'",
-  "6": "Ruang bawah tanah: Upik tertidur memeluk radio -> foto peresmian: Nek Ijah dengan wajah yang sama",
-  "7": "Ratih mendesak Nek Ijah; pamali 'jangan angkat panggilan dari jam yang macet' -> jam bergerak lalu macet lagi di 01.13",
-  "8": "Dodi menemukan halaman log sobek: rekaman Laila 7 th lalu -> 'Jangan biarkan dia jadi penyiar.'",
-  "9": "Siapa 'dia'? Ratih curiga pada dirinya -> 'Kamu sudah duduk di kursiku.'",
-  "10": "Penyiar sebelumnya juga hilang, tiap 7 tahun -> tahun ini tepat 7 tahun",
-  "11": "Semua telepon berdering bersamaan -> suara Penelepon berubah jadi suara Ratih",
-  "12": "Ratih mengangkat telepon, Laila menjawab, separuh rahasia terungkap -> gantungan kentongan Upik ada di foto lama (benih Musim 2)"
+  "1": "Penelepon 01.13 menyebut nama Ratih -> 'Laila titip salam.'",
+  "2": "Buku log kosong, rekaman ada, suara 'Kak...' -> halaman log sobek",
+  "3": "Gedung bekas kantor pos, surat tak terkirim -> amplop bertanggal besok",
+  "4": "Isi amplop: daftar lagu malam ini -> '01.13 — Upik'",
+  "5": "Upik hilang, radio saku menyala -> 'Kak, aku di bawah.'",
+  "6": "Ruang bawah: Upik selamat, foto peresmian -> wajah Nek Ijah sama",
+  "7": "Pamali jam macet, jam bergerak; halaman log: Laila 7 thn lalu; goresan kursi; rekaman -> 'Jangan biarkan dia jadi penyiar.'",
+  "8": "Kursi penyiar, goresan = tahun berjarak 7, nama penyiar pertama -> 'Kamu sudah duduk di kursiku.'",
+  "9": "FINALE M1: semua telepon berdering, bisikan nama penyiar, Laila menjawab, Nek Ijah tahu -> gantungan kentongan di foto lama"
  },
  "abadi": {
   "_catatan": "Easter egg video pembuka 'Siaran Pertama' (Bos setuju 5 Des 2026). TIDAK PERNAH dijawab, dibantah, atau disambung di episode/komentar mana pun.",
@@ -119,5 +117,17 @@
    }
   ],
   "usulan": "kursi kosong kelima selalu ada di latar studio semua video, tidak pernah disinggung (menunggu Bos)"
+ },
+ "bagian_per_musim": 9,
+ "alur_musim2": {
+  "1": "Siaran yang belum disiarkan -> tamu mengetuk 3x",
+  "2": "Pak tua & radio kuning bernomor seri sama -> 'dititipkan tahun 79'",
+  "3": "Iklan nomor seri oleh akun Laila, pak tua menghilang -> kedua radio memutar siaran besok",
+  "4": "Siaran besok terbukti -> berhenti di tengah kalimat Ratih",
+  "5": "Gantungan = milik penyiar pertama; tiap 7 thn radio memilih penyiar -> suara Upik membuka siaran besok",
+  "6": "Upik calon penyiar; Nek Ijah 1979 -> 'Laila menggantikan kamu.'",
+  "7": "Rantai putus lewat siaran yang didengar sampai habis -> Upik hilang 01.12",
+  "8": "KLIMAKS: siaran tanpa jeda, kentongan 3x, nama penyiar dibacakan -> 'Tinggal satu nama lagi.'",
+  "9": "TAMAT: 'Yang terakhir itu yang masih mendengarkan', jam 01.14, Upik selamat, radio pak tua padam"
  }
 }
