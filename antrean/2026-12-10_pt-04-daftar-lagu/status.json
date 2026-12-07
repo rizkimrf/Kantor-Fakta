@@ -1,5 +1,5 @@
 {
- "tahap": "review",
+ "tahap": "menunggu_persetujuan",
  "id_usulan": "PT-04",
  "judul": "Daftar Lagu Malam Ini | Pendengar Terakhir 4/12",
  "format_resep": "pendengar-terakhir",
@@ -67,6 +67,18 @@
    "oleh": "Ken",
    "waktu": "2026-12-07T12:55+08:00",
    "catatan": "review.md ditulis; menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-07T13:05+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS (SHA256 86e573ce…373c). Catatan: frame 0 subtitle kosong (cetakan), tanpa shot amplop dibuka, kepemilikan playlist (laptop Dodi vs susunan Ratih) perlu diperjelas di bagian berikut."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-07T13:10+08:00",
+   "catatan": "Video & sampul diunggah ke Kantor Visual."
   }
  ],
  "terbit": {
@@ -82,5 +94,7 @@
   "facebook": {
    "catatan": "unggah manual"
   }
- }
+ },
+ "video_asset_id": "37777b8bc950e4806e61c6251d07f5f7",
+ "thumb_asset_id": "520c295b5ee849b3c60d255263267d8a"
 }
