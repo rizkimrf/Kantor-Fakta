@@ -1,0 +1,85 @@
+{
+ "tahap": "menunggu_persetujuan",
+ "id_usulan": "PT-05",
+ "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/12",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "warung Nek Ijah depan studio Radio Kentongan, jam satu kurang lima",
+ "rencana_tayang": "2026-12-11 18:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-07T10:30+08:00",
+   "siapa": "Ken",
+   "teks": "Usulan PT-05 disetujui Bos (Produksi), jadwal produksi Sen 7 Des 2/2."
+  },
+  {
+   "waktu": "2026-12-07T10:32+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md dari alur 5: bayar E05, tanam E06."
+  },
+  {
+   "waktu": "2026-12-07T10:35+08:00",
+   "siapa": "Rudi",
+   "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
+  },
+  {
+   "waktu": "2026-12-07T10:40+08:00",
+   "siapa": "Putri",
+   "teks": "Naskah 16 baris, 152 kata; cek_standar LULUS."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-07T10:42+08:00",
+   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+  },
+  {
+   "waktu": "2026-12-07T11:05+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara 1.237 huruf (±643 kredit). Cetakan horor + 3 adegan baru (bangku kosong, sandal, CCTV di HP) & varian Ratih/Dodi di warung; melodi radio sintesis. cek_mulus LULUS di putaran 1 (klik putar radio dihapus)."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "oleh": "Ken",
+   "waktu": "2026-12-07T11:10+08:00",
+   "catatan": "review.md ditulis; menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-07T11:25+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS (SHA256 1d412ac5…653e). Catatan: kontinuitas baterai radio (dijaga di bagian berikut), lampu radio menyala sejak 35 dtk, frame 0 statis; tag 'anak hilang tengah malam' sebaiknya dihapus."
+  },
+  {
+   "waktu": "2026-12-07T11:30+08:00",
+   "siapa": "Rudi",
+   "teks": "Catatan QC: tag 'anak hilang tengah malam' dihapus; deskripsi jadi 'radio itu sudah lama tanpa baterai' (selaras Bagian 1)."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-07T11:35+08:00",
+   "catatan": "Video & sampul diunggah ke Kantor Visual."
+  }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "video_asset_id": "6b1b689472aed50ebb391450d342ba20",
+ "thumb_asset_id": "e211a68007ce9562ac82624b2ed49268"
+}

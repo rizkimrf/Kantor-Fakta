@@ -39,14 +39,17 @@
    "isi": "Upik menyenandungkan lagu yang belum diputar",
    "tanam": 4,
    "bayar": 5,
-   "status": "rencana"
+   "status": "dibayar",
+   "ditanam_di": "2026-12-10_pt-04-daftar-lagu",
+   "dibayar_di": "2026-12-11_pt-05-upik-tidak-ada"
   },
   {
    "id": "E06",
    "isi": "bisikan di bawah musik",
    "tanam": 5,
    "bayar": 11,
-   "status": "rencana"
+   "status": "ditanam",
+   "ditanam_di": "2026-12-11_pt-05-upik-tidak-ada"
   },
   {
    "id": "E07",

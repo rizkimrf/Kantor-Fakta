@@ -1,0 +1,69 @@
+{
+ "tahap": "produksi",
+ "id_usulan": "PT-04",
+ "judul": "Daftar Lagu Malam Ini | Pendengar Terakhir 4/12",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "studio Radio Kentongan (gedung bekas kantor pos), lewat tengah malam",
+ "rencana_tayang": "2026-12-10 19:30 WITA",
+ "catatan_bos": "",
+ "masalah": "cek_mulus TIDAK LULUS setelah 2 putaran (batas HEMAT KUOTA): audio terpotong kasar 49,23 dtk & frame dobel 43,20 dtk. Sebab: potong adegan di kata 0 baris 12 (dodi→putarsiar bersamaan) & pemangkasan napas di baris bergetar. Perbaikan SUDAH disiapkan di linimasa.json (baris 12 langsung putarsiar, jeda_napas_maks 0,3) — tinggal 1 render (±6 mnt, tanpa kredit ElevenLabs) bila Bos izinkan putaran ke-3.",
+ "riwayat": [
+  {
+   "waktu": "2026-12-07T09:50+08:00",
+   "siapa": "Ken",
+   "teks": "Usulan PT-04 disetujui Bos (Produksi), jadwal produksi Sen 7 Des 1/2. Sisa kredit ElevenLabs 16.292/40.000 (40,7%) — cukup untuk 2 Shorts."
+  },
+  {
+   "waktu": "2026-12-07T09:55+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md dari alur 4 easter_egg.json: tanam E05, bayar pertanyaan Bagian 3."
+  },
+  {
+   "waktu": "2026-12-07T10:00+08:00",
+   "siapa": "Rudi",
+   "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
+  },
+  {
+   "waktu": "2026-12-07T10:05+08:00",
+   "siapa": "Putri",
+   "teks": "Naskah 18 baris, 153 kata; cek_standar LULUS."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-07T10:08+08:00",
+   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+  },
+  {
+   "waktu": "2026-12-07T10:55+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara 1.253 huruf (±652 kredit). Cetakan + 5 adegan baru (amplop di meja, kertas susunan siaran, lipatan & baris 01.13, playlist laptop) & varian Nek/Upik di studio. Render 1: cek_mulus gagal (celah narasi 1,2 dtk sebelum tawa Nek Ijah)."
+  },
+  {
+   "waktu": "2026-12-07T11:05+08:00",
+   "siapa": "Kiki",
+   "teks": "Putaran 1: narasi dipadatkan → gagal (audio terpotong kasar 11,9 & 12,6 dtk). Putaran 2: narasi asli dikembalikan, stempel waktu tawa Nek Ijah dikoreksi → gagal (49,23 dtk audio, 43,20 dtk frame dobel)."
+  },
+  {
+   "waktu": "2026-12-07T11:30+08:00",
+   "siapa": "Ken",
+   "teks": "Batas 2 putaran tercapai: tahap ditahan di produksi, masalah dicatat, Bos dikabari. Perbaikan putaran 3 sudah siap di linimasa."
+  }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ }
+}

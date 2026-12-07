@@ -89,6 +89,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 <div class=L id=S_amplop><div class=cam><div class=gudang style="filter:blur(8px) brightness(.6)"></div><div class=full id=amplopset></div></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_amplopbelakang><div class=cam><div class=gudang style="filter:blur(8px) brightness(.6)"></div><div class=full id=amplopbset></div></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_cappos><div class=cam><div class=gudang style="filter:blur(10px) brightness(.5)"></div><div class=full id=capposset></div></div><div class=vign></div></div>
+<!-- ===== PT-04: amplop di meja, daftar lagu ketikan, playlist laptop ===== -->
+<div class=L id=S_amplopmeja><div class=cam><div class="bg blur"></div><div class=meja></div><div class=full id=amplopmset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_daftarlagu><div class=cam><div class="bg blur"></div><div class=full id=daftarset></div></div><div class=vign></div></div>
+<div class=L id=S_daftarbawah><div class=cam><div class="bg blur"></div><div class=full id=daftarbset></div></div><div class=vign></div></div>
+<div class=L id=S_daftarnama><div class=cam><div class="bg blur"></div><div class=full id=daftarnset></div></div><div class=vign></div></div>
+<div class=L id=S_putarsiar><div class=cam><div class="bg blur"></div><div class=full id=putarset></div></div><div class=vign></div></div>
+<!-- ===== PT-05: bangku kosong, sandal, CCTV di HP ===== -->
+<div class=L id=S_bangkukosong><div class=cam><div class=warung></div><div class=full id=bangkuk></div><div class=full id=sarungk></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_sandal><div class=cam><div class=warung style="filter:blur(8px) brightness(.6)"></div><div class=full id=sandalset></div></div><div class=hujan style="opacity:.5"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_hpcctv><div class=cam><div class=warung style="filter:blur(9px) brightness(.5)"></div><div class=full id=hpset></div></div><div class=hujan style="opacity:.4"></div><div class=vign></div></div>
 <!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
 <div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
  <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
@@ -283,6 +293,51 @@ $('sobekanset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><
  <text x="650" y="905" font-family="M" font-size="64" fill="#B21E30">01.13</text><text x="640" y="1010" font-family="M" font-size="34" fill="#2A3A5A">—— —— ——</text></g>
  <path d="M640 1150 q40 -10 80 0" stroke="#0A1418" stroke-width="10" fill="none"/></svg>`;
 
+// ---------- PT-04 / PT-05 (Kiki, 7 Des) ----------
+// varian tokoh: Nek & Upik di dalam studio, Ratih & Dodi di warung
+[['nek','studio'],['upik','studio'],['ratih','warung'],['dodi','warung']].forEach(([n,lt])=>{const src=$('S_'+n),c=src.cloneNode(true);c.id='S_'+n+lt;
+ c.querySelectorAll('.full').forEach(b=>{if(b.querySelector('svg')&&!b.classList.contains('tok'))b.innerHTML=lt=='studio'?STUDIO:WARUNG});
+ if(lt=='studio'){c.querySelectorAll('.hujan,.nampan').forEach(x=>x.remove())}else{const hj=document.createElement('div');hj.className='hujan';c.insertBefore(hj,c.querySelector('.bawah'))}
+ src.parentNode.insertBefore(c,src.nextSibling)});
+$('amplopmset').innerHTML=amplop(false).replace('translate(110 560) rotate(-4)','translate(130 820) rotate(-7) scale(.85)');
+const LAGU=[['23.00','Lampu Teras Bu Inah'],['23.21','Gerimis di Pasar Lama'],['23.46','Ombak Kecil Teluk Sepi'],['00.04','Surat Biru dari Seberang'],['00.31','Pulanglah Sebelum Subuh'],['00.52','Kunang-Kunang Simpang Tiga']];
+$('daftarset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g transform="translate(120 330) rotate(-3)">
+ <rect x="0" y="0" width="960" height="1180" fill="#EFE6D0" stroke="#0A1418" stroke-width="12"/><path d="M0 1040 H960" stroke="#9A8A70" stroke-width="5" stroke-dasharray="16 10"/>
+ <path d="M0 1040 L960 1040 L960 1180 L0 1180 Z" fill="#D9CDB0" stroke="#0A1418" stroke-width="8"/>
+ <text x="480" y="100" text-anchor="middle" font-family="M" font-size="44" fill="#2A2420">SUSUNAN SIARAN · 101,3 FM</text>
+ <text x="480" y="160" text-anchor="middle" font-family="M" font-size="34" fill="#5A4A3A">KAMIS, 10 DESEMBER</text>
+ <rect id=sorot1 x="30" y="215" width="900" height="100" fill="rgba(232,145,58,.0)"/>
+ ${LAGU.map(([j,l],i)=>`<line x1="40" x2="920" y1="${320+i*120}" y2="${320+i*120}" stroke="#B8A888" stroke-width="3"/><text x="50" y="${285+i*120}" font-family="M" font-size="40" fill="#2A2A3A">${j}  ${l}</text>`).join('')}
+ <text x="50" y="1010" font-family="M" font-size="40" fill="#2A2A3A">. . .</text></g></svg>`;
+function bawahDaftar(nama){return `<svg viewBox="0 0 1200 2040" width=1200 height=2040><g transform="translate(60 400) rotate(-4)">
+ <rect x="0" y="0" width="1080" height="760" fill="#EFE6D0" stroke="#0A1418" stroke-width="12"/>
+ <text x="60" y="120" font-family="M" font-size="52" fill="#6A6050" opacity=".7">00.52  Kunang-Kunang Simp...</text><line x1="40" x2="1040" y1="160" y2="160" stroke="#B8A888" stroke-width="4"/>
+ <text x="60" y="380" font-family="M" font-size="112" fill="#B21E30">01.13</text>
+ ${nama?`<text x="470" y="380" font-family="M" font-size="112" fill="#B21E30" id=namaupik>— UPIK</text>`
+  :`<path d="M430 220 L1080 220 L1080 760 L560 760 Z" fill="#D9CDB0" stroke="#0A1418" stroke-width="10"/><path d="M430 220 L560 760" stroke="#9A8A70" stroke-width="6"/><path d="M470 330 h420" stroke="#C9BDA0" stroke-width="40" opacity=".6"/>`}
+ <line x1="40" x2="1040" y1="430" y2="430" stroke="#B8A888" stroke-width="4"/></g>
+ ${nama?'':`<g stroke="#0A1418" stroke-width="10" stroke-linejoin="round" transform="translate(0 -430)"><path d="M820 1500 Q860 1260 900 1180 Q930 1140 960 1180 Q960 1260 950 1330 L1010 1320 Q1080 1330 1070 1420 L1040 1620 L860 1640 Z" fill="#B07A52"/></g>`}</svg>`}
+$('daftarbset').innerHTML=bawahDaftar(false); $('daftarnset').innerHTML=bawahDaftar(true);
+$('putarset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
+ <g transform="translate(70 520) scale(.98)"><rect x="0" y="0" width="1060" height="780" rx="34" fill="#2A3438" stroke="#0A1418" stroke-width="16"/><rect x="40" y="40" width="980" height="700" rx="14" fill="#0B1E26"/>
+ <text x="80" y="115" font-family="M" font-size="46" fill="#E8913A">PutarSiar</text><text x="980" y="115" text-anchor="end" font-family="M" font-size="40" fill="#EDE6D6" id=jamlaptop>00.07 · KAM 10 DES</text>
+ <line x1="70" x2="990" y1="150" y2="150" stroke="#2E4A56" stroke-width="4"/>
+ ${LAGU.map(([j,l],i)=>`<rect x="60" y="${172+i*92}" width="940" height="80" rx="10" fill="${i==3?'rgba(215,38,61,.35)':'rgba(143,196,232,.06)'}" ${i==3?'id=barisputar':''} /><text x="90" y="${226+i*92}" font-family="M" font-size="38" fill="${i==3?'#FFE6C8':(i<3?'#6E8A96':'#8FC4E8')}">${j}  ${l}</text>${i==3?`<text x="975" y="${226+i*92}" text-anchor="end" font-family="M" font-size="38" fill="#D7263D">▶</text>`:''}`).join('')}
+ <path d="M-60 780 L1120 780 L1180 860 L-120 860 Z" fill="#3E4950" stroke="#0A1418" stroke-width="14"/></g></svg>`;
+$('bangkuk').innerHTML=$('bangku').innerHTML; $('sarungk').innerHTML=$('sarungset').innerHTML.replace(/id="?kotak"?/,'id="kotak2"').replace('url(#kotak)','url(#kotak2)').replace('url("#kotak")','url(#kotak2)');
+function sandalSVG(x,y,r){return `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 0 Q-80 20 -90 200 Q-95 420 0 460 Q100 470 110 300 Q120 80 60 10 Q30 -10 0 0 Z" fill="#2F7A5A" stroke="#0A1418" stroke-width="12"/>
+ <path d="M-60 240 Q10 60 20 60 Q40 60 90 230" fill="none" stroke="#EDE6D6" stroke-width="18"/><circle cx="20" cy="62" r="12" fill="#EDE6D6" stroke="#0A1418" stroke-width="5"/></g>`}
+$('sandalset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect x="-20" y="900" width="1240" height="1200" fill="#3A322C"/><path d="M-20 900 H1220" stroke="#0A1418" stroke-width="10"/>
+ ${sandalSVG(420,800,-8)}${sandalSVG(760,830,-6)}</svg>`;
+$('hpset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g stroke="#0A1418" stroke-linejoin="round">
+ <path d="M200 1900 Q180 1500 300 1380 L380 1300" fill="#B07A52" stroke-width="12"/>
+ <rect x="300" y="300" width="600" height="1180" rx="70" fill="#1A1E22" stroke-width="14"/><rect x="330" y="380" width="540" height="1020" rx="20" fill="#05080A" stroke-width="6"/>
+ <path d="M1000 1900 Q1020 1500 900 1360 L860 1320" fill="#B07A52" stroke-width="12"/></g>
+ <text x="360" y="440" font-family="M" font-size="32" fill="#8FC4E8">CAM 01 · DEPAN STUDIO</text>
+ <circle cx="372" cy="490" r="12" fill="#D7263D" id=recdot /><text x="395" y="502" font-family="M" font-size="32" fill="#D7263D">REC 00.50.12</text>
+ <text x="600" y="900" text-anchor="middle" font-family="M" font-size="54" fill="#EDE6D6" id=tanpasinyal>TIDAK ADA</text><text x="600" y="970" text-anchor="middle" font-family="M" font-size="54" fill="#EDE6D6" id=tanpasinyal2>GAMBAR</text>
+ <text x="600" y="1340" text-anchor="middle" font-family="M" font-size="30" fill="#6E8A96">00.50 — 00.55</text></svg>`;
+
 // ---------- tokoh: 4 keadaan mulut per ekspresi (dibuat sekali per ekspresi, ganti cepat) ----------
 const FN={ratih:B.penyiar,dodi:B.produser,nek:B.penjaga,upik:B.anak};
 const cache={};
@@ -338,6 +393,10 @@ function gambarAdegan(s,t,op){
  if(s.n=='cappos'){$('tglcap').textContent=D.tglcap||'13 DES';$('tglcap').setAttribute('fill',(t-s.a)>.35?'#B21E30':'#3A2A5A')}
  if(s.n=='kabel'){$('lampu2').setAttribute('opacity',(.5+.5*Math.sin(t*10))>.5?1:.25)}
  if(s.n=='jahe'||s.n=='nek')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
+ if(s.n=='daftarlagu'){$('sorot1').setAttribute('fill',`rgba(232,145,58,${(D.ev.sorot1&&t>D.ev.sorot1&&t<D.ev.sorot1+2.5)?.3+.15*Math.sin(t*6):0})`)}
+ if(s.n=='putarsiar'){$('barisputar').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*4)))}
+ if(s.n=='daftarnama'){const e=$('namaupik');if(e)e.setAttribute('opacity',cl((t-s.a)/.25))}
+ if(s.n=='hpcctv'){$('recdot').setAttribute('opacity',(.5+.5*Math.sin(t*5))>.4?1:.15);const b=(.5+.5*Math.sin(t*3));$('tanpasinyal').setAttribute('opacity',.5+.5*b);$('tanpasinyal2').setAttribute('opacity',.5+.5*b)}
  el.querySelectorAll('.hujan').forEach(h=>h.style.transform=`translate(${(t*90)%61}px,${(t*420)%240}px)`);
 }
 function render(t,mode){

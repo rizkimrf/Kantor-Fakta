@@ -1,0 +1,354 @@
+{
+ "label": "PENDENGAR TERAKHIR · BAGIAN 5",
+ "cepat": 1.25,
+ "jeda": 0.04,
+ "mulai": 0.05,
+ "onair": 0,
+ "seed": 53,
+ "sampul": {
+  "adegan": "radio",
+  "teks": "UPIK HILANG",
+  "sub": "101,3 FM",
+  "ukuran": 120
+ },
+ "baris": [
+  {
+   "adegan": "bangkukosong",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "kunci": [
+    8
+   ]
+  },
+  {
+   "adegan": "nek",
+   "eks": {
+    "nek": "takut"
+   },
+   "tegang": 0.35,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "bangkukosong",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 9,
+     "adegan": "jahe",
+     "gerak": "geser"
+    }
+   ]
+  },
+  {
+   "adegan": "dodiwarung",
+   "eks": {
+    "dodi": "tenang"
+   },
+   "tegang": 0.2
+  },
+  {
+   "adegan": "sandal",
+   "gerak": "dorong",
+   "tegang": 0.05,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "nek",
+     "eks": {
+      "nek": "senyum"
+     }
+    }
+   ],
+   "kunci": [
+    4,
+    5
+   ]
+  },
+  {
+   "adegan": "ratihwarung",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.4,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "pintu",
+     "gerak": "dorong"
+    }
+   ],
+   "kunci": [
+    10
+   ]
+  },
+  {
+   "adegan": "dodiwarung",
+   "eks": {
+    "dodi": "tenang"
+   },
+   "tegang": 0.4,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "hpcctv",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "hpcctv",
+   "lanjut": true,
+   "tegang": 0.55,
+   "kunci": [
+    7,
+    8
+   ]
+  },
+  {
+   "adegan": "nek",
+   "eks": {
+    "nek": "takut"
+   },
+   "tegang": 0.55,
+   "gerak": "tajam",
+   "kunci": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "adegan": "ratihwarung",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.5,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "radio",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "radio",
+   "lanjut": true,
+   "tegang": 0.5,
+   "kunci": [
+    3
+   ]
+  },
+  {
+   "adegan": "ratihwarung",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.7,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "radio",
+     "gerak": "tajam"
+    }
+   ],
+   "kunci": [
+    3,
+    4
+   ]
+  },
+  {
+   "adegan": "nek",
+   "eks": {
+    "nek": "takut"
+   },
+   "tegang": 0.75,
+   "kunci": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "adegan": "dodiwarung",
+   "eks": {
+    "dodi": "takut"
+   },
+   "tegang": 0.8,
+   "kunci": [
+    9
+   ]
+  },
+  {
+   "adegan": "ratihwarung",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.85,
+   "kunci": [
+    8
+   ]
+  },
+  {
+   "adegan": "ratihwarung",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.9,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "radio",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "radio",
+   "tegang": 1,
+   "cepat": 1.05,
+   "jeda": 0.8,
+   "tr": 0,
+   "gerak": "tajam",
+   "kunci": [
+    3
+   ]
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "bangkukosong",
+   "durasi": 0.9,
+   "tr": 0,
+   "gerak": "tajam",
+   "tegang": 1,
+   "jeda": 0.15
+  },
+  {
+   "adegan": "akhir",
+   "durasi": 1.4,
+   "tr": 0.25,
+   "gerak": "tarik",
+   "tegang": 0.35
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "guntur",
+   "baris": 0,
+   "kata": 4,
+   "g": 1.0
+  },
+  {
+   "jenis": "detak",
+   "baris": 4,
+   "kata": "awal",
+   "n": 3,
+   "jarak": 0.8,
+   "g": 0.45
+  },
+  {
+   "jenis": "kunci",
+   "baris": 4,
+   "kata": 10,
+   "g": 0.8
+  },
+  {
+   "jenis": "statis",
+   "baris": 6,
+   "kata": 7,
+   "lihat": 0.35,
+   "g": 0.5
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": "awal",
+   "dur": 2.2,
+   "pan": 0.6
+  },
+  {
+   "jenis": "statis",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.3,
+   "lihat": 0.3,
+   "g": 0.6
+  },
+  {
+   "jenis": "lagu",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.2,
+   "dur": 14.6,
+   "g": 1.0
+  },
+  {
+   "jenis": "riser",
+   "baris": 11,
+   "kata": 6,
+   "dur": 2.0,
+   "g": 0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 12,
+   "kata": "awal",
+   "dur": 3.2,
+   "pan": -0.5,
+   "g": 1.4
+  },
+  {
+   "jenis": "detak",
+   "baris": 13,
+   "kata": "awal",
+   "n": 5,
+   "jarak": 0.66,
+   "g": 0.8
+  },
+  {
+   "jenis": "dentum",
+   "baris": 13,
+   "kata": "akhir",
+   "g": 0.8,
+   "lihat": 0.35
+  },
+  {
+   "jenis": "riser",
+   "baris": 15,
+   "kata": "awal",
+   "geser": -0.9,
+   "dur": 3.0,
+   "g": 1.0
+  },
+  {
+   "jenis": "jeda",
+   "baris": 15,
+   "kata": "awal",
+   "geser": -0.85,
+   "dur": 0.85,
+   "sisa": 0.3
+  },
+  {
+   "jenis": "dentum",
+   "baris": 15,
+   "kata": 3,
+   "geser": 0.1,
+   "g": 1.15,
+   "lihat": 0.6
+  },
+  {
+   "jenis": "dentum",
+   "penutup": 0,
+   "g": 0.8
+  },
+  {
+   "jenis": "ketukan",
+   "penutup": 1,
+   "geser": 0.15,
+   "n": 3,
+   "g": 0.9
+  }
+ ]
+}

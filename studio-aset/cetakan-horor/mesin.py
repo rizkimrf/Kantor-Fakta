@@ -138,6 +138,7 @@ for E in LIN.get("sfx", []):
             if 0 <= int(tt_ * FPS) + j < NF: kilat[int(tt_ * FPS) + j] = max(kilat[int(tt_ * FPS) + j], np.exp(-j / 3.5))
     if E["jenis"] == "dering": EV["dering"].append(tt_)
     if E["jenis"] == "rekjalan": EV["rekjalan"] = tt_
+    if E["jenis"] == "sorot": EV["sorot1"] = tt_
     if E["jenis"] == "jarum": EV["jamjalan"] = [tt_, tt_ + E.get("dur", 2.0)]; EV["jamgetar"] = tt_ + E.get("dur", 2.0)
 
 # ---------- 3. gerak mulut ----------
@@ -249,6 +250,18 @@ def pintu_kabel():
     n = int(.5 * SR); x = np.arange(n) / SR
     return serang(lp(rng.standard_normal(n), 900) * np.exp(-x / .06) * 1.2 + np.sin(2 * np.pi * 90 * x) * np.exp(-x / .08), 5)
 
+def lagu_radio(dur=4.0, nada=(0, 3, 5, 3, 0, -2, 0, 5, 7, 5, 3, 0)):
+    """melodi kotak musik tipis lewat speaker radio saku (sempit 400-3000 Hz, bergoyang) - lagu fiktif, buatan sendiri"""
+    n = int(dur * SR); out = np.zeros(n); lang = .42
+    for j in range(int(dur / lang)):
+        f = 523.25 * 2 ** (nada[j % len(nada)] / 12); m_ = int(.9 * SR); x = np.arange(m_) / SR
+        s = (np.sin(2 * np.pi * f * x) + .35 * np.sin(2 * np.pi * 2 * f * x)) * np.exp(-x / .28)
+        i0 = int(j * lang * SR); k = min(m_, n - i0)
+        if k > 0: out[i0:i0 + k] += s[:k]
+    out = bp(out, 400, 3000) * (1 + .25 * np.sin(2 * np.pi * .7 * np.arange(n) / SR)) + bp(rng.standard_normal(n), 1000, 4000) * .03
+    f_ = int(.08 * SR); out[:f_] *= np.linspace(0, 1, f_); out[-f_:] *= np.linspace(1, 0, f_)
+    return serang(out, 40)
+
 def sobek(dur=.9):
     """kertas disobek pelan: rentetan serat (noise bandpass) yang makin rapat"""
     n = int(dur * SR); x = np.arange(n) / SR; out = np.zeros(n); k = 0.0
@@ -277,6 +290,8 @@ for E in LIN.get("sfx", []):
     elif j == "putar": add(klik(1.0, 4000), t0, .7 * g); add(klik(.6, 3000), t0 + .12, .5 * g)
     elif j == "guntur": sua.guntur(t0, .25 * g)
     elif j == "kilat": pass
+    elif j == "sorot": pass
+    elif j == "lagu": add(lagu_radio(E.get("dur", 4.0)), t0, .1 * g, pan=E.get("pan", -.3))
     elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=E.get("sisa", .3))
 
 # lapisan TEGANG (Bos 6 Des: mencekam sungguhan, bukan lembut) — drone rendah + cluster disonan + denyut, ikut kurva ketegangan
