@@ -1,5 +1,5 @@
 {
- "tahap": "produksi",
+ "tahap": "review",
  "id_usulan": "PT-04",
  "judul": "Daftar Lagu Malam Ini | Pendengar Terakhir 4/12",
  "format_resep": "pendengar-terakhir",
@@ -7,7 +7,7 @@
  "latar": "studio Radio Kentongan (gedung bekas kantor pos), lewat tengah malam",
  "rencana_tayang": "2026-12-10 19:30 WITA",
  "catatan_bos": "",
- "masalah": "cek_mulus TIDAK LULUS setelah 2 putaran (batas HEMAT KUOTA): audio terpotong kasar 49,23 dtk & frame dobel 43,20 dtk. Sebab: potong adegan di kata 0 baris 12 (dodi→putarsiar bersamaan) & pemangkasan napas di baris bergetar. Perbaikan SUDAH disiapkan di linimasa.json (baris 12 langsung putarsiar, jeda_napas_maks 0,3) — tinggal 1 render (±6 mnt, tanpa kredit ElevenLabs) bila Bos izinkan putaran ke-3.",
+ "masalah": null,
  "riwayat": [
   {
    "waktu": "2026-12-07T09:50+08:00",
@@ -50,6 +50,23 @@
    "waktu": "2026-12-07T11:30+08:00",
    "siapa": "Ken",
    "teks": "Batas 2 putaran tercapai: tahap ditahan di produksi, masalah dicatat, Bos dikabari. Perbaikan putaran 3 sudah siap di linimasa."
+  },
+  {
+   "waktu": "2026-12-07T12:30+08:00",
+   "siapa": "Bos (chat)",
+   "teks": "Perintah: render PT-04 dan kirim ke Kantor Visual (izin putaran ke-3)."
+  },
+  {
+   "waktu": "2026-12-07T12:50+08:00",
+   "siapa": "Kiki",
+   "teks": "Putaran 3: render ulang → frame dobel hilang; lonjakan audio dari SFX detak di celah hening → detak baris 13 dihapus (suara saja). cek_mulus LULUS."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "oleh": "Ken",
+   "waktu": "2026-12-07T12:55+08:00",
+   "catatan": "review.md ditulis; menunggu QC Dimas."
   }
  ],
  "terbit": {
