@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-05",
  "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/12",
  "format_resep": "pendengar-terakhir",
@@ -64,6 +64,13 @@
    "oleh": "Ken",
    "waktu": "2026-12-07T11:35+08:00",
    "catatan": "Video & sampul diunggah ke Kantor Visual."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-07T04:51:40Z",
+   "catatan": "Tombol Setujui ditekan sebelum keputusan Bos 7 Des 13.04 (18 bagian, label x/9). Render masih berlabel x/12: sesuai CLAUDE.md render ulang gambar label x/9 (tanpa kredit ElevenLabs) lalu Bos setujui ulang sebelum tayang."
   }
  ],
  "terbit": {
