@@ -1,5 +1,5 @@
 {
- "tahap": "review",
+ "tahap": "menunggu_persetujuan",
  "id_usulan": "PT-06",
  "judul": "Foto Peresmian di Ruang Bawah | Pendengar Terakhir 6/9",
  "format_resep": "pendengar-terakhir",
@@ -52,6 +52,18 @@
    "oleh": "Ken",
    "waktu": "2026-12-08T10:45+08:00",
    "catatan": "review.md ditulis; menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-08T10:55+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS (SHA256 c3f42d63…8515). -14,2 LUFS, LRA 5,0; crop/black/freeze/silence bersih. Catatan: radio saku sudah di tangan Upik (Bagian 5 tertinggal di bangku); frame 0 subtitle kosong (cetakan); lentera milik Nek Ijah tidak tampil di tangannya."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-08T11:00+08:00",
+   "catatan": "Radio saku dijadikan benang sengaja (E11, dibayar Bagian 7). Video & sampul diunggah ke Kantor Visual."
   }
  ],
  "terbit": {
@@ -67,5 +79,7 @@
   "facebook": {
    "catatan": "unggah manual"
   }
- }
+ },
+ "video_asset_id": "cabb59cb102da08fc576bf95ed5fc4ab",
+ "thumb_asset_id": "48cdc81887520f87fbdbafc862b34c7b"
 }
