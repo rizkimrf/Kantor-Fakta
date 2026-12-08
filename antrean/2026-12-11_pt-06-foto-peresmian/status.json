@@ -1,0 +1,71 @@
+{
+ "tahap": "review",
+ "id_usulan": "PT-06",
+ "judul": "Foto Peresmian di Ruang Bawah | Pendengar Terakhir 6/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "ruang bawah (bekas ruang sortir surat) di bawah studio Radio Kentongan, lewat jam satu malam",
+ "rencana_tayang": "2026-12-11 18:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-08T09:50+08:00",
+   "siapa": "Ken",
+   "teks": "Usulan PT-06 berstatus disetujui (Produksi), jadwal produksi Sel 8 Des 1/2. PT-07 belum disetujui Bos → tidak dibuat."
+  },
+  {
+   "waktu": "2026-12-08T10:10+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md dari alur 6 easter_egg.json: bayar E04, tanam E07."
+  },
+  {
+   "waktu": "2026-12-08T10:12+08:00",
+   "siapa": "Rudi",
+   "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
+  },
+  {
+   "waktu": "2026-12-08T10:15+08:00",
+   "siapa": "Putri",
+   "teks": "Naskah 18 baris, 158 kata; cek_standar LULUS."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-08T10:18+08:00",
+   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+  },
+  {
+   "waktu": "2026-12-08T10:25+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara 1.293 huruf (326 kredit; sisa 14.044/40.000 = 35%). Cetakan + 7 adegan baru (palka, gembok, tangga senter HP, pojok lentera, foto peresmian 1979, wajah di foto, belakang foto) & lentera 1979 di ruang bawah. Render 1: cek_mulus gagal (audio 4,47 dtk dari detak di celah; layar monoton 0–3 & 15–18 dtk; celah tawa Nek Ijah 1,2 dtk)."
+  },
+  {
+   "waktu": "2026-12-08T10:40+08:00",
+   "siapa": "Kiki",
+   "teks": "Putaran 1: potong ke palka & Dodi di ruang bawah, detak pindah ke tengah kalimat, stempel tawa Nek Ijah → gagal (audio 45,98 dtk, tawa menyentak). Putaran 2: tawa dimulai dari tarikan napas → cek_mulus LULUS."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "oleh": "Ken",
+   "waktu": "2026-12-08T10:45+08:00",
+   "catatan": "review.md ditulis; menunggu QC Dimas."
+  }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ }
+}

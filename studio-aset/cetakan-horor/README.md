@@ -19,7 +19,10 @@ Butuh: ffmpeg (dengan rubberband), numpy, scipy, playwright (Python; di cloud me
 ## Adegan tersedia
 Studio: `lebar`, `ratih`, `dodi`, `penelepon`, `akhir` (ON AIR + jam 01.13 + tagline). Warung: `nek`, `upik`. Benda: `jam`, `telepon`, `log`, `jahe`, `radio`, `kabel`.
 PT-04/05 (7 Des): `amplopmeja`, `daftarlagu`, `daftarbawah`, `daftarnama`, `putarsiar` (laptop playlist fiktif), `bangkukosong`, `sandal`, `hpcctv`; varian `nekstudio`, `upikstudio`, `ratihwarung`, `dodiwarung`. SFX baru: `lagu` (melodi radio saku sintesis, `dur`), `sorot` (penanda sorot baris pertama daftar).
+PT-06 (8 Des): `palka` (pintu kayu di lantai studio), `gembok` (zoom gembok palka), `tangga` (tangga gelap + senter HP), `pojok` (lentera menyala sendiri di ruang sortir), `foto` (foto peresmian 1979, sepia, perempuan berlentera = wajah Nek Ijah), `fotowajah` (zoom wajah di foto), `fotobelakang` (daftar nama tulisan tangan, baris terakhir sobek), `lenterabawah` (lentera 1979 berlatar gudang); varian tokoh `*gudang` dipakai sebagai ruang bawah.
 Catatan: atribut id tanpa kutip jangan langsung diikuti `/>` (tulis `id=x />`); `potong` di kata 0 = adegan nol detik → frame dobel, pakai `adegan` baris saja.
 
 ## Standar Bos 6 Des yang sudah tertanam
 Kamera 60 px lebih besar dari layar (tanpa bingkai hitam saat zoom/goyang) · goyang frekuensi rendah & transisi 0,3 dtk ber-easing (tidak patah) · statis = pola tetap digeser, amplop ≥ 8 frame · subtitle satu kotak per tokoh, chip & garis warna tokoh, huruf bergaris tepi · lapisan tegang (drone + cluster disonan + noise) ≈ -11 dB di bawah suara, latar naik saat tegang, dentum/riser/detak/bisik.
+
+- Tawa/tarikan napas sebelum kata pertama sebuah baris (mis. `[chuckles]`) ikut terpotong bila stempel kata pertama setelahnya; geser `mulai` kata pertama ke awal tarikan napas (bukan ke awal tawa yang menyentak) supaya cek_mulus tidak membaca "audio terpotong kasar".

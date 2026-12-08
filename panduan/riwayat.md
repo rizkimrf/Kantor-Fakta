@@ -82,3 +82,4 @@
 - 2026-11-29 ±17.30 WITA | Layar HP mati pas nelpon (T-07, B resep) | Bos unggah manual 4 platform (YouTube/TikTok/IG/Facebook) → tayang
 - 2026-11-29 | Cicak (B) | Bos konfirmasi unggah manual YouTube & IG
 - 2026-12-05 18.30 WITA | Selang pom bensin (T-01, video terakhir channel fakta lama) | Bos unggah manual 4 platform (YouTube/TikTok/IG/Facebook), dikonfirmasi 6 Des → tayang
+- 2026-12-08 · PT-06 "Foto Peresmian di Ruang Bawah" (Pendengar Terakhir 6/9) · latar: ruang sortir surat di bawah studio · teror: pintu lantai bergembok terbuka → tangga gelap & lentera tak bertuan → foto 1979 berwajah Nek Ijah · cliffhanger: kalimat membalik ("Nenek yang di foto") · bayar E04, tanam E07

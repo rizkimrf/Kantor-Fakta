@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — Daftar Lagu Malam Ini
 Rudi, 7 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** Kamis 10 Des 2026, 19.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 3 (Kam 10 Des 18.30).
+**Jadwal:** Kamis 10 Des 2026, 18.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 3 (Rab 9 Des 19.30).
 
 ## YouTube Shorts
 Judul: Daftar Lagu Malam Ini | Pendengar Terakhir 4/9

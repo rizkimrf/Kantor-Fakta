@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — PT-01 Penelepon Jam Satu Lewat Tiga Belas
 Rudi, 6 Des 2026. Shorts 9:16, 68,5 dtk. Isi sama dengan `unggah.json`.
-**Jadwal:** Rabu 9 Des 2026, 18.30 WITA
+**Jadwal:** Selasa 8 Des 2026, 18.30 WITA (malam ini)
 **Label konten AI: NYALA** di semua platform · **Tidak dibuat untuk anak-anak** · YouTube: masukkan ke playlist "Pendengar Terakhir".
 **Sampul:** thumbnail.png (jam 01.13, "JAM 01.13 · 101,3 FM").
 
