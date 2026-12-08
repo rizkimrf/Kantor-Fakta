@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-06",
  "judul": "Foto Peresmian di Ruang Bawah | Pendengar Terakhir 6/9",
  "format_resep": "pendengar-terakhir",
@@ -64,6 +64,13 @@
    "oleh": "Ken",
    "waktu": "2026-12-08T11:00+08:00",
    "catatan": "Radio saku dijadikan benang sengaja (E11, dibayar Bagian 7). Video & sampul diunggah ke Kantor Visual."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-08T07:55:42Z",
+   "catatan": "Tombol Setujui di Kantor Visual. Tayang Jum 11 Des 18.30 WITA, unggah manual Bos."
   }
  ],
  "terbit": {
