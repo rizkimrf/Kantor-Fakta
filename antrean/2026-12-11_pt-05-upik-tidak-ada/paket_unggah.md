@@ -3,7 +3,7 @@ Rudi, 7 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
 **Jadwal:** Jumat 11 Des 2026, 18.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 4 (Kam 10 Des 19.30).
 
 ## YouTube Shorts
-Judul: Upik Tidak Ada di Warung | Pendengar Terakhir 5/12
+Judul: Upik Tidak Ada di Warung | Pendengar Terakhir 5/9
 Deskripsi:
 ```
 Jam satu kurang lima, bangku warung depan studio kosong. Sarungnya masih hangat, sandalnya masih di bawah bangku. Yang tertinggal cuma radio saku kuning, dan radio itu sudah lama tanpa baterai.

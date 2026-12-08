@@ -1,11 +1,11 @@
 {
  "tahap": "disetujui",
  "id_usulan": "PT-01",
- "judul": "Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/12",
+ "judul": "Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/9",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "studio Radio Kentongan di gedung bekas kantor pos, kota kecil, malam hujan",
- "rencana_tayang": "2026-12-09 18:30 WITA",
+ "rencana_tayang": "2026-12-08 18:30 WITA",
  "catatan_bos": "",
  "masalah": null,
  "riwayat": [
@@ -47,6 +47,11 @@
    "waktu": "2026-12-06T19:50+08:00",
    "siapa": "Rudi",
    "teks": "Jadwal dimajukan atas permintaan Bos (6 Des): tayang Rab 9 Des 18.30 WITA."
+  },
+  {
+   "waktu": "2026-12-08T09:55+08:00",
+   "siapa": "Ken",
+   "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-08 18:30 WITA."
   }
  ],
  "terbit": {

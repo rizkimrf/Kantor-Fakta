@@ -1,4 +1,4 @@
-# Pendengar Terakhir 5/12 — rencana bagian (Laras dari data/easter_egg.json)
+# Pendengar Terakhir 5/9 — rencana bagian (Laras dari data/easter_egg.json)
 Alur 5: Upik hilang dari warung, radio sakunya menyala sendiri -> "Kak, aku di bawah."
 Bayar: E05 — lagu yang Upik senandungkan di Bagian 4 keluar dari radio sakunya yang baterainya kosong; "belum pernah kalian putar" (Nek Ijah).
 Tanam: E06 bisikan di bawah musik (Dodi mendengar orang berbisik di bawah lagu; tidak dijelaskan).

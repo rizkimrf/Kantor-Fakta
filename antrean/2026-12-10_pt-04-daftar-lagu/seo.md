@@ -1,5 +1,5 @@
 # PT-04 — teks publik (SUARA PUBLIK, Rudi; diperiksa Ken)
-**Judul YouTube:** Daftar Lagu Malam Ini | Pendengar Terakhir 4/12
+**Judul YouTube:** Daftar Lagu Malam Ini | Pendengar Terakhir 4/9
 **Tanda episode:** PENDENGAR TERAKHIR · BAGIAN 4 · playlist "Pendengar Terakhir"
 **Deskripsi YouTube:**
 ```

@@ -1,11 +1,11 @@
 {
  "tahap": "disetujui",
  "id_usulan": "PT-03",
- "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12",
+ "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/9",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "gedung bekas kantor pos, gudang belakang, malam hujan",
- "rencana_tayang": "2026-12-10 18:30 WITA",
+ "rencana_tayang": "2026-12-09 19:30 WITA",
  "catatan_bos": "",
  "masalah": null,
  "riwayat": [
@@ -57,6 +57,11 @@
    "oleh": "Bos (Kantor Visual)",
    "waktu": "2026-12-06T20:15+08:00",
    "catatan": "Setujui ulang versi cap pos 10 DES. Tayang Kam 10 Des 18.30 WITA, unggah manual Bos."
+  },
+  {
+   "waktu": "2026-12-08T09:55+08:00",
+   "siapa": "Ken",
+   "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-09 19:30 WITA."
   }
  ],
  "terbit": {

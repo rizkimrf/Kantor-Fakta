@@ -1,5 +1,5 @@
 # PT-02 — teks publik (SUARA PUBLIK, Rudi; diperiksa Ken)
-**Judul YouTube:** Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12
+**Judul YouTube:** Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/9
 **Tanda episode:** PENDENGAR TERAKHIR · BAGIAN 2 · playlist "Pendengar Terakhir"
 **Deskripsi YouTube:**
 ```

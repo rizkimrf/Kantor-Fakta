@@ -1,5 +1,5 @@
 # PT-03 — teks publik (SUARA PUBLIK, Rudi; diperiksa Ken)
-**Judul YouTube:** Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/12
+**Judul YouTube:** Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/9
 **Tanda episode:** PENDENGAR TERAKHIR · BAGIAN 3 · playlist "Pendengar Terakhir"
 **Deskripsi YouTube:**
 ```

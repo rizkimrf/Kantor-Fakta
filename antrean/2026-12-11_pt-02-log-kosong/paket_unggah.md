@@ -4,7 +4,7 @@ Rudi, 6 Des 2026. Shorts 9:16, 67,0 dtk. Isi sama dengan `unggah.json`.
 Unggah SETELAH Bagian 1 (Rab 9 Des 18.30).
 
 ## YouTube Shorts
-Judul: Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/12
+Judul: Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/9
 Deskripsi:
 ```
 Buku log malam itu kosong. Tapi laptop di studio masih menyimpan rekamannya, dan rekaman itu lebih panjang dari teleponnya.

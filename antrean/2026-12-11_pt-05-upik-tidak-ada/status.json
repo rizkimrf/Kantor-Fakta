@@ -1,11 +1,11 @@
 {
  "tahap": "disetujui",
  "id_usulan": "PT-05",
- "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/12",
+ "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/9",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "warung Nek Ijah depan studio Radio Kentongan, jam satu kurang lima",
- "rencana_tayang": "2026-12-11 18:30 WITA",
+ "rencana_tayang": "2026-12-10 19:30 WITA",
  "catatan_bos": "",
  "masalah": null,
  "riwayat": [
@@ -71,6 +71,11 @@
    "oleh": "Bos (Kantor Visual)",
    "waktu": "2026-12-07T04:51:40Z",
    "catatan": "Tombol Setujui ditekan sebelum keputusan Bos 7 Des 13.04 (18 bagian, label x/9). Render masih berlabel x/12: sesuai CLAUDE.md render ulang gambar label x/9 (tanpa kredit ElevenLabs) lalu Bos setujui ulang sebelum tayang."
+  },
+  {
+   "waktu": "2026-12-08T09:55+08:00",
+   "siapa": "Ken",
+   "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-10 19:30 WITA."
   }
  ],
  "terbit": {

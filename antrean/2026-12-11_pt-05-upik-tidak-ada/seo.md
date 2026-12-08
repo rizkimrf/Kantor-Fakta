@@ -1,5 +1,5 @@
 # PT-05 — teks publik (SUARA PUBLIK, Rudi; diperiksa Ken)
-**Judul YouTube:** Upik Tidak Ada di Warung | Pendengar Terakhir 5/12
+**Judul YouTube:** Upik Tidak Ada di Warung | Pendengar Terakhir 5/9
 **Tanda episode:** PENDENGAR TERAKHIR · BAGIAN 5 · playlist "Pendengar Terakhir"
 **Deskripsi YouTube:**
 ```

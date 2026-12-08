@@ -1,5 +1,5 @@
 # PT-01 — teks publik (SUARA PUBLIK, Rudi; diperiksa Ken)
-**Judul YouTube (59 huruf):** Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/12
+**Judul YouTube (59 huruf):** Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/9
 **Tanda episode:** PENDENGAR TERAKHIR · BAGIAN 1 (label atas video) · playlist "Pendengar Terakhir"
 **Deskripsi YouTube:**
 ```

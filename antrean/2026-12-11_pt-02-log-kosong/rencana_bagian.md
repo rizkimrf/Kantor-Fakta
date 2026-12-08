@@ -1,4 +1,4 @@
-# Pendengar Terakhir 2/12 — rencana bagian (Laras dari data/easter_egg.json)
+# Pendengar Terakhir 2/9 — rencana bagian (Laras dari data/easter_egg.json)
 Alur 2: Dodi cek buku log: tidak ada nomor masuk, tapi rekamannya ada -> di rekaman terdengar suara Upik yang sedang tidur.
 Tanam: E03 halaman buku log yang sobek (sobekan berakhir di tangan Ratih; isi sobekan baru "01.13").
 Bayar: pertanyaan Bagian 1 "kenapa nomornya tidak tercatat?" -> lognya memang kosong, tapi rekaman otomatis ada dan lebih panjang dari teleponnya.

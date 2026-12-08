@@ -3,7 +3,7 @@ Rudi, 7 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
 **Jadwal:** Kamis 10 Des 2026, 19.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 3 (Kam 10 Des 18.30).
 
 ## YouTube Shorts
-Judul: Daftar Lagu Malam Ini | Pendengar Terakhir 4/12
+Judul: Daftar Lagu Malam Ini | Pendengar Terakhir 4/9
 Deskripsi:
 ```
 Lewat tengah malam, amplop dari gudang itu akhirnya kami buka. Isinya cuma selembar kertas ketikan: lagu-lagu yang kami putar malam ini, jam demi jam.
