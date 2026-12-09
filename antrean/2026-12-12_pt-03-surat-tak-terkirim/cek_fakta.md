@@ -1,9 +1,18 @@
-# Cek naskah PT-03 — Ken (6 Des 2026)
-Fiksi (Pendengar Terakhir): tanpa klaim fakta. `cek_standar.py` LULUS (154 kata).
-- SUARA PUBLIK: penutup kartu ON AIR; seo.md tanpa ajakan & tanpa menyebut strategi. ✔
-- Horor: kalimat 1 sudah jalan (gedung bekas kantor pos); teror naik (gudang terkunci → amplop untuk radio yang belum ada → tulisan sama dengan sobekan → cap pos besok); jeda 0,8 dtk; kalimat akhir 3 kata. ✔
-- Konsisten dengan dunia: Laila hilang 7 th lalu setelah menelepon radio ini, jadi naskah TIDAK menyebut umur radio; yang ganjil: kantor pos tutup jauh sebelum radio ada. ✔
-- Menjawab 1 pertanyaan lama, menanam E04. Cliffhanger "kalimat membalik" (beda dari Bagian 1 & 2). ✔
-- Momen lucu Nek Ijah; Upik takut, tidak terluka; ramah iklan; orisinal. ✔
-- Standar Bos 6 Des: close-up gedung, jam, gudang, kunci, lentera, karung, amplop depan & belakang, sobekan, cap pos. ✔
-Dibaca keras: lancar. Lolos → produksi.
+# Cek naskah v2 — Ken (10 Des 2026, format cerita baru)
+Hasil: **LULUS → produksi** (versi 1 di `v1/`). `cek_standar.py`: LULUS (U10, U2, U6, H1, H8, H9).
+
+| Rubrik 10/10 (sebelum produksi) | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara | ✓ | "Ada surat untuk radio kami. Dikirim sebelum radio ini ada." — Ratih, 10 kata, tanpa tag bisik; adegan 0 = wajah Ratih takut → potong ke amplop di kata 5 (cek render palsu 0,1 dtk: wajah + subtitle sejak frame 0). |
+| 3 Berdiri sendiri | ✓ | Kalimat 1–2 bisa dipahami tanpa bagian lain (rekap satu kalimat di baris 2–3). |
+| 4 Kejelasan suara | ✓ | H9 LULUS. |
+| 5 Pencerita & suara | ✓ | Ratih, Nek Ijah, Dodi (3). Upik hanya disebut Ratih. Bisikan 1 baris (4 kata). Selingan lucu (konde, lentera Upik) dihapus. |
+| 6 Taruhan & tanjakan | ✓ | Detik ±3: penelepon 01.13 tahu nama Ratih (adegan siluet penelepon). Puncak: Nek Ijah — penyiar yang membuka surat lebih dulu "besoknya nggak pernah siaran lagi" (Ratih penyiar). |
+| 7 Puncak tuntas | ✓ | Jawaban Bagian 2: tulisan sobekan log = tulisan di amplop. Kejutan: cap pos besok. |
+| 10 Kemasan (judul) | ✓ | Ada surat untuk radio kami, dikirim sebelum radionya ada (55 huruf); sampul wajah + 2–3 kata (cek render sampul). |
+| 2, 8, 9 | dicek setelah render | adegan 0, ≥ 12 ganti gambar/menit, subtitle zona aman, -14 LUFS — oleh review Ken & QC Dimas. |
+
+- Fiksi (Pendengar Terakhir): tanpa klaim fakta. SUARA PUBLIK: judul/caption tanpa ajakan & tanpa menyebut strategi.
+- Easter egg: Tanam E04 (lentera, adegan close-up baris 6, tidak disebut) tetap. Bayar: tulisan tangan sama dengan sobekan log (baris 14).
+- Kanon: Baru: "Dulu ada penyiar yang membukanya duluan. Besoknya dia nggak pernah siaran lagi." — searah siklus tujuh tahun & penyiar pertama (Bagian 8); dicatat di data/easter_egg.json.
+- Orisinal: cerita & tokoh sendiri; tidak menyalin kreator lain.

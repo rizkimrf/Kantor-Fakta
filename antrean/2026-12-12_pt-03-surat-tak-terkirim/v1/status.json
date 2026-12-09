@@ -1,0 +1,88 @@
+{
+ "tahap": "disetujui",
+ "id_usulan": "PT-03",
+ "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "gedung bekas kantor pos, gudang belakang, malam hujan",
+ "rencana_tayang": "2026-12-09 19:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-06T18:25+08:00",
+   "siapa": "Ken",
+   "teks": "Bos minta PT-03 dibuat sekarang (Min 6 Des). Usulan PT-03 sudah disetujui Bos (Produksi, 5 Des). PT-02 disetujui Bos di Kantor Visual."
+  },
+  {
+   "waktu": "2026-12-06T18:35+08:00",
+   "siapa": "Putri",
+   "teks": "Naskah 17 baris, 154 kata; cek_standar LULUS. Cek naskah Ken lolos."
+  },
+  {
+   "waktu": "2026-12-06T18:50+08:00",
+   "siapa": "Kiki",
+   "teks": "Suara 1.274 huruf (±662 kredit). Cetakan horor + 8 adegan baru & varian tokoh berlatar gudang. cek_mulus LULUS di putaran 1."
+  },
+  {
+   "waktu": "2026-12-06T19:05+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS. Catatan: garis waktu 'semalam' perlu ditetapkan di Bagian 4; label warna Nek Ijah & Ratih mirip di HP."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-06T19:10+08:00",
+   "catatan": "Catatan Bos 6 Des dikerjakan. Video & sampul diunggah ke Kantor Visual."
+  },
+  {
+   "waktu": "2026-12-06T19:50+08:00",
+   "siapa": "Rudi",
+   "teks": "Jadwal dimajukan atas permintaan Bos (6 Des): tayang Kam 10 Des 18.30 WITA."
+  },
+  {
+   "waktu": "2026-12-06T18:35:20+08:00",
+   "siapa": "Bos (Kantor Visual)",
+   "teks": "Setujui versi cap pos 13 DES."
+  },
+  {
+   "waktu": "2026-12-06T20:05+08:00",
+   "siapa": "Ken",
+   "teks": "Bos minta cap pos jadi 10 DES. Render ulang (hanya tanggal cap), cek LULUS, QC Dimas ulang PASS. Versi baru menunggu Setujui ulang Bos."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-06T20:15+08:00",
+   "catatan": "Setujui ulang versi cap pos 10 DES. Tayang Kam 10 Des 18.30 WITA, unggah manual Bos."
+  },
+  {
+   "waktu": "2026-12-08T09:55+08:00",
+   "siapa": "Ken",
+   "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-09 19:30 WITA."
+  },
+  {
+   "waktu": "2026-12-09T10:30:00Z",
+   "siapa": "Ken + Rudi",
+   "teks": "Jadwal digeser satu slot (2026-12-09 19:30 WITA → 2026-12-10 18:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+  }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "video_asset_id": "55a29d754eede61fc28219a82698e169",
+ "thumb_asset_id": "837f3a53fc579d7500c55cb53759bf35"
+}

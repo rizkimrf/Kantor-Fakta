@@ -20,7 +20,8 @@ Sumber: tangkapan layar Bos 10 Des 03.46 · Supermetrics TikTok Organic & YouTub
 1. `cek_standar.py` H9: baris pertama & terakhir tidak berbisik, maks 2 bisikan ≤ 6 kata, kalimat kunci bervolume normal. `[whispers]` tidak lagi wajib (H8). Rincian di `kentongan-inti` §SUARA EMOSI.
 2. Kalimat pertama dipahami tanpa bagian sebelumnya dan diucapkan jelas; adegan pertama = wajah tokoh dekat yang bereaksi, sosok, atau layar HP — bukan jam.
 3. Cetakan: subtitle naik ke y 1110 px, kartu penutup ke y 1060 px (zona aman). Selingan lucu tidak wajib dan tidak boleh di tanjakan ketegangan.
-Menunggu keputusan Bos: pilot format "Ratih bercerita" + menahan Musim 2; perbaikan cepat video seri yang sudah disetujui tapi belum tayang. Sampai ada keputusan, urutan produksi tetap mengikuti `kantor/usulan`.
+**Keputusan Bos 10 Des 04.48:** usulan B — produksi hari ini tetap PT-09 + M2-01 (sesuai `kantor/usulan`) dengan FORMAT CERITA BARU + RUBRIK 10/10 (`kentongan-inti`). PT-03–08 dikerjakan ulang (naskah v2 oleh Ken, suara & render ulang oleh sesi kerja ulang terpisah) lalu Bos setujui ulang — sesi produksi 09.47 TIDAK menyentuh folder PT-03–08.
+- YouTube Studio 10 Des (tangkapan Bos): tetap menonton Siaran Pertama 42,7% · PT-01 40,5% · PT-02 39,8%; penayangan tak dilewati 484 · 483 · 432; Hype 0. Era fakta: median 65,7%, dorongan kedua mulai ±78% (pola L2). TikTok: tidak ada pemberitahuan pembatasan (Bos cek).
 
 # Evaluasi harian — Jum 4 Des 2026, 18.18 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC; % ditonton & subscriber telat ±2 hari) · `statistik_sosial.py` (TikTok OK 29 video/20 cocok; Instagram GAGAL — masalah IG_USER_ID yang sama dengan 29 Nov, sudah dilaporkan; Facebook tanpa insight) · `peta_retensi.py` (pertama kali jalan: 26 video; e-toll belum ada kurva; CTR sampul tidak bisa lewat API → UNKNOWN).

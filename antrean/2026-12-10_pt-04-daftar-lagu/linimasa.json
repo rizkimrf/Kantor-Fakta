@@ -6,18 +6,48 @@
  "onair": 0,
  "seed": 41,
  "sampul": {
-  "adegan": "daftarbawah",
-  "teks": "LAGU MALAM INI",
+  "adegan": "upik",
+  "eks": {
+   "upik": "tenang"
+  },
+  "teks": "SUDAH TERTULIS",
   "sub": "101,3 FM",
   "ukuran": 104
  },
  "baris": [
   {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.45,
+   "kunci": [
+    3,
+    4,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "daftarlagu",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
    "adegan": "amplopmeja",
    "gerak": "dorong",
-   "tegang": 0.25,
+   "tegang": 0.3,
    "kunci": [
-    3
+    12,
+    13
+   ],
+   "potong": [
+    {
+     "kata": 9,
+     "adegan": "cappos",
+     "gerak": "tajam"
+    }
    ]
   },
   {
@@ -26,38 +56,24 @@
     "dodi": "tenang"
    },
    "tegang": 0.3,
+   "kunci": [
+    5,
+    6
+   ],
    "potong": [
     {
-     "kata": 4,
+     "kata": 5,
      "adegan": "putarsiar",
      "gerak": "dorong"
-    }
-   ],
-   "kunci": [
-    9,
-    10
-   ]
-  },
-  {
-   "adegan": "nekstudio",
-   "eks": {
-    "nek": "tenang"
-   },
-   "tegang": 0.35,
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "amplopmeja",
-     "gerak": "tajam"
     }
    ]
   },
   {
    "adegan": "ratih",
    "eks": {
-    "ratih": "tenang"
+    "ratih": "takut"
    },
-   "tegang": 0.3,
+   "tegang": 0.35,
    "potong": [
     {
      "kata": 2,
@@ -69,25 +85,18 @@
   {
    "adegan": "daftarlagu",
    "lanjut": true,
-   "tegang": 0.3,
+   "tegang": 0.35,
    "kunci": [
     5,
     6
    ]
   },
   {
-   "adegan": "nekstudio",
-   "eks": {
-    "nek": "senyum"
-   },
-   "tegang": 0.0
-  },
-  {
    "adegan": "upikstudio",
    "eks": {
-    "upik": "senyum"
+    "upik": "tenang"
    },
-   "tegang": 0.05,
+   "tegang": 0.35,
    "gerak": "geser"
   },
   {
@@ -96,16 +105,16 @@
     "dodi": "takut"
    },
    "tegang": 0.45,
+   "kunci": [
+    6,
+    7
+   ],
    "potong": [
     {
      "kata": 1,
      "adegan": "daftarlagu",
      "gerak": "tajam"
     }
-   ],
-   "kunci": [
-    7,
-    8
    ]
   },
   {
@@ -117,18 +126,18 @@
   },
   {
    "adegan": "daftarlagu",
-   "tegang": 0.55,
    "gerak": "geser",
+   "tegang": 0.55,
+   "kunci": [
+    5,
+    6
+   ],
    "potong": [
     {
      "kata": 8,
      "adegan": "putarsiar",
      "gerak": "tajam"
     }
-   ],
-   "kunci": [
-    5,
-    6
    ]
   },
   {
@@ -138,18 +147,35 @@
    },
    "tegang": 0.6,
    "kunci": [
-    7,
-    8
+    6,
+    7
    ]
   },
   {
    "adegan": "putarsiar",
+   "gerak": "tajam",
    "tegang": 0.7,
+   "kunci": [
+    4
+   ],
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "daftarlagu",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "dodi",
+   "eks": {
+    "dodi": "takut"
+   },
+   "tegang": 0.75,
    "kunci": [
     3,
     4
-   ],
-   "gerak": "tajam"
+   ]
   },
   {
    "adegan": "ratih",
@@ -158,7 +184,7 @@
    },
    "tegang": 0.75,
    "kunci": [
-    7
+    4
    ]
   },
   {
@@ -181,10 +207,10 @@
    "tegang": 0.85,
    "gerak": "tajam",
    "kunci": [
-    2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   {
@@ -194,7 +220,8 @@
    },
    "tegang": 0.9,
    "kunci": [
-    8
+    8,
+    9
    ]
   },
   {
@@ -240,7 +267,7 @@
   {
    "jenis": "guntur",
    "baris": 0,
-   "kata": 2,
+   "kata": 3,
    "g": 0.9
   },
   {
@@ -260,33 +287,41 @@
   },
   {
    "jenis": "sorot",
-   "baris": 7,
+   "baris": 6,
    "kata": 1
   },
   {
    "jenis": "riser",
-   "baris": 9,
+   "baris": 8,
    "kata": 4,
    "dur": 2.0,
    "g": 0.6
   },
   {
    "jenis": "statis",
-   "baris": 9,
+   "baris": 8,
    "kata": 8,
    "lihat": 0.3,
    "g": 0.5
   },
   {
    "jenis": "bisik",
-   "baris": 10,
+   "baris": 9,
    "kata": "awal",
    "dur": 2.4,
    "pan": -0.6
   },
   {
+   "jenis": "lagu",
+   "baris": 10,
+   "kata": "awal",
+   "dur": 4.0,
+   "g": 0.5,
+   "pan": -0.3
+  },
+  {
    "jenis": "dentum",
-   "baris": 11,
+   "baris": 10,
    "kata": 0,
    "g": 0.75,
    "lihat": 0.3
@@ -301,7 +336,7 @@
   {
    "jenis": "dentum",
    "baris": 14,
-   "kata": 2,
+   "kata": 3,
    "geser": 0.05,
    "g": 0.85,
    "lihat": 0.4
@@ -349,5 +384,7 @@
    "g": 0.9
   }
  ],
- "jeda_napas_maks": 0.3
+ "jeda_napas_maks": 0.3,
+ "versi": 2,
+ "tanggal_cap": "10 DES"
 }

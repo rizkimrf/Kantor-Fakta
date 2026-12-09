@@ -38,14 +38,38 @@ Semua teks yang dibaca/didengar penonton (judul, deskripsi, caption, bio, playli
 - Kiriman cerita lewat DM; di teks publik disebut "telepon ke studio" (mis. "Telepon studio lewat DM.").
 
 ## DNA VIRAL HOROR (bedah 10 video viral, Bos 5 Des — `laporan/2026-12-05/bedah-10-video-horor.md`)
-- **Durasi cerita 70–120 dtk** (pemenang niche 85–177 dtk). Pendengar Terakhir & Telepon Masuk: 150–260 kata. Belum Terjawab: 100–180 kata. Batas ≤ 58 dtk channel fakta lama TIDAK berlaku.
+- **Durasi cerita 60–95 dtk** selama uji durasi 14 hari (bedah 10 Des; pemenang niche 85–177 dtk). Pendengar Terakhir & Telepon Masuk: 150–260 kata. Belum Terjawab: 100–180 kata. Batas ≤ 58 dtk channel fakta lama TIDAK berlaku.
 - **Kalimat pertama = cerita sudah jalan:** waktu/tempat konkret + satu keganjilan ("Malam itu jam studio berhenti di satu lewat tiga belas."). Tanpa salam/judul. **Bedah 10 Des:** kalimat pertama harus dipahami penonton yang belum menonton bagian mana pun (jangan dibuka dengan "rekaman semalam" atau "lagi… kayak kemarin"; bagian 2 dst. dibuka dengan satu kalimat rekap yang sekaligus ganjil), diucapkan jelas dengan volume normal, dan muncul bersama gambar wajah tokoh dekat yang bereaksi, sosok, atau layar HP — bukan jam atau ruangan kosong.
 - **Dekat:** sudut pandang tokoh tetap atau "aku" penelepon; benda & kebiasaan Indonesia (ronda, warung, malam Jumat, toa masjid, sarung di jemuran).
 - **Unsur modern** minimal 1 tiap 2 episode: layar HP/WA/peta/ojol/rating ulasan dengan merek FIKTIF.
 - **Campur rasa (diubah 10 Des):** momen hangat/lucu (Nek Ijah, Upik) tidak wajib. Kalau ada, taruh sebelum ketegangan naik atau sesudah puncak — tidak pernah di tanjakan ketegangan (±detik 15–60). Bedah PT-01–08: selingan lucu di detik ±35–45 memutus ketegangan.
-- **Puncak visual:** warna berubah (merah/gelap), jam, wajah tak utuh. Hantu tetap tidak tampil utuh.
+- **Puncak visual:** warna berubah (merah/gelap), jam, wajah tak utuh. Hantu tetap tidak tampil utuh; sosok boleh tampil sebagian atau siluet di puncak (kartun, tanpa darah).
 - **Teks layar:** besar per frasa di tengah, 1 kata kunci oranye/merah; dialog diberi nama tokoh kecil berwarna; label seri tipis di atas ("PENDENGAR TERAKHIR · BAGIAN 2"); handle kecil di pojok. **Zona aman (10 Des):** subtitle mulai y 1110 px (sudah diatur di cetakan, jangan diturunkan), maksimal 2 baris; tidak ada teks penting di 480 px terbawah (TikTok), dan Shorts/Reels menutup ±670 px terbawah.
 - **Penonton jadi detektif tanpa disuruh:** detail kecil yang bisa "ditemukan" (keceplos, benda di latar) — tidak pernah ditunjuk.
+
+## FORMAT CERITA & RUBRIK 10/10 (Bos 10 Des — mengalahkan aturan lain yang bertentangan)
+Dasar: bedah performa 10 Des — YouTube "tetap menonton" 39,8–42,7% (era fakta 63–78%, median 65,7%; dorongan kedua baru datang di ±78% — pola L2 `panduan/pola-terbukti.md`), TikTok 31–131 tayangan/video. Dokumen: https://claude.ai/artifact/DHDjdCjfH9C5ZEYEGgtqsx
+| Detik | Isi | Aturan |
+|---|---|---|
+| 0–2 | Kalimat paling ganjil, utuh, dipahami tanpa video lain, diucapkan Ratih dengan jelas | Adegan pertama: wajah tokoh dekat yang bereaksi, sosok, atau layar HP — bukan jam/ruangan kosong. Teks besar sejak frame 0 |
+| 2–15 | Siapa, di mana, apa taruhannya (Pendengar Terakhir: rekap satu kalimat) | Satu tokoh utama jelas |
+| 15–60 | Naik 3 tingkat; keganjilan baru tiap ±10 dtk | Tanpa selingan lucu; gambar berganti tiap 2–4 dtk |
+| 60–akhir | Puncak: kebenaran terungkap atau sosok terlihat sebagian → satu kalimat menggantung | Kejutan tuntas; penutup jelas, tidak berbisik |
+- Hook boleh "membuka dari tengah": kalimat 1 menyebut keganjilan terbesar kedua; keganjilan terbesar disimpan untuk puncak (jangan bocorkan puncak di kalimat 1).
+- Judul = kalimat hook bahasa sehari-hari (≤ 60 huruf), TANPA "| Pendengar Terakhir x/9"; nama seri & nomor bagian di baris pertama deskripsi + playlist. Sampul: wajah tokoh dekat + 2–3 kata besar yang tidak membocorkan puncak.
+- Tiap video punya satu detail kecil yang baru terlihat bila diulang (tidak ditunjuk) + komentar tersemat berupa kalimat Ratih di dalam dunia cerita.
+- Pendengar Terakhir: tiap bagian = satu kasus dengan jawaban di akhir + satu pertanyaan baru; benang Laila & radio berjalan di latar; easter egg tanam/bayar tetap; telur A1–A5 video pembuka tidak pernah dijawab.
+**RUBRIK 10/10** — wajib 10/10 sebelum `menunggu_persetujuan`. Ken menulis tabel nilai + bukti di `review.md`; Dimas menilai ulang mandiri di `qc.md`. Nilai < 10 → kembali ke tahap terkait (maks 2 putaran), lalu laporkan ke Bos.
+1. **Hook suara:** baris 1 milik Ratih, ≤ 12 kata, tidak berbisik, suara mulai ≤ 0,5 dtk.
+2. **Hook gambar:** adegan pertama wajah/sosok/layar HP, teks besar terbaca sejak frame 0.
+3. **Berdiri sendiri:** penonton baru paham kalimat 1–2 tanpa bagian lain.
+4. **Kejelasan suara:** `cek_standar.py` H9 LULUS (pembuka & penutup tidak berbisik, maks 2 bisikan ≤ 6 kata).
+5. **Pencerita:** Ratih menuntun cerita; paling banyak 3 suara.
+6. **Taruhan & tanjakan:** taruhan jelas sebelum detik 20; 3 tingkat ketegangan; tanpa selingan lucu di detik 15–60.
+7. **Puncak tuntas:** satu jawaban/kejutan jelas sebelum kalimat penutup.
+8. **Tempo gambar:** ≥ 12 pergantian gambar per menit; tiap benda yang disebut punya close-up.
+9. **Teks & suara:** subtitle di zona aman (cetakan y 1110 px), kata kunci berwarna, -14 LUFS, latar tidak menutupi suara.
+10. **Kemasan:** judul hook ≤ 60 huruf tanpa nomor seri, sampul wajah + 2–3 kata, komentar tersemat di dalam dunia cerita.
 
 ## SUARA EMOSI (wajib, Bos 5 Des) — tag ElevenLabs di `naskah_suara.txt`
 Setiap kalimat penting diberi tag emosi di depannya (tag tidak ikut terbaca/terhitung di teks layar):
@@ -81,7 +105,7 @@ Bos: desis/frekuensi radio jangan dominan; suasana harus mencekam (di bagian teg
 
 ## Aturan naskah horor (`scripts/cek_standar.py` LULUS)
 1. Kalimat pendek; satu kalimat satu gambar. Kalimat pertama ≤ 12 kata dan sudah ganjil (tanpa salam).
-2. Lebih banyak dialog daripada narasi. Narator tidak menjelaskan perasaan ("seram", "mengerikan" dilarang).
+2. Ratih bercerita (narasi orang pertama) diselingi dialog pendek; paling banyak 3 suara per video (Ratih + 2), tokoh lain cukup disebut Ratih. Narator tidak menjelaskan perasaan ("seram", "mengerikan" dilarang).
 3. Teror naik minimal 3 tahap (malam 1-2-3, jauh-dekat-di dalam rumah).
 4. Detail konkret Indonesia: bunyi, bau, benda (sarung di jemuran, genteng kaca, toa masjid, lampu teras).
 5. Momen hangat/lucu (Nek Ijah, Upik) tidak wajib; kalau ada, hanya sebelum ketegangan naik atau sesudah puncak (lihat Campur rasa).

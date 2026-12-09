@@ -1,0 +1,146 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "bagian": "3/9",
+ "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/9",
+ "latar": "gedung bekas kantor pos di ujung pasar kota kecil (studio Radio Kentongan); gudang belakang berisi karung & surat lama; malam hujan",
+ "thumbnail_teks": "BELUM TERKIRIM",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, yellowed envelope addressed to Radio Kentongan with a postmark reading 10 DES, oil-lamp light",
+ "easter_egg": {
+  "tanam": [
+   "E04 lentera Nek Ijah bertuliskan tahun lama (ukiran 1979 di alas lentera, tidak disebut)"
+  ],
+  "bayar": [
+   "Pertanyaan Bagian 2 'siapa yang menulis sobekan log?' dijawab sebagian: tulisan tangannya sama dengan amplop lama dari gudang kantor pos"
+  ],
+  "catatan_bayar": "E01–E03 belum jatuh tempo (Bagian 7, 12, 8)."
+ },
+ "cliffhanger": "kalimat membalik (surat lama, cap posnya besok)",
+ "menjawab_pertanyaan_lama": "Bagian 2: siapa yang menulis sobekan 01.13? -> penulis yang sama dengan surat tak terkirim dari zaman kantor pos",
+ "momen_hangat": "Nek Ijah menyimpan kunci di konde: 'paling aman sedunia'; Upik semangat bawa lentera",
+ "unsur_modern": "(tidak ada di bagian ini; Bagian 2 sudah punya laptop — aturan 1 tiap 2 episode terpenuhi)",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "nek",
+   "narasi": "Gedung ini dulu kantor pos. Sebelum ada radio, sebelum kalian lahir.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, exterior of the old post-office building housing the radio, faded KANTOR POS lettering, rain, warm window",
+   "shot": "gedung",
+   "teks_layar": "PENDENGAR TERAKHIR · 3/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Nek, kenapa baru cerita sekarang? Malam-malam begini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih frightened, maroon hijab, red headphones",
+   "shot": "ratih"
+  },
+  {
+   "no": 3,
+   "pembicara": "nek",
+   "narasi": "Karena semalam ada yang nelpon kalian jam satu lewat tiga belas. Dulu juga begitu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah close-up, brown kebaya, white bun",
+   "shot": "nek"
+  },
+  {
+   "no": 4,
+   "pembicara": "nek",
+   "narasi": "Di gudang belakang masih ada surat yang nggak pernah terkirim. Ratusan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, dusty back storeroom of the old post office, shelves of yellowed letters, postal sacks, oil-lamp light",
+   "shot": "gudang"
+  },
+  {
+   "no": 5,
+   "pembicara": "dodi",
+   "narasi": "Gudang yang dikunci itu? Kuncinya kan hilang dari dulu, Nek.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi with square glasses",
+   "shot": "dodi"
+  },
+  {
+   "no": 6,
+   "pembicara": "nek",
+   "narasi": "Hilang? Nenek simpan di konde. Paling aman sedunia.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of an old brass key on Nek Ijah's wrinkled palm, pulled from her hair bun",
+   "shot": "kunci"
+  },
+  {
+   "no": 7,
+   "pembicara": "upik",
+   "narasi": "Upik yang bawa lentera, ya, Nek!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of an old brass oil lantern, a year engraved on its base plate",
+   "shot": "lentera"
+  },
+  {
+   "no": 8,
+   "pembicara": "ratih",
+   "narasi": "Baunya kertas basah... dan minyak tanah. Dingin banget di sini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih frightened, maroon hijab, red headphones",
+   "shot": "ratih"
+  },
+  {
+   "no": 9,
+   "pembicara": "dodi",
+   "narasi": "Rat, karung-karung ini cap posnya masih jelas semua.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of old canvas postal sacks stamped POS",
+   "shot": "karung"
+  },
+  {
+   "no": 10,
+   "pembicara": "upik",
+   "narasi": "Kak Ratih... ada yang buat kita. Di karung paling bawah.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik in the storeroom holding an old envelope",
+   "shot": "upik"
+  },
+  {
+   "no": 11,
+   "pembicara": "upik",
+   "narasi": "Tulisannya Radio Kentongan. Seratus satu koma tiga. Pakai perangko lama.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a yellowed envelope addressed to Radio Kentongan 101,3 FM in cursive, old red stamp, faded postmark",
+   "shot": "amplop"
+  },
+  {
+   "no": 12,
+   "pembicara": "ratih",
+   "narasi": "Kantor posnya tutup jauh sebelum radio ini ada, Pik. Suratnya sudah kuning begini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih frightened, maroon hijab, red headphones",
+   "shot": "ratih"
+  },
+  {
+   "no": 13,
+   "pembicara": "dodi",
+   "narasi": "Belakangnya ada tulisan tangan. Satu lewat tiga belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the envelope's back flap with handwritten 01.13 in red ink",
+   "shot": "amplopbelakang"
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Ini... tulisannya sama dengan sobekan log semalam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the torn log scrap with 01.13 in the same handwriting",
+   "shot": "sobekan"
+  },
+  {
+   "no": 15,
+   "pembicara": "nek",
+   "narasi": "Jangan dibuka di sini. Surat dari gudang ini nggak boleh dibuka sebelum tanggalnya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah close-up, brown kebaya, white bun",
+   "shot": "nek"
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Tanggalnya... Dod, lihat cap posnya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a yellowed envelope addressed to Radio Kentongan 101,3 FM in cursive, old red stamp, faded postmark",
+   "shot": "amplop"
+  },
+  {
+   "no": 17,
+   "pembicara": "dodi",
+   "narasi": "Cap posnya... besok.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the postmark reading 10 DES",
+   "shot": "cappos",
+   "jeda": true
+  }
+ ]
+}

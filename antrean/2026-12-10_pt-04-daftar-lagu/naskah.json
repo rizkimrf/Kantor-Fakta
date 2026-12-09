@@ -3,9 +3,9 @@
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "bagian": "4/9",
- "judul": "Daftar Lagu Malam Ini | Pendengar Terakhir 4/9",
+ "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
  "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; meja siaran lewat tengah malam, hujan",
- "thumbnail_teks": "LAGU MALAM INI",
+ "thumbnail_teks": "SUDAH TERTULIS",
  "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, typewritten song list on yellowed paper, last row 01.13 in red, laptop glow",
  "easter_egg": {
   "tanam": [
@@ -18,136 +18,173 @@
  },
  "cliffhanger": "pengungkapan setengah (baris 01.13 bukan lagu, tapi nama: Upik)",
  "menjawab_pertanyaan_lama": "Bagian 3: apa isi amplop bercap pos besok -> susunan siaran malam ini, persis",
- "momen_hangat": "Nek Ijah: 'Ada lagu dangdut kesukaan Nenek, nggak? Kalau nggak ada, Nenek pulang.'",
+ "momen_hangat": "tidak ada (format baru 10 Des: tanpa selingan lucu di tanjakan)",
  "unsur_modern": "aplikasi playlist fiktif PutarSiar di laptop Dodi",
  "adegan": [
   {
    "no": 1,
    "pembicara": "ratih",
-   "narasi": "Amplop bercap pos besok itu masih di meja siaran.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, yellowed envelope addressed to Radio Kentongan lying on the broadcast desk, mic and ON AIR sign blurred behind",
-   "shot": "amplop",
+   "narasi": "Surat tua itu tahu semua lagu yang kami putar malam ini.",
+   "suara": "Surat tua itu tahu semua lagu yang kami putar malam ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of Ratih's frightened face, then a typewritten song list on yellowed paper",
+   "shot": "ratih",
    "teks_layar": "PENDENGAR TERAKHIR · 4/9"
   },
   {
    "no": 2,
-   "pembicara": "dodi",
-   "narasi": "Bukan besok lagi, Rat. Laptopku sudah lewat tengah malam. Sepuluh Desember.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen: a fictional playlist app showing the clock just past midnight and the date 10 DES",
-   "shot": "putarsiar"
+   "pembicara": "ratih",
+   "narasi": "Surat itu kami temukan di gudang bekas kantor pos. Cap posnya tanggal hari ini.",
+   "suara": "[nervous] Surat itu kami temukan di gudang bekas kantor pos. Cap posnya tanggal hari ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the old envelope on the broadcast desk, then its postmark reading 10 DES",
+   "shot": "amplopmeja",
+   "teks_layar": ""
   },
   {
    "no": 3,
-   "pembicara": "nek",
-   "narasi": "Sekarang boleh dibuka. Pelan-pelan, Nak. Jangan sampai sobek.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah inside the studio, brown kebaya, white bun, whispering",
-   "shot": "nekstudio"
+   "pembicara": "dodi",
+   "narasi": "Sudah lewat tengah malam, Rat. Sepuluh Desember. Sekarang boleh dibuka.",
+   "suara": "[nervous] Sudah lewat tengah malam, Rat. Sepuluh Desember. Sekarang boleh dibuka.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi at his laptop, then the PutarSiar app clock past midnight",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 4,
    "pembicara": "ratih",
-   "narasi": "Isinya cuma selembar kertas tipis. Diketik pakai mesin tik lama.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a thin typewritten sheet: times and song titles, header SUSUNAN SIARAN 101,3 FM",
-   "shot": "daftarlagu"
+   "narasi": "Isinya cuma selembar kertas tipis. Diketik pakai mesin tik, hurufnya sudah pudar.",
+   "suara": "Isinya cuma selembar kertas tipis. Diketik pakai mesin tik, hurufnya sudah pudar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih unfolding a thin sheet, then faded typewriter letters",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 5,
    "pembicara": "dodi",
    "narasi": "Jam, lalu judul lagu. Ini susunan siaran radio.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the typewritten song list, rows of times and fictional titles",
-   "shot": "daftarlagu"
+   "suara": "Jam, lalu judul lagu. Ini susunan siaran radio.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the list: times and song titles like a broadcast rundown",
+   "shot": "daftarlagu",
+   "teks_layar": ""
   },
   {
    "no": 6,
-   "pembicara": "nek",
-   "narasi": "Ada lagu dangdut kesukaan Nenek, nggak? Kalau nggak ada, Nenek pulang.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah grinning, joking about dangdut",
-   "shot": "nekstudio"
+   "pembicara": "upik",
+   "narasi": "La-la-la... la-la-la-laa...",
+   "suara": "[softly] La-la-la... la-la-la-laa...",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik humming quietly by the studio window, distant look",
+   "shot": "upikstudio",
+   "teks_layar": ""
   },
   {
    "no": 7,
-   "pembicara": "upik",
-   "narasi": "La-la-la... la-la-la-laa...",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik humming softly, yellow pocket radio, red ribbon pigtails",
-   "shot": "upikstudio"
+   "pembicara": "dodi",
+   "narasi": "Lagu pertama ini yang kita putar jam sebelas tadi.",
+   "suara": "[nervous] Lagu pertama ini yang kita putar jam sebelas tadi.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi pointing, then the first row of the list highlighted",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 8,
-   "pembicara": "dodi",
-   "narasi": "Rat... lagu pertama ini yang kita putar jam sebelas tadi.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, first row of the typed list highlighted: 23.00",
-   "shot": "daftarlagu"
+   "pembicara": "ratih",
+   "narasi": "Kupikir kebetulan. Lagu itu memang sering kami putar.",
+   "suara": "Kupikir kebetulan. Lagu itu memang sering kami putar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih trying to stay calm",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 9,
-   "pembicara": "ratih",
-   "narasi": "Kebetulan aja, Dod. Lagu itu memang sering banget kita putar.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih, maroon hijab, red headphones, trying to stay calm",
-   "shot": "ratih"
+   "pembicara": "dodi",
+   "narasi": "Lagu kedua, ketiga, keempat... urutannya sama persis dengan playlist di laptopku.",
+   "suara": "[nervous] Lagu kedua, ketiga, keempat... urutannya sama persis dengan playlist di laptopku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, pan down the typed list, then the same order on the laptop playlist",
+   "shot": "daftarlagu",
+   "teks_layar": ""
   },
   {
    "no": 10,
-   "pembicara": "dodi",
-   "narasi": "Lagu kedua, ketiga, keempat... urutannya sama persis dengan playlist di laptopku.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop playlist app beside the typed sheet, same order row by row",
-   "shot": "putarsiar"
+   "pembicara": "ratih",
+   "narasi": "Playlist itu kususun sendiri tadi sore. Belum kukirim ke siapa pun.",
+   "suara": "[scared] Playlist itu kususun sendiri tadi sore. Belum kukirim ke siapa pun.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih's face draining of color",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 11,
-   "pembicara": "ratih",
-   "narasi": "Playlist itu aku susun sendiri tadi sore. Belum kukirim ke siapa pun.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih frightened",
-   "shot": "ratih"
+   "pembicara": "dodi",
+   "narasi": "Lagu yang sedang mengudara sekarang juga ada. Jam dua belas lewat empat.",
+   "suara": "[scared] Lagu yang sedang mengudara sekarang juga ada. Jam dua belas lewat empat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the laptop showing the song now on air, then the matching typed row",
+   "shot": "putarsiar",
+   "teks_layar": ""
   },
   {
    "no": 12,
    "pembicara": "dodi",
-   "narasi": "Lagu yang lagi mengudara sekarang juga ada. Jam dua belas lewat empat.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop playlist row 00.04 glowing as now playing",
-   "shot": "putarsiar"
+   "narasi": "Bahkan jeda iklannya sama persis, Rat. Sampai menitnya.",
+   "suara": "Bahkan jeda iklannya sama persis, Rat. Sampai menitnya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi frozen in front of the screen",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 13,
    "pembicara": "ratih",
-   "narasi": "Surat ini tahu semua lagu malam ini... sebelum aku sendiri memilihnya.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih trembling",
-   "shot": "ratih"
+   "narasi": "Surat ini tahu lagu-laguku, sebelum aku sendiri memilihnya.",
+   "suara": "[trembling] Surat ini tahu lagu-laguku, sebelum aku sendiri memilihnya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih holding the sheet with shaking hands",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 14,
    "pembicara": "upik",
    "narasi": "Kak Ratih, bawahnya masih ada. Kertasnya dilipat kecil.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the bottom of the sheet folded over, Upik's small finger pointing",
-   "shot": "daftarbawah"
+   "suara": "Kak Ratih, bawahnya masih ada. Kertasnya dilipat kecil.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik pointing at the folded bottom of the sheet",
+   "shot": "upikstudio",
+   "teks_layar": ""
   },
   {
    "no": 15,
    "pembicara": "ratih",
-   "narasi": "Baris terakhir. Satu lewat tiga belas.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, last typed row: 01.13, the name hidden under the fold",
-   "shot": "daftarbawah"
+   "narasi": "Baris terakhir. Jam satu lewat tiga belas.",
+   "suara": "[nervous] Baris terakhir. Jam satu lewat tiga belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the unfolded last row: 01.13",
+   "shot": "daftarbawah",
+   "teks_layar": ""
   },
   {
    "no": 16,
    "pembicara": "dodi",
    "narasi": "Yang tertulis di situ bukan judul lagu. Itu nama orang.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi with square glasses, scared",
-   "shot": "dodi"
+   "suara": "[scared] Yang tertulis di situ bukan judul lagu. Itu nama orang.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi pale, eyes wide",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 17,
    "pembicara": "ratih",
    "narasi": "Nama siapa, Dod?",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih scared",
-   "shot": "ratih"
+   "suara": "[scared] Nama siapa, Dod?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih's close-up, barely breathing",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 18,
    "pembicara": "dodi",
    "narasi": "Upik.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the last typed row: 01.13 — UPIK in red ink",
+   "suara": "[gasps] Upik.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the last row: the name UPIK next to 01.13",
    "shot": "daftarnama",
+   "teks_layar": "",
    "jeda": true
   }
- ]
+ ],
+ "versi": 2,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)"
 }

@@ -26,6 +26,13 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 - Tidak menyalin/menyadur naskah atau cerita kreator lain (termasuk Nadia Omara) — yang dipelajari hanya pola.
 - Kit identitas: `aset/brand-rk/` (logo, banner YouTube & TikTok, lembar tokoh), dibuat `alat/buat-kit-kentongan.py`. Bos sendiri yang mengganti nama/handle/banner di YouTube Studio & TikTok.
 
+## Keputusan Bos 10 Des 2026 (bedah performa — mengalahkan aturan lama yang bertentangan)
+- Dasar: YouTube Studio 10 Des "tetap menonton" 39,8% (PT-02), 40,5% (PT-01), 42,7% (Siaran Pertama) — target ≥ 75% (era fakta median 65,7%; dorongan kedua mulai ±78%, pola L2); TikTok tanpa pemberitahuan pembatasan (Bos cek Kotak Masuk & email). Dokumen: https://claude.ai/artifact/DHDjdCjfH9C5ZEYEGgtqsx
+- Produksi 10 Des tetap usulan B: PT-09 + M2-01 sesuai `kantor/usulan`, memakai format cerita baru.
+- **Semua konten wajib RUBRIK 10/10** (`kentongan-inti` §FORMAT CERITA & RUBRIK 10/10) sebelum `menunggu_persetujuan`; nilai + bukti di `review.md` (Ken) dan `qc.md` (Dimas).
+- Video yang sudah dirender tapi belum tayang (PT-03–08) dikerjakan ulang dengan format baru (naskah v2), suara & render ulang, lalu Bos setujui ulang. Persetujuan lama tidak berlaku untuk versi baru.
+- Uji 14 hari (slot 18.30 vs 19.30) mengikuti rencana di dokumen bedah.
+
 ## HEMAT KUOTA (Bos 30 Nov 2026) — tetap berlaku
 1. **Video panjang maksimal 1 per minggu**, hanya bila Bos menyetujui di `kantor/usulan` (mesin `scripts/rakit_panjang.py` dipakai ulang). Bila kuota menipis: Shorts tetap jalan, video panjang digeser & dilaporkan.
 2. **Cetakan Shorts tetap:** Kiki membuat SEKALI cetakan horor `studio-aset/cetakan-horor/` (set studio, warung Nek Ijah, ruang telepon, efek statis & kedip lampu, logo suara kentongan, outro ON AIR) dari Shorts pertama yang lulus, lalu dipakai ulang. Dilarang menulis ulang mesin dari nol. Perbaikan kemulusan maks 2 putaran per video.

@@ -1,7 +1,7 @@
 {
- "tahap": "disetujui",
+ "tahap": "produksi",
  "id_usulan": "PT-04",
- "judul": "Daftar Lagu Malam Ini | Pendengar Terakhir 4/9",
+ "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "studio Radio Kentongan (gedung bekas kantor pos), lewat tengah malam",
@@ -96,6 +96,16 @@
    "waktu": "2026-12-09T10:30:00Z",
    "siapa": "Ken + Rudi",
    "teks": "Jadwal digeser satu slot (2026-12-10 18:30 WITA → 2026-12-10 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+  },
+  {
+   "waktu": "2026-12-10T05:40+08:00",
+   "siapa": "Ken",
+   "teks": "Naskah v2 (format baru): 18 baris, suara: dodi, ratih, upik. Versi 1 dicadangkan di v1/."
+  },
+  {
+   "waktu": "2026-12-10T05:55+08:00",
+   "siapa": "Ken",
+   "teks": "Cek naskah v2 LULUS (rubrik 1,3–7,10). Lanjut produksi: suara ulang penuh + render cetakan terbaru (subtitle y 1110)."
   }
  ],
  "terbit": {
@@ -113,5 +123,14 @@
   }
  },
  "video_asset_id": "37777b8bc950e4806e61c6251d07f5f7",
- "thumb_asset_id": "520c295b5ee849b3c60d255263267d8a"
+ "thumb_asset_id": "520c295b5ee849b3c60d255263267d8a",
+ "versi": 2,
+ "kerja_ulang": {
+  "tanggal": "2026-12-10",
+  "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
+  "versi_lama": {
+   "video_url": "/_blob/37777b8bc950e4806e61c6251d07f5f7",
+   "thumb_url": "/_blob/520c295b5ee849b3c60d255263267d8a"
+  }
+ }
 }
