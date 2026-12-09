@@ -1,0 +1,7 @@
+# Review Ken — PT-07 "Halaman Log yang Hilang" (9 Des 2026)
+Ringkas: jam studio akhirnya jalan, sobekan log dibuka (10 Des 2019, "01.13 LAILA" — adik Ratih), rekaman lama berisi suara penelepon: "Jangan biarkan dia jadi penyiar." Mulus, siap QC.
+- `cek_video.py` LULUS (Shorts 66,5 dtk, ±16 MB, audio ada) · `cek_mulus.py` LULUS di putaran 3 atas perintah Bos 9 Des ("sekaligus produksi"): penyebab = serangan detak jantung SFX 4 ms di atas latar sepi (bukan suara Ratih); serangan detak dilandaikan ke 12 ms di mesin cetakan (berlaku untuk semua video berikutnya), audio saja dirender ulang, tanpa kredit.
+- Sampul: sobekan log di meja siaran + "01.13 LAILA · 101,3 FM" — tidak menyesatkan (sobekan memang dibuka di video), terbaca di HP.
+- Adegan acak (9, 26, 44 dtk): Nek Ijah kebaya cokelat, sanggul putih ✔ · Ratih hijab marun & headphone merah ✔ · Upik kuncir pita merah ✔ (26 & 44 dtk tertangkap di tengah transisi silang — normal). Tulisan gambar: LOG TELEPON · 10 DES 2019, 01.13 LAILA, REKAMAN · 01.13 / 10-12-2019, goresan 1998·2005·2012·2019·20 — ejaan benar ✔.
+- Hantu tidak tampil; tanpa darah; Upik tidak terluka ✔. Close-up tiap benda disebut: jam (jarum detik jalan), sobekan terlipat & terbuka, radio saku, laptop rekaman, kursi penyiar ✔.
+- Catatan kecil: close-up radio saku berlatar warung (cetakan lama) padahal Upik di studio — latar kabur, tidak mengganggu. Kata "Badanmu" muncul di subtitle saat tawa Nek Ijah dimulai.

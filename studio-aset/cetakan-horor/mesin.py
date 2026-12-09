@@ -139,6 +139,7 @@ for E in LIN.get("sfx", []):
     if E["jenis"] == "dering": EV["dering"].append(tt_)
     if E["jenis"] == "rekjalan": EV["rekjalan"] = tt_
     if E["jenis"] == "sorot": EV["sorot1"] = tt_
+    if E["jenis"] == "gores": EV["gores"] = tt_
     if E["jenis"] == "jarum": EV["jamjalan"] = [tt_, tt_ + E.get("dur", 2.0)]; EV["jamgetar"] = tt_ + E.get("dur", 2.0)
 
 # ---------- 3. gerak mulut ----------
@@ -224,7 +225,7 @@ def detak(n_=4, jarak=.62, g=1.0):
     for k in range(n_):
         for dt, gg in ((0, 1), (.2, .7)):
             m = int(.25 * SR); x = np.arange(m) / SR
-            d = np.sin(2 * np.pi * 52 * x) * np.exp(-x / .07) * (1 - np.exp(-x / .004))
+            d = np.sin(2 * np.pi * 52 * x) * np.exp(-x / .07) * (1 - np.exp(-x / .012))  # serangan 12 ms (PT-07: 4 ms terbaca "audio terpotong kasar" di latar sepi)
             i0 = int((k * jarak * (1 - .05 * k) + dt) * SR); out[i0:i0 + m] += d * gg * g
     return out
 def jarum_tik(n_=2):
@@ -281,6 +282,12 @@ for E in LIN.get("sfx", []):
     elif j == "riser": d = E.get("dur", 2.5); add(riser(d), t0 - d, .22 * g)
     elif j == "detak": add(detak(E.get("n", 4), E.get("jarak", .62)), t0, .7 * g)
     elif j == "jarum": add(jarum_tik(int(E.get("dur", 2))), t0, .35 * g, pan=-.3)
+    elif j == "gores":   # goresan logam di kayu (PT-08): 3 gesekan pendek, serangan halus
+        out = np.zeros(int(2.8 * SR))
+        for k_, (d0, dd) in enumerate(((.0, .7), (.95, .7), (1.95, .6))):
+            n_ = int(dd * SR); x_ = np.arange(n_) / SR
+            out[int(d0 * SR):int(d0 * SR) + n_] += serang(bp(rng.standard_normal(n_), 1800, 6500) * (.6 + .4 * np.sin(2 * np.pi * 23 * x_)) * np.hanning(n_), 30)
+        add(out, t0, .25 * g, pan=.2)
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
@@ -334,6 +341,9 @@ FONTS = (f"@font-face{{font-family:P;src:url({F(_font('Poppins-Bold.ttf'))})}}"
          f"@font-face{{font-family:PI;src:url({F(_pi)});font-style:normal}}"
          f"@font-face{{font-family:L;src:url({F(_font('Lora-Bold.ttf', 'Lora-Variable.ttf'))})}}"
          f"@font-face{{font-family:M;src:url({F(_font('DejaVuSansMono-Bold.ttf'))})}}")
+# frame 0 tidak boleh kotak subtitle kosong (catatan QC Dimas B3–B8): kalimat pertama sudah tampil sejak frame 0
+if CAP and CAP[0]["a"] < .4:
+    CAP[0]["a"] = -.15; CAP[0]["w"][0] = min(CAP[0]["w"][0], -.06)   # a < 0: kotak sudah penuh terlihat di frame 0
 DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg],
                    "statis": [round(float(x), 3) for x in statis], "kilat": [round(float(x), 3) for x in kilat],
                    "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""})})

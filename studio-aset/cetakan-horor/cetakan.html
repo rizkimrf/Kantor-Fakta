@@ -108,6 +108,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 <!-- ===== PT-07 (Kiki, 9 Des): sobekan log dibuka (tanggal 7 th lalu), goresan di lengan kursi penyiar ===== -->
 <div class=L id=S_sobekanbuka><div class=cam><div class="bg blur"></div><div class=meja></div><div class=full id=sobekanbset></div></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_kursigores><div class=cam><div class="bg blur" style="filter:blur(10px) brightness(.55)"></div><div class=full id=kursigset></div></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== PT-08 (Kiki, 9 Des): HP memperbesar goresan tua, potongan foto + gantungan di bawah dudukan kursi ===== -->
+<div class=L id=S_hpgores><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.45)"></div><div class=full id=hpgset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_fotosobek><div class=cam><div class=full id=fotosset></div></div><div class=bawah></div><div class=vign></div></div>
 <!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
 <div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
  <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
@@ -428,9 +431,29 @@ $('kursigset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g
  <g stroke="none" fill="#B8B4AA" font-family="M" font-size="64" opacity=".8">
   <text x="130" y="960" transform="rotate(-6 130 960)">1998</text><text x="420" y="940" transform="rotate(3 420 940)">2005</text>
   <text x="700" y="955" transform="rotate(-4 700 955)">2012</text><text x="230" y="1090" transform="rotate(4 230 1090)">2019</text></g>
- <text id=goresbaru x="560" y="1100" transform="rotate(-3 560 1100)" font-family="M" font-size="70" fill="#EDE6D6" stroke="none">20</text>
+ <g stroke="none" fill="#8A8678" font-family="M" font-size="44" opacity=".45"><text x="120" y="1180" transform="rotate(5 120 1180)">1984</text><text x="380" y="1195" transform="rotate(-3 380 1195)">1991</text></g>
+ <text id=goresbaru x="470" y="850" transform="rotate(-3 470 850)" font-family="M" font-size="70" fill="#EDE6D6" stroke="none">20</text>
  <path d="M140 975 l130 -8 M430 955 l130 4 M710 968 l130 -6 M240 1105 l130 6" stroke="#B8B4AA" stroke-width="3" opacity=".6"/></g>
  <path d="M200 1380 Q600 1300 1000 1380" fill="none" stroke="#0A1418" stroke-width="40" opacity=".35"/></svg>`;
+// ---------- PT-08 (Kiki, 9 Des) ----------
+$('hpgset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g stroke="#0A1418" stroke-linejoin="round">
+ <rect x="300" y="330" width="600" height="1180" rx="70" fill="#1A1E22" stroke-width="16"/><rect x="335" y="420" width="530" height="1000" rx="20" fill="#3A3A44" stroke-width="6"/>
+ <path d="M335 700 Q600 640 865 700 L865 1150 Q600 1090 335 1150 Z" fill="#4A4A56" stroke="none"/>
+ <text x="600" y="960" text-anchor="middle" font-family="M" font-size="150" fill="#B8B4AA" stroke="none" opacity=".85" transform="rotate(4 600 960)" id=hpangka>1984</text>
+ <path d="M380 990 l440 14" stroke="#B8B4AA" stroke-width="5" opacity=".5"/>
+ <rect x="335" y="420" width="530" height="80" fill="#0B1E26" stroke="none"/><text x="370" y="475" font-family="M" font-size="36" fill="#EDE6D6" stroke="none">Foto · 4,0x</text>
+ <circle cx="600" cy="1465" r="22" fill="none" stroke="#55556A" stroke-width="6"/><rect x="540" y="365" width="120" height="22" rx="11" fill="#0A1418" stroke="none"/></g></svg>`;
+$('fotosset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#2A2A30"/>
+ <path d="M0 0 H1200 V2040 H0 Z" fill="none"/>${[0,1,2,3,4,5].map(i=>`<path d="M${-100+i*260} 0 L${200+i*260} 2040" stroke="#24242A" stroke-width="40"/>`).join('')}
+ <g transform="translate(140 640) rotate(-4)" stroke="#0A1418" stroke-linejoin="round">
+  <path d="M0 40 L120 0 L180 60 L240 20 L300 80 L860 50 L880 520 L20 560 Z" fill="#D8C69A" stroke-width="12"/>
+  <text x="70" y="330" font-family="PI" font-style="italic" font-size="72" fill="#2A2A4A" stroke="none">Penyiar pertama:</text>
+  <text x="250" y="450" font-family="PI" font-style="italic" font-size="96" fill="#2A2A4A" stroke="none" id=namawiryo>Wiryo</text>
+  <rect x="-40" y="200" width="150" height="60" fill="rgba(220,220,200,.55)" stroke="none" transform="rotate(-20 35 230)"/><rect x="770" y="380" width="150" height="60" fill="rgba(220,220,200,.55)" stroke="none" transform="rotate(15 845 410)"/></g>
+ <g transform="translate(990 1110) rotate(12)" stroke="#0A1418" stroke-linejoin="round">
+  <path d="M60 -260 Q40 -120 60 0" fill="none" stroke="#B21E30" stroke-width="7"/>
+  <rect x="20" y="0" width="80" height="200" rx="34" fill="#9A6A3A" stroke-width="10"/><rect x="52" y="40" width="16" height="120" rx="8" fill="#3A2418" stroke-width="5"/>
+  <rect x="-30" y="-290" width="170" height="60" fill="rgba(220,220,200,.55)" stroke="none"/></g></svg>`;
 // ---------- tokoh: 4 keadaan mulut per ekspresi (dibuat sekali per ekspresi, ganti cepat) ----------
 const FN={ratih:B.penyiar,dodi:B.produser,nek:B.penjaga,upik:B.anak};
 const cache={};
@@ -479,7 +502,8 @@ function gambarAdegan(s,t,op){
  if(s.n=='upiktidur'){$('upikbaring').style.transform=`rotate(-90deg) translateX(${Math.sin(t*1.6)*4}px)`;const r=$('radiodada').querySelector('#skala');if(r)r.setAttribute('opacity',.5+.5*(.5+.5*Math.sin(t*7)))}
  if(s.n=='sobekan'){}
  if(s.n=='sobekanbuka'){$('barislaila').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*4)))}
- if(s.n=='kursigores'){$('goresbaru').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*3.3)))}
+ if(s.n=='kursigores'){$('goresbaru').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*3.3)));const g=D.ev.gores;$('goresbaru').textContent=(g==null||t<g+.9)?(window._sampul&&g!=null?'2026':'20'):(t<g+1.9?'202':'2026')}
+ if(s.n=='fotosobek'){$('namawiryo').setAttribute('opacity',.7+.3*(.5+.5*Math.sin(t*3)))}
 
  if(s.n=='pintu'){$('celahpintu').setAttribute('opacity',.3+.4*(.5+.5*Math.sin(t*3)))}
  if(s.n=='laci'){$('bekasradio').setAttribute('stroke-opacity',.4+.5*(.5+.5*Math.sin(t*4)))}
@@ -500,7 +524,7 @@ function gambarAdegan(s,t,op){
 }
 function render(t,mode){
  document.querySelectorAll('.L').forEach(e=>{e.style.opacity=0});
- if(mode=='sampul'){$('capwrap').innerHTML='';const s={n:D.sampul.adegan,a:t-1,b:t+1,eks:D.sampul.eks||{},gerak:'diam'};gambarAdegan(s,t,1);
+ if(mode=='sampul'){$('capwrap').innerHTML='';window._sampul=true;const s={n:D.sampul.adegan,a:t-1,b:t+1,eks:D.sampul.eks||{},gerak:'diam'};gambarAdegan(s,t,1);
    $('tint').style.opacity=.55;$('gelap').style.opacity=.6;$('statis').style.opacity=0;$('kilat').style.opacity=0;$('label').style.display='none';
    const sp=$('sampul');sp.style.display='block';sp.innerHTML=`<div style="position:absolute;left:0;right:0;top:1250px;display:flex;flex-direction:column;align-items:center;gap:26px">
    <div class=judul style="font-size:${D.sampul.ukuran||190}px;line-height:1;white-space:nowrap;color:#FFE6C8;-webkit-text-stroke:14px #05090B;paint-order:stroke fill">${D.sampul.teks}</div>

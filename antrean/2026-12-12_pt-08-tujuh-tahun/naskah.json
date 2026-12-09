@@ -1,0 +1,147 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "bagian": "8/9",
+ "judul": "Tujuh Tahun Sekali | Pendengar Terakhir 8/9",
+ "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil, lewat jam satu malam, hujan di atap seng",
+ "thumbnail_teks": "2026",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a broadcaster's chair armrest scratched with years 1998, 2005, 2012, 2019 and a fresh scratch 2026",
+ "easter_egg": {
+  "bayar": [
+   "E10 goresan angka di kursi penyiar → tahun berjarak tujuh (1984 … 2019), goresan baru menulis dirinya sendiri jadi 2026",
+   "E07 baris 'Penyiar pertama:' yang sobek di belakang foto → potongannya ditempel di bawah dudukan kursi: Wiryo"
+  ],
+  "tanam": [
+   "E12 gantungan kentongan kayu kecil berbenang merah ikut ditempel di samping potongan foto (hanya di gambar) — kembar gantungan radio Upik (E02)"
+  ],
+  "catatan_bayar": "E02, E06, E09 dibayar Bagian 9; E12 dibayar Musim 2 Bagian 5 (Gantungan Kentongan)."
+ },
+ "cliffhanger": "suara langsung ke tokoh: penelepon menyapa Ratih yang sedang duduk di kursi bergores — 'Kamu sudah duduk di kursiku.'",
+ "menjawab_pertanyaan_lama": "Bagian 6: nama penyiar pertama yang sobek di belakang foto; Bagian 7: arti goresan di kursi",
+ "momen_hangat": "Upik mau putar dangdut biar Nenek joget; Nek Ijah: encok kambuh, kamu yang pijit sampai subuh",
+ "unsur_modern": "foto & zoom goresan pakai HP Dodi",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "dodi",
+   "narasi": "Goresan di lengan kursimu, Rat. Itu angka tahun.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the broadcaster's chair armrest with scratched years",
+   "shot": "kursigores",
+   "teks_layar": "PENDENGAR TERAKHIR · 8/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Dua ribu sembilan belas paling bawah. Tahun Laila hilang.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih at the desk, maroon hijab, red headphones, staring at the armrest",
+   "shot": "ratih"
+  },
+  {
+   "no": 3,
+   "pembicara": "dodi",
+   "narasi": "Jaraknya tujuh tahun semua, Rat. Nggak meleset sekali pun.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi counting the scratched years, square glasses, hoodie",
+   "shot": "dodi"
+  },
+  {
+   "no": 4,
+   "pembicara": "dodi",
+   "narasi": "Kufoto pakai HP, kuperbesar. Di bawahnya ada yang lebih tua. Sembilan belas delapan puluh empat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi's phone screen zoomed on a faint older scratch: 1984",
+   "shot": "hpgores"
+  },
+  {
+   "no": 5,
+   "pembicara": "nek",
+   "narasi": "Tujuh tahun sekali, radio ini cari suara baru. Orang tua dulu bilang begitu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah inside the studio with her lantern, whispering an old belief",
+   "shot": "nekstudio"
+  },
+  {
+   "no": 6,
+   "pembicara": "upik",
+   "narasi": "Kalau Upik yang dipilih, Upik mau putar dangdut terus. Biar Nenek joget.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik grinning with her yellow pocket radio",
+   "shot": "upikstudio"
+  },
+  {
+   "no": 7,
+   "pembicara": "nek",
+   "narasi": "Nenek joget, encok kambuh. Kamu yang pijit sampai subuh.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah laughing, hand on her back",
+   "shot": "nekstudio"
+  },
+  {
+   "no": 8,
+   "pembicara": "ratih",
+   "narasi": "Goresan paling atas belum selesai. Baru dua angka. Dua puluh...",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the newest unfinished scratch: 20",
+   "shot": "kursigores"
+  },
+  {
+   "no": 9,
+   "pembicara": "dodi",
+   "narasi": "Rat... goresannya nambah. Pelan-pelan. Nggak ada yang pegang.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the scratch slowly lengthening by itself into 2026, no hand visible",
+   "shot": "kursigores"
+  },
+  {
+   "no": 10,
+   "pembicara": "ratih",
+   "narasi": "Dua ribu dua puluh enam. Tahun ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih frozen, eyes wide",
+   "shot": "ratih"
+  },
+  {
+   "no": 11,
+   "pembicara": "upik",
+   "narasi": "Kak, di bawah dudukan kursi ada kertas ditempel. Kayak sobekan foto.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik crouching under the chair, pointing",
+   "shot": "upikstudio"
+  },
+  {
+   "no": 12,
+   "pembicara": "dodi",
+   "narasi": "Potongan foto peresmian yang hilang. Penyiar pertama... Wiryo.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, torn strip of the sepia inauguration photo taped under the seat: 'Penyiar pertama: Wiryo', a tiny wooden kentongan charm on red thread taped beside it",
+   "shot": "fotosobek"
+  },
+  {
+   "no": 13,
+   "pembicara": "nek",
+   "narasi": "Jangan sebut nama itu di dalam studio, Nak. Dia masih dengar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah stern and scared, lantern trembling",
+   "shot": "nekstudio"
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Nek kenal dia? Nek... jawab aku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih turning to Nek Ijah",
+   "shot": "ratih"
+  },
+  {
+   "no": 15,
+   "pembicara": "dodi",
+   "narasi": "Telepon bunyi! Jamnya berhenti lagi.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, red rotary phone ringing, the wall clock frozen at 1:13",
+   "shot": "telepon"
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Radio Kentongan, selamat malam... dengan siapa ini?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih lifting the receiver, whispering",
+   "shot": "ratih"
+  },
+  {
+   "no": 17,
+   "pembicara": "penelepon",
+   "narasi": "Kamu sudah duduk di kursiku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, red rotary phone glowing in the dark, no one visible",
+   "shot": "penelepon",
+   "jeda": true
+  }
+ ]
+}

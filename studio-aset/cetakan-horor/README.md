@@ -21,7 +21,8 @@ Studio: `lebar`, `ratih`, `dodi`, `penelepon`, `akhir` (ON AIR + jam 01.13 + tag
 PT-04/05 (7 Des): `amplopmeja`, `daftarlagu`, `daftarbawah`, `daftarnama`, `putarsiar` (laptop playlist fiktif), `bangkukosong`, `sandal`, `hpcctv`; varian `nekstudio`, `upikstudio`, `ratihwarung`, `dodiwarung`. SFX baru: `lagu` (melodi radio saku sintesis, `dur`), `sorot` (penanda sorot baris pertama daftar).
 PT-06 (8 Des): `palka` (pintu kayu di lantai studio), `gembok` (zoom gembok palka), `tangga` (tangga gelap + senter HP), `pojok` (lentera menyala sendiri di ruang sortir), `foto` (foto peresmian 1979, sepia, perempuan berlentera = wajah Nek Ijah), `fotowajah` (zoom wajah di foto), `fotobelakang` (daftar nama tulisan tangan, baris terakhir sobek), `lenterabawah` (lentera 1979 berlatar gudang); varian tokoh `*gudang` dipakai sebagai ruang bawah.
 PT-07 (9 Des): `sobekanbuka` (sobekan log dibuka: LOG TELEPON · 10 DES 2019, '01.13 LAILA'), `kursigores` (lengan kursi penyiar, goresan tahun berjarak 7 + goresan baru '20'). Linimasa boleh punya `teks` {tglrek} → tanggal di layar laptop `rekaman`.
-- Bisikan dengan jeda hening di baris pertama bisa terbaca 'audio terpotong kasar' (awal kata naik > 25 dB dalam 5 ms) — PT-07 belum terpecahkan dalam 2 putaran.
+- 'Audio terpotong kasar' di latar sepi PT-07 ternyata dari SFX detak (serangan 4 ms) → kini 12 ms di mesin.
+PT-08 (9 Des): `hpgores` (layar HP zoom goresan 1984), `fotosobek` (potongan foto 'Penyiar pertama: Wiryo' + gantungan kentongan). `kursigores`: goresan baru di baris paling atas; sfx `gores` membuatnya menulis diri 20→202→2026 (sampul langsung 2026). Mesin: kalimat pertama tampil sejak frame 0.
 Catatan: atribut id tanpa kutip jangan langsung diikuti `/>` (tulis `id=x />`); `potong` di kata 0 = adegan nol detik → frame dobel, pakai `adegan` baris saja.
 
 ## Standar Bos 6 Des yang sudah tertanam

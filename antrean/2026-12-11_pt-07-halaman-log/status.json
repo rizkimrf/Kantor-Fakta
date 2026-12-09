@@ -1,5 +1,5 @@
 {
- "tahap": "produksi",
+ "tahap": "menunggu_persetujuan",
  "id_usulan": "PT-07",
  "judul": "Halaman Log yang Hilang | Pendengar Terakhir 7/9",
  "format_resep": "pendengar-terakhir",
@@ -7,7 +7,7 @@
  "latar": "studio Radio Kentongan di gedung bekas kantor pos, lewat jam satu malam",
  "rencana_tayang": "2026-12-11 19:30 WITA",
  "catatan_bos": "",
- "masalah": "cek_mulus belum LULUS setelah 2 putaran perbaikan: 'audio terpotong kasar' di 1,52 & 2,29 dtk — awal kata bisikan Ratih ('lewat', 'belas') naik ±30 dB dalam 5 ms dari latar yang terlalu sepi di baris pertama. Usul putaran 3 (perlu izin Bos): --audio-saja, latar baris 1 dinaikkan / fade-in 5 ms di awal kata. Tanpa kredit ElevenLabs tambahan.",
+ "masalah": null,
  "riwayat": [
   {
    "waktu": "2026-12-09T09:50+08:00",
@@ -50,6 +50,33 @@
    "waktu": "2026-12-09T10:45+08:00",
    "siapa": "Ken",
    "teks": "Berhenti di tahap produksi, masalah diisi, dilaporkan ke Bos. QC Dimas belum dijalankan. Gambar & cerita sudah jadi; tinggal kemulusan audio 2 titik di 3 detik pertama."
+  },
+  {
+   "waktu": "2026-12-09T11:30+08:00",
+   "siapa": "Kiki",
+   "teks": "Putaran 3 atas perintah Bos (9 Des: 2 konten sehari, sekaligus produksi). Penyebab: serangan detak SFX 4 ms di latar sepi. Mesin: serangan detak 12 ms; --audio-saja → cek_mulus LULUS. Tanpa kredit."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "oleh": "Ken",
+   "waktu": "2026-12-09T11:35+08:00",
+   "catatan": "review.md ditulis; menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-09T11:55+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS (SHA256 38936d4b…7e93). -13,8 LUFS, LRA 4,9; crop/black/freeze/silence bersih. Catatan: frame 0 subtitle kosong (cetakan); radio saku berlatar warung; jembatan ruang bawah → studio belum ada."
+  },
+  {
+   "waktu": "2026-12-09T13:15+08:00",
+   "siapa": "Kiki",
+   "teks": "Render ulang gambar saja (tanpa kredit) agar sambung dengan PT-08: goresan '20' ke baris paling atas; frame 0 subtitle tampil. cek_mulus LULUS."
+  },
+  {
+   "waktu": "2026-12-09T13:20+08:00",
+   "siapa": "Dimas",
+   "teks": "QC ulang PASS (SHA256 675c81ab…617b), menggantikan 38936d4b."
   }
  ],
  "terbit": {
@@ -65,5 +92,7 @@
   "facebook": {
    "catatan": "unggah manual"
   }
- }
+ },
+ "video_asset_id": "86b726109a84bc84258618ba202f6884",
+ "thumb_asset_id": "38c43791f8dfcaa39c556be712379a58"
 }

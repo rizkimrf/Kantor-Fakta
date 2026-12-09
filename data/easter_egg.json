@@ -59,8 +59,9 @@
    "isi": "nama di belakang foto peresmian terpotong",
    "tanam": 6,
    "bayar": 8,
-   "status": "ditanam",
-   "ditanam_di": "2026-12-11_pt-06-foto-peresmian"
+   "status": "dibayar",
+   "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
+   "dibayar_di": "2026-12-12_pt-08-tujuh-tahun"
   },
   {
    "id": "E08",
@@ -84,9 +85,10 @@
    "isi": "goresan angka di kursi penyiar",
    "tanam": 7,
    "bayar": 8,
-   "status": "ditanam",
+   "status": "dibayar",
    "ditanam_di": "2026-12-11_pt-07-halaman-log",
-   "catatan": "Goresan di lengan kursi penyiar: 1998 · 2005 · 2012 · 2019 + goresan baru \"20\" belum selesai (hanya gambar). Bayar Bagian 8."
+   "catatan": "Goresan di lengan kursi penyiar: 1998 · 2005 · 2012 · 2019 + goresan baru \"20\" belum selesai (hanya gambar). Bayar Bagian 8.",
+   "dibayar_di": "2026-12-12_pt-08-tujuh-tahun"
   },
   {
    "id": "E11",
@@ -97,6 +99,15 @@
    "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
    "catatan": "Temuan QC Dimas 8 Des; Ken memutuskan dijadikan sengaja (yang membawa radio turun = 'Nenek yang di foto'). Bayar di Bagian 7.",
    "dibayar_di": "2026-12-11_pt-07-halaman-log"
+  },
+  {
+   "id": "E12",
+   "isi": "gantungan kentongan kayu kecil berbenang merah ditempel di samping potongan foto 'Penyiar pertama: Wiryo' di bawah dudukan kursi — kembar gantungan radio Upik (E02)",
+   "tanam": 8,
+   "bayar": "II 5",
+   "status": "ditanam",
+   "ditanam_di": "2026-12-12_pt-08-tujuh-tahun",
+   "catatan": "Hanya di gambar. Dibayar Musim 2 Bagian 5 'Gantungan Kentongan'."
   }
  ],
  "alur": {
@@ -147,5 +158,8 @@
   "7": "Rantai putus lewat siaran yang didengar sampai habis -> Upik hilang 01.12",
   "8": "KLIMAKS: siaran tanpa jeda, kentongan 3x, nama penyiar dibacakan -> 'Tinggal satu nama lagi.'",
   "9": "TAMAT: 'Yang terakhir itu yang masih mendengarkan', jam 01.14, Upik selamat, radio pak tua padam"
+ },
+ "nama": {
+  "penyiar_pertama": "Wiryo (dibuka Bagian 8; goresan kursi mulai 1984, berjarak 7 tahun)"
  }
 }
