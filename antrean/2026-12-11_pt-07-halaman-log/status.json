@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-07",
  "judul": "Halaman Log yang Hilang | Pendengar Terakhir 7/9",
  "format_resep": "pendengar-terakhir",
@@ -77,6 +77,16 @@
    "waktu": "2026-12-09T13:20+08:00",
    "siapa": "Dimas",
    "teks": "QC ulang PASS (SHA256 675c81ab…617b), menggantikan 38936d4b."
+  },
+  {
+   "waktu": "2026-12-09T10:20:00Z",
+   "tahap": "disetujui",
+   "oleh": "Bos (Kantor Visual, 09:20 UTC)"
+  },
+  {
+   "waktu": "2026-12-09T10:30:00Z",
+   "siapa": "Ken + Rudi",
+   "teks": "Jadwal digeser satu slot (2026-12-11 19:30 WITA → 2026-12-12 18:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
   }
  ],
  "terbit": {

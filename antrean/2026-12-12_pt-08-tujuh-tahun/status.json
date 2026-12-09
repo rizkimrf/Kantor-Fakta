@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "PT-08",
  "judul": "Tujuh Tahun Sekali | Pendengar Terakhir 8/9",
  "format_resep": "pendengar-terakhir",
@@ -62,6 +62,16 @@
    "waktu": "2026-12-09T13:00+08:00",
    "siapa": "Dimas",
    "teks": "QC ulang PASS (SHA256 dd343f9c…62c8). -13,8 LUFS, LRA 3,8. Catatan: Upik berdiri (naskah: jongkok), Nek Ijah tanpa lentera; Musim 2 perlu menjelaskan deret mulai 1984."
+  },
+  {
+   "waktu": "2026-12-09T10:20:00Z",
+   "tahap": "disetujui",
+   "oleh": "Bos (Kantor Visual, 09:20 UTC)"
+  },
+  {
+   "waktu": "2026-12-09T10:30:00Z",
+   "siapa": "Ken + Rudi",
+   "teks": "Jadwal digeser satu slot (2026-12-12 18:30 WITA → 2026-12-12 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
   }
  ],
  "terbit": {

@@ -1,73 +1,85 @@
 {
- "tahap": "tayang",
- "judul": "Siaran pertama kami. Katanya bukan.",
- "format_resep": "pembuka",
- "latar": "studio radio komunitas di gedung bekas kantor pos, kota kecil",
- "rencana_tayang": "2026-12-07 18:30 WITA",
- "naskah_disetujui_bos": "2026-12-05 21:42 WITA",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-05T21:45+08:00",
-   "siapa": "Ken",
-   "teks": "Video pembuka 'Siaran Pertama' — naskah disetujui Bos. Easter egg abadi (tidak pernah dijawab): siaran semalam, gelas/kursi kelima, Pendengar: 1, kentongan 4 ketukan, gelas kelima setengah."
+  "tahap": "tayang",
+  "judul": "Siaran pertama kami. Katanya bukan.",
+  "format_resep": "pembuka",
+  "latar": "studio radio komunitas di gedung bekas kantor pos, kota kecil",
+  "rencana_tayang": "2026-12-07 18:30 WITA",
+  "naskah_disetujui_bos": "2026-12-05 21:42 WITA",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-05T21:45+08:00",
+      "siapa": "Ken",
+      "teks": "Video pembuka 'Siaran Pertama' — naskah disetujui Bos. Easter egg abadi (tidak pernah dijawab): siaran semalam, gelas/kursi kelima, Pendengar: 1, kentongan 4 ketukan, gelas kelima setengah."
+    },
+    {
+      "waktu": "2026-12-05T22:20+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara ElevenLabs 5 tokoh (743 huruf, ±386 kredit). Render alat/buat-pembuka.py: 66 dtk 9:16, gerak mulut ikut amplitudo suara + kedip, -14,2 LUFS. Easter egg A1–A5 terpasang."
+    },
+    {
+      "waktu": "2026-12-05T22:25+08:00",
+      "siapa": "Ken",
+      "teks": "Cek bingkai: tokoh konsisten, gerak mulut sinkron, tanpa tulisan aneh. Dikirim langsung ke Bos di chat untuk ditonton."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (chat)",
+      "waktu": "2026-12-05T22:15+08:00",
+      "catatan": "Bos: 'saya setuju dengan kontennya, masukan ke kantor visual'. Kartu Siap diunggah manual dibuat; tayang Sel 8 Des 18.30 WITA."
+    },
+    {
+      "waktu": "2026-12-05T22:58+08:00",
+      "siapa": "Kiki",
+      "teks": "Versi 2 atas permintaan Bos: suara diganti ke suasana baru (scripts/suasana.py, pendengar-terakhir, stereo), gambar & suara tokoh sama, tanpa kredit tambahan. Dering diturunkan. -13,9 LUFS. Kartu Kantor Visual diperbarui."
+    },
+    {
+      "waktu": "2026-12-06T19:50+08:00",
+      "siapa": "Rudi",
+      "teks": "Jadwal dimajukan atas permintaan Bos (6 Des): tayang Sen 7 Des 18.30 WITA."
+    },
+    {
+      "waktu": "2026-12-09T09:50+08:00",
+      "siapa": "Ken",
+      "teks": "Bos menandai sudah unggah manual di YouTube, TikTok, Instagram, Facebook (8 Des 19.27 WITA) → tayang."
+    }
+  ],
+  "video_asset_id": "400cd242fbc682dc6c3e59fe24bc92b6",
+  "thumb_asset_id": "22ec008b87750601cff1359e74fb9a51",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual",
+      "id": "9-nwFgDxDFA",
+      "waktu": "2026-12-08T11:27:41.637Z",
+      "url": "https://youtube.com/shorts/9-nwFgDxDFA",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
+    },
+    "tiktok": {
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-08T11:27:40.399Z"
+    },
+    "instagram": {
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-08T11:27:39.332Z"
+    },
+    "facebook": {
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-08T11:27:37.607Z"
+    }
   },
-  {
-   "waktu": "2026-12-05T22:20+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara ElevenLabs 5 tokoh (743 huruf, ±386 kredit). Render alat/buat-pembuka.py: 66 dtk 9:16, gerak mulut ikut amplitudo suara + kedip, -14,2 LUFS. Easter egg A1–A5 terpasang."
-  },
-  {
-   "waktu": "2026-12-05T22:25+08:00",
-   "siapa": "Ken",
-   "teks": "Cek bingkai: tokoh konsisten, gerak mulut sinkron, tanpa tulisan aneh. Dikirim langsung ke Bos di chat untuk ditonton."
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (chat)",
-   "waktu": "2026-12-05T22:15+08:00",
-   "catatan": "Bos: 'saya setuju dengan kontennya, masukan ke kantor visual'. Kartu Siap diunggah manual dibuat; tayang Sel 8 Des 18.30 WITA."
-  },
-  {
-   "waktu": "2026-12-05T22:58+08:00",
-   "siapa": "Kiki",
-   "teks": "Versi 2 atas permintaan Bos: suara diganti ke suasana baru (scripts/suasana.py, pendengar-terakhir, stereo), gambar & suara tokoh sama, tanpa kredit tambahan. Dering diturunkan. -13,9 LUFS. Kartu Kantor Visual diperbarui."
-  },
-  {
-   "waktu": "2026-12-06T19:50+08:00",
-   "siapa": "Rudi",
-   "teks": "Jadwal dimajukan atas permintaan Bos (6 Des): tayang Sen 7 Des 18.30 WITA."
-  },
-  {
-   "waktu": "2026-12-09T09:50+08:00",
-   "siapa": "Ken",
-   "teks": "Bos menandai sudah unggah manual di YouTube, TikTok, Instagram, Facebook (8 Des 19.27 WITA) → tayang."
+  "playlist": "pendengar-terakhir",
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-09T10:18+00:00",
+      "video_id": "9-nwFgDxDFA",
+      "umur_jam": 22.9,
+      "views": 1133,
+      "likes": 12,
+      "komentar": 0
+    }
   }
- ],
- "video_asset_id": "400cd242fbc682dc6c3e59fe24bc92b6",
- "thumb_asset_id": "22ec008b87750601cff1359e74fb9a51",
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-08T11:27:41.637Z"
-  },
-  "tiktok": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-08T11:27:40.399Z"
-  },
-  "instagram": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-08T11:27:39.332Z"
-  },
-  "facebook": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-08T11:27:37.607Z"
-  }
- },
- "playlist": "pendengar-terakhir"
 }
