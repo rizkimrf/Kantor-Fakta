@@ -39,25 +39,28 @@ Semua teks yang dibaca/didengar penonton (judul, deskripsi, caption, bio, playli
 
 ## DNA VIRAL HOROR (bedah 10 video viral, Bos 5 Des — `laporan/2026-12-05/bedah-10-video-horor.md`)
 - **Durasi cerita 70–120 dtk** (pemenang niche 85–177 dtk). Pendengar Terakhir & Telepon Masuk: 150–260 kata. Belum Terjawab: 100–180 kata. Batas ≤ 58 dtk channel fakta lama TIDAK berlaku.
-- **Kalimat pertama = cerita sudah jalan:** waktu/tempat konkret + satu keganjilan ("Malam itu jam studio berhenti di satu lewat tiga belas."). Tanpa salam/judul.
+- **Kalimat pertama = cerita sudah jalan:** waktu/tempat konkret + satu keganjilan ("Malam itu jam studio berhenti di satu lewat tiga belas."). Tanpa salam/judul. **Bedah 10 Des:** kalimat pertama harus dipahami penonton yang belum menonton bagian mana pun (jangan dibuka dengan "rekaman semalam" atau "lagi… kayak kemarin"; bagian 2 dst. dibuka dengan satu kalimat rekap yang sekaligus ganjil), diucapkan jelas dengan volume normal, dan muncul bersama gambar wajah tokoh dekat yang bereaksi, sosok, atau layar HP — bukan jam atau ruangan kosong.
 - **Dekat:** sudut pandang tokoh tetap atau "aku" penelepon; benda & kebiasaan Indonesia (ronda, warung, malam Jumat, toa masjid, sarung di jemuran).
 - **Unsur modern** minimal 1 tiap 2 episode: layar HP/WA/peta/ojol/rating ulasan dengan merek FIKTIF.
-- **Campur rasa:** tiap episode 1 momen hangat atau lucu (Nek Ijah, Upik) di tengah teror.
+- **Campur rasa (diubah 10 Des):** momen hangat/lucu (Nek Ijah, Upik) tidak wajib. Kalau ada, taruh sebelum ketegangan naik atau sesudah puncak — tidak pernah di tanjakan ketegangan (±detik 15–60). Bedah PT-01–08: selingan lucu di detik ±35–45 memutus ketegangan.
 - **Puncak visual:** warna berubah (merah/gelap), jam, wajah tak utuh. Hantu tetap tidak tampil utuh.
-- **Teks layar:** besar per frasa di tengah, 1 kata kunci oranye/merah; dialog diberi nama tokoh kecil berwarna; label seri tipis di atas ("PENDENGAR TERAKHIR · BAGIAN 2"); handle kecil di pojok.
+- **Teks layar:** besar per frasa di tengah, 1 kata kunci oranye/merah; dialog diberi nama tokoh kecil berwarna; label seri tipis di atas ("PENDENGAR TERAKHIR · BAGIAN 2"); handle kecil di pojok. **Zona aman (10 Des):** subtitle mulai y 1110 px (sudah diatur di cetakan, jangan diturunkan), maksimal 2 baris; tidak ada teks penting di 480 px terbawah (TikTok), dan Shorts/Reels menutup ±670 px terbawah.
 - **Penonton jadi detektif tanpa disuruh:** detail kecil yang bisa "ditemukan" (keceplos, benda di latar) — tidak pernah ditunjuk.
 
 ## SUARA EMOSI (wajib, Bos 5 Des) — tag ElevenLabs di `naskah_suara.txt`
 Setiap kalimat penting diberi tag emosi di depannya (tag tidak ikut terbaca/terhitung di teks layar):
 | Momen | Tag | Cara |
 |---|---|---|
-| merinding / mendekati teror / bocoran | `[whispers]` | pelan, dekat mikrofon, kalimat pendek |
+| merinding / mendekati teror / bocoran | `[nervous]` `[scared]` + "…" | volume normal, lambat, kalimat pendek — tetap jelas |
+| sisipan bisik (bukan kalimat kunci) | `[whispers]` | maks 2 baris per video, ≤ 6 kata, bukan baris pertama/terakhir |
 | takut, gemetar | `[scared]` `[trembling]` `[nervous]` | napas pendek, terputus "..." |
 | teriak / kaget / panik | `[shouting]` `[gasps]` | kalimat 1–4 kata, tanda seru |
 | sedih / haru | `[sad]` `[sighs]` | lambat |
 | lucu (Nek Ijah, Upik) | `[laughs]` `[chuckles]` `[playful]` | ringan |
-| Penelepon 01.13 | `[whispers]` atau `[flat]` + efek telepon otomatis | sangat lambat |
-- Minimal 4 tag per Shorts dan wajib ada minimal 1 `[whispers]` sebelum puncak dan 1 tag kaget/takut di puncak (dicek `cek_standar.py` H8).
+| Penelepon 01.13 | `[flat]` + efek telepon otomatis (tanpa `[whispers]`: bisikan + filter telepon sulit ditangkap) | sangat lambat, kata jelas |
+- Minimal 4 tag per Shorts dan 1 tag kaget/takut di puncak (dicek `cek_standar.py` H8). `[whispers]` tidak lagi wajib (diubah 10 Des).
+- **KEJELASAN (Bedah 10 Des, dicek `cek_standar.py` H9):** baris pertama dan terakhir TIDAK berbisik; paling banyak 2 baris berbisik, masing-masing ≤ 6 kata; kalimat kunci (pembuka, alasan/pengungkapan, nama penting, penutup) diucapkan dengan volume normal. Bukti: transkripsi otomatis PT-01/PT-02 — kata di baris bisikan hanya 68–76% tertangkap (baris biasa 87%); penutup "Laila… titip salam" 33%.
+- **Uji dengar sesudah tayang (Ken, evaluasi):** bila alat transkripsi tersedia (JustTranscribe, 2 per hari), transkripsi video publik terbaru dan cocokkan dengan `naskah_suara.txt`; kalimat kunci harus ≥ 90% tertangkap, kalau tidak aturan suara diperketat.
 - Tempo: narasi biasa sedang; bagian merinding lebih lambat dengan "..." ; puncak cepat & pendek.
 - Volume akhir -14 LUFS dengan kompresi ringan supaya bisikan tetap jelas di HP (LRA ≤ 6). Jeda narasi tidak pernah hening total: isi hujan/dengung lampu/jam (lihat SUASANA SUARA).
 
@@ -81,14 +84,14 @@ Bos: desis/frekuensi radio jangan dominan; suasana harus mencekam (di bagian teg
 2. Lebih banyak dialog daripada narasi. Narator tidak menjelaskan perasaan ("seram", "mengerikan" dilarang).
 3. Teror naik minimal 3 tahap (malam 1-2-3, jauh-dekat-di dalam rumah).
 4. Detail konkret Indonesia: bunyi, bau, benda (sarung di jemuran, genteng kaca, toa masjid, lampu teras).
-5. Satu momen hangat/lucu (Nek Ijah, Upik) supaya penonton bernapas.
+5. Momen hangat/lucu (Nek Ijah, Upik) tidak wajib; kalau ada, hanya sebelum ketegangan naik atau sesudah puncak (lihat Campur rasa).
 6. Jeda 0,6–1,2 dtk sebelum kejutan (`"jeda": true` di adegan): musik turun, suasana (hujan/dengung/desis radio) tetap terdengar — bukan hening total.
 7. Kalimat terakhir ≤ 10 kata, menggantung. Pendengar Terakhir: tiap bagian **menanam ≥ 1** dan **membayar ≥ 1** easter egg lama; catat di `naskah.json` `easter_egg: {tanam, bayar}` dan di buku besar `data/easter_egg.json`. Cliffhanger dirotasi (kalimat membalik / benda yang tak seharusnya ada / suara tanpa sumber / pertanyaan / pengungkapan setengah) dan selalu menjawab 1 pertanyaan lama.
 8. `naskah.json` wajib: `format_resep`, `latar` (tempat di Indonesia), `adegan[].pembicara` (ratih/dodi/nek/upik/penelepon/narator), `teks_layar` adegan 1 = tanda episode.
 9. Nada kawan tetap berlaku: bahasa lisan, tanpa istilah pelajaran.
 
 ## Visual (Kiki)
-Kartun 2D datar, garis tebal, proporsi semi-realistis. Palet: malam #0F2A33/#16384A, lampu natrium #E8913A, merah ON AIR #D7263D, bayangan #0A1418. Ciri tiap video: lampu ON AIR menyala di pembuka, jam 01.13 di latar, tanda episode di pojok. Kolom `visual` (English) selalu diawali: *flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain*. Logo suara: 3 ketukan kentongan + klik ON AIR (< 2 dtk). Desis radio samar di latar. Musik hanya YouTube Audio Library/berlisensi. Kit: `aset/brand-rk/`.
+Kartun 2D datar, garis tebal, proporsi semi-realistis. Palet: malam #0F2A33/#16384A, lampu natrium #E8913A, merah ON AIR #D7263D, bayangan #0A1418. Ciri tiap video: lampu ON AIR menyala di pembuka, jam 01.13 di latar, tanda episode di pojok. Adegan pertama (0–2 dtk) = wajah tokoh dekat yang bereaksi, sosok, atau layar HP; jam 01.13 cukup di latar atau sisipan (bedah 10 Des). Kolom `visual` (English) selalu diawali: *flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain*. Logo suara: 3 ketukan kentongan + klik ON AIR (< 2 dtk). Desis radio samar di latar. Musik hanya YouTube Audio Library/berlisensi. Kit: `aset/brand-rk/`.
 
 ## Peran & skill (proses tetap sama seperti sebelumnya)
 | Siapa | Skill | Hasil |

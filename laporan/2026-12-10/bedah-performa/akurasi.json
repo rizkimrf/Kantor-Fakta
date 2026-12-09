@@ -1,0 +1,254 @@
+{
+ "PT-01": {
+  "total": 83.0,
+  "bisik": 68.2,
+  "biasa": 87.2,
+  "baris": [
+   [
+    1,
+    "RATIH",
+    "bisik",
+    92,
+    "Jarum jam dinding studio berhenti lagi. Satu lewat tiga bela"
+   ],
+   [
+    2,
+    "RATIH",
+    "",
+    100,
+    "Masih ada yang belum tidur? Hujan begini, biasanya yang nelp"
+   ],
+   [
+    3,
+    "RATIH",
+    "",
+    100,
+    "Radio Kentongan, selamat malam... dengan siapa ini?"
+   ],
+   [
+    4,
+    "PENELEPON",
+    "",
+    100,
+    "Ratih. Suaramu malam ini lebih pelan dari biasanya."
+   ],
+   [
+    5,
+    "RATIH",
+    "",
+    86,
+    "Maaf, Pak... saya belum sebut nama, lho."
+   ],
+   [
+    6,
+    "PENELEPON",
+    "",
+    100,
+    "Aku selalu dengar kamu. Dari dulu."
+   ],
+   [
+    7,
+    "DODI",
+    "bisik",
+    100,
+    "Paling iseng, Rat. Pendengar lama suka hafal nama penyiar."
+   ],
+   [
+    8,
+    "DODI",
+    "bisik",
+    86,
+    "Tapi... nomornya nggak masuk log. Kolomnya kosong."
+   ],
+   [
+    9,
+    "RATIH",
+    "",
+    88,
+    "Bapak... nelpon dari mana? Suaranya kok dekat sekali."
+   ],
+   [
+    10,
+    "PENELEPON",
+    "",
+    100,
+    "Dari jam yang berhenti itu. Aku nunggu kamu di sana."
+   ],
+   [
+    11,
+    "NEK IJAH",
+    "",
+    88,
+    "Ratih, wedang jahe! Siaran sambil melamun, nanti masuk angin"
+   ],
+   [
+    12,
+    "UPIK",
+    "",
+    67,
+    "Nek, radio Upik nyala sendiri! Ada suara Kak Ratih!"
+   ],
+   [
+    13,
+    "UPIK",
+    "",
+    100,
+    "Tapi... Kak Ratih kan dari tadi diam."
+   ],
+   [
+    14,
+    "NEK IJAH",
+    "bisik",
+    30,
+    "Pik... radiomu itu belum Nenek isi baterai. Matikan, Pik. Se"
+   ],
+   [
+    15,
+    "DODI",
+    "",
+    50,
+    "Rat... teleponnya masih nyambung. Padahal kabelnya udah kuca"
+   ],
+   [
+    16,
+    "RATIH",
+    "",
+    67,
+    "Pak, tolong. Bapak ini siapa? Kok tahu nama saya?"
+   ],
+   [
+    17,
+    "PENELEPON",
+    "bisik",
+    33,
+    "Laila... titip salam."
+   ]
+  ]
+ },
+ "PT-02": {
+  "total": 84.6,
+  "bisik": 75.7,
+  "biasa": 86.6,
+  "baris": [
+   [
+    1,
+    "DODI",
+    "bisik",
+    100,
+    "Rekaman semalam masih ada di laptop. Jam satu lewat tiga bel"
+   ],
+   [
+    2,
+    "RATIH",
+    "",
+    83,
+    "Tapi di buku log nggak ada nomor masuk, Dod. Kolomnya kosong"
+   ],
+   [
+    3,
+    "DODI",
+    "",
+    82,
+    "Makanya aku penasaran. Semua telepon kurekam otomatis. Denga"
+   ],
+   [
+    4,
+    "PENELEPON",
+    "",
+    88,
+    "Ratih. Suaramu malam ini lebih pelan dari biasanya."
+   ],
+   [
+    5,
+    "RATIH",
+    "bisik",
+    89,
+    "Itu dia. Suaranya datar banget, kayak orang nggak napas."
+   ],
+   [
+    6,
+    "DODI",
+    "bisik",
+    100,
+    "Bukan itu, Rat. Dengar yang di belakangnya."
+   ],
+   [
+    7,
+    "DODI",
+    "",
+    100,
+    "Suaranya aku kecilkan. Desis di belakangnya aku besarkan."
+   ],
+   [
+    8,
+    "UPIK",
+    "bisik",
+    78,
+    "Kak... Kak Ratih... jangan diangkat. Itu bukan buat Kakak."
+   ],
+   [
+    9,
+    "RATIH",
+    "",
+    67,
+    "Itu suara Upik!"
+   ],
+   [
+    10,
+    "DODI",
+    "",
+    93,
+    "Upik dari tadi di warung, Rat. Sama Nek Ijah. Pintu studio j"
+   ],
+   [
+    11,
+    "NEK IJAH",
+    "",
+    100,
+    "Upik? Tidurnya kayak kerbau habis bajak sawah. Nenek sampai "
+   ],
+   [
+    12,
+    "NEK IJAH",
+    "bisik",
+    75,
+    "Tapi... radionya kok ada di dadanya? Tadi sudah Nenek simpan"
+   ],
+   [
+    13,
+    "RATIH",
+    "",
+    89,
+    "Dod, putar lagi. Bagian paling akhir, yang tadi kepotong."
+   ],
+   [
+    14,
+    "DODI",
+    "",
+    100,
+    "Rekamannya lebih panjang dari teleponnya. Teleponnya sudah p"
+   ],
+   [
+    15,
+    "DODI",
+    "",
+    71,
+    "Ada suara orang nyobek kertas! Pelan banget."
+   ],
+   [
+    16,
+    "RATIH",
+    "bisik",
+    12,
+    "Buku log... halaman terakhirnya mana? Tadi masih utuh."
+   ],
+   [
+    17,
+    "RATIH",
+    "",
+    80,
+    "Dod... sobekannya ada di tanganku."
+   ]
+  ]
+ }
+}

@@ -1,3 +1,27 @@
+# Bedah performa Radio Kentongan — Kam 10 Des 2026, 04.40 WITA (Ken)
+Dokumen lengkap: https://claude.ai/artifact/DHDjdCjfH9C5ZEYEGgtqsx · alat ukur & data: `laporan/2026-12-10/bedah-performa/`
+Sumber: tangkapan layar Bos 10 Des 03.46 · Supermetrics TikTok Organic & YouTube (10 Des) · snapshot harian · transkripsi JustTranscribe PT-01/PT-02 · ukur ffmpeg 10 video referensi. Data Radio Kentongan saja (dipisah dari data fakta lama).
+
+## FAKTA (angka asli)
+| Video | YouTube | TikTok tayangan | TikTok rata-rata ditonton | TikTok sampai habis | Instagram |
+|---|---|---|---|---|---|
+| Siaran pertama kami. Katanya bukan. (66 dtk) | ±1,1 rb (32 jam), 0 komentar | 131 | 12,5 dtk | 1,4% | 398 |
+| PT-01 Penelepon Jam Satu Lewat Tiga Belas (68,5 dtk) | ±1,1 rb (7,5 jam), 0 komentar | 41 | 18,3 dtk | 5,8% | 335 |
+| PT-02 Log Itu Kosong, Rekamannya Ada (67 dtk) | ±1,1 rb (5,8 jam), 0 komentar | 31 | 9,8 dtk | 2,2% | 389 |
+- Uji dengar (transkripsi otomatis vs naskah): PT-01 83% kata tertangkap (baris bisikan 68%, biasa 87%); PT-02 85% (bisikan 76%, biasa 87%). Penutup PT-01 "Laila… titip salam" 33%.
+- Subtitle lama di y 1506–1565 px (355–414 px dari bawah) = di area yang tertutup tampilan TikTok, Reels, dan Shorts.
+- YouTube "tetap menonton" & % ditonton Radio Kentongan: UNKNOWN (belum masuk data; diminta tangkapan layar Studio dari Bos).
+
+## TAFSIRAN (belum bukti)
+- YouTube tidak shadowban: ketiga video berhenti di tahap uji (±1,1 rb). TikTok: profil tanpa pemberitahuan pembatasan; dugaan penonton awal salah (pengikut hasil Promosi konten fakta) + detik pertama lemah.
+- Urutan penyebab: detik 1–3 (bisikan, merujuk bagian lalu, gambar jam, subtitle tertutup) → kalimat kunci dibisikkan → tanpa pencerita, 4–5 suara → tiap bagian tanpa kejutan tuntas, ancaman asing → visual belum terasa horor.
+
+## Berlaku mulai produksi 10 Des 09.47
+1. `cek_standar.py` H9: baris pertama & terakhir tidak berbisik, maks 2 bisikan ≤ 6 kata, kalimat kunci bervolume normal. `[whispers]` tidak lagi wajib (H8). Rincian di `kentongan-inti` §SUARA EMOSI.
+2. Kalimat pertama dipahami tanpa bagian sebelumnya dan diucapkan jelas; adegan pertama = wajah tokoh dekat yang bereaksi, sosok, atau layar HP — bukan jam.
+3. Cetakan: subtitle naik ke y 1110 px, kartu penutup ke y 1060 px (zona aman). Selingan lucu tidak wajib dan tidak boleh di tanjakan ketegangan.
+Menunggu keputusan Bos: pilot format "Ratih bercerita" + menahan Musim 2; perbaikan cepat video seri yang sudah disetujui tapi belum tayang. Sampai ada keputusan, urutan produksi tetap mengikuti `kantor/usulan`.
+
 # Evaluasi harian — Jum 4 Des 2026, 18.18 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC; % ditonton & subscriber telat ±2 hari) · `statistik_sosial.py` (TikTok OK 29 video/20 cocok; Instagram GAGAL — masalah IG_USER_ID yang sama dengan 29 Nov, sudah dilaporkan; Facebook tanpa insight) · `peta_retensi.py` (pertama kali jalan: 26 video; e-toll belum ada kurva; CTR sampul tidak bisa lewat API → UNKNOWN).
 Pengganggu: Pintu, Cabai, Lupa (E4) & Rem, Jari, Barcode (E3) diiklankan → di luar median. Cegukan, Jari, Asal nama, Cabai, Tersentak ikut **promosi TikTok Bos (E5)** → TikTok-nya di luar median; follower TikTok 48 → 706 (29 Nov → 4 Des) sebagian besar kemungkinan dari promosi. Eskalator tayang Senin (hari kerja) & topik mal/liburan Desember. ±24 jam: tidak ada (T-06 tayang malam ini).

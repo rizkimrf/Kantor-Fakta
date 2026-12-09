@@ -1,0 +1,19 @@
+{
+ "PT-02 (kita)": {
+  "durasi": 67.0,
+  "lufs": -13.9,
+  "lra": 4.5,
+  "t_suara_pertama": 0.245,
+  "rasio_bicara": 0.295,
+  "suku_kata_per_dtk": 6.06,
+  "jarak_bicara_latar_db": 13.1,
+  "porsi_desis_db": -11.7,
+  "porsi_hening": 0.0,
+  "potongan_per_menit": 4.5,
+  "gerak_median": 2.72,
+  "porsi_detik_diam": 0.0,
+  "kecerahan": 54.4,
+  "gerak_3dtk_pertama": 6.41,
+  "potongan_5dtk_pertama": 2
+ }
+}

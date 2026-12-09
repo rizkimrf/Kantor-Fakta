@@ -139,8 +139,19 @@ def main(folder):
         ns = f / "naskah_suara.txt"
         tsuara = ns.read_text(encoding="utf-8") if ns.exists() else ""
         tag = re.findall(r"\[([a-z ]+)\]", tsuara.lower())
-        bisik = any(t in ("whispers", "whispering") for t in tag); kaget = any(t in ("shouting", "gasps", "scared", "screams", "trembling", "panicked") for t in tag)
-        cek("H8 SUARA EMOSI: >= 4 tag, ada [whispers] & tag kaget/takut", len(tag) >= 4 and bisik and kaget, f"{len(tag)} tag: {sorted(set(tag))[:8]}" if ns.exists() else "naskah_suara.txt belum ada")
+        kaget = any(t in ("shouting", "gasps", "scared", "screams", "trembling", "panicked", "nervous") for t in tag)
+        cek("H8 SUARA EMOSI: >= 4 tag, ada tag takut/kaget", len(tag) >= 4 and kaget, f"{len(tag)} tag: {sorted(set(tag))[:8]}" if ns.exists() else "naskah_suara.txt belum ada")
+        # H9 KEJELASAN (Ken, bedah performa 10 Des): kalimat kunci tidak boleh dibisikkan. Uji transkripsi PT-01/PT-02:
+        # baris bisikan hanya 68-76% kata tertangkap, penutup "Laila... titip salam" 33%.
+        bs = [b.strip() for b in tsuara.splitlines() if b.strip()]
+        def _bisik(b): return bool(re.search(r"\[(whispers|whispering)\]", b.lower()))
+        def _isi(b): return re.sub(r"\[[^\]]*\]", "", b.split(":", 1)[-1]).split()
+        wb = [b for b in bs if _bisik(b)]
+        kunci_bisik = bool(bs) and (_bisik(bs[0]) or _bisik(bs[-1]))
+        panjang = [b for b in wb if len(_isi(b)) > 6]
+        cek("H9 KEJELASAN: baris pertama & terakhir tidak berbisik, maks 2 baris bisik, tiap bisikan <= 6 kata",
+            bool(bs) and not kunci_bisik and len(wb) <= 2 and not panjang,
+            f"bisik {len(wb)} baris; pembuka/penutup bisik: {kunci_bisik}; bisikan > 6 kata: {len(panjang)}" if ns.exists() else "naskah_suara.txt belum ada")
         cek("H6 latar Indonesia diisi (kota/kampung/tempat)", bool(latar.strip()), f"\"{latar}\"")
         if fmt == "pendengar-terakhir":
             ee = n.get("easter_egg") or {}
