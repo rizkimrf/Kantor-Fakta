@@ -20,6 +20,8 @@ Butuh: ffmpeg (dengan rubberband), numpy, scipy, playwright (Python; di cloud me
 Studio: `lebar`, `ratih`, `dodi`, `penelepon`, `akhir` (ON AIR + jam 01.13 + tagline). Warung: `nek`, `upik`. Benda: `jam`, `telepon`, `log`, `jahe`, `radio`, `kabel`.
 PT-04/05 (7 Des): `amplopmeja`, `daftarlagu`, `daftarbawah`, `daftarnama`, `putarsiar` (laptop playlist fiktif), `bangkukosong`, `sandal`, `hpcctv`; varian `nekstudio`, `upikstudio`, `ratihwarung`, `dodiwarung`. SFX baru: `lagu` (melodi radio saku sintesis, `dur`), `sorot` (penanda sorot baris pertama daftar).
 PT-06 (8 Des): `palka` (pintu kayu di lantai studio), `gembok` (zoom gembok palka), `tangga` (tangga gelap + senter HP), `pojok` (lentera menyala sendiri di ruang sortir), `foto` (foto peresmian 1979, sepia, perempuan berlentera = wajah Nek Ijah), `fotowajah` (zoom wajah di foto), `fotobelakang` (daftar nama tulisan tangan, baris terakhir sobek), `lenterabawah` (lentera 1979 berlatar gudang); varian tokoh `*gudang` dipakai sebagai ruang bawah.
+PT-07 (9 Des): `sobekanbuka` (sobekan log dibuka: LOG TELEPON · 10 DES 2019, '01.13 LAILA'), `kursigores` (lengan kursi penyiar, goresan tahun berjarak 7 + goresan baru '20'). Linimasa boleh punya `teks` {tglrek} → tanggal di layar laptop `rekaman`.
+- Bisikan dengan jeda hening di baris pertama bisa terbaca 'audio terpotong kasar' (awal kata naik > 25 dB dalam 5 ms) — PT-07 belum terpecahkan dalam 2 putaran.
 Catatan: atribut id tanpa kutip jangan langsung diikuti `/>` (tulis `id=x />`); `potong` di kata 0 = adegan nol detik → frame dobel, pakai `adegan` baris saja.
 
 ## Standar Bos 6 Des yang sudah tertanam

@@ -336,7 +336,7 @@ FONTS = (f"@font-face{{font-family:P;src:url({F(_font('Poppins-Bold.ttf'))})}}"
          f"@font-face{{font-family:M;src:url({F(_font('DejaVuSansMono-Bold.ttf'))})}}")
 DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg],
                    "statis": [round(float(x), 3) for x in statis], "kilat": [round(float(x), 3) for x in kilat],
-                   "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""})})
+                   "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""})})
 HTML = (SINI / "cetakan.html").read_text().replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + DATA + ";")
 (tmp / "p.html").write_text(HTML)
 (FOLDER / "_kerja").mkdir(exist_ok=True)

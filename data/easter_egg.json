@@ -7,8 +7,9 @@
    "isi": "jam studio macet di 01.13",
    "tanam": 1,
    "bayar": 7,
-   "status": "ditanam",
-   "ditanam_di": "2026-12-10_pt-01-penelepon-0113"
+   "status": "dibayar",
+   "ditanam_di": "2026-12-10_pt-01-penelepon-0113",
+   "dibayar_di": "2026-12-11_pt-07-halaman-log"
   },
   {
    "id": "E02",
@@ -23,8 +24,9 @@
    "isi": "halaman buku log yang sobek",
    "tanam": 2,
    "bayar": 7,
-   "status": "ditanam",
-   "ditanam_di": "2026-12-11_pt-02-log-kosong"
+   "status": "dibayar",
+   "ditanam_di": "2026-12-11_pt-02-log-kosong",
+   "dibayar_di": "2026-12-11_pt-07-halaman-log"
   },
   {
    "id": "E04",
@@ -73,23 +75,28 @@
    "isi": "suara latar di rekaman Laila mirip suara Nek Ijah",
    "tanam": 7,
    "bayar": 9,
-   "status": "rencana"
+   "status": "ditanam",
+   "ditanam_di": "2026-12-11_pt-07-halaman-log",
+   "catatan": "Di rekaman Laila \"ada yang bersenandung pelan\" (tidak disebut siapa). Bayar Bagian 9."
   },
   {
    "id": "E10",
    "isi": "goresan angka di kursi penyiar",
    "tanam": 7,
    "bayar": 8,
-   "status": "rencana"
+   "status": "ditanam",
+   "ditanam_di": "2026-12-11_pt-07-halaman-log",
+   "catatan": "Goresan di lengan kursi penyiar: 1998 · 2005 · 2012 · 2019 + goresan baru \"20\" belum selesai (hanya gambar). Bayar Bagian 8."
   },
   {
    "id": "E11",
    "isi": "radio saku kuning sudah di tangan Upik di ruang bawah, padahal di Bagian 5 tertinggal di bangku warung",
    "tanam": 6,
    "bayar": 7,
-   "status": "ditanam",
+   "status": "dibayar",
    "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
-   "catatan": "Temuan QC Dimas 8 Des; Ken memutuskan dijadikan sengaja (yang membawa radio turun = 'Nenek yang di foto'). Bayar di Bagian 7."
+   "catatan": "Temuan QC Dimas 8 Des; Ken memutuskan dijadikan sengaja (yang membawa radio turun = 'Nenek yang di foto'). Bayar di Bagian 7.",
+   "dibayar_di": "2026-12-11_pt-07-halaman-log"
   }
  ],
  "alur": {
