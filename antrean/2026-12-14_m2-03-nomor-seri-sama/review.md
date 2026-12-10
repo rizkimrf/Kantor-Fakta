@@ -18,3 +18,8 @@ Ringkas: Dodi mencari nomor seri radio si kakek di Lapak Loak (fiktif) — satu 
 | 9 Teks & suara | ✓ | Subtitle zona cetakan y 1110, chip per tokoh, -14,3 LUFS. |
 | 10 Kemasan | ✓ | Judul 48 huruf tanpa nomor seri; sampul wajah + 2 kata; komentar tersemat di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.**
+
+## Revisi setelah QC Dimas (REVISI ke-1)
+- 33,3–41,7 dtk: adegan baru `nekpaling` (Nek Ijah membelakangi kamera) di kata "memalingkan" → `duaradio` di "padahal" → close-up tangan gemetar `nektangan` di "Tangannya" (≥ 1,2 dtk).
+- 59,7–61,1 dtk: "Suaraku sendiri" kini dorong ke satu radio kembar yang menyala (`radiokembar`), bukan radio berlatar luar. Radio kembar diberi antena seperti radio Upik.
+- Render baru: cek_video LULUS (68,2 dtk, 16,7 MB) · cek_mulus LULUS · -14,3 LUFS · SHA256 d7430d8b…969d. Rubrik tetap 10/10 → QC ulang Dimas.
