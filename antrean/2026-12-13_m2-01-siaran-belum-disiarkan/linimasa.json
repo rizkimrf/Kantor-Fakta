@@ -6,7 +6,7 @@
  "onair": 0,
  "seed": 201,
  "teks": {
-  "tglrek": "11-12-2026"
+  "tglrek": "12-12-2026"
  },
  "sampul": {
   "adegan": "upik",
@@ -74,6 +74,13 @@
    "tegang": 0.1,
    "kunci": [
     4
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "jahesatu",
+     "gerak": "dorong"
+    }
    ]
   },
   {
@@ -124,13 +131,13 @@
    "potong": [
     {
      "kata": 7,
-     "adegan": "rekaman",
+     "adegan": "rekamandua",
      "gerak": "dorong"
     }
    ]
   },
   {
-   "adegan": "rekaman",
+   "adegan": "rekamandua",
    "lanjut": true,
    "tegang": 0.65,
    "kunci": [
@@ -258,10 +265,10 @@
   {
    "jenis": "detak",
    "baris": 6,
-   "kata": "awal",
+   "kata": 0,
    "n": 3,
-   "jarak": 1.0,
-   "g": 0.5
+   "jarak": 0.7,
+   "g": 0.3
   },
   {
    "jenis": "riser",

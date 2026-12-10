@@ -10,7 +10,7 @@
  "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik's startled face close-up holding her yellow pocket radio, glowing dial",
  "easter_egg": {
   "tanam": [
-   "II-E01 tanggal di layar rekaman laptop Dodi = 11-12-2026 (besok), tidak disebut — bayar II 4 'Siaran Besok'"
+   "II-E01 tanggal di layar rekaman laptop Dodi = 12-12-2026 (besok), tidak disebut — bayar II 4 'Siaran Besok'"
   ],
   "bayar": [
    "E13 radio saku Upik menyala sendiri (PT-09 penutup) -> radio memutar suara Ratih sebelum diucapkan"
@@ -44,8 +44,8 @@
   {
    "no": 3,
    "pembicara": "ratih",
-   "narasi": "Malam ini jam dinding akhirnya jalan. Lewat satu tiga belas, untuk pertama kalinya.",
-   "suara": "Malam ini jam dinding akhirnya jalan. Lewat satu tiga belas, untuk pertama kalinya.",
+   "narasi": "Malam ini jam dinding jalan terus. Lewat satu tiga belas, nggak berhenti lagi.",
+   "suara": "Malam ini jam dinding jalan terus. Lewat satu tiga belas, nggak berhenti lagi.",
    "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio wall clock",
    "shot": "jam",
    "teks_layar": ""
@@ -100,8 +100,8 @@
    "pembicara": "ratih",
    "narasi": "Di layar, dua gelombang suara itu kembar. Radio selalu lebih dulu tiga detik.",
    "suara": "[nervous] Di layar, dua gelombang suara itu kembar. Radio selalu lebih dulu tiga detik.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop screen with an audio waveform recording",
-   "shot": "rekaman",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop screen with two identical audio waveforms labeled RADIO UPIK and RATIH, offset by three seconds",
+   "shot": "rekamandua",
    "teks_layar": ""
   },
   {

@@ -111,6 +111,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 <!-- ===== PT-08 (Kiki, 9 Des): HP memperbesar goresan tua, potongan foto + gantungan di bawah dudukan kursi ===== -->
 <div class=L id=S_hpgores><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.45)"></div><div class=full id=hpgset></div></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_fotosobek><div class=cam><div class=full id=fotosset></div></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== M2-01 (Kiki, 10 Des): dua gelombang kembar RADIO vs RATIH, satu gelas wedang jahe ===== -->
+<div class=L id=S_rekamandua><div class=cam><div class="bg blur"></div><div class=full id=laptop2set></div></div><div class=vign></div></div>
+<div class=L id=S_jahesatu><div class=cam><div class="bg blur" style="filter:blur(10px) brightness(.55)"></div><div class=full id=jahe1set></div></div><div class=bawah></div><div class=vign></div></div>
 <!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
 <div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
  <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
@@ -281,6 +284,18 @@ $('laptopset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
  <path id=gelombang d="" fill="none" stroke="#8FC4E8" stroke-width="7" stroke-linejoin="round"/><line id=kepala x1="530" y1="200" x2="530" y2="500" stroke="#E8913A" stroke-width="6"/>
  <text x="80" y="590" font-family="M" font-size="38" fill="#8FC4E8">TELEPON  00:01:13</text><text x="80" y="646" font-family="M" font-size="38" fill="#EDE6D6">REKAMAN  </text><text id=durrek x="300" y="646" font-family="M" font-size="38" fill="#D7263D">00:01:13</text>
  <path d="M-60 720 L1120 720 L1180 800 L-120 800 Z" fill="#3E4950" stroke="#0A1418" stroke-width="14"/></g></svg>`;
+$('laptop2set').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
+ <g transform="translate(150 560) scale(.86)"><rect x="0" y="0" width="1060" height="720" rx="34" fill="#2A3438" stroke="#0A1418" stroke-width="16"/><rect x="40" y="40" width="980" height="640" rx="14" fill="#0B1E26"/>
+ <circle cx="96" cy="104" r="20" id=rec2 fill="#D7263D"/><text x="134" y="118" font-family="M" font-size="44" fill="#EDE6D6">REKAMAN</text><text id=tglrek2 x="1000" y="118" text-anchor="end" font-family="M" font-size="40" fill="#E8913A"></text>
+ <text x="80" y="200" font-family="M" font-size="38" fill="#F2C14E">RADIO UPIK</text><path id=gel1 d="" fill="none" stroke="#F2C14E" stroke-width="7" stroke-linejoin="round"/>
+ <text x="80" y="420" font-family="M" font-size="38" fill="#D7263D">RATIH</text><path id=gel2 d="" fill="none" stroke="#E0607A" stroke-width="7" stroke-linejoin="round"/>
+ <line x1="330" y1="230" x2="330" y2="380" stroke="#E8913A" stroke-width="5" stroke-dasharray="14 10"/><line x1="642" y1="450" x2="642" y2="600" stroke="#E8913A" stroke-width="5" stroke-dasharray="14 10"/>
+ <path d="M340 625 H632" stroke="#E8913A" stroke-width="6"/><path d="M612 610 L636 625 L612 640" fill="none" stroke="#E8913A" stroke-width="6"/><text x="486" y="668" text-anchor="middle" font-family="M" font-size="40" fill="#E8913A">+3 DETIK</text>
+ <path d="M-60 720 L1120 720 L1180 800 L-120 800 Z" fill="#3E4950" stroke="#0A1418" stroke-width="14"/></g></svg>`;
+$('jahe1set').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><ellipse cx="600" cy="1290" rx="420" ry="70" fill="#5A3A22" stroke="#0A1418" stroke-width="12"/>
+ <g transform="translate(410 640) scale(4.4)"><path d="M0 0 L12 150 Q42 162 72 150 L84 0 Z" fill="rgba(220,235,240,.22)" stroke="#0A1418" stroke-width="4"/>
+ <path d="M6 10 L12 150 Q42 162 72 150 L78 10 Z" fill="#B8742E" opacity=".9"/><path d="M6 10 H78" stroke="#E2A55A" stroke-width="3"/><path class=uap d="M30 -10 q-14 -30 0 -60 q14 -30 0 -60 M54 -14 q-12 -26 0 -52" fill="none" stroke="#EDE6D6" stroke-width="3" opacity=".5"/></g></svg>`;
+function gelKembar(t,geser,y0){let p=`M330 ${y0}`;for(let i=0;i<=60;i++){const x=330+i*11-geser;const a=Math.max(0,Math.sin(i*.37))*(.4+.6*Math.abs(Math.sin(i*.11)));p+=` L${x} ${y0+Math.sin(i*2.3)*a*60}`}return p}
 function bukuLog(sobek){return `<svg viewBox="0 0 1200 2040" width=1200 height=2040><g transform="translate(150 540) rotate(-3) scale(.86)">
  <rect x="0" y="0" width="1080" height="900" rx="18" fill="#6B4A2E" stroke="#0A1418" stroke-width="12"/>
  <rect x="30" y="30" width="500" height="840" fill="#EFE6D0" stroke="#0A1418" stroke-width="8"/>
@@ -495,6 +510,8 @@ function gambarAdegan(s,t,op){
  if(s.n=='log'){$('kolomkosong').setAttribute('stroke-opacity',.45+.55*(.5+.5*Math.sin(t*6)));$('nomor').setAttribute('opacity',.3+.7*(.5+.5*Math.sin(t*5)))}
  if(s.n=='radio'){$('skala').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*9)));$('jarumradio').setAttribute('transform',`translate(${sm(t,1.7)*40} 0)`);$('gantungan').setAttribute('transform',`rotate(${sm(t,2.2)*9} 640 300)`)}
 
+ if(s.n=='rekamandua'){$('tglrek2').textContent=(D.teks&&D.teks.tglrek)||'';$('gel1').setAttribute('d',gelKembar(t,0,305));$('gel2').setAttribute('d',gelKembar(t,-312,525));$('rec2').setAttribute('opacity',(.5+.5*Math.sin(t*5))>.4?1:.2)}
+ if(s.n=='jahesatu')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
  if(s.n=='rekaman'){$('tglrek').textContent=(D.teks&&D.teks.tglrek)||'';let p='M80 350';for(let i=0;i<=90;i++){const tt=t-(45-i)/30,m=nilai(D.mulut,tt)||{};const a=(m.a||0)*(m.s?1:.15)+.06;p+=` L${80+i*10.4} ${350+Math.sin(i*1.9+tt*13)*a*120}`}
    $('gelombang').setAttribute('d',p);$('rec').setAttribute('opacity',(.5+.5*Math.sin(t*5))>.4?1:.2);
    const sec=73+Math.floor(Math.max(0,t-(D.ev.rekjalan||9999))*1.6);$('durrek').textContent='00:'+String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')}

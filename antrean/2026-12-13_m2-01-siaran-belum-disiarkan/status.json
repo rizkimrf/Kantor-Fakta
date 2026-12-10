@@ -1,66 +1,66 @@
 {
- "tahap": "review",
- "id_usulan": "M2-01",
- "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah telepon Laila, lewat jam satu",
- "rencana_tayang": "2026-12-13 19:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-10T09:50+08:00",
-   "siapa": "Ken",
-   "teks": "Sesi produksi 09.47 Kam 10 Des: M2-01 dari kantor/usulan (disetujui Bos). Format cerita baru + rubrik 10/10 (keputusan Bos 10 Des). Kunci ElevenLabs kini terbaca (sisa 11.967/40.000 = 30%)."
-  },
-  {
-   "waktu": "2026-12-10T10:00+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md dari data/easter_egg.json."
-  },
-  {
-   "waktu": "2026-12-10T10:05+08:00",
-   "siapa": "Rudi",
-   "teks": "seo.md + rencana_marketing.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
-  },
-  {
-   "waktu": "2026-12-10T10:15+08:00",
-   "siapa": "Putri",
-   "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (H9: tanpa bisikan)."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T10:20+08:00",
-   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-  },
-  {
-   "waktu": "2026-12-10T10:30+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara 1.267 huruf (±435 kredit). Render 69 dtk: cek_mulus GAGAL (celah 1,4 dtk), tempo 2,18. Putaran 1: padatkan_narasi + cepat 1,27 → 61 dtk LULUS. Putaran 2 (review Ken): adegan jahe 5 gelas (telur abadi A2) diganti Nek Ijah di studio; teks sampul diperkecil."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T10:55+08:00",
-   "catatan": "review.md: rubrik 10/10; menunggu QC Dimas."
+  "tahap": "review",
+  "id_usulan": "M2-01",
+  "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah telepon Laila, lewat jam satu",
+  "rencana_tayang": "2026-12-13 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-10T09:50+08:00",
+      "siapa": "Ken",
+      "teks": "Sesi produksi 09.47 Kam 10 Des: M2-01 dari kantor/usulan (disetujui Bos). Format cerita baru + rubrik 10/10 (keputusan Bos 10 Des). Kunci ElevenLabs kini terbaca (sisa 11.967/40.000 = 30%)."
+    },
+    {
+      "waktu": "2026-12-10T10:00+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari data/easter_egg.json."
+    },
+    {
+      "waktu": "2026-12-10T10:05+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md + rencana_marketing.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-10T10:15+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (H9: tanpa bisikan)."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T10:20+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-10T10:30+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara 1.267 huruf (±435 kredit). Render 69 dtk: cek_mulus GAGAL (celah 1,4 dtk), tempo 2,18. Putaran 1: padatkan_narasi + cepat 1,27 → 61 dtk LULUS. Putaran 2 (review Ken): adegan jahe 5 gelas (telur abadi A2) diganti Nek Ijah di studio; teks sampul diperkecil."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T10:55+08:00",
+      "catatan": "review.md: rubrik 10/10; menunggu QC Dimas."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   }
- ],
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
-  },
-  "tiktok": {
-   "catatan": "unggah manual"
-  },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- }
 }
