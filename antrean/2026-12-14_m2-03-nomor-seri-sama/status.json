@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-03",
   "judul": "Radio tamu kami pernah dijual adikku yang hilang",
   "format_resep": "pendengar-terakhir",
@@ -35,6 +35,30 @@
       "oleh": "Ken",
       "waktu": "2026-12-10T19:05+08:00",
       "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-10T22:00+08:00",
+      "siapa": "Kiki",
+      "teks": "Kiki: suara 1.299 huruf (±675 kredit). Sebelum render: adegan 0 wajah Ratih, 3 adegan panjang dipotong. Putaran 1 (QC REVISI ke-1): Nek Ijah membelakangi + tangan gemetar, close-up radio kembar menyala. cek_video/cek_mulus/cek_standar LULUS, -14 LUFS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T22:05+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T22:30+08:00",
+      "siapa": "Dimas",
+      "teks": "QC REVISI ke-1 lalu QC ulang PASS (SHA256 d7430d8b…969d), rubrik 10/10."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T22:35+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
     }
   ],
   "terbit": {
@@ -50,5 +74,7 @@
     "facebook": {
       "catatan": "unggah manual"
     }
-  }
+  },
+  "video_asset_id": "f3889c60fcece3373f918c6e8797387e",
+  "thumb_asset_id": "b0c6efd0d4e6d65adef4a32343e4ecd6"
 }

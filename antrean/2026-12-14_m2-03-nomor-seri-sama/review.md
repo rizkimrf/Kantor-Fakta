@@ -23,3 +23,4 @@ Ringkas: Dodi mencari nomor seri radio si kakek di Lapak Loak (fiktif) — satu 
 - 33,3–41,7 dtk: adegan baru `nekpaling` (Nek Ijah membelakangi kamera) di kata "memalingkan" → `duaradio` di "padahal" → close-up tangan gemetar `nektangan` di "Tangannya" (≥ 1,2 dtk).
 - 59,7–61,1 dtk: "Suaraku sendiri" kini dorong ke satu radio kembar yang menyala (`radiokembar`), bukan radio berlatar luar. Radio kembar diberi antena seperti radio Upik.
 - Render baru: cek_video LULUS (68,2 dtk, 16,7 MB) · cek_mulus LULUS · -14,3 LUFS · SHA256 d7430d8b…969d. Rubrik tetap 10/10 → QC ulang Dimas.
+- Keputusan Ken atas catatan QC ulang: "kenop samping" di radio UPIK = gantungan kentongan berbenang merah (kanon E02/E12); radio TAMU benangnya putus tanpa gantungan (II 2). Itu pembeda yang disengaja, bukan pelanggaran "kembar" (nomor seri, bentuk, goresan, antena sama). QC ulang Dimas: PASS.

@@ -21,5 +21,5 @@ Ringkas: yang mengetuk pintu terkunci ternyata kakek berpeci di teras hujan, mem
 
 ## Revisi setelah QC Dimas (REVISI ke-1)
 - 20,6–23,7 dtk: di kata "Tapi" potong ke close-up `duaradio` (radio Upik & radio tamu berdampingan). Radio kembar kini berantena, sama dengan radio Upik sejak PT-01 (perbaikan di cetakan, berlaku juga untuk M2-03).
-- Saran dikerjakan: kakek dinaikkan 120 px (radionya tidak tertutup label/subtitle); shot Ratih 2,8–8,6 dtk dipotong ke close-up radio Upik di kata "radio saku"; puncak "Tahun tujuh sembilan" dorong ke tangan + jam tangan 01.13.
+- Saran dikerjakan: kakek dinaikkan 120 px (radio kini di atas subtitle; chip KAK RATIH masih menutupi separuh bawahnya di shot `tamu`, tetap terbaca — dicatat Dimas, tidak menghalangi); shot Ratih 2,8–8,6 dtk dipotong ke close-up radio Upik di kata "radio saku"; puncak "Tahun tujuh sembilan" dorong ke tangan + jam tangan 01.13.
 - Render baru: cek_video LULUS (67,3 dtk, 17,2 MB) · cek_mulus LULUS · -14,2 LUFS · SHA256 67d53ed5…eb57. Rubrik tetap 10/10 → QC ulang Dimas.

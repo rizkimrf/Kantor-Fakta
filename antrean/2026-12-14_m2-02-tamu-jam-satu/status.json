@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-02",
   "judul": "Tamu jam satu membawa radio kembar, nomor serinya sama",
   "format_resep": "pendengar-terakhir",
@@ -35,6 +35,30 @@
       "oleh": "Ken",
       "waktu": "2026-12-10T19:05+08:00",
       "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-10T22:00+08:00",
+      "siapa": "Kiki",
+      "teks": "Kiki: suara 1.226 huruf (±638 kredit). Uji bingkai: jam tangan/radio/sepatu dinaikkan dari zona subtitle. Putaran 1: cek_mulus frame dobel 10,27 dtk → lanjut. Putaran 2 (QC REVISI ke-1): close-up radio kedua, radio kembar berantena, kakek dinaikkan. cek_video/cek_mulus/cek_standar LULUS, -14 LUFS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T22:05+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T22:30+08:00",
+      "siapa": "Dimas",
+      "teks": "QC REVISI ke-1 lalu QC ulang PASS (SHA256 67d53ed5…eb57), rubrik 10/10."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T22:35+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
     }
   ],
   "terbit": {
@@ -50,5 +74,7 @@
     "facebook": {
       "catatan": "unggah manual"
     }
-  }
+  },
+  "video_asset_id": "9cdede9afcb964a62159d631079f7bb7",
+  "thumb_asset_id": "0ce107ea0a2ddd39d1bd9168a8ddbe68"
 }

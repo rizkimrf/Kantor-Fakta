@@ -1,16 +1,18 @@
-KEPUTUSAN: REVISI
-SHA256: f0ff69799b29db7caf80fe01b1910b4bc1355924c3483e05fbcdca21c0fe9160 (REVISI ke-1 untuk render ini; render ulang = QC ulang)
-KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC Dimas 10 Des 2026 · fiksi Pendengar Terakhir II 2/9, tanpa klaim fakta
-Bukti (dicek sendiri): cek_video LULUS (67,3 dtk, 16,8 MB) · cek_mulus LULUS · cek_standar LULUS (150 kata, H9 0 bisikan) · 1080x1920 30 fps, 2020 frame · cropdetect 2018/2018 crop=1080:1920 · blackdetect/freezedetect/silencedetect(-50 dB) bersih · -14,2 LUFS, LRA 2,8 · suara mulai 0,10 dtk. Frame: 0–3 dtk (4 fps), lembar tiap 2 dtk, 53–67 dtk tiap 1 dtk, zoom jam tangan (01.13 ✔), dua radio, Upik 21 dtk, sampul.
+KEPUTUSAN: PASS
+SHA256: 67d53ed5de500989d0fc09bd3fbb3dc9398529821f0f75574e45eba98a28eb57 (QC ulang setelah REVISI ke-1; hash lama f0ff6979…e0fe9160 GUGUR; render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC Dimas 10 Des 2026 · fiksi Pendengar Terakhir II 2/9, tanpa klaim fakta · label_ai true · untuk_anak false
+Bukti (dicek sendiri): cek_video LULUS (67,3 dtk, 17,2 MB) · cek_mulus LULUS (5 transisi) · cek_standar LULUS (H9 0 bisikan) · 1080x1920 30 fps, 2020 frame · cropdetect 2018/2018 crop=1080:1920 · freezedetect/blackdetect/silencedetect(-50 dB) bersih · -14,2 LUFS, LRA 2,8. Frame: 0–9 dtk (2 fps), 19–25 dtk (3 fps), 53–60 dtk (3 fps), 60–67 dtk (2 fps), lembar tiap 3 dtk, full-res 0,5/7,6/22,6 dtk.
 | Rubrik | Nilai | Bukti |
 |---|---|---|
-| 1 Hook suara · 2 Hook gambar | ✓ ✓ | Ratih 8 kata, normal, mulai 0,10 dtk · frame 0 sosok kakek + subtitle; 1,55 dtk close-up radio + jam tangan |
-| 3 Berdiri sendiri · 4 Kejelasan | ✓ ✓ | baris 2 = siapa Ratih + rekap ganjil (radio bicara pakai suaranya, pintu diketuk 3x) · H9 LULUS |
-| 5 Pencerita · 6 Taruhan & tanjakan | ✓ ✓ | Ratih + Upik + Dodi · kembar → nomor seri 790113 → goresan + bekas pegawai kantor pos → baju & sepatu kering; tanpa selingan lucu |
-| 7 Puncak · 8 Tempo gambar | ✓ ✗ | baju kering + "tahun tujuh sembilan", penutup jelas · 26 adegan/67 dtk ≈ 23/mnt, TAPI radio Upik (baris 5) tanpa close-up, lihat temuan 1 |
+| 1 Hook suara · 2 Hook gambar | ✓ ✓ | Ratih 8 kata, normal, mulai ±0,05 dtk · frame 0 sosok kakek + subtitle; 1,5 dtk close-up radio + jam tangan 01.13 |
+| 3 Berdiri sendiri · 4 Kejelasan | ✓ ✓ | baris 2 = siapa Ratih + rekap ganjil · H9 LULUS |
+| 5 Pencerita · 6 Taruhan & tanjakan | ✓ ✓ | Ratih + Upik + Dodi · kembar → no. seri 790113 → goresan + bekas pegawai kantor pos → baju & sepatu kering; tanpa selingan lucu |
+| 7 Puncak · 8 Tempo gambar | ✓ ✓ | baju & sepatu kering + "tahun tujuh sembilan" di close-up jam tangan · ±27 adegan/67 dtk; radio kedua kini punya close-up `duaradio` |
 | 9 Teks & suara · 10 Kemasan | ✓ ✓ | subtitle zona cetakan, chip per tokoh, -14,2 LUFS · judul 54 huruf tanpa nomor; sampul wajah Ratih + RADIO KEMBAR; komentar tersemat di dalam cerita |
-**RUBRIK 9/10.** Temuan wajib:
-1. 20,6–23,7 dtk UPIK "Itu radio Upik! Tapi radio Upik ada di sini!" — inti episode (radio kedua) hanya tampil di adegan `upikstudio`: radionya di y ±1490–1810 (tertutup UI Shorts ±670 px bawah & zona TikTok), tergelap vignette, dan modelnya beda (berantena) dari dua radio kembar di 34–49 dtk. Perbaikan (Kiki, tanpa kredit ElevenLabs): linimasa baris 4 tambah `potong` di kata 4 ("Tapi…") ke adegan `radio` atau `duaradio` (min 1,2 dtk), pastikan close-up radio Upik = model yang sama dengan `duaradio` (radioKecil, goresan "//", gantungan Upik). Render ulang → cek_mulus → QC ulang.
-Kanon: II 1 → II 2 nyambung (3 ketukan, pintu terkunci dibuka); II-E02 jam tangan 01.13 terlihat (hanya gambar) ✔; kakek tanpa nama ✔; radio tamu benang merah putus ✔; "79" searah foto peresmian 1979; II 3 (Lapak Loak, teh, bangku teras) disiapkan deskripsi & komentar tersemat. A1–A5 tidak disinggung (tanpa gelas, kursi latar studio biasa 1 buah, tidak disorot) ✔. Ramah iklan, kakek tidak seram, Upik aman ✔. SUARA PUBLIK bersih (tanpa ajakan/strategi) · untuk_anak false · label_ai true · "Cerita fiksi…" ada ✔.
-CQS (diagnostik, BUKAN syarat lulus): akurasi/kanon 19/20 · ide 13/15 · naskah 21/25 · visual 15/20 · kemasan 13/15 · teknis 5/5.
-Saran (tidak menghalangi PASS, kerjakan sekalian bila murah — Kiki): (a) chip KAK RATIH + subtitle menutupi radio kakek di adegan `tamu` (0–1,5 · 13–16 · 24–28 · 49–53 · 62–65 dtk) — naikkan kakek ±120 px; (b) 2,8–8,6 dtk satu shot Ratih 5,8 dtk: potong ke `radio` di "radio saku Upik bicara"; (c) 62–65 dtk puncak masih shot `tamu` yang sama — beri dorong/gelap-merah. Sampul tanpa gambar radio (thumbnail_visual menyebut dua radio) — boleh. aset_manifest.md belum ada (Ken).
+**RUBRIK 10/10.** Status temuan lama:
+1. [SELESAI] 20,6–23,7 dtk: di "Tapi" (±21,5 dtk) potong ke `duaradio` sampai ±23,7 dtk (>2 dtk), label UPIK/TAMU di y ±980, di atas zona UI. Model konsisten: radio Upik, radio tamu, radio di tangan kakek & close-up 1,5/16–20/61–64 dtk semua berantena, tali merah, goresan "//"; radio Upik punya gantungan (pembeda yang wajar).
+Saran (a) [SEBAGIAN] kakek naik, tapi chip KAK RATIH masih menutupi separuh bawah radio kakek di shot `tamu` (0–1,5 · 13–16 · 53–60 dtk); radio tetap terbaca. Klaim review.md "tidak tertutup label" kurang tepat. Tidak menghalangi. (b) [SELESAI] 4,5–8,5 dtk close-up radio Upik (tutup baterai KOSONG = kanon cetakan). (c) [SELESAI] "Tahun tujuh sembilan" di close-up tangan + jam tangan, lalu dentum + kakek tajam.
+Temuan baru: tidak ada kerusakan (tanpa frame beku/hitam, crossfade halus, tanpa bingkai). Catatan kecil: teks "KOSONG" di radio 4,5–8,5 dtk setengah tertutup chip — bisa dibaca sebagai detail ulang-tonton, biarkan.
+Kanon: II 1 → II 2 nyambung; II-E02 jam tangan 01.13 terlihat ✔; kakek tidak seram, tanpa hantu/darah, Upik aman ✔. SUARA PUBLIK bersih ✔. "Cerita fiksi…" ada ✔.
+CQS (diagnostik, BUKAN syarat lulus): akurasi/kanon 19/20 (fiksi, kanon rapi) · ide 13/15 (radio kembar segar) · naskah 21/25 (tanjakan jelas, penutup kuat) · visual 17/20 (close-up lengkap, chip masih tumpang di radio kakek) · kemasan 13/15 (sampul tanpa radio) · teknis 5/5 (semua cek bersih).
+Sisa non-blokir: aset_manifest.md belum ada (Ken; aset dari cetakan sendiri + suara ElevenLabs akun Bos).
