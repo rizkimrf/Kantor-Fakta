@@ -158,7 +158,6 @@
   },
   {
    "adegan": "pintu",
-   "gerak": "dorong",
    "tegang": 0.35,
    "kunci": [
     6,
@@ -170,7 +169,8 @@
      "adegan": "tamu",
      "gerak": "dorong"
     }
-   ]
+   ],
+   "lanjut": true
   },
   {
    "adegan": "tamutangan",
