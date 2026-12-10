@@ -1,5 +1,5 @@
 # Peta retensi — Odol Itu Apa? Kamu Sebut Tiap Pagi Tanpa Tahu
-YouTube `m-xd9rxbUDM` · durasi 1:11 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `m-xd9rxbUDM` · durasi 1:11 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -15,8 +15,8 @@ Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.54; 0,50 =
 ## 3 titik bocor terbesar (tempat penonton pergi)
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
-| 0:06 | −7.2 poin | "Kenapa semua pasta gigi disebut odol?" |
-| 0:08 | −8.5 poin | "Petunjuknya: odol yang asli..." |
+| 0:06 | −7.1 poin | "Kenapa semua pasta gigi disebut odol?" |
+| 0:08 | −8.4 poin | "Petunjuknya: odol yang asli..." |
 | 0:24 | −4.9 poin | "Tahun seribu delapan ratus sembilan puluh dua, pengusaha Dresden bernama Lingner mulai menjualnya." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)

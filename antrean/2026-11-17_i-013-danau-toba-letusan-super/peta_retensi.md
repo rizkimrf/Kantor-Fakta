@@ -1,13 +1,13 @@
 # Peta retensi — Danau Toba Terbentuk dari Apa? Kamu Berenang di Atas Lubang
-YouTube `8BJW-TjOcho` · durasi 1:24 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `8BJW-TjOcho` · durasi 1:24 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
 |---|---|
 | detik 3 | 116% |
-| detik 10 | 83% |
-| detik 30 | 56% |
-| tengah video | 53% |
+| detik 10 | 84% |
+| detik 30 | 57% |
+| tengah video | 54% |
 | akhir | 20% |
 
 Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.59; 0,50 = rata-rata).

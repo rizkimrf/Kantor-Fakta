@@ -1,16 +1,16 @@
 # Peta retensi — Barcode Kasir: Harganya Ternyata Nggak Ada di Garis Itu
-YouTube `r3xDkMBQP8M` · durasi 0:56 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `r3xDkMBQP8M` · durasi 0:56 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
 |---|---|
 | detik 3 | 122% |
 | detik 10 | 111% |
-| detik 30 | 71% |
+| detik 30 | 72% |
 | tengah video | 74% |
 | akhir | 26% |
 
-Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.57; 0,50 = rata-rata).
+Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.58; 0,50 = rata-rata).
 
 ## 3 titik bocor terbesar (tempat penonton pergi)
 | Detik | Turun | Yang sedang terjadi |

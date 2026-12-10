@@ -1,5 +1,5 @@
 # Peta retensi — Kenapa Durian Bau Banget? Jawabannya Ada di DNA-nya
-YouTube `OCL9PXvzdsY` · durasi 1:11 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `OCL9PXvzdsY` · durasi 1:11 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -16,7 +16,7 @@ Dibanding video YouTube lain sepanjang ini: **di atas rata-rata** (skor 0.60; 0,
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
 | 0:06 | −4.0 poin | "Baunya pernah bikin pesawat tertunda." |
-| 0:08 | −12.9 poin | "Penumpang Sriwijaya Er dari Bengkulu protes, sampai duriannya diturunkan." |
+| 0:08 | −12.8 poin | "Penumpang Sriwijaya Er dari Bengkulu protes, sampai duriannya diturunkan." |
 | 0:13 | −2.4 poin | "Peneliti Singapura membaca de-en-a durian Musang King." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)

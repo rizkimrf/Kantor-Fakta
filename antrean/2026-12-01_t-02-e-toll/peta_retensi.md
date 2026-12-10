@@ -1,22 +1,22 @@
 # Peta retensi — Kartu e-toll, kok bisa jalan tanpa baterai?
-YouTube `hKuN0M6Hhh0` · durasi 0:58 · penonton organik · data s.d. 2026-12-05 (dibuat `scripts/peta_retensi.py`)
+YouTube `hKuN0M6Hhh0` · durasi 0:58 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
 |---|---|
 | detik 3 | 114% |
-| detik 10 | 89% |
+| detik 10 | 90% |
 | detik 30 | 48% |
 | tengah video | 49% |
-| akhir | 31% |
+| akhir | 30% |
 
 Dibanding video YouTube lain sepanjang ini: **di atas rata-rata** (skor 0.64; 0,50 = rata-rata).
 
 ## 3 titik bocor terbesar (tempat penonton pergi)
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
-| 0:02 | −6.5 poin | Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |
-| 0:09 | −3.2 poin | Tebe: "Gerbangnya nyemprotin medan magnet yang nggak kelihatan." |
+| 0:02 | −6.3 poin | Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |
+| 0:05 | −3.2 poin | Tebe: "Bukan." |
 | 0:12 | −5.1 poin | Tebe: "Di dalam kartumu ada gulungan kawat tipis." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)

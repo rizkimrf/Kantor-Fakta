@@ -1,5 +1,5 @@
 # Peta retensi — Pedas Itu Rasa Apa? Kenapa Sambal Bikin Keringetan?
-YouTube `LxmL4m0hDX8` · durasi 1:10 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `LxmL4m0hDX8` · durasi 1:10 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -1,5 +1,5 @@
 # Peta retensi — Lupa Mau Ngapain Pas Masuk Kamar: Gara-gara Pintu?
-YouTube `dH2JZoegU_k` · durasi 0:53 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `dH2JZoegU_k` · durasi 0:53 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -16,7 +16,7 @@ Dibanding video YouTube lain sepanjang ini: **di atas rata-rata** (skor 0.61; 0,
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
 | 0:05 | −3.9 poin | "Lupa mau ngapain pas masuk kamar, ilmuwan pernah nuduh satu tersangka." |
-| 0:19 | −2.3 poin | "Tapi waktu dicek ulang tim lain..." |
+| 0:19 | −2.4 poin | "Tapi waktu dicek ulang tim lain..." |
 | 0:46 | −2.8 poin | "Dapur?" |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)

@@ -1,5 +1,5 @@
 # Peta retensi — Kenapa Lagu Nyangkut di Kepala? Pemicunya Bisa Sepele
-YouTube `lp8aruZ6lsE` · durasi 0:57 · penonton organik · data s.d. 2026-12-04 (dibuat `scripts/peta_retensi.py`)
+YouTube `lp8aruZ6lsE` · durasi 0:57 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

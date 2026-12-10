@@ -1,34 +1,35 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-06 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-10 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | Kartu e-toll, kok bisa jalan tanpa baterai? | 0:58 | 114% | 49% | 31% | 0.64 | – | 0:02 Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |
-| 2026-12-01 | Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendi | 8:53 | 103% | 45% | 34% | 0.81 | – | 0:16 Tebe: "Sambil jalan, kamu bakal ngerti cara kerja mal yang tiap wiken  |
-| 2026-11-30 | Eskalator, kok anak tangganya nggak pernah ha | 0:58 | 129% | 92% | 57% | 0.85 | – | 0:02 Tebe: "Kalo kamu naik eskalator, kamu udah nginjek tangga bekas." |
+| 2026-12-04 | Sinyal penuh, kok internet lemot? | 0:50 | 117% | 62% | 43% | 0.74 | – | 0:02 Tebe: "Sinyal penuh tapi internet lemot, kok bisa?" |
+| 2026-12-02 | Kartu e-toll, kok bisa jalan tanpa baterai? | 0:58 | 114% | 49% | 30% | 0.64 | – | 0:02 Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |
+| 2026-12-01 | Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendi | 8:53 | 100% | 42% | 31% | 0.81 | – | 0:11 Tebe: "Kaos daganganmu basah, kerupuknya melempem semua." |
+| 2026-11-30 | Eskalator, kok anak tangganya nggak pernah ha | 0:58 | 128% | 90% | 56% | 0.85 | – | 0:02 Tebe: "Kalo kamu naik eskalator, kamu udah nginjek tangga bekas." |
 | 2026-11-29 | Cegukan katanya ada yang ngomongin? Ternyata  | 0:56 | 110% | 62% | 29% | 0.6 | – | 0:06 Tebe: "Bukan." |
-| 2026-11-29 | Layar HP, kok mati sendiri pas nelpon? kenapa | 0:54 | 112% | 68% | 18% | 0.66 | – | 0:01 "Kamu nelpon, kok layar hape mati sendiri?" |
-| 2026-11-28 | Kedutan mata kamu kira rezeki? Ternyata bukan | 0:57 | 118% | 57% | 29% | 0.57 | – | 0:13 "Diduga, sebagian seratnya nembak sendiri, tanpa kamu suruh." |
-| 2026-11-27 | Cara Kerja Panci Presto: Kenapa Daging Cepat  | 0:47 | 108% | 59% | 14% | 0.55 | – | 0:44 "Kirim ke teman yang tiap masak, apinya di-gede-in terus..." |
+| 2026-11-29 | Layar HP, kok mati sendiri pas nelpon? kenapa | 0:54 | 113% | 68% | 19% | 0.67 | – | 0:02 "Kamu nelpon, kok layar hape mati sendiri?" |
+| 2026-11-28 | Kedutan mata kamu kira rezeki? Ternyata bukan | 0:57 | 117% | 57% | 29% | 0.57 | – | 0:13 "Diduga, sebagian seratnya nembak sendiri, tanpa kamu suruh." |
+| 2026-11-27 | Cara Kerja Panci Presto: Kenapa Daging Cepat  | 0:47 | 109% | 59% | 14% | 0.55 | – | 0:44 "Kirim ke teman yang tiap masak, apinya di-gede-in terus..." |
 | 2026-11-26 | Kenapa Nyamuk Suka Gigit Kamu? Ini Bukan Kebe | 0:55 | 114% | 70% | 21% | 0.66 | – | 0:52 "Tag dia, ajak duduk berdua di teras lagi." |
-| 2026-11-26 | Cara Kerja Sabun Menghilangkan Minyak? Ternya | 0:54 | 107% | 56% | 13% | 0.53 | – | 0:50 "Kirim ke teman yang selalu nyisain piring berminyak." |
+| 2026-11-26 | Cara Kerja Sabun Menghilangkan Minyak? Ternya | 0:54 | 107% | 56% | 13% | 0.52 | – | 0:50 "Kirim ke teman yang selalu nyisain piring berminyak." |
 | 2026-11-25 | Lupa Mau Ngapain Pas Masuk Kamar: Gara-gara P | 0:53 | 121% | 70% | 27% | 0.61 | – | 0:05 "Lupa mau ngapain pas masuk kamar, ilmuwan pernah nuduh satu tersangka |
-| 2026-11-25 | Pintu Minimarket Kok Tahu Kamu Mau Masuk? | 0:53 | 130% | 87% | 37% | 0.65 | – | 0:43 "Jadi satu pintu, dua tugas: nebak kamu mau masuk, jaga kamu di tengah |
+| 2026-11-25 | Pintu Minimarket Kok Tahu Kamu Mau Masuk? | 0:53 | 130% | 87% | 36% | 0.65 | – | 0:43 "Jadi satu pintu, dua tugas: nebak kamu mau masuk, jaga kamu di tengah |
 | 2026-11-24 | Kenapa Lagu Nyangkut di Kepala? Pemicunya Bis | 0:57 | 118% | 53% | 22% | 0.57 | – | 0:05 "Kamu nggak lagi dengerin apa-apa." |
-| 2026-11-24 | Barcode Kasir: Harganya Ternyata Nggak Ada di | 0:56 | 122% | 74% | 26% | 0.57 | – | 0:50 "Komen suhu." |
-| 2026-11-24 | Kenapa Layar HP Error Saat Tangan Basah? Teba | 0:59 | 104% | 54% | 8% | 0.44 | – | 0:08 "Tekanan, panas, atau..." |
+| 2026-11-24 | Barcode Kasir: Harganya Ternyata Nggak Ada di | 0:56 | 122% | 74% | 26% | 0.58 | – | 0:50 "Komen suhu." |
+| 2026-11-24 | Kenapa Layar HP Error Saat Tangan Basah? Teba | 0:59 | 104% | 54% | 9% | 0.45 | – | 0:08 "Tekanan, panas, atau..." |
 | 2026-11-23 | Kenapa Jari Keriput Kalau Kena Air? Bukan Kar | 1:00 | 119% | 75% | 22% | 0.71 | – | 0:56 "Kirim ke teman yang kalau mandi, satu rumah nungguin." |
 | 2026-11-23 | Suara Sendiri di Rekaman Aneh? Temanmu Dengar | 0:57 | 117% | 60% | 30% | 0.67 | – | 0:02 "Dengar suara sendiri di rekaman, kamu langsung bilang, "ih, kok gini? |
 | 2026-11-22 | Rem Motor Kok Bisa Berhenti dengan Satu Jari? | 1:15 | 113% | 53% | 20% | 0.64 | – | 0:11 "Tarik tuas, piston kecil ngedorong minyak rem." |
-| 2026-11-21 | Cabai Asli Indonesia atau Bukan? Namanya Tern | 0:55 | 116% | 67% | 25% | 0.68 | – | 0:50 "Satu kata aja." |
+| 2026-11-21 | Cabai Asli Indonesia atau Bukan? Namanya Tern | 0:55 | 115% | 67% | 24% | 0.68 | – | 0:50 "Satu kata aja." |
 | 2026-11-21 | Rice Cooker Kok Bisa Mati Sendiri? Ini Rahasi | 1:17 | 113% | 55% | 19% | 0.63 | – | 0:07 "Kamu mungkin ngira ada komputer kecil." |
 | 2026-11-20 | Pedas Itu Rasa Apa? Kenapa Sambal Bikin Kerin | 1:10 | 109% | 48% | 11% | 0.54 | – | 0:08 "Padahal suhu mulutmu biasa aja." |
-| 2026-11-20 | Micin Bikin Bodoh? Awalnya dari Surat yang Cu | 1:30 | 154% | 90% | 60% | 0.67 | – | 0:08 "Anggapan di baliknya makin kuat gara-gara bayi tikus yang diperlakuka |
-| 2026-11-19 | Gunting Sjafruddin: Uang Dipotong Dua, Kanann | 1:16 | 111% | 52% | 16% | 0.61 | – | 0:08 "Kejadiannya Maret seribu sembilan ratus lima puluh." |
+| 2026-11-20 | Micin Bikin Bodoh? Awalnya dari Surat yang Cu | 1:30 | 151% | 88% | 57% | 0.65 | – | 0:08 "Anggapan di baliknya makin kuat gara-gara bayi tikus yang diperlakuka |
+| 2026-11-19 | Gunting Sjafruddin: Uang Dipotong Dua, Kanann | 1:16 | 111% | 52% | 16% | 0.61 | – | 0:09 "Pecahan besar dipotong betulan." |
 | 2026-11-19 | Odol Itu Apa? Kamu Sebut Tiap Pagi Tanpa Tahu | 1:11 | 108% | 39% | 15% | 0.54 | – | 0:08 "Petunjuknya: odol yang asli..." |
-| 2026-11-18 | Danau Toba Terbentuk dari Apa? Kamu Berenang  | 1:24 | 116% | 53% | 20% | 0.59 | – | 0:08 "Katanya, gara-gara Toba, manusia nyaris punah." |
+| 2026-11-18 | Danau Toba Terbentuk dari Apa? Kamu Berenang  | 1:24 | 116% | 54% | 20% | 0.59 | – | 0:08 "Katanya, gara-gara Toba, manusia nyaris punah." |
 | 2026-11-17 | Asal Usul Kecap dan Ketchup: Siapa Pinjam Nam | 1:21 | 106% | 33% | 10% | 0.56 | – | 0:08 "Tulisan ketchap di botol saus tomatmu, aslinya nama saus ikan." |
-| 2026-11-17 | Asal Nama Indonesia: Siapa yang Pertama Menul | 1:08 | 108% | 63% | 20% | 0.59 | – | 0:08 "Pelakunya orang Britania, di jurnal terbitan Singapura." |
+| 2026-11-17 | Asal Nama Indonesia: Siapa yang Pertama Menul | 1:08 | 108% | 64% | 19% | 0.59 | – | 0:08 "Pelakunya orang Britania, di jurnal terbitan Singapura." |
 | 2026-11-16 | Kenapa Durian Bau Banget? Jawabannya Ada di D | 1:11 | 109% | 44% | 14% | 0.6 | – | 0:08 "Penumpang Sriwijaya Er dari Bengkulu protes, sampai duriannya diturun |
-| 2026-11-16 | Kenapa Harga Rp 99.900 Terasa Murah? Coba Tes | 1:09 | 121% | 76% | 29% | 0.72 | – | 0:06 "Mana terasa lebih murah?" |
+| 2026-11-16 | Kenapa Harga Rp 99.900 Terasa Murah? Coba Tes | 1:09 | 120% | 77% | 28% | 0.72 | – | 0:06 "Mana terasa lebih murah?" |

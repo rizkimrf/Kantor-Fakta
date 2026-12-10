@@ -1,3 +1,31 @@
+# Evaluasi harian — Kam 10 Des 2026, 18.20 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.19 UTC; % ditonton & subscriber per video Radio Kentongan belum masuk API) · `statistik_sosial.py` (TikTok OK 3 video/2 cocok — Siaran Pertama belum dipasangkan; Instagram GAGAL `media_count`, masalah izin yang sama; Facebook tanpa insight) · `peta_retensi.py` (kurva Radio Kentongan belum tersedia).
+Terbit 18.30 hari ini: TIDAK ADA video berstatus `disetujui` untuk 10 Des — PT-03 v2 (18.30) & PT-04 v2 (19.30) masih menunggu Setujui Bos (Bos sudah dikabari 18.17). PT-09 & M2-01 disetujui untuk Min 13 Des; SHA256 video di Kantor Visual = hash QC Dimas (cocok, tidak perlu QC ulang).
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views | TikTok share |
+|---|---|---|---|---|---|---|---|---|
+| ±47 jam (±24–72) | Siaran pertama kami. Katanya bukan. | pembuka | 1.209 (+76 dari kemarin) | UNKNOWN (Studio 10 Des: tetap menonton 42,7%) | UNKNOWN | 0 | UNKNOWN (belum cocok; Supermetrics 10 Des: 131) | UNKNOWN |
+| ±22 jam | PT-01 Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir | 1.210 | UNKNOWN (Studio: 40,5%) | UNKNOWN | 0 | 231 | 0 |
+| ±20 jam | PT-02 Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir | 1.177 | UNKNOWN (Studio: 39,8%) | UNKNOWN | 0 | 123 | 1 |
+- ±72 jam, ±7 hari, ±30 hari: belum ada video Radio Kentongan. Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa.
+- Subscriber YouTube 90 → 91 (pertama naik sejak 6 Des). Follower TikTok 803 → 802.
+- Ketiga video YouTube berhenti di ±1,2 rb (tahap uji); bertambah hanya ±76 dalam sehari.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- ±7 hari: T-06 Sinyal penuh lemot — 1.881 views, 67,6% ditonton, 0,5 subs/1.000 (tidak berubah sejak 9 Des). ±30 hari: tidak ada (video tertua 25 hari). Median rapor fakta: 56,8% ditonton, 1,3 subs/1.000.
+
+## Pola tempat penonton pergi (≥ 2 video)
+- Belum ada kurva per detik untuk video Radio Kentongan → belum ada aturan baru. Pola yang sudah terbukti (bisikan & detik pertama lemah) sudah jadi aturan H9 + rubrik 10/10 (bedah 10 Des di bawah).
+
+## Komentar berisi teori Pendengar Terakhir
+- Tidak ada: 0 komentar di YouTube & TikTok untuk Siaran Pertama, PT-01, PT-02.
+
+## 3 langkah untuk produksi besok
+1. Bos perlu menekan Setujui untuk PT-03–08 v2 agar Jum & Sab tidak kosong; video v2 baru bisa dinilai setelah ada yang tayang.
+2. Format v2 dinilai di sesi 18.17 berikutnya: target tetap menonton ≥ 75% — Bos mohon kirim tangkapan Studio "tetap menonton" PT-03/04 setelah 24 jam (API belum memberi angka ini).
+3. Produksi 09.47 tetap mengikuti rubrik 10/10; tidak ada aturan naskah baru hari ini (tanpa data kurva, tidak menebak).
+
 # Bedah performa Radio Kentongan — Kam 10 Des 2026, 04.40 WITA (Ken)
 Dokumen lengkap: https://claude.ai/artifact/DHDjdCjfH9C5ZEYEGgtqsx · alat ukur & data: `laporan/2026-12-10/bedah-performa/`
 Sumber: tangkapan layar Bos 10 Des 03.46 · Supermetrics TikTok Organic & YouTube (10 Des) · snapshot harian · transkripsi JustTranscribe PT-01/PT-02 · ukur ffmpeg 10 video referensi. Data Radio Kentongan saja (dipisah dari data fakta lama).
