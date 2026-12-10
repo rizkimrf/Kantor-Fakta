@@ -1,0 +1,172 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "musim": 2,
+ "bagian": "II 2/9",
+ "judul": "Tamu jam satu membawa radio kembar, nomor serinya sama",
+ "latar": "teras & studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; lewat jam satu, hujan deras",
+ "thumbnail_teks": "RADIO KEMBAR",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih's frightened face close-up, two yellow pocket radios",
+ "easter_egg": {
+  "tanam": [
+   "II-E02 jam tangan kakek berhenti di 01.13 (hanya gambar, adegan tangan memegang radio) — bayar II 3"
+  ],
+  "bayar": [
+   "Pertanyaan II 1 'siapa tamu yang mengetuk' dijawab: kakek tukang servis, bekas pegawai kantor pos; tahun 79 menyambung lentera bertahun lama Nek Ijah (E04) & foto peresmian 1979"
+  ]
+ },
+ "cliffhanger": "pengungkapan setengah: radio itu dititipkan tahun tujuh sembilan",
+ "menjawab_pertanyaan_lama": "II 1: siapa yang mengetuk pintu studio yang terkunci",
+ "momen_hangat": "tidak ada (tidak wajib; tanjakan tanpa selingan)",
+ "unsur_modern": "— (giliran II 3: Lapak Loak di laptop)",
+ "versi": 2,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Kakek di pintu studio membawa radio milik Upik.",
+   "suara": "Kakek di pintu studio membawa radio milik Upik.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, a kind old man in a black peci and brown batik shirt standing on the rainy porch of the old post office, holding a yellow pocket radio, his clothes completely dry",
+   "shot": "tamu",
+   "teks_layar": "PENDENGAR TERAKHIR II · 2/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Aku Ratih, penyiar malam Radio Kentongan. Barusan radio saku Upik bicara pakai suaraku, lalu pintu diketuk tiga kali.",
+   "suara": "[nervous] Aku Ratih, penyiar malam Radio Kentongan. Barusan radio saku Upik bicara pakai suaraku, lalu pintu diketuk tiga kali.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 3,
+   "pembicara": "ratih",
+   "narasi": "Pintu kubuka pelan. Hujan deras. Seorang kakek berpeci berdiri diam di teras.",
+   "suara": "Pintu kubuka pelan. Hujan deras. Seorang kakek berpeci berdiri diam di teras.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio door opening onto the rainy porch",
+   "shot": "pintu",
+   "teks_layar": ""
+  },
+  {
+   "no": 4,
+   "pembicara": "ratih",
+   "narasi": "Di tangannya, radio saku kuning. Persis punya Upik, sampai goresannya.",
+   "suara": "[nervous] Di tangannya, radio saku kuning. Persis punya Upik, sampai goresannya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the old man's wrinkled hand holding a yellow pocket radio, his wristwatch stopped at 01:13",
+   "shot": "tamutangan",
+   "teks_layar": ""
+  },
+  {
+   "no": 5,
+   "pembicara": "upik",
+   "narasi": "Itu radio Upik! Tapi radio Upik ada di sini!",
+   "suara": "[scared] Itu radio Upik! Tapi radio Upik ada di sini!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik (red ribbon pigtails) inside the studio holding her yellow pocket radio",
+   "shot": "upikstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 6,
+   "pembicara": "ratih",
+   "narasi": "Katanya, dia tukang servis radio. Mau mengembalikan barang titipan.",
+   "suara": "Katanya, dia tukang servis radio. Mau mengembalikan barang titipan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, a kind old man in a black peci and brown batik shirt standing on the rainy porch of the old post office, holding a yellow pocket radio, his clothes completely dry",
+   "shot": "tamu",
+   "teks_layar": ""
+  },
+  {
+   "no": 7,
+   "pembicara": "ratih",
+   "narasi": "Dia menyodorkannya padaku, bukan pada Upik. Seperti sudah tahu namaku.",
+   "suara": "[nervous] Dia menyodorkannya padaku, bukan pada Upik. Seperti sudah tahu namaku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the old man's wrinkled hand holding a yellow pocket radio, his wristwatch stopped at 01:13",
+   "shot": "tamutangan",
+   "teks_layar": ""
+  },
+  {
+   "no": 8,
+   "pembicara": "dodi",
+   "narasi": "Cek dulu, baru percaya. Sini, kulihat nomor serinya.",
+   "suara": "[nervous] Cek dulu, baru percaya. Sini, kulihat nomor serinya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) at his laptop",
+   "shot": "dodi",
+   "teks_layar": ""
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Dodi membalik dua radio itu. Membaca angkanya pelan-pelan.",
+   "suara": "[nervous] Dodi membalik dua radio itu. Membaca angkanya pelan-pelan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, two identical yellow pocket radios side by side on the studio desk, labeled UPIK and TAMU",
+   "shot": "duaradio",
+   "teks_layar": ""
+  },
+  {
+   "no": 10,
+   "pembicara": "dodi",
+   "narasi": "Sama, Rat. Satu angka pun nggak beda.",
+   "suara": "[scared] Sama, Rat. Satu angka pun nggak beda.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the back plates of both radios, both showing serial number 790113",
+   "shot": "noseri",
+   "teks_layar": ""
+  },
+  {
+   "no": 11,
+   "pembicara": "ratih",
+   "narasi": "Pabrik nggak pernah membuat dua radio dengan nomor yang sama.",
+   "suara": "[scared] Pabrik nggak pernah membuat dua radio dengan nomor yang sama.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the back plates of both radios, both showing serial number 790113",
+   "shot": "noseri",
+   "teks_layar": ""
+  },
+  {
+   "no": 12,
+   "pembicara": "dodi",
+   "narasi": "Goresan di sampingnya juga sama. Bentuknya, panjangnya.",
+   "suara": "[nervous] Goresan di sampingnya juga sama. Bentuknya, panjangnya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, two identical yellow pocket radios side by side on the studio desk, labeled UPIK and TAMU",
+   "shot": "duaradio",
+   "teks_layar": ""
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Kakek itu tersenyum. Katanya, dulu dia pegawai kantor pos ini.",
+   "suara": "[nervous] Kakek itu tersenyum. Katanya, dulu dia pegawai kantor pos ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the old post office building with KANTOR POS sign in the rain at night",
+   "shot": "gedung",
+   "teks_layar": ""
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Lalu aku sadar. Hujan sederas itu, tapi bajunya kering. Sepatunya juga.",
+   "suara": "[scared] Lalu aku sadar. Hujan sederas itu, tapi bajunya kering. Sepatunya juga.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the old man's leather shoes standing on a dry patch of a rain-soaked porch floor",
+   "shot": "tamukaki",
+   "teks_layar": ""
+  },
+  {
+   "no": 15,
+   "pembicara": "ratih",
+   "narasi": "Kutanya, sejak kapan radio itu dititipkan di sini.",
+   "suara": "[nervous] Kutanya, sejak kapan radio itu dititipkan di sini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": "",
+   "jeda": true
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Jawabnya pelan. Tahun tujuh sembilan.",
+   "suara": "[trembling] Jawabnya pelan. Tahun tujuh sembilan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, a kind old man in a black peci and brown batik shirt standing on the rainy porch of the old post office, holding a yellow pocket radio, his clothes completely dry",
+   "shot": "tamu",
+   "teks_layar": ""
+  }
+ ]
+}

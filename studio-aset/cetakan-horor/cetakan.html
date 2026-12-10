@@ -114,6 +114,18 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 <!-- ===== M2-01 (Kiki, 10 Des): dua gelombang kembar RADIO vs RATIH, satu gelas wedang jahe ===== -->
 <div class=L id=S_rekamandua><div class=cam><div class="bg blur"></div><div class=full id=laptop2set></div></div><div class=vign></div></div>
 <div class=L id=S_jahesatu><div class=cam><div class="bg blur" style="filter:blur(10px) brightness(.55)"></div><div class=full id=jahe1set></div></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== M2-02/M2-03 (Kiki, 10 Des): kakek tamu, tangan + jam tangan, dua radio kembar, nomor seri, kaki kering, Lapak Loak, foto iklan, bangku teras, jam tangan tertinggal ===== -->
+<div class=L id=S_tamu><div class=cam><div class=warung style="filter:brightness(.8)"></div><div class=full id=tamuset></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_tamutangan><div class=cam><div class=warung style="filter:blur(9px) brightness(.55)"></div><div class=full id=tamutset></div></div><div class=hujan style="opacity:.5"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_duaradio><div class=cam><div class="bg blur" style="filter:blur(10px) brightness(.6)"></div><div class=full id=duaradioset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_duaradionyala><div class=cam><div class="bg blur" style="filter:blur(10px) brightness(.45)"></div><div class=full id=duaradionset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_noseri><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.5)"></div><div class=full id=noseriset></div></div><div class=vign></div></div>
+<div class=L id=S_tamukaki><div class=cam><div class=full id=tamukset></div></div><div class=hujan style="opacity:.8"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_tamukaki2><div class=cam><div class=full id=tamuk2set></div></div><div class=hujan style="opacity:.8"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_lapak><div class=cam><div class="bg blur"></div><div class=full id=lapakset></div></div><div class=vign></div></div>
+<div class=L id=S_lapakfoto><div class=cam><div class=full id=lapakfset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_bangkuteh><div class=cam><div class=warung style="filter:blur(5px) brightness(.75)"></div><div class=full id=bangkutset></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_jamtangan><div class=cam><div class=full id=jamtset></div></div><div class=hujan style="opacity:.35"></div><div class=bawah></div><div class=vign></div></div>
 <!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
 <div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
  <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
@@ -295,6 +307,112 @@ $('laptop2set').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
 $('jahe1set').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><ellipse cx="600" cy="1290" rx="420" ry="70" fill="#5A3A22" stroke="#0A1418" stroke-width="12"/>
  <g transform="translate(410 640) scale(4.4)"><path d="M0 0 L12 150 Q42 162 72 150 L84 0 Z" fill="rgba(220,235,240,.22)" stroke="#0A1418" stroke-width="4"/>
  <path d="M6 10 L12 150 Q42 162 72 150 L78 10 Z" fill="#B8742E" opacity=".9"/><path d="M6 10 H78" stroke="#E2A55A" stroke-width="3"/><path class=uap d="M30 -10 q-14 -30 0 -60 q14 -30 0 -60 M54 -14 q-12 -26 0 -52" fill="none" stroke="#EDE6D6" stroke-width="3" opacity=".5"/></g></svg>`;
+
+// ---------- M2-02/M2-03 (Kiki, 10 Des) ----------
+function radioKecil(x,y,s,o={}){const sk=o.nyala?'#FFB347':'#7A5A2A';return `<g transform="translate(${x} ${y}) scale(${s})" stroke="#0A1418" stroke-linejoin="round">
+ <rect x="0" y="0" width="260" height="350" rx="30" fill="#F2C14E" stroke-width="9"/><rect x="30" y="30" width="200" height="70" rx="8" fill="#2A2A2A" stroke-width="6"/>
+ <rect class=skalak x="38" y="38" width="184" height="54" rx="6" fill="${sk}"/>${[0,1,2,3,4,5].map(i=>`<line x1="${55+i*30}" y1="44" x2="${55+i*30}" y2="${i%2?62:72}" stroke-width="3"/>`).join('')}
+ <line x1="${o.jarum||130}" y1="36" x2="${o.jarum||130}" y2="94" stroke="#D7263D" stroke-width="5"/>
+ <circle cx="130" cy="215" r="78" fill="#3A3A44" stroke-width="8"/>${[0,1,2,3].map(r=>`<circle cx="130" cy="215" r="${16+r*16}" fill="none" stroke="#2A2A2A" stroke-width="4"/>`).join('')}
+ <path d="M188 300 l40 -14 M196 314 l30 -10" stroke="#8A6A2A" stroke-width="4"/>
+ ${o.gantungan?`<path d="M235 60 Q275 80 272 130" fill="none" stroke="#D7263D" stroke-width="6"/><rect x="254" y="130" width="38" height="96" rx="15" fill="#C9A24A" stroke-width="6"/><rect x="266" y="150" width="14" height="56" rx="6" fill="#0A1418"/>`:''}
+ ${o.putus?`<path d="M235 60 Q262 72 266 96" fill="none" stroke="#D7263D" stroke-width="6"/><path d="M262 92 l10 10 M268 90 l4 14" stroke="#D7263D" stroke-width="4"/>`:''}
+ </g>`}
+function kakekSVG(){return `<svg viewBox="0 0 700 1500"><g stroke="#0A1418" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M190 1480 L215 1000 L485 1000 L510 1480 Z" fill="#3E3A36" stroke-width="12"/><path d="M350 1010 V1480" stroke-width="8"/>
+ <path d="M160 1470 h150 v20 h-150 Z M390 1470 h150 v20 h-150 Z" fill="#4A2E1A" stroke-width="8"/>
+ <path d="M150 560 Q160 470 270 450 L430 450 Q540 470 550 560 L575 1030 L125 1030 Z" fill="#6B4A2E" stroke-width="12"/>
+ ${[0,1,2,3,4].map(r=>[0,1,2,3].map(c=>`<path d="M${190+c*95} ${560+r*95} q22 -26 44 0 q-22 26 -44 0" fill="none" stroke="#C9A24A" stroke-width="5" opacity=".75"/>`).join('')).join('')}
+ <path d="M300 450 L350 540 L400 450" fill="#EDE6D6" stroke-width="8"/><path d="M350 540 V1020" stroke-width="5" opacity=".6"/>
+ <path d="M160 600 Q110 800 200 900 L300 870" fill="#6B4A2E" stroke-width="12"/><path d="M540 600 Q590 800 500 900 L400 870" fill="#6B4A2E" stroke-width="12"/>
+ ${radioKecil(250,730,.78,{putus:true}).replace('<g ','<g ')}
+ <ellipse cx="290" cy="885" rx="42" ry="34" fill="#A9714B" stroke-width="9"/><ellipse cx="410" cy="885" rx="42" ry="34" fill="#A9714B" stroke-width="9"/>
+ <rect x="315" y="380" width="70" height="80" fill="#A9714B" stroke-width="10"/>
+ <ellipse cx="350" cy="290" rx="118" ry="138" fill="#A9714B" stroke-width="12"/>
+ <path d="M236 250 Q228 330 250 360 M464 250 Q472 330 450 360" fill="none" stroke="#E9E4DA" stroke-width="16"/>
+ <path d="M240 190 Q240 120 350 116 Q460 120 460 190 L458 214 L242 214 Z" fill="#141414" stroke-width="10"/><path d="M244 196 H456" stroke="#3A3A3A" stroke-width="6"/>
+ <path d="M288 262 q18 -12 36 0 M376 262 q18 -12 36 0" fill="none" stroke="#E9E4DA" stroke-width="9"/>
+ <path d="M292 292 q14 10 28 0 M380 292 q14 10 28 0" fill="none" stroke-width="6"/>
+ <path d="M346 300 q-12 34 4 44" fill="none" stroke-width="6"/>
+ <path d="M300 360 Q350 340 400 360 Q380 378 350 372 Q320 378 300 360 Z" fill="#E9E4DA" stroke-width="6"/>
+ <path d="M318 392 q32 14 64 0" fill="none" stroke-width="6"/>
+ <path d="M268 230 q10 -6 20 0 M412 230 q10 -6 20 0 M262 330 q-8 14 0 26 M438 330 q8 14 0 26" fill="none" stroke-width="4" opacity=".6"/>
+ </g></svg>`}
+$('tamuset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="position:absolute;inset:0"><rect x="-20" y="1560" width="1240" height="520" fill="#2A2C2E"/>
+ ${[0,1,2,3,4,5].map(i=>`<ellipse cx="${120+i*200}" cy="${1700+(i%2)*120}" rx="${90+(i%3)*20}" ry="16" fill="#5A7A88" opacity=".45"/>`).join('')}</svg>
+ <div id=kakek style="position:absolute;left:250px;top:330px;width:700px">${kakekSVG()}</div>`;
+$('tamutset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
+ ${radioKecil(250,230,1.6,{putus:true})}
+ <g transform="translate(-170 0)"><g stroke="#0A1418" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M1240 1180 Q1000 1120 900 1000 L860 960 L1240 860 Z" fill="#6B4A2E" stroke-width="14"/>
+ ${[0,1].map(i=>`<path d="M${1010+i*110} ${1000+i*30} q22 -26 44 0 q-22 26 -44 0" fill="none" stroke="#C9A24A" stroke-width="6" opacity=".7"/>`).join('')}
+ <path d="M880 990 Q800 930 760 860 L740 760 Q760 720 800 740 L820 800 L820 700 Q840 660 870 690 L880 780 L900 700 Q930 680 945 720 L940 820 Q980 760 1000 800 L980 900 L960 980 Z" fill="#A9714B" stroke-width="12"/>
+ <path d="M760 860 Q700 900 700 840 Q700 800 750 790" fill="#A9714B" stroke-width="12"/>
+ <path d="M800 760 q14 -6 22 4 M870 720 q12 -4 18 6 M905 880 q30 -10 50 10 M850 920 q30 -6 50 12" fill="none" stroke-width="5" opacity=".6"/>
+ <path d="M840 960 L960 1060 L1060 940 L940 850 Z" fill="#2A2420" stroke-width="10"/></g>
+ <g transform="translate(950 955) rotate(-40)"><circle r="92" fill="#C9C2B0" stroke="#0A1418" stroke-width="12"/>${jam(0,0,78,0)}</g></g></svg>`;
+function duaRadio(nyala){return `<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect x="-20" y="1380" width="1240" height="700" fill="#3A2A1E" stroke="#0A1418" stroke-width="12"/><rect x="-20" y="1380" width="1240" height="40" fill="#5A4030"/>
+ ${nyala?`<circle cx="319" cy="790" r="300" fill="rgba(255,179,71,.22)"/><circle cx="849" cy="790" r="300" fill="rgba(255,179,71,.22)"/>`:''}
+ ${radioKecil(150,560,1.3,{gantungan:true,nyala,jarum:150})}${radioKecil(680,560,1.3,{putus:true,nyala,jarum:150})}
+ <text x="319" y="1060" text-anchor="middle" font-family="M" font-size="40" fill="#EDE6D6" stroke="#05090B" stroke-width="8" paint-order="stroke fill">UPIK</text>
+ <text x="849" y="1060" text-anchor="middle" font-family="M" font-size="40" fill="#EDE6D6" stroke="#05090B" stroke-width="8" paint-order="stroke fill">TAMU</text>
+ ${nyala?[0,1].map(i=>`<g class=gelnyala transform="translate(${319+i*530} 520)"><path d="M-60 0 q60 -50 120 0 M-100 -50 q100 -80 200 0 M-140 -100 q140 -110 280 0" fill="none" stroke="#FFB347" stroke-width="9" opacity=".8"/></g>`).join(''):''}</svg>`}
+$('duaradioset').innerHTML=duaRadio(false);
+$('duaradionset').innerHTML=duaRadio(true);
+function pelat(x,y,lbl){return `<g transform="translate(${x} ${y})" stroke="#0A1418" stroke-linejoin="round"><rect x="0" y="0" width="470" height="640" rx="44" fill="#E2B040" stroke-width="12"/>
+ <rect x="40" y="70" width="390" height="120" rx="10" fill="none" stroke-width="6" stroke-dasharray="16 10"/>
+ <rect x="55" y="260" width="360" height="230" rx="14" fill="#C9C2B0" stroke-width="9"/><circle cx="80" cy="285" r="9" fill="#8A8A8A" stroke-width="3"/><circle cx="390" cy="285" r="9" fill="#8A8A8A" stroke-width="3"/><circle cx="80" cy="465" r="9" fill="#8A8A8A" stroke-width="3"/><circle cx="390" cy="465" r="9" fill="#8A8A8A" stroke-width="3"/>
+ <text x="235" y="335" text-anchor="middle" font-family="M" font-size="34" fill="#3A3A3A" stroke="none">NO. SERI</text>
+ <text class=angkaseri x="235" y="420" text-anchor="middle" font-family="M" font-size="64" fill="#2A2420" stroke="none">790113</text>
+ <text x="235" y="590" text-anchor="middle" font-family="M" font-size="32" fill="#7A5A2A" stroke="none">${lbl}</text></g>`}
+$('noseriset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>${pelat(80,560,'UPIK')}${pelat(650,560,'TAMU')}
+ <path id=garisseri d="M520 960 H710" stroke="#E8913A" stroke-width="8" stroke-dasharray="20 12" opacity=".0"/></svg>`;
+$('tamukset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#2A3034"/>
+ ${[0,1,2,3,4,5,6].map(r=>[0,1,2,3,4].map(c=>`<rect x="${c*260-40+(r%2)*130}" y="${r*300}" width="250" height="290" fill="${(r+c)%2?'#3A4246':'#343C40'}" stroke="#1E2428" stroke-width="8"/>`).join('')).join('')}
+ ${[0,1,2,3,4,5,6,7].map(i=>`<ellipse cx="${80+((i*347)%1050)}" cy="${300+((i*521)%1500)}" rx="${120+(i%3)*40}" ry="${36+(i%2)*14}" fill="#6E93A3" opacity=".45"/>`).join('')}
+ <ellipse cx="600" cy="940" rx="330" ry="110" fill="#4A4F52"/>
+ <g stroke="#0A1418" stroke-linejoin="round" transform="translate(0 -300)"><path d="M400 100 L420 1150 L560 1150 L570 100 Z" fill="#3E3A36" stroke-width="12"/><path d="M630 100 L640 1150 L780 1150 L800 100 Z" fill="#3E3A36" stroke-width="12"/>
+ <path d="M360 1140 Q360 1260 470 1270 Q580 1270 575 1140 Z" fill="#4A2E1A" stroke-width="12"/><path d="M625 1140 Q620 1270 730 1270 Q840 1260 840 1140 Z" fill="#4A2E1A" stroke-width="12"/></g>
+ ${[0,1,2,3,4,5,6,7,8].map(i=>`<path class=cipratan d="M${120+i*120} ${1500+(i%3)*90} l-14 -26 M${130+i*120} ${1500+(i%3)*90} l0 -32 M${140+i*120} ${1500+(i%3)*90} l14 -26" stroke="#A9C8D4" stroke-width="5" opacity=".7"/>`).join('')}</svg>`;
+$('tamuk2set').innerHTML=$('tamukset').innerHTML.replace(/<ellipse cx="600" cy="940"[^>]*>/,'').replace(/<g stroke="#0A1418" stroke-linejoin="round" transform="translate\(0 -300\)">[\s\S]*?<\/g>/,'');
+$('lapakset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
+ <g transform="translate(150 470) scale(.86)"><rect x="0" y="0" width="1060" height="900" rx="34" fill="#2A3438" stroke="#0A1418" stroke-width="16"/><rect x="40" y="40" width="980" height="820" rx="14" fill="#F3EFE6"/>
+ <rect x="40" y="40" width="980" height="110" rx="14" fill="#2F7A5A"/><text x="80" y="115" font-family="L" font-weight="700" font-size="54" fill="#fff">LAPAK LOAK</text>
+ <rect x="470" y="70" width="520" height="58" rx="29" fill="#fff"/><text x="500" y="112" font-family="M" font-size="36" fill="#2A2420">790113</text>
+ <text x="80" y="210" font-family="M" font-size="34" fill="#6A6A6A">1 hasil</text>
+ <rect x="80" y="240" width="900" height="560" rx="18" fill="#fff" stroke="#C9C2B0" stroke-width="5"/>
+ <rect x="110" y="270" width="340" height="340" rx="10" fill="#3A2A1E"/>${radioKecil(185,320,.62,{gantungan:false})}<rect x="110" y="270" width="340" height="340" rx="10" fill="none" stroke="#0A1418" stroke-width="5"/>
+ <text x="480" y="320" font-family="P" font-size="40" fill="#2A2420">Radio saku kuning</text><text x="480" y="372" font-family="P" font-size="34" fill="#4A4A4A">normal, jarang dipakai</text>
+ <text x="480" y="440" font-family="L" font-weight="700" font-size="46" fill="#B21E30">Rp 79.000</text>
+ <text x="480" y="510" font-family="M" font-size="30" fill="#6A6A6A">diunggah 7 tahun lalu</text>
+ <circle cx="150" cy="700" r="46" fill="#C9A24A" stroke="#0A1418" stroke-width="5"/><text x="150" y="716" text-anchor="middle" font-family="L" font-weight="700" font-size="46" fill="#fff">L</text>
+ <text x="220" y="694" font-family="M" font-size="32" fill="#6A6A6A">penjual</text><text id=namapenjual x="220" y="748" font-family="L" font-weight="700" font-size="52" fill="#2A2420">laila</text>
+ <text x="960" y="748" text-anchor="end" font-family="M" font-size="30" fill="#9A9A9A">terakhir aktif: —</text>
+ <path d="M-60 900 L1120 900 L1180 980 L-120 980 Z" fill="#3E4950" stroke="#0A1418" stroke-width="14"/></g></svg>`;
+$('lapakfset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#1E2224"/>
+ <g transform="translate(110 380)"><rect x="0" y="0" width="980" height="1180" fill="#EDE6D6" stroke="#0A1418" stroke-width="12"/>
+ <rect x="40" y="40" width="900" height="1100" fill="#2A3438"/>
+ <rect x="80" y="110" width="250" height="90" rx="14" fill="#D7263D" stroke="#0A1418" stroke-width="8"/><text x="205" y="172" text-anchor="middle" font-family="P" font-size="48" fill="#fff">ON AIR</text>
+ <circle cx="205" cy="155" r="200" fill="rgba(215,38,61,.12)"/>
+ <path d="M640 300 V120 M600 120 h80" stroke="#0A1418" stroke-width="16"/><rect x="595" y="-10" width="90" height="140" rx="45" fill="#3A3A44" stroke="#0A1418" stroke-width="8" transform="translate(0 40)"/>
+ <rect x="40" y="760" width="900" height="380" fill="#3A2A1E"/><rect x="40" y="760" width="900" height="30" fill="#5A4030"/>
+ ${radioKecil(330,430,1.15,{gantungan:false})}
+ <g transform="translate(640 650) scale(.9)" stroke="#0A1418" stroke-width="8"><path d="M20 140 Q26 70 100 68 Q174 70 180 140 Z" fill="#B21E30"/><path d="M10 50 Q4 30 30 22 L170 22 Q196 30 190 50 L172 58 Q164 42 146 42 L54 42 Q36 42 28 58 Z" fill="#B21E30"/></g>
+ <text id=stempel x="910" y="1110" text-anchor="end" font-family="M" font-size="46" fill="#FF8A2A" opacity=".9">10 12 2019</text></g></svg>`;
+$('bangkutset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g stroke="#0A1418" stroke-linejoin="round">
+ <rect x="80" y="1180" width="1040" height="70" rx="12" fill="#7A5434" stroke-width="12"/><rect x="80" y="1250" width="1040" height="34" fill="#5A3A22" stroke-width="8"/>
+ <path d="M140 1284 V1640 M1060 1284 V1640 M180 1284 V1600 M1020 1284 V1600" stroke-width="22"/>
+ <g transform="translate(600 900) scale(2.2)"><path d="M0 0 L12 150 Q42 162 72 150 L84 0 Z" fill="rgba(220,235,240,.22)" stroke-width="5"/>
+ <path d="M6 14 L12 150 Q42 162 72 150 L78 14 Z" fill="#8A3A1A" opacity=".92"/><path d="M6 14 H78" stroke="#C0602A" stroke-width="4"/>
+ <path class=uap d="M30 -10 q-14 -30 0 -60 q14 -30 0 -60 M54 -14 q-12 -26 0 -52" fill="none" stroke="#EDE6D6" stroke-width="4" opacity=".55"/></g>
+ <path d="M360 1170 q40 -14 80 0" fill="none" stroke="#3A2A1E" stroke-width="18"/></g>
+ <g transform="translate(400 1150) scale(.35)">${jam(0,0,100,0)}</g></svg>`;
+$('jamtset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#5A3A22"/>
+ ${[0,1,2,3,4,5].map(i=>`<path d="M-20 ${200+i*320} Q600 ${160+i*320} 1220 ${230+i*320}" stroke="#4A2E1A" stroke-width="10" fill="none"/>`).join('')}
+ <path d="M520 220 Q470 600 520 960 M680 220 Q730 600 680 960 M520 1500 Q470 1700 500 2040 M680 1500 Q730 1700 700 2040" fill="#2A2420" stroke="#0A1418" stroke-width="14"/>
+ <rect x="470" y="180" width="260" height="780" rx="40" fill="#2A2420" stroke="#0A1418" stroke-width="12"/><rect x="470" y="1450" width="260" height="620" rx="40" fill="#2A2420" stroke="#0A1418" stroke-width="12"/>
+ <circle cx="600" cy="1210" r="330" fill="#C9C2B0" stroke="#0A1418" stroke-width="16"/>${jam(600,1210,290,0)}
+ ${[0,1,2,3,4].map(i=>`<ellipse cx="${200+i*200}" cy="${650+(i%2)*900}" rx="16" ry="22" fill="#A9C8D4" opacity=".55"/>`).join('')}</svg>`;
 function gelKembar(t,geser,y0){let p=`M330 ${y0}`;for(let i=0;i<=60;i++){const x=330+i*11-geser;const a=Math.max(0,Math.sin(i*.37))*(.4+.6*Math.abs(Math.sin(i*.11)));p+=` L${x} ${y0+Math.sin(i*2.3)*a*60}`}return p}
 function bukuLog(sobek){return `<svg viewBox="0 0 1200 2040" width=1200 height=2040><g transform="translate(150 540) rotate(-3) scale(.86)">
  <rect x="0" y="0" width="1080" height="900" rx="18" fill="#6B4A2E" stroke="#0A1418" stroke-width="12"/>
@@ -511,6 +629,11 @@ function gambarAdegan(s,t,op){
  if(s.n=='radio'){$('skala').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*9)));$('jarumradio').setAttribute('transform',`translate(${sm(t,1.7)*40} 0)`);$('gantungan').setAttribute('transform',`rotate(${sm(t,2.2)*9} 640 300)`)}
 
  if(s.n=='rekamandua'){$('tglrek2').textContent=(D.teks&&D.teks.tglrek)||'';$('gel1').setAttribute('d',gelKembar(t,0,305));$('gel2').setAttribute('d',gelKembar(t,-312,525));$('rec2').setAttribute('opacity',(.5+.5*Math.sin(t*5))>.4?1:.2)}
+ if(s.n=='bangkuteh')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
+ if(s.n=='duaradionyala'){el.querySelectorAll('.skalak').forEach(e=>e.setAttribute('opacity',.6+.4*(.5+.5*Math.sin(t*9))));el.querySelectorAll('.gelnyala').forEach((g,i)=>g.setAttribute('opacity',.4+.6*(.5+.5*Math.sin(t*6+i))))}
+ if(s.n=='noseri'){$('garisseri').setAttribute('opacity',cl((t-s.a-.6)/.5));el.querySelectorAll('.angkaseri').forEach(e=>e.setAttribute('fill',(t-s.a)>.9?'#B21E30':'#2A2420'))}
+ if(s.n=='lapak'){$('namapenjual').setAttribute('fill',(t-s.a)>.8&&(.5+.5*Math.sin(t*4))>.3?'#B21E30':'#2A2420')}
+ if(s.n=='tamu'){$('kakek').style.transform=`translate(0,${Math.sin(t*1.1)*4}px)`}
  if(s.n=='jahesatu')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
  if(s.n=='rekaman'){$('tglrek').textContent=(D.teks&&D.teks.tglrek)||'';let p='M80 350';for(let i=0;i<=90;i++){const tt=t-(45-i)/30,m=nilai(D.mulut,tt)||{};const a=(m.a||0)*(m.s?1:.15)+.06;p+=` L${80+i*10.4} ${350+Math.sin(i*1.9+tt*13)*a*120}`}
    $('gelombang').setAttribute('d',p);$('rec').setAttribute('opacity',(.5+.5*Math.sin(t*5))>.4?1:.2);

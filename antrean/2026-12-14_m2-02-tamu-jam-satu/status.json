@@ -1,0 +1,54 @@
+{
+  "tahap": "produksi",
+  "id_usulan": "M2-02",
+  "judul": "Tamu jam satu membawa radio kembar, nomor serinya sama",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "teras & studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; lewat jam satu, hujan deras",
+  "rencana_tayang": "2026-12-14 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-10T18:40+08:00",
+      "siapa": "Ken",
+      "teks": "Produksi atas perintah Bos (chat 10 Des malam: 'lanjutkan produksi 2 konten berikutnya'): M2-02 dari kantor/usulan (disetujui). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 7.856/40.000."
+    },
+    {
+      "waktu": "2026-12-10T18:45+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari data/easter_egg.json alur_musim2."
+    },
+    {
+      "waktu": "2026-12-10T18:50+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md + rencana_marketing.md + unggah.json/paket_unggah.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-10T19:00+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (150 kata, H9 tanpa bisikan)."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T19:05+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  }
+}

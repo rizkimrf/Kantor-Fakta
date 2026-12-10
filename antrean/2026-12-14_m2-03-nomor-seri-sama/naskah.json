@@ -1,0 +1,172 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "musim": 2,
+ "bagian": "II 3/9",
+ "judul": "Radio tamu kami pernah dijual adikku yang hilang",
+ "latar": "studio & teras Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam yang sama, lewat jam satu, hujan",
+ "thumbnail_teks": "AKUN LAILA",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi's frightened face close-up lit by his laptop",
+ "easter_egg": {
+  "tanam": [
+   "II-E03 stempel tanggal oranye '10 12 2019' di foto iklan Lapak Loak = malam Laila hilang (log PT-07), tidak disebut — bayar II 6"
+  ],
+  "bayar": [
+   "II-E02 jam tangan kakek (ditanam II 2) tertinggal di bangku, berhenti di 01.13"
+  ]
+ },
+ "cliffhanger": "pengungkapan setengah: kedua radio memutar siaran besok malam, penyiarnya Ratih",
+ "menjawab_pertanyaan_lama": "II 2: radio kembar itu dari mana -> pernah dijual akun Laila tujuh tahun lalu",
+ "momen_hangat": "tidak ada (tidak wajib)",
+ "unsur_modern": "Lapak Loak (toko daring fiktif) di laptop Dodi",
+ "versi": 2,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Radio kakek itu pernah dijual adikku, tujuh tahun lalu.",
+   "suara": "Radio kakek itu pernah dijual adikku, tujuh tahun lalu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop screen showing a fictional marketplace LAPAK LOAK with one listing of a yellow pocket radio, seller 'laila', uploaded 7 years ago",
+   "shot": "lapak",
+   "teks_layar": "PENDENGAR TERAKHIR II · 3/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Aku Ratih, penyiar Radio Kentongan. Tadi seorang kakek datang membawa radio kembar milik Upik. Nomor serinya sama.",
+   "suara": "[nervous] Aku Ratih, penyiar Radio Kentongan. Tadi seorang kakek datang membawa radio kembar milik Upik. Nomor serinya sama.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 3,
+   "pembicara": "dodi",
+   "narasi": "Cek dulu, baru percaya. Kucari nomor seri itu di Lapak Loak.",
+   "suara": "[nervous] Cek dulu, baru percaya. Kucari nomor seri itu di Lapak Loak.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) at his laptop",
+   "shot": "dodi",
+   "teks_layar": ""
+  },
+  {
+   "no": 4,
+   "pembicara": "ratih",
+   "narasi": "Tapi cuma satu iklan yang muncul. Radio saku kuning, harganya tujuh puluh sembilan ribu, diunggah tujuh tahun lalu.",
+   "suara": "[nervous] Tapi cuma satu iklan yang muncul. Radio saku kuning, harganya tujuh puluh sembilan ribu, diunggah tujuh tahun lalu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop screen showing a fictional marketplace LAPAK LOAK with one listing of a yellow pocket radio, seller 'laila', uploaded 7 years ago",
+   "shot": "lapak",
+   "teks_layar": ""
+  },
+  {
+   "no": 5,
+   "pembicara": "ratih",
+   "narasi": "Nama penjualnya, Laila. Fotonya diambil di meja siaran ini.",
+   "suara": "[scared] Nama penjualnya, Laila. Fotonya diambil di meja siaran ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, zoom on the listing photo: the yellow radio on this studio's broadcast desk, ON AIR sign behind, orange date stamp 10 12 2019",
+   "shot": "lapakfoto",
+   "teks_layar": ""
+  },
+  {
+   "no": 6,
+   "pembicara": "dodi",
+   "narasi": "Akunnya masih ada. Terakhir aktif... nggak tercatat.",
+   "suara": "[nervous] Akunnya masih ada. Terakhir aktif... nggak tercatat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop screen showing a fictional marketplace LAPAK LOAK with one listing of a yellow pocket radio, seller 'laila', uploaded 7 years ago",
+   "shot": "lapak",
+   "teks_layar": ""
+  },
+  {
+   "no": 7,
+   "pembicara": "ratih",
+   "narasi": "Laila adikku. Dia hilang setelah menelepon studio ini.",
+   "suara": "[sad] Laila adikku. Dia hilang setelah menelepon studio ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 8,
+   "pembicara": "nek",
+   "narasi": "Jangan sentuh radio orang itu, Nak. Pamali.",
+   "suara": "[nervous] Jangan sentuh radio orang itu, Nak. Pamali.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) inside the studio turning her face away",
+   "shot": "nekstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Nek Ijah memalingkan muka, padahal biasanya dia paling penasaran. Tangannya gemetar.",
+   "suara": "[nervous] Nek Ijah memalingkan muka, padahal biasanya dia paling penasaran. Tangannya gemetar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) inside the studio turning her face away",
+   "shot": "nekstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 10,
+   "pembicara": "ratih",
+   "narasi": "Waktu aku menoleh ke teras, bangku kakek itu sudah kosong.",
+   "suara": "[scared] Waktu aku menoleh ke teras, bangku kakek itu sudah kosong.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, an empty wooden bench on the rainy porch, one full glass of steaming tea and a wristwatch left beside it",
+   "shot": "bangkuteh",
+   "teks_layar": ""
+  },
+  {
+   "no": 11,
+   "pembicara": "ratih",
+   "narasi": "Tehnya masih penuh, masih mengepul. Di sebelahnya, jam tangannya tertinggal.",
+   "suara": "[nervous] Tehnya masih penuh, masih mengepul. Di sebelahnya, jam tangannya tertinggal.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, an empty wooden bench on the rainy porch, one full glass of steaming tea and a wristwatch left beside it",
+   "shot": "bangkuteh",
+   "teks_layar": ""
+  },
+  {
+   "no": 12,
+   "pembicara": "ratih",
+   "narasi": "Jarumnya berhenti di satu lewat tiga belas.",
+   "suara": "[scared] Jarumnya berhenti di satu lewat tiga belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the abandoned wristwatch on the wet bench, hands stopped at 01:13",
+   "shot": "jamtangan",
+   "teks_layar": ""
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Hujan masih deras. Tapi nggak ada jejak kaki di teras.",
+   "suara": "[nervous] Hujan masih deras. Tapi nggak ada jejak kaki di teras.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the empty rain-soaked porch floor with no footprints at all",
+   "shot": "tamukaki2",
+   "teks_layar": ""
+  },
+  {
+   "no": 14,
+   "pembicara": "dodi",
+   "narasi": "Rat! Dua radio itu nyala sendiri!",
+   "suara": "[shouting] Rat! Dua radio itu nyala sendiri!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, both yellow pocket radios switched on by themselves, dial lights glowing, sound waves",
+   "shot": "duaradionyala",
+   "teks_layar": ""
+  },
+  {
+   "no": 15,
+   "pembicara": "ratih",
+   "narasi": "Keduanya memutar siaran yang sama, bersamaan. Suaraku sendiri, menyebut tanggal besok.",
+   "suara": "[scared] Keduanya memutar siaran yang sama, bersamaan. Suaraku sendiri, menyebut tanggal besok.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, both yellow pocket radios switched on by themselves, dial lights glowing, sound waves",
+   "shot": "duaradionyala",
+   "teks_layar": "",
+   "jeda": true
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Penyiarnya aku. Siarannya... besok malam.",
+   "suara": "[trembling] Penyiarnya aku. Siarannya... besok malam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  }
+ ]
+}

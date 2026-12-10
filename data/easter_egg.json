@@ -187,6 +187,12 @@
    "bagian": "Pendengar Terakhir 9 (finale Musim 1)",
    "isi": "Penelepon 01.13 = Laila (terpilih 2019), menjaga siaran 'biar nggak ada lagi yang dijemput'. Nek Ijah yang bersenandung di rekaman 2019 dan ada di studio saat Laila pergi. Laila: 'Yang dipilih tahun ini... bukan Kakak.'",
    "catatan": "Musim 2 wajib menjelaskan: suara yang menjawab Laila di rekaman 2019 (B7) = suara Laila sendiri dari siaran yang belum disiarkan (aturan radio Musim 2). 01.14 tetap untuk II 9."
+  },
+  {
+   "tanggal": "2026-12-10",
+   "bagian": "Pendengar Terakhir II 2–3",
+   "isi": "Tamu = kakek berpeci, mengaku tukang servis radio & bekas pegawai kantor pos (gedung studio); bajunya & sepatunya kering di bawah hujan; radio kembar bernomor seri 790113 'dititipkan tahun tujuh sembilan'. Radio itu pernah diiklankan akun 'laila' di Lapak Loak (fiktif) 7 th lalu, foto di meja siaran studio. Kakek lenyap dari bangku teras tanpa jejak kaki; teh masih mengepul; jam tangannya tertinggal (01.13). Kedua radio menyala & memutar siaran besok malam dengan suara Ratih.",
+   "catatan": "Kakek belum diberi nama. Jangan dijelaskan siapa dia sebelum II 5 (gantungan = milik penyiar pertama). Radio kakek: benang merah putus tanpa gantungan (gambar)."
   }
  ],
  "telur_musim2": [
@@ -198,6 +204,25 @@
    "status": "ditanam",
    "ditanam_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
    "catatan": "Hanya gambar (layar rekaman). Bayar II 4 'Siaran Besok'."
+  },
+  {
+   "id": "II-E02",
+   "isi": "jam tangan kakek tamu berhenti di 01.13 (adegan tangan memegang radio)",
+   "tanam": "II 2",
+   "bayar": "II 3",
+   "status": "dibayar",
+   "ditanam_di": "2026-12-14_m2-02-tamu-jam-satu",
+   "dibayar_di": "2026-12-14_m2-03-nomor-seri-sama",
+   "catatan": "II 2 hanya gambar; II 3 jam tangan tertinggal di bangku teras, disebut 'berhenti di satu lewat tiga belas'."
+  },
+  {
+   "id": "II-E03",
+   "isi": "stempel tanggal oranye '10 12 2019' di foto iklan Lapak Loak (akun laila) = malam Laila hilang (log PT-07)",
+   "tanam": "II 3",
+   "bayar": "II 6",
+   "status": "ditanam",
+   "ditanam_di": "2026-12-14_m2-03-nomor-seri-sama",
+   "catatan": "Hanya gambar, tidak disebut. Nomor seri kedua radio 790113 (79 + 01.13), harga iklan Rp 79.000 — detail latar, tidak dijelaskan."
   }
  ]
 }
