@@ -18,3 +18,6 @@ Ringkas: pembuka Musim 2 — jam akhirnya jalan lewat 01.13; radio saku Upik men
 | 9 Teks & suara | ✓ | Subtitle zona aman cetakan, chip warna per tokoh, -14,2 LUFS. |
 | 10 Kemasan | ✓ | Judul 49 huruf tanpa nomor seri; sampul wajah + 2 kata; komentar tersemat di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.**
+
+## Revisi setelah QC Dimas (REVISI ke-1)
+Baris 3 kini "Malam ini jam dinding jalan terus. Lewat satu tiga belas, nggak berhenti lagi." (tidak bertabrakan dgn PT-07); tanggal rekaman 12-12-2026; layar laptop = dua gelombang RADIO UPIK/RATIH +3 DETIK (adegan baru `rekamandua`); close-up satu gelas jahe (`jahesatu`). Render baru 60,9 dtk, cek_mulus/cek_video/cek_standar LULUS, -14,3 LUFS. Rubrik tetap 10/10. QC ulang Dimas: PASS.

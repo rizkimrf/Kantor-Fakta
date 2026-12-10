@@ -1,18 +1,19 @@
-KEPUTUSAN: REVISI
-SHA256: 3bcbb61eb453f63beb21ef66dc491d48c9b9ea6bb910ca1ba0581834fe20028c (render ini tidak lulus; render ulang = QC ulang)
-KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC Dimas 10 Des 2026, audit pertama (REVISI ke-1) · fiksi Pendengar Terakhir II 1/9, tanpa klaim fakta
-Bukti (dicek sendiri): cek_video LULUS (61,4 dtk, 15,2 MB) · cek_mulus LULUS · cek_standar LULUS (151 kata, H9 0 bisik) · 1080x1920 30 fps, 1841 frame · cropdetect 1839/1839 crop=1080:1920 · blackdetect/freezedetect/silencedetect bersih · -14,2 LUFS, LRA 2,5 · suara mulai 0,10 dtk. Frame: 0–3 dtk (4 fps), lembar tiap 3 dtk, 37–43 & 54–60 dtk (2 fps), zoom jam/layar rekaman, sampul.
+KEPUTUSAN: PASS
+SHA256: 4293eef0470c9fcffd3e875749184d3f82e911d5a8d66cca4265dcbf3105589b (PASS hanya untuk render ini; render ulang = QC ulang · hash REVISI ke-1 3bcbb61e… gugur)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC ulang Dimas 10 Des 2026 setelah REVISI ke-1 · fiksi Pendengar Terakhir II 1/9, tanpa klaim fakta
+Bukti render baru (dicek sendiri): cek_video LULUS (60,9 dtk, 14,8 MB) · cek_mulus LULUS · cek_standar LULUS · 1080x1920 30 fps, 1827 frame · cropdetect 1825/1825 crop=1080:1920 · blackdetect/freezedetect/silencedetect bersih · -14,3 LUFS, LRA 2,5 · suara mulai 0,10 dtk. Frame: 0–3 dtk (4 fps), lembar tiap 3 dtk, 9,5–15,5 · 24–27 · 31–37 dtk (2–4 fps), zoom layar rekaman.
 | Rubrik | Nilai | Bukti |
 |---|---|---|
 | 1 Hook suara · 2 Hook gambar | ✓ ✓ | Ratih 9 kata, tanpa bisik, mulai 0,10 dtk · frame 0 wajah Ratih + "Radio" besar; 1,2 dtk radio saku |
 | 3 Berdiri sendiri · 4 Kejelasan | ✓ ✓ | baris 2 rekap ganjil (adik hilang 7 th menelepon semalam) · H9 LULUS |
-| 5 Pencerita · 6 Taruhan & tanjakan | ✓ ✓ | Ratih + Upik + Dodi · taruhan di kalimat 1; radio mendahului → ramal telepon → bicara sendiri → ketukan; momen jahe 14,9–18,5 dtk (bukan ±10–12 seperti di review), di ambang, sebelum tanjakan |
-| 7 Puncak · 8 Tempo gambar | ✓ ✗ | ramalan "tamu" terbukti, penutup jelas · 20 adegan/61 dtk ≈ 20/mnt, TAPI wedang jahe tanpa close-up & layar rekaman tidak memperagakan "dua gelombang, radio 3 dtk lebih dulu" |
-| 9 Teks & suara · 10 Kemasan | ✓ ✓ | subtitle zona cetakan, chip per tokoh, -14,2 LUFS · judul 49 huruf; sampul wajah Upik + SUARAKU SENDIRI; komentar tersemat di dalam cerita |
-**RUBRIK 9/10 + kanon bertabrakan.** Jam close-up 01.13 (detik bergerak), 01.14 tidak tampil; A1–A5 tidak ada (tanpa gelas/kursi kelima). Ramah iklan, Upik aman, SUARA PUBLIK bersih, untuk_anak false, label_ai true. CQS (diagnostik): akurasi/kanon 13/20 · ide 14/15 · naskah 20/25 · visual 14/20 · kemasan 13/15 · teknis 5/5.
-Temuan wajib:
-1. 9,9–14,8 dtk "Malam ini jam dinding akhirnya jalan… untuk pertama kalinya" bertabrakan dengan PT-07 (disetujui) baris 1 "Jarum jam studio lewat dari satu tiga belas. Baru kali ini." + alur 7 buku besar. Ganti 1 baris Ratih, mis. "Malam ini jam dinding jalan terus. Lewat satu tiga belas, nggak berhenti lagi." (±80 karakter kredit) — atau Ken memastikan PT-07 v2 membuang jam bergerak dan mengubah alur 7. (Putri + Kiki; Ken putuskan)
-2. II-E01 salah hari: malam PT-07–09 = 10 Des 2026 (log "hari ini, tapi tujuh tahun lalu" = 10 DES 2019), jadi 01.13 malam berikutnya = 11-12-2026 = HARI INI, bukan besok. Ganti tglrek → 12-12-2026 + perbarui buku besar. (Kiki, Ken)
-3. 33,6–38,1 dtk: layar menampilkan SATU gelombang + "TELEPON 00:01:13 / REKAMAN 00:01:13" (layar log PT-07) padahal narasi "dua gelombang kembar, radio selalu lebih dulu tiga detik". Gambar dua gelombang kembar berlabel RADIO dan RATIH bergeser 3 dtk. (Kiki)
-4. 14,9–18,5 dtk: "wedang jahe" disebut tanpa close-up (Standar Mutu 4). Tambah close-up SATU gelas wedang jahe di tangan Nek Ijah — jangan deretan gelas (A2). (Kiki)
-Catatan: 48,2–50,5 dtk "Dan malam ini, studio kedatangan tamu." berchip KAK RATIH tanpa filter speaker — inti puncak bisa terdengar seperti narasi biasa; sekalian render: chip "RADIO UPIK" + filter speaker (tanpa kredit). Close-up radio & sampul berlatar fasad luar kantor pos padahal adegan di dalam studio (Kiki, cetakan). Temuan 2–4 = render gambar saja; hanya temuan 1 memakai kredit.
+| 5 Pencerita · 6 Taruhan & tanjakan | ✓ ✓ | Ratih + Upik + Dodi · taruhan di kalimat 1; radio mendahului → ramal telepon → bicara sendiri → ketukan; momen jahe 14,3–17,8 dtk sebelum tanjakan (Upik 17,9) |
+| 7 Puncak · 8 Tempo gambar | ✓ ✓ | ramalan "tamu" terbukti, penutup jelas · 21 adegan/61 dtk ≈ 21/mnt; close-up radio, jam, satu gelas jahe, laptop, layar dua gelombang, telepon, pintu |
+| 9 Teks & suara · 10 Kemasan | ✓ ✓ | subtitle zona cetakan, chip per tokoh, -14,3 LUFS · judul 49 huruf; sampul wajah Upik + SUARAKU SENDIRI; komentar tersemat di dalam cerita |
+**RUBRIK 10/10.** Temuan wajib REVISI ke-1 — SEMUA BERES:
+1. 10,1–14,3 dtk "Malam ini jam dinding jalan terus. Lewat satu tiga belas, nggak berhenti lagi." — tidak lagi bertabrakan dengan PT-07; jarum detik bergerak, jam tetap 01.13 (01.14 tidak tampil) ✔
+2. Layar rekaman 12-12-2026 (besok) + buku besar II-E01 diperbarui ✔
+3. 31,5–37,5 dtk layar baru: gelombang RADIO UPIK & RATIH kembar, bergeser, panah "+3 DETIK" — cocok narasi ✔
+4. 14,3–15,5 dtk close-up SATU gelas wedang jahe (tanpa deretan gelas, A2 aman) ✔
+A1–A5 tidak disinggung/ditampilkan · ramah iklan, Upik aman · SUARA PUBLIK bersih · untuk_anak false · label_ai true.
+CQS (diagnostik, BUKAN syarat lulus): akurasi/kanon 18/20 · ide 14/15 · naskah 21/25 · visual 17/20 · kemasan 13/15 · teknis 5/5.
+Catatan (tidak menghalangi PASS): chip RADIO UPIK di 50,5–52,7 dtk tidak dikerjakan (keputusan Ken, diterima — baris sebelumnya menjelaskan). Gelombang RATIH sedikit keluar dari tepi kanan panel layar (31–37 dtk) & close-up radio masih berlatar fasad luar — rapikan di cetakan (Kiki). aset_manifest.md belum ada (Ken).
