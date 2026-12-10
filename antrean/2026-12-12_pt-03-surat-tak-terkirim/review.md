@@ -19,3 +19,5 @@ Ringkas: Ratih membuka dengan surat yang dikirim sebelum radio ada → Nek Ijah:
 | 9 Teks & suara | ✓ | Subtitle cetakan y 1110, maks 3 baris di dalam kotak (cek 45,6 dtk), chip warna per tokoh, kata kunci oranye; -14,1 LUFS. |
 | 10 Kemasan | ✓ | Judul 56 huruf tanpa nomor seri; sampul wajah Ratih kaget + "SEBELUM RADIONYA ADA · 101,3 FM" (tidak membocorkan cap pos); komentar tersemat kalimat Ratih di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.** SHA256 final.mp4: b11461783ab7bc378d0bb0460484e50bd9f89d5364bbbabf41db2ca9b13c01de
+
+**Revisi QC (putaran 2, tanpa kredit):** Dimas REVISI — subtitle 3 baris di 5 titik (baris ke-3 ±y 1380, area UI Shorts). Cetakan kini memotong kotak subtitle juga per panjang (maks 46 huruf ≈ 2 baris). Render ulang: cek_mulus/cek_video/cek_standar LULUS; bukti `_kerja/bukti/sub_revisi.jpg`. SHA256 baru: c380d19bbf860e478b6e5d7c4c7c35180060b30ce01b60ac09c3887205fecdbe. Rubrik tetap 10/10.
