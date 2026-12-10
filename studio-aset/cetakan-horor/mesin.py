@@ -223,12 +223,12 @@ def riser(dur=2.5):
     c = c * (1 + .4 * np.sin(2 * np.pi * (4 + 10 * x / dur) * x))           # tremolo makin rapat
     s = c / 5 * e + bp(rng.standard_normal(n), 2000, 8000) * e * .35
     return s * np.minimum(1, (dur - x) / .04)
-def detak(n_=4, jarak=.62, g=1.0):
+def detak(n_=4, jarak=.62, g=1.0, ser=.012):
     out = np.zeros(int((n_ * jarak + .5) * SR))
     for k in range(n_):
         for dt, gg in ((0, 1), (.2, .7)):
             m = int(.25 * SR); x = np.arange(m) / SR
-            d = np.sin(2 * np.pi * 52 * x) * np.exp(-x / .07) * (1 - np.exp(-x / .012))  # serangan 12 ms (PT-07: 4 ms terbaca "audio terpotong kasar" di latar sepi)
+            d = np.sin(2 * np.pi * 52 * x) * np.exp(-x / .07) * (1 - np.exp(-x / ser))  # serangan 12 ms (PT-07: 4 ms terbaca "audio terpotong kasar" di latar sepi)
             i0 = int((k * jarak * (1 - .05 * k) + dt) * SR); out[i0:i0 + m] += d * gg * g
     return out
 def jarum_tik(n_=2):
@@ -283,7 +283,7 @@ for E in LIN.get("sfx", []):
     elif j == "dentum": add(dentum(E.get("ekor", 2.2)), t0, .55 * g)
     elif j == "statis": add(statis_suara(E.get("dur", .35)), t0, .16 * g, pan=rng.uniform(-.5, .5))
     elif j == "riser": d = E.get("dur", 2.5); add(riser(d), t0 - d, .22 * g)
-    elif j == "detak": add(detak(E.get("n", 4), E.get("jarak", .62)), t0, .7 * g)
+    elif j == "detak": add(detak(E.get("n", 4), E.get("jarak", .62), ser=E.get("serang", .012)), t0, .7 * g)  # 10 Des: "serang" per SFX bila detak jatuh di jeda sepi
     elif j == "jarum": add(jarum_tik(int(E.get("dur", 2))), t0, .35 * g, pan=-.3)
     elif j == "gores":   # goresan logam di kayu (PT-08): 3 gesekan pendek, serangan halus
         out = np.zeros(int(2.8 * SR))
