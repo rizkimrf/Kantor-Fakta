@@ -150,6 +150,11 @@
    ],
    "potong": [
     {
+     "kata": 7,
+     "adegan": "radio",
+     "gerak": "dorong"
+    },
+    {
      "kata": 14,
      "adegan": "pintu",
      "gerak": "dorong"
@@ -193,6 +198,13 @@
    "kunci": [
     1,
     2
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "duaradio",
+     "gerak": "dorong"
+    }
    ]
   },
   {
@@ -351,6 +363,13 @@
    "kunci": [
     3,
     4
+   ],
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "tamutangan",
+     "gerak": "dorong"
+    }
    ]
   }
  ]

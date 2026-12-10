@@ -313,6 +313,7 @@ $('jahe1set').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><el
 
 // ---------- M2-02/M2-03 (Kiki, 10 Des) ----------
 function radioKecil(x,y,s,o={}){const sk=o.nyala?'#FFB347':'#7A5A2A';return `<g transform="translate(${x} ${y}) scale(${s})" stroke="#0A1418" stroke-linejoin="round">
+ <path d="M195 4 l62 -58" stroke-width="7" stroke-linecap="round"/><circle cx="257" cy="-54" r="7" fill="#3A3A44" stroke-width="4"/>
  <rect x="0" y="0" width="260" height="350" rx="30" fill="#F2C14E" stroke-width="9"/><rect x="30" y="30" width="200" height="70" rx="8" fill="#2A2A2A" stroke-width="6"/>
  <rect class=skalak x="38" y="38" width="184" height="54" rx="6" fill="${sk}"/>${[0,1,2,3,4,5].map(i=>`<line x1="${55+i*30}" y1="44" x2="${55+i*30}" y2="${i%2?62:72}" stroke-width="3"/>`).join('')}
  <line x1="${o.jarum||130}" y1="36" x2="${o.jarum||130}" y2="94" stroke="#D7263D" stroke-width="5"/>
@@ -343,7 +344,7 @@ function kakekSVG(){return `<svg viewBox="0 0 700 1500"><g stroke="#0A1418" stro
  </g></svg>`}
 $('tamuset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="position:absolute;inset:0"><rect x="-20" y="1560" width="1240" height="520" fill="#2A2C2E"/>
  ${[0,1,2,3,4,5].map(i=>`<ellipse cx="${120+i*200}" cy="${1700+(i%2)*120}" rx="${90+(i%3)*20}" ry="16" fill="#5A7A88" opacity=".45"/>`).join('')}</svg>
- <div id=kakek style="position:absolute;left:250px;top:330px;width:700px">${kakekSVG()}</div>`;
+ <div id=kakek style="position:absolute;left:250px;top:210px;width:700px">${kakekSVG()}</div>`;
 $('tamutset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
  ${radioKecil(250,230,1.6,{putus:true})}
  <g transform="translate(-170 0)"><g stroke="#0A1418" stroke-linejoin="round" stroke-linecap="round">
