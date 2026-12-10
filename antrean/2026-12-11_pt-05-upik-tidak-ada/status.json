@@ -1,11 +1,11 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "PT-05",
   "judul": "Jam satu kurang lima, Upik hilang dari studio terkunci",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "latar": "warung Nek Ijah depan studio Radio Kentongan, jam satu kurang lima",
-  "rencana_tayang": "2026-12-10 19:30 WITA",
+  "rencana_tayang": "2026-12-11 18:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "riwayat": [
@@ -91,6 +91,30 @@
       "waktu": "2026-12-10T14:20+08:00",
       "siapa": "Ken",
       "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+    },
+    {
+      "waktu": "2026-12-10T15:05+08:00",
+      "siapa": "Kiki",
+      "teks": "v2: suara ulang penuh 1.215 huruf (632 kredit); render cetakan (subtitle maks 2 baris) 63,2 dtk; semua cek LULUS putaran pertama."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:05+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T15:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (cc48c205…dc33256 cc48c205…dc33), rubrik 10/10, tanpa temuan wajib."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:05+08:00",
+      "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
     }
   ],
   "terbit": {
@@ -107,8 +131,8 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "6b1b689472aed50ebb391450d342ba20",
-  "thumb_asset_id": "e211a68007ce9562ac82624b2ed49268",
+  "video_asset_id": "278c5c95cc306c5e7cde61f8f94897ce",
+  "thumb_asset_id": "7cdeac46b656c40f81f82c3583544854",
   "versi": 2,
   "kerja_ulang": {
     "tanggal": "2026-12-10",

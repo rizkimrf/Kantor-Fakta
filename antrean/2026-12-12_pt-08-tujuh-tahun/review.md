@@ -19,3 +19,5 @@ Ringkas: Goresan angka di kursi siaran bertambah sendiri (20→202→2026) → j
 | 9 Teks & suara | ✓ | Subtitle cetakan y 1110, maks 2 baris (cetakan baru 46 huruf/kotak), chip warna per tokoh, kata kunci oranye; -14.2 LUFS. |
 | 10 Kemasan | ✓ | Judul 43 huruf tanpa nomor seri; sampul wajah/close-up + "GILIRAN TAHUN INI · 101,3 FM" (tidak membocorkan puncak); komentar tersemat kalimat Ratih di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.** SHA256 final.mp4: 15c47b650b4049390813dc843a10f762b57795d4f548a186e54fa5ba89904d43
+
+**Revisi QC (putaran 2, tanpa kredit):** Dimas REVISI 9/10 (hook gambar: wajah Nek Ijah saat suara Ratih). Linimasa baris 1: adegan nekstudio → ratih (takut), potongan kursigores tetap. Frame 0 = wajah Ratih takut + "Kursi siaranku". Jadwal status disamakan: 12 Des 19.30. cek_mulus/cek_video/cek_standar LULUS. SHA256 baru: b6fa9efef13d80d4b22f89ec8354e9e90c9660c8d6e9fd57b611d3e7df0d4627

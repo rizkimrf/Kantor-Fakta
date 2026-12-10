@@ -19,3 +19,5 @@ Ringkas: Jam studio yang mati di 01.13 berjalan sendiri → sobekan log 'LOG TEL
 | 9 Teks & suara | ✓ | Subtitle cetakan y 1110, maks 2 baris (cetakan baru 46 huruf/kotak), chip warna per tokoh, kata kunci oranye; -14.0 LUFS. |
 | 10 Kemasan | ✓ | Judul 47 huruf tanpa nomor seri; sampul wajah/close-up + "ADA YANG DIJEMPUT · 101,3 FM" (tidak membocorkan puncak); komentar tersemat kalimat Ratih di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.** SHA256 final.mp4: b1cc889b5ede368ebcc3295ddb750995b2bfeb17ce19b3e43ccb600f74156a9e
+
+Catatan rubrik 1 (dari QC Dimas): baris 1 berisi 14 kata (2 kalimat); kalimat hook "Jam studio kami macet di satu lewat tiga belas." = 9 kata, selesai ±2 dtk. Ken membaca butir 1 per kalimat (sama dengan cek_standar U2). Naskah tidak diubah sesuai perintah Bos; ditandai untuk keputusan Bos bila aturan dimaksud per baris.

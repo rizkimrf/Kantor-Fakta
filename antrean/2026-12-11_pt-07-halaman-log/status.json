@@ -1,11 +1,11 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "PT-07",
   "judul": "Jam mati di studio kami jalan sendiri malam ini",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "latar": "studio Radio Kentongan di gedung bekas kantor pos, lewat jam satu malam",
-  "rencana_tayang": "2026-12-11 19:30 WITA",
+  "rencana_tayang": "2026-12-12 18:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "riwayat": [
@@ -97,6 +97,30 @@
       "waktu": "2026-12-10T14:20+08:00",
       "siapa": "Ken",
       "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+    },
+    {
+      "waktu": "2026-12-10T15:05+08:00",
+      "siapa": "Kiki",
+      "teks": "v2: suara ulang penuh; render 64,6 dtk. 'Audio terpotong' 4,67 dtk = denyut SFX detak di jeda sepi → serangan detak 30 ms (3 render; 2 percobaan awal salah diagnosis, dikembalikan). Semua cek LULUS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:05+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T15:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (b1cc889b…6a9e256 b1cc889b…6a9e), rubrik 10/10 (butir 1 dibaca per kalimat: kalimat pembuka 9 kata), tanpa temuan wajib."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:05+08:00",
+      "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
     }
   ],
   "terbit": {
@@ -113,8 +137,8 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "86b726109a84bc84258618ba202f6884",
-  "thumb_asset_id": "38c43791f8dfcaa39c556be712379a58",
+  "video_asset_id": "e7cc068c10a36966265b6c19cfa2ea7c",
+  "thumb_asset_id": "a7d4b72e2a2f3602a842a3f6ac590788",
   "versi": 2,
   "kerja_ulang": {
     "tanggal": "2026-12-10",

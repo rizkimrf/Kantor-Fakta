@@ -1,0 +1,20 @@
+KEPUTUSAN: PASS
+SHA256: b1cc889b5ede368ebcc3295ddb750995b2bfeb17ce19b3e43ccb600f74156a9e (render v2, SFX detak `serang: 0.03`; render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC Dimas 10 Des 2026 · fiksi Pendengar Terakhir 7/9, tanpa klaim fakta
+Bukti (dicek sendiri): cek_video LULUS (64,6 dtk, 16,3 MB) · cek_mulus LULUS · cek_standar LULUS (U2 kalimat 1 = 9 kata, H8 10 tag, H9 0 bisikan) · 1080x1920 30 fps, 1939 frame · cropdetect 1937/1937 crop=1080:1920 · blackdetect/freezedetect/silencedetect (-50 dB, 0,5 dtk) bersih · -14,0 LUFS, LRA 2,8 · suara mulai 0,0 dtk (tanpa hening < -35 dB di 2 dtk awal) · pindai baris subtitle ke-3 (4 fps, seluruh video): 0 kemunculan selain tagline outro 63,8 dtk · lembar 0–3 dtk (4 fps), tiap 3 dtk penuh, 30–54 dtk tiap 1 dtk, frame akhir, thumbnail.png. Audio tidak diputar.
+| Rubrik | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara · 2 Hook gambar | ✓ ✓ | Ratih, tanpa bisik, mulai 0,0 dtk; kalimat 1 "Jam studio kami macet di satu lewat tiga belas." 9 kata (selesai ±2 dtk), baris 1 total 14 kata (lihat catatan 1) · frame 0 wajah Ratih cemas dekat + ON AIR + subtitle sejak frame 0; ±2,8 dtk close-up jam |
+| 3 Berdiri sendiri · 4 Kejelasan | ✓ ✓ | rekap jam macet 01.13 + keganjilan "jarumnya jalan sendiri" paham tanpa bagian lain · H9 LULUS, 0 bisikan; penutup Penelepon [flat] volume normal |
+| 5 Pencerita · 6 Taruhan & tanjakan | ✓ ✓ | Ratih menuntun; 3 suara (Ratih/Nek Ijah/Penelepon; Dodi & Upik hanya tampil/disebut) · taruhan ±12 dtk (pamali "ada yang mau dijemput"); jam jalan → log 10 DES 2019 01.13 LAILA → Laila adikku → rekaman tak pernah disimpan → senandung → Penelepon menjawab; tanpa selingan lucu |
+| 7 Puncak · 8 Tempo gambar | ✓ ✓ | jawaban Bagian 2 (isi sobekan log = telepon Laila) + kejutan: Penelepon 01.13 ada di rekaman 2019, [scared] · ±22 adegan/64,6 dtk (±20/menit); close-up jam, sobekan log, foto peresmian, radio saku kuning, layar rekaman 10-12-2019, goresan kursi, telepon merah |
+| 9 Teks & suara · 10 Kemasan | ✓ ✓ | subtitle mulai y≈1110, maks 2 baris, chip warna per tokoh (KAK RATIH oranye, NEK IJAH hijau, PENELEPON merah), kata kunci oranye; -14,0 LUFS · judul 47 huruf tanpa nomor seri; sampul wajah Ratih + "ADA YANG DIJEMPUT" (3 kata, tidak membocorkan puncak); komentar tersemat kalimat Ratih di dalam cerita |
+**RUBRIK 10/10 (dinilai ulang mandiri).** Kanon: log & rekaman 10 DES 2019 cocok PT-04 ("Sepuluh Desember") & PT-08 (2019 tahun Laila hilang; goresan 1998/2005/2012/2019 + 1984 samar = siklus 7 th); foto peresmian & "nenek yang di foto" cocok PT-06; senandung (E09) dibayar PT-09. "Suara yang menjawab Laila = Penelepon" vs PT-09 "Penelepon = Laila": sudah tercatat di data/easter_egg.json sebagai benang Musim 2 (suara Laila dari siaran yang belum disiarkan) — bukan cacat, tetapi WAJIB dibayar. unggah.json: SUARA PUBLIK bersih semua platform; "Cerita fiksi. Semua tokoh dan kejadian rekaan." di semua platform; untuk_anak false; label_ai & label_konten_ai true. Hantu hanya siluet merah Penelepon; tanpa darah.
+CQS (diagnostik, BUKAN syarat lulus): akurasi/kanon 17/20 (benang suara 2019 menunggu M2) · ide 13/15 (tiga egg dibayar sekaligus) · naskah 21/25 (padat, hook dua kalimat) · visual 16/20 (close-up lengkap; jarum pendek jam lebih dekat ke 2 dari 1) · kemasan 13/15 · teknis 5/5.
+Temuan wajib: tidak ada.
+Catatan (tidak menghalangi PASS):
+1. Rubrik 1 menyebut "baris 1 ≤ 12 kata", cek_standar U2 mengukur kalimat 1. Baris 1 PT-07 = 14 kata (kalimat 1 = 9). Dinilai lulus menurut U2 & tujuan hook (paham ≤ 2 dtk); Ken samakan bunyi aturan agar audit berikut tidak ambigu. (Ken)
+2. status.json rencana_tayang "2026-12-11 19:30" bentrok dengan PT-06 (unggah.json PT-06 juga 11 Des 19.30); unggah.json PT-07 "2026-12-12 18:30" — samakan. (Rudi/Ken)
+3. Jarum jam close-up (±2,8–9 dtk) & sampul: jarum pendek menunjuk dekat angka 2, bukan tepat lewat 1 → di layar terbaca mendekati 02.13. Perbaiki di cetakan berikutnya. (Kiki)
+4. "Baterainya sudah dicopot" (±5 dtk) tanpa close-up baterai/jam terbuka; gambar Dodi + laptop. (Kiki, cetakan berikutnya)
+5. aset_manifest.md belum ada di folder. (Ken)

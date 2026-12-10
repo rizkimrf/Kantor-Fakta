@@ -19,3 +19,5 @@ Ringkas: Suara Upik dari bawah lantai → pintu kayu di bawah karpet, gembok kar
 | 9 Teks & suara | ✓ | Subtitle cetakan y 1110, maks 2 baris (cetakan baru 46 huruf/kotak), chip warna per tokoh, kata kunci oranye; -14.0 LUFS. |
 | 10 Kemasan | ✓ | Judul 47 huruf tanpa nomor seri; sampul wajah/close-up + "FOTO 1979 · 101,3 FM" (tidak membocorkan puncak); komentar tersemat kalimat Ratih di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.** SHA256 final.mp4: a57afdad9d5d1400591e01c64e9f3fe3dde116ed2a3357114394506e9bed29be
+
+**Revisi QC (putaran 2, tanpa kredit):** Dimas REVISI 8/10 — "1979" di lentera (±29–32 dtk) & plakat foto (±25–35 dtk) tertutup chip/subtitle. Cetakan: lentera digeser 260 px ke atas, foto peresmian 280 px ke atas (zoom wajah disesuaikan). Bukti `_kerja/bukti/q.jpg` (27 · 30,5 · 39 dtk): 1979 terbaca di keduanya. cek_mulus/cek_video/cek_standar LULUS. SHA256 baru: adc05f3f35d9b0d03debe6fedd41335b829c106350c3a7665379327c4e11d197
