@@ -7,7 +7,7 @@
   "latar": "gedung bekas kantor pos, gudang belakang, malam hujan",
   "rencana_tayang": "2026-12-09 19:30 WITA",
   "catatan_bos": "",
-  "masalah": "Produksi ulang v2 tertunda (sesi 08.45 WITA 10 Des): ELEVENLABS_API_KEY tidak terbaca di environment cloud, API menolak (needs_authorization). Suara v2 belum dibuat. Versi 1 (disetujui Bos) tetap tersedia di Kantor Visual untuk slot malam ini.",
+  "masalah": null,
   "riwayat": [
     {
       "waktu": "2026-12-06T18:25+08:00",

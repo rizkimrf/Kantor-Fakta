@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "PT-04",
   "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
   "format_resep": "pendengar-terakhir",
@@ -7,7 +7,7 @@
   "latar": "studio Radio Kentongan (gedung bekas kantor pos), lewat tengah malam",
   "rencana_tayang": "2026-12-10 18:30 WITA",
   "catatan_bos": "",
-  "masalah": "Produksi ulang v2 tertunda (sesi 08.45 WITA 10 Des): ELEVENLABS_API_KEY tidak terbaca di environment cloud, API menolak (needs_authorization). Suara v2 belum dibuat. Versi 1 (disetujui Bos) tetap tersedia di Kantor Visual untuk slot malam ini.",
+  "masalah": null,
   "riwayat": [
     {
       "waktu": "2026-12-07T09:50+08:00",
@@ -111,6 +111,30 @@
       "waktu": "2026-12-10T08:58+08:00",
       "siapa": "Ken",
       "teks": "Langkah a (suara.py) tidak bisa dijalankan: kunci ElevenLabs tidak ada di sesi ini. Tidak ada kredit terpakai. Bos dikabari; dicoba lagi 11.30 & 15.30 WITA, lalu cadangan v1 bila tetap gagal."
+    },
+    {
+      "waktu": "2026-12-10T14:00+08:00",
+      "siapa": "Kiki",
+      "teks": "v2: suara ulang penuh 1.219 huruf (634 kredit); render cetakan horor 66,2 dtk, 16,7 MB; cek_standar & cek_mulus LULUS putaran pertama."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T14:15+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T14:20+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (SHA256 967ab194…fae91), rubrik 10/10, tanpa temuan wajib."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T14:25+08:00",
+      "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
     }
   ],
   "terbit": {
@@ -127,8 +151,8 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "37777b8bc950e4806e61c6251d07f5f7",
-  "thumb_asset_id": "520c295b5ee849b3c60d255263267d8a",
+  "video_asset_id": "c42f4b0f4448301e3cf85cf313d44a28",
+  "thumb_asset_id": "ec0aa6adafa3f998bd4a74b73762939d",
   "versi": 2,
   "kerja_ulang": {
     "tanggal": "2026-12-10",

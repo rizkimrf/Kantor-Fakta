@@ -1,116 +1,116 @@
 {
- "tahap": "produksi",
- "id_usulan": "PT-06",
- "judul": "Suara Upik datang dari bawah lantai studio kami",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "latar": "ruang bawah (bekas ruang sortir surat) di bawah studio Radio Kentongan, lewat jam satu malam",
- "rencana_tayang": "2026-12-11 18:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-08T09:50+08:00",
-   "siapa": "Ken",
-   "teks": "Usulan PT-06 berstatus disetujui (Produksi), jadwal produksi Sel 8 Des 1/2. PT-07 belum disetujui Bos → tidak dibuat."
+  "tahap": "produksi",
+  "id_usulan": "PT-06",
+  "judul": "Suara Upik datang dari bawah lantai studio kami",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "ruang bawah (bekas ruang sortir surat) di bawah studio Radio Kentongan, lewat jam satu malam",
+  "rencana_tayang": "2026-12-11 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-08T09:50+08:00",
+      "siapa": "Ken",
+      "teks": "Usulan PT-06 berstatus disetujui (Produksi), jadwal produksi Sel 8 Des 1/2. PT-07 belum disetujui Bos → tidak dibuat."
+    },
+    {
+      "waktu": "2026-12-08T10:10+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari alur 6 easter_egg.json: bayar E04, tanam E07."
+    },
+    {
+      "waktu": "2026-12-08T10:12+08:00",
+      "siapa": "Rudi",
+      "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-08T10:15+08:00",
+      "siapa": "Putri",
+      "teks": "Naskah 18 baris, 158 kata; cek_standar LULUS."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-08T10:18+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-08T10:25+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara 1.293 huruf (326 kredit; sisa 14.044/40.000 = 35%). Cetakan + 7 adegan baru (palka, gembok, tangga senter HP, pojok lentera, foto peresmian 1979, wajah di foto, belakang foto) & lentera 1979 di ruang bawah. Render 1: cek_mulus gagal (audio 4,47 dtk dari detak di celah; layar monoton 0–3 & 15–18 dtk; celah tawa Nek Ijah 1,2 dtk)."
+    },
+    {
+      "waktu": "2026-12-08T10:40+08:00",
+      "siapa": "Kiki",
+      "teks": "Putaran 1: potong ke palka & Dodi di ruang bawah, detak pindah ke tengah kalimat, stempel tawa Nek Ijah → gagal (audio 45,98 dtk, tawa menyentak). Putaran 2: tawa dimulai dari tarikan napas → cek_mulus LULUS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-08T10:45+08:00",
+      "catatan": "review.md ditulis; menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-08T10:55+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (SHA256 c3f42d63…8515). -14,2 LUFS, LRA 5,0; crop/black/freeze/silence bersih. Catatan: radio saku sudah di tangan Upik (Bagian 5 tertinggal di bangku); frame 0 subtitle kosong (cetakan); lentera milik Nek Ijah tidak tampil di tangannya."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-08T11:00+08:00",
+      "catatan": "Radio saku dijadikan benang sengaja (E11, dibayar Bagian 7). Video & sampul diunggah ke Kantor Visual."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-08T07:55:42Z",
+      "catatan": "Tombol Setujui di Kantor Visual. Tayang Jum 11 Des 18.30 WITA, unggah manual Bos."
+    },
+    {
+      "waktu": "2026-12-09T10:30:00Z",
+      "siapa": "Ken + Rudi",
+      "teks": "Jadwal digeser satu slot (2026-12-11 18:30 WITA → 2026-12-11 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+    },
+    {
+      "waktu": "2026-12-10T05:40+08:00",
+      "siapa": "Ken",
+      "teks": "Naskah v2 (format baru): 18 baris, suara: nek, ratih, upik. Versi 1 dicadangkan di v1/."
+    },
+    {
+      "waktu": "2026-12-10T14:20+08:00",
+      "siapa": "Ken",
+      "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   },
-  {
-   "waktu": "2026-12-08T10:10+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md dari alur 6 easter_egg.json: bayar E04, tanam E07."
-  },
-  {
-   "waktu": "2026-12-08T10:12+08:00",
-   "siapa": "Rudi",
-   "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
-  },
-  {
-   "waktu": "2026-12-08T10:15+08:00",
-   "siapa": "Putri",
-   "teks": "Naskah 18 baris, 158 kata; cek_standar LULUS."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-08T10:18+08:00",
-   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-  },
-  {
-   "waktu": "2026-12-08T10:25+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara 1.293 huruf (326 kredit; sisa 14.044/40.000 = 35%). Cetakan + 7 adegan baru (palka, gembok, tangga senter HP, pojok lentera, foto peresmian 1979, wajah di foto, belakang foto) & lentera 1979 di ruang bawah. Render 1: cek_mulus gagal (audio 4,47 dtk dari detak di celah; layar monoton 0–3 & 15–18 dtk; celah tawa Nek Ijah 1,2 dtk)."
-  },
-  {
-   "waktu": "2026-12-08T10:40+08:00",
-   "siapa": "Kiki",
-   "teks": "Putaran 1: potong ke palka & Dodi di ruang bawah, detak pindah ke tengah kalimat, stempel tawa Nek Ijah → gagal (audio 45,98 dtk, tawa menyentak). Putaran 2: tawa dimulai dari tarikan napas → cek_mulus LULUS."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-08T10:45+08:00",
-   "catatan": "review.md ditulis; menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-08T10:55+08:00",
-   "siapa": "Dimas",
-   "teks": "QC PASS (SHA256 c3f42d63…8515). -14,2 LUFS, LRA 5,0; crop/black/freeze/silence bersih. Catatan: radio saku sudah di tangan Upik (Bagian 5 tertinggal di bangku); frame 0 subtitle kosong (cetakan); lentera milik Nek Ijah tidak tampil di tangannya."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-08T11:00+08:00",
-   "catatan": "Radio saku dijadikan benang sengaja (E11, dibayar Bagian 7). Video & sampul diunggah ke Kantor Visual."
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (Kantor Visual)",
-   "waktu": "2026-12-08T07:55:42Z",
-   "catatan": "Tombol Setujui di Kantor Visual. Tayang Jum 11 Des 18.30 WITA, unggah manual Bos."
-  },
-  {
-   "waktu": "2026-12-09T10:30:00Z",
-   "siapa": "Ken + Rudi",
-   "teks": "Jadwal digeser satu slot (2026-12-11 18:30 WITA → 2026-12-11 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
-  },
-  {
-   "waktu": "2026-12-10T05:40+08:00",
-   "siapa": "Ken",
-   "teks": "Naskah v2 (format baru): 18 baris, suara: nek, ratih, upik. Versi 1 dicadangkan di v1/."
-  },
-  {
-   "waktu": "2026-12-10T14:20+08:00",
-   "siapa": "Ken",
-   "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+  "video_asset_id": "cabb59cb102da08fc576bf95ed5fc4ab",
+  "thumb_asset_id": "48cdc81887520f87fbdbafc862b34c7b",
+  "versi": 2,
+  "kerja_ulang": {
+    "tanggal": "2026-12-10",
+    "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
+    "versi_lama": {
+      "video_url": "/_blob/cabb59cb102da08fc576bf95ed5fc4ab",
+      "thumb_url": "/_blob/48cdc81887520f87fbdbafc862b34c7b"
+    }
   }
- ],
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
-  },
-  "tiktok": {
-   "catatan": "unggah manual"
-  },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- },
- "video_asset_id": "cabb59cb102da08fc576bf95ed5fc4ab",
- "thumb_asset_id": "48cdc81887520f87fbdbafc862b34c7b",
- "versi": 2,
- "kerja_ulang": {
-  "tanggal": "2026-12-10",
-  "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
-  "versi_lama": {
-   "video_url": "/_blob/cabb59cb102da08fc576bf95ed5fc4ab",
-   "thumb_url": "/_blob/48cdc81887520f87fbdbafc862b34c7b"
-  }
- }
 }

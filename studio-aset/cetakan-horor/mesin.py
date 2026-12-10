@@ -161,12 +161,15 @@ CAP = []
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     gaya = L.get("gaya", "telp" if b["siapa"] == "penelepon" else "")
     # potong subtitle panjang jadi beberapa kotak per kalimat (maks ±9 kata) supaya terbaca jelas
+    # 10 Des (QC Dimas PT-03 v2): juga batasi panjang huruf (maks 2 baris di kotak 972 px) — baris ke-3 masuk area UI Shorts
+    MAXH = LIN.get("sub_maks_huruf", 46)
     potong, cur = [], []
     for i_, w in enumerate(b["kata"]):
+        if cur and len(" ".join(b["kata"][x] for x in cur + [i_])) > MAXH: potong.append(cur); cur = []
         cur.append(i_)
         if (re.search(r"[.?!…]$", w) and len(cur) >= 3) or len(cur) >= 9: potong.append(cur); cur = []
     if cur:
-        if potong and len(cur) < 3: potong[-1] += cur
+        if potong and len(cur) < 3 and len(" ".join(b["kata"][x] for x in potong[-1] + cur)) <= MAXH: potong[-1] += cur
         else: potong.append(cur)
     kunci = set(L.get("kunci", []))
     for j, idx in enumerate(potong):

@@ -1,90 +1,97 @@
 {
- "tahap": "menunggu_persetujuan",
- "id_usulan": "M2-01",
- "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah telepon Laila, lewat jam satu",
- "rencana_tayang": "2026-12-13 19:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-10T09:50+08:00",
-   "siapa": "Ken",
-   "teks": "Sesi produksi 09.47 Kam 10 Des: M2-01 dari kantor/usulan (disetujui Bos). Format cerita baru + rubrik 10/10 (keputusan Bos 10 Des). Kunci ElevenLabs kini terbaca (sisa 11.967/40.000 = 30%)."
+  "tahap": "disetujui",
+  "id_usulan": "M2-01",
+  "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah telepon Laila, lewat jam satu",
+  "rencana_tayang": "2026-12-13 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-10T09:50+08:00",
+      "siapa": "Ken",
+      "teks": "Sesi produksi 09.47 Kam 10 Des: M2-01 dari kantor/usulan (disetujui Bos). Format cerita baru + rubrik 10/10 (keputusan Bos 10 Des). Kunci ElevenLabs kini terbaca (sisa 11.967/40.000 = 30%)."
+    },
+    {
+      "waktu": "2026-12-10T10:00+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari data/easter_egg.json."
+    },
+    {
+      "waktu": "2026-12-10T10:05+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md + rencana_marketing.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-10T10:15+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (H9: tanpa bisikan)."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T10:20+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-10T10:30+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara 1.267 huruf (±435 kredit). Render 69 dtk: cek_mulus GAGAL (celah 1,4 dtk), tempo 2,18. Putaran 1: padatkan_narasi + cepat 1,27 → 61 dtk LULUS. Putaran 2 (review Ken): adegan jahe 5 gelas (telur abadi A2) diganti Nek Ijah di studio; teks sampul diperkecil."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T10:55+08:00",
+      "catatan": "review.md: rubrik 10/10; menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-10T11:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC REVISI: baris jam bertabrakan dgn PT-07, tanggal II-E01 salah hari, layar rekaman 1 gelombang, jahe tanpa close-up."
+    },
+    {
+      "waktu": "2026-12-10T11:30+08:00",
+      "siapa": "Kiki",
+      "teks": "Revisi: baris 3 suara baru (41 kredit), tglrek 12-12-2026, adegan cetakan baru rekamandua & jahesatu, detak dilunakkan. cek_mulus LULUS."
+    },
+    {
+      "waktu": "2026-12-10T11:40+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ulang PASS (SHA256 4293eef0…589b), rubrik 10/10."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T11:45+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-10T13:31+08:00",
+      "catatan": "Setujui di Kantor Visual."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   },
-  {
-   "waktu": "2026-12-10T10:00+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md dari data/easter_egg.json."
-  },
-  {
-   "waktu": "2026-12-10T10:05+08:00",
-   "siapa": "Rudi",
-   "teks": "seo.md + rencana_marketing.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
-  },
-  {
-   "waktu": "2026-12-10T10:15+08:00",
-   "siapa": "Putri",
-   "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (H9: tanpa bisikan)."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T10:20+08:00",
-   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-  },
-  {
-   "waktu": "2026-12-10T10:30+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara 1.267 huruf (±435 kredit). Render 69 dtk: cek_mulus GAGAL (celah 1,4 dtk), tempo 2,18. Putaran 1: padatkan_narasi + cepat 1,27 → 61 dtk LULUS. Putaran 2 (review Ken): adegan jahe 5 gelas (telur abadi A2) diganti Nek Ijah di studio; teks sampul diperkecil."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T10:55+08:00",
-   "catatan": "review.md: rubrik 10/10; menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-10T11:05+08:00",
-   "siapa": "Dimas",
-   "teks": "QC REVISI: baris jam bertabrakan dgn PT-07, tanggal II-E01 salah hari, layar rekaman 1 gelombang, jahe tanpa close-up."
-  },
-  {
-   "waktu": "2026-12-10T11:30+08:00",
-   "siapa": "Kiki",
-   "teks": "Revisi: baris 3 suara baru (41 kredit), tglrek 12-12-2026, adegan cetakan baru rekamandua & jahesatu, detak dilunakkan. cek_mulus LULUS."
-  },
-  {
-   "waktu": "2026-12-10T11:40+08:00",
-   "siapa": "Dimas",
-   "teks": "QC ulang PASS (SHA256 4293eef0…589b), rubrik 10/10."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T11:45+08:00",
-   "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
-  }
- ],
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
-  },
-  "tiktok": {
-   "catatan": "unggah manual"
-  },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- },
- "video_asset_id": "6438f422794d33c5fb4030a9872b6957",
- "thumb_asset_id": "bdfac58719f7c86e9bfd76d39313a185"
+  "video_asset_id": "6438f422794d33c5fb4030a9872b6957",
+  "thumb_asset_id": "bdfac58719f7c86e9bfd76d39313a185"
 }

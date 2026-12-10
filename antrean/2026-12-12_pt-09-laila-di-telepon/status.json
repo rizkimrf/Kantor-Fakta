@@ -1,80 +1,87 @@
 {
- "tahap": "menunggu_persetujuan",
- "id_usulan": "PT-09",
- "judul": "Semua telepon studio berdering, kabelnya sudah dicabut",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; jam satu lewat tiga belas, hujan",
- "rencana_tayang": "2026-12-13 18:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-10T09:50+08:00",
-   "siapa": "Ken",
-   "teks": "Sesi produksi 09.47 Kam 10 Des: PT-09 dari kantor/usulan (disetujui Bos). Format cerita baru + rubrik 10/10 (keputusan Bos 10 Des). Kunci ElevenLabs kini terbaca (sisa 11.967/40.000 = 30%)."
+  "tahap": "disetujui",
+  "id_usulan": "PT-09",
+  "judul": "Semua telepon studio berdering, kabelnya sudah dicabut",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; jam satu lewat tiga belas, hujan",
+  "rencana_tayang": "2026-12-13 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-10T09:50+08:00",
+      "siapa": "Ken",
+      "teks": "Sesi produksi 09.47 Kam 10 Des: PT-09 dari kantor/usulan (disetujui Bos). Format cerita baru + rubrik 10/10 (keputusan Bos 10 Des). Kunci ElevenLabs kini terbaca (sisa 11.967/40.000 = 30%)."
+    },
+    {
+      "waktu": "2026-12-10T10:00+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari data/easter_egg.json."
+    },
+    {
+      "waktu": "2026-12-10T10:05+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md + rencana_marketing.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-10T10:15+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (H9: tanpa bisikan)."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T10:20+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-10T10:30+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara 1.671 huruf (±574 kredit; sisa akun 10.958/40.000 = 27%). Render cetakan horor 86 dtk. Putaran 1: kompres 21,3 → 18,0 MB. Putaran 2 (review Ken): teks sampul terpotong → diperkecil; goresan kursi 2026 sejak awal. cek_mulus LULUS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T10:55+08:00",
+      "catatan": "review.md: rubrik 10/10; menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-10T11:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (SHA256 35479a19…0f12), rubrik 10/10, tanpa temuan wajib. Catatan: E13 kurang terbaca; Penelepon 4 kalimat = pengecualian finale."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T11:20+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-10T13:31+08:00",
+      "catatan": "Setujui di Kantor Visual."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   },
-  {
-   "waktu": "2026-12-10T10:00+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md dari data/easter_egg.json."
-  },
-  {
-   "waktu": "2026-12-10T10:05+08:00",
-   "siapa": "Rudi",
-   "teks": "seo.md + rencana_marketing.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
-  },
-  {
-   "waktu": "2026-12-10T10:15+08:00",
-   "siapa": "Putri",
-   "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (H9: tanpa bisikan)."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T10:20+08:00",
-   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-  },
-  {
-   "waktu": "2026-12-10T10:30+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara 1.671 huruf (±574 kredit; sisa akun 10.958/40.000 = 27%). Render cetakan horor 86 dtk. Putaran 1: kompres 21,3 → 18,0 MB. Putaran 2 (review Ken): teks sampul terpotong → diperkecil; goresan kursi 2026 sejak awal. cek_mulus LULUS."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T10:55+08:00",
-   "catatan": "review.md: rubrik 10/10; menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-10T11:05+08:00",
-   "siapa": "Dimas",
-   "teks": "QC PASS (SHA256 35479a19…0f12), rubrik 10/10, tanpa temuan wajib. Catatan: E13 kurang terbaca; Penelepon 4 kalimat = pengecualian finale."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T11:20+08:00",
-   "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
-  }
- ],
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
-  },
-  "tiktok": {
-   "catatan": "unggah manual"
-  },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- },
- "video_asset_id": "7a54163490141a36c9e5f6faed5be771",
- "thumb_asset_id": "0f7b48f32c4e4f7d8344a12c2dc9e1dd"
+  "video_asset_id": "7a54163490141a36c9e5f6faed5be771",
+  "thumb_asset_id": "0f7b48f32c4e4f7d8344a12c2dc9e1dd"
 }
