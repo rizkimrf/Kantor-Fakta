@@ -1,136 +1,141 @@
 {
- "tahap": "produksi",
- "id_usulan": "PT-04",
- "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "latar": "studio Radio Kentongan (gedung bekas kantor pos), lewat tengah malam",
- "rencana_tayang": "2026-12-10 18:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-07T09:50+08:00",
-   "siapa": "Ken",
-   "teks": "Usulan PT-04 disetujui Bos (Produksi), jadwal produksi Sen 7 Des 1/2. Sisa kredit ElevenLabs 16.292/40.000 (40,7%) — cukup untuk 2 Shorts."
+  "tahap": "produksi",
+  "id_usulan": "PT-04",
+  "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "studio Radio Kentongan (gedung bekas kantor pos), lewat tengah malam",
+  "rencana_tayang": "2026-12-10 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": "Produksi ulang v2 tertunda (sesi 08.45 WITA 10 Des): ELEVENLABS_API_KEY tidak terbaca di environment cloud, API menolak (needs_authorization). Suara v2 belum dibuat. Versi 1 (disetujui Bos) tetap tersedia di Kantor Visual untuk slot malam ini.",
+  "riwayat": [
+    {
+      "waktu": "2026-12-07T09:50+08:00",
+      "siapa": "Ken",
+      "teks": "Usulan PT-04 disetujui Bos (Produksi), jadwal produksi Sen 7 Des 1/2. Sisa kredit ElevenLabs 16.292/40.000 (40,7%) — cukup untuk 2 Shorts."
+    },
+    {
+      "waktu": "2026-12-07T09:55+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari alur 4 easter_egg.json: tanam E05, bayar pertanyaan Bagian 3."
+    },
+    {
+      "waktu": "2026-12-07T10:00+08:00",
+      "siapa": "Rudi",
+      "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-07T10:05+08:00",
+      "siapa": "Putri",
+      "teks": "Naskah 18 baris, 153 kata; cek_standar LULUS."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-07T10:08+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-07T10:55+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara 1.253 huruf (±652 kredit). Cetakan + 5 adegan baru (amplop di meja, kertas susunan siaran, lipatan & baris 01.13, playlist laptop) & varian Nek/Upik di studio. Render 1: cek_mulus gagal (celah narasi 1,2 dtk sebelum tawa Nek Ijah)."
+    },
+    {
+      "waktu": "2026-12-07T11:05+08:00",
+      "siapa": "Kiki",
+      "teks": "Putaran 1: narasi dipadatkan → gagal (audio terpotong kasar 11,9 & 12,6 dtk). Putaran 2: narasi asli dikembalikan, stempel waktu tawa Nek Ijah dikoreksi → gagal (49,23 dtk audio, 43,20 dtk frame dobel)."
+    },
+    {
+      "waktu": "2026-12-07T11:30+08:00",
+      "siapa": "Ken",
+      "teks": "Batas 2 putaran tercapai: tahap ditahan di produksi, masalah dicatat, Bos dikabari. Perbaikan putaran 3 sudah siap di linimasa."
+    },
+    {
+      "waktu": "2026-12-07T12:30+08:00",
+      "siapa": "Bos (chat)",
+      "teks": "Perintah: render PT-04 dan kirim ke Kantor Visual (izin putaran ke-3)."
+    },
+    {
+      "waktu": "2026-12-07T12:50+08:00",
+      "siapa": "Kiki",
+      "teks": "Putaran 3: render ulang → frame dobel hilang; lonjakan audio dari SFX detak di celah hening → detak baris 13 dihapus (suara saja). cek_mulus LULUS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-07T12:55+08:00",
+      "catatan": "review.md ditulis; menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-07T13:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (SHA256 86e573ce…373c). Catatan: frame 0 subtitle kosong (cetakan), tanpa shot amplop dibuka, kepemilikan playlist (laptop Dodi vs susunan Ratih) perlu diperjelas di bagian berikut."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-07T13:10+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-07T04:51:40Z",
+      "catatan": "Tombol Setujui ditekan sebelum keputusan Bos 7 Des 13.04 (18 bagian, label x/9). Render masih berlabel x/12: sesuai CLAUDE.md render ulang gambar label x/9 (tanpa kredit ElevenLabs) lalu Bos setujui ulang sebelum tayang."
+    },
+    {
+      "waktu": "2026-12-08T09:55+08:00",
+      "siapa": "Ken",
+      "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-10 18:30 WITA."
+    },
+    {
+      "waktu": "2026-12-09T10:30:00Z",
+      "siapa": "Ken + Rudi",
+      "teks": "Jadwal digeser satu slot (2026-12-10 18:30 WITA → 2026-12-10 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+    },
+    {
+      "waktu": "2026-12-10T05:40+08:00",
+      "siapa": "Ken",
+      "teks": "Naskah v2 (format baru): 18 baris, suara: dodi, ratih, upik. Versi 1 dicadangkan di v1/."
+    },
+    {
+      "waktu": "2026-12-10T05:55+08:00",
+      "siapa": "Ken",
+      "teks": "Cek naskah v2 LULUS (rubrik 1,3–7,10). Lanjut produksi: suara ulang penuh + render cetakan terbaru (subtitle y 1110)."
+    },
+    {
+      "waktu": "2026-12-10T08:58+08:00",
+      "siapa": "Ken",
+      "teks": "Langkah a (suara.py) tidak bisa dijalankan: kunci ElevenLabs tidak ada di sesi ini. Tidak ada kredit terpakai. Bos dikabari; dicoba lagi 11.30 & 15.30 WITA, lalu cadangan v1 bila tetap gagal."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   },
-  {
-   "waktu": "2026-12-07T09:55+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md dari alur 4 easter_egg.json: tanam E05, bayar pertanyaan Bagian 3."
-  },
-  {
-   "waktu": "2026-12-07T10:00+08:00",
-   "siapa": "Rudi",
-   "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
-  },
-  {
-   "waktu": "2026-12-07T10:05+08:00",
-   "siapa": "Putri",
-   "teks": "Naskah 18 baris, 153 kata; cek_standar LULUS."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-07T10:08+08:00",
-   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-  },
-  {
-   "waktu": "2026-12-07T10:55+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara 1.253 huruf (±652 kredit). Cetakan + 5 adegan baru (amplop di meja, kertas susunan siaran, lipatan & baris 01.13, playlist laptop) & varian Nek/Upik di studio. Render 1: cek_mulus gagal (celah narasi 1,2 dtk sebelum tawa Nek Ijah)."
-  },
-  {
-   "waktu": "2026-12-07T11:05+08:00",
-   "siapa": "Kiki",
-   "teks": "Putaran 1: narasi dipadatkan → gagal (audio terpotong kasar 11,9 & 12,6 dtk). Putaran 2: narasi asli dikembalikan, stempel waktu tawa Nek Ijah dikoreksi → gagal (49,23 dtk audio, 43,20 dtk frame dobel)."
-  },
-  {
-   "waktu": "2026-12-07T11:30+08:00",
-   "siapa": "Ken",
-   "teks": "Batas 2 putaran tercapai: tahap ditahan di produksi, masalah dicatat, Bos dikabari. Perbaikan putaran 3 sudah siap di linimasa."
-  },
-  {
-   "waktu": "2026-12-07T12:30+08:00",
-   "siapa": "Bos (chat)",
-   "teks": "Perintah: render PT-04 dan kirim ke Kantor Visual (izin putaran ke-3)."
-  },
-  {
-   "waktu": "2026-12-07T12:50+08:00",
-   "siapa": "Kiki",
-   "teks": "Putaran 3: render ulang → frame dobel hilang; lonjakan audio dari SFX detak di celah hening → detak baris 13 dihapus (suara saja). cek_mulus LULUS."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-07T12:55+08:00",
-   "catatan": "review.md ditulis; menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-07T13:05+08:00",
-   "siapa": "Dimas",
-   "teks": "QC PASS (SHA256 86e573ce…373c). Catatan: frame 0 subtitle kosong (cetakan), tanpa shot amplop dibuka, kepemilikan playlist (laptop Dodi vs susunan Ratih) perlu diperjelas di bagian berikut."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-07T13:10+08:00",
-   "catatan": "Video & sampul diunggah ke Kantor Visual."
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (Kantor Visual)",
-   "waktu": "2026-12-07T04:51:40Z",
-   "catatan": "Tombol Setujui ditekan sebelum keputusan Bos 7 Des 13.04 (18 bagian, label x/9). Render masih berlabel x/12: sesuai CLAUDE.md render ulang gambar label x/9 (tanpa kredit ElevenLabs) lalu Bos setujui ulang sebelum tayang."
-  },
-  {
-   "waktu": "2026-12-08T09:55+08:00",
-   "siapa": "Ken",
-   "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-10 18:30 WITA."
-  },
-  {
-   "waktu": "2026-12-09T10:30:00Z",
-   "siapa": "Ken + Rudi",
-   "teks": "Jadwal digeser satu slot (2026-12-10 18:30 WITA → 2026-12-10 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
-  },
-  {
-   "waktu": "2026-12-10T05:40+08:00",
-   "siapa": "Ken",
-   "teks": "Naskah v2 (format baru): 18 baris, suara: dodi, ratih, upik. Versi 1 dicadangkan di v1/."
-  },
-  {
-   "waktu": "2026-12-10T05:55+08:00",
-   "siapa": "Ken",
-   "teks": "Cek naskah v2 LULUS (rubrik 1,3–7,10). Lanjut produksi: suara ulang penuh + render cetakan terbaru (subtitle y 1110)."
+  "video_asset_id": "37777b8bc950e4806e61c6251d07f5f7",
+  "thumb_asset_id": "520c295b5ee849b3c60d255263267d8a",
+  "versi": 2,
+  "kerja_ulang": {
+    "tanggal": "2026-12-10",
+    "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
+    "versi_lama": {
+      "video_url": "/_blob/37777b8bc950e4806e61c6251d07f5f7",
+      "thumb_url": "/_blob/520c295b5ee849b3c60d255263267d8a"
+    }
   }
- ],
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
-  },
-  "tiktok": {
-   "catatan": "unggah manual"
-  },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- },
- "video_asset_id": "37777b8bc950e4806e61c6251d07f5f7",
- "thumb_asset_id": "520c295b5ee849b3c60d255263267d8a",
- "versi": 2,
- "kerja_ulang": {
-  "tanggal": "2026-12-10",
-  "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
-  "versi_lama": {
-   "video_url": "/_blob/37777b8bc950e4806e61c6251d07f5f7",
-   "thumb_url": "/_blob/520c295b5ee849b3c60d255263267d8a"
-  }
- }
 }
