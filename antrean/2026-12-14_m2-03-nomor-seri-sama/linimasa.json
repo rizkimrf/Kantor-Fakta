@@ -257,10 +257,12 @@
    ]
   },
   {
-   "adegan": "nekstudio",
-   "lanjut": true,
+   "adegan": "nekpaling",
+   "tr": 0.3,
+   "gerak": "tarik",
    "tegang": 0.65,
    "kunci": [
+    2,
     10
    ],
    "potong": [
@@ -271,8 +273,8 @@
     },
     {
      "kata": 9,
-     "adegan": "nekstudio",
-     "gerak": "tajam"
+     "adegan": "nektangan",
+     "gerak": "dorong"
     }
    ]
   },
@@ -352,7 +354,7 @@
    "potong": [
     {
      "kata": 6,
-     "adegan": "radio",
+     "adegan": "radiokembar",
      "gerak": "dorong"
     },
     {

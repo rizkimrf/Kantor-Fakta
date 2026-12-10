@@ -122,6 +122,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 <div class=L id=S_noseri><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.5)"></div><div class=full id=noseriset></div></div><div class=vign></div></div>
 <div class=L id=S_tamukaki><div class=cam><div class=full id=tamukset></div></div><div class=hujan style="opacity:.8"></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_tamukaki2><div class=cam><div class=full id=tamuk2set></div></div><div class=hujan style="opacity:.8"></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_nekpaling><div class=cam><div class="bg blur"></div><div class=full id=nekpset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_nektangan><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.5)"></div><div class=full id=nektset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_radiokembar><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.45)"></div><div class=full id=radiokset></div></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_lapak><div class=cam><div class="bg blur"></div><div class=full id=lapakset></div></div><div class=vign></div></div>
 <div class=L id=S_lapakfoto><div class=cam><div class=full id=lapakfset></div></div><div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_bangkuteh><div class=cam><div class=warung style="filter:blur(5px) brightness(.75)"></div><div class=full id=bangkutset></div></div><div class=hujan></div><div class=bawah></div><div class=vign></div></div>
@@ -413,6 +416,27 @@ $('jamtset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rec
  <rect x="470" y="180" width="260" height="780" rx="40" fill="#2A2420" stroke="#0A1418" stroke-width="12"/><rect x="470" y="1450" width="260" height="620" rx="40" fill="#2A2420" stroke="#0A1418" stroke-width="12"/>
  <circle cx="600" cy="1210" r="330" fill="#C9C2B0" stroke="#0A1418" stroke-width="16"/>${jam(600,1210,290,0)}
  ${[0,1,2,3,4].map(i=>`<ellipse cx="${200+i*200}" cy="${650+(i%2)*900}" rx="16" ry="22" fill="#A9C8D4" opacity=".55"/>`).join('')}</svg>`;
+
+// M2-03 revisi QC: Nek Ijah membelakangi, tangan gemetar, close-up radio kembar menyala
+$('nekpset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g stroke="#0A1418" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M220 2100 Q200 1300 330 1120 Q450 1010 600 1000 Q750 1010 870 1120 Q1000 1300 980 2100 Z" fill="#7A4A2A" stroke-width="16"/>
+ <path d="M600 1010 V2100" stroke-width="6" opacity=".4"/>
+ <rect x="540" y="880" width="120" height="150" fill="#A9714B" stroke-width="12"/>
+ <ellipse cx="600" cy="700" rx="230" ry="250" fill="#CFCAC0" stroke-width="14"/>
+ <path d="M410 640 Q600 560 790 640 M420 740 Q600 680 780 740" fill="none" stroke="#A9A49A" stroke-width="8"/>
+ <ellipse cx="600" cy="520" rx="120" ry="95" fill="#CFCAC0" stroke-width="12"/><path d="M520 520 Q600 470 680 520" fill="none" stroke="#A9A49A" stroke-width="7"/>
+ <path d="M560 470 l-20 -60 M640 470 l20 -60" stroke="#C9A24A" stroke-width="10"/>
+ <path d="M372 760 Q350 820 380 860" fill="#A9714B" stroke-width="10"/></g></svg>`;
+$('nektset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g id=tangannek stroke="#0A1418" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M-40 1100 Q200 980 380 900 L460 1060 Q260 1140 -40 1300 Z" fill="#7A4A2A" stroke-width="14"/><path d="M1240 1100 Q1000 980 820 900 L740 1060 Q940 1140 1240 1300 Z" fill="#7A4A2A" stroke-width="14"/>
+ <path d="M380 900 Q470 780 560 760 Q620 750 640 800 Q660 860 600 900 Q540 960 460 1060 Z" fill="#A9714B" stroke-width="12"/>
+ <path d="M820 900 Q730 780 640 760 Q590 750 570 800 Q560 860 610 900 Q660 960 740 1060 Z" fill="#9A6440" stroke-width="12"/>
+ <path d="M470 840 q20 -10 40 0 M500 900 q20 -12 40 2 M700 840 q-20 -10 -40 0 M680 900 q-20 -12 -40 2" fill="none" stroke-width="5" opacity=".6"/>
+ <path d="M300 1020 q16 -8 30 4 M880 1020 q-16 -8 -30 4" fill="none" stroke="#C9A24A" stroke-width="6" opacity=".7"/></g>
+ <g stroke="#EDE6D6" stroke-width="4" opacity=".35"><path d="M330 760 l-30 -20 M860 760 l30 -20 M340 820 l-40 0 M850 820 l40 0"/></g></svg>`;
+$('radiokset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><circle cx="600" cy="760" r="480" fill="rgba(255,179,71,.22)"/>
+ ${radioKecil(330,420,2.05,{putus:true,nyala:true,jarum:150})}
+ <g class=gelnyala transform="translate(600 360)"><path d="M-80 0 q80 -60 160 0 M-140 -60 q140 -100 280 0 M-200 -120 q200 -140 400 0" fill="none" stroke="#FFB347" stroke-width="12" opacity=".8"/></g></svg>`;
 function gelKembar(t,geser,y0){let p=`M330 ${y0}`;for(let i=0;i<=60;i++){const x=330+i*11-geser;const a=Math.max(0,Math.sin(i*.37))*(.4+.6*Math.abs(Math.sin(i*.11)));p+=` L${x} ${y0+Math.sin(i*2.3)*a*60}`}return p}
 function bukuLog(sobek){return `<svg viewBox="0 0 1200 2040" width=1200 height=2040><g transform="translate(150 540) rotate(-3) scale(.86)">
  <rect x="0" y="0" width="1080" height="900" rx="18" fill="#6B4A2E" stroke="#0A1418" stroke-width="12"/>
@@ -629,6 +653,8 @@ function gambarAdegan(s,t,op){
  if(s.n=='radio'){$('skala').setAttribute('opacity',.55+.45*(.5+.5*Math.sin(t*9)));$('jarumradio').setAttribute('transform',`translate(${sm(t,1.7)*40} 0)`);$('gantungan').setAttribute('transform',`rotate(${sm(t,2.2)*9} 640 300)`)}
 
  if(s.n=='rekamandua'){$('tglrek2').textContent=(D.teks&&D.teks.tglrek)||'';$('gel1').setAttribute('d',gelKembar(t,0,305));$('gel2').setAttribute('d',gelKembar(t,-312,525));$('rec2').setAttribute('opacity',(.5+.5*Math.sin(t*5))>.4?1:.2)}
+ if(s.n=='nektangan'){$('tangannek').setAttribute('transform',`translate(${Math.sin(t*38)*5} ${Math.cos(t*31)*3})`)}
+ if(s.n=='radiokembar'){el.querySelectorAll('.skalak').forEach(e=>e.setAttribute('opacity',.6+.4*(.5+.5*Math.sin(t*9))));el.querySelectorAll('.gelnyala').forEach((g,i)=>g.setAttribute('opacity',.4+.6*(.5+.5*Math.sin(t*6+i))))}
  if(s.n=='bangkuteh')el.querySelectorAll('.uap').forEach((p,i)=>p.setAttribute('transform',`translate(${Math.sin(t*1.5+i)*4} ${-((t*20+i*13)%30)})`));
  if(s.n=='duaradionyala'){el.querySelectorAll('.skalak').forEach(e=>e.setAttribute('opacity',.6+.4*(.5+.5*Math.sin(t*9))));el.querySelectorAll('.gelnyala').forEach((g,i)=>g.setAttribute('opacity',.4+.6*(.5+.5*Math.sin(t*6+i))))}
  if(s.n=='noseri'){$('garisseri').setAttribute('opacity',cl((t-s.a-.6)/.5));el.querySelectorAll('.angkaseri').forEach(e=>e.setAttribute('fill',(t-s.a)>.9?'#B21E30':'#2A2420'))}
