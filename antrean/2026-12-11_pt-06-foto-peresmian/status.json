@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "PT-06",
   "judul": "Suara Upik datang dari bawah lantai studio kami",
   "format_resep": "pendengar-terakhir",
@@ -86,6 +86,30 @@
       "waktu": "2026-12-10T14:20+08:00",
       "siapa": "Ken",
       "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+    },
+    {
+      "waktu": "2026-12-10T15:25+08:00",
+      "siapa": "Kiki",
+      "teks": "v2: suara ulang penuh 1.200 huruf (624 kredit). Putaran 1: SFX ketukan baris 1 ke kata 4 ('audio terpotong' 3,2 dtk). Putaran 2 (QC REVISI 8/10): lentera & foto peresmian digeser ke atas di cetakan agar '1979' terbaca. Semua cek LULUS. Sampul di Kantor Visual versi JPG (penyimpanan aset penuh); thumbnail.png asli di repo."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:25+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T15:25+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ulang PASS (adc05f3f…d197256 adc05f3f…d197), rubrik 10/10, tanpa temuan wajib."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:25+08:00",
+      "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
     }
   ],
   "terbit": {
@@ -102,8 +126,8 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "cabb59cb102da08fc576bf95ed5fc4ab",
-  "thumb_asset_id": "48cdc81887520f87fbdbafc862b34c7b",
+  "video_asset_id": "b1019723660cba15333d8ad8f27ed4ab",
+  "thumb_asset_id": "9497dbbcdbe7f8cb00be094b1725b9eb",
   "versi": 2,
   "kerja_ulang": {
     "tanggal": "2026-12-10",

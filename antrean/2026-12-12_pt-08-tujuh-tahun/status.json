@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "PT-08",
   "judul": "Goresan di kursi siaranku bertambah sendiri",
   "format_resep": "pendengar-terakhir",
@@ -82,6 +82,30 @@
       "waktu": "2026-12-10T14:20+08:00",
       "siapa": "Ken",
       "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+    },
+    {
+      "waktu": "2026-12-10T15:20+08:00",
+      "siapa": "Kiki",
+      "teks": "v2: suara ulang penuh 1.225 huruf (637 kredit); render 62,2 dtk LULUS. Putaran 2 (QC Dimas REVISI 9/10, hook gambar): baris 1 adegan nekstudio → ratih (takut); render ulang tanpa kredit, semua cek LULUS."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:20+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T15:20+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ulang PASS (b6fa9efe…4627256 b6fa9efe…4627), rubrik 10/10, tanpa temuan wajib."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:20+08:00",
+      "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
     }
   ],
   "terbit": {
@@ -98,8 +122,8 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "0cb85dd35fe94024ab9583e7854a68b4",
-  "thumb_asset_id": "3c8db84e98c1ed355c2574b5be1f2ed6",
+  "video_asset_id": "3458c258e489c047ca63ccb20177a32e",
+  "thumb_asset_id": "19f75af85bcbd211b085aa507b6d0530",
   "versi": 2,
   "kerja_ulang": {
     "tanggal": "2026-12-10",
