@@ -1,0 +1,172 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "musim": 2,
+ "bagian": "II 1/9",
+ "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
+ "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah telepon Laila, lewat jam satu",
+ "thumbnail_teks": "SUARAKU SENDIRI",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik's startled face close-up holding her yellow pocket radio, glowing dial",
+ "easter_egg": {
+  "tanam": [
+   "II-E01 tanggal di layar rekaman laptop Dodi = 11-12-2026 (besok), tidak disebut — bayar II 4 'Siaran Besok'"
+  ],
+  "bayar": [
+   "E13 radio saku Upik menyala sendiri (PT-09 penutup) -> radio memutar suara Ratih sebelum diucapkan"
+  ]
+ },
+ "cliffhanger": "suara tanpa sumber: tiga ketukan dari pintu yang sudah dikunci",
+ "menjawab_pertanyaan_lama": "Bagian 9: apa arti radio Upik menyala sendiri -> radio menangkap siaran yang belum disiarkan (tiga detik lebih dulu)",
+ "momen_hangat": "Nek Ijah membawakan wedang jahe (detik ±10, sebelum ketegangan naik; diceritakan Ratih)",
+ "unsur_modern": "rekaman & gelombang suara di laptop Dodi",
+ "versi": 2,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Radio saku Upik memutar suaraku. Kalimat yang belum kuucapkan.",
+   "suara": "Radio saku Upik memutar suaraku. Kalimat yang belum kuucapkan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": "PENDENGAR TERAKHIR II · 1/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Aku Ratih, penyiar malam Radio Kentongan. Semalam, adikku yang hilang tujuh tahun lalu menelepon studio ini.",
+   "suara": "[nervous] Aku Ratih, penyiar malam Radio Kentongan. Semalam, adikku yang hilang tujuh tahun lalu menelepon studio ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 3,
+   "pembicara": "ratih",
+   "narasi": "Malam ini jam dinding akhirnya jalan. Lewat satu tiga belas, untuk pertama kalinya.",
+   "suara": "Malam ini jam dinding akhirnya jalan. Lewat satu tiga belas, untuk pertama kalinya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio wall clock",
+   "shot": "jam",
+   "teks_layar": ""
+  },
+  {
+   "no": 4,
+   "pembicara": "ratih",
+   "narasi": "Nek Ijah membawakan wedang jahe. Kukira semuanya sudah selesai.",
+   "suara": "[sighs] Nek Ijah membawakan wedang jahe. Kukira semuanya sudah selesai.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) inside the studio",
+   "shot": "nekstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 5,
+   "pembicara": "upik",
+   "narasi": "Kak Ratih! Radio Upik ngomong pakai suara Kakak!",
+   "suara": "[scared] Kak Ratih! Radio Upik ngomong pakai suara Kakak!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik (red ribbon pigtails) inside the studio holding her yellow pocket radio",
+   "shot": "upikstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 6,
+   "pembicara": "ratih",
+   "narasi": "Dari speaker kecil itu, suaraku sendiri bilang, lagu berikutnya untuk yang masih terjaga.",
+   "suara": "[nervous] Dari speaker kecil itu, suaraku sendiri bilang, lagu berikutnya untuk yang masih terjaga.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Upik's yellow pocket radio with a small wooden kentongan charm on red thread, its dial light glowing",
+   "shot": "radio",
+   "teks_layar": ""
+  },
+  {
+   "no": 7,
+   "pembicara": "ratih",
+   "narasi": "Tiga detik kemudian, aku mengucapkan kalimat itu. Persis. Padahal tidak kurencanakan.",
+   "suara": "[nervous] Tiga detik kemudian, aku mengucapkan kalimat itu. Persis. Padahal tidak kurencanakan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 8,
+   "pembicara": "dodi",
+   "narasi": "Cek dulu, baru percaya. Kurekam dua-duanya di laptop.",
+   "suara": "[nervous] Cek dulu, baru percaya. Kurekam dua-duanya di laptop.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) at his laptop",
+   "shot": "dodi",
+   "teks_layar": ""
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Di layar, dua gelombang suara itu kembar. Radio selalu lebih dulu tiga detik.",
+   "suara": "[nervous] Di layar, dua gelombang suara itu kembar. Radio selalu lebih dulu tiga detik.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop screen with an audio waveform recording",
+   "shot": "rekaman",
+   "teks_layar": ""
+  },
+  {
+   "no": 10,
+   "pembicara": "ratih",
+   "narasi": "Lalu suaraku di radio bilang, telepon berdering. Tiga detik kemudian, teleponnya berdering.",
+   "suara": "[scared] Lalu suaraku di radio bilang, telepon berdering. Tiga detik kemudian, teleponnya berdering.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Upik's yellow pocket radio with a small wooden kentongan charm on red thread, its dial light glowing",
+   "shot": "radio",
+   "teks_layar": ""
+  },
+  {
+   "no": 11,
+   "pembicara": "dodi",
+   "narasi": "Ini bukan gema, Rat. Radionya duluan, baru kejadian.",
+   "suara": "[scared] Ini bukan gema, Rat. Radionya duluan, baru kejadian.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) at his laptop",
+   "shot": "dodi",
+   "teks_layar": ""
+  },
+  {
+   "no": 12,
+   "pembicara": "ratih",
+   "narasi": "Aku diam. Kututup mulutku rapat-rapat.",
+   "suara": "[scared] Aku diam. Kututup mulutku rapat-rapat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Radio itu tetap bicara, pakai suaraku.",
+   "suara": "[trembling] Radio itu tetap bicara, pakai suaraku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Upik's yellow pocket radio with a small wooden kentongan charm on red thread, its dial light glowing",
+   "shot": "radio",
+   "teks_layar": ""
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Dan malam ini, studio kedatangan tamu.",
+   "suara": "[nervous] Dan malam ini, studio kedatangan tamu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Upik's yellow pocket radio with a small wooden kentongan charm on red thread, its dial light glowing",
+   "shot": "radio",
+   "teks_layar": "",
+   "jeda": true
+  },
+  {
+   "no": 15,
+   "pembicara": "upik",
+   "narasi": "Kak... ada yang ketuk pintu.",
+   "suara": "[scared] Kak... ada yang ketuk pintu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik (red ribbon pigtails) inside the studio holding her yellow pocket radio",
+   "shot": "upikstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Tiga ketukan pelan. Dari pintu yang sudah kami kunci.",
+   "suara": "[trembling] Tiga ketukan pelan. Dari pintu yang sudah kami kunci.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the locked studio door in the dark",
+   "shot": "pintu",
+   "teks_layar": ""
+  }
+ ]
+}

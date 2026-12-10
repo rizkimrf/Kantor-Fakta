@@ -1,0 +1,472 @@
+{
+ "label": "PENDENGAR TERAKHIR · BAGIAN 9",
+ "cepat": 1.22,
+ "jeda": 0.05,
+ "mulai": 0.05,
+ "onair": 0,
+ "seed": 91,
+ "teks": {
+  "tglrek": "10-12-2019"
+ },
+ "sampul": {
+  "adegan": "ratih",
+  "eks": {
+   "ratih": "takut"
+  },
+  "teks": "KABELNYA DICABUT",
+  "sub": "101,3 FM",
+  "ukuran": 86
+ },
+ "baris": [
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "takut"
+   },
+   "gerak": "tajam",
+   "tegang": 0.45,
+   "kunci": [
+    0,
+    1,
+    4
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "telepon",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 7,
+     "adegan": "kabel",
+     "gerak": "tajam"
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "tenang"
+   },
+   "tegang": 0.3,
+   "kunci": [
+    9,
+    10
+   ],
+   "potong": [
+    {
+     "kata": 9,
+     "adegan": "sobekanbuka",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "kursigores",
+   "gerak": "dorong",
+   "tegang": 0.4,
+   "kunci": [
+    6,
+    7
+   ]
+  },
+  {
+   "adegan": "jam",
+   "gerak": "dorong",
+   "tegang": 0.45,
+   "kunci": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "adegan": "lebar",
+   "gerak": "tarik",
+   "tegang": 0.55,
+   "kunci": [
+    5
+   ]
+  },
+  {
+   "adegan": "fotobelakang",
+   "gerak": "geser",
+   "tegang": 0.6,
+   "kunci": [
+    3
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "fotosobek",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 5,
+     "adegan": "fotobelakang",
+     "gerak": "geser"
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "kaget"
+   },
+   "tegang": 0.8,
+   "tr": 0,
+   "gerak": "tajam",
+   "kunci": [
+    5,
+    6
+   ]
+  },
+  {
+   "adegan": "nekstudio",
+   "eks": {
+    "nek": "takut"
+   },
+   "tegang": 0.6,
+   "kunci": [
+    1,
+    2
+   ]
+  },
+  {
+   "adegan": "telepon",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "kunci": [
+    5,
+    6
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "kabel",
+     "gerak": "tajam"
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.7
+  },
+  {
+   "adegan": "penelepon",
+   "tegang": 0.9,
+   "tr": 0,
+   "gerak": "tajam",
+   "jeda": 0.8,
+   "kunci": [
+    3
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "kaget"
+   },
+   "tegang": 0.9,
+   "tr": 0,
+   "kunci": [
+    3,
+    4
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "takut"
+   },
+   "lanjut": true,
+   "tegang": 0.85,
+   "kunci": [
+    6
+   ]
+  },
+  {
+   "adegan": "penelepon",
+   "tegang": 0.8,
+   "kunci": [
+    1,
+    2
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "tenang"
+   },
+   "tegang": 0.5,
+   "gerak": "tarik"
+  },
+  {
+   "adegan": "nekstudio",
+   "eks": {
+    "nek": "tenang"
+   },
+   "tegang": 0.55,
+   "kunci": [
+    1
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "rekaman",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 7,
+     "adegan": "nekstudio",
+     "gerak": "geser"
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.6
+  },
+  {
+   "adegan": "nekstudio",
+   "eks": {
+    "nek": "takut"
+   },
+   "tegang": 0.7,
+   "kunci": [
+    6,
+    7
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "takut"
+   },
+   "tegang": 0.75,
+   "kunci": [
+    1
+   ]
+  },
+  {
+   "adegan": "penelepon",
+   "tegang": 0.8,
+   "kunci": [
+    5,
+    6
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "radio",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "radio",
+   "lanjut": true,
+   "gerak": "dorong",
+   "tegang": 0.8,
+   "kunci": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "adegan": "fotosobek",
+   "gerak": "dorong",
+   "tegang": 0.9,
+   "kunci": [
+    0,
+    1
+   ]
+  },
+  {
+   "adegan": "penelepon",
+   "tegang": 1,
+   "cepat": 1.1,
+   "jeda": 0.8,
+   "tr": 0,
+   "gerak": "tajam",
+   "kunci": [
+    5
+   ]
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "radio",
+   "durasi": 1.0,
+   "tr": 0,
+   "gerak": "tajam",
+   "tegang": 1,
+   "jeda": 0.15
+  },
+  {
+   "adegan": "akhir",
+   "durasi": 1.4,
+   "tr": 0.25,
+   "gerak": "tarik",
+   "tegang": 0.35
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "gores",
+   "baris": 0,
+   "kata": 0,
+   "g": 0.001
+  },
+  {
+   "jenis": "dering",
+   "baris": 0,
+   "kata": 0,
+   "g": 0.8
+  },
+  {
+   "jenis": "dering",
+   "baris": 0,
+   "kata": 4,
+   "g": 0.9,
+   "pan": 0.5
+  },
+  {
+   "jenis": "kabel",
+   "baris": 0,
+   "kata": 7,
+   "g": 0.6
+  },
+  {
+   "jenis": "detak",
+   "baris": 3,
+   "kata": "awal",
+   "n": 3,
+   "jarak": 0.8,
+   "g": 0.45
+  },
+  {
+   "jenis": "bisik",
+   "baris": 4,
+   "kata": "awal",
+   "dur": 3.0,
+   "pan": -0.5
+  },
+  {
+   "jenis": "bisik",
+   "baris": 5,
+   "kata": "awal",
+   "dur": 3.5,
+   "pan": 0.5
+  },
+  {
+   "jenis": "riser",
+   "baris": 5,
+   "kata": 8,
+   "dur": 2.0,
+   "g": 0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 6,
+   "kata": 5,
+   "g": 0.9,
+   "lihat": 0.4
+  },
+  {
+   "jenis": "angkat",
+   "baris": 8,
+   "kata": 4
+  },
+  {
+   "jenis": "jeda",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.75,
+   "dur": 0.75,
+   "sisa": 0.3
+  },
+  {
+   "jenis": "dentum",
+   "baris": 10,
+   "kata": 0,
+   "geser": -0.05,
+   "g": 1.0,
+   "lihat": 0.5
+  },
+  {
+   "jenis": "statis",
+   "baris": 13,
+   "kata": 0,
+   "lihat": 0.3,
+   "g": 0.4
+  },
+  {
+   "jenis": "guntur",
+   "baris": 16,
+   "kata": "akhir",
+   "g": 0.9
+  },
+  {
+   "jenis": "riser",
+   "baris": 20,
+   "kata": 2,
+   "dur": 2.4,
+   "g": 0.8
+  },
+  {
+   "jenis": "dentum",
+   "baris": 21,
+   "kata": 1,
+   "g": 0.9,
+   "lihat": 0.4
+  },
+  {
+   "jenis": "riser",
+   "baris": 22,
+   "kata": "awal",
+   "geser": -0.9,
+   "dur": 3.0,
+   "g": 1.0
+  },
+  {
+   "jenis": "jeda",
+   "baris": 22,
+   "kata": "awal",
+   "geser": -0.85,
+   "dur": 0.85,
+   "sisa": 0.3
+  },
+  {
+   "jenis": "dentum",
+   "baris": 22,
+   "kata": 0,
+   "geser": -0.05,
+   "g": 1.15,
+   "lihat": 0.6
+  },
+  {
+   "jenis": "statis",
+   "penutup": 0,
+   "lihat": 0.3,
+   "g": 0.5
+  },
+  {
+   "jenis": "ketukan",
+   "penutup": 1,
+   "geser": 0.15,
+   "n": 3,
+   "g": 0.9
+  }
+ ],
+ "jeda_napas_maks": 0.3,
+ "versi": 2
+}

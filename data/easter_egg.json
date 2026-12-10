@@ -16,8 +16,9 @@
    "isi": "gantungan kentongan kecil di radio saku Upik",
    "tanam": 1,
    "bayar": 9,
-   "status": "ditanam",
-   "ditanam_di": "2026-12-10_pt-01-penelepon-0113"
+   "status": "dibayar",
+   "ditanam_di": "2026-12-10_pt-01-penelepon-0113",
+   "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
   },
   {
    "id": "E03",
@@ -51,8 +52,9 @@
    "isi": "bisikan di bawah musik",
    "tanam": 5,
    "bayar": 9,
-   "status": "ditanam",
-   "ditanam_di": "2026-12-11_pt-05-upik-tidak-ada"
+   "status": "dibayar",
+   "ditanam_di": "2026-12-11_pt-05-upik-tidak-ada",
+   "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
   },
   {
    "id": "E07",
@@ -76,9 +78,10 @@
    "isi": "suara latar di rekaman Laila mirip suara Nek Ijah",
    "tanam": 7,
    "bayar": 9,
-   "status": "ditanam",
+   "status": "dibayar",
    "ditanam_di": "2026-12-11_pt-07-halaman-log",
-   "catatan": "Di rekaman Laila \"ada yang bersenandung pelan\" (tidak disebut siapa). Bayar Bagian 9."
+   "catatan": "Di rekaman Laila \"ada yang bersenandung pelan\" (tidak disebut siapa). Bayar Bagian 9.",
+   "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
   },
   {
    "id": "E10",
@@ -108,6 +111,16 @@
    "status": "ditanam",
    "ditanam_di": "2026-12-12_pt-08-tujuh-tahun",
    "catatan": "Hanya di gambar. Dibayar Musim 2 Bagian 5 'Gantungan Kentongan'."
+  },
+  {
+   "id": "E13",
+   "isi": "radio saku Upik menyala sendiri (lampu dial) di bingkai penutup Bagian 9, sesudah telepon ditutup",
+   "tanam": 9,
+   "bayar": "II 1",
+   "status": "dibayar",
+   "ditanam_di": "2026-12-12_pt-09-laila-di-telepon",
+   "dibayar_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
+   "catatan": "Hanya gambar. Dibayar II 1: radio memutar suara Ratih tiga detik sebelum diucapkan."
   }
  ],
  "alur": {
@@ -168,6 +181,23 @@
    "bagian": "Pendengar Terakhir 3 (v2)",
    "isi": "Nek Ijah: dulu ada penyiar yang membuka surat dari gudang sebelum tanggalnya; besoknya dia tidak pernah siaran lagi.",
    "catatan": "Searah siklus tujuh tahun & penyiar pertama Wiryo (Bagian 8). Jangan dijawab siapa penyiar itu sebelum Musim 2 menentukannya."
+  },
+  {
+   "tanggal": "2026-12-10",
+   "bagian": "Pendengar Terakhir 9 (finale Musim 1)",
+   "isi": "Penelepon 01.13 = Laila (terpilih 2019), menjaga siaran 'biar nggak ada lagi yang dijemput'. Nek Ijah yang bersenandung di rekaman 2019 dan ada di studio saat Laila pergi. Laila: 'Yang dipilih tahun ini... bukan Kakak.'",
+   "catatan": "Musim 2 wajib menjelaskan: suara yang menjawab Laila di rekaman 2019 (B7) = suara Laila sendiri dari siaran yang belum disiarkan (aturan radio Musim 2). 01.14 tetap untuk II 9."
+  }
+ ],
+ "telur_musim2": [
+  {
+   "id": "II-E01",
+   "isi": "tanggal file rekaman di laptop Dodi = 11-12-2026 (besok)",
+   "tanam": "II 1",
+   "bayar": "II 4",
+   "status": "ditanam",
+   "ditanam_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
+   "catatan": "Hanya gambar (layar rekaman). Bayar II 4 'Siaran Besok'."
   }
  ]
 }
