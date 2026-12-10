@@ -1,9 +1,14 @@
-# Cek naskah PT-07 — Ken (9 Des 2026)
-Fiksi (Pendengar Terakhir): tanpa klaim fakta. `cek_standar.py` LULUS (155 kata, 15 tag emosi).
-- SUARA PUBLIK: penutup kartu ON AIR; seo.md tanpa ajakan & tanpa menyebut strategi; komentar tersemat gaya siaran. ✔
-- Horor: kalimat 1 sudah jalan (jarum jam lewat 01.13); teror naik 3 tahap (jam mati berjalan + pamali → log 7 tahun lalu berisi Laila → rekaman yang tak pernah disimpan berisi suara penelepon) → pengungkapan setengah; jeda sebelum kalimat akhir; kalimat akhir 5 kata. ✔
-- Konsisten: sobekan log dari Bagian 2 masih di tangan Ratih; radio saku (E11) dijawab; Laila adik Ratih sesuai rahasia tokoh; 2019 = 7 tahun lalu; Upik selamat. Hantu tidak tampil. ✔
-- Bayar E01, E03, E11; tanam E09 (senandung, tanpa menunjuk siapa) & E10 (hanya di gambar). Cliffhanger "pengungkapan setengah" (beda dari Bagian 5 & 6). ✔
-- Momen lucu: digendong / karung beras. Unsur modern: file rekaman laptop. Ramah iklan; orisinal. ✔
-- Standar Bos 6 Des — tiap benda disebut punya close-up: jam (jarum jalan), sobekan log (terlipat & terbuka), radio saku, laptop rekaman (2x), kursi penyiar (goresan). ✔
-Dibaca keras: lancar. Lolos → produksi.
+# Cek naskah v2 — Ken (10 Des 2026, format cerita baru)
+Hasil: **LULUS → produksi** (versi 1 di `v1/`). `cek_standar.py` LULUS (termasuk U6, U10, H9). Uji render tanpa suara: adegan 0 wajah tokoh + subtitle sejak frame 0, sampul wajah/foto + 2–3 kata.
+| Rubrik (sebelum produksi) | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara | ✓ | Baris 1 Ratih, kalimat pertama ≤ 12 kata, tanpa bisik |
+| 3 Berdiri sendiri | ✓ | Kalimat 1–2 menjelaskan siapa/di mana tanpa bagian lain |
+| 4 Kejelasan | ✓ | H9 LULUS, 0 bisikan |
+| 5 Pencerita | ✓ | Suara: Ratih, Nek Ijah, Penelepon (Dodi & tokoh lain dinarasikan Ratih) |
+| 6 Tanjakan | ✓ | Selingan lucu v1 dihapus |
+| 7 Puncak tuntas | ✓ | Laila pertama kali disebut di bagian ini (tidak bocor di PT-03–06). |
+| 10 Judul | ✓ | Kalimat hook ≤ 60 huruf, tanpa nomor seri |
+| 2, 8, 9 | setelah render | review Ken & QC Dimas |
+- Easter egg: Bayar E01 (jam melewati 01.13), E03 (log: Laila), E11 (radio dibawakan Nenek di foto). Tanam E09 (senandung di rekaman, tidak disebut siapa) & E10 (goresan kursi, sisipan gambar).
+- SUARA PUBLIK, fiksi, orisinal: ✓

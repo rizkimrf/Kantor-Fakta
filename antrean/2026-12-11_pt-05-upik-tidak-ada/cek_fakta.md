@@ -1,9 +1,14 @@
-# Cek naskah PT-05 — Ken (7 Des 2026)
-Fiksi (Pendengar Terakhir): tanpa klaim fakta. `cek_standar.py` LULUS.
-- SUARA PUBLIK: penutup kartu ON AIR; seo.md tanpa ajakan & tanpa menyebut strategi ("kecilkan dulu volumenya" = suasana siaran, bukan perintah interaksi). ✔
-- Horor: kalimat 1 sudah jalan (jam satu kurang lima, bangku kosong); teror naik 3 tahap (Upik hilang tanpa sandal & pintu tergerendel → CCTV hitam → radio tanpa baterai menyala, lagu yang belum diputar, bisikan) → suara Upik dari radio; jeda sebelum kejutan; kalimat akhir 4 kata. ✔
-- Konsisten: radio saku kuning bertanda KOSONG (Bagian 1–2); lagu senandung Upik (Bagian 4); CCTV 00.50–00.55 cocok dengan jam di naskah. Upik hilang tapi tidak terluka. ✔
-- Bayar E05, tanam E06 tanpa ditunjuk; menjawab sebagian pertanyaan Bagian 4. Cliffhanger "suara tanpa sumber" (beda dari Bagian 4). ✔
-- Momen lucu sandal dua-duanya kiri; pamali Nek Ijah lokal; ramah iklan; orisinal; melodi radio buatan sendiri (sintesis), bukan lagu nyata. ✔
-- Unsur modern: CCTV di HP. Standar Bos 6 Des: close-up bangku & sarung, jahe, sandal, pintu bergerendel, layar HP, radio saku. ✔
-Dibaca keras: lancar. Lolos → produksi.
+# Cek naskah v2 — Ken (10 Des 2026, format cerita baru)
+Hasil: **LULUS → produksi** (versi 1 di `v1/`). `cek_standar.py` LULUS (termasuk U6, U10, H9). Uji render tanpa suara: adegan 0 wajah tokoh + subtitle sejak frame 0, sampul wajah/foto + 2–3 kata.
+| Rubrik (sebelum produksi) | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara | ✓ | Baris 1 Ratih, kalimat pertama ≤ 12 kata, tanpa bisik |
+| 3 Berdiri sendiri | ✓ | Kalimat 1–2 menjelaskan siapa/di mana tanpa bagian lain |
+| 4 Kejelasan | ✓ | H9 LULUS, 0 bisikan |
+| 5 Pencerita | ✓ | Suara: Ratih, Nek Ijah, Upik (Dodi & tokoh lain dinarasikan Ratih) |
+| 6 Tanjakan | ✓ | Selingan lucu v1 dihapus |
+| 7 Puncak tuntas | ✓ | Pantangan Nek Ijah (jangan panggil nama tengah malam) lalu Ratih melanggarnya — jawaban 'aku di bawah' jadi ambigu. |
+| 10 Judul | ✓ | Kalimat hook ≤ 60 huruf, tanpa nomor seri |
+| 2, 8, 9 | setelah render | review Ken & QC Dimas |
+- Easter egg: Bayar E05: lagu senandung Upik keluar dari radio tanpa baterai. Tanam E06: bisikan di bawah musik (kini didengar Ratih, tetap tidak dijelaskan).
+- SUARA PUBLIK, fiksi, orisinal: ✓

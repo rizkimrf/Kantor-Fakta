@@ -1,7 +1,7 @@
 {
- "tahap": "disetujui",
+ "tahap": "produksi",
  "id_usulan": "PT-05",
- "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/9",
+ "judul": "Jam satu kurang lima, Upik hilang dari studio terkunci",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "warung Nek Ijah depan studio Radio Kentongan, jam satu kurang lima",
@@ -81,6 +81,16 @@
    "waktu": "2026-12-09T10:30:00Z",
    "siapa": "Ken + Rudi",
    "teks": "Jadwal digeser satu slot (2026-12-10 19:30 WITA → 2026-12-11 18:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+  },
+  {
+   "waktu": "2026-12-10T05:40+08:00",
+   "siapa": "Ken",
+   "teks": "Naskah v2 (format baru): 16 baris, suara: nek, ratih, upik. Versi 1 dicadangkan di v1/."
+  },
+  {
+   "waktu": "2026-12-10T14:20+08:00",
+   "siapa": "Ken",
+   "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
   }
  ],
  "terbit": {
@@ -98,5 +108,14 @@
   }
  },
  "video_asset_id": "6b1b689472aed50ebb391450d342ba20",
- "thumb_asset_id": "e211a68007ce9562ac82624b2ed49268"
+ "thumb_asset_id": "e211a68007ce9562ac82624b2ed49268",
+ "versi": 2,
+ "kerja_ulang": {
+  "tanggal": "2026-12-10",
+  "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
+  "versi_lama": {
+   "video_url": "/_blob/6b1b689472aed50ebb391450d342ba20",
+   "thumb_url": "/_blob/e211a68007ce9562ac82624b2ed49268"
+  }
+ }
 }

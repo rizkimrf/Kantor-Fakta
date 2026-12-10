@@ -1,9 +1,14 @@
-# Cek naskah PT-08 — Ken (9 Des 2026)
-Fiksi (Pendengar Terakhir): tanpa klaim fakta. `cek_standar.py` LULUS (153 kata).
-- SUARA PUBLIK: penutup kartu ON AIR; seo.md tanpa ajakan & tanpa menyebut strategi; komentar tersemat gaya siaran. Caption berupa pertanyaan siaran, bukan ajakan komentar. ✔
-- Horor: kalimat 1 sudah jalan (goresan = angka tahun); teror naik 3 tahap (pola tujuh tahun sampai tahun Laila → goresan menulis dirinya jadi tahun ini → nama penyiar pertama yang dilarang disebut + telepon saat jam berhenti) → kalimat langsung ke Ratih; jeda sebelum kalimat akhir; kalimat akhir 6 kata. ✔
-- Konsisten: kursi & goresan dari Bagian 7; potongan foto dari Bagian 6; jam yang sempat jalan berhenti lagi; Upik aman; hantu tidak tampil (goresan bertambah tanpa tangan). ✔
-- Bayar E10 & E07; tanam E12 hanya di gambar. Cliffhanger "suara langsung" (beda dari B5–B7). ✔
-- Momen lucu: dangdut & encok. Unsur modern: foto HP. Ramah iklan; orisinal; nama "Wiryo" fiktif. ✔
-- Standar Bos 6 Des — close-up tiap benda: lengan kursi (3x), layar HP, potongan foto + gantungan, telepon + jam. ✔
-Dibaca keras: lancar. Lolos → produksi.
+# Cek naskah v2 — Ken (10 Des 2026, format cerita baru)
+Hasil: **LULUS → produksi** (versi 1 di `v1/`). `cek_standar.py` LULUS (termasuk U6, U10, H9). Uji render tanpa suara: adegan 0 wajah tokoh + subtitle sejak frame 0, sampul wajah/foto + 2–3 kata.
+| Rubrik (sebelum produksi) | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara | ✓ | Baris 1 Ratih, kalimat pertama ≤ 12 kata, tanpa bisik |
+| 3 Berdiri sendiri | ✓ | Kalimat 1–2 menjelaskan siapa/di mana tanpa bagian lain |
+| 4 Kejelasan | ✓ | H9 LULUS, 0 bisikan |
+| 5 Pencerita | ✓ | Suara: Ratih, Nek Ijah, Penelepon (Dodi & tokoh lain dinarasikan Ratih) |
+| 6 Tanjakan | ✓ | Selingan lucu v1 dihapus |
+| 7 Puncak tuntas | ✓ | Penutup Penelepon [flat] tanpa bisikan; kalimat tidak berubah. |
+| 10 Judul | ✓ | Kalimat hook ≤ 60 huruf, tanpa nomor seri |
+| 2, 8, 9 | setelah render | review Ken & QC Dimas |
+- Easter egg: Bayar E10 (goresan berjarak tujuh tahun → 2026) & E07 (Wiryo). Tanam E12 (gantungan kentongan di samping potongan foto, hanya gambar).
+- SUARA PUBLIK, fiksi, orisinal: ✓

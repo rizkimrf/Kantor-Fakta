@@ -6,29 +6,50 @@
  "onair": 0,
  "seed": 81,
  "sampul": {
-  "adegan": "kursigores",
-  "teks": "2026",
+  "adegan": "ratih",
+  "eks": {
+   "ratih": "kaget"
+  },
+  "teks": "GILIRAN TAHUN INI",
   "sub": "101,3 FM",
-  "ukuran": 190
+  "ukuran": 82
  },
  "baris": [
   {
-   "adegan": "kursigores",
-   "gerak": "dorong",
-   "tegang": 0.35,
+   "adegan": "nekstudio",
+   "eks": {
+    "nek": "takut"
+   },
+   "tegang": 0.4,
+   "kunci": [
+    8,
+    9
+   ],
    "potong": [
     {
-     "kata": 5,
-     "adegan": "dodi",
-     "eks": {
-      "dodi": "takut"
-     },
+     "kata": 2,
+     "adegan": "kursigores",
      "gerak": "dorong"
     }
-   ],
+   ]
+  },
+  {
+   "adegan": "kursigores",
+   "gerak": "geser",
+   "tegang": 0.45,
    "kunci": [
-    6,
-    7
+    11,
+    12
+   ],
+   "potong": [
+    {
+     "kata": 10,
+     "adegan": "ratih",
+     "gerak": "dorong",
+     "eks": {
+      "ratih": "takut"
+     }
+    }
    ]
   },
   {
@@ -37,16 +58,6 @@
     "ratih": "takut"
    },
    "tegang": 0.45,
-   "kunci": [
-    7
-   ]
-  },
-  {
-   "adegan": "dodi",
-   "eks": {
-    "dodi": "tenang"
-   },
-   "tegang": 0.35,
    "kunci": [
     1,
     2
@@ -57,19 +68,20 @@
    "eks": {
     "dodi": "takut"
    },
-   "tegang": 0.45,
+   "tegang": 0.5,
+   "kunci": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
    "potong": [
     {
-     "kata": 4,
+     "kata": 5,
      "adegan": "hpgores",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    10,
-    11,
-    12,
-    13
    ]
   },
   {
@@ -77,31 +89,9 @@
    "eks": {
     "nek": "takut"
    },
-   "tegang": 0.5,
+   "tegang": 0.55,
    "kunci": [
     0,
-    1,
-    2
-   ]
-  },
-  {
-   "adegan": "upikstudio",
-   "eks": {
-    "upik": "senyum"
-   },
-   "tegang": 0.05,
-   "gerak": "dorong",
-   "kunci": [
-    7
-   ]
-  },
-  {
-   "adegan": "nekstudio",
-   "eks": {
-    "nek": "senyum"
-   },
-   "tegang": 0.05,
-   "kunci": [
     1,
     2
    ]
@@ -111,35 +101,26 @@
    "eks": {
     "ratih": "takut"
    },
-   "tegang": 0.55,
+   "tegang": 0.6,
+   "kunci": [
+    4,
+    5
+   ],
    "potong": [
     {
-     "kata": 5,
+     "kata": 3,
      "adegan": "kursigores",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    3,
-    4
    ]
   },
   {
-   "adegan": "dodi",
-   "eks": {
-    "dodi": "takut"
-   },
+   "adegan": "kursigores",
+   "gerak": "tajam",
    "tegang": 0.8,
-   "potong": [
-    {
-     "kata": 1,
-     "adegan": "kursigores",
-     "gerak": "tajam"
-    }
-   ],
    "kunci": [
-    1,
-    2
+    2,
+    3
    ]
   },
   {
@@ -161,24 +142,24 @@
     "upik": "tenang"
    },
    "tegang": 0.5,
+   "kunci": [
+    9,
+    10
+   ],
    "potong": [
     {
-     "kata": 6,
+     "kata": 9,
      "adegan": "fotosobek",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    6
    ]
   },
   {
    "adegan": "fotosobek",
-   "gerak": "dorong",
-   "tegang": 0.65,
    "lanjut": true,
+   "tegang": 0.65,
    "kunci": [
-    7
+    5
    ]
   },
   {
@@ -188,8 +169,7 @@
    },
    "tegang": 0.75,
    "kunci": [
-    1,
-    2,
+    9,
     10
    ]
   },
@@ -201,6 +181,16 @@
    "tegang": 0.7,
    "kunci": [
     1
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "nekstudio",
+     "gerak": "dorong",
+     "eks": {
+      "nek": "takut"
+     }
+    }
    ]
   },
   {
@@ -208,16 +198,15 @@
    "gerak": "tajam",
    "tegang": 0.85,
    "tr": 0,
+   "kunci": [
+    3
+   ],
    "potong": [
     {
-     "kata": 2,
+     "kata": 4,
      "adegan": "jam",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    0,
-    3
    ]
   },
   {
@@ -232,14 +221,14 @@
   },
   {
    "adegan": "penelepon",
+   "kunci": [
+    4
+   ],
    "tegang": 1,
    "cepat": 1.05,
    "jeda": 0.8,
    "tr": 0,
-   "gerak": "tajam",
-   "kunci": [
-    4
-   ]
+   "gerak": "tajam"
   }
  ],
  "penutup": [
@@ -284,41 +273,41 @@
   },
   {
    "jenis": "riser",
-   "baris": 7,
+   "baris": 5,
    "kata": 2,
    "dur": 2.0,
    "g": 0.6
   },
   {
    "jenis": "gores",
-   "baris": 8,
+   "baris": 6,
    "kata": 1,
    "g": 1.0
   },
   {
    "jenis": "dentum",
-   "baris": 9,
+   "baris": 7,
    "kata": 2,
    "g": 0.9,
    "lihat": 0.4
   },
   {
    "jenis": "statis",
-   "baris": 10,
-   "kata": 6,
+   "baris": 8,
+   "kata": 9,
    "lihat": 0.3,
    "g": 0.45
   },
   {
    "jenis": "dentum",
-   "baris": 11,
-   "kata": 7,
+   "baris": 9,
+   "kata": 5,
    "g": 0.8,
    "lihat": 0.4
   },
   {
    "jenis": "bisik",
-   "baris": 12,
+   "baris": 10,
    "kata": "awal",
    "dur": 2.0,
    "pan": -0.5,
@@ -326,20 +315,20 @@
   },
   {
    "jenis": "dering",
-   "baris": 14,
+   "baris": 12,
    "kata": "awal",
    "geser": -0.35,
    "g": 0.9
   },
   {
    "jenis": "jarum",
-   "baris": 14,
-   "kata": 2,
+   "baris": 12,
+   "kata": 4,
    "dur": 1
   },
   {
    "jenis": "detak",
-   "baris": 15,
+   "baris": 13,
    "kata": "awal",
    "n": 5,
    "jarak": 0.66,
@@ -347,7 +336,7 @@
   },
   {
    "jenis": "riser",
-   "baris": 16,
+   "baris": 14,
    "kata": "awal",
    "geser": -0.9,
    "dur": 3.0,
@@ -355,7 +344,7 @@
   },
   {
    "jenis": "jeda",
-   "baris": 16,
+   "baris": 14,
    "kata": "awal",
    "geser": -0.85,
    "dur": 0.85,
@@ -363,7 +352,7 @@
   },
   {
    "jenis": "dentum",
-   "baris": 16,
+   "baris": 14,
    "kata": 4,
    "geser": 0.1,
    "g": 1.15,
@@ -381,5 +370,6 @@
    "n": 3,
    "g": 0.9
   }
- ]
+ ],
+ "versi": 2
 }

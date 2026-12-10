@@ -3,7 +3,7 @@
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "bagian": "6/9",
- "judul": "Foto Peresmian di Ruang Bawah | Pendengar Terakhir 6/9",
+ "judul": "Suara Upik datang dari bawah lantai studio kami",
  "latar": "ruang bawah tanah (bekas ruang sortir surat) di bawah studio Radio Kentongan, gedung bekas kantor pos di ujung pasar kota kecil, lewat jam satu malam",
  "thumbnail_teks": "FOTO 1979",
  "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, sepia framed inauguration photo on a damp basement wall, the woman at the edge holding a lantern, face half-lit",
@@ -19,136 +19,173 @@
  },
  "cliffhanger": "kalimat membalik (Upik dijemput 'Nenek yang di foto', padahal Nek Ijah bersama Ratih & Dodi di warung)",
  "menjawab_pertanyaan_lama": "Bagian 5: 'Kak... aku di bawah' -> Upik di ruang bawah studio, selamat",
- "momen_hangat": "Upik nyengir tidak merasa hilang; Nek Ijah tertawa lega lalu berkelit 'muka orang kampung sini mirip-mirip'",
+ "momen_hangat": "tidak ada (format baru 10 Des: tanpa selingan lucu di tanjakan)",
  "unsur_modern": "senter HP untuk turun tangga",
  "adegan": [
   {
    "no": 1,
    "pembicara": "ratih",
-   "narasi": "Suara Upik dari bawah lantai. Di bawah karpet studio ada pintu kayu.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a wooden trapdoor in the studio floor under a rolled carpet, iron ring, rusty padlock hanging open, faint orange light leaking from the crack",
-   "shot": "palka",
+   "narasi": "Suara Upik datang dari bawah lantai studio kami. Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat.",
+   "suara": "Suara Upik datang dari bawah lantai studio kami. Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih's frightened close-up, then a wooden trapdoor under the studio carpet",
+   "shot": "dodi",
    "teks_layar": "PENDENGAR TERAKHIR · 6/9"
   },
   {
    "no": 2,
-   "pembicara": "dodi",
-   "narasi": "Pintu ke ruang bawah. Gemboknya sudah kebuka, padahal karatan begini.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the rusty open padlock on the trapdoor hasp",
-   "shot": "palka"
+   "pembicara": "ratih",
+   "narasi": "Gemboknya karatan, tapi sudah terbuka.",
+   "suara": "[nervous] Gemboknya karatan, tapi sudah terbuka.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, a rusty padlock hanging open",
+   "shot": "gembok",
+   "teks_layar": ""
   },
   {
    "no": 3,
    "pembicara": "nek",
    "narasi": "Itu ruang sortir surat zaman kantor pos. Puluhan tahun nggak ada yang turun.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah inside the studio holding her lantern, brown kebaya, white bun, whispering",
-   "shot": "nekstudio"
+   "suara": "[nervous] Itu ruang sortir surat zaman kantor pos. Puluhan tahun nggak ada yang turun.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah uneasy in the studio",
+   "shot": "nekstudio",
+   "teks_layar": ""
   },
   {
    "no": 4,
    "pembicara": "ratih",
-   "narasi": "Dod, nyalakan senter HP. Tangganya licin, bau tanah basah.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, narrow wet concrete stairs going down into darkness, a phone flashlight beam cutting through dust",
-   "shot": "tangga"
+   "narasi": "Dodi menyalakan senter HP. Tangganya licin, bau tanah basah.",
+   "suara": "Dodi menyalakan senter HP. Tangganya licin, bau tanah basah.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi with phone flashlight, then wet stone stairs going down",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 5,
-   "pembicara": "dodi",
-   "narasi": "Rat... di pojok ada cahaya kuning. Kayak lentera.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, dark old mail-sorting room, a small lantern glowing alone on a sorting table in the far corner",
-   "shot": "pojok"
+   "pembicara": "ratih",
+   "narasi": "Di pojok ada cahaya kuning. Seperti lentera.",
+   "suara": "[nervous] Di pojok ada cahaya kuning. Seperti lentera.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, a yellow lantern glow in the basement corner",
+   "shot": "dodigudang",
+   "teks_layar": ""
   },
   {
    "no": 6,
    "pembicara": "ratih",
    "narasi": "Upik!",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih in the basement sorting room, maroon hijab, red headphones, gasping",
-   "shot": "ratihgudang"
+   "suara": "[gasps] Upik!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih gasping",
+   "shot": "ratihgudang",
+   "teks_layar": ""
   },
   {
    "no": 7,
    "pembicara": "upik",
-   "narasi": "Kak Ratih! Upik nggak nyasar, kok. Upik nungguin dari tadi.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik sitting on a mail sack, yellow pocket radio, red-ribboned pigtails, grinning, safe",
-   "shot": "upikgudang"
+   "narasi": "Kak Ratih. Upik nungguin dari tadi.",
+   "suara": "Kak Ratih. Upik nungguin dari tadi.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik sitting calmly by a lantern, holding her yellow radio",
+   "shot": "upikgudang",
+   "teks_layar": ""
   },
   {
    "no": 8,
-   "pembicara": "nek",
-   "narasi": "Anak ini. Hilang setengah jam, ketemu malah nyengir.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah laughing with relief in the basement",
-   "shot": "nekgudang"
+   "pembicara": "ratih",
+   "narasi": "Upik baik-baik saja. Tapi di dinding ada foto lama.",
+   "suara": "Upik baik-baik saja. Tapi di dinding ada foto lama.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih relieved, then an old framed photo on the wall",
+   "shot": "ratihgudang",
+   "teks_layar": ""
   },
   {
    "no": 9,
-   "pembicara": "dodi",
-   "narasi": "Rat, di dinding ada foto. Peresmian Radio Kentongan, sembilan belas tujuh puluh sembilan.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, framed sepia group photo on the basement wall: inauguration of Radio Kentongan 1979, men in safari shirts, a woman at the edge in a kebaya holding a lantern",
-   "shot": "foto"
+   "pembicara": "ratih",
+   "narasi": "Peresmian Radio Kentongan, sembilan belas tujuh puluh sembilan.",
+   "suara": "Peresmian Radio Kentongan, sembilan belas tujuh puluh sembilan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the 1979 inauguration photo of Radio Kentongan",
+   "shot": "foto",
+   "teks_layar": ""
   },
   {
    "no": 10,
-   "pembicara": "dodi",
-   "narasi": "Tahunnya sama dengan yang tertulis di lentera Nenek.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Nek Ijah's brass lantern, the year 1979 engraved on its base",
-   "shot": "lenterabawah"
+   "pembicara": "ratih",
+   "narasi": "Tahunnya sama dengan ukiran di lentera Nek Ijah.",
+   "suara": "[nervous] Tahunnya sama dengan ukiran di lentera Nek Ijah.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the lantern base engraved 1979",
+   "shot": "lenterabawah",
+   "teks_layar": ""
   },
   {
    "no": 11,
    "pembicara": "ratih",
-   "narasi": "Yang berdiri paling pinggir. Kebaya cokelat, bawa lentera...",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, slow push in to the woman at the edge of the photo",
-   "shot": "foto"
+   "narasi": "Anehnya, perempuan paling pinggir memakai kebaya cokelat, membawa lentera.",
+   "suara": "[trembling] Anehnya, perempuan paling pinggir memakai kebaya cokelat, membawa lentera.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, pan to a woman at the edge of the photo, brown kebaya, holding a lantern",
+   "shot": "foto",
+   "teks_layar": ""
   },
   {
    "no": 12,
    "pembicara": "ratih",
-   "narasi": "Nek... itu wajah Nenek. Persis. Nggak tambah tua sedikit pun.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the woman's sepia face in the photo — identical to Nek Ijah",
-   "shot": "fotowajah"
+   "narasi": "Nek... itu wajah Nenek. Persis. Tidak tambah tua sedikit pun.",
+   "suara": "[trembling] Nek... itu wajah Nenek. Persis. Tidak tambah tua sedikit pun.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the woman's face in the photo: Nek Ijah, unchanged",
+   "shot": "ratihgudang",
+   "teks_layar": ""
   },
   {
    "no": 13,
    "pembicara": "nek",
    "narasi": "Orang kampung sini mukanya memang mirip-mirip, Nak.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah smiling calmly, a little too calm",
-   "shot": "nekgudang"
+   "suara": "[nervous] Orang kampung sini mukanya memang mirip-mirip, Nak.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah forcing a smile",
+   "shot": "nekgudang",
+   "teks_layar": ""
   },
   {
    "no": 14,
-   "pembicara": "dodi",
-   "narasi": "Di belakang fotonya ada daftar nama. Tulisan tangan.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, back of the photo: handwritten list of names, the last line torn off",
-   "shot": "fotobelakang"
+   "pembicara": "ratih",
+   "narasi": "Lalu di belakang foto ada daftar nama, ditulis tangan.",
+   "suara": "Lalu di belakang foto ada daftar nama, ditulis tangan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the back of the photo: a handwritten list of names, last line torn",
+   "shot": "fotobelakang",
+   "teks_layar": ""
   },
   {
    "no": 15,
    "pembicara": "ratih",
-   "narasi": "Pik, tadi siapa yang buka gembok pintunya?",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih turning to Upik, worried",
-   "shot": "ratihgudang"
+   "narasi": "Pik, tadi siapa yang membuka gembok pintunya?",
+   "suara": "[scared] Pik, tadi siapa yang membuka gembok pintunya?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih turning to Upik, then the open padlock",
+   "shot": "ratihgudang",
+   "teks_layar": ""
   },
   {
    "no": 16,
    "pembicara": "upik",
    "narasi": "Kan Nenek. Nenek yang ajak Upik turun, bawa lentera.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik answering innocently, holding the pocket radio",
-   "shot": "upikgudang"
+   "suara": "Kan Nenek. Nenek yang ajak Upik turun, bawa lentera.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik answering matter-of-factly",
+   "shot": "upikgudang",
+   "teks_layar": ""
   },
   {
    "no": 17,
    "pembicara": "ratih",
    "narasi": "Nenek dari tadi sama kami di warung, Pik.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih scared, eyes wide",
+   "suara": "[scared] Nenek dari tadi sama kami di warung, Pik.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih going pale",
    "shot": "ratihgudang",
-   "jeda": true
+   "teks_layar": ""
   },
   {
    "no": 18,
    "pembicara": "upik",
    "narasi": "Bukan Nenek yang itu, Kak. Nenek yang di foto.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, hard cut to the woman's sepia face in the photo, red tint",
-   "shot": "fotowajah"
+   "suara": "Bukan Nenek yang itu, Kak. Nenek yang di foto.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik pointing at the photo, then the photo face",
+   "shot": "upikgudang",
+   "teks_layar": "",
+   "jeda": true
   }
- ]
+ ],
+ "versi": 2,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)"
 }

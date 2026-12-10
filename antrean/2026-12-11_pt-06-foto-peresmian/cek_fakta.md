@@ -1,9 +1,14 @@
-# Cek naskah PT-06 — Ken (8 Des 2026)
-Fiksi (Pendengar Terakhir): tanpa klaim fakta. `cek_standar.py` LULUS (158 kata, 16 tag emosi).
-- SUARA PUBLIK: penutup kartu ON AIR; seo.md tanpa ajakan & tanpa menyebut strategi; komentar tersemat gaya siaran. ✔
-- Horor: kalimat 1 sudah jalan (suara Upik dari bawah lantai); teror naik 3 tahap (pintu tersembunyi & gembok sudah terbuka → tangga gelap & lentera tak bertuan → foto 1979 dengan wajah Nek Ijah) → kalimat membalik Upik; jeda sebelum kejutan; kalimat akhir 4 kata. ✔
-- Konsisten: lentera 1979 (Bagian 3) dibayar; ruang sortir surat cocok dengan gedung bekas kantor pos (Bagian 3); Upik selamat, tidak terluka; radio saku kuning tetap dibawa Upik. Hantu tidak tampil (hanya foto lama). ✔
-- Bayar E04, tanam E07 hanya di gambar (tidak ditunjuk). Cliffhanger "kalimat membalik" (beda dari Bagian 5). Menjawab "aku di bawah". ✔
-- Momen lucu: Upik nyengir, Nek Ijah tertawa lega & berkelit. Unsur modern: senter HP. Ramah iklan; orisinal. ✔
-- Standar Bos 6 Des — tiap benda disebut punya close-up: pintu kayu/gembok (palka), tangga, lentera pojok, foto, lentera 1979, wajah di foto, belakang foto. ✔
-Dibaca keras: lancar. Lolos → produksi.
+# Cek naskah v2 — Ken (10 Des 2026, format cerita baru)
+Hasil: **LULUS → produksi** (versi 1 di `v1/`). `cek_standar.py` LULUS (termasuk U6, U10, H9). Uji render tanpa suara: adegan 0 wajah tokoh + subtitle sejak frame 0, sampul wajah/foto + 2–3 kata.
+| Rubrik (sebelum produksi) | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara | ✓ | Baris 1 Ratih, kalimat pertama ≤ 12 kata, tanpa bisik |
+| 3 Berdiri sendiri | ✓ | Kalimat 1–2 menjelaskan siapa/di mana tanpa bagian lain |
+| 4 Kejelasan | ✓ | H9 LULUS, 0 bisikan |
+| 5 Pencerita | ✓ | Suara: Ratih, Nek Ijah, Upik (Dodi & tokoh lain dinarasikan Ratih) |
+| 6 Tanjakan | ✓ | Selingan lucu v1 dihapus |
+| 7 Puncak tuntas | ✓ | Jawaban Bagian 5: Upik di ruang bawah, selamat. Kejutan: dijemput 'Nenek yang di foto'. |
+| 10 Judul | ✓ | Kalimat hook ≤ 60 huruf, tanpa nomor seri |
+| 2, 8, 9 | setelah render | review Ken & QC Dimas |
+- Easter egg: Bayar E04: tahun foto = ukiran lentera. Tanam E07 (daftar nama di belakang foto, baris terakhir sobek, hanya gambar) & E11 (radio kuning di tangan Upik, tidak disebut).
+- SUARA PUBLIK, fiksi, orisinal: ✓

@@ -9,10 +9,13 @@
   "tglrek": "10-12-2019"
  },
  "sampul": {
-  "adegan": "sobekanbuka",
-  "teks": "01.13 LAILA",
+  "adegan": "ratih",
+  "eks": {
+   "ratih": "takut"
+  },
+  "teks": "ADA YANG DIJEMPUT",
   "sub": "101,3 FM",
-  "ukuran": 140
+  "ukuran": 80
  },
  "baris": [
   {
@@ -20,19 +23,17 @@
    "eks": {
     "ratih": "takut"
    },
-   "gerak": "tajam",
-   "tegang": 0.35,
+   "tegang": 0.4,
+   "kunci": [
+    12,
+    13
+   ],
    "potong": [
     {
-     "kata": 1,
+     "kata": 9,
      "adegan": "jam",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    5,
-    6,
-    7
    ]
   },
   {
@@ -41,16 +42,18 @@
     "dodi": "takut"
    },
    "tegang": 0.4,
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "jam",
-     "gerak": "dorong"
-    }
-   ],
    "kunci": [
-    1,
-    4
+    1
+   ]
+  },
+  {
+   "adegan": "jam",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "kunci": [
+    8,
+    9,
+    10
    ]
   },
   {
@@ -58,50 +61,11 @@
    "eks": {
     "nek": "takut"
    },
-   "tegang": 0.5,
+   "tegang": 0.55,
+   "gerak": "tajam",
    "kunci": [
     0,
     10
-   ]
-  },
-  {
-   "adegan": "upikstudio",
-   "eks": {
-    "upik": "senyum"
-   },
-   "tegang": 0.05,
-   "gerak": "dorong",
-   "kunci": [
-    5
-   ]
-  },
-  {
-   "adegan": "nekstudio",
-   "eks": {
-    "nek": "senyum"
-   },
-   "tegang": 0.05,
-   "kunci": [
-    4,
-    5
-   ]
-  },
-  {
-   "adegan": "dodi",
-   "eks": {
-    "dodi": "tenang"
-   },
-   "tegang": 0.3,
-   "potong": [
-    {
-     "kata": 1,
-     "adegan": "sobekan",
-     "gerak": "dorong"
-    }
-   ],
-   "kunci": [
-    1,
-    2
    ]
   },
   {
@@ -112,25 +76,39 @@
    "tegang": 0.45,
    "potong": [
     {
-     "kata": 3,
-     "adegan": "sobekanbuka",
+     "kata": 4,
+     "adegan": "sobekan",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    4,
-    5,
-    7,
-    8
    ]
   },
   {
    "adegan": "sobekanbuka",
    "gerak": "dorong",
-   "tegang": 0.55,
-   "lanjut": true,
+   "tegang": 0.5,
    "kunci": [
-    9
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "adegan": "sobekanbuka",
+   "lanjut": true,
+   "tegang": 0.55,
+   "kunci": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "adegan": "sobekanbuka",
+   "lanjut": true,
+   "tegang": 0.65,
+   "kunci": [
+    0
    ]
   },
   {
@@ -138,46 +116,28 @@
    "eks": {
     "ratih": "tenang"
    },
-   "tegang": 0.4,
+   "tegang": 0.45,
    "gerak": "dorong",
    "kunci": [
-    0,
-    3
+    1
    ]
   },
   {
-   "adegan": "dodi",
+   "adegan": "upikstudio",
    "eks": {
-    "dodi": "tenang"
+    "upik": "tenang"
    },
-   "tegang": 0.3,
-   "kunci": [
-    2
-   ]
-  },
-  {
-   "adegan": "radio",
    "tegang": 0.5,
+   "kunci": [
+    12
+   ],
    "potong": [
     {
-     "kata": 6,
+     "kata": 7,
      "adegan": "fotowajah",
      "gerak": "tajam"
-    },
-    {
-     "kata": 10,
-     "adegan": "upikstudio",
-     "gerak": "dorong",
-     "eks": {
-      "upik": "tenang"
-     }
     }
-   ],
-   "kunci": [
-    6,
-    9
-   ],
-   "gerak": "dorong"
+   ]
   },
   {
    "adegan": "nekstudio",
@@ -186,8 +146,8 @@
    },
    "tegang": 0.55,
    "kunci": [
-    4,
-    5
+    2,
+    3
    ]
   },
   {
@@ -196,16 +156,16 @@
     "dodi": "takut"
    },
    "tegang": 0.6,
+   "kunci": [
+    11,
+    12
+   ],
    "potong": [
     {
-     "kata": 1,
+     "kata": 5,
      "adegan": "rekaman",
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    2,
-    5
    ]
   },
   {
@@ -220,9 +180,6 @@
      "durasi": 1.4,
      "gerak": "dorong"
     }
-   ],
-   "kunci": [
-    0
    ]
   },
   {
@@ -230,9 +187,7 @@
    "gerak": "dorong",
    "tegang": 0.75,
    "kunci": [
-    1,
-    2,
-    8
+    4
    ]
   },
   {
@@ -244,20 +199,27 @@
    "tr": 0,
    "gerak": "tajam",
    "kunci": [
-    5,
-    6
+    3,
+    4
+   ],
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "penelepon",
+     "gerak": "dorong"
+    }
    ]
   },
   {
    "adegan": "penelepon",
+   "kunci": [
+    4
+   ],
    "tegang": 1,
    "cepat": 1.05,
    "jeda": 0.8,
    "tr": 0,
-   "gerak": "tajam",
-   "kunci": [
-    4
-   ]
+   "gerak": "tajam"
   }
  ],
  "penutup": [
@@ -281,90 +243,83 @@
   {
    "jenis": "jarum",
    "baris": 0,
-   "kata": 1,
+   "kata": 9,
    "dur": 7
   },
   {
    "jenis": "detak",
    "baris": 0,
-   "kata": 2,
+   "kata": 10,
    "n": 4,
    "jarak": 0.9,
    "g": 0.55
   },
   {
    "jenis": "riser",
-   "baris": 0,
-   "kata": 3,
+   "baris": 2,
+   "kata": "awal",
    "dur": 1.8,
    "g": 0.45
   },
   {
    "jenis": "riser",
-   "baris": 2,
+   "baris": 3,
    "kata": "awal",
    "dur": 2.0,
    "g": 0.55
   },
   {
    "jenis": "statis",
-   "baris": 6,
-   "kata": 3,
+   "baris": 5,
+   "kata": 0,
    "lihat": 0.3,
    "g": 0.45
   },
   {
    "jenis": "dentum",
    "baris": 7,
-   "kata": 9,
-   "g": 0.7,
-   "lihat": 0.3
-  },
-  {
-   "jenis": "lagu",
-   "baris": 10,
-   "kata": 1,
-   "dur": 2.2,
-   "g": 0.5
+   "kata": 0,
+   "g": 0.8,
+   "lihat": 0.35
   },
   {
    "jenis": "dentum",
-   "baris": 10,
-   "kata": 6,
+   "baris": 9,
+   "kata": 7,
    "g": 0.8,
    "lihat": 0.4
   },
   {
    "jenis": "riser",
-   "baris": 12,
+   "baris": 11,
    "kata": "awal",
    "dur": 2.5,
    "g": 0.7
   },
   {
    "jenis": "rekjalan",
-   "baris": 14,
+   "baris": 12,
    "kata": 0,
    "geser": -0.2
   },
   {
    "jenis": "statis",
-   "baris": 14,
+   "baris": 12,
    "kata": "awal",
    "lihat": 0.25,
    "g": 0.4
   },
   {
    "jenis": "bisik",
-   "baris": 14,
-   "kata": 6,
+   "baris": 13,
+   "kata": 0,
    "dur": 2.5,
    "pan": 0.5,
    "g": 0.9
   },
   {
    "jenis": "detak",
-   "baris": 15,
+   "baris": 14,
    "kata": "awal",
    "n": 5,
    "jarak": 0.66,
@@ -372,7 +327,7 @@
   },
   {
    "jenis": "riser",
-   "baris": 16,
+   "baris": 15,
    "kata": "awal",
    "geser": -0.9,
    "dur": 3.0,
@@ -380,7 +335,7 @@
   },
   {
    "jenis": "jeda",
-   "baris": 16,
+   "baris": 15,
    "kata": "awal",
    "geser": -0.85,
    "dur": 0.85,
@@ -388,7 +343,7 @@
   },
   {
    "jenis": "dentum",
-   "baris": 16,
+   "baris": 15,
    "kata": 4,
    "geser": 0.1,
    "g": 1.15,
@@ -406,5 +361,6 @@
    "n": 3,
    "g": 0.9
   }
- ]
+ ],
+ "versi": 2
 }

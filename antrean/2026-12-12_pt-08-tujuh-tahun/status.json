@@ -1,7 +1,7 @@
 {
- "tahap": "disetujui",
+ "tahap": "produksi",
  "id_usulan": "PT-08",
- "judul": "Tujuh Tahun Sekali | Pendengar Terakhir 8/9",
+ "judul": "Goresan di kursi siaranku bertambah sendiri",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "latar": "studio Radio Kentongan di gedung bekas kantor pos, lewat jam satu malam",
@@ -72,6 +72,16 @@
    "waktu": "2026-12-09T10:30:00Z",
    "siapa": "Ken + Rudi",
    "teks": "Jadwal digeser satu slot (2026-12-12 18:30 WITA → 2026-12-12 19:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+  },
+  {
+   "waktu": "2026-12-10T05:40+08:00",
+   "siapa": "Ken",
+   "teks": "Naskah v2 (format baru): 15 baris, suara: nek, penelepon, ratih. Versi 1 dicadangkan di v1/."
+  },
+  {
+   "waktu": "2026-12-10T14:20+08:00",
+   "siapa": "Ken",
+   "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
   }
  ],
  "terbit": {
@@ -89,5 +99,14 @@
   }
  },
  "video_asset_id": "0cb85dd35fe94024ab9583e7854a68b4",
- "thumb_asset_id": "3c8db84e98c1ed355c2574b5be1f2ed6"
+ "thumb_asset_id": "3c8db84e98c1ed355c2574b5be1f2ed6",
+ "versi": 2,
+ "kerja_ulang": {
+  "tanggal": "2026-12-10",
+  "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
+  "versi_lama": {
+   "video_url": "/_blob/0cb85dd35fe94024ab9583e7854a68b4",
+   "thumb_url": "/_blob/3c8db84e98c1ed355c2574b5be1f2ed6"
+  }
+ }
 }

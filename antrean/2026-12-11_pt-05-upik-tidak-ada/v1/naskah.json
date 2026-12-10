@@ -1,0 +1,139 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "bagian": "5/9",
+ "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/9",
+ "latar": "warung wedang jahe Nek Ijah di depan studio Radio Kentongan (gedung bekas kantor pos, ujung pasar kota kecil), jam satu kurang lima, hujan",
+ "thumbnail_teks": "UPIK HILANG",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, yellow pocket radio glowing alone on an empty wooden bench, checkered sarong, rain",
+ "easter_egg": {
+  "tanam": [
+   "E06 bisikan di bawah musik (Dodi mendengar orang berbisik di bawah lagu dari radio saku; tidak dijelaskan)"
+  ],
+  "bayar": [
+   "E05 lagu yang Upik senandungkan di Bagian 4 keluar dari radio saku tanpa baterai — 'belum pernah kalian putar'"
+  ],
+  "catatan_bayar": "E01–E04 belum jatuh tempo (Bagian 7, 12, 8, 6)."
+ },
+ "cliffhanger": "suara tanpa sumber (suara Upik dari radio: 'Kak... aku di bawah.')",
+ "menjawab_pertanyaan_lama": "Bagian 4: kenapa nama Upik di baris 01.13 -> menjelang 01.13 Upik hilang",
+ "momen_hangat": "Sandal Upik dua-duanya kiri: 'Dari kecil memang begitu dia.'",
+ "unsur_modern": "rekaman kamera depan studio dicek lewat HP",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Jam satu kurang lima. Bangku warung Nek Ijah kosong.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, empty wooden bench at Nek Ijah's ginger-tea stall in front of the studio, a checkered sarong left on it, rain",
+   "shot": "bangkukosong",
+   "teks_layar": "PENDENGAR TERAKHIR · 5/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "nek",
+   "narasi": "Upik tadi tidur di situ, berselimut sarung. Nenek cuma ambil jahe sebentar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah worried, brown kebaya, white bun; cut to the sarong on the bench and the ginger tea tray",
+   "shot": "nek"
+  },
+  {
+   "no": 3,
+   "pembicara": "dodi",
+   "narasi": "Paling ke kamar mandi, Nek. Anak kecil kan sering kebelet tengah malam. Sandalnya juga nggak ada, kan?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi at the stall, square glasses, grey hoodie, rain",
+   "shot": "dodiwarung"
+  },
+  {
+   "no": 4,
+   "pembicara": "nek",
+   "narasi": "Sandalnya di bawah bangku. Dua-duanya kiri. Dari kecil memang begitu dia.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of two green flip-flops under the bench, both for the left foot",
+   "shot": "sandal"
+  },
+  {
+   "no": 5,
+   "pembicara": "ratih",
+   "narasi": "Berarti dia pergi nyeker. Kamar mandi kosong, pintu studio masih digerendel dari dalam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih at the stall, worried; cut to the studio door bolted from inside",
+   "shot": "ratihwarung"
+  },
+  {
+   "no": 6,
+   "pembicara": "dodi",
+   "narasi": "Kamera depan studio. Aku cek dari HP.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi raising his phone",
+   "shot": "dodiwarung"
+  },
+  {
+   "no": 7,
+   "pembicara": "dodi",
+   "narasi": "Rekamannya putus. Dari jam satu kurang sepuluh, layarnya hitam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a phone showing the studio front camera feed: black screen, NO PICTURE, timestamp 00.50",
+   "shot": "hpcctv"
+  },
+  {
+   "no": 8,
+   "pembicara": "nek",
+   "narasi": "Jangan panggil namanya keras-keras tengah malam. Nanti yang menyahut bukan dia.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah whispering a taboo, eyes wide",
+   "shot": "nek"
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Dod. Radio kuningnya ketinggalan di bangku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih noticing the pocket radio; cut to the yellow pocket radio on the bench",
+   "shot": "ratihwarung"
+  },
+  {
+   "no": 10,
+   "pembicara": "dodi",
+   "narasi": "Baterainya kan sudah kosong dari kemarin, Rat. Wadahnya aja melompong, nggak ada isinya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the yellow pocket radio with the empty battery compartment marked KOSONG",
+   "shot": "radio"
+  },
+  {
+   "no": 11,
+   "pembicara": "ratih",
+   "narasi": "Terus kenapa lampunya nyala sendiri?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the yellow pocket radio's dial light glowing by itself",
+   "shot": "radio"
+  },
+  {
+   "no": 12,
+   "pembicara": "nek",
+   "narasi": "Lagu ini... yang tadi Upik senandungkan. Belum pernah kalian putar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah trembling",
+   "shot": "nek"
+  },
+  {
+   "no": 13,
+   "pembicara": "dodi",
+   "narasi": "Di bawah musiknya ada suara lain, Rat. Kayak orang berbisik.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi leaning toward the radio, scared",
+   "shot": "dodiwarung"
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Siaran kita lagi jeda iklan, Dod. Ini siaran siapa?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih trembling",
+   "shot": "ratihwarung"
+  },
+  {
+   "no": 15,
+   "pembicara": "ratih",
+   "narasi": "Pik? Upik... kamu dengar Kakak?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih whispering into the radio; cut to the radio",
+   "shot": "ratihwarung"
+  },
+  {
+   "no": 16,
+   "pembicara": "upik",
+   "narasi": "Kak... aku di bawah.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the glowing pocket radio speaker; a child's whisper comes out",
+   "shot": "radio",
+   "jeda": true
+  }
+ ]
+}

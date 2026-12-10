@@ -3,9 +3,9 @@
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
  "bagian": "7/9",
- "judul": "Halaman Log yang Hilang | Pendengar Terakhir 7/9",
+ "judul": "Jam mati di studio kami jalan sendiri malam ini",
  "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil, lewat jam satu malam, hujan di atap seng",
- "thumbnail_teks": "01.13 · LAILA",
+ "thumbnail_teks": "ADA YANG DIJEMPUT",
  "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, torn logbook page on the broadcast desk, single red handwritten entry 01.13 LAILA, date 10 DES 2019",
  "easter_egg": {
   "bayar": [
@@ -21,129 +21,155 @@
  },
  "cliffhanger": "pengungkapan setengah: rekaman 7 tahun lalu berisi suara penelepon 01.13 — 'Jangan biarkan dia jadi penyiar' ('dia' tidak dijelaskan)",
  "menjawab_pertanyaan_lama": "Bagian 2: halaman log yang sobek → isinya telepon Laila 7 tahun lalu; Bagian 6: siapa membawa radio Upik turun",
- "momen_hangat": "Upik minta digendong, Nek Ijah: 'badanmu segede karung beras, Nenek yang minta digendong'",
+ "momen_hangat": "tidak ada (format baru 10 Des: tanpa selingan lucu di tanjakan)",
  "unsur_modern": "file rekaman di laptop Dodi (Bagian 6 senter HP)",
  "adegan": [
   {
    "no": 1,
    "pembicara": "ratih",
-   "narasi": "Jarum jam studio lewat dari satu tiga belas. Baru kali ini.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio wall clock, the red second hand ticking forward past 1:13 for the first time",
-   "shot": "jam",
+   "narasi": "Jam studio kami macet di satu lewat tiga belas. Malam ini jarumnya jalan sendiri.",
+   "suara": "Jam studio kami macet di satu lewat tiga belas. Malam ini jarumnya jalan sendiri.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih's frightened close-up, then the studio clock hands moving",
+   "shot": "ratih",
    "teks_layar": "PENDENGAR TERAKHIR · 7/9"
   },
   {
    "no": 2,
-   "pembicara": "dodi",
-   "narasi": "Detiknya jalan, Rat. Padahal baterainya sudah kucopot dari minggu lalu.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi in the studio, hoodie and square glasses, holding the empty clock battery slot, nervous",
-   "shot": "dodi"
+   "pembicara": "ratih",
+   "narasi": "Padahal baterainya sudah dicopot Dodi sejak minggu lalu.",
+   "suara": "[nervous] Padahal baterainya sudah dicopot Dodi sejak minggu lalu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi holding the removed battery",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 3,
-   "pembicara": "nek",
-   "narasi": "Pamali. Jam mati yang jalan sendiri, tandanya ada yang mau dijemput.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah inside the studio with her lantern, brown kebaya, white bun, whispering a warning",
-   "shot": "nekstudio"
+   "pembicara": "ratih",
+   "narasi": "Detiknya bergerak, pelan, melewati satu lewat tiga belas untuk pertama kali.",
+   "suara": "Detiknya bergerak, pelan, melewati satu lewat tiga belas untuk pertama kali.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the second hand passing 01.13",
+   "shot": "jam",
+   "teks_layar": ""
   },
   {
    "no": 4,
-   "pembicara": "upik",
-   "narasi": "Upik nggak mau dijemput. Upik maunya digendong aja.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik in the studio with her yellow pocket radio, red-ribboned pigtails, playful grin",
-   "shot": "upikstudio"
+   "pembicara": "nek",
+   "narasi": "Pamali. Jam mati yang jalan sendiri, tandanya ada yang mau dijemput.",
+   "suara": "[scared] Pamali. Jam mati yang jalan sendiri, tandanya ada yang mau dijemput.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah warning",
+   "shot": "nekstudio",
+   "teks_layar": ""
   },
   {
    "no": 5,
-   "pembicara": "nek",
-   "narasi": "Badanmu sudah segede karung beras, Pik. Nenek yang minta digendong.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah laughing softly, waving her hand at Upik",
-   "shot": "nekstudio"
+   "pembicara": "ratih",
+   "narasi": "Sejak kemarin aku menyimpan sobekan halaman log itu di saku. Belum berani kubuka.",
+   "suara": "Sejak kemarin aku menyimpan sobekan halaman log itu di saku. Belum berani kubuka.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih holding the folded torn log page",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 6,
-   "pembicara": "dodi",
-   "narasi": "Rat, sobekan log yang kamu pegang dari kemarin. Belum kamu buka?",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of a folded torn logbook page held in Ratih's hand",
-   "shot": "sobekan"
+   "pembicara": "ratih",
+   "narasi": "Tanggalnya hari ini. Tapi tujuh tahun lalu.",
+   "suara": "[nervous] Tanggalnya hari ini. Tapi tujuh tahun lalu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the unfolded page dated 10-12-2019",
+   "shot": "sobekanbuka",
+   "teks_layar": ""
   },
   {
    "no": 7,
    "pembicara": "ratih",
-   "narasi": "Belum berani, Dod. Tanggalnya... hari ini. Tapi tujuh tahun lalu.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the torn log page unfolded on the desk: date 10 DES 2019, a single entry at 01.13",
-   "shot": "sobekanbuka"
+   "narasi": "Isinya cuma satu baris. Satu lewat tiga belas.",
+   "suara": "Isinya cuma satu baris. Satu lewat tiga belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, one handwritten line: 01.13",
+   "shot": "sobekanbuka",
+   "teks_layar": ""
   },
   {
    "no": 8,
-   "pembicara": "dodi",
-   "narasi": "Cuma satu baris yang diisi. Satu lewat tiga belas. Laila.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the single handwritten line: 01.13 — LAILA",
-   "shot": "sobekanbuka"
+   "pembicara": "ratih",
+   "narasi": "Laila.",
+   "suara": "[trembling] Laila.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the name Laila on the line",
+   "shot": "sobekanbuka",
+   "teks_layar": ""
   },
   {
    "no": 9,
    "pembicara": "ratih",
-   "narasi": "Laila itu adikku, Dod. Dia hilang malam itu, habis nelpon radio ini.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih at the mic, maroon hijab, red headphones around her neck, eyes wet, quiet",
-   "shot": "ratih"
+   "narasi": "Laila adikku. Dia hilang malam itu, setelah menelepon radio ini.",
+   "suara": "[sad] Laila adikku. Dia hilang malam itu, setelah menelepon radio ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih's quiet grief",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 10,
-   "pembicara": "dodi",
-   "narasi": "Kamu nggak pernah cerita, Rat.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi lowering his eyes, quiet",
-   "shot": "dodi"
+   "pembicara": "ratih",
+   "narasi": "Upik bilang, radionya tadi dibawakan turun oleh nenek yang di foto. Katanya untukku.",
+   "suara": "Upik bilang, radionya tadi dibawakan turun oleh nenek yang di foto. Katanya untukku.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik holding out the yellow radio, then the photo face",
+   "shot": "upikstudio",
+   "teks_layar": ""
   },
   {
    "no": 11,
-   "pembicara": "upik",
-   "narasi": "Kak, radio Upik tadi dibawain turun Nenek yang di foto. Katanya buat Kak Ratih.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Upik's yellow pocket radio, its dial light glowing",
-   "shot": "radio"
+   "pembicara": "nek",
+   "narasi": "Sudah, Nak. Jangan cerita itu tengah malam.",
+   "suara": "[nervous] Sudah, Nak. Jangan cerita itu tengah malam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah cutting the conversation short",
+   "shot": "nekstudio",
+   "teks_layar": ""
   },
   {
    "no": 12,
-   "pembicara": "nek",
-   "narasi": "Sudah, Pik. Jangan cerita itu tengah malam.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah looking away, lantern light trembling",
-   "shot": "nekstudio"
+   "pembicara": "ratih",
+   "narasi": "Lalu di laptop Dodi muncul rekaman yang tidak pernah dia simpan. Tanggalnya sama.",
+   "suara": "Lalu di laptop Dodi muncul rekaman yang tidak pernah dia simpan. Tanggalnya sama.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, an unknown audio file appearing on Dodi's laptop",
+   "shot": "dodi",
+   "teks_layar": ""
   },
   {
    "no": 13,
-   "pembicara": "dodi",
-   "narasi": "Di laptopku ada rekaman yang nggak pernah kusimpan. Tanggalnya sama.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi's laptop screen: an audio file he never saved, dated 10-12-2019, 01.13",
-   "shot": "rekaman"
+   "pembicara": "ratih",
+   "narasi": "Kami putar pelan-pelan. Suara Laila putus-putus, seperti dari jauh.",
+   "suara": "[nervous] Kami putar pelan-pelan. Suara Laila putus-putus, seperti dari jauh.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih listening; the scratched arm of her chair",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 14,
    "pembicara": "ratih",
-   "narasi": "Putar, Dod.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the broadcaster's chair armrest with faint scratched numbers, Ratih sitting down",
-   "shot": "kursigores"
+   "narasi": "Di belakangnya ada yang bersenandung pelan sekali.",
+   "suara": "[scared] Di belakangnya ada yang bersenandung pelan sekali.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the waveform playing",
+   "shot": "rekaman",
+   "teks_layar": ""
   },
   {
    "no": 15,
-   "pembicara": "dodi",
-   "narasi": "Suara Laila putus-putus. Di belakangnya ada yang bersenandung pelan.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, laptop waveform playing an old crackling recording",
-   "shot": "rekaman"
+   "pembicara": "ratih",
+   "narasi": "Lalu ada yang menjawab Laila. Aku kenal suaranya. Penelepon jam satu lewat tiga belas.",
+   "suara": "[scared] Lalu ada yang menjawab Laila. Aku kenal suaranya. Penelepon jam satu lewat tiga belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih shocked, then the caller's silhouette",
+   "shot": "ratih",
+   "teks_layar": ""
   },
   {
    "no": 16,
-   "pembicara": "ratih",
-   "narasi": "Yang menjawab Laila... itu suara penelepon jam satu tiga belas!",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih gasping, headphones pressed to her ears",
-   "shot": "ratih"
-  },
-  {
-   "no": 17,
    "pembicara": "penelepon",
    "narasi": "Jangan biarkan dia jadi penyiar.",
-   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, red rotary phone glowing in the dark, no one visible",
+   "suara": "[flat] Jangan biarkan dia jadi penyiar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the caller silhouette on red",
    "shot": "penelepon",
+   "teks_layar": "",
    "jeda": true
   }
- ]
+ ],
+ "versi": 2,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)"
 }
