@@ -1,0 +1,165 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "musim": 2,
+ "bagian": "II 4/9",
+ "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
+ "latar": "studio Radio Kentongan & warung wedang jahe Nek Ijah di gedung bekas kantor pos, ujung pasar kota kecil; malam berikutnya (12 Des), hujan; penelepon dari rumah lanting di tepi Sungai Martapura, Banjarmasin",
+ "thumbnail_teks": "TELEPON BESOK",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi's frightened face close-up (square glasses, grey hoodie) staring at his ringing phone, studio wall clock at 01:13 behind him",
+ "easter_egg": {
+  "tanam": [
+   "II-E04 kalender warung Nek Ijah: lembar sampai tanggal 14 sudah disobek rapi, padahal hari cerita baru tanggal 12 (adegan 6, hanya gambar, tidak disebut) — bayar II 7"
+  ],
+  "bayar": [
+   "II-E01 tanggal file rekaman di laptop Dodi 12-12-2026 (ditanam II 1) = hari ini: 'Tanggal filenya dua belas Desember.' + close-up layar file"
+  ]
+ },
+ "cliffhanger": "kalimat membalik/terpotong: siaran besok berhenti di tengah kalimat Ratih, 'Malam ini aku akan—'",
+ "menjawab_pertanyaan_lama": "II 3: apakah siaran besok itu sungguhan -> ya; telepon Bu Ina dari Banjarmasin masuk tepat 01.13 dengan nama yang sudah di buku log, dan tanggal file rekaman = hari ini",
+ "pertanyaan_baru": "kenapa siaran besok berhenti di tengah kalimat Ratih",
+ "momen_hangat": "Upik tertidur di bahu Nek Ijah (adegan 6, diceritakan Ratih, tenang tanpa candaan, sebelum telepon; radio kuningnya tetap menyala)",
+ "unsur_modern": "panggilan WA di HP Dodi + tanggal file rekaman di laptop",
+ "versi": 1,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)",
+ "suara_dipakai": "Ratih, Dodi, Penelepon (Bu Ina lewat telepon) = 3 suara; Upik & Nek Ijah hanya gambar",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Namanya sudah ditulis Dodi di buku log, sebelum teleponnya masuk.",
+   "suara": "Namanya sudah ditulis Dodi di buku log, sebelum teleponnya masuk.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting with wide eyes as she reads an open logbook",
+   "shot": "ratih",
+   "teks_layar": "PENDENGAR TERAKHIR II · 4/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Aku Ratih, penyiar malam Radio Kentongan. Semalam, dua radio saku kembar memutar siaranku untuk besok malam.",
+   "suara": "[nervous] Aku Ratih, penyiar malam Radio Kentongan. Semalam, dua radio saku kembar memutar siaranku untuk besok malam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, two identical yellow pocket radios side by side on the broadcast desk, dial lights glowing, sound waves",
+   "shot": "duaradionyala",
+   "teks_layar": ""
+  },
+  {
+   "no": 3,
+   "pembicara": "ratih",
+   "narasi": "Di siaran itu, aku menerima telepon jam satu lewat tiga belas. Dari pendengar di Banjarmasin.",
+   "suara": "[nervous] Di siaran itu, aku menerima telepon jam satu lewat tiga belas. Dari pendengar di Banjarmasin.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) listening to a yellow pocket radio held near her ear",
+   "shot": "ratihradio",
+   "teks_layar": "01.13 · BANJARMASIN"
+  },
+  {
+   "no": 4,
+   "pembicara": "dodi",
+   "narasi": "Cek dulu, baru percaya. Kucatat jam dan namanya di buku log baru.",
+   "suara": "[nervous] Cek dulu, baru percaya. Kucatat jam dan namanya di buku log baru.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) writing in a new logbook beside his laptop",
+   "shot": "dodi",
+   "teks_layar": ""
+  },
+  {
+   "no": 5,
+   "pembicara": "ratih",
+   "narasi": "Bu Ina, rumah lanting di tepi Sungai Martapura. Dodi menggarisbawahinya dua kali.",
+   "suara": "Bu Ina, rumah lanting di tepi Sungai Martapura. Dodi menggarisbawahinya dua kali.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of a new logbook page, handwritten line '01.13 - Bu Ina - rumah lanting, tepi Sungai Martapura' underlined twice with a pen",
+   "shot": "bukulog",
+   "teks_layar": "NAMA SUDAH DI BUKU LOG"
+  },
+  {
+   "no": 6,
+   "pembicara": "ratih",
+   "narasi": "Malam berikutnya hujan. Upik tertidur di bahu Nek Ijah, radio kuningnya masih menyala.",
+   "suara": "Malam berikutnya hujan. Upik tertidur di bahu Nek Ijah, radio kuningnya masih menyala.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah's wedang jahe stall at night in the rain, Upik (red ribbon pigtails) asleep on Nek Ijah's shoulder (brown kebaya, batik cloth, lantern), yellow pocket radio glowing in Upik's lap; on the stall wall a tear-off calendar with pages torn away up to the 14th",
+   "shot": "warungtidur",
+   "teks_layar": ""
+  },
+  {
+   "no": 7,
+   "pembicara": "ratih",
+   "narasi": "Jam dinding menunjuk satu lewat dua belas. Kami menatap telepon merah di meja.",
+   "suara": "[nervous] Jam dinding menunjuk satu lewat dua belas. Kami menatap telepon merah di meja.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio wall clock at 01:12, then close-up of the red rotary telephone on the broadcast desk, silent",
+   "shot": "teleponmerah",
+   "teks_layar": "01.12",
+   "jeda": true
+  },
+  {
+   "no": 8,
+   "pembicara": "ratih",
+   "narasi": "Satu lewat tiga belas. Yang berdering justru HP Dodi.",
+   "suara": "[scared] Satu lewat tiga belas. Yang berdering justru HP Dodi.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's smartphone on the desk lighting up with an incoming WA voice call from an unknown number, screen time 01:13",
+   "shot": "hpwa",
+   "teks_layar": "01.13"
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Suara perempuan, Bu Ina dari Banjarmasin. Katanya, semalam aku memanggil namanya di radio.",
+   "suara": "[scared] Suara perempuan, Bu Ina dari Banjarmasin. Katanya, semalam aku memanggil namanya di radio.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi's phone on speaker in the middle of the desk, call timer running, Ratih and Dodi leaning in, faces tense",
+   "shot": "hpspeaker",
+   "teks_layar": ""
+  },
+  {
+   "no": 10,
+   "pembicara": "ratih",
+   "narasi": "Di belakang suaranya, mesin klotok lewat. Jam dan namanya persis buku log.",
+   "suara": "[nervous] Di belakang suaranya, mesin klotok lewat. Jam dan namanya persis buku log.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, a small wooden klotok boat passing on a dark Banjarmasin river at night, a floating lanting house with one lit window, no people visible",
+   "shot": "klotok",
+   "teks_layar": ""
+  },
+  {
+   "no": 11,
+   "pembicara": "ratih",
+   "narasi": "Padahal siaran yang dia dengar itu belum pernah kami putar.",
+   "suara": "[scared] Padahal siaran yang dia dengar itu belum pernah kami putar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) going pale, eyes wide",
+   "shot": "ratih",
+   "teks_layar": "BELUM PERNAH DIPUTAR"
+  },
+  {
+   "no": 12,
+   "pembicara": "dodi",
+   "narasi": "Rat, rekaman radio Upik kemarin. Tanggal filenya dua belas Desember.",
+   "suara": "[scared] Rat, rekaman radio Upik kemarin. Tanggal filenya dua belas Desember.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Dodi's laptop screen: audio file 'radio_upik.wav' with its date 12-12-2026 highlighted in orange",
+   "shot": "filetanggal",
+   "teks_layar": "12-12-2026"
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Hari ini. Siaran besok itu sungguhan.",
+   "suara": "[scared] Hari ini. Siaran besok itu sungguhan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting, red light washing over her",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Lalu dua radio di meja menyala sendiri. Suaraku dari besok malam bicara lagi.",
+   "suara": "[nervous] Lalu dua radio di meja menyala sendiri. Suaraku dari besok malam bicara lagi.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, both yellow pocket radios switched on by themselves, dial lights glowing red, sound waves",
+   "shot": "duaradionyala",
+   "teks_layar": ""
+  },
+  {
+   "no": 15,
+   "pembicara": "ratih",
+   "narasi": "Malam ini aku akan—",
+   "suara": "[scared] Malam ini aku akan—",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of one yellow pocket radio speaker, the dial light snapping off mid-word, hard cut to brief radio static",
+   "shot": "radiomati",
+   "teks_layar": "MALAM INI AKU AKAN—"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "tahap": "ide",
+  "tahap": "produksi",
   "id_usulan": "M2-05",
   "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
   "format_resep": "pendengar-terakhir",
@@ -37,6 +37,18 @@
       "waktu": "2026-12-11T10:20+08:00",
       "siapa": "Rudi",
       "teks": "seo.md + rencana_marketing.md + unggah.json/paket_unggah.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-11T10:50+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt: 16 adegan, 161 kata (±73 dtk), 3 suara (Ratih, Nek Ijah, Upik; ucapan kakek diceritakan Ratih), 14 tag emosi, 0 bisikan. Bayar E12 (gantungan di samping 'Penyiar pertama: Wiryo'), tanam II-E05 (bayangan anak berkuncir di kaca foto 1979, gambar saja). Menjawab II 4: siaran putus di tengah kalimat = pilihan radio sudah pindah. cek_standar.py: semua batas LULUS menurut simulasi manual dari kode skrip (U10 161, U2 10 kata, U3 maks 11, U6 sempat GAGAL 46 kata ±21 dtk di adegan 8-11 -> diperbaiki 'besok malam', kini maks 36 kata ±16 dtk; U11 0 angka, J4/J6 0, U7 5 kata, H1 3 kata, H2 jeda adegan 13, H8 14 tag, H9 0 bisik, H5/H6 ada). Sesi Putri tanpa shell — Ken mohon jalankan python scripts/cek_standar.py sekali untuk konfirmasi."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-11T10:58+08:00",
+      "catatan": "cek_standar.py dijalankan Ken: LULUS. Cek naskah Ken lolos (cek_fakta.md)."
     }
   ]
 }

@@ -1,0 +1,174 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "musim": 2,
+ "bagian": "II 5/9",
+ "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
+ "latar": "warung wedang jahe Nek Ijah & studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah siaran besok terputus, hujan",
+ "thumbnail_teks": "GANTUNGAN KEMBAR",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik's startled face close-up (red ribbon pigtails) staring at a small wooden kentongan charm on red thread in her palm, an old faded photo behind her",
+ "easter_egg": {
+  "tanam": [
+   "II-E05 foto peresmian 1979: di kaca jendela studio tampak bayangan anak berkuncir memegang radio kuning (adegan 7, hanya gambar, tidak disebut) — bayar II 6"
+  ],
+  "bayar": [
+   "E12 (Musim 1, ditanam PT-08) gantungan kentongan berbenang merah di samping foto 'Penyiar pertama: Wiryo' = kembar gantungan Upik: 'Di foto itu, gantungannya tertempel di samping tulisan penyiar pertama. Wiryo.'"
+  ]
+ },
+ "cliffhanger": "suara tanpa sumber: radio besok dibuka suara Upik ('Masih ada yang belum tidur?'), padahal Upik di samping Ratih dan mulutnya tidak bergerak",
+ "menjawab_pertanyaan_lama": "II 4: kenapa siaran besok berhenti di tengah kalimat Ratih -> tiap tujuh tahun radio memilih penyiar baru lewat siaran besok; kalau siaran putus di tengah kalimat, pilihannya sudah pindah (gantungan = milik Wiryo, penyiar pertama & penjaga stasiun)",
+ "pertanyaan_baru": "apakah Upik yang dipilih radio tahun ini",
+ "momen_hangat": "Nek Ijah merajut tali merah baru untuk gantungan Upik (adegan 3-4, detik ±11-23, hangat-serius tanpa candaan, sebelum ketegangan naik)",
+ "unsur_modern": "foto peresmian diperbesar di laptop Dodi",
+ "versi": 1,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)",
+ "suara_dipakai": "Ratih, Nek Ijah, Upik = 3 suara; Dodi & kakek berpeci hanya gambar (ucapan kakek diceritakan Ratih)",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Gantungan radio Upik sudah ada di foto tahun tujuh sembilan.",
+   "suara": "Gantungan radio Upik sudah ada di foto tahun tujuh sembilan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Upik's startled face (red ribbon pigtails) holding a small wooden kentongan charm on red thread up to the camera",
+   "shot": "upikgantungan",
+   "teks_layar": "PENDENGAR TERAKHIR II · 5/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "ratih",
+   "narasi": "Aku Ratih, penyiar malam Radio Kentongan. Semalam, siaranku untuk besok malam putus di tengah kalimat.",
+   "suara": "[nervous] Aku Ratih, penyiar malam Radio Kentongan. Semalam, siaranku untuk besok malam putus di tengah kalimat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) reacting",
+   "shot": "ratih",
+   "teks_layar": ""
+  },
+  {
+   "no": 3,
+   "pembicara": "ratih",
+   "narasi": "Hujan belum reda. Di warung, Nek Ijah merajut tali merah baru untuk gantungan Upik.",
+   "suara": "[sighs] Hujan belum reda. Di warung, Nek Ijah merajut tali merah baru untuk gantungan Upik.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) at her wedang jahe stall in the rain, lantern lit, knitting a new red thread for a small wooden kentongan charm",
+   "shot": "nekrajut",
+   "teks_layar": ""
+  },
+  {
+   "no": 4,
+   "pembicara": "nek",
+   "narasi": "Biar nggak putus lagi, Pik. Kentongan kecil ini penjaga, jangan dilepas.",
+   "suara": "Biar nggak putus lagi, Pik. Kentongan kecil ini penjaga, jangan dilepas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Nek Ijah's wrinkled hands tying the new red thread onto the tiny wooden kentongan charm",
+   "shot": "gantunganrajut",
+   "teks_layar": ""
+  },
+  {
+   "no": 5,
+   "pembicara": "ratih",
+   "narasi": "Dodi memperbesar foto peresmian di laptopnya. Upik menempelkan gantungannya ke layar.",
+   "suara": "[nervous] Dodi memperbesar foto peresmian di laptopnya. Upik menempelkan gantungannya ke layar.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) zooming into an old black-and-white inauguration photo on his laptop, Upik's small hand pressing her kentongan charm against the screen",
+   "shot": "laptopfoto",
+   "teks_layar": ""
+  },
+  {
+   "no": 6,
+   "pembicara": "upik",
+   "narasi": "Kak, sama! Benang merahnya, retaknya, ukirannya, semua sama!",
+   "suara": "[scared] Kak, sama! Benang merahnya, retaknya, ukirannya, semua sama!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, split close-up: Upik's wooden kentongan charm on red thread next to the identical charm in the old photo, same crack, same carving",
+   "shot": "gantungankembar",
+   "teks_layar": "SAMA PERSIS"
+  },
+  {
+   "no": 7,
+   "pembicara": "ratih",
+   "narasi": "Di foto itu, gantungannya tertempel di samping tulisan penyiar pertama. Wiryo.",
+   "suara": "[nervous] Di foto itu, gantungannya tertempel di samping tulisan penyiar pertama. Wiryo.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the old 1979 inauguration photo on the laptop: the wooden kentongan charm on red thread taped beside a caption 'Penyiar pertama: Wiryo'; in the studio window glass of the photo, a faint reflection of a little girl with pigtails holding a yellow pocket radio",
+   "shot": "fotowiryo",
+   "teks_layar": "PENYIAR PERTAMA: WIRYO"
+  },
+  {
+   "no": 8,
+   "pembicara": "ratih",
+   "narasi": "Lalu kakek berpeci yang menghilang kemarin berdiri lagi di teras. Bajunya tetap kering.",
+   "suara": "[scared] Lalu kakek berpeci yang menghilang kemarin berdiri lagi di teras. Bajunya tetap kering.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, an old man in a black peci seen only from behind as a silhouette on the rainy studio porch, his clothes dry under the downpour, holding a yellow pocket radio with a broken red thread",
+   "shot": "kakekteras",
+   "teks_layar": ""
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Katanya, gantungan itu milik Wiryo. Penyiar pertama, sekaligus penjaga stasiun ini.",
+   "suara": "[nervous] Katanya, gantungan itu milik Wiryo. Penyiar pertama, sekaligus penjaga stasiun ini.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) listening, tense",
+   "shot": "ratih",
+   "teks_layar": "PENJAGA STASIUN"
+  },
+  {
+   "no": 10,
+   "pembicara": "ratih",
+   "narasi": "Tiap tujuh tahun, katanya, radio ini memilih penyiar baru. Lewat siaran besok malam.",
+   "suara": "[nervous] Tiap tujuh tahun, katanya, radio ini memilih penyiar baru. Lewat siaran besok malam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the broadcaster's chair armrest with scratched years spaced seven apart, lamp light flickering",
+   "shot": "kursigores",
+   "teks_layar": "TIAP 7 TAHUN"
+  },
+  {
+   "no": 11,
+   "pembicara": "ratih",
+   "narasi": "Kalau siaran besok putus di tengah kalimat, pilihannya sudah pindah.",
+   "suara": "[scared] Kalau siaran besok putus di tengah kalimat, pilihannya sudah pindah.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) slowly turning toward Upik, eyes wide",
+   "shot": "ratih",
+   "teks_layar": "PILIHANNYA PINDAH"
+  },
+  {
+   "no": 12,
+   "pembicara": "nek",
+   "narasi": "Upik! Matikan radiomu, sekarang!",
+   "suara": "[shouting] Upik! Matikan radiomu, sekarang!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) inside the studio, frightened, reaching out toward Upik",
+   "shot": "nekstudio",
+   "teks_layar": ""
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Terlambat. Radio di meja menyala sendiri, memutar siaran besok malam.",
+   "suara": "[nervous] Terlambat. Radio di meja menyala sendiri, memutar siaran besok malam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the yellow pocket radio on the broadcast desk switching on by itself, dial light glowing red, sound waves",
+   "shot": "radio",
+   "teks_layar": "",
+   "jeda": true
+  },
+  {
+   "no": 14,
+   "pembicara": "upik",
+   "narasi": "Masih ada yang belum tidur?",
+   "suara": "[flat] Masih ada yang belum tidur?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the yellow pocket radio speaker grille, dial light pulsing red with each word (voice comes from the radio, filtered like a broadcast)",
+   "shot": "radiospeaker",
+   "teks_layar": "MASIH ADA YANG BELUM TIDUR?"
+  },
+  {
+   "no": 15,
+   "pembicara": "ratih",
+   "narasi": "Itu suara Upik. Dia yang membuka siaran besok.",
+   "suara": "[scared] Itu suara Upik. Dia yang membuka siaran besok.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) frozen in fear, red light on her face",
+   "shot": "ratih",
+   "teks_layar": "SUARA UPIK"
+  },
+  {
+   "no": 16,
+   "pembicara": "ratih",
+   "narasi": "Padahal Upik di sampingku. Mulutnya tidak bergerak.",
+   "suara": "[trembling] Padahal Upik di sampingku. Mulutnya tidak bergerak.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Upik (red ribbon pigtails) standing safe and whole right beside Ratih, mouth closed, eyes wide with fear, the glowing radio in front of them",
+   "shot": "upikdiam",
+   "teks_layar": ""
+  }
+ ]
+}
