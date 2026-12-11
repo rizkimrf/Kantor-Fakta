@@ -5,7 +5,7 @@
  "mulai": 0.05,
  "onair": 0,
  "seed": 205,
- "versi": 1,
+ "versi": 2,
  "jeda_napas_maks": 0.3,
  "sampul": {
   "adegan": "upik",
@@ -331,7 +331,7 @@
    ]
   },
   {
-   "adegan": "tamu",
+   "adegan": "tamubelakang",
    "tr": 0,
    "gerak": "tajam",
    "tegang": 0.7,
@@ -488,9 +488,10 @@
    ]
   },
   {
-   "adegan": "upikstudio",
+   "adegan": "ratihupik",
    "eks": {
-    "upik": "takut"
+    "ratih": "takut",
+    "upikx": "takut"
    },
    "gerak": "dorong",
    "tegang": 1,
@@ -507,7 +508,7 @@
      "kata": 4,
      "adegan": "upikdekat",
      "eks": {
-      "upik": "takut"
+      "upikx": "takut"
      },
      "tr": 0,
      "gerak": "tajam"

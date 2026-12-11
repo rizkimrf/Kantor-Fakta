@@ -17,3 +17,10 @@ Ringkas: Nek Ijah merajut tali merah baru untuk gantungan Upik. Upik menempelkan
 | 9 Teks & suara | ✓ | Subtitle zona cetakan y 1110, chip per tokoh, -14,2 LUFS. |
 | 10 Kemasan | ✓ | Judul 54 huruf tanpa nomor seri; sampul wajah + 2 kata; komentar tersemat di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.**
+
+## Revisi setelah QC Dimas (REVISI ke-1) — Kiki, 11 Des
+Perbaikan gambar saja, tanpa suara baru/kredit ElevenLabs.
+- 28,8–30,4 dtk `foto79`: bingkai & isi foto diturunkan 120–160 px; judul foto "PERESMIAN RADIO KENTONGAN 101,3 FM" kini di bawah label seri (tidak bertumpuk). Bayangan anak berkuncir + radio di kaca jendela (II-E05) tetap terlihat, tidak ditunjuk.
+- 33,4–36,6 dtk: adegan baru `tamubelakang` — kakek berpeci dari belakang, gelap/siluet di teras hujan, tangan kosong (radio tamu tetap di meja sejak II 3). `tamukaki` di "Bajunya tetap kering" tidak berubah.
+- 64,5–66,5 dtk: adegan baru `ratihupik` — Ratih dan Upik berdampingan di studio, Upik tanpa radio di tangan (varian tokoh `upikx`); close-up `upikdekat` sesudahnya juga memakai Upik tanpa radio, mulut diam.
+- Render baru: cek_video LULUS (70,5 dtk, 17,9 MB) · cek_mulus LULUS · -14,2 LUFS, LRA 2,7 · SHA256 75351b9e9eff2ca182b6658bf054c8b43171a65555c88357d7ba13e966e7c2f5. Bingkai dicek di 29,3 / 34,5 / 65,5 dtk (`_kerja/rev_*.png`). → QC ulang Dimas.

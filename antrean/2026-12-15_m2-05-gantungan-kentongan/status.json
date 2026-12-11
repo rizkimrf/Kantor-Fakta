@@ -54,6 +54,11 @@
       "waktu": "2026-12-11T10:45+08:00",
       "siapa": "Kiki",
       "teks": "Produksi selesai. Suara: 1.352 huruf ≈ 703 kredit (eleven_v4, sekali buat, 161 kata). Celah mentah 1,2 dtk setelah 'kalimat.' (baris 2) dipadatkan 0,5 dtk di narasi.mp3 + waktu_kata.json (tanpa kredit; asli disimpan di _kerja/). Cetakan horor: 35 ganti gambar/70,5 dtk ≈ 30/mnt; adegan 0 wajah Upik kaget + teks sejak frame 0; label 'PENDENGAR TERAKHIR II · 5/9'. Adegan baru: rajut (Nek Ijah merajut tali merah), gantunganku, laptopfoto/laptoptangan (foto 1979 diperbesar, tangan Upik menempelkan gantungan ke layar), duagantungan (benang-retak-ukiran ditandai bergiliran), foto79 (bayangan anak berkuncir + radio di kaca foto 1979 = tanam II-E05, tidak ditunjuk), upikdekat (mulut Upik diam). Bayar E12 lewat fotosobek ('Penyiar pertama: Wiryo' + gantungan). Suara Upik dari radio ('Masih ada yang belum tidur?') diberi efek radio. Radio Upik di gambar tokoh kini bergantungan kentongan benang merah. Hasil: cek_video LULUS (70,5 dtk, 17,9 MB) · cek_mulus LULUS (putaran 2: putaran 1 gagal karena celah narasi 1,2 dtk) · -14,2 LUFS, LRA 2,7 · sampul wajah Upik takut + GANTUNGAN KEMBAR. SHA256 6a6e39d7c75cb9e9…"
+    },
+    {
+      "waktu": "2026-12-11T11:35+08:00",
+      "siapa": "Kiki",
+      "teks": "Revisi QC Dimas putaran 1 (gambar saja, 0 kredit): foto79 diturunkan (judul foto tidak lagi tertimpa label seri, II-E05 tetap terlihat); adegan baru tamubelakang (kakek dari belakang, siluet di teras hujan, tangan kosong) di 33,4–36,6 dtk; adegan baru ratihupik + varian tokoh upikx (Upik tanpa radio di samping Ratih) di 64,5 dtk, upikdekat ikut tanpa radio. cek_video LULUS (70,5 dtk, 17,9 MB) · cek_mulus LULUS · -14,2 LUFS · SHA256 75351b9e9eff2ca1… → QC ulang Dimas."
     }
   ]
 }
