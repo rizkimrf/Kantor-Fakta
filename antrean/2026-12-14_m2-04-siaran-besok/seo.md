@@ -7,7 +7,7 @@
 ```
 Pendengar Terakhir II · Bagian 4/9
 Nama dan jamnya sudah tercatat di buku log sebelum teleponnya masuk. Dari tepi sungai, terdengar klotok lewat.
-Siaran besok malam berhenti di tengah kalimat.
+Rekaman radio Upik bertanggal hari ini.
 Cerita fiksi. Semua tokoh dan kejadian rekaan.
 
 #radiokentongan #ceritahoror #hororindonesia
