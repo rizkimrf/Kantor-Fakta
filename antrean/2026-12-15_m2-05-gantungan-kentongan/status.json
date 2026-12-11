@@ -1,0 +1,42 @@
+{
+  "tahap": "ide",
+  "id_usulan": "M2-05",
+  "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "Warung wedang jahe Nek Ijah & studio Radio Kentongan, ujung pasar, malam hujan",
+  "rencana_tayang": "2026-12-15 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-11T09:58+08:00",
+      "siapa": "Ken",
+      "teks": "Produksi 09.47 Jum 11 Des: M2-05 dari kantor/usulan (disetujui). Format cerita baru + rubrik 10/10. 2 Shorts per sesi (Bos 9 Des). Kredit ElevenLabs perkiraan sisa ±6.500/40.000 (dari log)."
+    },
+    {
+      "waktu": "2026-12-11T10:10+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md selesai. Bayar E12 (Musim 1); tanam II-E05 (bayangan anak berkuncir di foto 1979, bayar II 6). easter_egg.json diperbarui."
+    },
+    {
+      "waktu": "2026-12-11T10:20+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md + rencana_marketing.md + unggah.json/paket_unggah.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tahap": "ide",
+  "id_usulan": "M2-04",
+  "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "Studio Radio Kentongan & warung Nek Ijah, ujung pasar; penelepon di tepi sungai Banjarmasin",
+  "rencana_tayang": "2026-12-14 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-11T09:58+08:00",
+      "siapa": "Ken",
+      "teks": "Produksi 09.47 Jum 11 Des: M2-04 dari kantor/usulan (disetujui). Format cerita baru + rubrik 10/10. 2 Shorts per sesi (Bos 9 Des). Kredit ElevenLabs perkiraan sisa ±6.500/40.000 (dari log)."
+    },
+    {
+      "waktu": "2026-12-11T10:10+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md selesai. Bayar II-E01; tanam II-E04 (kalender warung, bayar II 7). easter_egg.json diperbarui."
+    },
+    {
+      "waktu": "2026-12-11T10:20+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md + rencana_marketing.md + unggah.json/paket_unggah.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+    }
+  ]
+}

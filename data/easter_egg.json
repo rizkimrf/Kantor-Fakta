@@ -1,228 +1,248 @@
 {
- "_catatan": "Buku besar easter egg Pendengar Terakhir. Bos 7 Des: total 18 bagian = Musim 1 (9) + Musim 2 (9), cerita tamat di II 9/9. Status: rencana | ditanam | dibayar | dihapus. JANGAN disebut di teks publik. Easter egg 'abadi' (video pembuka) TIDAK PERNAH disinggung.",
- "musim": 1,
- "telur": [
-  {
-   "id": "E01",
-   "isi": "jam studio macet di 01.13",
-   "tanam": 1,
-   "bayar": 7,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-10_pt-01-penelepon-0113",
-   "dibayar_di": "2026-12-11_pt-07-halaman-log"
-  },
-  {
-   "id": "E02",
-   "isi": "gantungan kentongan kecil di radio saku Upik",
-   "tanam": 1,
-   "bayar": 9,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-10_pt-01-penelepon-0113",
-   "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
-  },
-  {
-   "id": "E03",
-   "isi": "halaman buku log yang sobek",
-   "tanam": 2,
-   "bayar": 7,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-11_pt-02-log-kosong",
-   "dibayar_di": "2026-12-11_pt-07-halaman-log"
-  },
-  {
-   "id": "E04",
-   "isi": "lentera Nek Ijah bertuliskan tahun lama",
-   "tanam": 3,
-   "bayar": 6,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-12_pt-03-surat-tak-terkirim",
-   "dibayar_di": "2026-12-11_pt-06-foto-peresmian"
-  },
-  {
-   "id": "E05",
-   "isi": "Upik menyenandungkan lagu yang belum diputar",
-   "tanam": 4,
-   "bayar": 5,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-10_pt-04-daftar-lagu",
-   "dibayar_di": "2026-12-11_pt-05-upik-tidak-ada"
-  },
-  {
-   "id": "E06",
-   "isi": "bisikan di bawah musik",
-   "tanam": 5,
-   "bayar": 9,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-11_pt-05-upik-tidak-ada",
-   "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
-  },
-  {
-   "id": "E07",
-   "isi": "nama di belakang foto peresmian terpotong",
-   "tanam": 6,
-   "bayar": 8,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
-   "dibayar_di": "2026-12-12_pt-08-tujuh-tahun"
-  },
-  {
-   "id": "E08",
-   "isi": "kalender studio menunjuk tahun yang salah",
-   "tanam": 7,
-   "bayar": 10,
-   "status": "dihapus",
-   "catatan": "Dihapus saat Musim 1 dipadatkan ke 9 bagian (Bos 7 Des)."
-  },
-  {
-   "id": "E09",
-   "isi": "suara latar di rekaman Laila mirip suara Nek Ijah",
-   "tanam": 7,
-   "bayar": 9,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-11_pt-07-halaman-log",
-   "catatan": "Di rekaman Laila \"ada yang bersenandung pelan\" (tidak disebut siapa). Bayar Bagian 9.",
-   "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
-  },
-  {
-   "id": "E10",
-   "isi": "goresan angka di kursi penyiar",
-   "tanam": 7,
-   "bayar": 8,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-11_pt-07-halaman-log",
-   "catatan": "Goresan di lengan kursi penyiar: 1998 · 2005 · 2012 · 2019 + goresan baru \"20\" belum selesai (hanya gambar). Bayar Bagian 8.",
-   "dibayar_di": "2026-12-12_pt-08-tujuh-tahun"
-  },
-  {
-   "id": "E11",
-   "isi": "radio saku kuning sudah di tangan Upik di ruang bawah, padahal di Bagian 5 tertinggal di bangku warung",
-   "tanam": 6,
-   "bayar": 7,
-   "status": "dibayar",
-   "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
-   "catatan": "Temuan QC Dimas 8 Des; Ken memutuskan dijadikan sengaja (yang membawa radio turun = 'Nenek yang di foto'). Bayar di Bagian 7.",
-   "dibayar_di": "2026-12-11_pt-07-halaman-log"
-  },
-  {
-   "id": "E12",
-   "isi": "gantungan kentongan kayu kecil berbenang merah ditempel di samping potongan foto 'Penyiar pertama: Wiryo' di bawah dudukan kursi — kembar gantungan radio Upik (E02)",
-   "tanam": 8,
-   "bayar": "II 5",
-   "status": "ditanam",
-   "ditanam_di": "2026-12-12_pt-08-tujuh-tahun",
-   "catatan": "Hanya di gambar. Dibayar Musim 2 Bagian 5 'Gantungan Kentongan'."
-  },
-  {
-   "id": "E13",
-   "isi": "radio saku Upik menyala sendiri (lampu dial) di bingkai penutup Bagian 9, sesudah telepon ditutup",
-   "tanam": 9,
-   "bayar": "II 1",
-   "status": "dibayar",
-   "ditanam_di": "2026-12-12_pt-09-laila-di-telepon",
-   "dibayar_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
-   "catatan": "Hanya gambar. Dibayar II 1: radio memutar suara Ratih tiga detik sebelum diucapkan."
-  }
- ],
- "alur": {
-  "1": "Penelepon 01.13 menyebut nama Ratih -> 'Laila titip salam.'",
-  "2": "Buku log kosong, rekaman ada, suara 'Kak...' -> halaman log sobek",
-  "3": "Gedung bekas kantor pos, surat tak terkirim -> amplop bertanggal besok",
-  "4": "Isi amplop: daftar lagu malam ini -> '01.13 — Upik'",
-  "5": "Upik hilang, radio saku menyala -> 'Kak, aku di bawah.'",
-  "6": "Ruang bawah: Upik selamat, foto peresmian -> wajah Nek Ijah sama",
-  "7": "Pamali jam macet, jam bergerak; halaman log: Laila 7 thn lalu; goresan kursi; rekaman -> 'Jangan biarkan dia jadi penyiar.'",
-  "8": "Kursi penyiar, goresan = tahun berjarak 7, nama penyiar pertama -> 'Kamu sudah duduk di kursiku.'",
-  "9": "FINALE M1: semua telepon berdering, bisikan nama penyiar, Laila menjawab, Nek Ijah tahu -> gantungan kentongan di foto lama"
- },
- "abadi": {
-  "_catatan": "Easter egg video pembuka 'Siaran Pertama' (Bos setuju 5 Des 2026). TIDAK PERNAH dijawab, dibantah, atau disambung di episode/komentar mana pun.",
+  "_catatan": "Buku besar easter egg Pendengar Terakhir. Bos 7 Des: total 18 bagian = Musim 1 (9) + Musim 2 (9), cerita tamat di II 9/9. Status: rencana | ditanam | dibayar | dihapus. JANGAN disebut di teks publik. Easter egg 'abadi' (video pembuka) TIDAK PERNAH disinggung.",
+  "musim": 1,
   "telur": [
-   {
-    "id": "A1",
-    "isi": "Penelepon: 'Siaran kalian semalam bagus' padahal siaran pertama"
-   },
-   {
-    "id": "A2",
-    "isi": "Nek Ijah bawa lima gelas, mereka berempat; kursi kelima masih berputar"
-   },
-   {
-    "id": "A3",
-    "isi": "Layar Dodi: PENDENGAR: 1"
-   },
-   {
-    "id": "A4",
-    "isi": "Logo kentongan 4 ketukan (biasanya 3), hanya di video ini"
-   },
-   {
-    "id": "A5",
-    "isi": "Bingkai terakhir: gelas kelima tinggal setengah"
-   }
+    {
+      "id": "E01",
+      "isi": "jam studio macet di 01.13",
+      "tanam": 1,
+      "bayar": 7,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-10_pt-01-penelepon-0113",
+      "dibayar_di": "2026-12-11_pt-07-halaman-log"
+    },
+    {
+      "id": "E02",
+      "isi": "gantungan kentongan kecil di radio saku Upik",
+      "tanam": 1,
+      "bayar": 9,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-10_pt-01-penelepon-0113",
+      "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
+    },
+    {
+      "id": "E03",
+      "isi": "halaman buku log yang sobek",
+      "tanam": 2,
+      "bayar": 7,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-11_pt-02-log-kosong",
+      "dibayar_di": "2026-12-11_pt-07-halaman-log"
+    },
+    {
+      "id": "E04",
+      "isi": "lentera Nek Ijah bertuliskan tahun lama",
+      "tanam": 3,
+      "bayar": 6,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-12_pt-03-surat-tak-terkirim",
+      "dibayar_di": "2026-12-11_pt-06-foto-peresmian"
+    },
+    {
+      "id": "E05",
+      "isi": "Upik menyenandungkan lagu yang belum diputar",
+      "tanam": 4,
+      "bayar": 5,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-10_pt-04-daftar-lagu",
+      "dibayar_di": "2026-12-11_pt-05-upik-tidak-ada"
+    },
+    {
+      "id": "E06",
+      "isi": "bisikan di bawah musik",
+      "tanam": 5,
+      "bayar": 9,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-11_pt-05-upik-tidak-ada",
+      "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
+    },
+    {
+      "id": "E07",
+      "isi": "nama di belakang foto peresmian terpotong",
+      "tanam": 6,
+      "bayar": 8,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
+      "dibayar_di": "2026-12-12_pt-08-tujuh-tahun"
+    },
+    {
+      "id": "E08",
+      "isi": "kalender studio menunjuk tahun yang salah",
+      "tanam": 7,
+      "bayar": 10,
+      "status": "dihapus",
+      "catatan": "Dihapus saat Musim 1 dipadatkan ke 9 bagian (Bos 7 Des)."
+    },
+    {
+      "id": "E09",
+      "isi": "suara latar di rekaman Laila mirip suara Nek Ijah",
+      "tanam": 7,
+      "bayar": 9,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-11_pt-07-halaman-log",
+      "catatan": "Di rekaman Laila \"ada yang bersenandung pelan\" (tidak disebut siapa). Bayar Bagian 9.",
+      "dibayar_di": "2026-12-12_pt-09-laila-di-telepon"
+    },
+    {
+      "id": "E10",
+      "isi": "goresan angka di kursi penyiar",
+      "tanam": 7,
+      "bayar": 8,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-11_pt-07-halaman-log",
+      "catatan": "Goresan di lengan kursi penyiar: 1998 · 2005 · 2012 · 2019 + goresan baru \"20\" belum selesai (hanya gambar). Bayar Bagian 8.",
+      "dibayar_di": "2026-12-12_pt-08-tujuh-tahun"
+    },
+    {
+      "id": "E11",
+      "isi": "radio saku kuning sudah di tangan Upik di ruang bawah, padahal di Bagian 5 tertinggal di bangku warung",
+      "tanam": 6,
+      "bayar": 7,
+      "status": "dibayar",
+      "ditanam_di": "2026-12-11_pt-06-foto-peresmian",
+      "catatan": "Temuan QC Dimas 8 Des; Ken memutuskan dijadikan sengaja (yang membawa radio turun = 'Nenek yang di foto'). Bayar di Bagian 7.",
+      "dibayar_di": "2026-12-11_pt-07-halaman-log"
+    },
+    {
+      "id": "E12",
+      "isi": "gantungan kentongan kayu kecil berbenang merah ditempel di samping potongan foto 'Penyiar pertama: Wiryo' di bawah dudukan kursi — kembar gantungan radio Upik (E02)",
+      "tanam": 8,
+      "bayar": "II 5",
+      "status": "dibayar",
+      "ditanam_di": "2026-12-12_pt-08-tujuh-tahun",
+      "catatan": "Hanya di gambar. Dibayar Musim 2 Bagian 5 'Gantungan Kentongan'.",
+      "dibayar_di": "2026-12-15_m2-05-gantungan-kentongan"
+    },
+    {
+      "id": "E13",
+      "isi": "radio saku Upik menyala sendiri (lampu dial) di bingkai penutup Bagian 9, sesudah telepon ditutup",
+      "tanam": 9,
+      "bayar": "II 1",
+      "status": "dibayar",
+      "ditanam_di": "2026-12-12_pt-09-laila-di-telepon",
+      "dibayar_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
+      "catatan": "Hanya gambar. Dibayar II 1: radio memutar suara Ratih tiga detik sebelum diucapkan."
+    }
   ],
-  "usulan": "kursi kosong kelima selalu ada di latar studio semua video, tidak pernah disinggung (menunggu Bos)"
- },
- "bagian_per_musim": 9,
- "alur_musim2": {
-  "1": "Siaran yang belum disiarkan -> tamu mengetuk 3x",
-  "2": "Pak tua & radio kuning bernomor seri sama -> 'dititipkan tahun 79'",
-  "3": "Iklan nomor seri oleh akun Laila, pak tua menghilang -> kedua radio memutar siaran besok",
-  "4": "Siaran besok terbukti -> berhenti di tengah kalimat Ratih",
-  "5": "Gantungan = milik penyiar pertama; tiap 7 thn radio memilih penyiar -> suara Upik membuka siaran besok",
-  "6": "Upik calon penyiar; Nek Ijah 1979 -> 'Laila menggantikan kamu.'",
-  "7": "Rantai putus lewat siaran yang didengar sampai habis -> Upik hilang 01.12",
-  "8": "KLIMAKS: siaran tanpa jeda, kentongan 3x, nama penyiar dibacakan -> 'Tinggal satu nama lagi.'",
-  "9": "TAMAT: 'Yang terakhir itu yang masih mendengarkan', jam 01.14, Upik selamat, radio pak tua padam"
- },
- "nama": {
-  "penyiar_pertama": "Wiryo (dibuka Bagian 8; goresan kursi mulai 1984, berjarak 7 tahun)"
- },
- "kanon_v2": [
-  {
-   "tanggal": "2026-12-10",
-   "bagian": "Pendengar Terakhir 3 (v2)",
-   "isi": "Nek Ijah: dulu ada penyiar yang membuka surat dari gudang sebelum tanggalnya; besoknya dia tidak pernah siaran lagi.",
-   "catatan": "Searah siklus tujuh tahun & penyiar pertama Wiryo (Bagian 8). Jangan dijawab siapa penyiar itu sebelum Musim 2 menentukannya."
+  "alur": {
+    "1": "Penelepon 01.13 menyebut nama Ratih -> 'Laila titip salam.'",
+    "2": "Buku log kosong, rekaman ada, suara 'Kak...' -> halaman log sobek",
+    "3": "Gedung bekas kantor pos, surat tak terkirim -> amplop bertanggal besok",
+    "4": "Isi amplop: daftar lagu malam ini -> '01.13 — Upik'",
+    "5": "Upik hilang, radio saku menyala -> 'Kak, aku di bawah.'",
+    "6": "Ruang bawah: Upik selamat, foto peresmian -> wajah Nek Ijah sama",
+    "7": "Pamali jam macet, jam bergerak; halaman log: Laila 7 thn lalu; goresan kursi; rekaman -> 'Jangan biarkan dia jadi penyiar.'",
+    "8": "Kursi penyiar, goresan = tahun berjarak 7, nama penyiar pertama -> 'Kamu sudah duduk di kursiku.'",
+    "9": "FINALE M1: semua telepon berdering, bisikan nama penyiar, Laila menjawab, Nek Ijah tahu -> gantungan kentongan di foto lama"
   },
-  {
-   "tanggal": "2026-12-10",
-   "bagian": "Pendengar Terakhir 9 (finale Musim 1)",
-   "isi": "Penelepon 01.13 = Laila (terpilih 2019), menjaga siaran 'biar nggak ada lagi yang dijemput'. Nek Ijah yang bersenandung di rekaman 2019 dan ada di studio saat Laila pergi. Laila: 'Yang dipilih tahun ini... bukan Kakak.'",
-   "catatan": "Musim 2 wajib menjelaskan: suara yang menjawab Laila di rekaman 2019 (B7) = suara Laila sendiri dari siaran yang belum disiarkan (aturan radio Musim 2). 01.14 tetap untuk II 9."
+  "abadi": {
+    "_catatan": "Easter egg video pembuka 'Siaran Pertama' (Bos setuju 5 Des 2026). TIDAK PERNAH dijawab, dibantah, atau disambung di episode/komentar mana pun.",
+    "telur": [
+      {
+        "id": "A1",
+        "isi": "Penelepon: 'Siaran kalian semalam bagus' padahal siaran pertama"
+      },
+      {
+        "id": "A2",
+        "isi": "Nek Ijah bawa lima gelas, mereka berempat; kursi kelima masih berputar"
+      },
+      {
+        "id": "A3",
+        "isi": "Layar Dodi: PENDENGAR: 1"
+      },
+      {
+        "id": "A4",
+        "isi": "Logo kentongan 4 ketukan (biasanya 3), hanya di video ini"
+      },
+      {
+        "id": "A5",
+        "isi": "Bingkai terakhir: gelas kelima tinggal setengah"
+      }
+    ],
+    "usulan": "kursi kosong kelima selalu ada di latar studio semua video, tidak pernah disinggung (menunggu Bos)"
   },
-  {
-   "tanggal": "2026-12-10",
-   "bagian": "Pendengar Terakhir II 2–3",
-   "isi": "Tamu = kakek berpeci, mengaku tukang servis radio & bekas pegawai kantor pos (gedung studio); bajunya & sepatunya kering di bawah hujan; radio kembar bernomor seri 790113 'dititipkan tahun tujuh sembilan'. Radio itu pernah diiklankan akun 'laila' di Lapak Loak (fiktif) 7 th lalu, foto di meja siaran studio. Kakek lenyap dari bangku teras tanpa jejak kaki; teh masih mengepul; jam tangannya tertinggal (01.13). Kedua radio menyala & memutar siaran besok malam dengan suara Ratih.",
-   "catatan": "Kakek belum diberi nama. Jangan dijelaskan siapa dia sebelum II 5 (gantungan = milik penyiar pertama). Radio kakek: benang merah putus tanpa gantungan (gambar)."
-  }
- ],
- "telur_musim2": [
-  {
-   "id": "II-E01",
-   "isi": "tanggal file rekaman di laptop Dodi = 12-12-2026 (besok; malam M2-01 = 11 Des lewat tengah malam)",
-   "tanam": "II 1",
-   "bayar": "II 4",
-   "status": "ditanam",
-   "ditanam_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
-   "catatan": "Hanya gambar (layar rekaman). Bayar II 4 'Siaran Besok'."
+  "bagian_per_musim": 9,
+  "alur_musim2": {
+    "1": "Siaran yang belum disiarkan -> tamu mengetuk 3x",
+    "2": "Pak tua & radio kuning bernomor seri sama -> 'dititipkan tahun 79'",
+    "3": "Iklan nomor seri oleh akun Laila, pak tua menghilang -> kedua radio memutar siaran besok",
+    "4": "Siaran besok terbukti -> berhenti di tengah kalimat Ratih",
+    "5": "Gantungan = milik penyiar pertama; tiap 7 thn radio memilih penyiar -> suara Upik membuka siaran besok",
+    "6": "Upik calon penyiar; Nek Ijah 1979 -> 'Laila menggantikan kamu.'",
+    "7": "Rantai putus lewat siaran yang didengar sampai habis -> Upik hilang 01.12",
+    "8": "KLIMAKS: siaran tanpa jeda, kentongan 3x, nama penyiar dibacakan -> 'Tinggal satu nama lagi.'",
+    "9": "TAMAT: 'Yang terakhir itu yang masih mendengarkan', jam 01.14, Upik selamat, radio pak tua padam"
   },
-  {
-   "id": "II-E02",
-   "isi": "jam tangan kakek tamu berhenti di 01.13 (adegan tangan memegang radio)",
-   "tanam": "II 2",
-   "bayar": "II 3",
-   "status": "dibayar",
-   "ditanam_di": "2026-12-14_m2-02-tamu-jam-satu",
-   "dibayar_di": "2026-12-14_m2-03-nomor-seri-sama",
-   "catatan": "II 2 hanya gambar; II 3 jam tangan tertinggal di bangku teras, disebut 'berhenti di satu lewat tiga belas'."
+  "nama": {
+    "penyiar_pertama": "Wiryo (dibuka Bagian 8; goresan kursi mulai 1984, berjarak 7 tahun)"
   },
-  {
-   "id": "II-E03",
-   "isi": "stempel tanggal oranye '10 12 2019' di foto iklan Lapak Loak (akun laila) = malam Laila hilang (log PT-07)",
-   "tanam": "II 3",
-   "bayar": "II 6",
-   "status": "ditanam",
-   "ditanam_di": "2026-12-14_m2-03-nomor-seri-sama",
-   "catatan": "Hanya gambar, tidak disebut. Nomor seri kedua radio 790113 (79 + 01.13), harga iklan Rp 79.000 — detail latar, tidak dijelaskan."
-  }
- ]
+  "kanon_v2": [
+    {
+      "tanggal": "2026-12-10",
+      "bagian": "Pendengar Terakhir 3 (v2)",
+      "isi": "Nek Ijah: dulu ada penyiar yang membuka surat dari gudang sebelum tanggalnya; besoknya dia tidak pernah siaran lagi.",
+      "catatan": "Searah siklus tujuh tahun & penyiar pertama Wiryo (Bagian 8). Jangan dijawab siapa penyiar itu sebelum Musim 2 menentukannya."
+    },
+    {
+      "tanggal": "2026-12-10",
+      "bagian": "Pendengar Terakhir 9 (finale Musim 1)",
+      "isi": "Penelepon 01.13 = Laila (terpilih 2019), menjaga siaran 'biar nggak ada lagi yang dijemput'. Nek Ijah yang bersenandung di rekaman 2019 dan ada di studio saat Laila pergi. Laila: 'Yang dipilih tahun ini... bukan Kakak.'",
+      "catatan": "Musim 2 wajib menjelaskan: suara yang menjawab Laila di rekaman 2019 (B7) = suara Laila sendiri dari siaran yang belum disiarkan (aturan radio Musim 2). 01.14 tetap untuk II 9."
+    },
+    {
+      "tanggal": "2026-12-10",
+      "bagian": "Pendengar Terakhir II 2–3",
+      "isi": "Tamu = kakek berpeci, mengaku tukang servis radio & bekas pegawai kantor pos (gedung studio); bajunya & sepatunya kering di bawah hujan; radio kembar bernomor seri 790113 'dititipkan tahun tujuh sembilan'. Radio itu pernah diiklankan akun 'laila' di Lapak Loak (fiktif) 7 th lalu, foto di meja siaran studio. Kakek lenyap dari bangku teras tanpa jejak kaki; teh masih mengepul; jam tangannya tertinggal (01.13). Kedua radio menyala & memutar siaran besok malam dengan suara Ratih.",
+      "catatan": "Kakek belum diberi nama. Jangan dijelaskan siapa dia sebelum II 5 (gantungan = milik penyiar pertama). Radio kakek: benang merah putus tanpa gantungan (gambar)."
+    }
+  ],
+  "telur_musim2": [
+    {
+      "id": "II-E01",
+      "isi": "tanggal file rekaman di laptop Dodi = 12-12-2026 (besok; malam M2-01 = 11 Des lewat tengah malam)",
+      "tanam": "II 1",
+      "bayar": "II 4",
+      "status": "dibayar",
+      "ditanam_di": "2026-12-13_m2-01-siaran-belum-disiarkan",
+      "dibayar_di": "2026-12-14_m2-04-siaran-besok",
+      "catatan": "Hanya gambar (layar rekaman). Bayar II 4 'Siaran Besok'."
+    },
+    {
+      "id": "II-E02",
+      "isi": "jam tangan kakek tamu berhenti di 01.13 (adegan tangan memegang radio)",
+      "tanam": "II 2",
+      "bayar": "II 3",
+      "status": "dibayar",
+      "ditanam_di": "2026-12-14_m2-02-tamu-jam-satu",
+      "dibayar_di": "2026-12-14_m2-03-nomor-seri-sama",
+      "catatan": "II 2 hanya gambar; II 3 jam tangan tertinggal di bangku teras, disebut 'berhenti di satu lewat tiga belas'."
+    },
+    {
+      "id": "II-E03",
+      "isi": "stempel tanggal oranye '10 12 2019' di foto iklan Lapak Loak (akun laila) = malam Laila hilang (log PT-07)",
+      "tanam": "II 3",
+      "bayar": "II 6",
+      "status": "ditanam",
+      "ditanam_di": "2026-12-14_m2-03-nomor-seri-sama",
+      "catatan": "Hanya gambar, tidak disebut. Nomor seri kedua radio 790113 (79 + 01.13), harga iklan Rp 79.000 — detail latar, tidak dijelaskan."
+    },
+    {
+      "id": "II-E04",
+      "isi": "kalender warung Nek Ijah: lembar sampai tanggal 14 sudah disobek rapi, padahal hari cerita baru tanggal 12",
+      "tanam": "II 4",
+      "bayar": "II 7",
+      "status": "ditanam",
+      "ditanam_di": "2026-12-14_m2-04-siaran-besok",
+      "catatan": "Hanya gambar, tidak disebut. Bayar II 7 (hari Upik hilang)."
+    },
+    {
+      "id": "II-E05",
+      "isi": "foto peresmian 1979: di kaca jendela studio tampak bayangan anak berkuncir memegang radio kuning",
+      "tanam": "II 5",
+      "bayar": "II 6",
+      "status": "ditanam",
+      "ditanam_di": "2026-12-15_m2-05-gantungan-kentongan",
+      "catatan": "Hanya gambar, tidak disebut. Bayar II 6 'Upik calon penyiar; Nek Ijah 1979'. Catatan Laras: E12 (Musim 1) dibayar di II 5 — status E12 di array Musim 1 belum diubah (di luar bagian yang boleh diubah), minta Ken."
+    }
+  ]
 }
