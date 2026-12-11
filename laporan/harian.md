@@ -1,3 +1,33 @@
+# Evaluasi harian — Jum 11 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC; % ditonton & subscriber per video baru masuk untuk Siaran Pertama saja) · `statistik_sosial.py` (TikTok OK 5 video/4 cocok — Siaran Pertama belum dipasangkan; Instagram GAGAL `media_count`, masalah izin yang sama; Facebook tanpa insight) · `peta_retensi.py` (kurva pertama Radio Kentongan: Siaran Pertama).
+Terbit hari ini: PT-05 v2 (18.30) & PT-06 v2 (19.30) `disetujui`, kartu "Siap diunggah manual" siap. SHA256 video di Kantor Visual = hash QC Dimas (cc48c205… & adc05f3f…) → tidak perlu QC ulang. Bos menyetujui II 2/9–5/9 (diterapkan sesi ini). Jadwal II 4/9 bentrok dengan II 3/9 (Sen 14 Des 19.30) → II 4/9 digeser ke Sel 15 Des 18.30, II 5/9 ke Sel 15 Des 19.30.
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views | TikTok share |
+|---|---|---|---|---|---|---|---|---|
+| ±71 jam (±72) | Siaran pertama kami. Katanya bukan. | pembuka | 1.328 | 50,8% | 1,5 (2 subs) | 0 | UNKNOWN (belum cocok) | UNKNOWN |
+| ±46 jam | PT-01 v1 Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir | 1.210 (+0 dalam sehari) | UNKNOWN | UNKNOWN | 0 | 287 | 0 |
+| ±44 jam | PT-02 v1 Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir | 1.187 (+10) | UNKNOWN | UNKNOWN | 0 | 148 | 1 |
+| ±22 jam (±24) | PT-03 v2 Ada surat untuk radio kami… | Pendengar Terakhir | 1.099 | UNKNOWN | UNKNOWN | 0 | 218 | 0 |
+| ±20 jam (±24) | PT-04 v2 Surat tua ini tahu semua lagu… | Pendengar Terakhir | 868 | UNKNOWN | UNKNOWN | 0 | 113 | 0 (2 komentar) |
+- v1 vs v2 di umur sama (±20–22 jam): YouTube 1.210/1.177 (v1) vs 1.099/868 (v2); TikTok 231/123 vs 218/113. Format v2 belum terlihat menaikkan jangkauan; retensinya belum bisa dinilai (API belum memberi angka) → perlu tangkapan Studio "tetap menonton" PT-03/PT-04.
+- ±7 hari & ±30 hari: belum ada video Radio Kentongan. Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa (baru Pendengar Terakhir).
+- Subscriber YouTube 91 → 92. Follower TikTok 802 → 803.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- ±7 hari: T-06 Sinyal penuh lemot — 1.881 views, 67,6% ditonton, 0,5 subs/1.000 (tetap). Median rapor fakta 11 Des: 56,1% ditonton, 1,3 subs/1.000.
+
+## Pola tempat penonton pergi (≥ 2 video)
+- Kurva Radio Kentongan baru 1 (Siaran Pertama): detik 3 109% → detik 10 68% → akhir 12%. Bocor terbesar 0:05 Ratih "Padahal kami belum mulai siaran." (−7,9 poin) dan 0:07 Dodi "Rat, jangan ngomong dulu." (−4,4) — saling sahut antar penyiar sebelum kejadian nyata. Belum 2 video → BELUM jadi aturan; dipantau di kurva PT-03/04 v2.
+
+## Komentar berisi teori Pendengar Terakhir
+- YouTube: 0 komentar di kelima video. TikTok: PT-04 v2 punya 2 komentar — isinya belum terbaca otomatis (UNKNOWN); Putri cek manual bila Bos meneruskan.
+
+## 3 langkah untuk produksi besok
+1. Tidak mengubah format lagi sampai ada angka "tetap menonton" v2 — Bos mohon kirim tangkapan Studio PT-03 & PT-04 (sudah > 24 jam besok pagi).
+2. Putri: detik 4–10 naskah II 6/9 & II 7/9 harus berisi kejadian nyata (benda/suara/sosok), bukan saling sahut penyiar (bocor 0:05–0:07 Siaran Pertama).
+3. Unggah tepat 18.30 & 19.30 WITA lewat Jadwalkan di Studio; urutan II 2→3 (Sen 14) dan II 4→5 (Sel 15).
+
 # Evaluasi harian — Kam 10 Des 2026, 18.20 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.19 UTC; % ditonton & subscriber per video Radio Kentongan belum masuk API) · `statistik_sosial.py` (TikTok OK 3 video/2 cocok — Siaran Pertama belum dipasangkan; Instagram GAGAL `media_count`, masalah izin yang sama; Facebook tanpa insight) · `peta_retensi.py` (kurva Radio Kentongan belum tersedia).
 Terbit 18.30 hari ini: TIDAK ADA video berstatus `disetujui` untuk 10 Des — PT-03 v2 (18.30) & PT-04 v2 (19.30) masih menunggu Setujui Bos (Bos sudah dikabari 18.17). PT-09 & M2-01 disetujui untuk Min 13 Des; SHA256 video di Kantor Visual = hash QC Dimas (cocok, tidak perlu QC ulang).

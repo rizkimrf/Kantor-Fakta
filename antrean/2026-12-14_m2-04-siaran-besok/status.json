@@ -1,11 +1,11 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "M2-04",
   "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "latar": "Studio Radio Kentongan & warung Nek Ijah, ujung pasar; penelepon di tepi sungai Banjarmasin",
-  "rencana_tayang": "2026-12-14 19:30 WITA",
+  "rencana_tayang": "2026-12-15 18:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "terbit": {
@@ -66,6 +66,18 @@
       "oleh": "Ken",
       "waktu": "2026-12-11T11:50+08:00",
       "catatan": "Deskripsi baris 3 diganti (tidak membocorkan penutup). Radio Upik warung→studio dianggap wajar (Upik ikut ke studio). Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-11T06:16:39Z",
+      "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
+    },
+    {
+      "waktu": "2026-12-11T10:35Z",
+      "siapa": "Rudi",
+      "teks": "Jadwal digeser ke Sel 15 Des 18.30 WITA: sebelumnya II 3/9 & II 4/9 sama-sama Sen 14 Des 19.30 (bentrok); urutan II 2→3→4→5 tetap, isi video tidak berubah."
     }
   ],
   "video_asset_id": "13f153f9ae4fd2bb4b9a41e46aae3895",

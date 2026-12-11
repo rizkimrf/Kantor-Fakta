@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "M2-02",
   "judul": "Tamu jam satu membawa radio kembar, nomor serinya sama",
   "format_resep": "pendengar-terakhir",
@@ -59,6 +59,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-10T22:35+08:00",
       "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-11T02:17:52Z",
+      "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
     }
   ],
   "terbit": {

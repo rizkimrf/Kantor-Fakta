@@ -1,9 +1,10 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-10 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-11 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | Siaran pertama kami. Katanya bukan. | 1:07 | 109% | 47% | 12% | 0.63 | – | 0:05 Ratih: "Padahal kami belum mulai siaran." |
 | 2026-12-04 | Sinyal penuh, kok internet lemot? | 0:50 | 117% | 62% | 43% | 0.74 | – | 0:02 Tebe: "Sinyal penuh tapi internet lemot, kok bisa?" |
 | 2026-12-02 | Kartu e-toll, kok bisa jalan tanpa baterai? | 0:58 | 114% | 49% | 30% | 0.64 | – | 0:02 Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |
 | 2026-12-01 | Cara Kerja Mal: Gimana Kalau Kamu Bikin Sendi | 8:53 | 100% | 42% | 31% | 0.81 | – | 0:11 Tebe: "Kaos daganganmu basah, kerupuknya melempem semua." |

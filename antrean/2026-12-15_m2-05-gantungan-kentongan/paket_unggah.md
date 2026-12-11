@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — Gantungan Upik kembar dengan foto penyiar pertama kami
 Rudi, 11 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-15 18:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 4/9.
+**Jadwal:** 2026-12-15 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 4/9.
 
 ## YouTube Shorts
 Judul: Gantungan Upik kembar dengan foto penyiar pertama kami
