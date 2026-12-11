@@ -1,5 +1,5 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "id_usulan": "M2-05",
   "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
   "format_resep": "pendengar-terakhir",
@@ -49,6 +49,11 @@
       "oleh": "Ken",
       "waktu": "2026-12-11T10:58+08:00",
       "catatan": "cek_standar.py dijalankan Ken: LULUS. Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-11T10:45+08:00",
+      "siapa": "Kiki",
+      "teks": "Produksi selesai. Suara: 1.352 huruf ≈ 703 kredit (eleven_v4, sekali buat, 161 kata). Celah mentah 1,2 dtk setelah 'kalimat.' (baris 2) dipadatkan 0,5 dtk di narasi.mp3 + waktu_kata.json (tanpa kredit; asli disimpan di _kerja/). Cetakan horor: 35 ganti gambar/70,5 dtk ≈ 30/mnt; adegan 0 wajah Upik kaget + teks sejak frame 0; label 'PENDENGAR TERAKHIR II · 5/9'. Adegan baru: rajut (Nek Ijah merajut tali merah), gantunganku, laptopfoto/laptoptangan (foto 1979 diperbesar, tangan Upik menempelkan gantungan ke layar), duagantungan (benang-retak-ukiran ditandai bergiliran), foto79 (bayangan anak berkuncir + radio di kaca foto 1979 = tanam II-E05, tidak ditunjuk), upikdekat (mulut Upik diam). Bayar E12 lewat fotosobek ('Penyiar pertama: Wiryo' + gantungan). Suara Upik dari radio ('Masih ada yang belum tidur?') diberi efek radio. Radio Upik di gambar tokoh kini bergantungan kentongan benang merah. Hasil: cek_video LULUS (70,5 dtk, 17,9 MB) · cek_mulus LULUS (putaran 2: putaran 1 gagal karena celah narasi 1,2 dtk) · -14,2 LUFS, LRA 2,7 · sampul wajah Upik takut + GANTUNGAN KEMBAR. SHA256 6a6e39d7c75cb9e9…"
     }
   ]
 }

@@ -1,0 +1,19 @@
+# Review Ken — M2-05 "Gantungan Upik kembar dengan foto penyiar pertama kami" (Jum 11 Des 2026)
+Ringkas: Nek Ijah merajut tali merah baru untuk gantungan Upik. Upik menempelkan gantungannya ke foto peresmian 1979 di laptop Dodi: sama persis, di samping tulisan "Penyiar pertama: Wiryo". Kakek berpeci kembali, baju kering: tiap tujuh tahun radio memilih penyiar baru; siaran besok yang putus berarti pilihannya pindah. Radio menyala sendiri — suara Upik membuka siaran besok, padahal mulut Upik diam.
+- `cek_video.py` LULUS (Shorts 70,5 dtk, 17,9 MB) · `cek_mulus.py` LULUS (putaran 2: celah 1,2 dtk di narasi mentah dipangkas 0,5 dtk, tanpa kredit) · `cek_standar.py` LULUS · -14,2 LUFS · SHA256 6a6e39d7c75cb9e9…
+- Sampul: wajah Upik takut + radio kuning bergantungan + "GANTUNGAN KEMBAR · 101,3 FM" — sesuai isi. Catatan kecil: "101,3 FM" jatuh di dagu/leher Upik; masih terbaca, wajah tidak tertutup.
+- Adegan dicek (12, 33, 47, 61 dtk + sampul): tangan Nek Ijah merajut tali merah + gantungan ✔ · sobekan "Penyiar pertama: Wiryo" + gantungan ✔ · Ratih hijab marun + headphone ✔ · radio kuning Upik + gantungan benang merah ✔ · Upik kuncir ✔. Tanpa hantu tampil, tanpa darah, tanpa tulisan rusak.
+
+| Rubrik 10/10 | Nilai | Bukti |
+|---|---|---|
+| 1 Hook suara | ✓ | Baris 1 Ratih, 10 kata, tanpa bisik. |
+| 2 Hook gambar | ✓ | Frame 0 wajah Upik kaget + teks sejak frame 0. |
+| 3 Berdiri sendiri | ✓ | Baris 2 rekap siaran besok yang putus. |
+| 4 Kejelasan suara | ✓ | H9 LULUS, 0 bisikan. |
+| 5 Pencerita | ✓ | Ratih menuntun; 3 suara (Ratih, Nek Ijah, Upik). |
+| 6 Taruhan & tanjakan | ✓ | Gantungan kembar → kakek kembali kering → aturan 7 tahun → pilihan pindah → radio menyala. Tanpa selingan lucu. |
+| 7 Puncak tuntas | ✓ | Suara Upik membuka siaran besok; close-up mulut Upik diam. Penutup 6 kata. |
+| 8 Tempo gambar | ✓ | 35 ganti gambar / 70,5 dtk ≈ 30/mnt; benda disebut punya close-up. |
+| 9 Teks & suara | ✓ | Subtitle zona cetakan y 1110, chip per tokoh, -14,2 LUFS. |
+| 10 Kemasan | ✓ | Judul 54 huruf tanpa nomor seri; sampul wajah + 2 kata; komentar tersemat di dalam cerita. |
+**Nilai: 10/10 → QC Dimas.**

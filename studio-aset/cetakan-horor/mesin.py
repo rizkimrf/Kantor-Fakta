@@ -140,6 +140,7 @@ for E in LIN.get("sfx", []):
     if E["jenis"] == "rekjalan": EV["rekjalan"] = tt_
     if E["jenis"] == "sorot": EV["sorot1"] = tt_
     if E["jenis"] == "gores": EV["gores"] = tt_
+    if E["jenis"] == "garis": EV["garis"] = tt_
     if E["jenis"] == "jarum": EV["jamjalan"] = [tt_, tt_ + E.get("dur", 2.0)]; EV["jamgetar"] = tt_ + E.get("dur", 2.0)
 
 # ---------- 3. gerak mulut ----------
@@ -291,6 +292,15 @@ for E in LIN.get("sfx", []):
             n_ = int(dd * SR); x_ = np.arange(n_) / SR
             out[int(d0 * SR):int(d0 * SR) + n_] += serang(bp(rng.standard_normal(n_), 1800, 6500) * (.6 + .4 * np.sin(2 * np.pi * 23 * x_)) * np.hanning(n_), 30)
         add(out, t0, .25 * g, pan=.2)
+    elif j == "garis":   # M2-04: pena menggaris bawah dua kali (gesekan pendek di kertas)
+        for d0 in (0, .55):
+            n_ = int(.38 * SR); add(serang(bp(rng.standard_normal(n_), 2500, 8000) * np.hanning(n_), 25), t0 + d0, .12 * g, pan=-.2)
+    elif j == "klotok":  # M2-04: mesin perahu klotok lewat (dentum mesin satu silinder, pelan, kiri ke kanan)
+        d = E.get("dur", 3.0); n_ = int(d * SR); x_ = np.arange(n_) / SR
+        pulsa = np.maximum(0, np.sin(2 * np.pi * 7.2 * x_)) ** 6
+        m_ = lp(rng.standard_normal(n_), 260) * pulsa * 3 + np.sin(2 * np.pi * 58 * x_) * pulsa
+        m_ = serang(m_ * np.hanning(n_) ** .7, 80)
+        add(np.stack([m_ * (1 - x_ / d) ** .5, m_ * (x_ / d) ** .5], 1) * 1.2, t0, .35 * g)
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
