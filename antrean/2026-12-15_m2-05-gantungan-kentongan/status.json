@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-05",
   "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
   "format_resep": "pendengar-terakhir",
@@ -59,6 +59,20 @@
       "waktu": "2026-12-11T11:35+08:00",
       "siapa": "Kiki",
       "teks": "Revisi QC Dimas putaran 1 (gambar saja, 0 kredit): foto79 diturunkan (judul foto tidak lagi tertimpa label seri, II-E05 tetap terlihat); adegan baru tamubelakang (kakek dari belakang, siluet di teras hujan, tangan kosong) di 33,4–36,6 dtk; adegan baru ratihupik + varian tokoh upikx (Upik tanpa radio di samping Ratih) di 64,5 dtk, upikdekat ikut tanpa radio. cek_video LULUS (70,5 dtk, 17,9 MB) · cek_mulus LULUS · -14,2 LUFS · SHA256 75351b9e9eff2ca1… → QC ulang Dimas."
+    },
+    {
+      "waktu": "2026-12-11T12:40+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ulang PASS, rubrik 10/10 (SHA256 75351b9e…c2f5). Catatan kecil: label KAK RATIH menutupi plakat 1979 (29–30 dtk)."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-11T12:45+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
     }
-  ]
+  ],
+  "video_asset_id": "52e7c11e92c19b330e39955ae10946c2",
+  "thumb_asset_id": "14943a91396b8c51936224a470b2a137"
 }

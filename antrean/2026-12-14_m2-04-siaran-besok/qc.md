@@ -14,6 +14,6 @@ Kanon & aman: II-E01 dibayar (file radio_upik.wav 12-12-2026, laptop "Sab 12 Des
 Catatan (tidak menghalangi):
 1. 27–29 dtk radio Upik "masih menyala" di warung bersama Upik, lalu 56–58 dtk radio berlabel UPIK sudah di meja studio dan "menyala sendiri". Bisa dibaca sebagai detail misteri; bila tidak disengaja, Ken putuskan dicatat sebagai telur atau dirapikan di II 5 (Ken/Laras).
 2. 39–43 dtk shot `hpbicara`: chip KAK RATIH menumpuk tombol tutup telepon merah; masih terbaca (Kiki, bila menyentuh cetakan).
-3. Deskripsi YouTube baris 3 "Siaran besok malam berhenti di tengah kalimat" membuka penutup video; pertimbangkan diganti kalimat yang tidak membocorkan (Rudi, opsional).
+3. SELESAI — deskripsi YouTube baris 3 kini "Rekaman radio Upik bertanggal hari ini." (tidak membocorkan penutup; SUARA PUBLIK bersih; dicek Dimas 11 Des, final.mp4 tidak berubah).
 4. Label seri di atas atap belang (24–29 dtk) kurang kontras; tidak penting. aset_manifest.md belum ada (Ken).
 CQS (diagnostik, BUKAN syarat lulus): akurasi/kanon 19/20 (tanggal & telur rapi, catatan 1) · ide 14/15 (ramalan siaran terbukti lewat penelepon nyata) · naskah 22/25 (tanjakan bersih, penutup terpotong kuat) · visual 18/20 (close-up lengkap; chip menumpuk HP) · kemasan 13/15 (deskripsi sedikit membocorkan) · teknis 5/5.
