@@ -1,165 +1,188 @@
 {
- "tahap": "tayang",
- "id_usulan": "PT-05",
- "judul": "Jam satu kurang lima, Upik hilang dari studio terkunci",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "latar": "warung Nek Ijah depan studio Radio Kentongan, jam satu kurang lima",
- "rencana_tayang": "2026-12-11 18:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "riwayat": [
-  {
-   "waktu": "2026-12-07T10:30+08:00",
-   "siapa": "Ken",
-   "teks": "Usulan PT-05 disetujui Bos (Produksi), jadwal produksi Sen 7 Des 2/2."
+  "tahap": "tayang",
+  "id_usulan": "PT-05",
+  "judul": "Jam satu kurang lima, Upik hilang dari studio terkunci",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "latar": "warung Nek Ijah depan studio Radio Kentongan, jam satu kurang lima",
+  "rencana_tayang": "2026-12-11 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "riwayat": [
+    {
+      "waktu": "2026-12-07T10:30+08:00",
+      "siapa": "Ken",
+      "teks": "Usulan PT-05 disetujui Bos (Produksi), jadwal produksi Sen 7 Des 2/2."
+    },
+    {
+      "waktu": "2026-12-07T10:32+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md dari alur 5: bayar E05, tanam E06."
+    },
+    {
+      "waktu": "2026-12-07T10:35+08:00",
+      "siapa": "Rudi",
+      "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
+    },
+    {
+      "waktu": "2026-12-07T10:40+08:00",
+      "siapa": "Putri",
+      "teks": "Naskah 16 baris, 152 kata; cek_standar LULUS."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-07T10:42+08:00",
+      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-07T11:05+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara 1.237 huruf (±643 kredit). Cetakan horor + 3 adegan baru (bangku kosong, sandal, CCTV di HP) & varian Ratih/Dodi di warung; melodi radio sintesis. cek_mulus LULUS di putaran 1 (klik putar radio dihapus)."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-07T11:10+08:00",
+      "catatan": "review.md ditulis; menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-07T11:25+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (SHA256 1d412ac5…653e). Catatan: kontinuitas baterai radio (dijaga di bagian berikut), lampu radio menyala sejak 35 dtk, frame 0 statis; tag 'anak hilang tengah malam' sebaiknya dihapus."
+    },
+    {
+      "waktu": "2026-12-07T11:30+08:00",
+      "siapa": "Rudi",
+      "teks": "Catatan QC: tag 'anak hilang tengah malam' dihapus; deskripsi jadi 'radio itu sudah lama tanpa baterai' (selaras Bagian 1)."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-07T11:35+08:00",
+      "catatan": "Video & sampul diunggah ke Kantor Visual."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-07T04:51:40Z",
+      "catatan": "Tombol Setujui ditekan sebelum keputusan Bos 7 Des 13.04 (18 bagian, label x/9). Render masih berlabel x/12: sesuai CLAUDE.md render ulang gambar label x/9 (tanpa kredit ElevenLabs) lalu Bos setujui ulang sebelum tayang."
+    },
+    {
+      "waktu": "2026-12-08T09:55+08:00",
+      "siapa": "Ken",
+      "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-10 19:30 WITA."
+    },
+    {
+      "waktu": "2026-12-09T10:30:00Z",
+      "siapa": "Ken + Rudi",
+      "teks": "Jadwal digeser satu slot (2026-12-10 19:30 WITA → 2026-12-11 18:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
+    },
+    {
+      "waktu": "2026-12-10T05:40+08:00",
+      "siapa": "Ken",
+      "teks": "Naskah v2 (format baru): 16 baris, suara: nek, ratih, upik. Versi 1 dicadangkan di v1/."
+    },
+    {
+      "waktu": "2026-12-10T14:20+08:00",
+      "siapa": "Ken",
+      "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
+    },
+    {
+      "waktu": "2026-12-10T15:05+08:00",
+      "siapa": "Kiki",
+      "teks": "v2: suara ulang penuh 1.215 huruf (632 kredit); render cetakan (subtitle maks 2 baris) 63,2 dtk; semua cek LULUS putaran pertama."
+    },
+    {
+      "dari": "produksi",
+      "ke": "review",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:05+08:00",
+      "catatan": "review.md: rubrik 10/10."
+    },
+    {
+      "waktu": "2026-12-10T15:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (cc48c205…dc33256 cc48c205…dc33), rubrik 10/10, tanpa temuan wajib."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-10T15:05+08:00",
+      "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
+    },
+    {
+      "waktu": "2026-12-10T19:39+08:00",
+      "siapa": "Bos",
+      "teks": "Disetujui Bos lewat chat (versi 2). Kartu Siap diunggah manual aktif."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "waktu": "2026-12-12T09:55+08:00",
+      "siapa": "Ken",
+      "teks": "Bos menandai sudah unggah manual di YouTube, TikTok, Instagram, Facebook (Kantor Visual, 11 Des)."
+    }
+  ],
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual",
+      "id": "HcgV88wEMIg",
+      "waktu": "2026-12-11T10:32:23.893Z",
+      "url": "https://youtube.com/shorts/HcgV88wEMIg",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
+    },
+    "tiktok": {
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-11T10:27:00.071Z",
+      "video_id": "7717991415103491346",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7717991415103491346?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
+    },
+    "instagram": {
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-11T10:22:44.868Z"
+    },
+    "facebook": {
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-11T10:22:43.550Z"
+    }
   },
-  {
-   "waktu": "2026-12-07T10:32+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md dari alur 5: bayar E05, tanam E06."
+  "video_asset_id": "278c5c95cc306c5e7cde61f8f94897ce",
+  "thumb_asset_id": "7cdeac46b656c40f81f82c3583544854",
+  "versi": 2,
+  "kerja_ulang": {
+    "tanggal": "2026-12-10",
+    "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
+    "versi_lama": {
+      "video_url": "/_blob/6b1b689472aed50ebb391450d342ba20",
+      "thumb_url": "/_blob/e211a68007ce9562ac82624b2ed49268"
+    }
   },
-  {
-   "waktu": "2026-12-07T10:35+08:00",
-   "siapa": "Rudi",
-   "teks": "rencana_marketing.md + seo.md (SUARA PUBLIK)."
-  },
-  {
-   "waktu": "2026-12-07T10:40+08:00",
-   "siapa": "Putri",
-   "teks": "Naskah 16 baris, 152 kata; cek_standar LULUS."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-07T10:42+08:00",
-   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-  },
-  {
-   "waktu": "2026-12-07T11:05+08:00",
-   "siapa": "Kiki",
-   "teks": "Suara 1.237 huruf (±643 kredit). Cetakan horor + 3 adegan baru (bangku kosong, sandal, CCTV di HP) & varian Ratih/Dodi di warung; melodi radio sintesis. cek_mulus LULUS di putaran 1 (klik putar radio dihapus)."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-07T11:10+08:00",
-   "catatan": "review.md ditulis; menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-07T11:25+08:00",
-   "siapa": "Dimas",
-   "teks": "QC PASS (SHA256 1d412ac5…653e). Catatan: kontinuitas baterai radio (dijaga di bagian berikut), lampu radio menyala sejak 35 dtk, frame 0 statis; tag 'anak hilang tengah malam' sebaiknya dihapus."
-  },
-  {
-   "waktu": "2026-12-07T11:30+08:00",
-   "siapa": "Rudi",
-   "teks": "Catatan QC: tag 'anak hilang tengah malam' dihapus; deskripsi jadi 'radio itu sudah lama tanpa baterai' (selaras Bagian 1)."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-07T11:35+08:00",
-   "catatan": "Video & sampul diunggah ke Kantor Visual."
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (Kantor Visual)",
-   "waktu": "2026-12-07T04:51:40Z",
-   "catatan": "Tombol Setujui ditekan sebelum keputusan Bos 7 Des 13.04 (18 bagian, label x/9). Render masih berlabel x/12: sesuai CLAUDE.md render ulang gambar label x/9 (tanpa kredit ElevenLabs) lalu Bos setujui ulang sebelum tayang."
-  },
-  {
-   "waktu": "2026-12-08T09:55+08:00",
-   "siapa": "Ken",
-   "teks": "Label x/12 → x/9 (keputusan Bos 7 Des) di judul/naskah/unggah/seo. Dicek: label layar & sampul berbunyi 'BAGIAN n' tanpa /12, jadi video yang sudah Bos setujui tidak berubah — tanpa render ulang, tanpa kredit. Jadwal tayang baru 2026-12-10 19:30 WITA."
-  },
-  {
-   "waktu": "2026-12-09T10:30:00Z",
-   "siapa": "Ken + Rudi",
-   "teks": "Jadwal digeser satu slot (2026-12-10 19:30 WITA → 2026-12-11 18:30 WITA): PT-01 belum tayang (slot Sel 8 Des dipakai Siaran Pertama), urutan seri dijaga."
-  },
-  {
-   "waktu": "2026-12-10T05:40+08:00",
-   "siapa": "Ken",
-   "teks": "Naskah v2 (format baru): 16 baris, suara: nek, ratih, upik. Versi 1 dicadangkan di v1/."
-  },
-  {
-   "waktu": "2026-12-10T14:20+08:00",
-   "siapa": "Ken",
-   "teks": "Cek naskah v2 LULUS. Menunggu sesi berkunci ElevenLabs untuk suara + render."
-  },
-  {
-   "waktu": "2026-12-10T15:05+08:00",
-   "siapa": "Kiki",
-   "teks": "v2: suara ulang penuh 1.215 huruf (632 kredit); render cetakan (subtitle maks 2 baris) 63,2 dtk; semua cek LULUS putaran pertama."
-  },
-  {
-   "dari": "produksi",
-   "ke": "review",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T15:05+08:00",
-   "catatan": "review.md: rubrik 10/10."
-  },
-  {
-   "waktu": "2026-12-10T15:05+08:00",
-   "siapa": "Dimas",
-   "teks": "QC PASS (cc48c205…dc33256 cc48c205…dc33), rubrik 10/10, tanpa temuan wajib."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-10T15:05+08:00",
-   "catatan": "Versi 2 format baru diunggah ke Kantor Visual; menunggu Setujui ulang Bos (persetujuan v1 tidak berlaku)."
-  },
-  {
-   "waktu": "2026-12-10T19:39+08:00",
-   "siapa": "Bos",
-   "teks": "Disetujui Bos lewat chat (versi 2). Kartu Siap diunggah manual aktif."
-  },
-  {
-   "dari": "disetujui",
-   "ke": "tayang",
-   "waktu": "2026-12-12T09:55+08:00",
-   "siapa": "Ken",
-   "teks": "Bos menandai sudah unggah manual di YouTube, TikTok, Instagram, Facebook (Kantor Visual, 11 Des)."
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-12T10:18+00:00",
+      "video_id": "HcgV88wEMIg",
+      "umur_jam": 23.8,
+      "views": 3155,
+      "likes": 11,
+      "komentar": 2
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-12T10:18+00:00",
+      "platform_id": "7717991415103491346",
+      "umur_jam": 23.8,
+      "views": 203,
+      "likes": 14,
+      "komentar": 1,
+      "share": 0
+    }
   }
- ],
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-11T10:32:23.893Z"
-  },
-  "tiktok": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-11T10:27:00.071Z"
-  },
-  "instagram": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-11T10:22:44.868Z"
-  },
-  "facebook": {
-   "catatan": "unggah manual",
-   "id": "manual",
-   "waktu": "2026-12-11T10:22:43.550Z"
-  }
- },
- "video_asset_id": "278c5c95cc306c5e7cde61f8f94897ce",
- "thumb_asset_id": "7cdeac46b656c40f81f82c3583544854",
- "versi": 2,
- "kerja_ulang": {
-  "tanggal": "2026-12-10",
-  "alasan": "Bos 10 Des 04.48: kerjakan ulang dengan strategi bedah performa (format Ratih bercerita, rubrik 10/10)",
-  "versi_lama": {
-   "video_url": "/_blob/6b1b689472aed50ebb391450d342ba20",
-   "thumb_url": "/_blob/e211a68007ce9562ac82624b2ed49268"
-  }
- }
 }

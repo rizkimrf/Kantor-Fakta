@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "M2-06",
  "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
  "format_resep": "pendengar-terakhir",
@@ -87,6 +87,13 @@
    "oleh": "Ken",
    "waktu": "2026-12-12T14:05+08:00",
    "catatan": "QC ulang Dimas PASS 10/10 (SHA256 34996c42…49ba). Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-12T03:44:36Z",
+   "catatan": "Setujui di Kantor Visual."
   }
  ],
  "video_asset_id": "3307c664c425a8e086b2a4ef212444fc",

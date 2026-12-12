@@ -1,5 +1,5 @@
 {
- "tahap": "menunggu_persetujuan",
+ "tahap": "disetujui",
  "id_usulan": "M2-07",
  "judul": "Yang Menggantikan | Pendengar Terakhir II 7/9",
  "format_resep": "pendengar-terakhir",
@@ -87,6 +87,13 @@
    "oleh": "Ken",
    "waktu": "2026-12-12T14:05+08:00",
    "catatan": "QC ulang Dimas PASS 10/10 (SHA256 de3bbdec…4694). Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-12T03:45:42Z",
+   "catatan": "Setujui di Kantor Visual."
   }
  ],
  "video_asset_id": "272577441c4ed5f27ee916802b315f3a",

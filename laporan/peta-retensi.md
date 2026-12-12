@@ -1,9 +1,11 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-11 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-12 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | Log Itu Kosong, Rekamannya Ada | Pendengar Te | 1:08 | 116% | 40% | 22% | 0.72 | – | 0:07 Ratih: "Tapi di buku log nggak ada nomor masuk, Dod." |
+| 2026-12-09 | Penelepon Jam Satu Lewat Tiga Belas | Pendeng | 1:09 | 117% | 37% | 28% | 0.65 | – | 0:06 Ratih: "Persis kayak kemarin." |
 | 2026-12-08 | Siaran pertama kami. Katanya bukan. | 1:07 | 109% | 47% | 12% | 0.63 | – | 0:05 Ratih: "Padahal kami belum mulai siaran." |
 | 2026-12-04 | Sinyal penuh, kok internet lemot? | 0:50 | 117% | 62% | 43% | 0.74 | – | 0:02 Tebe: "Sinyal penuh tapi internet lemot, kok bisa?" |
 | 2026-12-02 | Kartu e-toll, kok bisa jalan tanpa baterai? | 0:58 | 114% | 49% | 30% | 0.64 | – | 0:02 Tebe: "Kartu i-tol tanpa baterai, kok bisa kebaca?" |

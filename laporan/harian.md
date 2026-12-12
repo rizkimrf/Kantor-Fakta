@@ -1,3 +1,38 @@
+# Evaluasi harian — Sab 12 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 7 video/6 cocok — Siaran Pertama belum dipasangkan; Instagram GAGAL `media_count`, izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-01 & PT-02) · komentar YouTube dibaca lewat API (hanya baca).
+Terbit hari ini: PT-07 v2 (18.30) & PT-08 v2 (19.30) `disetujui`, kartu "Siap diunggah manual" siap. SHA256 video di Kantor Visual = hash QC Dimas (b1cc889b… & b6fa9efe…) → tidak perlu QC ulang. Bos menyetujui II 6/9 & II 7/9 (Rab 16 Des) — diterapkan sesi ini.
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views | TikTok share |
+|---|---|---|---|---|---|---|---|---|
+| ±95 jam (±72) | Siaran pertama kami. Katanya bukan. | pembuka | 1.327 | 50,5% | 1,5 (2 subs) | 0 | UNKNOWN (belum cocok) | UNKNOWN |
+| ±70 jam (±72) | PT-01 v1 Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir | 1.211 | 46,4% | 0,8 (1 subs) | 0 | 289 | 0 |
+| ±68 jam (±72) | PT-02 v1 Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir | 1.245 | 46,8% | 0 | 0 | 148 | 1 |
+| ±46 jam | PT-03 v2 Ada surat untuk radio kami… | Pendengar Terakhir | 1.187 | UNKNOWN | UNKNOWN | 0 | 246 | 0 |
+| ±44 jam | PT-04 v2 Surat tua ini tahu semua lagu… | Pendengar Terakhir | 922 | UNKNOWN | UNKNOWN | 0 | 146 | 0 (2 komentar) |
+| ±24 jam (±24) | PT-05 v2 Upik tidak ada | Pendengar Terakhir | **3.155** | UNKNOWN | UNKNOWN | 2 | 203 | 0 (1 komentar) |
+| ±22 jam (±24) | PT-06 v2 Foto peresmian | Pendengar Terakhir | 410 | UNKNOWN | UNKNOWN | 0 | 85 | 0 |
+- PT-05 v2 = video Radio Kentongan pertama yang lewat batas ±1,2 rb di YouTube (3.155 dalam 24 jam, ±2,6× video lain di umur sama). PT-06 justru terendah (410). Belum bisa disimpulkan penyebabnya tanpa angka "tetap menonton" — dua-duanya format v2.
+- v1 di ±72 jam: % ditonton 46,4–46,8% (target ≥ 75%), di bawah Siaran Pertama 50,5% dan median fakta 55,0%.
+- ±7 hari & ±30 hari: belum ada video Radio Kentongan. Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa (baru Pendengar Terakhir).
+- Subscriber YouTube 92 → 94. Follower TikTok 803 → 801.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- ±7 hari (±8 hari): T-06 Sinyal penuh lemot — 1.881 views, 67,6% ditonton, 0,5 subs/1.000 (tetap). Median rapor 12 Des (38 video): 55,0% ditonton, 1,1 subs/1.000.
+
+## Pola tempat penonton pergi (≥ 2 video) → ATURAN NASKAH BARU
+- Siaran Pertama 0:05 Ratih "Padahal kami belum mulai siaran." (−7,9) · PT-01 0:06 Ratih "Persis kayak kemarin." (−13,5) · PT-02 0:07 Ratih "Tapi di buku log nggak ada nomor masuk, Dod." (−8,3). Tiga video, titik yang sama (detik 5–7), jenis kalimat yang sama: penyiar **menanggapi/merujuk kejadian sebelumnya** ("kemarin", "tapi…", "padahal…"), bukan kejadian baru. Detik 10 tinggal 66–69%.
+- **Aturan N1 (berlaku mulai produksi 13 Des):** detik 4–10 tidak boleh berisi kalimat tanggapan atau rujukan ke bagian/malam sebelumnya ("persis kayak kemarin", "tapi di log…", "padahal…"). Yang boleh: satu kejadian baru yang terlihat/terdengar sekarang (benda bergerak, bunyi, sosok, layar). Rujukan ke bagian lalu ditaruh setelah detik 15. Ken cek di `cek_fakta`, Dimas cek di QC (rubrik butir hook).
+
+## Komentar berisi teori Pendengar Terakhir
+- YouTube PT-05: 1 komentar terbaca "jadi bikin penasaran" — bukan teori (tanda rasa penasaran). Komentar ke-2 belum muncul lewat API (mungkin ditahan/dihapus): UNKNOWN.
+- TikTok PT-04 (2) & PT-05 (1): isi belum terbaca otomatis → UNKNOWN. Belum ada teori penonton yang tercatat; tidak ada yang dibalas.
+
+## 3 langkah untuk produksi besok
+1. Terapkan Aturan N1 pada naskah II 8/9 & II 9/9: detik 4–10 = kejadian baru, tanpa "kemarin/tapi/padahal".
+2. Bos mohon kirim tangkapan Studio "tetap menonton" PT-03, PT-05, PT-06 — kita perlu tahu kenapa PT-05 3.155 views tapi PT-06 hanya 410.
+3. Unggah tepat 18.30 & 19.30 WITA lewat Jadwalkan di Studio; Min 13 Des PT-09 → M2-01 (II 1/9).
+
 # Evaluasi harian — Jum 11 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC; % ditonton & subscriber per video baru masuk untuk Siaran Pertama saja) · `statistik_sosial.py` (TikTok OK 5 video/4 cocok — Siaran Pertama belum dipasangkan; Instagram GAGAL `media_count`, masalah izin yang sama; Facebook tanpa insight) · `peta_retensi.py` (kurva pertama Radio Kentongan: Siaran Pertama).
 Terbit hari ini: PT-05 v2 (18.30) & PT-06 v2 (19.30) `disetujui`, kartu "Siap diunggah manual" siap. SHA256 video di Kantor Visual = hash QC Dimas (cc48c205… & adc05f3f…) → tidak perlu QC ulang. Bos menyetujui II 2/9–5/9 (diterapkan sesi ini). Jadwal II 4/9 bentrok dengan II 3/9 (Sen 14 Des 19.30) → II 4/9 digeser ke Sel 15 Des 18.30, II 5/9 ke Sel 15 Des 19.30.
