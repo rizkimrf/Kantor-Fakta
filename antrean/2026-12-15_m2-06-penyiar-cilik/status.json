@@ -1,0 +1,41 @@
+{
+ "tahap": "naskah",
+ "id_usulan": "M2-06",
+ "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "rencana_tayang": "2026-12-15 19:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "riwayat": [
+  {
+   "waktu": "2026-12-12T09:58+08:00",
+   "siapa": "Ken",
+   "teks": "Produksi 09.47 Sab 12 Des: M2-06 dari kantor/usulan (disetujui), Sab 12 Des (2/2 hari ini). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
+  },
+  {
+   "waktu": "2026-12-12T10:10+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md selesai: jawab II 5, bayar II-E05 & II-E03, tanam II-E06 (bayar II 7). Tahap -> pilih."
+  },
+  {
+   "waktu": "2026-12-12T10:30+08:00",
+   "siapa": "Rudi",
+   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Di jadwal siaran besok tertulis nama Upik. Tahap -> naskah."
+  }
+ ]
+}

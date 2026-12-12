@@ -222,7 +222,8 @@
       "isi": "stempel tanggal oranye '10 12 2019' di foto iklan Lapak Loak (akun laila) = malam Laila hilang (log PT-07)",
       "tanam": "II 3",
       "bayar": "II 6",
-      "status": "ditanam",
+      "status": "dibayar",
+      "dibayar_di": "2026-12-15_m2-06-penyiar-cilik",
       "ditanam_di": "2026-12-14_m2-03-nomor-seri-sama",
       "catatan": "Hanya gambar, tidak disebut. Nomor seri kedua radio 790113 (79 + 01.13), harga iklan Rp 79.000 — detail latar, tidak dijelaskan."
     },
@@ -231,7 +232,8 @@
       "isi": "kalender warung Nek Ijah: lembar sampai tanggal 14 sudah disobek rapi, padahal hari cerita baru tanggal 12",
       "tanam": "II 4",
       "bayar": "II 7",
-      "status": "ditanam",
+      "status": "dibayar",
+      "dibayar_di": "2026-12-16_m2-07-yang-menggantikan",
       "ditanam_di": "2026-12-14_m2-04-siaran-besok",
       "catatan": "Hanya gambar, tidak disebut. Bayar II 7 (hari Upik hilang)."
     },
@@ -240,9 +242,28 @@
       "isi": "foto peresmian 1979: di kaca jendela studio tampak bayangan anak berkuncir memegang radio kuning",
       "tanam": "II 5",
       "bayar": "II 6",
-      "status": "ditanam",
+      "status": "dibayar",
       "ditanam_di": "2026-12-15_m2-05-gantungan-kentongan",
-      "catatan": "Hanya gambar, tidak disebut. Bayar II 6 'Upik calon penyiar; Nek Ijah 1979'. Catatan Laras: E12 (Musim 1) dibayar di II 5 — status E12 di array Musim 1 belum diubah (di luar bagian yang boleh diubah), minta Ken."
+      "dibayar_di": "2026-12-15_m2-06-penyiar-cilik",
+      "catatan": "Hanya gambar, tidak disebut. Bayar II 6 'Upik calon penyiar; Nek Ijah 1979'. E12 (Musim 1) sudah diubah menjadi dibayar di II 5."
+    },
+    {
+      "id": "II-E06",
+      "isi": "goresan kecil huruf 'L' di dasar pemancar di ruang loteng studio",
+      "tanam": "II 6",
+      "bayar": "II 7",
+      "status": "ditanam",
+      "ditanam_di": "2026-12-15_m2-06-penyiar-cilik",
+      "catatan": "Hanya gambar, tidak disebut. Bayar II 7: Laila menitipkan jejak sebelum hilang 2019 (Dodi menemukannya bila cocok)."
+    },
+    {
+      "id": "II-E07",
+      "isi": "inisial 'W' terukir di sisi dalam kentongan teras Nek Ijah",
+      "tanam": "II 7",
+      "bayar": "II 9",
+      "status": "ditanam",
+      "ditanam_di": "2026-12-16_m2-07-yang-menggantikan",
+      "catatan": "Hanya gambar, tidak disebut. Kentongan milik Wiryo; bayar II 9 (finale, radio pak tua padam)."
     }
   ]
 }

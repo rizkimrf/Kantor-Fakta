@@ -1,5 +1,5 @@
 {
- "tahap": "disetujui",
+ "tahap": "tayang",
  "id_usulan": "PT-06",
  "judul": "Suara Upik datang dari bawah lantai studio kami",
  "format_resep": "pendengar-terakhir",
@@ -115,20 +115,35 @@
    "waktu": "2026-12-10T19:39+08:00",
    "siapa": "Bos",
    "teks": "Disetujui Bos lewat chat (versi 2). Kartu Siap diunggah manual aktif."
+  },
+  {
+   "dari": "disetujui",
+   "ke": "tayang",
+   "waktu": "2026-12-12T09:55+08:00",
+   "siapa": "Ken",
+   "teks": "Bos menandai sudah unggah manual di YouTube, TikTok, Instagram, Facebook (Kantor Visual, 11 Des)."
   }
  ],
  "terbit": {
   "youtube": {
-   "catatan": "unggah manual"
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-11T12:21:12.950Z"
   },
   "tiktok": {
-   "catatan": "unggah manual"
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-11T12:21:07.295Z"
   },
   "instagram": {
-   "catatan": "unggah manual"
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-11T12:18:50.047Z"
   },
   "facebook": {
-   "catatan": "unggah manual"
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-11T12:18:51.791Z"
   }
  },
  "video_asset_id": "b1019723660cba15333d8ad8f27ed4ab",
