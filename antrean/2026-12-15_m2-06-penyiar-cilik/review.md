@@ -19,3 +19,6 @@ Dilihat: sampul + bingkai 0,05 · 3 · 11 · 24,8 · 45,9 · 47,5 · 55 · 61 dt
 - Tokoh konsisten: Ratih jilbab marun + headphone merah; Upik kuncir dua + radio kuning bergantungan kentongan; Nek Ijah sanggul putih. Tidak ada tulisan aneh; tidak ada hantu utuh/darah (bayangan anak di kaca = siluet).
 - Easter egg terlihat: II-E06 goresan 'L' kecil di dasar pemancar (24,8 dtk, tidak ditunjuk); II-E05 siluet anak berkuncir di kaca foto 1979 (47,5 dtk).
 - Catatan kecil (tidak menurunkan nilai): label seri bertumpuk dengan jam dinding di 55 dtk; teks "101,3 FM" di sampul agak menimpa radio.
+
+## Setelah revisi QC putaran 1 (Ken)
+Render baru 64,3 dtk, 15,9 MB, -14,2 LUFS, SHA256 34996c42…49ba (menggantikan c86d7a85…c811). cek_video & cek_mulus LULUS; bingkai temuan dilihat Ken. Nilai tetap **10/10**. QC ulang Dimas PASS → `menunggu_persetujuan`.

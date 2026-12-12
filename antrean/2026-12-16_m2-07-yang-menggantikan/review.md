@@ -19,3 +19,6 @@ Dilihat: sampul + bingkai 0,03 · 8 · 20 · 33,4 · 45 · 52 · 57,6 · 61 dtk.
 - Tokoh konsisten (Ratih jilbab marun + headphone merah, Dodi kacamata, Upik kuncir + radio kuning bergantungan). Tidak ada tulisan aneh, tanpa darah, hantu tidak tampil.
 - Easter egg: bayar II-E06 (goresan L) & II-E04 (kalender sobek sampai 14); tanam II-E07 (W kecil di kentongan teras, tidak ditunjuk).
 - Lampu ON AIR studio padam sampai Ratih menyalakannya (sesuai cerita).
+
+## Setelah revisi QC putaran 1 (Ken)
+Render baru 63,3 dtk, 16,5 MB, -14,1 LUFS, SHA256 de3bbdec…4694 (menggantikan 6f0b22d8…b534). cek_video & cek_mulus LULUS; bingkai temuan dilihat Ken. Nilai tetap **10/10**. QC ulang Dimas PASS → `menunggu_persetujuan`.
