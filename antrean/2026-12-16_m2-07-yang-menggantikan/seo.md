@@ -18,7 +18,7 @@ Telepon merah studio berdering sendiri. Suaranya Laila. Siaran malam ini tanpa j
 Cerita fiksi. Semua tokoh dan kejadian rekaan.
 #radiokentongan #ceritahoror #hororindonesia #ceritaseram #pendengarterakhir
 ```
-**Komentar tersemat (di dalam dunia cerita):** "Lembar kalender warung yang disobek Nek Ijah semalam sudah kami simpan. Wedang jahenya masih hangat di bangku. Radio kuning itu belum dimatikan. — Kak Ratih, 101,3 FM"
+**Komentar tersemat (di dalam dunia cerita):** "Lembar kalender warung yang tersobek sendiri sudah kami simpan. Wedang jahenya masih hangat di bangku. Radio kuning itu belum dimatikan. — Kak Ratih, 101,3 FM"
 **Teks sampul:** LAILA MENELEPON · 101,3 FM (wajah Ratih terdiam, telepon putar merah di depannya)
 **Arahan suara:** Ratih jelas, terdiam lalu sedih (bagian Laila hilang demi dia: pelan tapi kata terang); Laila lewat telepon lambat dan jelas, kata terang; Dodi tegas menyusun rencana; Nek Ijah hangat saat berbagi wedang jahe (hanya sebelum tegang naik) lalu tegas. Penutup Ratih jelas, volume normal, tanpa bisik. Maks 3 suara.
 Tanpa ajakan subscribe/komen/kirim; tanpa menyebut easter egg/cliffhanger/seri. Tidak dibuat untuk anak-anak. Label konten AI: NYALA.

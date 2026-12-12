@@ -13,7 +13,7 @@ Cerita fiksi. Semua tokoh dan kejadian rekaan.
 
 #radiokentongan #ceritahoror #hororindonesia
 ```
-Komentar tersemat: Lembar kalender warung yang disobek Nek Ijah semalam sudah kami simpan. Wedang jahenya masih hangat di bangku. Radio kuning itu belum dimatikan. — Kak Ratih, 101,3 FM
+Komentar tersemat: Lembar kalender warung yang tersobek sendiri sudah kami simpan. Wedang jahenya masih hangat di bangku. Radio kuning itu belum dimatikan. — Kak Ratih, 101,3 FM
 
 ## TikTok / Instagram Reels / Facebook Reels
 ```

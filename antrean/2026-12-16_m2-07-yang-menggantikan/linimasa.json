@@ -3,18 +3,18 @@
  "cepat": 1.25,
  "jeda": 0.05,
  "mulai": 0.05,
- "onair": 39.1,
+ "onair": 39.38,
  "seed": 207,
  "versi": 1,
  "jeda_napas_maks": 0.3,
  "sampul": {
-  "adegan": "ratihtelepon",
+  "adegan": "ratihteldekat",
   "eks": {
    "ratih": "kaget"
   },
   "teks": "LAILA MENELEPON",
   "sub": "101,3 FM",
-  "ukuran": 118
+  "ukuran": 96
  },
  "penutup": [
   {
@@ -82,13 +82,6 @@
    "kata": 2,
    "g": 0.7,
    "lihat": 0.2
-  },
-  {
-   "jenis": "angkat",
-   "baris": 5,
-   "kata": "awal",
-   "geser": -0.2,
-   "g": 0.7
   },
   {
    "jenis": "statis",
@@ -274,8 +267,12 @@
    "potong": [
     {
      "kata": 3,
-     "adegan": "penelepon",
-     "gerak": "dorong"
+     "adegan": "lebar",
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut"
+     },
+     "gerak": "tarik"
     }
    ]
   },
@@ -313,7 +310,7 @@
    ]
   },
   {
-   "adegan": "penelepon",
+   "adegan": "telepon",
    "gerak": "dorong",
    "tegang": 0.6,
    "kunci": [
@@ -334,12 +331,8 @@
     },
     {
      "kata": 8,
-     "adegan": "lebar",
-     "eks": {
-      "ratih": "takut",
-      "dodi": "takut"
-     },
-     "gerak": "tarik"
+     "adegan": "onairlampu",
+     "gerak": "dorong"
     }
    ]
   },

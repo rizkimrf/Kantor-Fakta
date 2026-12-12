@@ -1,53 +1,63 @@
 {
-  "tahap": "produksi",
-  "id_usulan": "M2-07",
-  "judul": "Yang Menggantikan | Pendengar Terakhir II 7/9",
-  "format_resep": "pendengar-terakhir",
-  "playlist": "pendengar-terakhir",
-  "rencana_tayang": "2026-12-16 19:30 WITA",
-  "catatan_bos": "",
-  "masalah": null,
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "review",
+ "id_usulan": "M2-07",
+ "judul": "Yang Menggantikan | Pendengar Terakhir II 7/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "rencana_tayang": "2026-12-16 19:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
   },
-  "riwayat": [
-    {
-      "waktu": "2026-12-12T09:58+08:00",
-      "siapa": "Ken",
-      "teks": "Produksi 09.47 Sab 12 Des: M2-07 dari kantor/usulan (disetujui), dimajukan dari Min 13 Des (2 per sesi, Bos 9 Des). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
-    },
-    {
-      "waktu": "2026-12-12T10:10+08:00",
-      "siapa": "Laras",
-      "teks": "rencana_bagian.md selesai: jawab II 6, bayar II-E04 & II-E06, tanam II-E07 (bayar II 9). Tahap -> pilih."
-    },
-    {
-      "waktu": "2026-12-12T10:30+08:00",
-      "siapa": "Rudi",
-      "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Telepon merah berdering sendiri, suaranya Laila. Tahap -> naskah."
-    },
-    {
-      "waktu": "2026-12-12T11:00+08:00",
-      "siapa": "Putri",
-      "teks": "naskah.json + naskah_suara.txt v1: 15 adegan, ±151 kata (±66 dtk), 3 suara (Ratih/Penelepon=Laila/Nek Ijah). Hook 'Telepon merah studio berdering sendiri. Suaranya adikku yang hilang.'; detik 4-10 = suara Laila di telepon; hangat wedang jahe Nek Ijah detik ±12-15; bayar II-E06 & II-E04, tanam II-E07; penutup jam 01.12, bangku kosong, radio Upik menyala. Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
-    },
-    {
-      "dari": "cek_fakta",
-      "ke": "produksi",
-      "oleh": "Ken",
-      "waktu": "2026-12-12T10:40+08:00",
-      "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 19.30 WITA (Sel 15 sudah II 4 & II 5)."
-    }
-  ]
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "riwayat": [
+  {
+   "waktu": "2026-12-12T09:58+08:00",
+   "siapa": "Ken",
+   "teks": "Produksi 09.47 Sab 12 Des: M2-07 dari kantor/usulan (disetujui), dimajukan dari Min 13 Des (2 per sesi, Bos 9 Des). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
+  },
+  {
+   "waktu": "2026-12-12T10:10+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md selesai: jawab II 6, bayar II-E04 & II-E06, tanam II-E07 (bayar II 9). Tahap -> pilih."
+  },
+  {
+   "waktu": "2026-12-12T10:30+08:00",
+   "siapa": "Rudi",
+   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Telepon merah berdering sendiri, suaranya Laila. Tahap -> naskah."
+  },
+  {
+   "waktu": "2026-12-12T11:00+08:00",
+   "siapa": "Putri",
+   "teks": "naskah.json + naskah_suara.txt v1: 15 adegan, ±151 kata (±66 dtk), 3 suara (Ratih/Penelepon=Laila/Nek Ijah). Hook 'Telepon merah studio berdering sendiri. Suaranya adikku yang hilang.'; detik 4-10 = suara Laila di telepon; hangat wedang jahe Nek Ijah detik ±12-15; bayar II-E06 & II-E04, tanam II-E07; penutup jam 01.12, bangku kosong, radio Upik menyala. Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-12T10:40+08:00",
+   "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 19.30 WITA (Sel 15 sudah II 4 & II 5)."
+  },
+  {
+   "waktu": "2026-12-12T11:20+08:00",
+   "siapa": "Kiki",
+   "teks": "Produksi selesai. Suara sekali buat: 1.257 huruf ≈ 654 kredit (eleven_v4, 152 kata; tercatat di aset/log_kredit.csv); Penelepon = Laila lewat efek telepon otomatis. Celah mentah 1,32 dtk sebelum 'Minum' (desahan [sighs]) dipadatkan tanpa kredit: mulai kata digeser ke awal desahan (celah jadi 0,08). Cetakan horor: 30 adegan/63,3 dtk ≈ 28,4 ganti gambar/mnt; adegan 0 = wajah Ratih kaget + telepon merah berdering sendiri, teks sejak frame 0; label 'PENDENGAR TERAKHIR II · 7/9'. Adegan baru: ratihtelepon, jahetangan, rencanasiar, onairlampu (menyala tepat di 'kunyalakan'), kentonganteras (+ 'W' kecil di dalam kentongan = tanam II-E07, tidak ditunjuk), upikpeluk, kalender14 (bayar II-E04), bangkuradio; klon zoom goresanl (bayar II-E06) & ratihteldekat (sampul). Jam 01.12 = jam12. Laila tidak pernah terlihat (silhuet adegan penelepon tidak dipakai), hantu tidak tampil, tanpa darah. Tiap benda yang disebut punya close-up (telepon, gelas jahe, buku log + sobekan 01.13 LAILA, laptop rencana, pemancar + goresan L, lampu ON AIR, kentongan, radio, kalender, jam, bangku). Hasil: cek_video LULUS (63,3 dtk, 16,4 MB) · cek_mulus LULUS (putaran 2: putaran 1 gagal 'audio terpotong kasar' 21,40 dtk = sfx klik angkat di latar sepi, dibuang lewat --audio-saja) · -14,1 LUFS, LRA 4,1 · subtitle y 1110 · sampul wajah Ratih kaget + telepon merah, LAILA MENELEPON / 101,3 FM (tidak membocorkan Upik hilang). SHA256 6f0b22d8e8a6f1b8…. Tahap -> review."
+  },
+  {
+   "waktu": "2026-12-12T12:30+08:00",
+   "siapa": "Ken",
+   "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. Menunggu QC Dimas."
+  }
+ ]
 }
