@@ -13,7 +13,7 @@ Cerita fiksi. Semua tokoh dan kejadian rekaan.
 
 #radiokentongan #ceritahoror #hororindonesia
 ```
-Komentar tersemat: Jarum frekuensi di pemancar tetap di 101,3, padahal kabelnya sudah dicabut Dodi. Di dasar pemancar ada goresan kecil, belum ada yang membacanya. — Kak Ratih, 101,3 FM
+Komentar tersemat: Jarum frekuensi di pemancar tetap di 101,3, padahal kabelnya sudah dicabut Dodi. Malam ini aku tidak berani naik ke loteng sendirian lagi. — Kak Ratih, 101,3 FM
 
 ## TikTok / Instagram Reels / Facebook Reels
 ```

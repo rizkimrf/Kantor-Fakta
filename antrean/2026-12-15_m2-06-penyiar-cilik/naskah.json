@@ -17,7 +17,7 @@
    "II-E06 goresan kecil huruf 'L' di dasar pemancar ruang loteng (adegan 7, hanya gambar, tidak disebut) — bayar II 7"
   ],
   "bayar": [
-   "II-E05 bayangan anak berkuncir memegang radio kuning di kaca foto 1979 = Nek Ijah kecil: 'Anak berkuncir di kaca itu, Nenek. Umur sembilan, sama dengan Upik.' (adegan 12-13)",
+   "II-E05 bayangan anak berkuncir memegang radio kuning di kaca foto 1979 = Nek Ijah kecil: 'Anak berkuncir di kaca itu Nenek, waktu kecil. Sebaya Upik.' (adegan 12-13)",
    "II-E03 stempel oranye '10 12 2019' di foto iklan akun laila = malam Laila hilang, dicocokkan dengan buku log PT-07 (adegan 10-11)"
   ]
  },
@@ -142,8 +142,8 @@
   {
    "no": 13,
    "pembicara": "nek",
-   "narasi": "Anak berkuncir di kaca itu, Nenek. Umur sembilan, sama dengan Upik.",
-   "suara": "[sad] Anak berkuncir di kaca itu, Nenek. Umur sembilan, sama dengan Upik.",
+   "narasi": "Anak berkuncir di kaca itu Nenek, waktu kecil. Sebaya Upik.",
+   "suara": "[sad] Anak berkuncir di kaca itu Nenek, waktu kecil. Sebaya Upik.",
    "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, zoom into the window glass of the sepia 1979 photo: the faint reflection of a little girl with pigtails holding a yellow pocket radio",
    "shot": "fotokaca (BARU, zoom dari foto79)",
    "teks_layar": "ITU NEK IJAH"
@@ -151,8 +151,8 @@
   {
    "no": 14,
    "pembicara": "nek",
-   "narasi": "Tahun itu Nenek yang hampir terpilih. Kakak Nenek yang menggantikan.",
-   "suara": "[sad] Tahun itu Nenek yang hampir terpilih. Kakak Nenek yang menggantikan.",
+   "narasi": "Dulu sekali, Nenek yang hampir terpilih. Kakak Nenek yang menggantikan.",
+   "suara": "[sad] Dulu sekali, Nenek yang hampir terpilih. Kakak Nenek yang menggantikan.",
    "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) inside the studio, lantern in hand, face heavy with old grief",
    "shot": "nekstudio",
    "teks_layar": "KAKAKNYA MENGGANTIKAN"

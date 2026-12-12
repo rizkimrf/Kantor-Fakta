@@ -18,7 +18,7 @@ Jadwal siaran besok sudah masuk ke layar Dodi. Penyiarnya: Upik. Kabel radionya 
 Cerita fiksi. Semua tokoh dan kejadian rekaan.
 #radiokentongan #ceritahoror #hororindonesia #ceritaseram #pendengarterakhir
 ```
-**Komentar tersemat (di dalam dunia cerita):** "Jarum frekuensi di pemancar tetap di 101,3, padahal kabelnya sudah dicabut Dodi. Di dasar pemancar ada goresan kecil, belum ada yang membacanya. — Kak Ratih, 101,3 FM"
+**Komentar tersemat (di dalam dunia cerita):** "Jarum frekuensi di pemancar tetap di 101,3, padahal kabelnya sudah dicabut Dodi. Malam ini aku tidak berani naik ke loteng sendirian lagi. — Kak Ratih, 101,3 FM"
 **Teks sampul:** PENYIAR CILIK · 101,3 FM (wajah Upik tersenyum senang, layar HP Dodi menyala di belakang)
 **Arahan suara:** Ratih jelas, kaget lalu panik, hook lantang tanpa bisik; Dodi skeptis lalu tegang saat mencabut kabel; Nek Ijah hangat di awal, berat saat mengaku; Upik riang polos lalu takut. Penutup Nek Ijah ke Ratih: lambat, tegas, kata jelas, tanpa bisik. Hangat (tes mikrofon Upik) hanya sebelum tegang naik.
 Tanpa ajakan subscribe/komen/kirim; tanpa menyebut easter egg/cliffhanger/seri. Tidak dibuat untuk anak-anak. Label konten AI: NYALA.
