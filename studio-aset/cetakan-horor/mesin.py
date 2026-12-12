@@ -301,6 +301,10 @@ for E in LIN.get("sfx", []):
         m_ = lp(rng.standard_normal(n_), 260) * pulsa * 3 + np.sin(2 * np.pi * 58 * x_) * pulsa
         m_ = serang(m_ * np.hanning(n_) ** .7, 80)
         add(np.stack([m_ * (1 - x_ / d) ** .5, m_ * (x_ / d) ** .5], 1) * 1.2, t0, .35 * g)
+    elif j == "getar":   # M2-06: HP bergetar (dengung 170 Hz, 2 denyut, serangan halus)
+        for d0 in (0, .5):
+            n_ = int(.32 * SR); x_ = np.arange(n_) / SR
+            add(serang(lp(np.sign(np.sin(2 * np.pi * 170 * x_)) * .6 + rng.standard_normal(n_) * .2, 900) * np.hanning(n_), 25), t0 + d0, .2 * g, pan=-.15)
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)

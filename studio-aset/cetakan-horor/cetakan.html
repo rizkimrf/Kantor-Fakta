@@ -156,6 +156,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
  <div class=glow style="left:100px;top:300px;background:radial-gradient(circle,rgba(232,145,58,.3),transparent 65%)"></div>
  <div class=tok data-s=ratih style="left:-230px;top:120px;width:1000px"></div>
  <div class=tok data-s=upikx style="left:500px;top:-80px;width:760px"></div></div><div class=bawah></div><div class=vign></div></div>
+<!-- ===== M2-06 (Kiki, 12 Des): HP jadwal siaran + wajah Ratih, HP grup RT, ruang pemancar loteng, ujung kabel dicabut, jarum frekuensi 101,3 (+ goresan kecil L = II-E06); klon zoom di JS: saklar, fotokaca, lapakstempel, nekdekat ===== -->
+<div class=L id=S_hpjadwal><div class=cam><div class="bg blur" style="filter:blur(10px) brightness(.45)"></div>
+ <div class=glow style="left:-60px;top:260px;background:radial-gradient(circle,rgba(140,210,255,.32),transparent 65%)"></div>
+ <div class=tok data-s=ratih style="left:-200px;top:80px;width:1120px"></div>
+ <div class=full id=hpjset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_hpgrup><div class=cam><div class="bg blur" style="filter:blur(12px) brightness(.5)"></div><div class=full id=hpgrset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_pemancar><div class=cam><div class=full id=pemset></div>
+ <div class=tok data-s=dodi style="left:-60px;top:380px;width:640px"></div><div class=full id=pemdepan></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_kabelcabut><div class=cam><div class=full id=kabelcset></div></div><div class=bawah></div><div class=vign></div></div>
+<div class=L id=S_jarum><div class=cam><div class=full id=jarumset></div></div><div class=bawah></div><div class=vign></div></div>
 <!-- ===== penutup: ON AIR di atas jam 01.13 ===== -->
 <div class=L id=S_akhir><div class=cam><div class="bg blur"></div>
  <svg viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px"><g id=jamakhir></g></svg>
@@ -779,6 +789,79 @@ $('duagset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
 {const a='upikstudio',o=[560,880],k=1.75,c=$('S_'+a).cloneNode(true);c.id='S_upikdekat';c.querySelectorAll('[id]').forEach(e=>e.id=e.id+'_d');
  const w=document.createElement('div');w.className='full';w.style.transformOrigin=`${o[0]}px ${o[1]}px`;w.style.transform=`translate(${600-o[0]}px,${720-o[1]}px) scale(${k})`;
  const cam=c.querySelector('.cam');[...cam.childNodes].forEach(n=>w.appendChild(n));cam.appendChild(w);$('S_'+a).parentNode.insertBefore(c,$('S_'+a).nextSibling)}
+// ---------- M2-06 (Kiki, 12 Des) ----------
+$('hpjset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040>
+ <path d="M1200 1200 Q1060 1180 1000 1120 L960 1000 Q1000 960 1060 1000 L1200 1060 Z" fill="#5A5E66" stroke="#0A1418" stroke-width="10"/>
+ <g transform="translate(560 300) rotate(-6)" stroke="#0A1418" stroke-linejoin="round">
+ <rect x="0" y="0" width="500" height="980" rx="64" fill="#1A1E22" stroke-width="16"/><rect x="26" y="70" width="448" height="860" rx="18" fill="#0F2A33" stroke-width="6"/>
+ <rect x="200" y="28" width="100" height="18" rx="9" fill="#0A1418" stroke="none"/>
+ <text x="50" y="118" font-family="M" font-size="28" fill="#EDE6D6" stroke="none">01:13</text><text x="450" y="118" text-anchor="end" font-family="M" font-size="26" fill="#EDE6D6" stroke="none">▮▮▮ 41%</text>
+ <rect x="26" y="140" width="448" height="96" fill="#B21E30" stroke="none"/><text x="250" y="200" text-anchor="middle" font-family="P" font-size="38" fill="#fff" stroke="none">JADWAL SIARAN</text>
+ <text x="60" y="300" font-family="M" font-size="34" fill="#E8913A" stroke="none">BESOK · 101,3 FM</text>
+ <text x="60" y="380" font-family="M" font-size="34" fill="#8FA4AA" stroke="none">22.30  Lagu malam</text>
+ <rect class=sorotupik x="44" y="410" width="412" height="230" rx="16" fill="rgba(215,38,61,.35)" stroke="#E8913A" stroke-width="6"/>
+ <text x="70" y="470" font-family="M" font-size="38" fill="#EDE6D6" stroke="none">23.00</text>
+ <text x="70" y="530" font-family="P" font-size="40" fill="#EDE6D6" stroke="none">PENYIAR:</text>
+ <text x="70" y="612" font-family="P" font-size="78" fill="#FFE6C8" stroke="none">UPIK</text>
+ <text x="60" y="710" font-family="M" font-size="34" fill="#8FA4AA" stroke="none">01.13  —</text></g>
+ <path d="M520 860 Q470 900 500 960 Q540 990 590 960 L620 880 Z" fill="#C68A5E" stroke="#0A1418" stroke-width="9"/></svg>`;
+$('hpgrset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><g id=hpgr stroke="#0A1418" stroke-linejoin="round">
+ <rect x="270" y="200" width="660" height="1300" rx="74" fill="#1A1E22" stroke-width="16"/><rect x="302" y="280" width="596" height="1170" rx="22" fill="#14262C" stroke-width="6"/>
+ <rect x="540" y="232" width="120" height="22" rx="11" fill="#0A1418" stroke="none"/>
+ <rect x="302" y="280" width="596" height="130" fill="#2F7A5A" stroke="none"/><text x="340" y="335" font-family="P" font-size="30" fill="#CFEFDF" stroke="none">KABARIN</text>
+ <text x="340" y="385" font-family="P" font-size="42" fill="#fff" stroke="none">WARGA RT 03</text><circle cx="850" cy="345" r="34" fill="#D7263D" stroke="none"/><text x="850" y="358" text-anchor="middle" font-family="P" font-size="30" fill="#fff" stroke="none">99+</text>
+ ${[['Bu RT','Selamat, penyiar cilik!','#E8913A'],['Pak Udin','Selamat ya Upik!','#8FC4E8'],['Mbak Sri','Penyiar cilik 101,3!','#FF6B7A'],['Wawan','Selamat, penyiar cilik!','#9FD27E'],['Bu Tini','Besok kami dengar ya','#E8913A'],['Acil Ani','Selamat, penyiar cilik!','#8FC4E8']].map(([n,m,w],i)=>`<g class=pesan opacity="0"><rect x="330" y="${440+i*112}" width="${i%2?470:540}" height="96" rx="18" fill="#22383F" stroke-width="4"/>
+  <text x="352" y="${474+i*112}" font-family="P" font-size="26" fill="${w}" stroke="none">${n}</text><text x="352" y="${518+i*112}" font-family="P" font-size="34" fill="#EDE6D6" stroke="none">${m}</text></g>`).join('')}
+ </g></svg>`;
+$('pemset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#141C20"/>
+ ${[...Array(14)].map((_,i)=>`<rect x="${i*90}" y="380" width="88" height="1200" fill="${i%2?'#2A2018':'#30241A'}" stroke="#0A1418" stroke-width="5"/>`).join('')}
+ <path d="M0 0 H1200 V560 L0 300 Z" fill="#4A5458" stroke="#0A1418" stroke-width="12"/>
+ ${[...Array(16)].map((_,i)=>`<path d="M${i*80} 0 V${300+i*80*260/1200}" stroke="#2E3639" stroke-width="10"/>`).join('')}
+ <path d="M300 340 q10 120 -6 200 M820 460 q8 90 -4 160" stroke="#7A4A2A" stroke-width="8" opacity=".5" fill="none"/>
+ ${[0,1,2].map(i=>`<ellipse class=tetes cx="${310+i*260}" cy="${360+i*60}" rx="7" ry="13" fill="#A9C8D4" opacity=".8"/>`).join('')}
+ <rect x="-20" y="1560" width="1240" height="500" fill="#3A2A1E" stroke="#0A1418" stroke-width="10"/>${[0,1,2,3].map(i=>`<path d="M-20 ${1640+i*100} H1220" stroke="#2A1E14" stroke-width="6"/>`).join('')}
+ <g stroke="#0A1418" stroke-linejoin="round">
+ <rect x="680" y="560" width="440" height="1040" rx="16" fill="#4E5A5E" stroke-width="14"/><rect x="720" y="610" width="360" height="160" rx="10" fill="#2A1E12" stroke-width="8"/>
+ <rect class=skalap x="734" y="624" width="332" height="132" rx="6" fill="#E8913A" opacity=".45" stroke="none"/><line x1="880" y1="626" x2="880" y2="754" stroke="#D7263D" stroke-width="6"/>
+ <circle cx="790" cy="870" r="56" fill="#EDE6D6" stroke-width="8"/><circle cx="990" cy="870" r="56" fill="#EDE6D6" stroke-width="8"/><path d="M790 870 l-30 -34 M990 870 l26 -36" stroke-width="6"/>
+ <circle class=lampup cx="1060" cy="980" r="18" fill="#D7263D" stroke-width="5"/>
+ ${[0,1,2,3,4,5].map(i=>`<rect x="730" y="${1040+i*40}" width="340" height="14" rx="7" fill="#323C40" stroke="none"/>`).join('')}
+ ${[0,1,2,3].map(i=>`<circle cx="700" cy="${1000+i*80}" r="22" fill="#1A1E22" stroke-width="6"/>`).join('')}</g>
+ <g transform="translate(120 1700) rotate(-8)"><rect x="0" y="0" width="160" height="80" rx="14" fill="#1A1E22" stroke="#0A1418" stroke-width="6"/></g>
+ <path d="M200 1690 L560 1100 L760 1200 Z" fill="rgba(255,250,220,.10)"/></svg>`;
+$('pemdepan').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 stroke-linecap="round" fill="none">
+ ${[0,1,2,3].map(i=>`<path d="M700 ${1000+i*80} C ${620-i*20} ${1100+i*60}, ${560+i*30} ${1500+i*20}, ${480+i*50} ${1580+i*30}" stroke="#141414" stroke-width="22"/>`).join('')}
+ <path d="M700 1000 C 640 980, 560 1060, 470 1010" stroke="#141414" stroke-width="22"/><rect x="430" y="985" width="60" height="44" rx="8" fill="#C9A24A" stroke="#0A1418" stroke-width="6"/></svg>`;
+$('kabelcset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#3E484C"/>
+ ${[...Array(9)].map((_,i)=>`<rect x="0" y="${i*240}" width="1200" height="8" fill="#323A3E"/>`).join('')}
+ <g stroke="#0A1418" stroke-linejoin="round">${[0,1,2,3].map(i=>`<circle cx="${270+i*220}" cy="520" r="70" fill="#C9A24A" stroke-width="10"/><circle cx="${270+i*220}" cy="520" r="40" fill="#0A0E10" stroke-width="6"/>`).join('')}
+ <text x="600" y="680" text-anchor="middle" font-family="M" font-size="40" fill="#C9D0D2" stroke="none">ANT · DAYA · AUDIO · MON</text>
+ ${[0,1,2,3].map(i=>`<g class=ayunk data-x="${240+i*230}"><path d="M${240+i*230} -40 C ${200+i*230} 300, ${300+i*230} 600, ${250+i*230} ${860+i*40}" fill="none" stroke="#141414" stroke-width="34" stroke-linecap="round"/>
+  <rect x="${222+i*230}" y="${850+i*40}" width="56" height="110" rx="10" fill="#2A2A2A" stroke-width="8"/><rect x="${236+i*230}" y="${958+i*40}" width="28" height="60" fill="#C9A24A" stroke-width="6"/></g>`).join('')}</g></svg>`;
+$('jarumset').innerHTML=`<svg viewBox="0 0 1200 2040" width=1200 height=2040><rect width=1200 height=2040 fill="#2E373B"/>
+ <rect x="0" y="0" width="1200" height="2040" fill="url(#none)"/>
+ <g stroke="#0A1418" stroke-linejoin="round">
+ <rect x="70" y="340" width="1060" height="580" rx="30" fill="#1A1E22" stroke-width="16"/><rect x="110" y="380" width="980" height="500" rx="14" fill="#2A1E12" stroke-width="8"/>
+ <rect class=skalaj x="120" y="390" width="960" height="480" rx="10" fill="#E8913A" opacity=".5" stroke="none"/>
+ ${[...Array(41)].map((_,i)=>`<line x1="${160+i*22}" y1="${470}" x2="${160+i*22}" y2="${i%4?510:540}" stroke-width="${i%4?4:7}"/>`).join('')}
+ ${[88,92,96,100,104,108].map((f,i)=>`<text x="${160+i*176}" y="620" text-anchor="middle" font-family="M" font-size="56" fill="#2A1A0A" stroke="none">${f}</text>`).join('')}
+ <text x="1040" y="840" text-anchor="end" font-family="M" font-size="40" fill="#2A1A0A" stroke="none">MHz</text>
+ <g class=jarumj><line x1="745" y1="400" x2="745" y2="860" stroke="#D7263D" stroke-width="10" stroke-linecap="round"/></g>
+ <rect x="40" y="940" width="1120" height="220" rx="12" fill="#5A666A" stroke-width="12"/>
+ <rect x="150" y="960" width="280" height="180" rx="14" fill="#434E52" stroke-width="8"/>
+ <text x="290" y="1000" text-anchor="middle" font-family="M" font-size="28" fill="#C9D0D2" stroke="none">NYALA</text><text x="290" y="1130" text-anchor="middle" font-family="M" font-size="28" fill="#E8913A" stroke="none">MATI</text>
+ <circle cx="290" cy="1050" r="30" fill="#2A2A2A" stroke-width="6"/><path d="M290 1050 L262 1106" stroke="#C9D0D2" stroke-width="22" stroke-linecap="round"/>
+ <circle cx="520" cy="1050" r="16" fill="#4A1E22" stroke-width="5"/><circle cx="700" cy="1050" r="48" fill="#2A2A2A" stroke-width="8"/><path d="M700 1050 l0 -40" stroke="#C9D0D2" stroke-width="8"/></g>
+ <path d="M958 1098 l2 34 l22 -2" fill="none" stroke="#C9D0D2" stroke-width="3" opacity=".55" stroke-linecap="round"/></svg>`;
+function dekatkan(a,nama,cari,k,suf){const src=$('S_'+a),c=src.cloneNode(true);c.id='S_'+nama;c.querySelectorAll('[id]').forEach(e=>e.id=e.id+suf);
+ let o=cari,dy=0;if(Array.isArray(cari)&&typeof cari[0]=='string'){dy=cari[1];cari=cari[0]}if(typeof cari=='string'){const r=src.querySelector(cari).getBoundingClientRect();o=[r.left+r.width/2+60,r.top+r.height/2+60+dy];if(k<0)k=-k/r.width}
+ const w=document.createElement('div');w.className='full';w.style.transformOrigin=`${o[0]}px ${o[1]}px`;w.style.transform=`translate(${600-o[0]}px,${720-o[1]}px) scale(${k})`;
+ const cam=c.querySelector('.cam');[...cam.childNodes].forEach(n=>w.appendChild(n));cam.appendChild(w);src.parentNode.insertBefore(c,src.nextSibling);return c}
+dekatkan('jarum','saklar',[290,1060],2.0,'_s');
+dekatkan('lapakfoto','lapakstempel','#stempel',-560,'_st');
+{const c=dekatkan('foto79','fotokaca',['rect[width="220"][height="130"]',-30],-820,'_k');c.querySelectorAll('g[opacity=".42"]').forEach(g=>g.setAttribute('opacity','.62'));
+ c.querySelectorAll('[id^=fotodalam] svg text,[id^=fotodalam] svg rect[width="820"][height="90"]').forEach(e=>e.style.opacity=0)}
+dekatkan('nekstudio','nekdekat',[720,690],1.4,'_nd');
 // ---------- tokoh: 4 keadaan mulut per ekspresi (dibuat sekali per ekspresi, ganti cepat) ----------
 const FN={ratih:B.penyiar,dodi:B.produser,nek:B.penjaga,upik:B.anak};
 const cache={};
@@ -816,7 +899,7 @@ function gambarAdegan(s,t,op){
  // tokoh: mulut, kedip, ekspresi dari linimasa
  el.querySelectorAll('.tok[data-s]').forEach(tk=>{const id=tk.dataset.s, bicara=(M.s==id);
    const e=(s.eks&&s.eks[id])||'tenang', ph=(t+({ratih:0,dodi:1.3,nek:2.1,upik:.7,upikx:.7})[id])%3.4;
-   setTok(tk,id,e,bicara?M.v:0,!bicara&&ph<.13);
+   setTok(tk,id,e,bicara?M.v:0,!bicara&&ph<.18);
    const gem=e=='takut'||e=='kaget'?teg*6:0;
    tk.style.transform=`translate(${sm(t,7)*gem}px,${Math.sin(t*2.1+id.length)*5}px)`;tk.style.transformOrigin='50% 30%'});
  let z=1,tx=0,ty=0; const gerak=s.gerak||'dorong';
@@ -885,6 +968,11 @@ function gambarAdegan(s,t,op){
  if(s.n=='gantunganku'){$('ayun').setAttribute('transform',`rotate(${sm(t,1.6)*7} 606 380)`)}
  if(s.n=='laptoptangan'){$('tanganupik').setAttribute('transform',`translate(0 ${(1-eo((t-s.a)/.6))*260})`)}
  if(s.n=='duagantungan'){[0,1,2].forEach(i=>el.querySelectorAll('.tanda'+i).forEach(e=>e.setAttribute('opacity',cl((t-s.a-.25-i*.75)/.25))))}
+ if(s.n=='hpjadwal')el.querySelectorAll('.sorotupik').forEach(e=>e.setAttribute('opacity',.6+.4*(.5+.5*Math.sin(t*5))));
+ if(s.n=='hpgrup'){const u=t-s.a;$('hpgr').setAttribute('transform',u<1.6?`translate(${Math.sin(t*Math.PI*22)*6} ${Math.cos(t*Math.PI*18)*2})`:'');el.querySelectorAll('.pesan').forEach((p,i)=>{const v=eo((u-.1-i*.3)/.3);p.setAttribute('opacity',v);p.setAttribute('transform',`translate(0 ${(1-v)*40})`)})}
+ if(s.n=='pemancar'){el.querySelectorAll('.tetes').forEach((d,i)=>d.setAttribute('transform',`translate(0 ${(t*420+i*230)%900})`));el.querySelectorAll('.lampup').forEach(e=>e.setAttribute('opacity',(.5+.5*Math.sin(t*8))>.5?1:.25));el.querySelectorAll('.skalap').forEach(e=>e.setAttribute('opacity',.35+.2*Math.sin(t*3)))}
+ if(s.n=='kabelcabut')el.querySelectorAll('.ayunk').forEach((g,i)=>g.setAttribute('transform',`rotate(${sm(t+i*1.7,1.5)*5} ${g.dataset.x} -40)`));
+ if(s.n=='jarum'||s.n=='saklar'){el.querySelectorAll('.jarumj').forEach(j=>j.setAttribute('transform',`translate(${sm(t,9)*1.2} 0)`));el.querySelectorAll('.skalaj').forEach(e=>e.setAttribute('opacity',.4+.2*(.5+.5*Math.sin(t*2.5))))}
  el.querySelectorAll('.hujan').forEach(h=>h.style.transform=`translate(${(t*90)%61}px,${(t*420)%240}px)`);
 }
 function render(t,mode){

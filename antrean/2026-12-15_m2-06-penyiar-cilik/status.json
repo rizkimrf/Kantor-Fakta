@@ -1,53 +1,63 @@
 {
-  "tahap": "produksi",
-  "id_usulan": "M2-06",
-  "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
-  "format_resep": "pendengar-terakhir",
-  "playlist": "pendengar-terakhir",
-  "rencana_tayang": "2026-12-16 18:30 WITA",
-  "catatan_bos": "",
-  "masalah": null,
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "review",
+ "id_usulan": "M2-06",
+ "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "rencana_tayang": "2026-12-16 18:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
   },
-  "riwayat": [
-    {
-      "waktu": "2026-12-12T09:58+08:00",
-      "siapa": "Ken",
-      "teks": "Produksi 09.47 Sab 12 Des: M2-06 dari kantor/usulan (disetujui), Sab 12 Des (2/2 hari ini). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
-    },
-    {
-      "waktu": "2026-12-12T10:10+08:00",
-      "siapa": "Laras",
-      "teks": "rencana_bagian.md selesai: jawab II 5, bayar II-E05 & II-E03, tanam II-E06 (bayar II 7). Tahap -> pilih."
-    },
-    {
-      "waktu": "2026-12-12T10:30+08:00",
-      "siapa": "Rudi",
-      "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Di jadwal siaran besok tertulis nama Upik. Tahap -> naskah."
-    },
-    {
-      "waktu": "2026-12-12T10:50+08:00",
-      "siapa": "Putri",
-      "teks": "naskah.json + naskah_suara.txt v1: 16 adegan, ±152 kata (±66 dtk), 3 suara (Ratih/Upik/Nek Ijah). Hook 'Di jadwal siaran besok, penyiarnya anak sembilan tahun: Upik.'; detik 4-10 = HP Dodi & grup RT; hangat tes mikrofon Upik detik ±10-14; bayar II-E05 & II-E03, tanam II-E06; penutup Nek Ijah 'Tujuh tahun lalu... Laila menggantikan kamu.' Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
-    },
-    {
-      "dari": "cek_fakta",
-      "ke": "produksi",
-      "oleh": "Ken",
-      "waktu": "2026-12-12T10:40+08:00",
-      "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 18.30 WITA (Sel 15 sudah II 4 & II 5)."
-    }
-  ]
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "riwayat": [
+  {
+   "waktu": "2026-12-12T09:58+08:00",
+   "siapa": "Ken",
+   "teks": "Produksi 09.47 Sab 12 Des: M2-06 dari kantor/usulan (disetujui), Sab 12 Des (2/2 hari ini). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
+  },
+  {
+   "waktu": "2026-12-12T10:10+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md selesai: jawab II 5, bayar II-E05 & II-E03, tanam II-E06 (bayar II 7). Tahap -> pilih."
+  },
+  {
+   "waktu": "2026-12-12T10:30+08:00",
+   "siapa": "Rudi",
+   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Di jadwal siaran besok tertulis nama Upik. Tahap -> naskah."
+  },
+  {
+   "waktu": "2026-12-12T10:50+08:00",
+   "siapa": "Putri",
+   "teks": "naskah.json + naskah_suara.txt v1: 16 adegan, ±152 kata (±66 dtk), 3 suara (Ratih/Upik/Nek Ijah). Hook 'Di jadwal siaran besok, penyiarnya anak sembilan tahun: Upik.'; detik 4-10 = HP Dodi & grup RT; hangat tes mikrofon Upik detik ±10-14; bayar II-E05 & II-E03, tanam II-E06; penutup Nek Ijah 'Tujuh tahun lalu... Laila menggantikan kamu.' Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-12T10:40+08:00",
+   "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 18.30 WITA (Sel 15 sudah II 4 & II 5)."
+  },
+  {
+   "waktu": "2026-12-12T11:05+08:00",
+   "siapa": "Kiki",
+   "teks": "Produksi selesai. Suara sekali buat: 1.221 huruf ≈ 635 kredit (eleven_v4, 153 kata; tercatat di aset/log_kredit.csv; celah mentah terpanjang 1,04 dtk, tanpa pemadatan). Cetakan horor: 26 adegan/63,9 dtk ≈ 23,5 ganti gambar/mnt; adegan 0 = HP jadwal 'PENYIAR: UPIK' + wajah Ratih kaget, teks sejak frame 0; label 'PENDENGAR TERAKHIR II · 6/9'. Adegan baru: hpjadwal, hpgrup, pemancar, kabelcabut, jarum (+ goresan kecil 'L' di dasar = tanam II-E06, tidak ditunjuk), klon zoom saklar, lapakstempel (bayar II-E03 '10 12 2019'), fotokaca (bayar II-E05 bayangan anak berkuncir di kaca foto 1979), nekdekat; SFX baru getar. Tiap benda yang disebut punya close-up (HP, grup RT, pemancar, kabel, saklar, jarum, radio, stempel, buku log, foto). Tanpa darah, hantu tidak tampil. Hasil: cek_video LULUS (63,9 dtk, 15,8 MB) · cek_mulus LULUS (putaran 2: putaran 1 gagal 'frame dobel' 17,57 & 33,33 dtk = pergantian kotak subtitle + kedip mata; diperbaiki cepat baris 5 = 1,22 dan kedip ≥ 5 frame di cetakan) · -14,1 LUFS, LRA 2,9 · subtitle y 1110 · sampul wajah Upik senyum + PENYIAR CILIK / 101,3 FM. SHA256 c86d7a85c3b36359…. Tahap -> review."
+  },
+  {
+   "waktu": "2026-12-12T11:20+08:00",
+   "siapa": "Ken",
+   "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. Menunggu QC Dimas."
+  }
+ ]
 }
