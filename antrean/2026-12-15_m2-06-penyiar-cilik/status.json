@@ -1,10 +1,10 @@
 {
- "tahap": "naskah",
+ "tahap": "produksi",
  "id_usulan": "M2-06",
  "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
- "rencana_tayang": "2026-12-15 19:30 WITA",
+ "rencana_tayang": "2026-12-16 18:30 WITA",
  "catatan_bos": "",
  "masalah": null,
  "terbit": {
@@ -36,6 +36,18 @@
    "waktu": "2026-12-12T10:30+08:00",
    "siapa": "Rudi",
    "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Di jadwal siaran besok tertulis nama Upik. Tahap -> naskah."
+  },
+  {
+   "waktu": "2026-12-12T10:50+08:00",
+   "siapa": "Putri",
+   "teks": "naskah.json + naskah_suara.txt v1: 16 adegan, ±152 kata (±66 dtk), 3 suara (Ratih/Upik/Nek Ijah). Hook 'Di jadwal siaran besok, penyiarnya anak sembilan tahun: Upik.'; detik 4-10 = HP Dodi & grup RT; hangat tes mikrofon Upik detik ±10-14; bayar II-E05 & II-E03, tanam II-E06; penutup Nek Ijah 'Tujuh tahun lalu... Laila menggantikan kamu.' Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-12T10:40+08:00",
+   "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 18.30 WITA (Sel 15 sudah II 4 & II 5)."
   }
  ]
 }

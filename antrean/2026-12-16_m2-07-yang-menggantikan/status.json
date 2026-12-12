@@ -1,10 +1,10 @@
 {
- "tahap": "naskah",
+ "tahap": "produksi",
  "id_usulan": "M2-07",
  "judul": "Yang Menggantikan | Pendengar Terakhir II 7/9",
  "format_resep": "pendengar-terakhir",
  "playlist": "pendengar-terakhir",
- "rencana_tayang": "2026-12-16 18:30 WITA",
+ "rencana_tayang": "2026-12-16 19:30 WITA",
  "catatan_bos": "",
  "masalah": null,
  "terbit": {
@@ -36,6 +36,18 @@
    "waktu": "2026-12-12T10:30+08:00",
    "siapa": "Rudi",
    "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Telepon merah berdering sendiri, suaranya Laila. Tahap -> naskah."
+  },
+  {
+   "waktu": "2026-12-12T11:00+08:00",
+   "siapa": "Putri",
+   "teks": "naskah.json + naskah_suara.txt v1: 15 adegan, ±151 kata (±66 dtk), 3 suara (Ratih/Penelepon=Laila/Nek Ijah). Hook 'Telepon merah studio berdering sendiri. Suaranya adikku yang hilang.'; detik 4-10 = suara Laila di telepon; hangat wedang jahe Nek Ijah detik ±12-15; bayar II-E06 & II-E04, tanam II-E07; penutup jam 01.12, bangku kosong, radio Upik menyala. Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-12T10:40+08:00",
+   "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 19.30 WITA (Sel 15 sudah II 4 & II 5)."
   }
  ]
 }

@@ -1,0 +1,171 @@
+{
+ "format": "shorts",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "musim": 2,
+ "bagian": "II 7/9",
+ "judul": "Telepon merah berdering sendiri, suaranya Laila",
+ "latar": "studio Radio Kentongan di gedung bekas kantor pos, teras studio & warung wedang jahe Nek Ijah di depannya, ujung pasar kota kecil; malam hujan menjelang tanggal 14, kentongan bambu di teras",
+ "thumbnail_teks": "LAILA MENELEPON",
+ "thumbnail_visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's stunned, teary face (maroon hijab, red headphones) holding the receiver of a red rotary phone, the phone glowing in the foreground",
+ "seo": {
+  "kata_kunci_utama": "telepon berdering sendiri suara orang hilang",
+  "kata_kunci_turunan": ["cerita horor radio", "telepon berdering sendiri", "horor warung malam hari", "siaran langsung tanpa jeda", "radio berbunyi sendiri"]
+ },
+ "easter_egg": {
+  "tanam": [
+   "II-E07 inisial 'W' terukir di sisi dalam kentongan teras Nek Ijah (adegan 10, hanya gambar, tidak disebut) — bayar II 9"
+  ],
+  "bayar": [
+   "II-E06 goresan 'L' di dasar pemancar = jejak Laila: 'Di dasar pemancar, Dodi menemukan goresan kecil, huruf L. Laila meninggalkannya sebelum hilang.' (adegan 8)",
+   "II-E04 kalender warung tersobek sampai tanggal 14 = malam Upik hilang: 'Kalender warung sudah tersobek sampai tanggal empat belas. Malam ini, tanggal itu tiba.' (adegan 12)"
+  ]
+ },
+ "cliffhanger": "benda yang tak seharusnya ada: jam 01.12, bangku warung kosong, Upik hilang, radio kuningnya masih menyala sendiri di bangku",
+ "menjawab_pertanyaan_lama": "II 6: kenapa Laila menggantikan Ratih -> tahun 2019 radio memilih Ratih; Laila menggantikannya supaya Ratih tetap pulang. Juga menegaskan Penelepon 01.13 selama tujuh tahun = Laila",
+ "pertanyaan_baru": "ke mana Upik dibawa, dan apakah siaran yang didengar sampai habis bisa membawanya kembali",
+ "momen_hangat": "Nek Ijah membawakan wedang jahe & menggenggam tangan Ratih ('Minum dulu, Ratih...'), adegan 4, detik ±12-15, sedih-hangat tanpa candaan, sebelum ketegangan naik",
+ "unsur_modern": "rencana siaran di laptop Dodi",
+ "versi": 1,
+ "format_cerita": "Ratih bercerita (Bos 10 Des)",
+ "suara_dipakai": "Ratih, Penelepon (suara Laila lewat telepon), Nek Ijah = 3 suara; Dodi & Upik hanya gambar",
+ "adegan_baru": "ratihtelepon, jahetangan, rencanasiar, goresanl, kentonganteras, upiktidur, kalender14, bangkuradio (lihat kolom shot; sisanya dari cetakan-horor)",
+ "adegan": [
+  {
+   "no": 1,
+   "pembicara": "ratih",
+   "narasi": "Telepon merah studio berdering sendiri. Suaranya adikku yang hilang.",
+   "suara": "Telepon merah studio berdering sendiri. Suaranya adikku yang hilang.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's startled face (maroon hijab, red headphones), a red rotary phone in the foreground ringing by itself, receiver rattling on its cradle",
+   "shot": "ratihtelepon (BARU, gabungan ratih + telepon)",
+   "teks_layar": "PENDENGAR TERAKHIR II · 7/9"
+  },
+  {
+   "no": 2,
+   "pembicara": "penelepon",
+   "narasi": "Kak, ini Laila. Radio memilih Kakak. Aku yang menggantikan.",
+   "suara": "[flat] Kak, ini Laila. Radio memilih Kakak. Aku yang menggantikan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, extreme close-up of the red rotary phone receiver pressed to Ratih's ear, coiled cord trembling, faint sound waves from the earpiece",
+   "shot": "telepon",
+   "teks_layar": "RADIO MEMILIH KAKAK"
+  },
+  {
+   "no": 3,
+   "pembicara": "ratih",
+   "narasi": "Tujuh tahun aku mencarinya. Ternyata dia hilang supaya aku selamat.",
+   "suara": "[sad] Tujuh tahun aku mencarinya. Ternyata dia hilang supaya aku selamat.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones), tears welling, receiver still at her ear",
+   "shot": "ratih",
+   "teks_layar": "SUPAYA AKU SELAMAT"
+  },
+  {
+   "no": 4,
+   "pembicara": "nek",
+   "narasi": "Minum dulu, Ratih. Jahenya masih hangat, Nak.",
+   "suara": "[sighs] Minum dulu, Ratih. Jahenya masih hangat, Nak.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Nek Ijah's wrinkled hands wrapping Ratih's hands around a steaming glass of wedang jahe, lantern glow",
+   "shot": "jahetangan (BARU, varian jahe)",
+   "teks_layar": ""
+  },
+  {
+   "no": 5,
+   "pembicara": "penelepon",
+   "narasi": "Tahun ini Upik, Kak. Rantainya hanya putus... lewat siaran yang didengar sampai habis.",
+   "suara": "[flat] Tahun ini Upik, Kak. Rantainya hanya putus... lewat siaran yang didengar sampai habis.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the red rotary phone alone on the desk, receiver lying beside it, its light pulsing red with each word, rain on the window",
+   "shot": "penelepon",
+   "teks_layar": "SAMPAI HABIS"
+  },
+  {
+   "no": 6,
+   "pembicara": "ratih",
+   "narasi": "Lalu teleponnya mati. Selama tujuh tahun, penelepon jam satu lewat tiga belas itu Laila.",
+   "suara": "[nervous] Lalu teleponnya mati. Selama tujuh tahun, penelepon jam satu lewat tiga belas itu Laila.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio call log book, page after page of entries '01.13' in different years, Ratih's finger tracing them",
+   "shot": "log",
+   "teks_layar": "PENELEPON 01.13"
+  },
+  {
+   "no": 7,
+   "pembicara": "ratih",
+   "narasi": "Dodi langsung menyusun rencana di laptop. Siaran langsung malam ini, tanpa jeda, tanpa lagu.",
+   "suara": "[nervous] Dodi langsung menyusun rencana di laptop. Siaran langsung malam ini, tanpa jeda, tanpa lagu.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Dodi (square glasses, grey hoodie) typing fast; close-up of his laptop rundown 'SIARAN LANGSUNG · TANPA JEDA · TANPA LAGU', the song playlist crossed out line by line",
+   "shot": "rencanasiar (BARU, mirip putarsiar)",
+   "teks_layar": "TANPA JEDA · TANPA LAGU"
+  },
+  {
+   "no": 8,
+   "pembicara": "ratih",
+   "narasi": "Di dasar pemancar, Dodi menemukan goresan kecil, huruf L. Laila meninggalkannya sebelum hilang.",
+   "suara": "[nervous] Di dasar pemancar, Dodi menemukan goresan kecil, huruf L. Laila meninggalkannya sebelum hilang.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, attic transmitter room, phone flashlight beam on the metal base of the old transmitter: close-up of a small hand-scratched letter 'L'",
+   "shot": "goresanl (BARU, zoom dari jarum/pemancar II 6)",
+   "teks_layar": "HURUF L"
+  },
+  {
+   "no": 9,
+   "pembicara": "ratih",
+   "narasi": "Lalu aku duduk di kursi penyiar. Lampu ON AIR kunyalakan.",
+   "suara": "[nervous] Lalu aku duduk di kursi penyiar. Lampu ON AIR kunyalakan.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Ratih (maroon hijab, red headphones) sitting down at the broadcast desk, pulling the microphone close; cut to the red ON AIR lamp switching on",
+   "shot": "ratih -> potong ke akhir (lampu ON AIR) pada kata 'ON AIR'",
+   "teks_layar": "ON AIR"
+  },
+  {
+   "no": 10,
+   "pembicara": "ratih",
+   "narasi": "Nek Ijah menggantung kentongan di teras. Upik tidur di bangku warung, memeluk radionya.",
+   "suara": "[nervous] Nek Ijah menggantung kentongan di teras. Upik tidur di bangku warung, memeluk radionya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Nek Ijah's hands hanging an old bamboo kentongan on the rainy studio porch; the hollow inner side shows a small carved letter 'W' (not highlighted); cut to Upik (red ribbon pigtails) asleep on the warung bench hugging her yellow pocket radio",
+   "shot": "kentonganteras (BARU; ukiran W = II-E07, tidak ditunjuk) -> potong ke upiktidur (BARU) pada kata 'Upik'",
+   "teks_layar": ""
+  },
+  {
+   "no": 11,
+   "pembicara": "nek",
+   "narasi": "Pik, malam ini jangan jauh-jauh dari Nenek, ya.",
+   "suara": "[nervous] Pik, malam ini jangan jauh-jauh dari Nenek, ya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, Nek Ijah (brown kebaya, batik cloth) at her stall under the lantern, tucking a sarong over sleeping Upik, eyes watching the dark market lane",
+   "shot": "nek",
+   "teks_layar": ""
+  },
+  {
+   "no": 12,
+   "pembicara": "ratih",
+   "narasi": "Kalender warung sudah tersobek sampai tanggal empat belas. Malam ini, tanggal itu tiba.",
+   "suara": "[scared] Kalender warung sudah tersobek sampai tanggal empat belas. Malam ini, tanggal itu tiba.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the warung wall calendar 'DES 2026', torn stubs of pages up to '14' neatly ripped away, wind lifting the paper edges",
+   "shot": "kalender14 (BARU, dari kalender upikbahu)",
+   "teks_layar": "TANGGAL 14"
+  },
+  {
+   "no": 13,
+   "pembicara": "ratih",
+   "narasi": "Jarum jam studio bergerak sendiri. Satu lewat dua belas.",
+   "suara": "[nervous] Jarum jam studio bergerak sendiri. Satu lewat dua belas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of the studio wall clock, the long-stuck hands now moving, showing 01.12, second hand ticking",
+   "shot": "jam12",
+   "teks_layar": "01.12",
+   "jeda": true
+  },
+  {
+   "no": 14,
+   "pembicara": "ratih",
+   "narasi": "Upik!",
+   "suara": "[shouting] Upik!",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, close-up of Ratih's face (maroon hijab, red headphones) jerking toward the studio window, eyes wide, red light",
+   "shot": "ratih (kaget)",
+   "teks_layar": ""
+  },
+  {
+   "no": 15,
+   "pembicara": "ratih",
+   "narasi": "Bangku warung itu kosong. Radio kuning Upik masih menyala.",
+   "suara": "[scared] Bangku warung itu kosong. Radio kuning Upik masih menyala.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, warm sodium-orange lamp light, single red ON AIR accent, film grain, the empty warung bench in the rain, the folded sarong left behind, Upik's yellow pocket radio with its kentongan charm lying on the bench, dial light glowing on by itself",
+   "shot": "bangkuradio (BARU, varian bangkukosong + radioKecil nyala)",
+   "teks_layar": "BANGKU KOSONG"
+  }
+ ]
+}

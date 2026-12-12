@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — Di jadwal siaran besok tertulis nama Upik
 Rudi, 12 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-15 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 5/9.
+**Jadwal:** 2026-12-16 18:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 5/9.
 
 ## YouTube Shorts
 Judul: Di jadwal siaran besok tertulis nama Upik
