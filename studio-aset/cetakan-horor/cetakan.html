@@ -59,8 +59,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
  <svg class=full viewBox="0 0 1080 1920" width=1080 height=1920 style="position:absolute;left:60px;top:60px">
   <circle cx="540" cy="800" r="520" fill="rgba(232,145,58,.18)"/><g id=jambesar></g></svg></div><div class=vign></div></div>
 <div class=L id=S_telepon><div class=cam><div class="bg blur"></div><div class=meja></div>
- <div id=telp style="position:absolute;left:220px;top:860px;width:700px"></div>
- <div id=lampu1 style="position:absolute;left:860px;top:900px;width:50px;height:50px;border-radius:50%;background:#D7263D;box-shadow:0 0 60px #D7263D"></div></div>
+ <div id=telp style="position:absolute;left:300px;top:660px;width:600px"></div>
+ <div id=lampu1 style="position:absolute;left:840px;top:690px;width:50px;height:50px;border-radius:50%;background:#D7263D;box-shadow:0 0 60px #D7263D"></div></div>
  <div class=bawah></div><div class=vign></div></div>
 <div class=L id=S_log><div class=cam><div class="bg blur"></div><div class=full id=logset></div></div><div class=vign></div></div>
 <div class=L id=S_jahe><div class=cam><div class=warung style="filter:blur(7px) brightness(.8)"></div>
@@ -228,7 +228,7 @@ const WARUNG=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="positio
  <rect width=1200 height=2040 fill="url(#langit)"/>
  <rect x="80" y="260" width="1040" height="900" fill="#24343A" stroke="#0A1418" stroke-width="12"/>
  <rect x="640" y="380" width="380" height="300" rx="8" fill="#E8913A" opacity=".75" stroke="#0A1418" stroke-width="12"/><path d="M830 380 V680 M640 530 H1020" stroke="#0A1418" stroke-width="10"/>
- <rect x="770" y="300" width="160" height="56" rx="10" fill="#D7263D" stroke="#0A1418" stroke-width="6"/><text x="850" y="340" text-anchor="middle" font-family="P" font-size="30" fill="#fff">ON AIR</text>
+ <rect class=fasadonair x="770" y="300" width="160" height="56" rx="10" fill="#D7263D" stroke="#0A1418" stroke-width="6"/><text class=fasadonairt x="850" y="340" text-anchor="middle" font-family="P" font-size="30" fill="#fff">ON AIR</text>
  <text x="330" y="360" text-anchor="middle" font-family="L" font-weight="700" font-size="40" fill="#C9B89A" opacity=".7">KANTOR POS</text>
  <path d="M0 160 L1200 160 L1160 300 L40 300 Z" fill="#7A2A3A" stroke="#0A1418" stroke-width="10"/>${[0,1,2,3,4,5].map(i=>`<path d="M${60+i*190} 300 l40 -140 h95 l-40 140 Z" fill="#EDE6D6" opacity=".85"/>`).join('')}
  <rect x="0" y="0" width="1200" height="2040" fill="url(#natrium)"/>
@@ -237,6 +237,7 @@ const WARUNG=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="positio
 document.querySelectorAll('.bg').forEach(e=>{e.className=e.className.replace('bg','full');e.innerHTML=STUDIO;if(e.classList.contains('blur'))e.style.filter='blur(6px) brightness(.85)'});
 document.querySelectorAll('.warung').forEach(e=>{const f=e.style.filter;e.className='full';e.innerHTML=WARUNG;if(f)e.style.filter=f});
 document.querySelectorAll('.meja').forEach(e=>{e.innerHTML=MEJA});
+$('S_telepon').querySelector('.meja svg').style.top='1040px';   // QC M2-07/PT-09: meja & telepon naik, seluruh telepon di atas kotak subtitle (y 1110)
 document.querySelectorAll('.glow').forEach(e=>Object.assign(e.style,{position:'absolute',width:'900px',height:'900px',borderRadius:'50%'}));
 const GUDANG=`<svg viewBox="0 0 1200 2040" width=1200 height=2040 style="position:absolute;inset:0">
  <defs><radialGradient id=lampuminyak cx="40%" cy="45%" r="65%"><stop offset=0 stop-color="#7A5230"/><stop offset=".55" stop-color="#2E2A26"/><stop offset=1 stop-color="#1C2A30"/></radialGradient></defs>
@@ -989,6 +990,7 @@ function gambarAdegan(s,t,op){
  tx+=sm(t,3.1)*teg*14; ty+=sm(t+5,2.7)*teg*10;
  const cam=el.querySelector('.cam'); if(cam)cam.style.transform=`translate(${tx}px,${ty}px) scale(${z})`;
  // ON AIR
+ el.querySelectorAll('.fasadonair').forEach(o=>o.setAttribute('fill',t>=D.ev.onair?'#D7263D':'#3A2226'));el.querySelectorAll('.fasadonairt').forEach(o=>o.setAttribute('fill',t>=D.ev.onair?'#fff':'#8A6A6E'));
  el.querySelectorAll('.studioonair,#onairakhir').forEach(o=>{const on=t>=D.ev.onair;o.style.background=on?'#D7263D':'#3A2226';o.style.boxShadow=on?'0 0 70px rgba(215,38,61,.95)':'none';o.style.color=on?'#fff':'#8A6A6E'});
  // per adegan
  if(s.n=='jam'){let det=D.ev.jamjalan&&t>D.ev.jamjalan[0]&&t<D.ev.jamjalan[1]?(Math.floor((t-D.ev.jamjalan[0])*1)*6):0; const gem=(D.ev.jamgetar&&Math.abs(t-D.ev.jamgetar)<.9)?sm(t,40)*3*(1-Math.abs(t-D.ev.jamgetar)/.9):0;

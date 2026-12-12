@@ -1,5 +1,5 @@
 {
- "tahap": "produksi",
+ "tahap": "review",
  "id_usulan": "M2-07",
  "judul": "Yang Menggantikan | Pendengar Terakhir II 7/9",
  "format_resep": "pendengar-terakhir",
@@ -70,6 +70,11 @@
    "oleh": "Ken",
    "waktu": "2026-12-12T12:50+08:00",
    "catatan": "QC Dimas REVISI putaran 1 (9/10) diterima: subtitle menutupi dial telepon merah (4,2–5,4 & 21,5–23,1 dtk) → Kiki geser objek telepon di cetakan ke atas, render ulang tanpa kredit. Ikut: papan ON AIR fasad padam sebelum 38,5 dtk; Upik tidak tersenyum saat 'Tahun ini Upik'. II-E06 ditandai dibayar (Ken)."
+  },
+  {
+   "waktu": "2026-12-12T12:25+08:00",
+   "siapa": "Kiki",
+   "teks": "Revisi QC Dimas putaran 1, tanpa kredit ElevenLabs (render ulang saja). (1) Di cetakan, adegan `telepon` dinaikkan: telepon lebar 600 di top 660 dan meja adegan ini naik ke 1040, jadi seluruh telepon di atas kotak subtitle (bawah ±1045 px). Ikut memperbaiki temuan PT-09 untuk video berikutnya; README dicek: tidak ada adegan lain yang bergantung pada posisi #telp. (2) Papan ON AIR fasad kantor pos (.fasadonair) kini ikut onair 39,38 dtk, padam sebelum Ratih menyalakannya. (3) Upik saat 'Tahun ini Upik' diganti eks takut (tidak tersenyum). Hasil: 63,3 dtk, 16,5 MB, -14,1 LUFS (LRA 4,1); cek_video LULUS · cek_mulus LULUS (putaran 1). Bingkai 4, 5, 18, 22 dtk dilihat sendiri dari final.mp4. SHA256 de3bbdec1596a0f9…. Tahap -> review."
   }
  ]
 }
