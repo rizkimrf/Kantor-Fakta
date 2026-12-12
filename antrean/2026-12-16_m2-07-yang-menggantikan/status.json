@@ -1,5 +1,5 @@
 {
- "tahap": "review",
+ "tahap": "produksi",
  "id_usulan": "M2-07",
  "judul": "Yang Menggantikan | Pendengar Terakhir II 7/9",
  "format_resep": "pendengar-terakhir",
@@ -58,6 +58,18 @@
    "waktu": "2026-12-12T12:30+08:00",
    "siapa": "Ken",
    "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. Menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-12T13:05+08:00",
+   "siapa": "Dimas",
+   "teks": "QC REVISI (9/10, SHA256 6f0b22d8…b534): subtitle menutupi dial telepon merah 4,2–5,4 & 21,5–23,1 dtk (Kiki: geser objek adegan telepon ke atas, render ulang tanpa kredit); easter_egg.json II-E06 belum ditandai dibayar (Ken/Laras). Kanon, easter egg, SUARA PUBLIK, ramah iklan, teknis lain LULUS. Rincian qc.md."
+  },
+  {
+   "dari": "review",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-12T12:50+08:00",
+   "catatan": "QC Dimas REVISI putaran 1 (9/10) diterima: subtitle menutupi dial telepon merah (4,2–5,4 & 21,5–23,1 dtk) → Kiki geser objek telepon di cetakan ke atas, render ulang tanpa kredit. Ikut: papan ON AIR fasad padam sebelum 38,5 dtk; Upik tidak tersenyum saat 'Tahun ini Upik'. II-E06 ditandai dibayar (Ken)."
   }
  ]
 }
