@@ -1,3 +1,9 @@
+# Evaluasi besar — Min 13 Des 2026, 21.30 WITA (Ken, atas permintaan Bos)
+Dokumen: https://claude.ai/artifact/FLMyEaY1ceyasoftgBUokb
+- Perintah Bos: produksi Senin 14 Des DILEWATI; produksi jalan lagi Selasa 15 Des 09.47.
+- Temuan: semua video bocor di detik 5–7 pada kalimat penjelasan/rujukan masa lalu; versi 2 belum lebih baik (40–52% ditonton); pemenang = orang dalam bahaya & pamali (PT-05 3.154, PT-07); kalah = lanjutan yang butuh konteks (PT-06 413).
+- Usulan (MENUNGGU KEPUTUSAN BOS — sebelum diputuskan, produksi Selasa jangan memulai format baru): format "Satu Malam, Satu Kasus" (cerita tuntas per video), 1 video baru/hari 19.30, Musim 2 tayang 1/hari 18.30, Musim 1 digabung jadi video panjang, pertanyaan in-world di penutup.
+
 # Evaluasi harian — Min 13 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 8 video/7 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-03 & PT-04) · komentar YouTube dibaca lewat API (hanya baca).
 Terbit hari ini: PT-09 (18.30) & II 1/9 M2-01 (19.30) `disetujui`, kartu "Siap diunggah manual" siap. SHA256 video di Kantor Visual = hash QC Dimas (35479a19… & 4293eef0…) → tidak perlu QC ulang. Bos menyetujui II 8/9 & II 9/9 (Kam 17 Des) — diterapkan sesi ini. PT-07 YouTube dicatat (ID rquB7V0hCTw) → tayang.
