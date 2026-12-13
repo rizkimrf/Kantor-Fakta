@@ -142,9 +142,14 @@ for E in LIN.get("sfx", []):
     if E["jenis"] == "gores": EV["gores"] = tt_
     if E["jenis"] == "garis": EV["garis"] = tt_
     if E["jenis"] == "lampu": EV.setdefault("lampu", []).append([tt_, E.get("n", 1)])   # M2-08: lampu plafon padam bertahap
-    if E["jenis"] == "ketukan": EV["ketuk"] = tt_
+    if E["jenis"] == "ketukan": EV.setdefault("ketuk", tt_); EV.setdefault("ketuks", []).append(tt_)   # M2-09: ketuk = yang pertama (kentonganketuk), ketuks = semua (kentonganteras)
+    if E["jenis"] == "menit": EV["menit"] = tt_            # M2-09: jarum menit jam14 lompat 13 -> 14
+    if E["jenis"] == "radiopadam": EV["radiopadam"] = tt_  # M2-09: radio bapak tua padam
+    if E["jenis"] == "lampuhidup": EV["lampuhidup"] = tt_  # M2-09: lampu studio menyala lagi (overlay padam hilang)
     if E["jenis"] == "derit": EV.setdefault("derit", []).append(tt_)
     if E["jenis"] == "jarum": EV["jamjalan"] = [tt_, tt_ + E.get("dur", 2.0)]; EV["jamgetar"] = tt_ + E.get("dur", 2.0)
+
+if "reda" in LIN: EV["reda"] = [jangkar(LIN["reda"]), LIN["reda"].get("dur", 4.0), LIN["reda"].get("ke", .45)]   # M2-09: hujan mereda (gambar + suara)
 
 # ---------- 3. gerak mulut ----------
 mulut = [{"s": None, "v": 0} for _ in range(NF)]
@@ -314,6 +319,16 @@ for E in LIN.get("sfx", []):
             s_ = bp(rng.standard_normal(n_), 400, 3000) * np.exp(-x_ / .02) * .8 + (np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 200 * x_)) * np.exp(-x_ / .12) * .5
             add(serang(s_, 15), t0 + jj * .3, .35 * g, pan=.25 - .5 * (jj % 2))
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
+    elif j == "menit":   # M2-09: jarum menit lompat (tik logam berat, serangan halus)
+        n_ = int(.25 * SR); x_ = np.arange(n_) / SR
+        add(serang(bp(rng.standard_normal(n_), 1500, 6000) * np.exp(-x_ / .012) + np.sin(2 * np.pi * 1300 * x_) * np.exp(-x_ / .03) * .5, 12), t0, .3 * g, pan=-.2)
+    elif j == "radiopadam":   # M2-09: radio tua padam (desis yang menyusut + nada turun)
+        n_ = int(.9 * SR); x_ = np.arange(n_) / SR
+        s_ = bp(rng.standard_normal(n_), 900, 4500) * np.exp(-x_ / .22) * .6 + np.sin(2 * np.pi * np.cumsum(420 - 300 * x_) / SR) * np.exp(-x_ / .25) * .35
+        add(serang(s_, 30), t0, .3 * g, pan=-.3)
+    elif j == "lampuhidup":   # M2-09: dengung lampu kembali (naik pelan)
+        n_ = int(1.2 * SR); x_ = np.arange(n_) / SR
+        add((np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 200 * x_)) * np.minimum(1, x_ / .6) * np.exp(-np.maximum(0, x_ - .6) / .3) * .3, t0, .25 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
     elif j == "derit": sua.derit(t0, .35 * g)
@@ -343,9 +358,22 @@ fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-11 / 20)    # ≈ -1
 sua.vo += fx                                                              # efek kejadian (level mutlak, seperti cetakan pembuka)
 # latar suasana naik saat tegang (Bos 6 Des: 8–12 dB di bawah suara, bukan 16–25)
 sua.latar *= (1 + 1.6 * teg_a)[:, None]
+if "reda" in EV:   # M2-09: hujan & latar mereda sesudah puncak
+    r0, rd, rk = EV["reda"]; sua.latar *= (1 - (1 - rk) * np.clip((tt - r0) / rd, 0, 1))[:, None]
 mix = sua.campur()
 wf.write(tmp / "mix.wav", SR, (mix[:int(DUR * SR)] * 32767).astype(np.int16))
-AF = "acompressor=threshold=-20dB:ratio=3:attack=10:release=200,loudnorm=I=-14:TP=-1.5:LRA=8"
+KOMP = "acompressor=threshold=-20dB:ratio=3:attack=10:release=200"
+def _lufs(af):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(tmp / "mix.wav"), "-af", af + ",ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
+# M2-09: tepat -14 LUFS (loudnorm satu putaran sempat -14,7): ukur, atur gain, batasi puncak -1,5 dBTP, ulang sampai ±0,15
+_g = 0.0
+for _ in range(5):
+    AF = f"{KOMP},volume={_g:.2f}dB,alimiter=limit=0.84:level=0:attack=5:release=60"
+    _I = _lufs(AF)
+    if abs(_I + 14) < .15: break
+    _g += -14 - _I
+print(f"loudness campuran {_I:.2f} LUFS (gain {_g:+.2f} dB)")
 if "--audio-saja" in sys.argv:
     lama = FOLDER / "final.mp4"; baru = tmp / "final.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(lama), "-i", str(tmp / "mix.wav"), "-map", "0:v", "-map", "1:a", "-af", AF,
@@ -369,6 +397,7 @@ FONTS = (f"@font-face{{font-family:P;src:url({F(_font('Poppins-Bold.ttf'))})}}"
 # frame 0 tidak boleh kotak subtitle kosong (catatan QC Dimas B3–B8): kalimat pertama sudah tampil sejak frame 0
 if CAP and CAP[0]["a"] < .4:
     CAP[0]["a"] = -.15; CAP[0]["w"][0] = min(CAP[0]["w"][0], -.06)   # a < 0: kotak sudah penuh terlihat di frame 0
+    if LIN.get("hook_penuh"): CAP[0]["w"] = [min(x, -.06) for x in CAP[0]["w"]]   # M2-09: seluruh potongan kalimat pertama terbaca sejak frame 0
 DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg],
                    "statis": [round(float(x), 3) for x in statis], "kilat": [round(float(x), 3) for x in kilat],
                    "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""})})
@@ -401,7 +430,7 @@ with sync_playwright() as p:
     pg.evaluate("render(1,'sampul')"); pg.screenshot(path=str(FOLDER / "thumbnail.png"))
     print("error halaman:", err); br.close()
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(fr / "f%05d.jpg"), "-i", str(tmp / "mix.wav"), "-af", AF,
-                "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "1900k", "-bufsize", "3800k", "-r", str(FPS), "-pix_fmt", "yuv420p",
+                "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", LIN.get("maxrate", "1900k"), "-bufsize", "3800k", "-r", str(FPS), "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(FOLDER / "final.mp4")], check=True)
 shutil.rmtree(tmp, ignore_errors=True)
 print("selesai:", FOLDER / "final.mp4")

@@ -1,53 +1,63 @@
 {
-  "tahap": "produksi",
-  "id_usulan": "M2-09",
-  "judul": "Pendengar Terakhir | Pendengar Terakhir II 9/9",
-  "format_resep": "pendengar-terakhir",
-  "playlist": "pendengar-terakhir",
-  "rencana_tayang": "2026-12-17 19:30 WITA",
-  "catatan_bos": "",
-  "masalah": null,
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "review",
+ "id_usulan": "M2-09",
+ "judul": "Pendengar Terakhir | Pendengar Terakhir II 9/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "rencana_tayang": "2026-12-17 19:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
   },
-  "riwayat": [
-    {
-      "waktu": "2026-12-13T10:05+08:00",
-      "siapa": "Ken",
-      "teks": "Produksi 09.47 Min 13 Des: M2-09 dari kantor/usulan (disetujui, produksi hari ini). Kredit ElevenLabs sisa 2.265/40.000 (5,7%, API; reset ±15 Des) — cukup untuk 2 Shorts (±1.350). Aturan N1 (evaluasi 12 Des) wajib: detik 4–10 = kejadian baru, tanpa rujukan 'kemarin/tapi/padahal'."
-    },
-    {
-      "waktu": "2026-12-13T10:20+08:00",
-      "siapa": "Laras",
-      "teks": "Tahap ide selesai: rencana_bagian.md II 9/9 (tamat). 'Yang terakhir = yang masih mendengarkan', 01.14, Upik selamat, radio pak tua padam, Laila berpamitan (suara saja), bayar II-E07 & II-E08, tanam II-E09. Tahap -> pilih."
-    },
-    {
-      "waktu": "2026-12-13T10:35+08:00",
-      "siapa": "Rudi",
-      "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: \"Jam studio ini akhirnya lewat dari 01.13\"; sampul: LEWAT 01.13. Tahap -> naskah."
-    },
-    {
-      "waktu": "2026-12-13T10:55+08:00",
-      "siapa": "Putri",
-      "teks": "Tahap naskah selesai: naskah.json + naskah_suara.txt. 20 adegan, 163 kata (±74 dtk), 3 suara (Ratih, Penelepon/Laila, Nek Ijah), 18 tag emosi, 0 bisikan, jeda di adegan 14 (01.14). Hook Ratih 12 kata: \"Untuk pertama kali, jam studio ini lewat dari satu lewat tiga belas.\"; N1: suara Upik memanggil dari radio kuning; taruhan ±14 dtk. Jawaban: yang terakhir = yang masih mendengarkan (Wiryo sejak 1979). Penutup Ratih: \"Masih ada yang belum tidur? Line masih kebuka.\" Bayar II-E07 & II-E08, tanam II-E09 (kalender 15, gambar saja). cek_standar.py belum dijalankan (tanpa Bash) — mohon Ken. Tahap -> cek_fakta."
-    },
-    {
-      "dari": "cek_fakta",
-      "ke": "produksi",
-      "oleh": "Ken",
-      "waktu": "2026-12-13T10:45+08:00",
-      "catatan": "cek_standar.py LULUS (163 kata, 18 tag, 0 bisikan). Perbaikan Ken: baris 3 \"Kak! Kak!\" (teriakan Upik di suara Ratih) → \"Dia memanggil namaku dari dalam siaran.\" N1 dipenuhi."
-    }
-  ]
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "riwayat": [
+  {
+   "waktu": "2026-12-13T10:05+08:00",
+   "siapa": "Ken",
+   "teks": "Produksi 09.47 Min 13 Des: M2-09 dari kantor/usulan (disetujui, produksi hari ini). Kredit ElevenLabs sisa 2.265/40.000 (5,7%, API; reset ±15 Des) — cukup untuk 2 Shorts (±1.350). Aturan N1 (evaluasi 12 Des) wajib: detik 4–10 = kejadian baru, tanpa rujukan 'kemarin/tapi/padahal'."
+  },
+  {
+   "waktu": "2026-12-13T10:20+08:00",
+   "siapa": "Laras",
+   "teks": "Tahap ide selesai: rencana_bagian.md II 9/9 (tamat). 'Yang terakhir = yang masih mendengarkan', 01.14, Upik selamat, radio pak tua padam, Laila berpamitan (suara saja), bayar II-E07 & II-E08, tanam II-E09. Tahap -> pilih."
+  },
+  {
+   "waktu": "2026-12-13T10:35+08:00",
+   "siapa": "Rudi",
+   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: \"Jam studio ini akhirnya lewat dari 01.13\"; sampul: LEWAT 01.13. Tahap -> naskah."
+  },
+  {
+   "waktu": "2026-12-13T10:55+08:00",
+   "siapa": "Putri",
+   "teks": "Tahap naskah selesai: naskah.json + naskah_suara.txt. 20 adegan, 163 kata (±74 dtk), 3 suara (Ratih, Penelepon/Laila, Nek Ijah), 18 tag emosi, 0 bisikan, jeda di adegan 14 (01.14). Hook Ratih 12 kata: \"Untuk pertama kali, jam studio ini lewat dari satu lewat tiga belas.\"; N1: suara Upik memanggil dari radio kuning; taruhan ±14 dtk. Jawaban: yang terakhir = yang masih mendengarkan (Wiryo sejak 1979). Penutup Ratih: \"Masih ada yang belum tidur? Line masih kebuka.\" Bayar II-E07 & II-E08, tanam II-E09 (kalender 15, gambar saja). cek_standar.py belum dijalankan (tanpa Bash) — mohon Ken. Tahap -> cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-13T10:45+08:00",
+   "catatan": "cek_standar.py LULUS (163 kata, 18 tag, 0 bisikan). Perbaikan Ken: baris 3 \"Kak! Kak!\" (teriakan Upik di suara Ratih) → \"Dia memanggil namaku dari dalam siaran.\" N1 dipenuhi."
+  },
+  {
+   "waktu": "2026-12-13T12:20+08:00",
+   "siapa": "Kiki",
+   "teks": "Produksi selesai. Suara SEKALI via suara.py: 1.382 karakter ElevenLabs (eleven_v4, 719 kredit tercatat di aset/log_kredit.csv; sisa ±1.090). Celah [sighs] baris 18 & 19 (1,44/1,28 dtk) dirapatkan tanpa kredit (mulai kata pertama digeser ke awal desahan di waktu_kata.json). Cetakan-horor dipakai ulang (linimasa.json, label 'PENDENGAR TERAKHIR II · 9/9'): 73,1 dtk, 39 ganti gambar (±32/menit). Hook: wajah Ratih kaget + radio kuning, seluruh kalimat pertama tampil sejak frame 0 (hook_penuh). Adegan baru: namacoret, telapakkaca (Laila hanya telapak tangan kecil memudar), jam14 (01.13 gemetar -> 01.14 saat jeda), radiotuapadam (radio pak tua padam + peci + teh, tanpa orang), kentonganw (ukiran W saat Nek Ijah memukul = bayar II-E07), jamtanganjalan ('W 1979' berdetak lagi = bayar II-E08), ratihharu, upikpulang (Upik dirangkul Nek Ijah, tanpa luka; kalender 15 'libur siaran' = tanam II-E09, tidak ditunjuk). Sesudah 01.14 lampu studio menyala lagi & hujan mereda (gambar + suara). Mesin: sfx menit/radiopadam/lampuhidup, reda, loudness diukur ulang sampai tepat -14; perbaikan bug kedip 1 frame adegan lama di akhir transisi. Sampul: ratihradiodekat (Ratih kaget menoleh ke radio kuning) 'LEWAT 01.13' / '101,3 FM', tanpa bocoran. cek_video LULUS (18,0 MB / 17.968.628 B); cek_mulus LULUS di putaran 2 (putaran 1: kedip 1 frame di 2,27 dtk + frame dobel 61,8 dtk -> perbaikan zIndex & gerak geser). -14,1 LUFS, LRA 4,5, puncak -1,4 dBFS. Bingkai 0, 2,3, 5, 20, 40, 52,5, 60, 67 dtk + sampul dilihat sendiri dari final.mp4: tanpa tulisan aneh, tokoh konsisten, subtitle tidak menutupi benda yang disorot (badan Upik di upikpulang sebagian di bawah subtitle; wajah & rangkulan terlihat). SHA256 b7df54f738fc286c…. Tahap -> review."
+  },
+  {
+   "waktu": "2026-12-13T12:55+08:00",
+   "siapa": "Ken",
+   "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. -14,1 LUFS. Menunggu QC Dimas."
+  }
+ ]
 }
