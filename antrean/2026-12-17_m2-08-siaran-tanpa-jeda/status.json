@@ -1,5 +1,5 @@
 {
- "tahap": "produksi",
+ "tahap": "review",
  "id_usulan": "M2-08",
  "judul": "Siaran Tanpa Jeda | Pendengar Terakhir II 8/9",
  "format_resep": "pendengar-terakhir",
@@ -48,6 +48,16 @@
    "oleh": "Ken",
    "waktu": "2026-12-13T10:45+08:00",
    "catatan": "cek_standar.py LULUS (154 kata, 17 tag, 0 bisikan). Cek naskah Ken lolos tanpa perubahan (cek_fakta.md). N1 dipenuhi. Penelepon 6 baris (membacakan nama) diizinkan."
+  },
+  {
+   "waktu": "2026-12-13T11:40+08:00",
+   "siapa": "Kiki",
+   "teks": "Produksi selesai. Suara SEKALI via suara.py: 1.295 karakter ElevenLabs (eleven_v4, tercatat di aset/log_kredit.csv; sisa ±970), tanpa celah > 1,2 dtk sehingga tanpa perbaikan audio. Cetakan-horor dipakai ulang (linimasa.json, label 'PENDENGAR TERAKHIR II · 8/9'): 65,8 dtk, 35 ganti gambar (±32/menit). Adegan baru: ratihradio/ratihradiodekat (hook & sampul), radiomeja, radiodial, radiogetar, lampustudio (lampu padam bertahap 1 lalu 2, studio menggelap), kursikaca, kentonganketuk, jamtanganw (II-E08 'W 1979', gambar saja), rekamanlaila; sfx baru `lampu` di mesin.py. Laila tidak terlihat (tanpa silhuet penelepon); bayangan anak di kaca foto 1979 saat Nek Ijah bicara; Upik takut, tidak terluka; tanpa darah. Sampul: wajah Ratih dekat tegang + radio kuning menyala, 'NAMA PENYIAR' / '101,3 FM'. cek_video LULUS (17,0 MB); cek_mulus LULUS di putaran 2 (putaran 1: ayunan kentongan & kedip lampu terbaca frame dobel → diganti sentakan satu arah & pudar linear). -14,7 LUFS, LRA 3,2. Bingkai 0, 5, 20, 29, 35,7, 40 dtk + sampul dilihat sendiri dari final.mp4. SHA256 918af70fa3ef4848…. Tahap -> review."
+  },
+  {
+   "waktu": "2026-12-13T11:45+08:00",
+   "siapa": "Ken",
+   "teks": "Review 10/10 (review.md). Loudness dikoreksi Ken -14,7 → -14,0 LUFS (audio saja, video tidak dirender ulang). cek_video & cek_mulus LULUS. SHA256 d884edf83a583e13…. Menunggu QC Dimas."
   }
  ]
 }

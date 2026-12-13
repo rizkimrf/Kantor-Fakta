@@ -141,6 +141,9 @@ for E in LIN.get("sfx", []):
     if E["jenis"] == "sorot": EV["sorot1"] = tt_
     if E["jenis"] == "gores": EV["gores"] = tt_
     if E["jenis"] == "garis": EV["garis"] = tt_
+    if E["jenis"] == "lampu": EV.setdefault("lampu", []).append([tt_, E.get("n", 1)])   # M2-08: lampu plafon padam bertahap
+    if E["jenis"] == "ketukan": EV["ketuk"] = tt_
+    if E["jenis"] == "derit": EV.setdefault("derit", []).append(tt_)
     if E["jenis"] == "jarum": EV["jamjalan"] = [tt_, tt_ + E.get("dur", 2.0)]; EV["jamgetar"] = tt_ + E.get("dur", 2.0)
 
 # ---------- 3. gerak mulut ----------
@@ -305,6 +308,11 @@ for E in LIN.get("sfx", []):
         for d0 in (0, .5):
             n_ = int(.32 * SR); x_ = np.arange(n_) / SR
             add(serang(lp(np.sign(np.sin(2 * np.pi * 170 * x_)) * .6 + rng.standard_normal(n_) * .2, 900) * np.hanning(n_), 25), t0 + d0, .2 * g, pan=-.15)
+    elif j == "lampu":   # M2-08: lampu studio padam (klik relai + dengung 100 Hz yang mati), serangan halus
+        for jj in range(E.get("n", 1)):
+            n_ = int(.6 * SR); x_ = np.arange(n_) / SR
+            s_ = bp(rng.standard_normal(n_), 400, 3000) * np.exp(-x_ / .02) * .8 + (np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 200 * x_)) * np.exp(-x_ / .12) * .5
+            add(serang(s_, 15), t0 + jj * .3, .35 * g, pan=.25 - .5 * (jj % 2))
     elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
