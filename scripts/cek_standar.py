@@ -4,12 +4,15 @@ Aturan lengkap: .claude/skills/naskah-viral/referensi/resep-viral.md (keputusan 
 naskah.json wajib punya "format_resep": "kamu-yang-bikin" (format A) atau "katanya-ternyata" (format B).
 RADIO KENTONGAN (Bos 5 Des 2026): format horor "pendengar-terakhir" (fiksi bersambung), "telepon-masuk" (kiriman penonton),
 "belum-terjawab" (misteri nyata, tetap wajib tabel klaim). Aturan: .claude/skills/kentongan-inti/SKILL.md
+DNA 13 Des (Bos): format utama "satu-kasus" = Satu Malam, Satu Kasus (gerbang S1-S11, skill kentongan-inti §DNA 13 DES).
+Dokumen DNA: https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw
 """
 import json, re, sys, pathlib
 
-KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4, "pendengar-terakhir": 2.2, "telepon-masuk": 2.2, "belum-terjawab": 2.3}
-HOROR = ("pendengar-terakhir", "telepon-masuk", "belum-terjawab")
-FIKSI = ("pendengar-terakhir", "telepon-masuk")  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
+KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4, "pendengar-terakhir": 2.2, "telepon-masuk": 2.2, "belum-terjawab": 2.3,
+                "satu-kasus": 2.1}  # DNA 13 Des: Ratih 2,0-2,4 kata/dtk + jeda sebelum kata kunci
+HOROR = ("pendengar-terakhir", "telepon-masuk", "belum-terjawab", "satu-kasus")
+FIKSI = ("pendengar-terakhir", "telepon-masuk", "satu-kasus")  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
 CELAH_MAKS_DTK = 18  # video viral: masalah/celah baru tiap 8-18 dtk
 DURASI_MAKS_DTK = 58     # 29 Nov: pemenang 0:53-1:00
 TEMPO_MIN = 2.2          # kata/dtk; T-07 2,0 kata/dtk terasa lambat/ngantuk, pemenang ±2,3-2,4
@@ -26,7 +29,16 @@ FORMAT = {
     "pendengar-terakhir": {"kata": (150, 260), "nama": "PENDENGAR TERAKHIR (fiksi bersambung)"},
     "telepon-masuk": {"kata": (150, 260), "nama": "TELEPON MASUK (kiriman penonton)"},
     "belum-terjawab": {"kata": (100, 180), "nama": "BELUM TERJAWAB (misteri nyata)"},
+    # DNA 13 Des: bagian 70-90 dtk. Pemenang niche: Kelir Malam bagian 73-86 dtk; contoh Kasus 01 = 126 kata ±68 dtk
+    "satu-kasus": {"kata": (120, 220), "nama": "SATU MALAM, SATU KASUS (DNA 13 Des)"},
 }
+# ---- DNA 13 Des (format satu-kasus) ----
+KASUS_CELAH_DTK = 10      # kata belokan / pergantian suara paling lambat tiap 10 dtk
+KASUS_DURASI_MAKS = 90
+KASUS_TEMPO = (1.7, 2.6)  # kata/dtk video jadi (Ratih 2,0-2,4 + jeda & kartu tanpa suara)
+PANTANGAN = r"\b(jangan|pantang|pamali|tidak boleh|nggak boleh|gak boleh|ndak boleh|dilarang|kalau|kalo|satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh|sebelas|belas|puluh|ratus|ribu)\b|\d"
+MASA_LALU = r"\b(semalam|tadi|kemarin|dulu|dahulu|biasanya|ceritanya|waktu itu|sejak|konon|suatu hari|suatu malam|pada suatu)\b"
+POTRET = ("ratih", "dodi", "nek", "upik", "lebar", "lampustudio", "onairlampu", "putarsiar", "pemancar", "rencanasiar", "jam", "jam12", "jam14", "akhir")
 
 
 def kalimat(teks):
@@ -35,6 +47,89 @@ def kalimat(teks):
 
 def kata(t):
     return re.findall(r"[\w'’-]+", t)
+
+
+def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_nyata, cek, tunda):
+    """DNA 13 Des (Bos): gerbang S1-S11 format satu-kasus. Sumber: dokumen DNA §Gerbang mutu baru."""
+    produksi = (f / "final.mp4").exists()
+    def perlu(path, kode):
+        if path.exists(): return True
+        if produksi: cek(kode, False, f"{path.name} tidak ada")
+        else: tunda.append((kode, f"menunggu {path.name} (tahap produksi)"))
+        return False
+    K = n.get("kasus") or {}
+    k1 = ks[0] if ks else ""
+    bagian = int(K.get("bagian") or 1)
+    cek("S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)", re.search(PANTANGAN, k1.lower()) and len(kata(k1)) <= 12, f"\"{k1}\"")
+    # S2: 10 dtk pertama tanpa latar/masa lalu. Bagian 2 dst.: kalimat rekap pertama boleh ("Kemarin Salma memeluk ...")
+    mulai = len(kata(k1)) if bagian > 1 else 0
+    jendela = " ".join(w[mulai:int(10 * kpd)]).lower()
+    ml = re.findall(MASA_LALU, jendela)
+    cek(f"S2 detik 0-10 tanpa latar & masa lalu{' (setelah kalimat rekap)' if bagian > 1 else ''}", not ml, f"{ml[:4]}" if ml else "ok")
+    # S3: Ratih satu-satunya narator; maks 2 suara lain, masing-masing maks 2 baris
+    konf = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data/suara_tokoh.json").read_text(encoding="utf-8"))
+    alias = sorted(konf["alias"].items(), key=lambda x: -len(x[0]))
+    hitung, baris_ = {}, {}
+    for b in [b for b in tsuara.splitlines() if b.strip()]:
+        siapa, isi = konf["bawaan"], b.strip()
+        for a, kode in alias:
+            m = re.match(rf"\s*{re.escape(a)}\s*:\s*(.*)", b, re.I)
+            if m: siapa, isi = kode, m.group(1); break
+        hitung[siapa] = hitung.get(siapa, 0) + len(kata(re.sub(r"\[[^\]]*\]", "", isi)))
+        baris_[siapa] = baris_.get(siapa, 0) + 1
+    semua = sum(hitung.values()) or 1
+    lain = {k: v for k, v in baris_.items() if k != "ratih"}
+    porsi = hitung.get("ratih", 0) / semua
+    cek("S3 Ratih >= 80% kata; maks 2 suara lain x 2 baris", tsuara and porsi >= .8 and len(lain) <= 2 and all(v <= 2 for v in lain.values()),
+        f"Ratih {porsi:.0%}; suara lain {lain or '-'}" if tsuara else "naskah_suara.txt belum ada")
+    # S7-S10 dari naskah.json
+    pk = K.get("pemicu_komentar") or []
+    cek("S7 minimal 3 pemicu komentar tercatat (kasus.pemicu_komentar)", len(pk) >= 3, f"{len(pk)}: {pk[:3]}")
+    dtk = [a.get("dtk") for a in adegan]
+    rencana = all(isinstance(x, (list, tuple)) and len(x) == 2 for x in dtk) and bool(dtk)
+    dur = durasi_nyata or (float(dtk[-1][1]) if rencana else total / kpd)
+    dj = (K.get("detail_janggal") or {})
+    pos = float(dj.get("detik", -1)) / dur if dur else -1
+    cek("S8 detail janggal tercatat di 35-65% durasi", dj.get("deskripsi") and .35 <= pos <= .65, f"detik {dj.get('detik')} = {pos:.0%} dari {dur:.0f} dtk")
+    it = [i for i, a in enumerate(adegan) if a.get("twist")]
+    if not it:
+        cek("S9 twist ditandai (adegan \"twist\": true)", False, "tidak ada adegan twist")
+    else:
+        i = it[0]
+        if rencana:
+            awal, ekor = float(dtk[i][0]) / float(dtk[-1][1]), float(dtk[-1][1]) - float(dtk[i][1])
+            bukti = f"twist mulai detik {dtk[i][0]} ({awal:.0%}), ekor {ekor:.1f} dtk (rencana dtk adegan)"
+        else:
+            sebelum = sum(len(kata(t)) for _, t in narasi_semua[:i]); sesudah = sum(len(kata(t)) for _, t in narasi_semua[i + 1:])
+            awal, ekor = sebelum / max(total, 1), sesudah / kpd
+            bukti = f"twist di kata ke-{sebelum} ({awal:.0%}), ekor ±{ekor:.1f} dtk (perkiraan dari jumlah kata)"
+        cek("S9 twist setelah 70% dan ekor <= 8 dtk", awal >= .70 and ekor <= 8, bukti)
+    total_bagian = int(K.get("total_bagian") or 1)
+    if bagian < total_bagian:
+        bb = (K.get("bagian_berikut") or "").strip()
+        cek("S10 kartu akhir menyebut judul bagian berikutnya (2-6 kata)", 2 <= len(kata(bb)) <= 6, f"\"{bb}\"")
+    # S4-S6 dari linimasa.json (dibuat Kiki di tahap produksi)
+    lp = f / "linimasa.json"
+    if perlu(lp, "S4-S6 linimasa DNA"):
+        L = json.loads(lp.read_text(encoding="utf-8"))
+        bs = L.get("baris") or [{}]
+        A0 = (bs[0].get("sisip") or [bs[0]])[0]
+        nama0 = str(A0.get("adegan", ""))
+        potret = nama0 in POTRET or nama0.startswith(("ratih", "dodi", "nek", "upik"))
+        ancaman = (bs[0].get("ancaman") or A0.get("ancaman") or "").strip()
+        cek("S4 adegan pertama = ancaman (bukan potret/studio, bergerak, kolom \"ancaman\" diisi)",
+            nama0 and not potret and A0.get("gerak", "dorong") != "diam" and ancaman, f"adegan \"{nama0}\", gerak {A0.get('gerak', 'dorong')}, ancaman \"{ancaman[:50]}\"")
+        cepat = [L.get("cepat", 1.0)] + [b.get("cepat") for b in bs if b.get("cepat") is not None]
+        cek("S5 kecepatan audio <= 1,05 (suara bercerita, bukan dipercepat)", max(cepat) <= 1.05, f"cepat maks {max(cepat)}")
+        lab = L.get("label", ""); ja = L.get("judul_awal") or {}
+        ok6 = ("bagian" not in lab.lower() and (not lab or L.get("label_mulai", 0) >= 3) and 2 <= len(kata(ja.get("teks", ""))) <= 4
+               and ja.get("sampai", 3) <= 3.5 and L.get("gaya_sub") == "dna")
+        cek("S6 tampilan DNA: label tanpa \"Bagian\" muncul >= detik 3, judul 2-4 kata di detik 0-3, teks bawah gaya dna",
+            ok6, f"label \"{lab}\" mulai {L.get('label_mulai', 0)} dtk; judul \"{ja.get('teks', '')}\" s.d. {ja.get('sampai', 3)} dtk; gaya_sub {L.get('gaya_sub', '-')}")
+    # S11: deskripsi memuat "Cerita fiksi" (paket unggah dibuat Rudi di tahap review)
+    pu = next((x for x in (f / "paket_unggah.md", f / "seo.md") if x.exists()), f / "paket_unggah.md")
+    if perlu(pu, "S11 deskripsi \"Cerita fiksi\""):
+        cek("S11 deskripsi memuat \"Cerita fiksi\"", "cerita fiksi" in pu.read_text(encoding="utf-8").lower(), pu.name)
 
 
 def main(folder):
@@ -48,6 +143,7 @@ def main(folder):
         print("Video panjang: resep Shorts tidak berlaku."); return 0
     fmt = n.get("format_resep") or status.get("format_resep")
     hasil = []
+    tunda = []  # gerbang yang menunggu berkas tahap produksi (linimasa.json / paket unggah)
 
     def cek(kode, ok, bukti):
         hasil.append((kode, bool(ok), bukti))
@@ -74,6 +170,12 @@ def main(folder):
     cek("U11 angka maks 3", len(angka) <= 3, f"{len(angka)} angka: {angka[:6]}")
     # U6: celah baru paling lambat tiap 18 dtk (kecepatan bicara per format)
     posisi = [i for i, x in enumerate(w) if x.lower().strip(",") in BELOKAN]
+    # "..." ada di BELOKAN tapi kata() membuang titik, jadi jeda menggantung tidak pernah terhitung (perbaikan 13 Des)
+    n_kata = 0
+    for tok in re.findall(r"[\w'’-]+|\.\.\.|…", narasi):
+        if tok in ("...", "…"): posisi.append(n_kata)
+        else: n_kata += 1
+    posisi = sorted(set(posisi))
     if fmt in HOROR:  # horor: pergantian pembicara juga celah baru
         i0, prev = 0, None
         for p_, t_ in narasi_semua:
@@ -82,7 +184,8 @@ def main(folder):
         posisi = sorted(set(posisi))
     titik = [0] + posisi + [total]
     jarak = max((b - a for a, b in zip(titik, titik[1:])), default=total)
-    cek(f"U6 celah baru tiap <= {CELAH_MAKS_DTK} dtk", jarak / kpd <= CELAH_MAKS_DTK, f"jarak terpanjang {jarak} kata (±{jarak / kpd:.0f} dtk), {len(posisi)} belokan")
+    celah = KASUS_CELAH_DTK if fmt == "satu-kasus" else CELAH_MAKS_DTK
+    cek(f"U6 celah baru tiap <= {celah} dtk", jarak / kpd <= celah, f"jarak terpanjang {jarak} kata (±{jarak / kpd:.0f} dtk), {len(posisi)} belokan")
     # 29 Nov (keluhan Bos: ambigu & bikin ngantuk)
     ragu = re.findall(RAGU, narasi.lower()) if fmt not in FIKSI else []
     cek("J1 kata ragu maks 2 (jawaban harus tegas)", len(ragu) <= 2, f"{len(ragu)}: {ragu[:6]}")
@@ -98,12 +201,18 @@ def main(folder):
     aud = sorted(glob.glob(str(f / "audio" / "*.mp3")) + glob.glob(str(f / "audio" / "*.wav")), key=lambda x: pathlib.Path(x).stat().st_size)
     vid = f / "final.mp4"
     sumber = str(vid) if vid.exists() else (aud[-1] if aud else None)
+    durasi_nyata = None
     if sumber:
         try:
             d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", sumber], capture_output=True, text=True).stdout.strip())
-            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else 120 if fmt in HOROR else DURASI_MAKS_DTK
+            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else KASUS_DURASI_MAKS if fmt == "satu-kasus" else 120 if fmt in HOROR else DURASI_MAKS_DTK
             cek(f"D1 durasi <= {batas} dtk", d <= batas, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
-            cek(f"D2 tempo >= {TEMPO_MIN} kata/dtk", total / d >= TEMPO_MIN, f"{total / d:.2f} kata/dtk")
+            if fmt == "satu-kasus":  # DNA 13 Des: pelan & jelas, bukan secepat mungkin (pemenang niche 1,3-2,2 kata/dtk)
+                lo_, hi_ = KASUS_TEMPO
+                cek(f"D2 tempo {lo_}-{hi_} kata/dtk", lo_ <= total / d <= hi_, f"{total / d:.2f} kata/dtk")
+            else:
+                cek(f"D2 tempo >= {TEMPO_MIN} kata/dtk", total / d >= TEMPO_MIN, f"{total / d:.2f} kata/dtk")
+            durasi_nyata = d
         except Exception as e:
             cek("D1 durasi terbaca", False, str(e)[:60])
     layar0 = (adegan[0].get("teks_layar") or "") if adegan else ""
@@ -158,6 +267,8 @@ def main(folder):
             cek("H5 easter egg ditanam & dicatat (naskah.json easter_egg.tanam)", bool(ee.get("tanam")), f"tanam {ee.get('tanam')}, bayar {ee.get('bayar')}")
         if fmt == "telepon-masuk":
             cek("H7 izin penelepon tercatat (status.json izin_penelepon: true)", status.get("izin_penelepon") is True, str(status.get("izin_penelepon")))
+        if fmt == "satu-kasus":
+            gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_nyata, cek, tunda)
 
     # Klaim: setiap fakta di naskah menunjuk ke tabel klaim riset.md yang terverifikasi (28 Nov, dari paket skill ChatGPT)
     riset = f / "riset.md"
@@ -188,7 +299,9 @@ def main(folder):
     gagal = [h for h in hasil if not h[1]]
     for kode, ok, bukti in hasil:
         print(f"{'LULUS' if ok else 'GAGAL'}  {kode}  — {bukti}")
-    print("\nHASIL:", "LULUS" if not gagal else f"GAGAL ({len(gagal)} batas)")
+    for kode, bukti in tunda:
+        print(f"TUNDA  {kode}  — {bukti}")
+    print("\nHASIL:", ("LULUS" if not gagal else f"GAGAL ({len(gagal)} batas)") + (f" · {len(tunda)} gerbang menunggu tahap produksi" if tunda else ""))
     print("Cek manual Ken/Kiki: U1 frame 0 beraksi, U4 satu cerita, U5 peragaan persis, U7 teks tidak menutupi, U9, U12, T1-T3, R1.")
     return 0 if not gagal else 1
 

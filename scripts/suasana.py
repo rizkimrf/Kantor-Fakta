@@ -25,11 +25,15 @@ PRESET = {
     "telepon-masuk": {"ruang": -32, "hujan": None, "jam": None, "dengung": -42, "angin": -31, "jangkrik": -33, "kodok": -34,
                       "drone": -34, "derit": -31, "guntur": None, "desis_radio": -46, "ronda": -30},
     # penelusuran: ruangan sepi, detak jam lebih jelas, drone rendah menekan, denyut pelan
+    # DNA 13 Des "Satu Malam, Satu Kasus": malam di tempat kejadian (kampung/sungai): angin, jangkrik, kodok, dengung rendah, ronda jauh
+    "satu-kasus": {"ruang": -33, "hujan": None, "jam": None, "dengung": -42, "angin": -30, "jangkrik": -32, "kodok": -34,
+                   "drone": -31, "derit": -31, "guntur": None, "desis_radio": -50, "ronda": -31},
     "belum-terjawab": {"ruang": -31, "hujan": None, "jam": -28, "dengung": -38, "angin": -34, "jangkrik": None, "kodok": None,
                        "drone": -29, "derit": None, "guntur": None, "desis_radio": -48, "denyut": -30},
 }
 # posisi tokoh di panggung stereo (-1 kiri .. 1 kanan) — penonton duduk di tengah, di antara mereka
-POSISI = {"ratih": -0.12, "dodi": 0.30, "nek": -0.35, "upik": 0.40, "penelepon": 0.0, "narator": 0.0}
+POSISI = {"ratih": -0.12, "dodi": 0.30, "nek": -0.35, "upik": 0.40, "penelepon": 0.0, "narator": 0.0,
+          "tamu_anak": 0.35, "tamu_tua": -0.32, "tamu_pria": 0.28}
 
 
 def db(x): return 10 ** (x / 20)

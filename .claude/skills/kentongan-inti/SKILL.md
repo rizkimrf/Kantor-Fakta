@@ -1,6 +1,6 @@
 ---
 name: kentongan-inti
-description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
+description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. DNA 13 Des (format satu-kasus) di bagian paling atas mengalahkan aturan lain yang bertentangan. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
 ---
 
 # Radio Kentongan — 1 halaman yang wajib diingat semua orang
@@ -9,6 +9,31 @@ Channel Ternyata Begitu sudah diganti total. **Tebe & Nadia tidak dipakai lagi d
 
 **Dunia:** radio komunitas kecil 101,3 FM di gedung bekas kantor pos, ujung pasar sebuah kota kecil. Siaran 23.00–02.00. Jam studio selalu macet di **01.13**. Semua cerita **berlatar Indonesia** (Bos 5 Des).
 **Tagline:** "Masih ada yang belum tidur?"
+
+## DNA 13 DES — "SATU MALAM, SATU KASUS" (Bos 13 Des — mengalahkan semua aturan di bawah yang bertentangan)
+Dokumen riset & cetak biru: https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw · contoh naskah emas: `contoh/kasus-01-jangan-bersiul/` · gerbang otomatis: `scripts/cek_standar.py` S1–S11 (`format_resep: "satu-kasus"`) · kolom linimasa baru: `studio-aset/cetakan-horor/README.md` §DNA 13 Des.
+Dasar: YouTube "tetap menonton" 39%, skip Instagram 30–42%, komentar Instagram 0 (13 Des). Penonton pergi di detik 2–10 karena pembuka berisi latar, tiga suara, dan label "Bagian". Pemenang niche (Kelir Malam, Peta Hantu, Kacaurus, Dalang Senja) membuka dengan satu pantangan dan bahaya yang sudah terlihat.
+**Cakupan.** Semua aturan bagian ini berlaku penuh untuk `satu-kasus`. Telepon Masuk dan Belum Terjawab (mis. BT-01) memakai aturan pembukanya: ancaman atau keganjilan terlihat sejak frame 0, kalimat 1 ≤ 12 kata tanpa latar, tanpa label seri di detik 0–3 (`judul_awal`, `label_mulai: 3`), `gaya_sub: "dna"`, `cepat` ≤ 1,05, ekor ≤ 8 dtk; susunan pencerita mengikuti playlist masing-masing.
+
+**Format.** Satu kasus = satu pantangan yang memang dipercaya orang (min. 1 sumber di `kasus.sumber_pantangan`) + satu tempat nyata di Indonesia + satu tokoh biasa (penjaga warung, ojol, santri, anak kos, nelayan, perawat jaga malam) + satu makhluk tanpa nama + satu aturan kedua yang bisa gagal. 2–3 bagian @ 70–90 dtk (120–220 kata), terbit dalam 24–48 jam; "kasus lengkap" 3–6 mnt sesudah bagian terakhir. ±1 dari 3 kasus berlatar Banjar/Kalimantan Selatan. Cerita fiksi: deskripsi memuat "Cerita fiksi. Semua tokoh dan kejadian rekaan." `naskah.json` wajib punya objek `kasus` {nomor, bagian, total_bagian, judul, bagian_berikut, tempat, pantangan, sumber_pantangan, makhluk, aturan_kedua, pemicu_komentar[], detail_janggal{detik, deskripsi}} dan `adegan[].dtk` [mulai, selesai], satu adegan `"twist": true`.
+
+**Tujuh ketukan bagian 1 (±75 dtk)**
+| Detik | Tugas | Aturan keras |
+|---|---|---|
+| 0–1,5 | Hentikan jempol | Ancaman/benda terlarang sudah di layar dan bergerak; judul 2–4 kata; 3 ketukan kentongan lalu hening; Ratih masuk ≤ 0,3 dtk; kalimat 1 = pantangan + tempat, atau keanehan + angka, ≤ 12 kata. Dilarang potret tokoh, logo, label "Bagian", kata semalam/tadi/kemarin/dulu. |
+| 1,5–4 | Akibat | Kalimat 2: apa yang terjadi pada pelanggar. Masih tanpa latar. |
+| 4–10 | Korban malam ini | Kala kini: siapa, di mana, pantangan sedang mendekat. Di detik 10 penonton tahu siapa, di mana, apa bahayanya. Kode kasus muncul setelah detik 3. |
+| 10–25 | Aturan kedua | Pesan orang tua yang spesifik dan bisa gagal + benda simbol sebagai meteran nyawa (pelita, garam, kentongan); boleh 1 baris suara tamu berlogat daerah. |
+| 25–45 | Eskalasi 1-2-3 | Ancaman mendekat tiap 4–6 dtk; detail janggal ditanam (sasaran 40–60% durasi, gerbang menerima 35–65%; terlihat ≥ 0,5 dtk; tidak pernah disebut narasi); kata belokan tiap ≤ 10 dtk. |
+| 45–65 | Pelanggaran & twist | Hening 0,5 dtk lalu satu hantaman; makhluk terlihat sebagian 0,5–1 dtk; twist setelah 70% durasi mengubah arti kalimat pertama. Hantu menakutkan, tidak lucu. |
+| 65–75 | Ekor ≤ 8 dtk | Kartu "BERSAMBUNG · BAGIAN 2: (judul)" atau penutup kasus; kode kentongan tanpa penjelasan; "Seratus satu koma tiga. Masih ada yang belum tidur?" + ON AIR. Tanpa ajakan apa pun. |
+Bagian 2 dst. dibuka satu kalimat rekap yang sekaligus hook ("Kemarin Salma memeluk sesuatu yang bukan adiknya. Malam ini, sesuatu itu memanggil namanya dari dalam kelambu."), lalu aturan yang sama.
+
+**Suara.** Ratih satu-satunya narator (≥ 80% kata), 2,0–2,4 kata/dtk, `cepat` 1,0 (maks 1,05; bukan 1,25), jeda pendek sebelum kata kunci: bercerita, bukan membaca. Maks 2 suara lain × 2 baris pendek; tokoh kasus memakai `TAMU ANAK:` / `TAMU TUA:` / `TAMU PRIA:` + `nama_tamu` di linimasa. Dodi, Nek Ijah, Upik, dan Penelepon tidak masuk kasus (paling banyak sisipan studio 2 dtk di akhir). Bisik hanya 1–2 baris pendek. Latar `playlist: "satu-kasus"`; tanpa musik berlirik atau lagu tren.
+**Visual.** Tiap gambar bergerak (dorong, geser, kedip lampu, kabut), tidak ada gambar diam > 2,5 dtk; tiap gambar menjawab "di mana bahayanya?" (siluet, mata, bayangan, celah pintu); satu sumber cahaya + vinyet; hangat berubah dingin saat yang gaib datang. `gaya_sub: "dna"`, `judul_awal` 0–3 dtk, label "101,3 • KASUS 01 • MARTAPURA" dengan `label_mulai: 3`, `baris[0].ancaman` diisi. Studio dan ON AIR pindah ke akhir; jam 01.13 boleh muncul sebagai telur kecil di latar kasus. Kolom `visual` diawali: *flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain*.
+**Pemicu komentar tanpa diminta (≥ 3, dicatat di `kasus.pemicu_komentar`).** Tokoh pelanggar · keputusan yang bisa didebat · makhluk belum dinamai · detail janggal · kalimat ikonik yang mudah dikutip · logat & nama tempat · benda sehari-hari · kode kentongan di akhir (arti jumlah ketukan beda antar daerah).
+**Rasa tidak mau ketinggalan.** Bagian 1 selalu berdiri sendiri; kartu akhir menyebut judul bagian berikutnya; kasus lengkap terbit sesudah bagian terakhir; benang besar (Penelepon 01.13, kursi penyiar) hanya sisipan 2 dtk di akhir sebagian kasus. Komentar tersemat tetap kalimat Ratih di dalam dunia radio.
+**Ditimpa oleh DNA ini:** detik 0 wajah tokoh atau jam (§FORMAT CERITA, Rubrik no. 2, §Visual), label seri "PENDENGAR TERAKHIR · BAGIAN x", "paling banyak 3 suara", durasi 60–95 dtk & 150–260 kata, `cepat` 1,25, "lampu ON AIR di pembuka". Rubrik 10/10 tetap dipakai dengan arti baru: no. 2 = ancaman terlihat sejak frame 0; no. 5 = Ratih satu-satunya narator.
 
 ## Tokoh tetap (set B "Kampung Hangat", dipilih Bos 5 Des) — gambar `studio-aset/tokoh-kentongan-alt.js` → `TOKOH_ALT.B.*`
 | Kode suara | Tokoh | Peran | Ciri tetap | Rahasia (dibuka pelan di Pendengar Terakhir) |

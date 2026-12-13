@@ -1,0 +1,175 @@
+{
+ "format_resep": "satu-kasus",
+ "judul": "Jangan bersiul kalau siulanmu sudah dibalas",
+ "latar": "Warung lanting di Sungai Martapura, Kalimantan Selatan",
+ "kasus": {
+  "nomor": 1,
+  "bagian": 1,
+  "total_bagian": 2,
+  "judul": "Jangan Bersiul",
+  "bagian_berikut": "Yang Dipeluk Salma",
+  "tempat": "Warung lanting (rumah apung) di Sungai Martapura, Kalimantan Selatan",
+  "pantangan": "Bersiul malam hari dipercaya memanggil roh dan setan.",
+  "sumber_pantangan": [
+   "https://id.theasianparent.com/aa000370-mitos-bersiul-di-malam-hari"
+  ],
+  "makhluk": "Belum dinamai di bagian 1.",
+  "aturan_kedua": "Kalau siulan sudah dibalas, matikan pelita dan jangan bersiul lagi sampai subuh.",
+  "pemicu_komentar": [
+   "Udin yang terus bersiul (tokoh pelanggar)",
+   "Meniup pelita: keputusan yang bisa didebat",
+   "Makhluk tanpa nama",
+   "Udin asli tidur di pojok pada detik 33 (detail janggal)",
+   "Kalimat ikonik: 'yang dipanggil selalu membalas'",
+   "Warung lanting di Sungai Martapura (tempat & logat)",
+   "Dua ketukan kentongan yang tidak dijelaskan"
+  ],
+  "detail_janggal": {
+   "detik": 33,
+   "deskripsi": "Bidikan lebar warung 33-34,5 dtk: di pojok ada anak tidur berselimut sarung, tidak pernah disebut narasi."
+  },
+  "pembuka_bagian_berikut": "Kemarin Salma memeluk sesuatu yang bukan adiknya. Malam ini, sesuatu itu memanggil namanya dari dalam kelambu."
+ },
+ "catatan": "CONTOH EMAS DNA 13 Des (dokumen https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw). Cerita fiksi; pantangannya kepercayaan nyata. Belum diproduksi: adegan kasus01_* harus dibuat Kiki di cetakan.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3
+   ],
+   "teks_layar": "JANGAN BERSIUL",
+   "narasi": "Di kampung kami, jangan bersiul malam-malam.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, a floating stilt shop-house (rumah lanting) on a black river, one oil lamp burning inside; on the far jetty a pole-tall silhouette stands perfectly still; slow push-in",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    3,
+    6.5
+   ],
+   "narasi": "Siulan itu memanggil. Dan yang dipanggil... selalu membalas.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, the silhouette slowly tilts its head; a line of ripples starts moving across the water toward the lanting",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    6.5,
+    11
+   ],
+   "narasi": "Malam ini Salma jaga warung lanting ayahnya di Sungai Martapura.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, Salma (17, plain headscarf, sweater) behind the small shop counter of the floating shop, lamp light on her face, river darkness behind the open shutter",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    11,
+    14.5
+   ],
+   "narasi": "Adiknya, Udin, bersiul sambil menghitung uang receh.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, Udin (10, sarong over shoulders) sits on a wooden crate counting coins into a tin, lips pursed, whistling",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.5,
+    21
+   ],
+   "narasi": "Lalu dari seberang sungai... ada yang membalas. Nadanya sama persis.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, the dark opposite riverbank, camera slowly pushes in; nothing visible, only mist moving on the water",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    21,
+    23.5
+   ],
+   "narasi": "Salma langsung ingat pesan Nenek.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, warm flashback: an old woman's wrinkled hand holding Salma's hand next to an oil lamp",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    23.5,
+    28
+   ],
+   "pembicara": "tamu_tua",
+   "narasi": "Kalau sudah dibalas, matikan pelita. Jangan bersiul lagi sampai subuh.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, warm flashback close-up: the grandmother's serious face, the oil lamp between them"
+  },
+  {
+   "dtk": [
+    28,
+    30.5
+   ],
+   "narasi": "Salma meniup pelita. Gelap.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, close-up: Salma blows out the oil lamp; the whole palette drops from warm orange to cold blue",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    30.5,
+    33
+   ],
+   "pembicara": "tamu_anak",
+   "narasi": "Kak, aku nggak bersiul lagi kok.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, cold blue: Udin hugging his knees in the dark, only his eyes catching moonlight"
+  },
+  {
+   "dtk": [
+    33,
+    38
+   ],
+   "narasi": "Tapi siulan itu datang lagi. Kali ini dari atap seng.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, zinc roof seen from below, beaded with dew, a sheet dents slowly as if something crawls across it. ODD DETAIL 33-34.5 s: one wide shot of the shop where, in the corner, a child sleeps under a sarong (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    38,
+    48
+   ],
+   "narasi": "Tiga nada. Pelan. Dekat sekali. Salma menutup mulut adiknya dengan tangan. Siulan ketiga terdengar... tepat di sebelah telinganya.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, Salma presses her palm over the boy's mouth, holding her breath; extreme close-up on her ear, the dark beside it",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    48,
+    52
+   ],
+   "jeda": true,
+   "narasi": "Bibir Udin di balik tangannya... sedang bersiul.",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, 0.5 s silence, then close-up: above Salma's hand, eyes that are not a child's eyes, visible 0.8 s, one heavy impact",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    52,
+    60.5
+   ],
+   "twist": true,
+   "narasi": "Padahal Udin dari tadi tidur. Di pojok, berselimut sarung. Lalu siapa yang dari tadi dipeluk Salma?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, hard cut to the corner: the real Udin asleep under the sarong (pays off the 33 s detail); back on Salma: the figure in her arms slowly turns its head",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    60.5,
+    64
+   ],
+   "teks_layar": "BERSAMBUNG · BAGIAN 2: YANG DIPELUK SALMA",
+   "narasi": "",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, black card with the next part title; two distant kentongan knocks, unexplained",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    64,
+    68
+   ],
+   "narasi": "Seratus satu koma tiga. Masih ada yang belum tidur?",
+   "visual": "flat 2D cartoon, thick outlines, dark teal night, single warm light source, dark vignette, film grain, back to the opening image: the river and the silhouette on the jetty, now one step closer; ON AIR stinger with the studio clock at 01.13",
+   "pembicara": "ratih"
+  }
+ ]
+}

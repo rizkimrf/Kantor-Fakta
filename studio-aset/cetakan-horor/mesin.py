@@ -164,30 +164,41 @@ for b in baris:
             x = r / ref; mulut[f] = {"s": b["siapa"], "v": 2 if x > .62 else 1 if x > .28 else 0, "a": round(float(min(1.2, x)), 3)}
 
 # ---------- 4. subtitle per tokoh ----------
-WARNA = {"ratih": "#E8913A", "dodi": "#8FC4E8", "nek": "#9FD27E", "upik": "#FF6B7A", "penelepon": "#D7263D", "narator": "#EDE6D6"}
-NAMA = {"ratih": "KAK RATIH", "dodi": "DODI", "nek": "NEK IJAH", "upik": "UPIK", "penelepon": "PENELEPON", "narator": ""}
+WARNA = {"ratih": "#E8913A", "dodi": "#8FC4E8", "nek": "#9FD27E", "upik": "#FF6B7A", "penelepon": "#D7263D", "narator": "#EDE6D6",
+         "tamu_anak": "#F2C14E", "tamu_tua": "#C9B6E4", "tamu_pria": "#7FD1C7"}
+NAMA = {"ratih": "KAK RATIH", "dodi": "DODI", "nek": "NEK IJAH", "upik": "UPIK", "penelepon": "PENELEPON", "narator": "",
+        "tamu_anak": "TAMU", "tamu_tua": "TAMU", "tamu_pria": "TAMU"}
+# DNA 13 Des (format satu-kasus): tokoh tamu memakai nama dari linimasa "nama_tamu", mis. {"tamu_tua": "NENEK"};
+# "gaya_sub": "dna" = teks bawah satu baris tanpa karaoke, label nama hanya saat suara selain Ratih bicara.
+NAMA.update({k: v.upper() for k, v in LIN.get("nama_tamu", {}).items()})
+DNA_SUB = LIN.get("gaya_sub") == "dna"
+if DNA_SUB: NAMA["ratih"] = ""
 CAP = []
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     gaya = L.get("gaya", "telp" if b["siapa"] == "penelepon" else "")
     # potong subtitle panjang jadi beberapa kotak per kalimat (maks ±9 kata) supaya terbaca jelas
     # 10 Des (QC Dimas PT-03 v2): juga batasi panjang huruf (maks 2 baris di kotak 972 px) — baris ke-3 masuk area UI Shorts
-    MAXH = LIN.get("sub_maks_huruf", 46)
+    # DNA: satu baris (±26 huruf, maks 6 kata) dipotong di koma/titik; kalimat hook (baris pertama) tetap utuh maks 2 baris
+    satu_baris = DNA_SUB and k > 0
+    MAXH = LIN.get("sub_maks_huruf", 26 if satu_baris else 46)
+    MAXK = 6 if satu_baris else 9
     potong, cur = [], []
     for i_, w in enumerate(b["kata"]):
         if cur and len(" ".join(b["kata"][x] for x in cur + [i_])) > MAXH: potong.append(cur); cur = []
         cur.append(i_)
-        if (re.search(r"[.?!…]$", w) and len(cur) >= 3) or len(cur) >= 9: potong.append(cur); cur = []
+        if (re.search(r"[.?!…]$", w) and len(cur) >= 3) or len(cur) >= MAXK or (satu_baris and w.endswith(",") and len(cur) >= 3):
+            potong.append(cur); cur = []
     if cur:
         if potong and len(cur) < 3 and len(" ".join(b["kata"][x] for x in potong[-1] + cur)) <= MAXH: potong[-1] += cur
         else: potong.append(cur)
-    kunci = set(L.get("kunci", []))
+    kunci = set() if DNA_SUB else set(L.get("kunci", []))
     for j, idx in enumerate(potong):
         a = b["mulai"] + b["kw"][idx[0]][0] - .08
         akhir = b["mulai"] + b["kw"][idx[-1]][1] + .25
         if j + 1 < len(potong): akhir = min(akhir, b["mulai"] + b["kw"][potong[j + 1][0]][0] - .1)
         CAP.append({"a": round(a, 3), "b": round(akhir, 3), "nama": NAMA[b["siapa"]], "warna": WARNA[b["siapa"]], "gaya": gaya,
                     "kata": [b["kata"][x] for x in idx], "kunci": [n for n, x in enumerate(idx) if x in kunci],
-                    "w": [round(b["mulai"] + b["kw"][x][0], 3) for x in idx]})
+                    "w": [round(a, 3)] * len(idx) if DNA_SUB else [round(b["mulai"] + b["kw"][x][0], 3) for x in idx]})
 for c, d in zip(CAP, CAP[1:]): c["b"] = min(c["b"], d["a"] - .02)
 
 # ---------- 5. audio: suara + suasana + SFX mencekam ----------
@@ -397,10 +408,11 @@ FONTS = (f"@font-face{{font-family:P;src:url({F(_font('Poppins-Bold.ttf'))})}}"
 # frame 0 tidak boleh kotak subtitle kosong (catatan QC Dimas B3–B8): kalimat pertama sudah tampil sejak frame 0
 if CAP and CAP[0]["a"] < .4:
     CAP[0]["a"] = -.15; CAP[0]["w"][0] = min(CAP[0]["w"][0], -.06)   # a < 0: kotak sudah penuh terlihat di frame 0
-    if LIN.get("hook_penuh"): CAP[0]["w"] = [min(x, -.06) for x in CAP[0]["w"]]   # M2-09: seluruh potongan kalimat pertama terbaca sejak frame 0
+    if LIN.get("hook_penuh") or DNA_SUB: CAP[0]["w"] = [min(x, -.06) for x in CAP[0]["w"]]   # M2-09: seluruh potongan kalimat pertama terbaca sejak frame 0
 DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg],
                    "statis": [round(float(x), 3) for x in statis], "kilat": [round(float(x), 3) for x in kilat],
-                   "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""})})
+                   "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""}),
+                   "label_mulai": LIN.get("label_mulai", 0), "judul_awal": LIN.get("judul_awal", {}), "gaya_sub": LIN.get("gaya_sub", "")})
 HTML = (SINI / "cetakan.html").read_text().replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + DATA + ";")
 (tmp / "p.html").write_text(HTML)
 (FOLDER / "_kerja").mkdir(exist_ok=True)

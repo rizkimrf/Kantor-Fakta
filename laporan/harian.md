@@ -1,3 +1,10 @@
+# DNA 13 Des — riset kompetitor & cetak biru detik 0 sampai akhir (Min 13 Des 2026, 22.46 WITA, Ken atas perintah Bos)
+Dokumen: https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw (diagnosis 20 tangkapan layar, 6 kompetitor, bedah per detik vidIQ, trik kreator & algoritma, cetak biru 7 ketukan, contoh Kasus 01, gerbang, target).
+- Dipasang: skill `kentongan-inti` §DNA 13 DES (paling atas, mengalahkan aturan lama yang bertentangan) · `cek_standar.py` format `satu-kasus` + gerbang S1–S11 (status TUNDA untuk berkas tahap produksi; "..." kini terhitung sebagai belokan U6) · mesin cetakan: `judul_awal` 0–3 dtk, `label_mulai`, `gaya_sub: "dna"`, `nama_tamu`, judul sampul otomatis muat · suara tamu `TAMU ANAK/TUA/PRIA` · latar `satu-kasus` · contoh emas `contoh/kasus-01-jangan-bersiul/` (lulus semua gerbang naskah) · bank `data/kasus.json`.
+- Uji: contoh emas LULUS (S4–S6 & S11 lulus dengan linimasa uji); 8 pelanggaran sengaja tertangkap semua; mesin dirender di /tmp tanpa error halaman. Hasil cek_standar video lama tidak berubah (M2-08/09 tetap hanya D2 seperti sebelumnya).
+- **Belum diputuskan Bos:** Kasus 01 sebagai pilot, jadwal Musim 2, nama komunitas, rotasi jam tayang. Selama belum ada keputusan: produksi Selasa hanya usulan yang sudah `disetujui` (BT-01, dipindah dari Senin) dengan aturan pembuka DNA (§DNA 13 DES · Cakupan); Kasus 01 TIDAK diproduksi; tidak ada bagian Pendengar Terakhir baru (tamat di II 9/9).
+- Usulan Ken mengubah jalur cadangan produksi di CLAUDE.md (usulan kasus otomatis berstatus disetujui) DIBLOKIR pemeriksaan keamanan otomatis karena menulis persetujuan atas nama Bos. CLAUDE.md tidak diubah; jalur itu hanya dipasang bila Bos memintanya sendiri.
+
 # Evaluasi besar — Min 13 Des 2026, 21.30 WITA (Ken, atas permintaan Bos)
 Dokumen: https://claude.ai/artifact/FLMyEaY1ceyasoftgBUokb
 - Perintah Bos: produksi Senin 14 Des DILEWATI; produksi jalan lagi Selasa 15 Des 09.47.

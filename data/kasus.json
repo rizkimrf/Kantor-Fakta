@@ -1,0 +1,45 @@
+{
+ "_catatan": "Bank kasus format satu-kasus (DNA 13 Des, dokumen https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw). Usulan diambil dari bank ini; produksi hanya setelah Bos menekan Produksi pada kartu usulannya di Kantor Visual. Pantangan harus kepercayaan yang memang ada (min. 1 sumber di sumber_pantangan); cerita fiksi. ±1 dari 3 kasus berlatar Banjar/Kalimantan Selatan. Kasus baru ditulis Laras (pantangan + sumber + tempat) dan Putri (naskah) sebelum bank habis.",
+ "kasus": [
+  {
+   "nomor": 1,
+   "judul": "Jangan Bersiul",
+   "total_bagian": 2,
+   "tempat": "Warung lanting (rumah apung) di Sungai Martapura, Kalimantan Selatan",
+   "pantangan": "Bersiul malam hari dipercaya memanggil roh dan setan.",
+   "sumber_pantangan": [
+    "https://id.theasianparent.com/aa000370-mitos-bersiul-di-malam-hari"
+   ],
+   "tokoh": {
+    "utama": "Salma, 17, menjaga warung lanting ayahnya",
+    "tamu": {
+     "tamu_anak": "Udin, 10, adik Salma",
+     "tamu_tua": "Nenek (kilas balik)"
+    }
+   },
+   "bagian": [
+    {
+     "bagian": 1,
+     "judul": "Jangan Bersiul",
+     "naskah": "contoh/kasus-01-jangan-bersiul",
+     "status": "naskah emas, lulus gerbang naskah cek_standar 13 Des; belum diproduksi (adegan kasus01_* belum ada)"
+    },
+    {
+     "bagian": 2,
+     "judul": "Yang Dipeluk Salma",
+     "status": "belum ditulis",
+     "pembuka": "Kemarin Salma memeluk sesuatu yang bukan adiknya. Malam ini, sesuatu itu memanggil namanya dari dalam kelambu.",
+     "rencana_ketukan": [
+      "0-10: rekap + hook (kalimat pembuka di atas); kelambu bergoyang padahal angin diam.",
+      "10-25: aturan kedua dari Nenek (TAMU TUA, kilas balik): 'Kalau namamu dipanggil dari gelap, jangan menyahut. Pukul kentongan sekali saja.'",
+      "25-45: panggilan 1-2-3 makin dekat; Udin tidur; Salma meraih kentongan di tiang lanting. Detail janggal: jumlah sandal di pintu bertambah satu.",
+      "45-65: pelanggaran: Udin setengah sadar menjawab 'Iya?'; hening, hantaman; Salma memukul kentongan sekali.",
+      "Twist (>70%): dari seberang sungai ada yang membalas dua ketukan. 'Di kampung kami, dua ketukan artinya ada yang dicuri.' Yang dicuri malam itu: suara Udin (dia membuka mulut, tidak ada bunyi).",
+      "Ekor <= 8 dtk: kasus selesai, kode kentongan, 'Seratus satu koma tiga. Masih ada yang belum tidur?' + ON AIR."
+     ],
+     "catatan": "Rencana usulan Ken untuk Putri; boleh diperbaiki selama lulus gerbang S1-S11 dan arti dua ketukan disebut sebagai kebiasaan kampung di cerita (arti ketukan berbeda antar daerah)."
+    }
+   ]
+  }
+ ]
+}
