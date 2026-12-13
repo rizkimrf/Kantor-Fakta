@@ -420,9 +420,12 @@ DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur
 HTML = (SINI / "cetakan.html").read_text().replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + DATA + ";")
 (tmp / "p.html").write_text(HTML)
 (FOLDER / "_kerja").mkdir(exist_ok=True)
-json.dump({"durasi": DUR, "baris": [{"siapa": b["siapa"], "t0": round(b["t0"], 2), "mulai": round(b["mulai"], 2), "t1": round(b["t1"], 2)} for b in baris],
-           "adegan": [{"n": s["n"], "a": round(s["a"], 2)} for s in seg_adegan], "sfx": [{"jenis": E["jenis"], "t": round(E["_t"], 2)} for E in LIN.get("sfx", [])]},
+json.dump({"durasi": DUR, "baris": [{"siapa": b["siapa"], "t0": round(b["t0"], 2), "mulai": round(b["mulai"], 2), "t1": round(b["t1"], 2),
+                                      "kw": [round(x[0], 2) for x in b["kw"]]} for b in baris],
+           "adegan": [{"n": s["n"], "a": round(s["a"], 2), "gerak": s["gerak"]} for s in seg_adegan], "sfx": [{"jenis": E["jenis"], "t": round(E["_t"], 2)} for E in LIN.get("sfx", [])]},
           open(FOLDER / "_kerja/linimasa_hasil.json", "w"), ensure_ascii=False, indent=1)
+if "--hitung-saja" in sys.argv:   # 14 Des: hanya hitung waktu bidikan (_kerja/linimasa_hasil.json) untuk scripts/pecah_bidikan.py
+    print("hitung-saja: _kerja/linimasa_hasil.json ditulis"); sys.exit(0)
 from playwright.sync_api import sync_playwright
 def _exe():
     """Chromium terpasang di lingkungan cloud (/opt/pw-browsers); di PC Bos pakai bawaan Playwright."""

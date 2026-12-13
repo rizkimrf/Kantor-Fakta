@@ -6,6 +6,13 @@ Kerjakan dari langkah pertama yang belum ✓. Tandai ✓ di file ini setiap sele
 Folder: PT-09 `2026-12-12_pt-09-laila-di-telepon` · M2-01…M2-09 (`2026-12-13_m2-01…` s/d `2026-12-17_m2-09…`).
 Versi lama (sudah disetujui Bos 10 Des) ada di git `e712ed1`. Rencana tiap video: `antrean/<folder>/susun_ulang.json`.
 
+## Temuan 02.00 (sebelum jeda)
+PT-09 & M2-01 render pertama: `cek_standar --suntingan` LULUS, tapi `cek_mulus` TIDAK LULUS "layar monoton > 3 dtk" (PT-09 di 6,5 / 21,5 / 61 dtk;
+M2-01 di 25 / 28 / 56 dtk + frame dobel 60,7 dtk) karena `cepat` 1,0 membuat bidikan > 3 dtk dengan `geser` pelan. Sampul gagal tipis:
+PT-09 C3 L 25,5 & C4 kontras 23,5; M2-01 C3 L 23,9. Perbaikan (putaran 2, tanpa kredit): `mesin.py --hitung-saja` → `scripts/pecah_bidikan.py`
+(potong tambahan di kata terdekat supaya bidikan ≤ 2,5 dtk) → `scripts/setel_sampul.py` (naikkan terang/kontras sampai C3/C4/C6 lulus, SEBELUM render
+karena bidikan pembuka memakai cahaya sampul) → render ulang. Skrip lanjut di bawah sudah memuat urutan ini bila skrip-skrip itu ada.
+
 ## Langkah
 1. [ ] **Render selesai semua.** `bash scripts/lanjut_render_14des.sh` (aman diulang; 2 pekerja; melewati yang sudah selesai dan yang masih dirender).
    Selesai = tabel akhir skrip menulis SELESAI untuk 10 folder. Log tiap video: `antrean/<folder>/_kerja/susun_log.txt`.
