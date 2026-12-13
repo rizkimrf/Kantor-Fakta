@@ -9,10 +9,11 @@ Dokumen DNA: https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw
 """
 import json, re, sys, pathlib
 
-KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4, "pendengar-terakhir": 2.2, "telepon-masuk": 2.2, "belum-terjawab": 2.3,
+KATA_PER_DTK = {"kamu-yang-bikin": 2.4, "katanya-ternyata": 2.4, "pendengar-terakhir": 2.2, "telepon-masuk": 2.1, "belum-terjawab": 2.1,
                 "satu-kasus": 2.1}  # DNA 13 Des: Ratih 2,0-2,4 kata/dtk + jeda sebelum kata kunci
 HOROR = ("pendengar-terakhir", "telepon-masuk", "belum-terjawab", "satu-kasus")
-FIKSI = ("pendengar-terakhir", "telepon-masuk", "satu-kasus")  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
+FIKSI = ("pendengar-terakhir", "telepon-masuk", "satu-kasus")
+DNA = ("satu-kasus", "telepon-masuk", "belum-terjawab")  # Bos 13 Des 22.53: DNA jadi format utama SEMUA serial  # diukur dari 3 video viral: 2,7 / 1,8 / 2,2 kata per dtk
 CELAH_MAKS_DTK = 18  # video viral: masalah/celah baru tiap 8-18 dtk
 DURASI_MAKS_DTK = 58     # 29 Nov: pemenang 0:53-1:00
 TEMPO_MIN = 2.2          # kata/dtk; T-07 2,0 kata/dtk terasa lambat/ngantuk, pemenang ±2,3-2,4
@@ -27,8 +28,8 @@ FORMAT = {
     "katanya-ternyata": {"kata": (105, 130), "nama": "B KATANYA vs TERNYATA"},
     # Bedah 10 video viral horor (Bos 5 Des): pemenang niche cerita 85-177 dtk -> cerita 150-260 kata (70-120 dtk)
     "pendengar-terakhir": {"kata": (150, 260), "nama": "PENDENGAR TERAKHIR (fiksi bersambung)"},
-    "telepon-masuk": {"kata": (150, 260), "nama": "TELEPON MASUK (kiriman penonton)"},
-    "belum-terjawab": {"kata": (100, 180), "nama": "BELUM TERJAWAB (misteri nyata)"},
+    "telepon-masuk": {"kata": (120, 220), "nama": "TELEPON MASUK (kiriman penonton, DNA 13 Des)"},
+    "belum-terjawab": {"kata": (120, 220), "nama": "BELUM TERJAWAB (misteri nyata, DNA 13 Des)"},
     # DNA 13 Des: bagian 70-90 dtk. Pemenang niche: Kelir Malam bagian 73-86 dtk; contoh Kasus 01 = 126 kata ±68 dtk
     "satu-kasus": {"kata": (120, 220), "nama": "SATU MALAM, SATU KASUS (DNA 13 Des)"},
 }
@@ -49,8 +50,8 @@ def kata(t):
     return re.findall(r"[\w'’-]+", t)
 
 
-def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_nyata, cek, tunda):
-    """DNA 13 Des (Bos): gerbang S1-S11 format satu-kasus. Sumber: dokumen DNA §Gerbang mutu baru."""
+def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_nyata, cek, tunda, fmt="satu-kasus"):
+    """DNA 13 Des (Bos): gerbang S1-S12 untuk semua serial DNA. Sumber: dokumen DNA §Gerbang mutu baru & §Audit suara."""
     produksi = (f / "final.mp4").exists()
     def perlu(path, kode):
         if path.exists(): return True
@@ -110,7 +111,7 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
         cek("S10 kartu akhir menyebut judul bagian berikutnya (2-6 kata)", 2 <= len(kata(bb)) <= 6, f"\"{bb}\"")
     # S4-S6 dari linimasa.json (dibuat Kiki di tahap produksi)
     lp = f / "linimasa.json"
-    if perlu(lp, "S4-S6 linimasa DNA"):
+    if perlu(lp, "S4-S6 & S12 linimasa DNA"):
         L = json.loads(lp.read_text(encoding="utf-8"))
         bs = L.get("baris") or [{}]
         A0 = (bs[0].get("sisip") or [bs[0]])[0]
@@ -126,10 +127,21 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
                and ja.get("sampai", 3) <= 3.5 and L.get("gaya_sub") == "dna")
         cek("S6 tampilan DNA: label tanpa \"Bagian\" muncul >= detik 3, judul 2-4 kata di detik 0-3, teks bawah gaya dna",
             ok6, f"label \"{lab}\" mulai {L.get('label_mulai', 0)} dtk; judul \"{ja.get('teks', '')}\" s.d. {ja.get('sampai', 3)} dtk; gaya_sub {L.get('gaya_sub', '-')}")
-    # S11: deskripsi memuat "Cerita fiksi" (paket unggah dibuat Rudi di tahap review)
+        # S12 (audit suara 13 Des): PT-05/M2-09 jeda antar baris 0,04 dtk, napas dipotong, hantaman jatuh di tengah kalimat (+7-14 dB).
+        # Uji: hening 0,8 dtk (baris jeda + latar diredam) lalu hantaman di awal baris -> +35 dB.
+        sfx = L.get("sfx") or []
+        utama = [E for E in sfx if E.get("jenis") == "dentum" and isinstance(E.get("baris"), int) and E.get("kata") in ("awal", 0)
+                 and E["baris"] < len(bs) and (bs[E["baris"]].get("jeda") or 0) >= .6
+                 and any(J.get("jenis") == "jeda" and J.get("baris") == E["baris"] and J.get("sisa", .3) <= .12 for J in sfx)]
+        jd, jn = L.get("jeda", .1), L.get("jeda_napas_maks", .18)
+        cek("S12 ruang hening: jeda antar baris >= 0,3, napas >= 0,5, minimal 1 hantaman sesudah hening >= 0,6 dtk (latar sisa <= 0,12)",
+            jd >= .3 and jn >= .5 and utama, f"jeda {jd}, jeda_napas_maks {jn}, hantaman sesudah hening {len(utama)}")
+    # S11: keterangan wajib di deskripsi per serial (paket unggah dibuat Rudi di tahap review)
+    wajib = {"satu-kasus": ("cerita fiksi",), "telepon-masuk": ("diadaptasi", "izin"), "belum-terjawab": ("sumber",)}[fmt]
     pu = next((x for x in (f / "paket_unggah.md", f / "seo.md") if x.exists()), f / "paket_unggah.md")
-    if perlu(pu, "S11 deskripsi \"Cerita fiksi\""):
-        cek("S11 deskripsi memuat \"Cerita fiksi\"", "cerita fiksi" in pu.read_text(encoding="utf-8").lower(), pu.name)
+    if perlu(pu, "S11 keterangan deskripsi"):
+        isi = pu.read_text(encoding="utf-8").lower()
+        cek(f"S11 deskripsi memuat {' + '.join(wajib)}", all(x in isi for x in wajib), pu.name)
 
 
 def main(folder):
@@ -184,7 +196,7 @@ def main(folder):
         posisi = sorted(set(posisi))
     titik = [0] + posisi + [total]
     jarak = max((b - a for a, b in zip(titik, titik[1:])), default=total)
-    celah = KASUS_CELAH_DTK if fmt == "satu-kasus" else CELAH_MAKS_DTK
+    celah = KASUS_CELAH_DTK if fmt in DNA else CELAH_MAKS_DTK
     cek(f"U6 celah baru tiap <= {celah} dtk", jarak / kpd <= celah, f"jarak terpanjang {jarak} kata (±{jarak / kpd:.0f} dtk), {len(posisi)} belokan")
     # 29 Nov (keluhan Bos: ambigu & bikin ngantuk)
     ragu = re.findall(RAGU, narasi.lower()) if fmt not in FIKSI else []
@@ -205,9 +217,9 @@ def main(folder):
     if sumber:
         try:
             d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", sumber], capture_output=True, text=True).stdout.strip())
-            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else KASUS_DURASI_MAKS if fmt == "satu-kasus" else 120 if fmt in HOROR else DURASI_MAKS_DTK
+            batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else KASUS_DURASI_MAKS if fmt in DNA else 120 if fmt in HOROR else DURASI_MAKS_DTK
             cek(f"D1 durasi <= {batas} dtk", d <= batas, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
-            if fmt == "satu-kasus":  # DNA 13 Des: pelan & jelas, bukan secepat mungkin (pemenang niche 1,3-2,2 kata/dtk)
+            if fmt in DNA:  # DNA 13 Des: pelan & jelas, bukan secepat mungkin (pemenang niche 1,3-2,2 kata/dtk)
                 lo_, hi_ = KASUS_TEMPO
                 cek(f"D2 tempo {lo_}-{hi_} kata/dtk", lo_ <= total / d <= hi_, f"{total / d:.2f} kata/dtk")
             else:
@@ -267,8 +279,8 @@ def main(folder):
             cek("H5 easter egg ditanam & dicatat (naskah.json easter_egg.tanam)", bool(ee.get("tanam")), f"tanam {ee.get('tanam')}, bayar {ee.get('bayar')}")
         if fmt == "telepon-masuk":
             cek("H7 izin penelepon tercatat (status.json izin_penelepon: true)", status.get("izin_penelepon") is True, str(status.get("izin_penelepon")))
-        if fmt == "satu-kasus":
-            gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_nyata, cek, tunda)
+        if fmt in DNA:
+            gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_nyata, cek, tunda, fmt)
 
     # Klaim: setiap fakta di naskah menunjuk ke tabel klaim riset.md yang terverifikasi (28 Nov, dari paket skill ChatGPT)
     riset = f / "riset.md"

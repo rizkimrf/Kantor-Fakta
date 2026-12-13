@@ -1,8 +1,22 @@
+# Keputusan Bos — Min 13 Des 2026 22.53 WITA (chat) + audit suara
+1. DNA "Satu Malam, Satu Kasus" jadi format utama SEMUA serial (Satu Kasus, Telepon Masuk, Belum Terjawab), kualitas 100/10 — termasuk pilot Kasus 01.
+2. Tayang 2 konten per hari. 3. Nama komunitas: **Warga Yang Belum Tidur**. 4. Jam unggah bebas 19.30–22.00 WITA (Bos unggah manual). 5. vidIQ: channel disambungkan Bos nanti.
+- ElevenLabs (layar Bos 22.51): sisa 1.322 dari 40.000 kredit, perpanjang 15 Des. Kalibrasi log vs layar: ±0,49 kredit/huruf → 1 video DNA ±1.000 huruf ≈ ±500 kredit; Musim 2 ±1.300 huruf ≈ ±650 kredit. 2 video/hari × 30 hari ≈ 30.000 kredit → naskah maks ±1.000 huruf (±140 kata), hindari ulang baris.
+- Audit suara (PT-05 & M2-09 dirender ulang tanpa kredit, diukur): Ratih 2,4–2,6 kata/dtk saat bicara; jeda antar baris total 0,8–1,8 dtk; hantaman di tengah kalimat cuma +7–14 dB; LRA 3,6–4,5 LU; nada Ratih median ±245 Hz rentang 186–340 Hz (ceria); semua SFX sintetis. Uji PT-05: `cepat` 1,0 → 2,0 kata/dtk; hening 0,8 dtk + hantaman di awal baris → kontras +35 dB. Aturan → `kentongan-inti` §DNA (Suara & efek bunyi) + gerbang S12; stability Ratih 0,38 → 0,5.
+## Langkah produksi Selasa 15 Des 09.47
+1. Cek saldo ElevenLabs. Bila belum diperpanjang, 1.322 kredit cukup untuk 2 video DNA (±1.000) tanpa ulang baris.
+2. Produksi Kasus 01 bagian 1 (salin `contoh/kasus-01-jangan-bersiul`) dan bagian 2 (Putri menulis dari `data/kasus.json` rencana_ketukan) — disetujui Bos di chat 22.53. Wajib lulus `cek_standar.py` S1–S12; Kiki membuat adegan `kasus01_*`; linimasa mengikuti README §DNA (ruang hening, `cepat` 1,0, `gaya_sub` dna, `judul_awal`, `label_mulai` 3).
+3. Catat K01-1 & K01-2 di `kantor/usulan` berstatus `disetujui` (catatan "Bos setuju di chat 13 Des 22.53").
+4. BT-01 (sudah disetujui) ditulis ulang dengan DNA (Ratih narator, Dodi ≤ 2 baris, tabel klaim tetap) → produksi berikutnya.
+5. Kasus berikutnya (K02 …) diajukan sebagai kartu usulan untuk Bos setujui; tidak diproduksi sebelum disetujui.
+6. Jadwal tayang: selama Musim 2 masih ada, tiap malam 1 Musim 2 + 1 video DNA (DNA tayang begitu Bos setujui); sesudah Musim 2 habis, 2 video DNA per hari. Bos unggah 19.30–22.00.
+7. Sampel suara narator (Antari setelan baru + pilihan Bos dari Voice Library bila sudah ditambahkan) diunggah ke Kantor Visual untuk Bos pilih; paket SFX horor nyata (`aset/sfx-horor/`) menunggu persetujuan Bos.
+
 # DNA 13 Des — riset kompetitor & cetak biru detik 0 sampai akhir (Min 13 Des 2026, 22.46 WITA, Ken atas perintah Bos)
 Dokumen: https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw (diagnosis 20 tangkapan layar, 6 kompetitor, bedah per detik vidIQ, trik kreator & algoritma, cetak biru 7 ketukan, contoh Kasus 01, gerbang, target).
 - Dipasang: skill `kentongan-inti` §DNA 13 DES (paling atas, mengalahkan aturan lama yang bertentangan) · `cek_standar.py` format `satu-kasus` + gerbang S1–S11 (status TUNDA untuk berkas tahap produksi; "..." kini terhitung sebagai belokan U6) · mesin cetakan: `judul_awal` 0–3 dtk, `label_mulai`, `gaya_sub: "dna"`, `nama_tamu`, judul sampul otomatis muat · suara tamu `TAMU ANAK/TUA/PRIA` · latar `satu-kasus` · contoh emas `contoh/kasus-01-jangan-bersiul/` (lulus semua gerbang naskah) · bank `data/kasus.json`.
 - Uji: contoh emas LULUS (S4–S6 & S11 lulus dengan linimasa uji); 8 pelanggaran sengaja tertangkap semua; mesin dirender di /tmp tanpa error halaman. Hasil cek_standar video lama tidak berubah (M2-08/09 tetap hanya D2 seperti sebelumnya).
-- **Belum diputuskan Bos:** Kasus 01 sebagai pilot, jadwal Musim 2, nama komunitas, rotasi jam tayang. Selama belum ada keputusan: produksi Selasa hanya usulan yang sudah `disetujui` (BT-01, dipindah dari Senin) dengan aturan pembuka DNA (§DNA 13 DES · Cakupan); Kasus 01 TIDAK diproduksi; tidak ada bagian Pendengar Terakhir baru (tamat di II 9/9).
+- ~~Belum diputuskan Bos~~ → sudah diputuskan Bos 22.53 (lihat blok di atas). Selama belum ada keputusan: produksi Selasa hanya usulan yang sudah `disetujui` (BT-01, dipindah dari Senin) dengan aturan pembuka DNA (§DNA 13 DES · Cakupan); Kasus 01 TIDAK diproduksi; tidak ada bagian Pendengar Terakhir baru (tamat di II 9/9).
 - Usulan Ken mengubah jalur cadangan produksi di CLAUDE.md (usulan kasus otomatis berstatus disetujui) DIBLOKIR pemeriksaan keamanan otomatis karena menulis persetujuan atas nama Bos. CLAUDE.md tidak diubah; jalur itu hanya dipasang bila Bos memintanya sendiri.
 
 # Evaluasi besar — Min 13 Des 2026, 21.30 WITA (Ken, atas permintaan Bos)

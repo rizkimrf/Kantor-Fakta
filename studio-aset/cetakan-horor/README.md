@@ -53,6 +53,6 @@ Kolom linimasa baru (diuji `/tmp`, tangkapan bersih, error halaman 0; dicek `cek
 - `gaya_sub` "dna" → teks bawah satu baris (±26 huruf, maks 6 kata, dipotong di koma/titik), putih bergaris gelap, tanpa kotak & tanpa karaoke; kalimat hook tetap utuh (maks 2 baris); label nama hanya untuk suara selain Ratih.
 - `nama_tamu` {"tamu_tua": "Nenek", "tamu_anak": "Udin", "tamu_pria": "…"} → nama di label tokoh tamu. Awalan di `naskah_suara.txt`: `TAMU ANAK:`, `TAMU TUA:`, `TAMU PRIA:` (suara My Voices dipakai ulang, `data/suara_tokoh.json`).
 - `baris[0].ancaman` = deskripsi ancaman yang terlihat di gambar pertama (wajib; adegan pertama bukan potret tokoh/studio dan tidak `diam`).
-- `cepat` paling tinggi 1,05 (S5). `status.json` `playlist: "satu-kasus"` = latar malam tempat kejadian (angin, jangkrik, kodok, ronda jauh; `scripts/suasana.py`).
+- `cepat` paling tinggi 1,05 (S5). Ruang hening (S12, audit suara 13 Des): `jeda` ≥ 0,3, `jeda_napas_maks` ≥ 0,5, baris puncak `jeda` 0,6–0,8 + sfx `{"jenis": "jeda", "baris": k, "kata": "awal", "geser": -0.8, "dur": 0.75, "sisa": 0.06}` lalu `{"jenis": "dentum", "baris": k, "kata": "awal", "geser": -0.05}` (uji PT-05: kontras hantaman +7–14 dB → +35 dB). `status.json` `playlist: "satu-kasus"` = latar malam tempat kejadian (angin, jangkrik, kodok, ronda jauh; `scripts/suasana.py`).
 - Sampul: judul otomatis mengecil sampai muat 1000 px.
 Adegan kasus dibuat baru per kasus dengan awalan `kasus01_`, `kasus02_` …; contoh naskah emas: `contoh/kasus-01-jangan-bersiul/`.

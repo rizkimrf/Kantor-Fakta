@@ -22,12 +22,13 @@
      "bagian": 1,
      "judul": "Jangan Bersiul",
      "naskah": "contoh/kasus-01-jangan-bersiul",
-     "status": "naskah emas, lulus gerbang naskah cek_standar 13 Des; belum diproduksi (adegan kasus01_* belum ada)"
+     "status": "naskah emas lulus gerbang naskah; DISETUJUI untuk produksi Selasa 15 Des",
+     "persetujuan": "Bos setuju di chat 13 Des 2026 22.53 WITA (keputusan 1: DNA format utama + pilot Kasus 01)"
     },
     {
      "bagian": 2,
      "judul": "Yang Dipeluk Salma",
-     "status": "belum ditulis",
+     "status": "belum ditulis; DISETUJUI untuk produksi Selasa 15 Des (Putri menulis dari rencana_ketukan)",
      "pembuka": "Kemarin Salma memeluk sesuatu yang bukan adiknya. Malam ini, sesuatu itu memanggil namanya dari dalam kelambu.",
      "rencana_ketukan": [
       "0-10: rekap + hook (kalimat pembuka di atas); kelambu bergoyang padahal angin diam.",
@@ -37,7 +38,8 @@
       "Twist (>70%): dari seberang sungai ada yang membalas dua ketukan. 'Di kampung kami, dua ketukan artinya ada yang dicuri.' Yang dicuri malam itu: suara Udin (dia membuka mulut, tidak ada bunyi).",
       "Ekor <= 8 dtk: kasus selesai, kode kentongan, 'Seratus satu koma tiga. Masih ada yang belum tidur?' + ON AIR."
      ],
-     "catatan": "Rencana usulan Ken untuk Putri; boleh diperbaiki selama lulus gerbang S1-S11 dan arti dua ketukan disebut sebagai kebiasaan kampung di cerita (arti ketukan berbeda antar daerah)."
+     "catatan": "Rencana usulan Ken untuk Putri; boleh diperbaiki selama lulus gerbang S1-S11 dan arti dua ketukan disebut sebagai kebiasaan kampung di cerita (arti ketukan berbeda antar daerah).",
+     "persetujuan": "Bos setuju di chat 13 Des 2026 22.53 WITA (keputusan 1: DNA format utama + pilot Kasus 01)"
     }
    ]
   }

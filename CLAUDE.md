@@ -33,6 +33,14 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 - Video yang sudah dirender tapi belum tayang (PT-03–08) dikerjakan ulang dengan format baru (naskah v2), suara & render ulang, lalu Bos setujui ulang. Persetujuan lama tidak berlaku untuk versi baru.
 - Uji 14 hari (slot 18.30 vs 19.30) mengikuti rencana di dokumen bedah.
 
+## Keputusan Bos 13 Des 2026 22.53 (chat) — DNA "Satu Malam, Satu Kasus" (mengalahkan aturan lama yang bertentangan)
+- DNA jadi format utama SEMUA serial (Satu Kasus `satu-kasus`, Telepon Masuk, Belum Terjawab), kualitas 100/10. Aturan: skill `kentongan-inti` §DNA 13 DES · gerbang `cek_standar.py` S1–S12 · contoh emas `contoh/kasus-01-jangan-bersiul/` · bank `data/kasus.json` · dokumen https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw
+- Tayang 2 konten per hari; jam unggah bebas 19.30–22.00 WITA (Bos mengunggah manual saat sempat).
+- Nama komunitas penonton: **Warga Yang Belum Tidur**.
+- Pilot Kasus 01 "Jangan Bersiul" bagian 1 & 2 disetujui Bos (produksi Selasa 15 Des). Kasus berikutnya diajukan sebagai kartu usulan untuk Bos setujui.
+- Pendengar Terakhir sudah tamat di II 9/9: tidak ada bagian baru.
+- Kredit ElevenLabs: 1 video DNA ±1.000 huruf ≈ ±500 kredit; 2 video/hari ≈ 30.000 kredit/bulan, jadi naskah maks ±1.000 huruf dan hindari ulang baris.
+
 ## HEMAT KUOTA (Bos 30 Nov 2026) — tetap berlaku
 1. **Video panjang maksimal 1 per minggu**, hanya bila Bos menyetujui di `kantor/usulan` (mesin `scripts/rakit_panjang.py` dipakai ulang). Bila kuota menipis: Shorts tetap jalan, video panjang digeser & dilaporkan.
 2. **Cetakan Shorts tetap:** Kiki membuat SEKALI cetakan horor `studio-aset/cetakan-horor/` (set studio, warung Nek Ijah, ruang telepon, efek statis & kedip lampu, logo suara kentongan, outro ON AIR) dari Shorts pertama yang lulus, lalu dipakai ulang. Dilarang menulis ulang mesin dari nol. Perbaikan kemulusan maks 2 putaran per video.
