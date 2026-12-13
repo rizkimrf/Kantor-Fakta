@@ -41,6 +41,11 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 - Pendengar Terakhir sudah tamat di II 9/9: tidak ada bagian baru.
 - Kredit ElevenLabs: 1 video DNA ±1.000 huruf ≈ ±500 kredit; 2 video/hari ≈ 30.000 kredit/bulan, jadi naskah maks ±1.000 huruf dan hindari ulang baris.
 
+## Keputusan Bos 14 Des 2026 01.06 (chat) — mengalahkan aturan lama yang bertentangan
+- **Video panjang memakai cerita yang BERBEDA dari Shorts**, supaya terlihat fresh: bukan kumpulan atau versi panjang bagian Shorts (menggantikan "kumpulan Telepon Masuk" / "rangkuman babak" di §Target produksi). Tiap judul video panjang tetap diajukan sebagai usulan dan Bos yang menyetujui.
+- 10 video stok (PT-09, M2-01–M2-09) disusun ulang dengan DNA **tanpa kredit ElevenLabs** (perintah Bos bila tidak memakan token): suara lama dipotong & disusun ulang, hening sebelum hantaman, noir, sampul baru. Versi baru wajib disetujui ulang Bos; versi lama ada di git `e712ed1`.
+- Bos meminta sampul diriset & diperbaiki: aturan sampul baru di skill `kentongan-inti` §Sampul & bingkai pertama, dokumen https://claude.ai/artifact/DPdtJqwLxk4MpqnvhPpgVD, alat `scripts/sampul.py`.
+
 ## HEMAT KUOTA (Bos 30 Nov 2026) — tetap berlaku
 1. **Video panjang maksimal 1 per minggu**, hanya bila Bos menyetujui di `kantor/usulan` (mesin `scripts/rakit_panjang.py` dipakai ulang). Bila kuota menipis: Shorts tetap jalan, video panjang digeser & dilaporkan.
 2. **Cetakan Shorts tetap:** Kiki membuat SEKALI cetakan horor `studio-aset/cetakan-horor/` (set studio, warung Nek Ijah, ruang telepon, efek statis & kedip lampu, logo suara kentongan, outro ON AIR) dari Shorts pertama yang lulus, lalu dipakai ulang. Dilarang menulis ulang mesin dari nol. Perbaikan kemulusan maks 2 putaran per video.

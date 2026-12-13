@@ -112,49 +112,104 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
     # S4-S6 dari linimasa.json (dibuat Kiki di tahap produksi)
     lp = f / "linimasa.json"
     if perlu(lp, "S4-S6, S12, S13 linimasa DNA"):
-        L = json.loads(lp.read_text(encoding="utf-8"))
-        bs = L.get("baris") or [{}]
-        A0 = (bs[0].get("sisip") or [bs[0]])[0]
-        nama0 = str(A0.get("adegan", ""))
-        potret = nama0 in POTRET or nama0.startswith(("ratih", "dodi", "nek", "upik"))
-        ancaman = (bs[0].get("ancaman") or A0.get("ancaman") or "").strip()
-        cek("S4 adegan pertama = ancaman (bukan potret/studio, bergerak, kolom \"ancaman\" diisi)",
-            nama0 and not potret and A0.get("gerak", "dorong") != "diam" and ancaman, f"adegan \"{nama0}\", gerak {A0.get('gerak', 'dorong')}, ancaman \"{ancaman[:50]}\"")
-        cepat = [L.get("cepat", 1.0)] + [b.get("cepat") for b in bs if b.get("cepat") is not None]
-        cek("S5 kecepatan audio <= 1,05 (suara bercerita, bukan dipercepat)", max(cepat) <= 1.05, f"cepat maks {max(cepat)}")
-        lab = L.get("label", ""); ja = L.get("judul_awal") or {}
-        ok6 = ("bagian" not in lab.lower() and (not lab or L.get("label_mulai", 0) >= 3) and 2 <= len(kata(ja.get("teks", ""))) <= 4
-               and ja.get("sampai", 3) <= 3.5 and L.get("gaya_sub") == "dna")
-        cek("S6 tampilan DNA: label tanpa \"Bagian\" muncul >= detik 3, judul 2-4 kata di detik 0-3, teks bawah gaya dna",
-            ok6, f"label \"{lab}\" mulai {L.get('label_mulai', 0)} dtk; judul \"{ja.get('teks', '')}\" s.d. {ja.get('sampai', 3)} dtk; gaya_sub {L.get('gaya_sub', '-')}")
-        # S12 (audit suara 13 Des): PT-05/M2-09 jeda antar baris 0,04 dtk, napas dipotong, hantaman jatuh di tengah kalimat (+7-14 dB).
-        # Uji: hening 0,8 dtk (baris jeda + latar diredam) lalu hantaman di awal baris -> +35 dB.
-        sfx = L.get("sfx") or []
-        utama = [E for E in sfx if E.get("jenis") == "dentum" and isinstance(E.get("baris"), int) and E.get("kata") in ("awal", 0)
-                 and E["baris"] < len(bs) and (bs[E["baris"]].get("jeda") or 0) >= .6
-                 and any(J.get("jenis") == "jeda" and J.get("baris") == E["baris"] and J.get("sisa", .3) <= .12 for J in sfx)]
-        jd, jn = L.get("jeda", .1), L.get("jeda_napas_maks", .18)
-        cek("S12 ruang hening: jeda antar baris >= 0,3, napas >= 0,5, minimal 1 hantaman sesudah hening >= 0,6 dtk (latar sisa <= 0,12)",
-            jd >= .3 and jn >= .5 and utama, f"jeda {jd}, jeda_napas_maks {jn}, hantaman sesudah hening {len(utama)}")
-        # S13 (bedah visual 14 Des): PT-05/M2-09 72-74% bidikan = zoom pelan yang sama, hampir semua larut 0,3 dtk, warna hangat.
-        bid = []
-        for b in bs:
-            bid += list(b.get("sisip") or []) + [b]
-        bid += list(L.get("penutup") or [])
-        gerak = [x.get("gerak", "dorong") for x in bid]
-        dorong = gerak.count("dorong") / max(1, len(gerak))
-        keras = sum(1 for x in bid[1:] if float(x.get("tr", .3)) <= .05) / max(1, len(bid) - 1)
-        ok13 = (dorong <= .5 and "diam" in gerak and any(g in gerak for g in ("tajam", "guncang")) and keras >= .4
-                and L.get("gaya_visual") == "noir")
-        cek("S13 ritme editing: zoom pelan <= 50%, ada bidikan diam & sentakan, potong keras >= 40%, gaya_visual noir",
-            ok13, f"zoom pelan {dorong:.0%}, diam {gerak.count('diam')}, sentak {gerak.count('tajam') + gerak.count('guncang')}, "
-                  f"potong keras {keras:.0%}, gaya_visual {L.get('gaya_visual', '-')}")
+        _cek_linimasa(f, json.loads(lp.read_text(encoding="utf-8")), cek)   # 14 Des: satu sumber untuk kasus & susun ulang
     # S11: keterangan wajib di deskripsi per serial (paket unggah dibuat Rudi di tahap review)
     wajib = {"satu-kasus": ("cerita fiksi",), "telepon-masuk": ("diadaptasi", "izin"), "belum-terjawab": ("sumber",)}[fmt]
     pu = next((x for x in (f / "paket_unggah.md", f / "seo.md") if x.exists()), f / "paket_unggah.md")
     if perlu(pu, "S11 keterangan deskripsi"):
         isi = pu.read_text(encoding="utf-8").lower()
         cek(f"S11 deskripsi memuat {' + '.join(wajib)}", all(x in isi for x in wajib), pu.name)
+
+
+def gerbang_suntingan(folder):
+    """14 Des (Bos: video stok disusun ulang dengan DNA TANPA kredit). Hanya gerbang yang bisa dipenuhi tanpa suara baru:
+    S2, S4, S5, S6, S12, S13, D1, D2 + C5 sampul. S1 (kalimat 1 berangka/pantangan) = SARAN karena kalimat suara asli tidak
+    bisa diganti tanpa kredit; S3 (Ratih >= 80% kata) tidak dinilai (suara tokoh lain sudah terekam)."""
+    f = pathlib.Path(folder)
+    L = json.loads((f / "linimasa.json").read_text(encoding="utf-8"))
+    hasil, saran = [], []
+    def cek(kode, ok, bukti): hasil.append((kode, bool(ok), bukti))
+    konf = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data/suara_tokoh.json").read_text(encoding="utf-8"))
+    alias = sorted(konf["alias"].items(), key=lambda x: -len(x[0]))
+    teks = []
+    for b in [b for b in (f / "naskah_suara.txt").read_text(encoding="utf-8").splitlines() if b.strip()]:
+        isi = b.strip()
+        for a, _ in alias:
+            m = re.match(rf"\s*{re.escape(a)}\s*:\s*(.*)", b, re.I)
+            if m: isi = m.group(1); break
+        teks.append(re.sub(r"\[[^\]]*\]", "", isi).strip())
+    ks = kalimat(" ".join(teks)); k1 = ks[0] if ks else ""
+    ok1 = re.search(PANTANGAN, k1.lower()) and len(kata(k1)) <= 12
+    (hasil if ok1 else saran).append(("S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)", bool(ok1), f"\"{k1}\""))
+    # S2 memakai waktu nyata dari mesin (_kerja/linimasa_hasil.json) bila ada: kata yang terdengar di detik 0-10
+    lh = f / "_kerja/linimasa_hasil.json"
+    w10 = []
+    if lh.exists():
+        H = json.loads(lh.read_text(encoding="utf-8"))
+        for t_, b in zip(teks, H["baris"]):
+            if b["mulai"] < 10: w10 += kata(t_)
+    else:
+        w10 = kata(" ".join(teks))[:21]
+    ml = re.findall(MASA_LALU, " ".join(w10).lower())
+    cek("S2 detik 0-10 tanpa latar & masa lalu", not ml, f"{ml[:4]}" if ml else "ok")
+    # S4-S6, S12, S13: blok linimasa yang sama dengan gerbang_kasus
+    _cek_linimasa(f, L, cek)
+    S = L.get("sampul") or {}
+    ja = (L.get("judul_awal") or {}).get("teks", "")
+    cek("C5 judul pembuka = teks sampul (janji sampul ditepati di detik 0)", S.get("gaya") == "dna" and re.sub(r"\W", "", ja).lower() == re.sub(r"\W", "", S.get("teks", "")).lower(),
+        f"sampul \"{S.get('teks', '-')}\" · judul pembuka \"{ja}\"")
+    import subprocess
+    d = None
+    if (f / "final.mp4").exists():
+        d = float(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", str(f / "final.mp4")], capture_output=True, text=True).stdout.strip())
+    elif lh.exists():
+        d = json.loads(lh.read_text(encoding="utf-8"))["durasi"]
+    if d:
+        total = len(kata(" ".join(teks)))
+        cek(f"D1 durasi <= {KASUS_DURASI_MAKS} dtk", d <= KASUS_DURASI_MAKS, f"{d:.1f} dtk")
+        cek(f"D2 tempo {KASUS_TEMPO[0]}-{KASUS_TEMPO[1]} kata/dtk", KASUS_TEMPO[0] <= total / d <= KASUS_TEMPO[1], f"{total / d:.2f} kata/dtk")
+    gagal = [h for h in hasil if not h[1]]
+    for kode, ok, bukti in hasil: print(f"{'LULUS' if ok else 'GAGAL'}  {kode}  — {bukti}")
+    for kode, ok, bukti in saran: print(f"SARAN  {kode}  — {bukti} (suara asli dipertahankan, 0 kredit)")
+    print("\nHASIL SUSUN ULANG:", "LULUS" if not gagal else f"GAGAL ({len(gagal)} batas)")
+    return 0 if not gagal else 1
+
+
+def _cek_linimasa(f, L, cek):
+    """S4-S6, S12, S13 dari linimasa (dipakai gerbang_kasus & gerbang_suntingan)."""
+    bs = L.get("baris") or [{}]
+    A0 = (bs[0].get("sisip") or [bs[0]])[0]
+    nama0 = str(A0.get("adegan", ""))
+    potret = nama0 in POTRET or nama0.startswith(("ratih", "dodi", "nek", "upik"))
+    ancaman = (bs[0].get("ancaman") or A0.get("ancaman") or "").strip()
+    cek("S4 adegan pertama = ancaman (bukan potret/studio, bergerak, kolom \"ancaman\" diisi)",
+        nama0 and not potret and A0.get("gerak", "dorong") != "diam" and ancaman, f"adegan \"{nama0}\", gerak {A0.get('gerak', 'dorong')}, ancaman \"{ancaman[:50]}\"")
+    cepat = [L.get("cepat", 1.0)] + [b.get("cepat") for b in bs if b.get("cepat") is not None]
+    cek("S5 kecepatan audio <= 1,05 (suara bercerita, bukan dipercepat)", max(cepat) <= 1.05, f"cepat maks {max(cepat)}")
+    lab = L.get("label", ""); ja = L.get("judul_awal") or {}
+    ok6 = ("bagian" not in lab.lower() and (not lab or L.get("label_mulai", 0) >= 3) and 2 <= len(kata(ja.get("teks", ""))) <= 4
+           and ja.get("sampai", 3) <= 3.5 and L.get("gaya_sub") == "dna")
+    cek("S6 tampilan DNA: label tanpa \"Bagian\" muncul >= detik 3, judul 2-4 kata di detik 0-3, teks bawah gaya dna",
+        ok6, f"label \"{lab}\" mulai {L.get('label_mulai', 0)} dtk; judul \"{ja.get('teks', '')}\" s.d. {ja.get('sampai', 3)} dtk; gaya_sub {L.get('gaya_sub', '-')}")
+    sfx = L.get("sfx") or []
+    utama = [E for E in sfx if E.get("jenis") == "dentum" and isinstance(E.get("baris"), int) and E.get("kata") in ("awal", 0)
+             and E["baris"] < len(bs) and (bs[E["baris"]].get("jeda") or 0) >= .6
+             and any(J.get("jenis") == "jeda" and J.get("baris") == E["baris"] and J.get("sisa", .3) <= .12 for J in sfx)]
+    jd, jn = L.get("jeda", .1), L.get("jeda_napas_maks", .18)
+    cek("S12 ruang hening: jeda antar baris >= 0,3, napas >= 0,5, minimal 1 hantaman sesudah hening >= 0,6 dtk (latar sisa <= 0,12)",
+        jd >= .3 and jn >= .5 and utama, f"jeda {jd}, jeda_napas_maks {jn}, hantaman sesudah hening {len(utama)}")
+    bid = []
+    PD = {k: L[k2] for k, k2 in (("tr", "potong_tr"), ("gerak", "potong_gerak")) if k2 in L}
+    for b in bs:
+        bid += list(b.get("sisip") or []) + [b] + [{**PD, **p} for p in (b.get("potong") or [])]
+    bid += list(L.get("penutup") or [])
+    gerak = [x.get("gerak", "dorong") for x in bid]
+    dorong = gerak.count("dorong") / max(1, len(gerak))
+    keras = sum(1 for x in bid[1:] if float(x.get("tr", .3)) <= .05) / max(1, len(bid) - 1)
+    ok13 = (dorong <= .5 and "diam" in gerak and any(g in gerak for g in ("tajam", "guncang")) and keras >= .4 and L.get("gaya_visual") == "noir")
+    cek("S13 ritme editing: zoom pelan <= 50%, ada bidikan diam & sentakan, potong keras >= 40%, gaya_visual noir",
+        ok13, f"{len(bid)} bidikan: zoom pelan {dorong:.0%}, diam {gerak.count('diam')}, sentak {gerak.count('tajam') + gerak.count('guncang')}, "
+              f"potong keras {keras:.0%}, gaya_visual {L.get('gaya_visual', '-')}")
 
 
 def main(folder):
@@ -332,4 +387,4 @@ def main(folder):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(gerbang_suntingan(sys.argv[1]) if "--suntingan" in sys.argv else main(sys.argv[1]))

@@ -1,0 +1,242 @@
+{
+ "urutan": [
+  {
+   "dari": 0
+  },
+  {
+   "dari": 1
+  },
+  {
+   "dari": 2
+  },
+  {
+   "dari": 3
+  },
+  {
+   "dari": 5
+  },
+  {
+   "dari": 6
+  },
+  {
+   "dari": 7
+  },
+  {
+   "dari": 8
+  },
+  {
+   "dari": 9
+  },
+  {
+   "dari": 10
+  },
+  {
+   "dari": 11
+  },
+  {
+   "dari": 12
+  },
+  {
+   "dari": 13
+  },
+  {
+   "dari": 14
+  },
+  {
+   "dari": 15
+  },
+  {
+   "dari": 16
+  },
+  {
+   "dari": 17
+  },
+  {
+   "dari": 18
+  },
+  {
+   "dari": 19
+  }
+ ],
+ "linimasa": {
+  "cepat": 1.05,
+  "jeda": 0.3,
+  "jeda_napas_maks": 0.5,
+  "gaya_visual": "noir",
+  "gaya_sub": "dna",
+  "label": "101,3 • PENDENGAR TERAKHIR II • 9/9",
+  "label_mulai": 3,
+  "judul_awal": {
+   "teks": "AKHIRNYA|*01.14*",
+   "sampai": 3,
+   "ukuran": 150
+  },
+  "sampul": {
+   "gaya": "dna",
+   "adegan": "jam14",
+   "teks": "AKHIRNYA|*01.14*",
+   "kamera": {
+    "y": -260,
+    "z": 0.95
+   }
+  },
+  "potong_tr": 0,
+  "potong_gerak": "geser",
+  "hook_penuh": true
+ },
+ "baris": {
+  "0": {
+   "adegan": "jam14",
+   "gerak": "tajam",
+   "potong": [],
+   "ancaman": "jarum jam studio yang macet di 01.13 mulai bergetar",
+   "tr": 0,
+   "jeda": 0.05
+  },
+  "2": {
+   "adegan": "radiodial",
+   "potong": [],
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "3": {
+   "adegan": "onairlampu",
+   "gerak": "diam",
+   "potong": [],
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "5": {
+   "adegan": "lampustudio",
+   "gerak": "tajam",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "6": {
+   "adegan": "radiodial",
+   "gerak": "guncang",
+   "eks": {
+    "merah": 1
+   },
+   "tr": 0,
+   "jeda": 0.7
+  },
+  "8": {
+   "adegan": "telepon",
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "11": {
+   "adegan": "telapakkaca",
+   "gerak": "diam",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "12": {
+   "adegan": "jam14",
+   "gerak": "tajam",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "15": {
+   "adegan": "foto",
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "17": {
+   "adegan": "upikpulang",
+   "hangat": true,
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "18": {
+   "adegan": "ratih",
+   "hangat": true,
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "1": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "4": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "7": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "9": {
+   "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "10": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "13": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "14": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "16": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  }
+ },
+ "hapus_sfx": [
+  [
+   "dentum",
+   6
+  ],
+  [
+   "riser",
+   6
+  ]
+ ],
+ "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 6,
+   "kata": "awal",
+   "geser": -0.78,
+   "dur": 0.72,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 6,
+   "kata": "awal",
+   "geser": -0.05,
+   "g": 1.0,
+   "lihat": 0.35
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "akhir",
+   "durasi": 1.9,
+   "tr": 0.3,
+   "gerak": "tarik",
+   "tegang": 0,
+   "hangat": true
+  }
+ ]
+}

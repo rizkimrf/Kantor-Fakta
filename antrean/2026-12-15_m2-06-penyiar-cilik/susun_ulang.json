@@ -1,0 +1,229 @@
+{
+ "urutan": [
+  {
+   "dari": 6
+  },
+  {
+   "dari": 0
+  },
+  {
+   "dari": 1
+  },
+  {
+   "dari": 2
+  },
+  {
+   "dari": 4,
+   "kata": [
+    2,
+    null
+   ]
+  },
+  {
+   "dari": 5
+  },
+  {
+   "dari": 7
+  },
+  {
+   "dari": 8
+  },
+  {
+   "dari": 9
+  },
+  {
+   "dari": 10
+  },
+  {
+   "dari": 11
+  },
+  {
+   "dari": 12
+  },
+  {
+   "dari": 13
+  },
+  {
+   "dari": 14
+  },
+  {
+   "dari": 15
+  }
+ ],
+ "linimasa": {
+  "cepat": 1.0,
+  "jeda": 0.3,
+  "jeda_napas_maks": 0.5,
+  "gaya_visual": "noir",
+  "gaya_sub": "dna",
+  "label": "101,3 • PENDENGAR TERAKHIR II • 6/9",
+  "label_mulai": 3,
+  "judul_awal": {
+   "teks": "SAKLAR MATI,|MASIH *SIARAN*",
+   "sampai": 3,
+   "ukuran": 150
+  },
+  "sampul": {
+   "gaya": "dna",
+   "adegan": "jarum",
+   "teks": "SAKLAR MATI,|MASIH *SIARAN*",
+   "kamera": {
+    "y": -220,
+    "z": 0.95
+   },
+   "terang": 1.5,
+   "sorot": [
+    540,
+    360,
+    460,
+    0.4
+   ]
+  },
+  "potong_tr": 0,
+  "potong_gerak": "geser",
+  "hook_penuh": true
+ },
+ "baris": {
+  "0": {
+   "adegan": "saklar",
+   "gerak": "tajam",
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "jarum"
+    }
+   ],
+   "ancaman": "saklar pemancar di MATI, jarum tetap di 101,3",
+   "tr": 0,
+   "jeda": 0.05
+  },
+  "1": {
+   "adegan": "hpjadwal",
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "3": {
+   "adegan": "hpgrup",
+   "gerak": "diam",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "4": {
+   "adegan": "kursigores",
+   "potong": [],
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "7": {
+   "adegan": "upikdekat",
+   "gerak": "tajam",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "10": {
+   "adegan": "foto79",
+   "potong": [],
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "13": {
+   "adegan": "nekdekat",
+   "gerak": "diam",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "14": {
+   "adegan": "nekdekat",
+   "gerak": "guncang",
+   "eks": {
+    "nek": "takut"
+   },
+   "tr": 0,
+   "jeda": 0.7
+  },
+  "2": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "5": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "6": {
+   "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "8": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "9": {
+   "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "11": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "12": {
+   "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.3
+  }
+ },
+ "hapus_sfx": [
+  [
+   "dentum",
+   14
+  ],
+  [
+   "riser",
+   14
+  ]
+ ],
+ "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 14,
+   "kata": "awal",
+   "geser": -0.78,
+   "dur": 0.72,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 14,
+   "kata": "awal",
+   "geser": -0.05,
+   "g": 1.0,
+   "lihat": 0.35
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "duaradionyala",
+   "durasi": 1.2,
+   "tr": 0,
+   "gerak": "tajam",
+   "tegang": 0.9,
+   "jeda": 0.15
+  },
+  {
+   "adegan": "akhir",
+   "durasi": 1.4,
+   "tr": 0.3,
+   "gerak": "tarik",
+   "tegang": 0.3,
+   "hangat": true
+  }
+ ]
+}

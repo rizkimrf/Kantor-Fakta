@@ -99,7 +99,9 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     A = dict(L); A.setdefault("eks", {}); A["eks"] = {**A["eks"]}
     if not L.get("lanjut"): ganti(b["t0"] - .05 if k else 0, A)
     for P in L.get("potong", []):                                 # pindah ke benda tepat saat kata itu diucapkan
-        ganti(b["mulai"] + b["kw"][P["kata"]][0] - .12, P)
+        # 14 Des: bawaan potong per video (DNA: potong keras tr 0 tepat di kata itu) — linimasa "potong_tr" / "potong_gerak"
+        PD = {k: LIN[k2] for k, k2 in (("tr", "potong_tr"), ("gerak", "potong_gerak")) if k2 in LIN}
+        ganti(b["mulai"] + b["kw"][P["kata"]][0] - .12, {**PD, **P})
     t = b["t1"]
 t_akhir_suara = t
 for S in LIN.get("penutup", []):
@@ -358,6 +360,7 @@ d1 = np.sin(2 * np.pi * 41.2 * tt) + .7 * np.sin(2 * np.pi * 43.7 * tt) + .5 * n
 d2 = sum(np.sin(2 * np.pi * f * tt + j) for j, f in enumerate((233.1, 246.9, 349.2))) * (.5 + .5 * np.sin(2 * np.pi * .23 * tt))  # disonan tinggi tipis
 nz = bp(rng.standard_normal(N), 150, 700) * (.6 + .4 * np.sin(2 * np.pi * .4 * tt))
 bed = (d1 / rms1(d1) * 1.0 + d2 / rms1(d2) * .35 + nz / rms1(nz) * .45) / 1.2 * teg_a ** 1.4
+bed = bed * sua.redam   # 14 Des: sfx "jeda" juga meredam dengung tegang -> hening sungguhan sebelum hantaman (dulu hanya latar yang diredam)
 # suara tokoh di panggung stereo
 for b in baris:
     seg = b["seg"].copy(); fade = min(len(seg) // 4, int(.03 * SR))
@@ -431,6 +434,9 @@ with sync_playwright() as p:
     br = p.chromium.launch(**_exe()); pg = br.new_page(viewport={"width": 1080, "height": 1920})
     err = []; pg.on("pageerror", lambda e: err.append(str(e)))
     pg.goto("file://" + str(tmp / "p.html")); pg.wait_for_timeout(500)
+    if "--sampul-saja" in sys.argv:   # 14 Des: render sampul saja (cepat, untuk mencoba sampul tanpa merender video)
+        pg.evaluate("render(1,'sampul')"); pg.screenshot(path=str(FOLDER / "thumbnail.png"))
+        print("sampul:", FOLDER / "thumbnail.png", "· error halaman:", err); br.close(); sys.exit()
     if CEK:
         out = FOLDER / "_kerja"; out.mkdir(exist_ok=True)
         for c in CEK:

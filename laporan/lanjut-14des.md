@@ -1,0 +1,37 @@
+# Lanjut otomatis — susun ulang DNA + sampul baru 10 video belum tayang (Bos 14 Des 01.06 & 01.55)
+
+Dibaca oleh jadwal lanjut otomatis 06.00 WITA (kredit Bos reset 05.40; perintah Bos 01.55 & 01.58: "jadwalkan saja mulai jam 06.00").
+Kerjakan dari langkah pertama yang belum ✓. Tandai ✓ di file ini setiap selesai satu langkah (lalu commit), supaya jadwal berikutnya tidak mengulang.
+
+Folder: PT-09 `2026-12-12_pt-09-laila-di-telepon` · M2-01…M2-09 (`2026-12-13_m2-01…` s/d `2026-12-17_m2-09…`).
+Versi lama (sudah disetujui Bos 10 Des) ada di git `e712ed1`. Rencana tiap video: `antrean/<folder>/susun_ulang.json`.
+
+## Langkah
+1. [ ] **Render selesai semua.** `bash scripts/lanjut_render_14des.sh` (aman diulang; 2 pekerja; melewati yang sudah selesai dan yang masih dirender).
+   Selesai = tabel akhir skrip menulis SELESAI untuk 10 folder. Log tiap video: `antrean/<folder>/_kerja/susun_log.txt`.
+2. [ ] **Cek Ken per video:** gerbang `cek_standar --suntingan` (S1 boleh SARAN), `cek_mulus` LULUS (tanpa hening mati/patah/beku),
+   `cek_video` (≤ 90 dtk, ≤ 20 MB), sampul C1–C6 di log. Sampul yang gagal C3/C4/C6 (calon: kabel PT-09, radioupik M2-01, jarum M2-06):
+   naikkan `terang`/`sorot` di `linimasa.json` → `python3 scripts/sampul.py antrean/<folder>` (beberapa detik, tanpa render ulang video).
+   Lihat lembar frame: `python3 /tmp/susun/lembar_qc.py <out.jpg> <folder…>` (bila /tmp hilang: ambil frame 0,1,2,3 dtk + tiap 5 dtk dengan ffmpeg).
+3. [ ] **review.md** (tambahkan bagian "Susun ulang DNA 14 Des" di bawah review lama): bukti angka + rubrik 10/10 arti DNA.
+   Jujur: no. 5 DNA "Ratih satu-satunya narator" TIDAK bisa tanpa suara baru (tokoh lain tetap bicara, ≤ 3 suara) → 9/10, keputusan Bos.
+4. [ ] **QC Dimas mandiri** (CLAUDE.md: QC Dimas PASS wajib sebelum `menunggu_persetujuan`): SATU agen (peran `.claude/agents/qc.md`) memeriksa
+   10 render baru sekaligus, fokus yang berubah: urutan/potongan tidak merusak logika cerita, sambungan suara, frame pembuka & hening puncak,
+   sampul jujur (benda & kata ada di video), judul tidak menyesatkan. Hasil `qc.md` per folder (KEPUTUSAN + SHA256 final.mp4 baru).
+5. [ ] **Terapkan:** `python3 scripts/terapkan_susun_ulang_14des.py` → status `menunggu_persetujuan`, judul baru (hanya PT-09, M2-02, M2-03, M2-09
+   yang judulnya mengulang sampul), unggah.json, paket_unggah.md, jadwal usulan 14–22 Des.
+6. [ ] **Kantor Visual** (slug `12437b80-71f0-4521-b8b7-3909ace02b93`, https://claude.ai/artifact/3Foimf6mkjVzkA1X6vFhfx): unggah final.mp4 +
+   thumbnail.png 10 video (`upload_asset`; ruang 470 MB / 1 GB, cukup), isi `video_asset_id`/`thumb_asset_id` di status.json,
+   perbarui `kantor/status` (kartu → menunggu persetujuan, judul/sampul/jadwal baru, log, ringkasan, agen santai).
+7. [ ] **Dokumen riset sampul** https://claude.ai/artifact/DPdtJqwLxk4MpqnvhPpgVD (doc `6456c1ff-ebe2-4e69-bdf3-e99716e4c658`, body `acbf064a-4dcb`):
+   isi blok pending `mz3wj7kba34.80` "Sebelum dan sesudah" = gambar `python3 scripts/sampul.py <10 folder> --lembar /tmp/lembar.png --lama-dari-git e712ed1`
+   (upload_asset ke slug dokumen → blob) + tabel teks/benda/judul lama → baru. Bagian Sumber sudah ✓.
+8. [ ] **laporan/harian.md**: blok "Riset sampul & susun ulang DNA — Sen 14 Des" di atas. Commit & push `main`.
+9. [ ] **Laporan ke Bos** (format baris CLAUDE.md): Selesai | Menunggu persetujuan (10 video + 5 keputusan riset niche: video panjang mingguan,
+   jam tayang tetap 19.30, daftar monetisasi Facebook, Kotak Surat 101,3, pengisi suara manusia) | Stok | Tertunda | Biaya (vidIQ ±15 kredit, sisa ±20;
+   ElevenLabs 0). Ingatkan: Bos memasang sampul di tiap platform (YouTube ikon pensil, TikTok Edit cover > Upload, IG Add from camera roll, FB Business Suite).
+
+## Catatan
+- Sudah ✓ sebelum jeda: riset sampul + aturan (skill, CLAUDE.md, README), `scripts/sampul.py`, `scripts/susun_ulang.py`, rencana 10 video,
+  dokumen bagian Ringkasan/Temuan/Aturan/Cara memasang/Sumber, jadwal lanjut otomatis.
+- Jangan pernah mengubah status ke `disetujui`. Jangan tampilkan `.env`. Unggah ke platform tetap manual oleh Bos.

@@ -38,6 +38,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 .judul{font-family:L;font-weight:700;color:#EDE6D6;letter-spacing:.05em;text-align:center;text-shadow:0 0 40px rgba(232,145,58,.45),0 6px 0 #05090B}
 .frek{font-family:M;color:#D7263D;text-align:center;text-shadow:0 0 30px rgba(215,38,61,.7)}
 .onair{font-family:P;font-size:42px;color:#fff;padding:10px 26px;border-radius:14px;border:5px solid #0A1418}
+/* 14 Des (riset sampul): sampul gaya "dna" = satu kejanggalan terlihat + 2-4 kata besar putih, satu kata amber, merek kecil.
+   Teks di zona aman beranda YouTube (petak 2:3 memotong ±150 px atas/bawah; judul YouTube menutup bawah petak) = y 380-1400. */
+.sdbaris{font-family:P;font-weight:700;text-transform:uppercase;color:#FFFFFF;line-height:.98;letter-spacing:-.005em;white-space:nowrap;text-align:center;
+  -webkit-text-stroke:13px #04070B;paint-order:stroke fill;text-shadow:0 12px 34px rgba(0,0,0,.85)}
+.sdbaris .aksen,.jdna .aksen{color:#FFB547}
+.sdmerek{font-family:P;font-size:31px;letter-spacing:.34em;color:rgba(255,255,255,.86);margin-top:28px;-webkit-text-stroke:6px #04070B;paint-order:stroke fill}
+.jdna{font-family:P!important;font-weight:700;text-transform:uppercase;color:#FFFFFF!important;letter-spacing:-.005em!important;text-shadow:0 12px 34px rgba(0,0,0,.85)!important}
 </style></head><body><div id=v>
 
 <!-- ===== studio lebar ===== -->
@@ -225,7 +232,12 @@ const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3), ei
 const sm=(t,f)=>Math.sin(t*f)*.6+Math.sin(t*f*1.618+1.3)*.4;   // goyang halus (frekuensi rendah, tidak patah di 30 fps)
 $('label').textContent=D.label||'';
 if(D.gaya_sub=='dna')$('capwrap').classList.add('dna');
-{const ja=D.judul_awal||{};if(ja.teks){const e=$('judulawalteks');e.textContent=ja.teks;e.style.fontSize=(ja.ukuran||150)+'px';e.style.lineHeight='1.02';e.style.color='#FFE6C8';e.style.webkitTextStroke='14px #05090B';e.style.paintOrder='stroke fill'}}
+{const ja=D.judul_awal||{};if(ja.teks){const e=$('judulawalteks');
+  if(D.sampul&&D.sampul.gaya=='dna'){   // 14 Des: judul pembuka = huruf & warna sampul (janji sampul ditepati di frame 0); '|' = baris baru, *kata* = amber
+   e.classList.add('jdna');e.innerHTML=String(ja.teks).split('|').map(b=>b.trim().replace(/\*([^*]+)\*/g,'<span class=aksen>$1</span>')).join('<br>');
+   e.style.lineHeight='.98';e.style.webkitTextStroke='13px #04070B';e.style.paintOrder='stroke fill';let f=ja.ukuran||150;e.style.fontSize=f+'px';e.style.whiteSpace='nowrap';
+   while(e.scrollWidth>960&&f>90){f-=4;e.style.fontSize=f+'px'}}
+  else{e.textContent=ja.teks;e.style.fontSize=(ja.ukuran||150)+'px';e.style.lineHeight='1.02';e.style.color='#FFE6C8';e.style.webkitTextStroke='14px #05090B';e.style.paintOrder='stroke fill'}}}
 // ---------- set studio ----------
 function jam(cx,cy,r,detikA,mnt=13){const ah=(1+mnt/60)*30,am=mnt*6;const h=(a,l,w,c='#0A1418')=>`<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(a*Math.PI/180)*l}" y2="${cy-Math.cos(a*Math.PI/180)*l}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
  let t='';for(let i=0;i<60;i++){const a=i*6*Math.PI/180,big=i%5==0;t+=`<line x1="${cx+Math.sin(a)*r*(big?.78:.86)}" y1="${cy-Math.cos(a)*r*(big?.78:.86)}" x2="${cx+Math.sin(a)*r*.9}" y2="${cy-Math.cos(a)*r*.9}" stroke="#0A1418" stroke-width="${big?r*.045:r*.015}"/>`}
@@ -1105,7 +1117,8 @@ function nilai(arr,t){const i=Math.max(0,Math.min(arr.length-1,Math.round(t*30))
 function gambarAdegan(s,t,op){
  const el=$('S_'+s.n); el.style.opacity=op; el.style.zIndex=op<1?2:1;
  // 14 Des (bedah visual): gaya_visual 'noir' = kasus dingin & gelap; bidikan bertanda hangat (studio penutup) tetap warna asli
- if(D.gaya_visual=='noir')el.style.filter=s.hangat?'':'saturate(.5) contrast(1.15) brightness(.86)';
+ if(D.gaya_visual=='noir'){const pembuka=s.a<=.01&&D.sampul&&D.sampul.gaya=='dna';   // 14 Des (riset sampul): bidikan pembuka = cahaya sampul (janji sampul di frame 0); noir sedikit diterangkan supaya tidak keruh di HP
+  const S=D.sampul||{};el.style.filter=s.hangat?'':pembuka?`saturate(${S.saturasi??.9}) contrast(${S.kontras??1.12}) brightness(${Math.min(1.45,S.terang??1.3)})`:'saturate(.6) contrast(1.15) brightness(.93)'}
  const lt=t-s.a, u=cl(lt/Math.max(.1,s.b-s.a)), M=nilai(D.mulut,t)||{s:null,v:0}, teg=nilai(D.teg,t)||0;
  // tokoh: mulut, kedip, ekspresi dari linimasa
  el.querySelectorAll('.tok[data-s]').forEach(tk=>{const id=tk.dataset.s, bicara=(M.s==id);
@@ -1224,8 +1237,28 @@ function gambarAdegan(s,t,op){
  el.querySelectorAll('.hujan').forEach(h=>{const r=D.ev.reda;if(r){if(h.dataset.o==null)h.dataset.o=h.style.opacity||1;h.style.opacity=h.dataset.o*(1-(1-r[2])*cl((t-r[0])/r[1]))}});
  el.querySelectorAll('.hujan').forEach(h=>h.style.transform=`translate(${(t*90)%61}px,${(t*420)%240}px)`);
 }
+function sampulDNA(t){   // 14 Des (riset sampul niche horor): lihat README §Sampul DNA
+ const S=D.sampul;$('capwrap').innerHTML='';$('padam').style.opacity=0;window._sampul=true;
+ const s={n:S.adegan,a:t-1,b:t+1,eks:S.eks||{},gerak:'diam',hangat:!!S.hangat};gambarAdegan(s,t,1);
+ const el=$('S_'+S.adegan),cam=el.querySelector('.cam'),k=S.kamera||{};
+ if(cam)cam.style.transform=`translate(${k.x||0}px,${k.y||0}px) scale(${k.z||1.04})`;
+ // sampul lebih terang dari video: target ukur L petak >= 28, kontras >= 24 (sampul pemenang niche L 28-46, kontras 24-28)
+ el.style.filter=`saturate(${S.saturasi??.9}) contrast(${S.kontras??1.12}) brightness(${S.terang??1.3})`;
+ $('tint').style.opacity=0;$('gelap').style.opacity=S.vinyet??.35;$('dingin').style.opacity=S.hangat?0:(S.dingin??.18);
+ $('statis').style.opacity=0;$('kilat').style.opacity=0;$('label').style.display='none';$('judulawal').style.opacity=0;
+ const so=S.sorot,sp=$('sampul');sp.style.display='block';
+ const br=String(S.teks).split('|').map(b=>b.trim().replace(/\*([^*]+)\*/g,'<span class=aksen>$1</span>'));
+ sp.innerHTML=(so?`<div style="position:absolute;inset:0;background:radial-gradient(circle ${so[2]}px at ${so[0]}px ${so[1]}px,rgba(255,206,140,${so[3]??.42}),rgba(255,206,140,0) 72%);mix-blend-mode:screen"></div>`:'')
+  +`<div style="position:absolute;left:0;right:0;top:${S.bayang??1080}px;bottom:0;background:linear-gradient(to bottom,rgba(9,22,32,0),rgba(9,22,32,.58) 30%,rgba(9,22,32,.8))"></div>`
+  +`<div id=sdna style="position:absolute;left:0;right:0;top:${S.y||1000}px;display:flex;flex-direction:column;align-items:center">${br.map(b=>`<div class=sdbaris>${b}</div>`).join('')}<div class=sdmerek>RADIO KENTONGAN · 101,3 FM</div></div>`;
+ const rows=[...sp.querySelectorAll('.sdbaris')];let f=S.ukuran||240;const atur=()=>rows.forEach(r=>r.style.fontSize=f+'px');
+ atur();while(Math.max(...rows.map(r=>r.scrollWidth))>(S.lebar||980)&&f>96){f-=4;atur()}
+ const box=$('sdna'),bawah=box.offsetTop+box.offsetHeight;if(bawah>1400)box.style.top=(box.offsetTop-(bawah-1400))+'px';   // zona aman beranda
+ $('v').querySelector('.handle').style.opacity=0;
+}
 function render(t,mode){
  document.querySelectorAll('.L').forEach(e=>{e.style.opacity=0});
+ if(mode=='sampul'&&D.sampul&&D.sampul.gaya=='dna'){sampulDNA(t);return}
  if(mode=='sampul'){$('capwrap').innerHTML='';$('padam').style.opacity=0;window._sampul=true;const s={n:D.sampul.adegan,a:t-1,b:t+1,eks:D.sampul.eks||{},gerak:'diam'};gambarAdegan(s,t,1);
    $('tint').style.opacity=.55;$('gelap').style.opacity=.6;$('dingin').style.opacity=0;$('statis').style.opacity=0;$('kilat').style.opacity=0;$('label').style.display='none';$('judulawal').style.opacity=0;
    const sp=$('sampul');sp.style.display='block';sp.innerHTML=`<div style="position:absolute;left:0;right:0;top:1250px;display:flex;flex-direction:column;align-items:center;gap:26px">
@@ -1235,13 +1268,13 @@ function render(t,mode){
    return}
  const [s,p]=segPada(t); const tr=s.tr==null?.45:(s.tr<=0?0:Math.max(.4,s.tr)); const k=tr>0?cl((t-s.a)/tr):1;   // tr 0 = potong keras (kejutan)
  if(p&&k<1){gambarAdegan(p,t,1);gambarAdegan(s,t,Math.min(.999,.5-.5*Math.cos(Math.PI*k)))}else gambarAdegan(s,t,1);   // M2-09: opasitas transisi maks .999 (pembulatan ke 1 = zIndex sama -> adegan lama berkedip 1 frame)
- $('dingin').style.opacity=(D.gaya_visual=='noir'&&!s.hangat)?1:0;   // 14 Des: tirai dingin kasus; studio penutup (hangat) tetap hangat
+ $('dingin').style.opacity=(D.gaya_visual=='noir'&&!s.hangat)?(s.a<=.01&&D.sampul&&D.sampul.gaya=='dna'?.25:.85):0;   // 14 Des: tirai dingin kasus; studio penutup (hangat) tetap hangat; bidikan pembuka setipis sampul
  {const ik=x=>x&&!TERANG.has(x.n)?1:0,e=(p&&k<1)?.5-.5*Math.cos(Math.PI*k):1;$('padam').style.opacity=padamPada(t)*((p&&k<1)?(1-e)*ik(p)+e*ik(s):ik(s))}
  {const ja=D.judul_awal||{},sp=ja.sampai||3;$('judulawal').style.opacity=ja.teks?(t<sp-.35?1:cl((sp-t)/.35)):0}   // DNA 13 Des: judul hanya detik 0-3
  {const lm=D.label_mulai||0;$('label').style.opacity=lm>0?.85*cl((t-lm)/.4):''}   // DNA 13 Des: kode kasus baru muncul setelah detik lm
  const teg=nilai(D.teg,t)||0;
  $('tint').style.opacity=cl((teg-.35)/.65)*.95;
- $('gelap').style.opacity=D.gaya_visual=='noir'?Math.max(.5,teg*.85):teg*.8;
+ $('gelap').style.opacity=D.gaya_visual=='noir'?Math.max(.4,teg*.85):teg*.8;
  // statis: amplop halus dari mesin (0..1), pola digeser
  const st=nilai(D.statis,t)||0; $('statis').style.opacity=st*.28;
  if(st>0){sc.clearRect(0,0,270,480);const off=Math.floor((t*30*137)%480);sc.drawImage(noise,0,off,270,480,0,0,270,480)}
