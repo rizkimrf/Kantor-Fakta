@@ -1,5 +1,5 @@
 {
- "tahap": "review",
+ "tahap": "menunggu_persetujuan",
  "id_usulan": "M2-08",
  "judul": "Siaran Tanpa Jeda | Pendengar Terakhir II 8/9",
  "format_resep": "pendengar-terakhir",
@@ -58,6 +58,20 @@
    "waktu": "2026-12-13T11:45+08:00",
    "siapa": "Ken",
    "teks": "Review 10/10 (review.md). Loudness dikoreksi Ken -14,7 → -14,0 LUFS (audio saja, video tidak dirender ulang). cek_video & cek_mulus LULUS. SHA256 d884edf83a583e13…. Menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-13T12:10+08:00",
+   "siapa": "Dimas",
+   "teks": "QC mandiri render d884edf8…: PASS, RUBRIK 10/10. cek_video/cek_mulus/cek_standar LULUS; -14,0 LUFS LRA 3,1; cropdetect bersih 1973/1973, tanpa black/freeze/hening. 25+ bingkai + sampul dilihat: Laila tak terlihat, tanpa darah, hantu tak utuh. Kanon: Wiryo = kakak Nek Ijah; kaca foto 1979 dijawab. II-E08 diubah ke 'ditanam'. Catatan kecil: subtitle menyentuh atas kisi speaker radio di close-up dial; umur Nek Ijah 1979 untuk II 9; aset_manifest.md belum ada. Tahap tidak diubah."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-13T12:10+08:00",
+   "catatan": "QC Dimas PASS 10/10 (SHA256 d884edf8…). Diunggah ke Kantor Visual (video & sampul). Catatan kecil Dimas (dial radio vs subtitle; umur Nek Ijah 1979) dicatat untuk video berikutnya."
   }
- ]
+ ],
+ "video_asset_id": "3e74dd48cf559b6a03605b2cb19fc892",
+ "thumb_asset_id": "9dc1d7690539d36020f0168579716e78"
 }
