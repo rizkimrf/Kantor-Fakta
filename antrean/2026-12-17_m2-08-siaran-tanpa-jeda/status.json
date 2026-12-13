@@ -1,5 +1,5 @@
 {
- "tahap": "naskah",
+ "tahap": "produksi",
  "id_usulan": "M2-08",
  "judul": "Siaran Tanpa Jeda | Pendengar Terakhir II 8/9",
  "format_resep": "pendengar-terakhir",
@@ -36,6 +36,18 @@
    "waktu": "2026-12-13T10:35+08:00",
    "siapa": "Rudi",
    "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: \"Radio studio membacakan nama penyiar yang hilang\"; sampul: NAMA PENYIAR · 101,3 FM. Tahap -> naskah."
+  },
+  {
+   "waktu": "2026-12-13T10:55+08:00",
+   "siapa": "Putri",
+   "teks": "Tahap naskah selesai: naskah.json + naskah_suara.txt. 18 adegan, 154 kata (±68 dtk), 3 suara (Ratih, Penelepon, Nek Ijah), 17 tag emosi, 0 bisikan, jeda di adegan 17. Hook Ratih 8 kata: \"Radio studio membacakan nama-nama penyiar yang pernah hilang.\"; N1: kentongan teras berbunyi sendiri tiga kali; taruhan ±17 dtk. Penutup Penelepon [flat]: \"Tinggal satu nama lagi.\" Tanam II-E08 (jam tangan W 1979, gambar saja), bayar utang kanon suara rekaman 2019. cek_standar.py belum dijalankan (tanpa Bash) — mohon Ken. Tahap -> cek_fakta."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-13T10:45+08:00",
+   "catatan": "cek_standar.py LULUS (154 kata, 17 tag, 0 bisikan). Cek naskah Ken lolos tanpa perubahan (cek_fakta.md). N1 dipenuhi. Penelepon 6 baris (membacakan nama) diizinkan."
   }
  ]
 }
