@@ -1,5 +1,5 @@
 {
- "tahap": "review",
+ "tahap": "menunggu_persetujuan",
  "id_usulan": "M2-09",
  "judul": "Pendengar Terakhir | Pendengar Terakhir II 9/9",
  "format_resep": "pendengar-terakhir",
@@ -58,6 +58,20 @@
    "waktu": "2026-12-13T12:55+08:00",
    "siapa": "Ken",
    "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. -14,1 LUFS. Menunggu QC Dimas."
+  },
+  {
+   "waktu": "2026-12-13T13:20+08:00",
+   "siapa": "Dimas",
+   "teks": "QC PASS (qc.md). SHA256 b7df54f7…980d. cek_video/cek_mulus/cek_standar LULUS; -14,1 LUFS, LRA 4,5, TP -1,4; crop/black/freeze bersih. RUBRIK 10/10 + N1 ✓; kanon tuntas (aturan radio, Laila, Wiryo, Upik selamat, 01.14). Subtitle di upikpulang menutupi badan & radio Upik, wajah & rangkulan terlihat → tidak melanggar STANDAR MUTU 3 (catatan untuk cetakan). easter_egg.json: II-E07 & II-E08 dibayar, II-E09 ditanam."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-13T13:20+08:00",
+   "catatan": "QC Dimas PASS 10/10 (SHA256 b7df54f7…). Diunggah ke Kantor Visual. Catatan cetakan Dimas (upikpulang naik 150 px, warna radio pak tua, label vs foto) untuk video berikutnya."
   }
- ]
+ ],
+ "video_asset_id": "952eff644c3a0b8d3fbef5eff7abd8ea",
+ "thumb_asset_id": "963f0aac6d7dc51c4c2fbb4865c46c0d"
 }
