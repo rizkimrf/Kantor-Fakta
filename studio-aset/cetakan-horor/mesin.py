@@ -89,7 +89,7 @@ for b, L in zip(baris, LIN["baris"]):
 # ---------- 2. linimasa ----------
 seg_adegan = []      # (t, adegan, eks, gerak, tr)
 def ganti(t, A):
-    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3)})
+    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat"))})
 t = LIN.get("mulai", .05)
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     for S in L.get("sisip", []):                                  # gambar benda tanpa suara sebelum baris
@@ -412,7 +412,8 @@ if CAP and CAP[0]["a"] < .4:
 DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg],
                    "statis": [round(float(x), 3) for x in statis], "kilat": [round(float(x), 3) for x in kilat],
                    "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""}),
-                   "label_mulai": LIN.get("label_mulai", 0), "judul_awal": LIN.get("judul_awal", {}), "gaya_sub": LIN.get("gaya_sub", "")})
+                   "label_mulai": LIN.get("label_mulai", 0), "judul_awal": LIN.get("judul_awal", {}), "gaya_sub": LIN.get("gaya_sub", ""),
+                   "gaya_visual": LIN.get("gaya_visual", "")})
 HTML = (SINI / "cetakan.html").read_text().replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + DATA + ";")
 (tmp / "p.html").write_text(HTML)
 (FOLDER / "_kerja").mkdir(exist_ok=True)

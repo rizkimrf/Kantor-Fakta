@@ -14,6 +14,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
 .bawah{position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(180deg,rgba(10,20,24,0),rgba(10,20,24,.78) 60%)}
 #tint{z-index:5;position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(215,38,61,.18),rgba(110,10,24,.62));mix-blend-mode:multiply;opacity:0}
 #padam{z-index:5;position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,rgba(4,9,12,.4),rgba(4,9,12,.9));opacity:0}
+#dingin{z-index:4;position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(70,110,150,.55),rgba(25,45,70,.7));mix-blend-mode:multiply;opacity:0}
 #gelap{z-index:5;position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 35%,rgba(8,14,18,.7) 100%);opacity:0}
 #statis{z-index:6;position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:screen}
 #kilat{z-index:20;position:absolute;inset:0;pointer-events:none;background:#fff;opacity:0}
@@ -211,7 +212,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
   <div class=frek style="font-size:70px;margin-top:14px">101,3 FM</div>
   <div class=teks style="font-family:PI;font-size:56px;margin-top:60px">Masih ada yang belum tidur?</div></div><div class=vign></div></div>
 
-<div id=padam></div><div id=tint></div><div id=gelap></div><canvas id=statis width=270 height=480 style="width:1080px;height:1920px"></canvas>
+<div id=padam></div><div id=tint></div><div id=dingin></div><div id=gelap></div><canvas id=statis width=270 height=480 style="width:1080px;height:1920px"></canvas>
 <div class=label id=label></div><div id=judulawal><div class=judul id=judulawalteks></div></div><div class=handle>@radiokentongan</div>
 <div id=capwrap class=cap></div>
 <div id=sampul style="position:absolute;inset:0;display:none;z-index:12"></div>
@@ -1103,6 +1104,8 @@ function segPada(t){let a=null,p=null;for(let i=0;i<D.seg.length;i++){const s=D.
 function nilai(arr,t){const i=Math.max(0,Math.min(arr.length-1,Math.round(t*30)));return arr[i]}
 function gambarAdegan(s,t,op){
  const el=$('S_'+s.n); el.style.opacity=op; el.style.zIndex=op<1?2:1;
+ // 14 Des (bedah visual): gaya_visual 'noir' = kasus dingin & gelap; bidikan bertanda hangat (studio penutup) tetap warna asli
+ if(D.gaya_visual=='noir')el.style.filter=s.hangat?'':'saturate(.5) contrast(1.15) brightness(.86)';
  const lt=t-s.a, u=cl(lt/Math.max(.1,s.b-s.a)), M=nilai(D.mulut,t)||{s:null,v:0}, teg=nilai(D.teg,t)||0;
  // tokoh: mulut, kedip, ekspresi dari linimasa
  el.querySelectorAll('.tok[data-s]').forEach(tk=>{const id=tk.dataset.s, bicara=(M.s==id);
@@ -1114,6 +1117,7 @@ function gambarAdegan(s,t,op){
  if(gerak=='dorong'){z=1.02+.07*eio(u)}
  if(gerak=='tarik'){z=1.12-.08*eio(u)}
  if(gerak=='geser'){z=1.06;tx=-40+80*eio(u)}
+ if(gerak=='guncang'){z=1.08;tx=sm(t,9)*16;ty=sm(t+3.1,9)*11}   // 14 Des: guncang untuk kejutan
  if(gerak=='tajam'){z=1.0+.22*eo(lt/1.2)}
  // goyang kamera saat tegang: halus, frekuensi rendah
  tx+=sm(t,3.1)*teg*14; ty+=sm(t+5,2.7)*teg*10;
@@ -1223,7 +1227,7 @@ function gambarAdegan(s,t,op){
 function render(t,mode){
  document.querySelectorAll('.L').forEach(e=>{e.style.opacity=0});
  if(mode=='sampul'){$('capwrap').innerHTML='';$('padam').style.opacity=0;window._sampul=true;const s={n:D.sampul.adegan,a:t-1,b:t+1,eks:D.sampul.eks||{},gerak:'diam'};gambarAdegan(s,t,1);
-   $('tint').style.opacity=.55;$('gelap').style.opacity=.6;$('statis').style.opacity=0;$('kilat').style.opacity=0;$('label').style.display='none';$('judulawal').style.opacity=0;
+   $('tint').style.opacity=.55;$('gelap').style.opacity=.6;$('dingin').style.opacity=0;$('statis').style.opacity=0;$('kilat').style.opacity=0;$('label').style.display='none';$('judulawal').style.opacity=0;
    const sp=$('sampul');sp.style.display='block';sp.innerHTML=`<div style="position:absolute;left:0;right:0;top:1250px;display:flex;flex-direction:column;align-items:center;gap:26px">
    <div class=judul style="font-size:${D.sampul.ukuran||190}px;line-height:1;white-space:nowrap;color:#FFE6C8;-webkit-text-stroke:14px #05090B;paint-order:stroke fill">${D.sampul.teks}</div>
    <div class=frek style="font-size:62px;-webkit-text-stroke:8px #05090B;paint-order:stroke fill">${D.sampul.sub||''}</div></div>`;
@@ -1231,12 +1235,13 @@ function render(t,mode){
    return}
  const [s,p]=segPada(t); const tr=s.tr==null?.45:(s.tr<=0?0:Math.max(.4,s.tr)); const k=tr>0?cl((t-s.a)/tr):1;   // tr 0 = potong keras (kejutan)
  if(p&&k<1){gambarAdegan(p,t,1);gambarAdegan(s,t,Math.min(.999,.5-.5*Math.cos(Math.PI*k)))}else gambarAdegan(s,t,1);   // M2-09: opasitas transisi maks .999 (pembulatan ke 1 = zIndex sama -> adegan lama berkedip 1 frame)
+ $('dingin').style.opacity=(D.gaya_visual=='noir'&&!s.hangat)?1:0;   // 14 Des: tirai dingin kasus; studio penutup (hangat) tetap hangat
  {const ik=x=>x&&!TERANG.has(x.n)?1:0,e=(p&&k<1)?.5-.5*Math.cos(Math.PI*k):1;$('padam').style.opacity=padamPada(t)*((p&&k<1)?(1-e)*ik(p)+e*ik(s):ik(s))}
  {const ja=D.judul_awal||{},sp=ja.sampai||3;$('judulawal').style.opacity=ja.teks?(t<sp-.35?1:cl((sp-t)/.35)):0}   // DNA 13 Des: judul hanya detik 0-3
  {const lm=D.label_mulai||0;$('label').style.opacity=lm>0?.85*cl((t-lm)/.4):''}   // DNA 13 Des: kode kasus baru muncul setelah detik lm
  const teg=nilai(D.teg,t)||0;
  $('tint').style.opacity=cl((teg-.35)/.65)*.95;
- $('gelap').style.opacity=teg*.8;
+ $('gelap').style.opacity=D.gaya_visual=='noir'?Math.max(.5,teg*.85):teg*.8;
  // statis: amplop halus dari mesin (0..1), pola digeser
  const st=nilai(D.statis,t)||0; $('statis').style.opacity=st*.28;
  if(st>0){sc.clearRect(0,0,270,480);const off=Math.floor((t*30*137)%480);sc.drawImage(noise,0,off,270,480,0,0,270,480)}

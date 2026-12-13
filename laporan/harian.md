@@ -1,3 +1,11 @@
+# Riset lanjutan & bedah visual — Sen 14 Des 2026 00.47–00.58 WITA (Ken, atas perintah Bos)
+Dokumen: https://claude.ai/artifact/7JfnFuHNVBYfNN4ffwDrEv (peta niche diperluas, retensi, mesin "ditunggu", fans, bedah visual/suara/cerita, uang, rencana 30 hari).
+- Uang: Nadia Omara ±US$70 rb/bln (perkiraan vidIQ), 361 jt tayangan/30 hari → RPM ±US$0,19; KHW 400 (2 jam 41 mnt, 118,9 jt) ≈ Rp 0,4–1,06 miliar. Shorts RPM median US$0,03 vs video panjang US$2,32. YPP mulai 1 Feb 2027: 8.000 jam/365 hari atau 20 jt Shorts/90 hari; bagi hasil Shorts hanya untuk kanal ≥10 jt Shorts/90 hari. Jalan uang tercepat: Facebook Monetisasi Konten, lalu YPP lewat video panjang.
+- Bedah visual (render ulang tanpa kredit): PT-05/M2-09 72–74% bidikan zoom pelan sama, larut 0,3 dtk hampir di semua pergantian, 10/18 slot wajah kartun ramah, ancaman terlihat 0–1 kali, warna hangat.
+- Dipasang: `gaya_visual: "noir"` + `"hangat": true` untuk studio penutup, gerak `guncang`, gerbang S13 (ritme editing), aturan §DNA "Visual & editing" dan "Ditunggu & komunitas" di `kentongan-inti`.
+- Produksi Kasus 01 (Selasa): linimasa wajib `gaya_visual: "noir"`, penutup `hangat`, lulus S12–S13.
+- **Menunggu keputusan Bos:** video panjang mingguan (Kasus Lengkap / Malam Jumat 101,3), jadwal tayang tetap 19.30 WITA, daftar Facebook Monetisasi Konten, Kotak Surat 101,3 (formulir), suara manusia untuk video panjang, paket SFX, pilihan suara narator.
+
 # Keputusan Bos — Min 13 Des 2026 22.53 WITA (chat) + audit suara
 1. DNA "Satu Malam, Satu Kasus" jadi format utama SEMUA serial (Satu Kasus, Telepon Masuk, Belum Terjawab), kualitas 100/10 — termasuk pilot Kasus 01.
 2. Tayang 2 konten per hari. 3. Nama komunitas: **Warga Yang Belum Tidur**. 4. Jam unggah bebas 19.30–22.00 WITA (Bos unggah manual). 5. vidIQ: channel disambungkan Bos nanti.

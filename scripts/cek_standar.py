@@ -111,7 +111,7 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
         cek("S10 kartu akhir menyebut judul bagian berikutnya (2-6 kata)", 2 <= len(kata(bb)) <= 6, f"\"{bb}\"")
     # S4-S6 dari linimasa.json (dibuat Kiki di tahap produksi)
     lp = f / "linimasa.json"
-    if perlu(lp, "S4-S6 & S12 linimasa DNA"):
+    if perlu(lp, "S4-S6, S12, S13 linimasa DNA"):
         L = json.loads(lp.read_text(encoding="utf-8"))
         bs = L.get("baris") or [{}]
         A0 = (bs[0].get("sisip") or [bs[0]])[0]
@@ -136,6 +136,19 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
         jd, jn = L.get("jeda", .1), L.get("jeda_napas_maks", .18)
         cek("S12 ruang hening: jeda antar baris >= 0,3, napas >= 0,5, minimal 1 hantaman sesudah hening >= 0,6 dtk (latar sisa <= 0,12)",
             jd >= .3 and jn >= .5 and utama, f"jeda {jd}, jeda_napas_maks {jn}, hantaman sesudah hening {len(utama)}")
+        # S13 (bedah visual 14 Des): PT-05/M2-09 72-74% bidikan = zoom pelan yang sama, hampir semua larut 0,3 dtk, warna hangat.
+        bid = []
+        for b in bs:
+            bid += list(b.get("sisip") or []) + [b]
+        bid += list(L.get("penutup") or [])
+        gerak = [x.get("gerak", "dorong") for x in bid]
+        dorong = gerak.count("dorong") / max(1, len(gerak))
+        keras = sum(1 for x in bid[1:] if float(x.get("tr", .3)) <= .05) / max(1, len(bid) - 1)
+        ok13 = (dorong <= .5 and "diam" in gerak and any(g in gerak for g in ("tajam", "guncang")) and keras >= .4
+                and L.get("gaya_visual") == "noir")
+        cek("S13 ritme editing: zoom pelan <= 50%, ada bidikan diam & sentakan, potong keras >= 40%, gaya_visual noir",
+            ok13, f"zoom pelan {dorong:.0%}, diam {gerak.count('diam')}, sentak {gerak.count('tajam') + gerak.count('guncang')}, "
+                  f"potong keras {keras:.0%}, gaya_visual {L.get('gaya_visual', '-')}")
     # S11: keterangan wajib di deskripsi per serial (paket unggah dibuat Rudi di tahap review)
     wajib = {"satu-kasus": ("cerita fiksi",), "telepon-masuk": ("diadaptasi", "izin"), "belum-terjawab": ("sumber",)}[fmt]
     pu = next((x for x in (f / "paket_unggah.md", f / "seo.md") if x.exists()), f / "paket_unggah.md")
