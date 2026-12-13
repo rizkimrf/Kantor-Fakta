@@ -1,77 +1,84 @@
 {
- "tahap": "menunggu_persetujuan",
- "id_usulan": "M2-08",
- "judul": "Siaran Tanpa Jeda | Pendengar Terakhir II 8/9",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "rencana_tayang": "2026-12-17 18:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
+  "tahap": "disetujui",
+  "id_usulan": "M2-08",
+  "judul": "Siaran Tanpa Jeda | Pendengar Terakhir II 8/9",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "rencana_tayang": "2026-12-17 18:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   },
-  "tiktok": {
-   "catatan": "unggah manual"
-  },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- },
- "riwayat": [
-  {
-   "waktu": "2026-12-13T10:05+08:00",
-   "siapa": "Ken",
-   "teks": "Produksi 09.47 Min 13 Des: M2-08 dari kantor/usulan (disetujui, produksi hari ini). Kredit ElevenLabs sisa 2.265/40.000 (5,7%, API; reset ±15 Des) — cukup untuk 2 Shorts (±1.350). Aturan N1 (evaluasi 12 Des) wajib: detik 4–10 = kejadian baru, tanpa rujukan 'kemarin/tapi/padahal'."
-  },
-  {
-   "waktu": "2026-12-13T10:20+08:00",
-   "siapa": "Laras",
-   "teks": "Tahap ide selesai: rencana_bagian.md II 8/9 (klimaks). Putus: kakak Nek Ijah = Wiryo; kaca foto 1979 = pantulan waktu siaran; tanam II-E08, bayar utang kanon suara rekaman 2019; kanon_v2 & telur_musim2 diperbarui. Tahap -> pilih."
-  },
-  {
-   "waktu": "2026-12-13T10:35+08:00",
-   "siapa": "Rudi",
-   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: \"Radio studio membacakan nama penyiar yang hilang\"; sampul: NAMA PENYIAR · 101,3 FM. Tahap -> naskah."
-  },
-  {
-   "waktu": "2026-12-13T10:55+08:00",
-   "siapa": "Putri",
-   "teks": "Tahap naskah selesai: naskah.json + naskah_suara.txt. 18 adegan, 154 kata (±68 dtk), 3 suara (Ratih, Penelepon, Nek Ijah), 17 tag emosi, 0 bisikan, jeda di adegan 17. Hook Ratih 8 kata: \"Radio studio membacakan nama-nama penyiar yang pernah hilang.\"; N1: kentongan teras berbunyi sendiri tiga kali; taruhan ±17 dtk. Penutup Penelepon [flat]: \"Tinggal satu nama lagi.\" Tanam II-E08 (jam tangan W 1979, gambar saja), bayar utang kanon suara rekaman 2019. cek_standar.py belum dijalankan (tanpa Bash) — mohon Ken. Tahap -> cek_fakta."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-13T10:45+08:00",
-   "catatan": "cek_standar.py LULUS (154 kata, 17 tag, 0 bisikan). Cek naskah Ken lolos tanpa perubahan (cek_fakta.md). N1 dipenuhi. Penelepon 6 baris (membacakan nama) diizinkan."
-  },
-  {
-   "waktu": "2026-12-13T11:40+08:00",
-   "siapa": "Kiki",
-   "teks": "Produksi selesai. Suara SEKALI via suara.py: 1.295 karakter ElevenLabs (eleven_v4, tercatat di aset/log_kredit.csv; sisa ±970), tanpa celah > 1,2 dtk sehingga tanpa perbaikan audio. Cetakan-horor dipakai ulang (linimasa.json, label 'PENDENGAR TERAKHIR II · 8/9'): 65,8 dtk, 35 ganti gambar (±32/menit). Adegan baru: ratihradio/ratihradiodekat (hook & sampul), radiomeja, radiodial, radiogetar, lampustudio (lampu padam bertahap 1 lalu 2, studio menggelap), kursikaca, kentonganketuk, jamtanganw (II-E08 'W 1979', gambar saja), rekamanlaila; sfx baru `lampu` di mesin.py. Laila tidak terlihat (tanpa silhuet penelepon); bayangan anak di kaca foto 1979 saat Nek Ijah bicara; Upik takut, tidak terluka; tanpa darah. Sampul: wajah Ratih dekat tegang + radio kuning menyala, 'NAMA PENYIAR' / '101,3 FM'. cek_video LULUS (17,0 MB); cek_mulus LULUS di putaran 2 (putaran 1: ayunan kentongan & kedip lampu terbaca frame dobel → diganti sentakan satu arah & pudar linear). -14,7 LUFS, LRA 3,2. Bingkai 0, 5, 20, 29, 35,7, 40 dtk + sampul dilihat sendiri dari final.mp4. SHA256 918af70fa3ef4848…. Tahap -> review."
-  },
-  {
-   "waktu": "2026-12-13T11:45+08:00",
-   "siapa": "Ken",
-   "teks": "Review 10/10 (review.md). Loudness dikoreksi Ken -14,7 → -14,0 LUFS (audio saja, video tidak dirender ulang). cek_video & cek_mulus LULUS. SHA256 d884edf83a583e13…. Menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-13T12:10+08:00",
-   "siapa": "Dimas",
-   "teks": "QC mandiri render d884edf8…: PASS, RUBRIK 10/10. cek_video/cek_mulus/cek_standar LULUS; -14,0 LUFS LRA 3,1; cropdetect bersih 1973/1973, tanpa black/freeze/hening. 25+ bingkai + sampul dilihat: Laila tak terlihat, tanpa darah, hantu tak utuh. Kanon: Wiryo = kakak Nek Ijah; kaca foto 1979 dijawab. II-E08 diubah ke 'ditanam'. Catatan kecil: subtitle menyentuh atas kisi speaker radio di close-up dial; umur Nek Ijah 1979 untuk II 9; aset_manifest.md belum ada. Tahap tidak diubah."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-13T12:10+08:00",
-   "catatan": "QC Dimas PASS 10/10 (SHA256 d884edf8…). Diunggah ke Kantor Visual (video & sampul). Catatan kecil Dimas (dial radio vs subtitle; umur Nek Ijah 1979) dicatat untuk video berikutnya."
-  }
- ],
- "video_asset_id": "3e74dd48cf559b6a03605b2cb19fc892",
- "thumb_asset_id": "9dc1d7690539d36020f0168579716e78"
+  "riwayat": [
+    {
+      "waktu": "2026-12-13T10:05+08:00",
+      "siapa": "Ken",
+      "teks": "Produksi 09.47 Min 13 Des: M2-08 dari kantor/usulan (disetujui, produksi hari ini). Kredit ElevenLabs sisa 2.265/40.000 (5,7%, API; reset ±15 Des) — cukup untuk 2 Shorts (±1.350). Aturan N1 (evaluasi 12 Des) wajib: detik 4–10 = kejadian baru, tanpa rujukan 'kemarin/tapi/padahal'."
+    },
+    {
+      "waktu": "2026-12-13T10:20+08:00",
+      "siapa": "Laras",
+      "teks": "Tahap ide selesai: rencana_bagian.md II 8/9 (klimaks). Putus: kakak Nek Ijah = Wiryo; kaca foto 1979 = pantulan waktu siaran; tanam II-E08, bayar utang kanon suara rekaman 2019; kanon_v2 & telur_musim2 diperbarui. Tahap -> pilih."
+    },
+    {
+      "waktu": "2026-12-13T10:35+08:00",
+      "siapa": "Rudi",
+      "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: \"Radio studio membacakan nama penyiar yang hilang\"; sampul: NAMA PENYIAR · 101,3 FM. Tahap -> naskah."
+    },
+    {
+      "waktu": "2026-12-13T10:55+08:00",
+      "siapa": "Putri",
+      "teks": "Tahap naskah selesai: naskah.json + naskah_suara.txt. 18 adegan, 154 kata (±68 dtk), 3 suara (Ratih, Penelepon, Nek Ijah), 17 tag emosi, 0 bisikan, jeda di adegan 17. Hook Ratih 8 kata: \"Radio studio membacakan nama-nama penyiar yang pernah hilang.\"; N1: kentongan teras berbunyi sendiri tiga kali; taruhan ±17 dtk. Penutup Penelepon [flat]: \"Tinggal satu nama lagi.\" Tanam II-E08 (jam tangan W 1979, gambar saja), bayar utang kanon suara rekaman 2019. cek_standar.py belum dijalankan (tanpa Bash) — mohon Ken. Tahap -> cek_fakta."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-13T10:45+08:00",
+      "catatan": "cek_standar.py LULUS (154 kata, 17 tag, 0 bisikan). Cek naskah Ken lolos tanpa perubahan (cek_fakta.md). N1 dipenuhi. Penelepon 6 baris (membacakan nama) diizinkan."
+    },
+    {
+      "waktu": "2026-12-13T11:40+08:00",
+      "siapa": "Kiki",
+      "teks": "Produksi selesai. Suara SEKALI via suara.py: 1.295 karakter ElevenLabs (eleven_v4, tercatat di aset/log_kredit.csv; sisa ±970), tanpa celah > 1,2 dtk sehingga tanpa perbaikan audio. Cetakan-horor dipakai ulang (linimasa.json, label 'PENDENGAR TERAKHIR II · 8/9'): 65,8 dtk, 35 ganti gambar (±32/menit). Adegan baru: ratihradio/ratihradiodekat (hook & sampul), radiomeja, radiodial, radiogetar, lampustudio (lampu padam bertahap 1 lalu 2, studio menggelap), kursikaca, kentonganketuk, jamtanganw (II-E08 'W 1979', gambar saja), rekamanlaila; sfx baru `lampu` di mesin.py. Laila tidak terlihat (tanpa silhuet penelepon); bayangan anak di kaca foto 1979 saat Nek Ijah bicara; Upik takut, tidak terluka; tanpa darah. Sampul: wajah Ratih dekat tegang + radio kuning menyala, 'NAMA PENYIAR' / '101,3 FM'. cek_video LULUS (17,0 MB); cek_mulus LULUS di putaran 2 (putaran 1: ayunan kentongan & kedip lampu terbaca frame dobel → diganti sentakan satu arah & pudar linear). -14,7 LUFS, LRA 3,2. Bingkai 0, 5, 20, 29, 35,7, 40 dtk + sampul dilihat sendiri dari final.mp4. SHA256 918af70fa3ef4848…. Tahap -> review."
+    },
+    {
+      "waktu": "2026-12-13T11:45+08:00",
+      "siapa": "Ken",
+      "teks": "Review 10/10 (review.md). Loudness dikoreksi Ken -14,7 → -14,0 LUFS (audio saja, video tidak dirender ulang). cek_video & cek_mulus LULUS. SHA256 d884edf83a583e13…. Menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-13T12:10+08:00",
+      "siapa": "Dimas",
+      "teks": "QC mandiri render d884edf8…: PASS, RUBRIK 10/10. cek_video/cek_mulus/cek_standar LULUS; -14,0 LUFS LRA 3,1; cropdetect bersih 1973/1973, tanpa black/freeze/hening. 25+ bingkai + sampul dilihat: Laila tak terlihat, tanpa darah, hantu tak utuh. Kanon: Wiryo = kakak Nek Ijah; kaca foto 1979 dijawab. II-E08 diubah ke 'ditanam'. Catatan kecil: subtitle menyentuh atas kisi speaker radio di close-up dial; umur Nek Ijah 1979 untuk II 9; aset_manifest.md belum ada. Tahap tidak diubah."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-13T12:10+08:00",
+      "catatan": "QC Dimas PASS 10/10 (SHA256 d884edf8…). Diunggah ke Kantor Visual (video & sampul). Catatan kecil Dimas (dial radio vs subtitle; umur Nek Ijah 1979) dicatat untuk video berikutnya."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-13T08:38:23Z",
+      "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
+    }
+  ],
+  "video_asset_id": "3e74dd48cf559b6a03605b2cb19fc892",
+  "thumb_asset_id": "9dc1d7690539d36020f0168579716e78"
 }

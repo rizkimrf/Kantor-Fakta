@@ -1,3 +1,39 @@
+# Evaluasi harian — Min 13 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 8 video/7 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-03 & PT-04) · komentar YouTube dibaca lewat API (hanya baca).
+Terbit hari ini: PT-09 (18.30) & II 1/9 M2-01 (19.30) `disetujui`, kartu "Siap diunggah manual" siap. SHA256 video di Kantor Visual = hash QC Dimas (35479a19… & 4293eef0…) → tidak perlu QC ulang. Bos menyetujui II 8/9 & II 9/9 (Kam 17 Des) — diterapkan sesi ini. PT-07 YouTube dicatat (ID rquB7V0hCTw) → tayang.
+⚠️ **PT-08 (Pendengar Terakhir 8/9, jadwal Sab 12 Des 19.30) belum terdeteksi di YouTube maupun TikTok.** Urutan cerita: PT-08 harus tayang sebelum PT-09. Usul Ken: malam ini PT-08 18.30, PT-09 19.30, lalu seluruh jadwal mundur satu slot — menunggu keputusan Bos (jadwal belum diubah).
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views | TikTok share |
+|---|---|---|---|---|---|---|---|---|
+| ±119 jam | Siaran pertama kami. Katanya bukan. | pembuka | 1.332 | 51,3% | 1,5 (2 subs) | 0 | UNKNOWN (belum cocok) | UNKNOWN |
+| ±94 jam | PT-01 v1 Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir | 1.211 | 46,2% | 0,8 (1 subs) | 0 | 289 | 0 |
+| ±92 jam | PT-02 v1 Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir | 1.247 | 47,5% | 0 | 0 | 149 | 1 |
+| ±70 jam (±72) | PT-03 v2 Ada surat untuk radio kami… | Pendengar Terakhir | 1.237 | 40,2% | 0,8 (1 subs) | 0 | 248 | 0 |
+| ±68 jam (±72) | PT-04 v2 Surat tua ini tahu semua lagu… | Pendengar Terakhir | 929 | 52,5% | 0 | 0 | 146 | 0 (2 komentar) |
+| ±48 jam | PT-05 v2 Upik tidak ada | Pendengar Terakhir | 3.154 | UNKNOWN | UNKNOWN | 2 | 211 | 0 (1 komentar) |
+| ±46 jam | PT-06 v2 Foto peresmian | Pendengar Terakhir | 413 | UNKNOWN | UNKNOWN | 0 | 92 | 0 |
+| ±23 jam (±24) | PT-07 v2 Jam mati di studio kami jalan sendiri | Pendengar Terakhir | 1.346 | UNKNOWN | UNKNOWN | 0 | **357** (tertinggi TikTok RK) | 0 |
+- v2 di ±72 jam: PT-04 52,5% (tertinggi RK, detik 10 = 73%) tapi PT-03 40,2% (detik 10 = 60%). v1 46–47%. Format v2 belum konsisten lebih baik; target ≥ 75% masih jauh.
+- PT-05 berhenti di ±3,15 rb (tidak tumbuh hari kedua); PT-07 1.346 di 23 jam = kedua terbaik. PT-06 tetap terendah (413).
+- ±7 hari & ±30 hari: belum ada video Radio Kentongan. Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa (baru Pendengar Terakhir).
+- Subscriber YouTube 94 → 95. Follower TikTok 801 (tetap), suka total 2.991 → 3.004. Facebook 47.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- ±7 hari (±9 hari): T-06 Sinyal penuh lemot — 1.881 views, 67,6% ditonton, 0,5 subs/1.000 (tetap). Rapor 13 Des (39 video): median 54,0% ditonton, 0,9 subs/1.000.
+
+## Pola tempat penonton pergi (≥ 2 video) → ATURAN NASKAH
+- Kurva baru menguatkan N1: PT-03 0:06 Ratih "Semalam, penelepon jam satu lewat tiga belas tahu namaku." (−10,9) · PT-04 0:06 Ratih "Surat itu kami temukan di gudang bekas kantor pos." (−12,5). Kini **5 video**, bocor terbesar selalu detik 5–7, dan selalu kalimat Ratih yang **menceritakan sesuatu yang sudah lewat** ("semalam", "kami temukan", "kemarin", "padahal").
+- **Aturan N2 (berlaku mulai produksi 14 Des):** detik 4–10 ditulis dalam waktu SEKARANG — tidak ada kata "semalam / tadi / kemarin / dulu / kami temukan". Ratih tidak bercerita; ia bereaksi pada sesuatu yang terjadi di depannya saat itu juga. Latar asal-usul benda (gudang, kantor pos) setelah detik 15. Ken cek di `cek_fakta`, Dimas di QC.
+
+## Komentar berisi teori Pendengar Terakhir
+- YouTube (8 video dibaca): hanya 1 komentar terbaca — PT-05 "jadi bikin penasaran" (bukan teori). TikTok PT-04 (2) & PT-05 (1): isi belum terbaca otomatis → UNKNOWN. Belum ada teori penonton; tidak ada yang dibalas.
+
+## 3 langkah untuk produksi besok
+1. Bos putuskan PT-08: unggah malam ini 18.30 (PT-09 ke 19.30, jadwal mundur 1 slot) atau tetap jadwal lama.
+2. Naskah berikutnya (BT-01 / Musim 3 bila disetujui) memakai N1 + N2: detik 4–10 kejadian baru, waktu sekarang.
+3. Bos mohon tangkapan Studio "tetap menonton" PT-05, PT-06, PT-07 — API belum memberi angkanya.
+
 # Evaluasi harian — Sab 12 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 7 video/6 cocok — Siaran Pertama belum dipasangkan; Instagram GAGAL `media_count`, izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-01 & PT-02) · komentar YouTube dibaca lewat API (hanya baca).
 Terbit hari ini: PT-07 v2 (18.30) & PT-08 v2 (19.30) `disetujui`, kartu "Siap diunggah manual" siap. SHA256 video di Kantor Visual = hash QC Dimas (b1cc889b… & b6fa9efe…) → tidak perlu QC ulang. Bos menyetujui II 6/9 & II 7/9 (Rab 16 Des) — diterapkan sesi ini.
