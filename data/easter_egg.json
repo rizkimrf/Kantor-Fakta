@@ -200,6 +200,18 @@
       "bagian": "Pendengar Terakhir II 6–7",
       "isi": "Nek Ijah: anak berkuncir di kaca foto 1979 = Nenek 'waktu kecil' (tanpa umur/tahun — Nek Ijah ±75 & tidak menua, wajahnya ada di foto 1979). 'Dulu sekali' Nenek hampir terpilih, kakaknya menggantikan (belum dinamai). Laila menggantikan Ratih (2019); tahun ini Upik. Rantai putus lewat siaran yang didengar sampai habis. Upik hilang 01.12 (malam 14).",
       "catatan": "QC Dimas: II 8–9 wajib menjelaskan bagaimana Nek Ijah kecil terlihat di kaca foto 1979 padahal dewasanya juga di foto itu (mis. pantulan siaran/waktu radio). Kakak Nek Ijah = Wiryo? diputuskan II 8/9 (II-E07 inisial W)."
+    },
+    {
+      "tanggal": "2026-12-13",
+      "bagian": "Pendengar Terakhir II 8 (rencana Laras)",
+      "isi": "Keputusan: kakak Nek Ijah = Wiryo = penyiar pertama (1979); Nek Ijah kecil hampir terpilih, Wiryo menggantikan. Pak tua tamu (II 2-3) = Wiryo, pendengar yang tak pernah selesai (dibuka II 9; jam tangan berukir 'W 1979' = II-E08). Kaca foto 1979: bayangan anak berkuncir = pantulan 'waktu siaran' (Nek Ijah kecil yang malam peresmian masih mendengarkan siaran Wiryo, belum selesai); Nek Ijah dewasa di foto berdiri sebagai dirinya yang sekarang. Dua-duanya Nek Ijah, tidak bertabrakan. Kalimat: 'Yang di kaca itu bukan Nenek yang berdiri. Itu Nenek yang masih mendengarkan.' Utang kanon M1 dibayar: suara yang menjawab Laila di rekaman 2019 = suara Laila sendiri dari siaran yang belum disiarkan.",
+      "catatan": "Jangan sebut goresan 1984 / jarak 7 tahun untuk Wiryo (tidak cocok hitungan 1979). Tahun yang disebut hanya 1979 dan 2019."
+    },
+    {
+      "tanggal": "2026-12-13",
+      "bagian": "Pendengar Terakhir II 9 (rencana Laras, tamat)",
+      "isi": "Aturan radio: bukan memilih penyiar, tetapi mencari yang bertahan mendengarkan sampai habis ('Yang terakhir itu yang masih mendengarkan'). Jam 01.14, Upik selamat, radio pak tua padam, Laila berhenti menjaga (suara saja, tidak tampil utuh), Wiryo selesai. Telur abadi & kursi kelima tidak dijawab.",
+      "catatan": "Musim 2 tamat; tidak ada utang kanon tersisa kecuali telur abadi."
     }
   ],
   "telur_musim2": [
@@ -271,6 +283,24 @@
       "status": "ditanam",
       "ditanam_di": "2026-12-16_m2-07-yang-menggantikan",
       "catatan": "Hanya gambar, tidak disebut. Kentongan milik Wiryo; bayar II 9 (finale, radio pak tua padam)."
+    },
+    {
+      "id": "II-E08",
+      "isi": "ukiran 'W 1979' di bagian dalam jam tangan pak tua yang tertinggal di bangku teras (jam berhenti 01.13)",
+      "tanam": "II 8",
+      "bayar": "II 9",
+      "status": "rencana",
+      "ditanam_di": "2026-12-17_m2-08-siaran-tanpa-jeda",
+      "catatan": "Hanya gambar saat ditanam, tidak disebut. Bayar II 9: pak tua = Wiryo, jam tangan berdetak lagi saat radio padam."
+    },
+    {
+      "id": "II-E09",
+      "isi": "kalender warung: lembar tanggal 15 masih utuh, di sudutnya tulisan tangan kecil 'libur siaran'",
+      "tanam": "II 9",
+      "bayar": "tidak dibayar",
+      "status": "rencana",
+      "ditanam_di": "2026-12-17_m2-09-pendengar-terakhir",
+      "catatan": "Telur penutup, hanya gambar, sengaja tidak dibayar (tidak dijawab)."
     }
   ]
 }

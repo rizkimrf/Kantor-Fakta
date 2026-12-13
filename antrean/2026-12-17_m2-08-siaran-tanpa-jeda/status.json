@@ -1,0 +1,41 @@
+{
+ "tahap": "naskah",
+ "id_usulan": "M2-08",
+ "judul": "Siaran Tanpa Jeda | Pendengar Terakhir II 8/9",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "rencana_tayang": "2026-12-17 18:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "catatan": "unggah manual"
+  },
+  "facebook": {
+   "catatan": "unggah manual"
+  }
+ },
+ "riwayat": [
+  {
+   "waktu": "2026-12-13T10:05+08:00",
+   "siapa": "Ken",
+   "teks": "Produksi 09.47 Min 13 Des: M2-08 dari kantor/usulan (disetujui, produksi hari ini). Kredit ElevenLabs sisa 2.265/40.000 (5,7%, API; reset ±15 Des) — cukup untuk 2 Shorts (±1.350). Aturan N1 (evaluasi 12 Des) wajib: detik 4–10 = kejadian baru, tanpa rujukan 'kemarin/tapi/padahal'."
+  },
+  {
+   "waktu": "2026-12-13T10:20+08:00",
+   "siapa": "Laras",
+   "teks": "Tahap ide selesai: rencana_bagian.md II 8/9 (klimaks). Putus: kakak Nek Ijah = Wiryo; kaca foto 1979 = pantulan waktu siaran; tanam II-E08, bayar utang kanon suara rekaman 2019; kanon_v2 & telur_musim2 diperbarui. Tahap -> pilih."
+  },
+  {
+   "waktu": "2026-12-13T10:35+08:00",
+   "siapa": "Rudi",
+   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: \"Radio studio membacakan nama penyiar yang hilang\"; sampul: NAMA PENYIAR · 101,3 FM. Tahap -> naskah."
+  }
+ ]
+}
