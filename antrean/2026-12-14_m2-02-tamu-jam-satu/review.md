@@ -24,23 +24,10 @@ Ringkas: yang mengetuk pintu terkunci ternyata kakek berpeci di teras hujan, mem
 - Saran dikerjakan: kakek dinaikkan 120 px (radio kini di atas subtitle; chip KAK RATIH masih menutupi separuh bawahnya di shot `tamu`, tetap terbaca — dicatat Dimas, tidak menghalangi); shot Ratih 2,8–8,6 dtk dipotong ke close-up radio Upik di kata "radio saku"; puncak "Tahun tujuh sembilan" dorong ke tangan + jam tangan 01.13.
 - Render baru: cek_video LULUS (67,3 dtk, 17,2 MB) · cek_mulus LULUS · -14,2 LUFS · SHA256 67d53ed5…eb57. Rubrik tetap 10/10 → QC ulang Dimas.
 
-## Susun ulang DNA tanpa kredit (14 Des 2026)
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris [10, 0, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15], `cepat` 1.04, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-18 potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "NOMOR SERINYA SAMA" (adegan `noseri`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` LULUS (tempo 1.74 kata/dtk) · `cek_mulus` LULUS · `cek_video` 76.0 dtk | 18.1 MB | audio: ada · -14.00 LUFS.
-- Sampul: C1 3 kata · ok C2 y 1000-1302 · ok C3 L 33.8 · ok C4 kontras 34.4 · ok C6 p95 92.9 · ok C5 "NOMOR SERINYA|*SAMA*".
-- 44 bidikan / 76 dtk ≈ 35 per menit · 44 bidikan: zoom pelan 25%, diam 1, sentak 12, potong keras 98%, gaya_visual noir.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 Ratih: "Pabrik nggak pernah membuat dua radio dengan nomor yang sama." (10 kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `noseri` bercahaya sampul + judul "NOMOR SERINYA SAMA" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap 3 suara (Ratih, Upik, Dodi). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | 35 bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, -14.00 LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
+## Gaya visual DNA (14 Des 2026)
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "NOMOR SERINYA SAMA" (adegan `noseri`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+11 potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` LULUS · `cek_video` ? · sampul: ?.
+- 41 bidikan / 67 dtk ≈ 37 per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.

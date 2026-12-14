@@ -1,9 +1,9 @@
-# Paket unggah MANUAL Bos — Jam studio ini akhirnya lewat dari 01.13
+# Paket unggah MANUAL Bos — Nama terakhir yang dibacakan radio kami ternyata bukan nama
 Rudi, 13 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-17 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 8/9 (18.30) dan urut; slot malam Jumat.
+**Jadwal:** 2026-12-22 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Pendengar Terakhir II 8/9 (18.30) dan urut; slot malam Jumat.
 
 ## YouTube Shorts
-Judul: Jam studio ini akhirnya lewat dari 01.13
+Judul: Nama terakhir yang dibacakan radio kami ternyata bukan nama
 Deskripsi:
 ```
 Pendengar Terakhir II · Bagian 9/9

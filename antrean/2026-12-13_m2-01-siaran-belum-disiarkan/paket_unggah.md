@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — Radio anak ini memutar suaraku sebelum aku bicara
 Rudi, 10 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-13 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 9 Musim 1.
+**Jadwal:** 2026-12-14 21:00 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Bagian 9 Musim 1.
 
 ## YouTube Shorts
 Judul: Radio anak ini memutar suaraku sebelum aku bicara

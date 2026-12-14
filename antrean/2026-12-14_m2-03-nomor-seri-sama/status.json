@@ -1,11 +1,11 @@
 {
-  "tahap": "disetujui",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-03",
-  "judul": "Radio tamu kami pernah dijual adikku yang hilang",
+  "judul": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "latar": "studio & teras Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam yang sama, lewat jam satu, hujan",
-  "rencana_tayang": "2026-12-14 19:30 WITA",
+  "rencana_tayang": "2026-12-16 19:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "riwayat": [
@@ -66,6 +66,18 @@
       "oleh": "Bos (Kantor Visual)",
       "waktu": "2026-12-11T02:17:54Z",
       "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
+    },
+    {
+      "waktu": "2026-12-14T16:30+08:00",
+      "siapa": "Ken",
+      "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul 'PENJUALNYA ADIKKU' (adegan lapak). Judul: 'Radio tamu kami pernah dijual adikku yang hilang' -> 'Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada'."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-14T16:30+08:00",
+      "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
     }
   ],
   "terbit": {
@@ -82,6 +94,14 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "f3889c60fcece3373f918c6e8797387e",
-  "thumb_asset_id": "b0c6efd0d4e6d65adef4a32343e4ecd6"
+  "versi_lama": {
+    "commit": "e712ed1",
+    "judul": "Radio tamu kami pernah dijual adikku yang hilang",
+    "video_asset_id": "f3889c60fcece3373f918c6e8797387e",
+    "thumb_asset_id": "b0c6efd0d4e6d65adef4a32343e4ecd6",
+    "rencana_tayang": "2026-12-14 19:30 WITA",
+    "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-03-nomor-seri-sama"
+  },
+  "video_asset_id": "035e2a3b10646983bd057bc3c4fc4d05",
+  "thumb_asset_id": "602755a2d70e0816d284b07c245b3a20"
 }

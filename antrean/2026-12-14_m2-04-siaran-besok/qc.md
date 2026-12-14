@@ -1,4 +1,16 @@
 KEPUTUSAN: PASS
+SHA256: a6e8c005ee009b8e7bf693c72baef59ad3f6b731b7b9435bc04b38fcf1a0b415 (render visual DNA 14 Des, ±14.3x–15.4x; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.10 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 15.48–16.10):** cek_mulus LULUS (66,5 dtk, 26 transisi) · cek_video LULUS (15,6 MB, audio ada) · sampul.py LULUS (C1 3 kata, C2 y 1000–1287, C3 45,4, C4 39,4, C6 93,7, C5 "DICATAT SEBELUM|*MENELEPON*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG, `cepat`/`jeda` sama, susun_ulang `visual_saja` urutan baris 0..n utuh → cerita & suara = versi yang Bos setujui · dilihat: lembar frame tiap 2 dtk, 3 dtk pertama (4 fps), thumbnail.png, potongan wajah di detik yang dicurigai. Gerbang audio/naskah DNA (S1, S2, S5, S12 `cek_standar --suntingan`) GAGAL by design = keputusan Bos 14 Des 14.01, bukan temuan.
+**Judul YouTube:** "Penelepon Banjarmasin tahu siaran yang belum kami putar" (unggah.json) — jujur; "Penelepon" seakar dengan "MENELEPON" di sampul (aturan 7, ringan, bukan syarat).
+**Temuan wajib (detik):**
+1. Tidak ada.
+**Catatan:** Bidikan pembuka = buku log "01.13 Bu Ina" seperti sampul ✓. Judul 0–1,5 dtk menimpa sebagian tulisan "Bu Ina"; sejak ±1,75 dtk nama terbaca di bawah judul — dapat diterima. Wajah: Ratih/Dodi takut, Upik tidur di bahu Nek Ijah ±28 dtk (sesuai naskah, pengecualian Bos) ✓. Sampul tidak membocorkan puncak (file 12-12, "Malam ini aku akan—"); tidak ada telur ditunjuk / tulisan aneh.
+
+## Riwayat QC
+
+### QC sebelumnya (render sebelum visual DNA 14 Des)
+KEPUTUSAN: PASS
 SHA256: d5dfc406a357a4aa1d2bc4de7aa6c4348acec4ef219d870fb8dcde4fbae70b0b (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
 **Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** cek_mulus LULUS (82,0 dtk, 34 transisi) · cek_standar --suntingan LULUS (S1 SARAN suara asli, S2 ok, S4 logbaru tajam, S5 1,0, S6, S12 1 hantaman, S13 48 bidikan zoom 25%/diam 3/potong keras 98%/noir, C5, D1 82,0, D2 1,96) · cek_video LULUS · sampul.py LULUS (C1 3 kata, C2 y 1000–1287, C3 45,4, C4 39,4, C6 93,7, C5); thumbnail identik byte.
@@ -9,7 +21,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 **Catatan (tidak menghalangi):** subtitle 4,6 dtk mulai huruf kecil "dua radio…" (kapitalkan bila render ulang). Dodi tersenyum di "Cek dulu, baru percaya" (±16 dtk); Upik tidur & Nek Ijah tersenyum di 29,8–34,2 dtk — sebelum tanjakan, boleh, tetapi lebih rapi dengan eks tenang/cemas (Kiki). Judul pembuka 0–3 dtk menimpa "Bu Ina" (terbaca).
 **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 139/161 = 86%, Dodi suara kedua kata — PENGECUALIAN keputusan Bos (bukan cacat render).
 
-## Riwayat QC
 
 KEPUTUSAN: REVISI
 SHA256: 956b4c13c1629115fcf042ef5bec1a3b923b2f994c80b22e163aa6e4b71586f2 (render susun ulang DNA 14 Des; PASS hanya untuk render ini)

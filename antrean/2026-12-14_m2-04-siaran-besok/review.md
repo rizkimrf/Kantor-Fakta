@@ -18,23 +18,10 @@ Ringkas: Dodi menulis nama Bu Ina (Banjarmasin, rumah lanting) di buku log dari 
 | 10 Kemasan | ✓ | Judul 55 huruf tanpa nomor seri; sampul wajah + 2 kata; komentar tersemat di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.**
 
-## Susun ulang DNA tanpa kredit (14 Des 2026)
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], `cepat` 1.0, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-19 potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "DICATAT SEBELUM MENELEPON" (adegan `logbaru`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` LULUS (tempo 1.96 kata/dtk; S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)  — "Namanya sudah ditulis Dodi di buku log, sebelum teleponnya masuk." (suara asli dipertahankan, 0 kredit)) · `cek_mulus` LULUS · `cek_video` 82.0 dtk | 18.1 MB | audio: ada · -14.00 LUFS.
-- Sampul: C1 3 kata · ok C2 y 1000-1287 · ok C3 L 45.4 · ok C4 kontras 39.4 · ok C6 p95 93.7 · ok C5 "DICATAT SEBELUM|*MENELEPON*".
-- 47 bidikan / 82 dtk ≈ 34 per menit · 48 bidikan: zoom pelan 25%, diam 3, sentak 13, potong keras 98%, gaya_visual noir.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 Ratih: "Namanya sudah ditulis Dodi di buku log, sebelum teleponnya masuk." (10 kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `logbaru` bercahaya sampul + judul "DICATAT SEBELUM MENELEPON" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap 2 suara (Ratih, Dodi). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | 34 bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, -14.00 LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
+## Gaya visual DNA (14 Des 2026)
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "DICATAT SEBELUM MENELEPON" (adegan `logbaru`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+9 potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` LULUS · `cek_video` 66.5 dtk | 15.6 MB | audio: ada · sampul: C1 3 kata · ok C2 y 1000-1287 · ok C3 L 45.4 · ok C4 kontras 39.4 · ok C6 p95 93.7 · ok C5 "DICATAT SEBELUM|*MENELEPON*".
+- 39 bidikan / 66 dtk ≈ 35 per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.

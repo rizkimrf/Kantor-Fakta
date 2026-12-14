@@ -1,11 +1,11 @@
 {
-  "tahap": "disetujui",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-01",
   "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "latar": "studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam sesudah telepon Laila, lewat jam satu",
-  "rencana_tayang": "2026-12-13 19:30 WITA",
+  "rencana_tayang": "2026-12-14 21:00 WITA",
   "catatan_bos": "",
   "masalah": null,
   "riwayat": [
@@ -76,6 +76,18 @@
       "oleh": "Bos (Kantor Visual)",
       "waktu": "2026-12-10T13:31+08:00",
       "catatan": "Setujui di Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-14T16:30+08:00",
+      "siapa": "Ken",
+      "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul '3 DETIK LEBIH DULU' (adegan radioupik). Judul: 'Radio anak ini memutar suaraku sebelum aku bicara' -> 'Radio anak ini memutar suaraku sebelum aku bicara'."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-14T16:30+08:00",
+      "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
     }
   ],
   "terbit": {
@@ -92,6 +104,14 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "6438f422794d33c5fb4030a9872b6957",
-  "thumb_asset_id": "bdfac58719f7c86e9bfd76d39313a185"
+  "versi_lama": {
+    "commit": "e712ed1",
+    "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
+    "video_asset_id": "6438f422794d33c5fb4030a9872b6957",
+    "thumb_asset_id": "bdfac58719f7c86e9bfd76d39313a185",
+    "rencana_tayang": "2026-12-13 19:30 WITA",
+    "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-13_m2-01-siaran-belum-disiarkan"
+  },
+  "video_asset_id": "c93f32ca692303d336592825dfab6c75",
+  "thumb_asset_id": "ff1886e75e0064f797ed1f6e78257f76"
 }

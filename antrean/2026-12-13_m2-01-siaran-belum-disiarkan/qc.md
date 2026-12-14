@@ -1,4 +1,27 @@
 KEPUTUSAN: PASS
+SHA256: 8cfdaa9c170e29640026db1bf991176bd7a697bd876d1cd5d754e76808f5accc (render visual DNA 14 Des + perbaikan eks, 16.30; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.53 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 16.43–16.53):** cek_mulus LULUS (60,9 dtk, 13 transisi) · cek_video LULUS (13,6 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 980–1400, C3 26,3, C4 31,8, C6 91,8, C5 "3 DETIK|LEBIH *DULU*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG → cerita & suara = versi yang Bos setujui · dilihat: lembar 2 dtk (8x6), 0–3 dtk (4 fps), thumbnail.png, potongan wajah 4–8 dtk (2 fps) & 13–21 dtk (1 fps). Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (Bos 14 Des 14.01), bukan temuan.
+**Judul YouTube:** "Radio anak ini memutar suaraku sebelum aku bicara" (unggah.json) — jujur, melengkapi sampul tanpa mengulang kata.
+**Temuan wajib lama — BERES:** Ratih ±4,5–7,5 dtk ("Aku Ratih, penyiar malam… Semalam, adikku yang hilang tujuh tahun lalu…") kini takut/cemas di semua potongan ✓.
+**Wajah:** Ratih, Dodi, Upik takut/cemas sepanjang kasus ✓; pintu STUDIO di puncak; tidak ada lompatan/tulisan aneh.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi):** Nek Ijah tersenyum ±14 dtk ("membawakan wedang jahe… Kukira semuanya sudah selesai", tegang 0,1) = jeda hangat sebelum tanjakan; ganti `takut`/`sedih` hanya bila ada render ulang lain. Judul pembuka 0–3 dtk menutup dial radio; badan & speaker terbaca, tidak mengganggu. Sampul jujur (radio saku = bidikan pembuka), puncak (ketukan dari pintu terkunci) tidak bocor, tidak ada telur A1–A5 ditunjuk.
+
+## Riwayat QC
+
+### QC visual DNA 14 Des 16.10 (render sebelum perbaikan eks)
+KEPUTUSAN: REVISI
+SHA256: a9affb68967478821492f522a19327f480b3eaeb07e82058f016a8948a76b198 (render visual DNA 14 Des, ±14.3x–15.4x; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.10 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 15.48–16.10):** cek_mulus LULUS (60,9 dtk, 13 transisi) · cek_video LULUS (13,6 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 980–1400, C3 26,3, C4 31,8, C6 91,8, C5 "3 DETIK|LEBIH *DULU*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG, `cepat`/`jeda` sama, susun_ulang `visual_saja` urutan baris 0..n utuh → cerita & suara = versi yang Bos setujui · dilihat: lembar frame tiap 2 dtk, 3 dtk pertama (4 fps), thumbnail.png, potongan wajah di detik yang dicurigai. Gerbang audio/naskah DNA (S1, S2, S5, S12 `cek_standar --suntingan`) GAGAL by design = keputusan Bos 14 Des 14.01, bukan temuan.
+**Judul YouTube:** "Radio anak ini memutar suaraku sebelum aku bicara" (unggah.json) — jujur, melengkapi sampul tanpa mengulang kata.
+**Temuan wajib (detik):**
+1. **±4,5–7,5 dtk ("Aku Ratih, penyiar malam… adikku yang hilang tujuh tahun lalu menelepon studio ini", [nervous]):** Ratih tersenyum di sela kata — `linimasa.json` baris 1 eks `ratih: tenang` (+ potongan). Ganti `takut`. Dasar kentongan-inti §Visual (tidak ada wajah tersenyum di kasus). Sama dengan e712ed1 (lolos QC lama saya — kekeliruan saya). Kiki, 0 kredit.
+**Catatan:** Bidikan pembuka = radio saku Upik seperti sampul ✓; judul 0–3 dtk menutup jendela dial tapi badan & speaker radio terbaca — tidak mengganggu. Potong ±1,0 dtk dari radio terang (cahaya sampul) ke radio noir: benda sama, bukan lompatan. Nek Ijah tersenyum ±14 dtk ("membawakan wedang jahe… Kukira semuanya sudah selesai", tegang 0,1) = jeda hangat sebelum tanjakan; sarankan sekalian ganti `tenang` bila Kiki membuka file. Dodi 25–31 dtk tidak tersenyum ✓. Upik takut ✓. Tidak ada telur ditunjuk / tulisan aneh.
+
+### QC sebelumnya (render sebelum visual DNA 14 Des)
+KEPUTUSAN: PASS
 SHA256: 3c38a13d200016493e67e2adf6f6433228743aa8b22aa301dca9aed559ca68be (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
 **Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** cek_mulus LULUS (62,1 dtk, 22 transisi) · cek_standar --suntingan LULUS (S1 SARAN suara asli, S2 ok, S4 radioupik tajam, S5 1,0, S6, S12 1 hantaman, S13 35 bidikan zoom 9%/diam 2/potong keras 100%/noir, C5, D1 62,1, D2 1,82) · cek_video LULUS · sampul.py LULUS (C1 4 kata, C2 y 980–1400, C3 26,3, C4 31,8, C6 91,8, C5); thumbnail identik byte.
@@ -9,7 +32,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 **Catatan (tidak menghalangi):** 0–3 dtk judul pembuka menimpa bagian atas radio (dial) — kejanggalan tetap terbaca; bila render ulang geser radio turun ±80 px (Kiki).
 **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 84/113 = 74%, ada Upik & Dodi kata — PENGECUALIAN keputusan Bos (bukan cacat render).
 
-## Riwayat QC
 
 KEPUTUSAN: PASS
 SHA256: 4293eef0470c9fcffd3e875749184d3f82e911d5a8d66cca4265dcbf3105589b (PASS hanya untuk render ini; render ulang = QC ulang · hash REVISI ke-1 3bcbb61e… gugur)

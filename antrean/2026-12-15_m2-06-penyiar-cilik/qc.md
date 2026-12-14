@@ -1,3 +1,39 @@
+KEPUTUSAN: PASS
+SHA256: 82d63e3ba136faa6642a994c2e2cbb798be99b99ef9ebe8f295cf1a04132fbfa (render visual DNA 14 Des + eks tegang Ken, 17.34; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 17.54 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah · Pendengar Terakhir II 6/9
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 17.54):** cek_mulus LULUS (64,3 dtk, 21 transisi) · cek_video LULUS (14,4 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1334, C3 37,0, C4 29,1, C6 80,4, C5 "SAKLAR MATI,|MASIH *SIARAN*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG → cerita & suara = versi yang Bos setujui · dilihat: lembar 2 dtk (8x6), 0–3 dtk (4 fps), 11–22 dtk (1 fps), thumbnail.png. Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (Bos 14 Des 14.01), bukan temuan. `eks_tegang_14des.py --cek`: ubah 0 (semua baris tegang sudah takut).
+**Judul YouTube:** "Di jadwal siaran besok tertulis nama Upik" (unggah.json) — jujur; "siaran" juga di sampul (pengulangan ringan).
+**Temuan lama:** (1) Ratih ±15–19 dtk ("Aku Ratih. Tujuh tahun lalu…") kini takut ✓ BERES · (2) Upik ±19–20 dtk ("…Dia tidak") kini takut ✓ BERES (`linimasa.json` baris 4 eks & potong = `takut`).
+**Temuan wajib:** tidak ada.
+**Catatan:** ±11–14 dtk Upik & Nek Ijah tersenyum ("Tes, tes! Nek, ini penyiar Upik. Wedangnya satu!", baris 3 tegang 0,05 = jeda lucu) — sesuai aturan jeda hangat/lucu ≤ 0,1, catatan saja. Bidikan grup HP 4–8 dtk mulus. Judul pembuka 0–2,2 dtk menutup skala jarum; saklar MATI & jarum merah terbaca. Sampul jujur (bidikan pembuka sama), puncak "Laila menggantikan kamu" tidak bocor, tidak ada telur A1–A5 ditunjuk / tulisan aneh / lompatan. Wajah 20–64 dtk takut/menangis ✓.
+
+## Riwayat QC
+
+### QC visual DNA 14 Des 16.53 (render visual DNA 16.13)
+KEPUTUSAN: REVISI
+SHA256: 33cbb28ed449f312c00ed88a39bcdbc74637e319b5bf7681bb27e095ad26cddd (render visual DNA 14 Des, 16.13; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.53 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir II 6/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 16.43–16.53):** cek_mulus LULUS (64,3 dtk, 20 transisi) · cek_video LULUS (14,3 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1334, C3 37,0, C4 29,1, C6 80,4, C5 "SAKLAR MATI,|MASIH *SIARAN*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG → cerita & suara = versi yang Bos setujui (termasuk "Tes, tes!" & perkenalan Ratih kembali) · dilihat: lembar 2 dtk (8x6), 0–3 dtk (4 fps), 2,5–6,5 dtk (4 fps), wajah 5–22 dtk (1 fps), thumbnail.png. Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (Bos 14 Des 14.01), bukan temuan.
+**Judul YouTube:** "Di jadwal siaran besok tertulis nama Upik" (unggah.json) — jujur; "siaran" juga di sampul (pengulangan ringan).
+**Bidikan grup HP (baru):** ±4–6 dtk layar grup RT geser, pesan bertambah 1→6 tanpa kosong/mulai ulang, lalu potong keras ke wajah Dodi cemas ("Grup RT ramai: selamat, penyiar cilik!") → Ratih takut ("Padahal kami belum bilang ke siapa-siapa") ✓ mulus.
+**Temuan wajib (Kiki, 0 kredit):**
+1. **±15–19 dtk ("Aku Ratih. Tujuh tahun lalu, radio ini memilih adikku, Laila. Dia tidak…", tegang 0,3):** Ratih tersenyum di sela kata (±15 & ±18 dtk) — `linimasa.json` baris 4 `eks` induk `ratih: tenang` + `potong[0]` `ratih: tenang`. Ganti `takut` (keduanya).
+2. **±19–20 dtk (potongan Upik saat "…Dia tidak"):** Upik tersenyum — baris 4 `potong[1]` `upik: tenang`. Ganti `takut`.
+Dasar: kentongan-inti §Visual "di dalam kasus … tidak ada wajah kartun tersenyum" — kelas yang sama dengan temuan PT-09/M2-01. Render visual ulang.
+**Catatan (tidak menghalangi):** ±12–14 dtk Upik & Nek Ijah tersenyum ("Tes, tes! Nek, ini penyiar Upik. Wedangnya satu!", baris 3 `senyum`, tegang 0,05) = jeda lucu dari suara e712ed1; wajar untuk kalimatnya, tapi lebih aman Nek Ijah dibuat cemas bila Kiki membuka file. Judul pembuka 0–2,2 dtk menutup skala jarum (101,3); saklar MATI & jarum merah terbaca. Sampul jujur (bidikan pembuka sama), puncak "Laila menggantikan kamu" tidak bocor, tidak ada telur A1–A5 ditunjuk, tidak ada tulisan aneh/lompatan. Wajah 22–64 dtk: Ratih/Dodi/Upik/Nek takut, Nek menangis di puncak ✓.
+
+### QC 14 Des putaran 4 (render sebelum visual DNA)
+KEPUTUSAN: PASS
+SHA256: ac097677e708a92e9b8333e9d176c7603e5b9bf6655b8c8a7c5716684376bffe (render perbaikan 14 Des putaran 4, 13.45; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 4 · fiksi Pendengar Terakhir II 6/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (77,1 dtk, 30 transisi) · cek_standar --suntingan LULUS (S1 SARAN suara asli, S2, S4 saklar tajam, S5 1,0, S6, S12 1 hantaman, S13 42 bidikan zoom 17%/diam 1/sentak 18/potong keras 98%/noir, C5, D1 77,1, D2 1,84) · cek_video LULUS (15,8 MB) · sampul.py LULUS (C1 4 kata, C2 y 1000–1334, C3 37,0, C4 29,1, C6 80,4, C5). Dilihat: lembar 2 dtk (8x6), 9,2–17,2 dtk per 0,25 dtk. Bidikan (`linimasa_hasil.json`): `hpgrup` 9,42 geser → `dodi` 12,23 tajam → `ratih` 15,38 tajam.
+**Temuan wajib putaran 3 — BERES:** `hpgrup` kini satu potong 9,42–12,23 dtk; pesan chat grup RT bertambah terus 1→6 tanpa layar kosong/mulai ulang. Potong keras ke wajah Dodi takut (12,23 dtk, "…selamat, penyiar cilik!"), lalu Ratih takut (15,38 dtk, "Padahal kami belum bilang ke siapa-siapa"). Tempo gambar tidak patah lagi.
+**Wajah (lembar 2 dtk):** Ratih kaget/takut, Dodi takut, Upik takut (±40–46 & 56 dtk), Nek Ijah takut/menangis (60–75 dtk); tidak ada wajah tersenyum di dalam kasus ✓.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi, dari putaran 2):** 0–2,2 dtk judul pembuka menutupi skala jarum "101,3"; judul YouTube & sampul sama-sama memakai "siaran" (pengulangan ringan).
+**Rubrik 10/10:** 1–10 ✓. **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 109/142 kata = 77%, ada Upik & Nek Ijah — PENGECUALIAN keputusan Bos (bukan cacat render).
+
+### QC 14 Des putaran 3
 KEPUTUSAN: REVISI
 SHA256: c85bd68f94d8fcc73814ef1f26b4eb28584baca27558cf5c683085951af5e0e6 (render perbaikan 14 Des putaran 3; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 3 · fiksi Pendengar Terakhir II 6/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
@@ -8,8 +44,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 1. **11,83–11,9 dtk dan 15,38–15,45 dtk (bidikan `hpgrup` dipecah):** di tiap sambungan animasi chat grup RT MULAI ULANG — layar HP yang sudah penuh 6 pesan mendadak kosong (11,9 & 15,45 dtk) lalu pesan muncul lagi satu per satu. Penonton melihat pesan hilang-muncul dua kali: patah kesinambungan, bukan "pecah bidikan". Perbaikan: potongan ke-2 & ke-3 meneruskan waktu animasi (offset mulai = waktu sambungan) ATAU ganti potongan dengan bidikan lain (close-up satu gelembung "Penyiar cilik 101,3!", wajah Dodi dari belakang menatap HP); render ulang.
 **Catatan (tidak menghalangi):** 0–2,2 dtk judul pembuka menutupi skala jarum "101,3" (kejanggalan inti baru terbaca 2,2 dtk) — sudah dicatat putaran 2. Judul YouTube "Di jadwal siaran besok tertulis nama Upik" memakai "siaran" yang juga di sampul (pengulangan ringan).
 **Rubrik 10/10 (dinilai ulang):** 1–7 ✓ · 8 ✗ (tempo gambar patah di 11,9 & 15,45 dtk) · 9–10 ✓. **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 109/142 kata = 77%, ada Upik & Nek Ijah — PENGECUALIAN keputusan Bos (bukan cacat render).
-
-## Riwayat QC
 
 ### QC 14 Des putaran sebelumnya
 KEPUTUSAN: REVISI

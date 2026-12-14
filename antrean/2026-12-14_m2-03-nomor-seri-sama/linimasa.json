@@ -1,7 +1,7 @@
 {
  "label": "101,3 • PENDENGAR TERAKHIR II • 3/9",
- "cepat": 1.0,
- "jeda": 0.3,
+ "cepat": 1.25,
+ "jeda": 0.05,
  "mulai": 0.05,
  "onair": 0,
  "seed": 203,
@@ -20,34 +20,109 @@
  "penutup": [
   {
    "adegan": "duaradionyala",
-   "durasi": 1.2,
+   "durasi": 1.0,
    "tr": 0,
    "gerak": "tajam",
-   "tegang": 0.9,
+   "tegang": 1,
    "jeda": 0.15
   },
   {
    "adegan": "akhir",
    "durasi": 1.4,
-   "tr": 0.3,
+   "tr": 0.25,
    "gerak": "tarik",
-   "tegang": 0.3,
-   "hangat": true
+   "tegang": 0.35
   }
  ],
- "jeda_napas_maks": 0.5,
+ "sfx": [
+  {
+   "jenis": "statis",
+   "baris": 0,
+   "kata": 4,
+   "lihat": 0.25,
+   "g": 0.4
+  },
+  {
+   "jenis": "dentum",
+   "baris": 4,
+   "kata": 2,
+   "g": 0.8
+  },
+  {
+   "jenis": "detak",
+   "baris": 7,
+   "kata": "awal",
+   "n": 3,
+   "jarak": 0.7,
+   "g": 0.3
+  },
+  {
+   "jenis": "guntur",
+   "baris": 9,
+   "kata": "awal",
+   "g": 0.6
+  },
+  {
+   "jenis": "jarum",
+   "baris": 11,
+   "kata": "awal",
+   "dur": 2.0
+  },
+  {
+   "jenis": "riser",
+   "baris": 12,
+   "kata": "awal",
+   "dur": 2.6,
+   "g": 0.8
+  },
+  {
+   "jenis": "statis",
+   "baris": 13,
+   "kata": "awal",
+   "lihat": 0.3,
+   "g": 0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 13,
+   "kata": "awal",
+   "g": 0.9,
+   "lihat": 0.3
+  },
+  {
+   "jenis": "lagu",
+   "baris": 14,
+   "kata": "awal",
+   "dur": 3.0
+  },
+  {
+   "jenis": "jeda",
+   "baris": 15,
+   "kata": "awal",
+   "geser": -0.7,
+   "dur": 0.7,
+   "sisa": 0.3
+  },
+  {
+   "jenis": "dentum",
+   "baris": 15,
+   "kata": 3,
+   "g": 0.9,
+   "lihat": 0.3
+  },
+  {
+   "jenis": "dentum",
+   "penutup": 0,
+   "g": 1.0
+  },
+  {
+   "jenis": "statis",
+   "penutup": 1,
+   "g": 0.4
+  }
+ ],
+ "jeda_napas_maks": 0.3,
  "versi": 2,
- "gaya_visual": "noir",
- "gaya_sub": "dna",
- "label_mulai": 3,
- "judul_awal": {
-  "teks": "PENJUALNYA|*ADIKKU*",
-  "sampai": 3,
-  "ukuran": 150
- },
- "potong_tr": 0,
- "potong_gerak": "geser",
- "hook_penuh": true,
  "baris": [
   {
    "adegan": "lapak",
@@ -72,9 +147,8 @@
      "tegang": 0.45
     }
    ],
-   "ancaman": "iklan radio kembar di Lapak Loak, penjualnya laila, 7 tahun lalu",
    "tr": 0,
-   "jeda": 0.05
+   "ancaman": "iklan radio kembar di Lapak Loak, penjualnya laila, 7 tahun lalu"
   },
   {
    "adegan": "ratih",
@@ -87,22 +161,24 @@
     11,
     16
    ],
-   "gerak": "geser",
-   "tr": 0,
-   "jeda": 0.3,
    "potong": [
     {
-     "kata": 4,
-     "adegan": "ratih",
-     "gerak": "tajam",
+     "kata": 3,
+     "adegan": "duaradio",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 8,
+     "adegan": "duaradio",
+     "gerak": "geser",
      "eks": {
       "ratih": "takut"
      },
      "tegang": 0.3
     },
     {
-     "kata": 9,
-     "adegan": "ratih",
+     "kata": 13,
+     "adegan": "duaradio",
      "gerak": "tajam",
      "eks": {
       "ratih": "takut"
@@ -136,10 +212,7 @@
      "adegan": "lapak",
      "gerak": "dorong"
     }
-   ],
-   "gerak": "tarik",
-   "tr": 0,
-   "jeda": 0.3
+   ]
   },
   {
    "adegan": "lapak",
@@ -152,10 +225,17 @@
    ],
    "potong": [
     {
-     "kata": 1,
+     "kata": 2,
      "adegan": "lapak",
      "gerak": "tajam",
-     "tegang": 0.45
+     "tegang": 0.45,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     },
     {
      "kata": 6,
@@ -166,41 +246,45 @@
      "kata": 9,
      "adegan": "tamutangan",
      "gerak": "geser",
-     "tegang": 0.45
+     "tegang": 0.45,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     },
     {
      "kata": 14,
      "adegan": "lapak",
      "gerak": "dorong"
     }
-   ],
-   "gerak": "dorong",
-   "tr": 0,
-   "jeda": 0.3
+   ]
   },
   {
    "adegan": "lapakfoto",
    "tr": 0,
-   "gerak": "geser",
+   "gerak": "dorong",
    "tegang": 0.6,
    "kunci": [
     2,
     6,
     7
    ],
-   "jeda": 0.3,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
      "adegan": "lapakfoto",
      "gerak": "tajam",
-     "tegang": 0.6
-    },
-    {
-     "kata": 6,
-     "adegan": "lapakfoto",
-     "gerak": "tajam",
-     "tegang": 0.6
+     "tegang": 0.6,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     }
    ]
   },
@@ -223,19 +307,16 @@
     {
      "kata": 5,
      "adegan": "lapak",
-     "gerak": "tajam",
+     "gerak": "geser",
      "eks": {
       "dodi": "takut"
      },
      "tegang": 0.55
     }
-   ],
-   "gerak": "tarik",
-   "tr": 0,
-   "jeda": 0.3
+   ]
   },
   {
-   "adegan": "sobekanbuka",
+   "adegan": "ratih",
    "eks": {
     "ratih": "takut"
    },
@@ -244,22 +325,10 @@
     1,
     3
    ],
-   "gerak": "dorong",
-   "tr": 0,
-   "jeda": 0.3,
    "potong": [
     {
-     "kata": 2,
-     "adegan": "sobekanbuka",
-     "gerak": "geser",
-     "eks": {
-      "ratih": "takut"
-     },
-     "tegang": 0.5
-    },
-    {
-     "kata": 6,
-     "adegan": "sobekanbuka",
+     "kata": 4,
+     "adegan": "ratih",
      "gerak": "tajam",
      "eks": {
       "ratih": "takut"
@@ -273,19 +342,17 @@
    "eks": {
     "nek": "takut"
    },
-   "gerak": "geser",
+   "gerak": "tajam",
    "tegang": 0.6,
    "kunci": [
     0,
     6
    ],
-   "tr": 0,
-   "jeda": 0.3,
    "potong": [
     {
      "kata": 5,
      "adegan": "nekstudio",
-     "gerak": "tajam",
+     "gerak": "geser",
      "eks": {
       "nek": "takut"
      },
@@ -294,7 +361,29 @@
    ]
   },
   {
-   "adegan": "bangkuteh",
+   "adegan": "nekpaling",
+   "tr": 0.3,
+   "gerak": "tarik",
+   "tegang": 0.65,
+   "kunci": [
+    2,
+    10
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "duaradio",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 9,
+     "adegan": "nektangan",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
    "eks": {
     "ratih": "kaget"
    },
@@ -308,14 +397,9 @@
     {
      "kata": 5,
      "adegan": "bangkuteh",
-     "gerak": "geser",
-     "eks": {
-      "ratih": "kaget"
-     },
-     "tegang": 0.7
+     "gerak": "dorong"
     }
-   ],
-   "jeda": 0.3
+   ]
   },
   {
    "adegan": "bangkuteh",
@@ -327,26 +411,24 @@
    ],
    "potong": [
     {
-     "kata": 0,
+     "kata": 2,
      "adegan": "bangkuteh",
-     "gerak": "geser",
-     "tegang": 0.75
-    },
-    {
-     "kata": 4,
-     "adegan": "bangkuteh",
-     "gerak": "geser",
-     "tegang": 0.75
+     "gerak": "tajam",
+     "tegang": 0.75,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     },
     {
      "kata": 7,
      "adegan": "jamtangan",
      "gerak": "dorong"
     }
-   ],
-   "gerak": "dorong",
-   "tr": 0,
-   "jeda": 0.3
+   ]
   },
   {
    "adegan": "jamtangan",
@@ -357,59 +439,59 @@
     5,
     6
    ],
-   "gerak": "diam",
-   "tr": 0,
-   "jeda": 0.3,
    "potong": [
     {
      "kata": 1,
      "adegan": "jamtangan",
      "gerak": "geser",
-     "tegang": 0.8
+     "tegang": 0.8,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     }
    ]
   },
   {
    "adegan": "tamukaki2",
-   "gerak": "tarik",
+   "gerak": "geser",
    "tegang": 0.85,
    "kunci": [
     6,
     7
    ],
-   "tr": 0,
-   "jeda": 0.3,
    "potong": [
     {
-     "kata": 6,
+     "kata": 5,
      "adegan": "tamukaki2",
      "gerak": "tajam",
-     "tegang": 0.85
+     "tegang": 0.85,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     }
    ]
   },
   {
    "adegan": "duaradionyala",
    "tr": 0,
-   "gerak": "guncang",
+   "gerak": "tajam",
    "tegang": 0.95,
    "kunci": [
     4,
     5
-   ],
-   "jeda": 0.7,
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "duaradionyala",
-     "gerak": "geser",
-     "tegang": 0.95
-    }
    ]
   },
   {
    "adegan": "duaradionyala",
-   "gerak": "geser",
+   "gerak": "dorong",
    "tegang": 0.95,
    "kunci": [
     6,
@@ -420,8 +502,15 @@
     {
      "kata": 4,
      "adegan": "duaradionyala",
-     "gerak": "tajam",
-     "tegang": 0.95
+     "gerak": "geser",
+     "tegang": 0.95,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     },
     {
      "kata": 6,
@@ -433,12 +522,10 @@
      "adegan": "duaradionyala",
      "gerak": "tajam"
     }
-   ],
-   "tr": 0,
-   "jeda": 0.3
+   ]
   },
   {
-   "adegan": "duaradionyala",
+   "adegan": "ratih",
    "eks": {
     "ratih": "takut"
    },
@@ -446,6 +533,7 @@
    "gerak": "tajam",
    "tegang": 1,
    "jeda": 0.7,
+   "cepat": 1.1,
    "kunci": [
     1,
     3,
@@ -454,7 +542,7 @@
    "potong": [
     {
      "kata": 2,
-     "adegan": "duaradionyala",
+     "adegan": "ratih",
      "gerak": "geser",
      "eks": {
       "ratih": "takut"
@@ -464,106 +552,19 @@
    ]
   }
  ],
- "sfx": [
-  {
-   "jenis": "statis",
-   "baris": 0,
-   "kata": 4,
-   "lihat": 0.25,
-   "g": 0.4
-  },
-  {
-   "jenis": "dentum",
-   "baris": 4,
-   "kata": 2,
-   "g": 0.8,
-   "lihat": 0.3
-  },
-  {
-   "jenis": "detak",
-   "baris": 7,
-   "kata": "awal",
-   "n": 3,
-   "jarak": 0.7,
-   "g": 0.3
-  },
-  {
-   "jenis": "guntur",
-   "baris": 8,
-   "kata": "awal",
-   "g": 0.6
-  },
-  {
-   "jenis": "jarum",
-   "baris": 10,
-   "kata": "awal",
-   "dur": 2.0
-  },
-  {
-   "jenis": "riser",
-   "baris": 11,
-   "kata": "awal",
-   "dur": 2.6,
-   "g": 0.8
-  },
-  {
-   "jenis": "statis",
-   "baris": 12,
-   "kata": "awal",
-   "lihat": 0.3,
-   "g": 0.6
-  },
-  {
-   "jenis": "lagu",
-   "baris": 13,
-   "kata": "awal",
-   "dur": 3.0
-  },
-  {
-   "jenis": "dentum",
-   "penutup": 0,
-   "g": 1.0
-  },
-  {
-   "jenis": "statis",
-   "penutup": 1,
-   "g": 0.4
-  },
-  {
-   "jenis": "jeda",
-   "baris": 12,
-   "kata": "awal",
-   "geser": -0.78,
-   "dur": 0.72,
-   "sisa": 0.1
-  },
-  {
-   "jenis": "dentum",
-   "baris": 12,
-   "kata": "awal",
-   "geser": -0.05,
-   "g": 1.0,
-   "lihat": 0.35
-  },
-  {
-   "jenis": "jeda",
-   "baris": 14,
-   "kata": "awal",
-   "geser": -0.78,
-   "dur": 0.72,
-   "sisa": 0.1
-  },
-  {
-   "jenis": "dentum",
-   "baris": 14,
-   "kata": "awal",
-   "geser": -0.05,
-   "g": 1.0,
-   "lihat": 0.35
-  }
- ],
+ "gaya_visual": "noir",
+ "gaya_sub": "dna",
+ "label_mulai": 3,
+ "judul_awal": {
+  "teks": "PENJUALNYA|*ADIKKU*",
+  "sampai": 3,
+  "ukuran": 150
+ },
+ "potong_tr": 0,
+ "potong_gerak": "geser",
+ "hook_penuh": true,
  "susun_ulang": {
-  "tanggal": "2026-12-14",
+  "mode": "visual_saja",
   "dari_baris": [
    0,
    1,
@@ -573,6 +574,7 @@
    5,
    6,
    7,
+   8,
    9,
    10,
    11,
@@ -581,10 +583,10 @@
    14,
    15
   ],
-  "catatan": "tanpa suara baru (0 kredit ElevenLabs)",
+  "catatan": "Bos 14 Des 14.01: cerita & suara asli e712ed1, hanya gaya visual DNA",
   "pecah_bidikan": {
    "maks": 2.5,
-   "tambah": 20
+   "tambah": 15
   }
  }
 }

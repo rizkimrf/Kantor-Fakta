@@ -1,4 +1,26 @@
 KEPUTUSAN: PASS
+SHA256: bc2d15c1caeae821c21afb7031a70db49e8ab7c14f20e8a59dd80e65f3e40af5 (render visual DNA 14 Des + eks tegang Ken, 17.40; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 17.54 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah · Pendengar Terakhir II 5/9
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 17.54):** cek_mulus LULUS (70,5 dtk, 28 transisi) · cek_video LULUS (16,6 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1396, C3 30,6, C4 26,3, C6 89,8, C5 "SUDAH ADA|SEJAK *1979*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG → cerita & suara = versi yang Bos setujui · dilihat: lembar 2 dtk (8x6), 0–3 dtk (4 fps), 49,5–52,5 dtk (2 fps), thumbnail.png. Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (Bos 14 Des 14.01), bukan temuan. `eks_tegang_14des.py --cek`: ubah 0 (semua baris tegang sudah takut).
+**Judul YouTube:** "Gantungan Upik kembar dengan foto penyiar pertama kami" (unggah.json) — jujur, tidak mengulang kata sampul.
+**Temuan lama:** Upik ±50,5–51,8 dtk ("…pilihannya sudah pindah.") kini takut, tanpa senyum ✓ BERES (`linimasa.json` baris 10 potong = `upik: takut`).
+**Temuan wajib:** tidak ada.
+**Catatan:** lembar 2 dtk: tidak ada wajah tersenyum (Nek Ijah ±14 dtk "Biar nggak putus lagi" cemas). Bidikan pembuka = dua gantungan FOTO 1979 / UPIK seperti sampul ✓; elips putus-putus juga ada di video → sampul jujur. Puncak (suara Upik membuka siaran besok) tidak bocor; tidak ada telur ditunjuk / tulisan aneh / lompatan.
+
+## Riwayat QC
+
+### QC visual DNA 14 Des 16.10 (render visual DNA ±14.3x–15.4x)
+KEPUTUSAN: REVISI
+SHA256: abf620238d7a4691cea77c644d63e0f452c23f3cc21a74fe08b9b5849796d4e6 (render visual DNA 14 Des, ±14.3x–15.4x; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.10 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 15.48–16.10):** cek_mulus LULUS (70,5 dtk, 28 transisi) · cek_video LULUS (16,6 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1396, C3 30,6, C4 26,3, C6 89,8, C5 "SUDAH ADA|SEJAK *1979*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG, `cepat`/`jeda` sama, susun_ulang `visual_saja` urutan baris 0..n utuh → cerita & suara = versi yang Bos setujui · dilihat: lembar frame tiap 2 dtk, 3 dtk pertama (4 fps), thumbnail.png, potongan wajah di detik yang dicurigai. Gerbang audio/naskah DNA (S1, S2, S5, S12 `cek_standar --suntingan`) GAGAL by design = keputusan Bos 14 Des 14.01, bukan temuan.
+**Judul YouTube:** "Gantungan Upik kembar dengan foto penyiar pertama kami" (unggah.json) — jujur, tidak mengulang kata sampul.
+**Temuan wajib (detik):**
+1. **±50,5–51,8 dtk ("…pilihannya sudah pindah.", [scared], tegang 0,8, tepat sebelum Nek Ijah berteriak):** Upik tersenyum jelas. Penyebab: potongan BARU di `linimasa.json` baris 10 eks `upik: tenang` (tidak ada di e712ed1). Ganti `takut`; render visual ulang. Kiki, 0 kredit.
+**Catatan:** Bidikan pembuka = dua gantungan (FOTO 1979 / UPIK) seperti sampul ✓; judul tidak menutupi gantungan. Elips putus-putus di tali/retak ada juga di video (pembanding Dodi ±22–24 dtk) → sampul jujur, bukan panah palsu. Puncak (suara Upik membuka siaran besok) tidak dibocorkan; tidak ada telur ditunjuk / tulisan aneh. Wajah lain takut ✓.
+
+### QC sebelumnya (render sebelum visual DNA 14 Des)
+KEPUTUSAN: PASS
 SHA256: 1ed9b8c4448fa083750a5104a0ecc1976fc2123e640e3bbc0bb2dfa003c54807 (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
 **Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** cek_mulus LULUS (80,4 dtk, 31 transisi) · cek_standar --suntingan LULUS (S1 10 kata, S2 ok, S4 duagantungan tajam, S5 1,0, S6, S12 2 hantaman, S13 44 bidikan zoom 23%/diam 1/potong keras 98%/noir, C5, D1 80,4, D2 1,74) · cek_video LULUS · sampul.py LULUS (C1 4 kata, C2 y 1000–1396, C3 30,6, C4 26,3, C6 89,8, C5); thumbnail identik byte (linimasa 09.21 lebih baru dari final.mp4 09.15 — hanya kolom sampul/thumbnail; video sesuai naskah & frame).
@@ -9,7 +31,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 **Catatan (tidak menghalangi):** subtitle 4,1 dtk mulai huruf kecil "siaranku…". 0–3 dtk judul pembuka menimpa kepala kedua gantungan (badan tetap terbaca). Dodi tersenyum di "Dodi memperbesar foto" (±12 dtk) — pertimbangkan eks cemas (Kiki).
 **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 112/140 = 80%, ada Nek Ijah & Upik kata — PENGECUALIAN keputusan Bos (bukan cacat render).
 
-## Riwayat QC
 
 KEPUTUSAN: REVISI
 SHA256: 3c1a3c7289a016d6918ea5d643d85246fa3ec6766859974d54c0ef1d8403adcf (render susun ulang DNA 14 Des; PASS hanya untuk render ini)

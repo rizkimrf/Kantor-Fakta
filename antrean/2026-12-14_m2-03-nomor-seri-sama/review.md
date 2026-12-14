@@ -25,23 +25,10 @@ Ringkas: Dodi mencari nomor seri radio si kakek di Lapak Loak (fiktif) — satu 
 - Render baru: cek_video LULUS (68,2 dtk, 16,7 MB) · cek_mulus LULUS · -14,3 LUFS · SHA256 d7430d8b…969d. Rubrik tetap 10/10 → QC ulang Dimas.
 - Keputusan Ken atas catatan QC ulang: "kenop samping" di radio UPIK = gantungan kentongan berbenang merah (kanon E02/E12); radio TAMU benangnya putus tanpa gantungan (II 2). Itu pembeda yang disengaja, bukan pelanggaran "kembar" (nomor seri, bentuk, goresan, antena sama). QC ulang Dimas: PASS.
 
-## Susun ulang DNA tanpa kredit (14 Des 2026)
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15], `cepat` 1.0, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-20 potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "PENJUALNYA ADIKKU" (adegan `lapak`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` LULUS (tempo 1.76 kata/dtk) · `cek_mulus` LULUS · `cek_video` 79.1 dtk | 17.7 MB | audio: ada · -14.00 LUFS.
-- Sampul: C1 2 kata · ok C2 y 1000-1365 · ok C3 L 35.2 · ok C4 kontras 36.1 · ok C6 p95 94.1 · ok C5 "PENJUALNYA|*ADIKKU*".
-- 41 bidikan / 79 dtk ≈ 31 per menit · 44 bidikan: zoom pelan 20%, diam 1, sentak 16, potong keras 98%, gaya_visual noir.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 Ratih: "Radio kakek itu pernah dijual adikku, tujuh tahun lalu." (9 kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `lapak` bercahaya sampul + judul "PENJUALNYA ADIKKU" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap 3 suara (Ratih, Dodi, Nek Ijah). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | 31 bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, -14.00 LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
+## Gaya visual DNA (14 Des 2026)
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "PENJUALNYA ADIKKU" (adegan `lapak`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+15 potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` LULUS · `cek_video` 68.2 dtk | 15.2 MB | audio: ada · sampul: C1 2 kata · ok C2 y 1000-1365 · ok C3 L 35.2 · ok C4 kontras 36.1 · ok C6 p95 94.1 · ok C5 "PENJUALNYA|*ADIKKU*".
+- 41 bidikan / 68 dtk ≈ 36 per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.

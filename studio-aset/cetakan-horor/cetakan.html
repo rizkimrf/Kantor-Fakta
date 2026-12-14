@@ -232,7 +232,8 @@ const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3), ei
 const sm=(t,f)=>Math.sin(t*f)*.6+Math.sin(t*f*1.618+1.3)*.4;   // goyang halus (frekuensi rendah, tidak patah di 30 fps)
 $('label').textContent=D.label||'';
 if(D.gaya_sub=='dna')$('capwrap').classList.add('dna');
-{const ja=D.judul_awal||{};if(ja.teks){const e=$('judulawalteks');
+{const ja=D.judul_awal||{};if(ja.teks){const e=$('judulawalteks');if(ja.y)$('judulawal').style.top=ja.y+'px';   // 14 Des QC: judul pembuka boleh diturunkan agar benda sampul terlihat
+
   if(D.sampul&&D.sampul.gaya=='dna'){   // 14 Des: judul pembuka = huruf & warna sampul (janji sampul ditepati di frame 0); '|' = baris baru, *kata* = amber
    e.classList.add('jdna');e.innerHTML=String(ja.teks).split('|').map(b=>b.trim().replace(/\*([^*]+)\*/g,'<span class=aksen>$1</span>')).join('<br>');
    e.style.lineHeight='.98';e.style.webkitTextStroke='13px #04070B';e.style.paintOrder='stroke fill';let f=ja.ukuran||150;e.style.fontSize=f+'px';e.style.whiteSpace='nowrap';

@@ -19,23 +19,10 @@ Dilihat: sampul + bingkai 0,1 · 13 · 31 · 52 · 63 dtk.
 - Tokoh konsisten (Ratih hijab marun + headphone merah). Tidak ada tulisan aneh; tahun di layar hanya 2019 (laptop rekaman) & 1979. Tanpa darah, hantu tidak tampil.
 - Easter egg: tanam II-E08 (jamtanganw "W 1979", tidak ditunjuk); bayar utang kanon rekaman 2019.
 
-## Susun ulang DNA tanpa kredit (14 Des 2026)
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], `cepat` 1.0, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-16 potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "TINGGAL SATU NAMA" (adegan `radiodial`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` LULUS (tempo 1.75 kata/dtk; S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)  — "Radio studio membacakan nama-nama penyiar yang pernah hilang." (suara asli dipertahankan, 0 kredit)) · `cek_mulus` LULUS · `cek_video` 87.8 dtk | 19.3 MB | audio: ada · -14.10 LUFS.
-- Sampul: C1 3 kata · ok C2 y 1000-1396 · ok C3 L 38.3 · ok C4 kontras 33.8 · ok C6 p95 91.8 · ok C5 "TINGGAL|SATU *NAMA*".
-- 50 bidikan / 88 dtk ≈ 34 per menit · 50 bidikan: zoom pelan 24%, diam 4, sentak 14, potong keras 98%, gaya_visual noir.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 Ratih: "Radio studio membacakan nama-nama penyiar yang pernah hilang." (8 kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `radiodial` bercahaya sampul + judul "TINGGAL SATU NAMA" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap 3 suara (Ratih, Penelepon, Nek Ijah). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | 34 bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, -14.10 LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
+## Gaya visual DNA (14 Des 2026)
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "TINGGAL SATU NAMA" (adegan `radiodial`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+8 potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` LULUS · `cek_video` 65.8 dtk | 15.3 MB | audio: ada · sampul: C1 3 kata · ok C2 y 1000-1396 · ok C3 L 38.3 · ok C4 kontras 33.8 · ok C6 p95 91.8 · ok C5 "TINGGAL|SATU *NAMA*".
+- 43 bidikan / 66 dtk ≈ 39 per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.

@@ -1,3 +1,15 @@
+KEPUTUSAN: PASS — PENGECUALIAN S4 jam14, keputusan Bos
+SHA256: c7d373388df166ddd83bf27f26435e88e48b5a7ab89e94073691eaa72616befc (render visual DNA 14 Des, ±14.3x–15.4x; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.10 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 15.48–16.10):** cek_mulus LULUS (73,1 dtk, 23 transisi) · cek_video LULUS (16,9 MB, audio ada) · sampul.py LULUS (C1 3 kata, C2 y 964–1400, C3 31,7, C4 34,9, C6 94,1, C5 "AKHIRNYA|*01.14*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG, `cepat`/`jeda` sama, susun_ulang `visual_saja` urutan baris 0..n utuh → cerita & suara = versi yang Bos setujui · dilihat: lembar frame tiap 2 dtk, 3 dtk pertama (4 fps), thumbnail.png, potongan wajah di detik yang dicurigai. Gerbang audio/naskah DNA (S1, S2, S5, S12 `cek_standar --suntingan`) GAGAL by design = keputusan Bos 14 Des 14.01, bukan temuan.
+**Judul YouTube:** "Nama terakhir yang dibacakan radio kami ternyata bukan nama" (59 huruf) — jujur (±25–28 dtk), membuka rasa penasaran tanpa menyebut jawabannya, tidak mengulang kata sampul; unggah.json masih "Jam studio ini akhirnya lewat dari 01.13" → Ken ganti sebelum diajukan.
+**Temuan wajib (detik):**
+1. Tidak ada.
+**Catatan:** Bidikan pembuka = jam studio seperti sampul ✓; "01.14" menimpa pusat jam 0–3 dtk tetapi jarum terbaca & angkanya sama dengan teks — tidak mengganggu. Sampul 01.14 sudah diucapkan di kalimat 1 → bukan bocoran puncak. Senyum: Ratih ±37–41 dtk (Laila pamit, "Makasih udah nelpon, Dek", haru berlinang sesudah puncak) dan Upik/Nek pulang ±61–63 dtk + penutup studio hangat = sesuai naskah. Upik takut ±6–8 dtk ✓. Larut ganda ±64 dtk = transisi. Tidak ada telur ditunjuk / tulisan aneh.
+
+## Riwayat QC
+
+### QC sebelumnya (render sebelum visual DNA 14 Des)
 KEPUTUSAN: PASS — PENGECUALIAN S4, keputusan Bos
 SHA256: 529b96de2895d3bee909c20542d8e966815aca7e55d97959f5570e62cf442be1 (render susun ulang DNA 14 Des, 09.4x; PASS hanya untuk render ini — render ulang = QC ulang; hash 13 Des b7df54f7… GUGUR)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 (versi susun ulang pertama kali diaudit) · fiksi Pendengar Terakhir II 9/9 (tamat), tanpa klaim fakta
@@ -9,7 +21,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 **Temuan wajib:** tidak ada (selain keputusan Bos atas S4).
 **Catatan kecil:** 0–3 dtk jarum menunjuk ±01.12–01.13 sedangkan teks "01.14" (wajar: belum bergerak; sampul ±01.14). ±40 dtk Ratih tersenyum separuh saat Laila pamit — sesuai momen haru, bukan selingan lucu.
 
-## Riwayat QC
 
 KEPUTUSAN: PASS
 SHA256: b7df54f738fc286c8c3f8039819992abee52b6d9cf470f05a686d2f8a1bf980d (render 13 Des Kiki putaran 2; render ulang = QC ulang)

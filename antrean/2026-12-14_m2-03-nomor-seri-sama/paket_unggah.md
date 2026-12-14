@@ -1,9 +1,9 @@
-# Paket unggah MANUAL Bos — Radio tamu kami pernah dijual adikku yang hilang
+# Paket unggah MANUAL Bos — Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada
 Rudi, 10 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-14 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 2/9.
+**Jadwal:** 2026-12-16 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Pendengar Terakhir II 2/9.
 
 ## YouTube Shorts
-Judul: Radio tamu kami pernah dijual adikku yang hilang
+Judul: Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada
 Deskripsi:
 ```
 Pendengar Terakhir II · Bagian 3/9

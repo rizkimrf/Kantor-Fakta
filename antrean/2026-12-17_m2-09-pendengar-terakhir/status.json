@@ -1,10 +1,10 @@
 {
-  "tahap": "disetujui",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-09",
-  "judul": "Pendengar Terakhir | Pendengar Terakhir II 9/9",
+  "judul": "Nama terakhir yang dibacakan radio kami ternyata bukan nama",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
-  "rencana_tayang": "2026-12-17 19:30 WITA",
+  "rencana_tayang": "2026-12-22 19:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "terbit": {
@@ -77,8 +77,29 @@
       "oleh": "Bos (Kantor Visual)",
       "waktu": "2026-12-13T08:38:25Z",
       "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
+    },
+    {
+      "waktu": "2026-12-14T16:30+08:00",
+      "siapa": "Ken",
+      "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul 'AKHIRNYA 01.14' (adegan jam14). Judul: 'Jam studio ini akhirnya lewat dari 01.13' -> 'Nama terakhir yang dibacakan radio kami ternyata bukan nama'."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-14T16:30+08:00",
+      "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
     }
   ],
-  "video_asset_id": "952eff644c3a0b8d3fbef5eff7abd8ea",
-  "thumb_asset_id": "963f0aac6d7dc51c4c2fbb4865c46c0d"
+  "versi_lama": {
+    "commit": "e712ed1",
+    "judul": "Pendengar Terakhir | Pendengar Terakhir II 9/9",
+    "video_asset_id": "952eff644c3a0b8d3fbef5eff7abd8ea",
+    "thumb_asset_id": "963f0aac6d7dc51c4c2fbb4865c46c0d",
+    "rencana_tayang": "2026-12-17 19:30 WITA",
+    "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-17_m2-09-pendengar-terakhir"
+  },
+  "video_asset_id": "728807308d8bd65853222dc1453acfd9",
+  "thumb_asset_id": "988744792332616afda790ab2906e9d7",
+  "pengecualian": "gerbang S4: pembuka jam studio 01.14 (jam = ancaman bagian tamat) — keputusan Bos"
 }

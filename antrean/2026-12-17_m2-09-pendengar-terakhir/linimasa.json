@@ -1,14 +1,14 @@
 {
  "label": "101,3 • PENDENGAR TERAKHIR II • 9/9",
- "cepat": 1.05,
- "jeda": 0.3,
+ "cepat": 1.25,
+ "jeda": 0.05,
  "mulai": 0.05,
  "onair": 0,
  "seed": 209,
  "versi": 1,
  "hook_penuh": true,
  "maxrate": "1750k",
- "jeda_napas_maks": 0.5,
+ "jeda_napas_maks": 0.3,
  "sampul": {
   "gaya": "dna",
   "adegan": "jam14",
@@ -31,514 +31,7 @@
    "tr": 0.3,
    "gerak": "tarik",
    "tegang": 0,
-   "hangat": true
-  }
- ],
- "gaya_visual": "noir",
- "gaya_sub": "dna",
- "label_mulai": 3,
- "judul_awal": {
-  "teks": "AKHIRNYA|*01.14*",
-  "sampai": 3,
-  "ukuran": 150
- },
- "potong_tr": 0,
- "potong_gerak": "geser",
- "baris": [
-  {
-   "adegan": "jam14",
-   "eks": {
-    "ratih": "kaget"
-   },
-   "gerak": "tajam",
-   "tegang": 0.45,
-   "kunci": [
-    8,
-    9,
-    10,
-    11
-   ],
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "jam14",
-     "gerak": "geser",
-     "eks": {
-      "ratih": "kaget"
-     },
-     "tegang": 0.45
-    },
-    {
-     "kata": 9,
-     "adegan": "jam14",
-     "gerak": "geser",
-     "eks": {
-      "ratih": "kaget"
-     },
-     "tegang": 0.45
-    }
-   ],
-   "ancaman": "jarum jam studio yang macet di 01.13 mulai bergetar",
-   "tr": 0,
-   "jeda": 0.05
-  },
-  {
-   "adegan": "radiomeja",
-   "tr": 0,
-   "gerak": "geser",
-   "tegang": 0.55,
-   "kunci": [
-    5,
-    7
-   ],
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "radiomeja",
-     "gerak": "tajam",
-     "tegang": 0.55
-    },
-    {
-     "kata": 6,
-     "adegan": "radiodial",
-     "gerak": "dorong"
-    }
-   ],
-   "jeda": 0.3
-  },
-  {
-   "adegan": "radiodial",
-   "eks": {
-    "upikx": "takut"
-   },
-   "gerak": "guncang",
-   "tegang": 0.6,
-   "kunci": [
-    2,
-    5
-   ],
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "radiodial",
-     "gerak": "geser",
-     "eks": {
-      "upikx": "takut"
-     },
-     "tegang": 0.6
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "onairlampu",
-   "gerak": "diam",
-   "tegang": 0.65,
-   "kunci": [
-    2,
-    5
-   ],
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "onairlampu",
-     "gerak": "tajam",
-     "tegang": 0.65
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "namacoret",
-   "gerak": "geser",
-   "tegang": 0.7,
-   "kunci": [
-    4,
-    8
-   ],
-   "potong": [
-    {
-     "kata": 5,
-     "adegan": "namacoret",
-     "gerak": "tajam",
-     "tegang": 0.7
-    },
-    {
-     "kata": 7,
-     "adegan": "log",
-     "gerak": "dorong"
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "lampustudio",
-   "gerak": "tajam",
-   "tegang": 0.8,
-   "kunci": [
-    3,
-    7
-   ],
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "lampustudio",
-     "gerak": "geser",
-     "tegang": 0.8
-    },
-    {
-     "kata": 5,
-     "adegan": "kentonganketuk",
-     "gerak": "geser",
-     "tegang": 0.8
-    },
-    {
-     "kata": 8,
-     "adegan": "kentonganketuk",
-     "gerak": "tajam",
-     "tegang": 0.8
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "radiodial",
-   "eks": {
-    "merah": 1
-   },
-   "tr": 0,
-   "gerak": "guncang",
-   "tegang": 0.95,
-   "kunci": [
-    1,
-    5
-   ],
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "radiogetar",
-     "eks": {
-      "merah": 1
-     },
-     "gerak": "tajam"
-    }
-   ],
-   "jeda": 0.7
-  },
-  {
-   "adegan": "ratih",
-   "eks": {
-    "ratih": "kaget"
-   },
-   "tr": 0,
-   "gerak": "geser",
-   "tegang": 0.85,
-   "kunci": [
-    2,
-    3,
-    5
-   ],
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "lebar",
-     "eks": {
-      "ratih": "takut",
-      "dodi": "takut"
-     },
-     "gerak": "dorong"
-    },
-    {
-     "kata": 7,
-     "adegan": "nekstudio",
-     "eks": {
-      "nek": "takut"
-     },
-     "gerak": "dorong"
-    }
-   ],
-   "jeda": 0.3
-  },
-  {
-   "adegan": "telepon",
-   "gerak": "tarik",
-   "tegang": 0.7,
-   "kunci": [
-    1,
-    5
-   ],
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "ratihtelepon",
-     "eks": {
-      "ratih": "kaget"
-     },
-     "gerak": "dorong"
-    },
-    {
-     "kata": 5,
-     "adegan": "ratihtelepon",
-     "gerak": "tajam",
-     "tegang": 0.7
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "ratihteldekat",
-   "eks": {
-    "ratih": "tenang"
-   },
-   "gerak": "dorong",
-   "tegang": 0.4,
-   "kunci": [
-    4,
-    5
-   ],
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "telepon",
-     "gerak": "tarik"
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "ratihharu",
-   "eks": {
-    "ratih": "senyum"
-   },
-   "gerak": "geser",
-   "tegang": 0.25,
-   "kunci": [
-    3
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "telapakkaca",
-   "gerak": "diam",
-   "tegang": 0.3,
-   "kunci": [
-    3,
-    4,
-    8
-   ],
-   "tr": 0,
-   "jeda": 0.3,
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "telapakkaca",
-     "gerak": "geser",
-     "tegang": 0.3
-    },
-    {
-     "kata": 7,
-     "adegan": "telapakkaca",
-     "gerak": "tajam",
-     "tegang": 0.3
-    }
-   ]
-  },
-  {
-   "sisip": [
-    {
-     "adegan": "jam14",
-     "durasi": 0.8,
-     "tr": 0,
-     "gerak": "dorong",
-     "tegang": 0.85
-    }
-   ],
-   "lanjut": true,
-   "jeda": 0.3,
-   "adegan": "jam14",
-   "tegang": 0.85,
-   "kunci": [
-    5,
-    8,
-    9
-   ],
-   "gerak": "tajam",
-   "tr": 0,
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "jam14",
-     "gerak": "geser",
-     "tegang": 0.85
-    },
-    {
-     "kata": 6,
-     "adegan": "jam14",
-     "gerak": "tajam",
-     "tegang": 0.85
-    }
-   ]
-  },
-  {
-   "sisip": [
-    {
-     "adegan": "kentonganteras",
-     "durasi": 1.0,
-     "tr": 0.3,
-     "gerak": "dorong",
-     "tegang": 0.3
-    }
-   ],
-   "lanjut": true,
-   "jeda": 0.3,
-   "adegan": "kentonganteras",
-   "tegang": 0.3,
-   "kunci": [
-    1,
-    3,
-    9
-   ],
-   "potong": [
-    {
-     "kata": 1,
-     "adegan": "kentonganw",
-     "gerak": "dorong"
-    },
-    {
-     "kata": 3,
-     "adegan": "fotosobek",
-     "gerak": "dorong"
-    },
-    {
-     "kata": 6,
-     "adegan": "nekdekat",
-     "eks": {
-      "nek": "takut"
-     },
-     "gerak": "dorong"
-    }
-   ],
-   "gerak": "geser",
-   "tr": 0
-  },
-  {
-   "adegan": "radiotuapadam",
-   "gerak": "tarik",
-   "tegang": 0.25,
-   "kunci": [
-    3,
-    7
-   ],
-   "tr": 0,
-   "jeda": 0.3,
-   "potong": [
-    {
-     "kata": 4,
-     "adegan": "radiotuapadam",
-     "gerak": "geser",
-     "tegang": 0.25
-    }
-   ]
-  },
-  {
-   "adegan": "foto",
-   "gerak": "geser",
-   "tegang": 0.15,
-   "kunci": [
-    2,
-    9
-   ],
-   "potong": [
-    {
-     "kata": 3,
-     "adegan": "foto",
-     "gerak": "tajam",
-     "tegang": 0.15
-    },
-    {
-     "kata": 6,
-     "adegan": "radiotuapadam",
-     "gerak": "geser",
-     "tegang": 0.15
-    }
-   ],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  {
-   "adegan": "jamtanganjalan",
-   "gerak": "geser",
-   "tegang": 0.1,
-   "kunci": [
-    2
-   ],
-   "tr": 0,
-   "jeda": 0.3,
-   "potong": [
-    {
-     "kata": 1,
-     "adegan": "jamtanganjalan",
-     "gerak": "tajam",
-     "tegang": 0.1
-    }
-   ]
-  },
-  {
-   "adegan": "upikpulang",
-   "eks": {
-    "upik": "senyum",
-    "nek": "senyum"
-   },
-   "gerak": "tarik",
-   "tegang": 0,
-   "kunci": [
-    2,
-    3
-   ],
-   "hangat": true,
-   "tr": 0,
-   "jeda": 0.3,
-   "potong": [
-    {
-     "kata": 2,
-     "adegan": "upikpulang",
-     "gerak": "tajam",
-     "eks": {
-      "upik": "senyum",
-      "nek": "senyum"
-     },
-     "tegang": 0
-    }
-   ]
-  },
-  {
-   "adegan": "ratih",
-   "eks": {
-    "ratih": "senyum"
-   },
-   "gerak": "tarik",
-   "tegang": 0,
-   "kunci": [
-    4,
-    7
-   ],
-   "potong": [
-    {
-     "kata": 5,
-     "adegan": "onairlampu",
-     "gerak": "dorong"
-    }
-   ],
-   "hangat": true,
-   "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.2
   }
  ],
  "sfx": [
@@ -573,29 +66,57 @@
    "g": 0.3
   },
   {
-   "jenis": "statis",
+   "jenis": "dentum",
+   "baris": 3,
+   "kata": 3,
+   "g": 0.6,
+   "lihat": 0.2
+  },
+  {
+   "jenis": "guntur",
    "baris": 4,
+   "kata": "awal",
+   "g": 0.35
+  },
+  {
+   "jenis": "detak",
+   "baris": 4,
+   "kata": 6,
+   "n": 4,
+   "jarak": 0.65,
+   "g": 0.3
+  },
+  {
+   "jenis": "statis",
+   "baris": 5,
    "kata": 7,
    "g": 0.4,
    "lihat": 0.25
   },
   {
    "jenis": "lampu",
-   "baris": 5,
+   "baris": 6,
    "kata": 3,
    "n": 3,
    "g": 0.9
   },
   {
    "jenis": "ketukan",
-   "baris": 5,
+   "baris": 6,
    "kata": 8,
    "n": 3,
    "g": 0.8
   },
   {
+   "jenis": "riser",
+   "baris": 7,
+   "kata": "awal",
+   "dur": 1.6,
+   "g": 0.5
+  },
+  {
    "jenis": "statis",
-   "baris": 6,
+   "baris": 7,
    "kata": "awal",
    "g": 0.5,
    "lihat": 0.3
@@ -603,13 +124,20 @@
   {
    "jenis": "dentum",
    "baris": 7,
+   "kata": 3,
+   "g": 0.7,
+   "lihat": 0.2
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
    "kata": "awal",
    "g": 0.8,
    "lihat": 0.25
   },
   {
    "jenis": "detak",
-   "baris": 7,
+   "baris": 8,
    "kata": 4,
    "n": 4,
    "jarak": 0.6,
@@ -617,14 +145,14 @@
   },
   {
    "jenis": "dering",
-   "baris": 8,
+   "baris": 9,
    "kata": "awal",
    "geser": -0.15,
    "dur": 1.0
   },
   {
    "jenis": "dering",
-   "baris": 8,
+   "baris": 9,
    "kata": 3,
    "geser": -0.1,
    "dur": 0.9,
@@ -632,14 +160,14 @@
   },
   {
    "jenis": "guntur",
-   "baris": 11,
+   "baris": 12,
    "kata": "awal",
    "g": 0.2
   },
   {
    "jenis": "riser",
    "sisip": [
-    12,
+    13,
     0
    ],
    "dur": 1.6,
@@ -648,7 +176,7 @@
   {
    "jenis": "jeda",
    "sisip": [
-    12,
+    13,
     0
    ],
    "dur": 0.75,
@@ -656,27 +184,27 @@
   },
   {
    "jenis": "dentum",
-   "baris": 12,
+   "baris": 13,
    "kata": 5,
    "g": 0.9,
    "lihat": 0.2
   },
   {
    "jenis": "menit",
-   "baris": 12,
+   "baris": 13,
    "kata": 5,
    "geser": 0.05
   },
   {
    "jenis": "lampuhidup",
-   "baris": 12,
+   "baris": 13,
    "kata": 9,
    "geser": 0.3
   },
   {
    "jenis": "ketukan",
    "sisip": [
-    13,
+    14,
     0
    ],
    "geser": 0.3,
@@ -685,12 +213,12 @@
   },
   {
    "jenis": "radiopadam",
-   "baris": 14,
+   "baris": 15,
    "kata": 7
   },
   {
    "jenis": "jarum",
-   "baris": 16,
+   "baris": 17,
    "kata": 2,
    "dur": 3,
    "g": 0.8
@@ -699,31 +227,492 @@
    "jenis": "statis",
    "penutup": 0,
    "g": 0.25
-  },
-  {
-   "jenis": "jeda",
-   "baris": 6,
-   "kata": "awal",
-   "geser": -0.78,
-   "dur": 0.72,
-   "sisa": 0.1
-  },
-  {
-   "jenis": "dentum",
-   "baris": 6,
-   "kata": "awal",
-   "geser": -0.05,
-   "g": 1.0,
-   "lihat": 0.35
   }
  ],
+ "baris": [
+  {
+   "adegan": "jam14",
+   "eks": {
+    "ratih": "kaget"
+   },
+   "gerak": "tajam",
+   "tegang": 0.45,
+   "kunci": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "jam",
+     "gerak": "dorong"
+    }
+   ],
+   "tr": 0,
+   "ancaman": "jarum jam studio yang macet di 01.13 mulai bergetar"
+  },
+  {
+   "adegan": "radiomeja",
+   "tr": 0,
+   "gerak": "tajam",
+   "tegang": 0.55,
+   "kunci": [
+    5,
+    7
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "radiodial",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "upikdekat",
+   "eks": {
+    "upikx": "takut"
+   },
+   "gerak": "dorong",
+   "tegang": 0.6,
+   "kunci": [
+    2,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "radiodial",
+     "gerak": "tarik"
+    }
+   ]
+  },
+  {
+   "adegan": "onairlampu",
+   "gerak": "dorong",
+   "tegang": 0.65,
+   "kunci": [
+    2,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "ratih",
+     "eks": {
+      "ratih": "takut"
+     },
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "rencanasiar",
+   "gerak": "dorong",
+   "tegang": 0.6,
+   "kunci": [
+    1,
+    2,
+    13
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "lebar",
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut"
+     },
+     "gerak": "dorong"
+    },
+    {
+     "kata": 9,
+     "adegan": "nekstudio",
+     "eks": {
+      "nek": "takut"
+     },
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "namacoret",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "kunci": [
+    4,
+    8
+   ],
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "log",
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "lampustudio",
+   "gerak": "dorong",
+   "tegang": 0.8,
+   "kunci": [
+    3,
+    7
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "kentonganketuk",
+     "gerak": "geser"
+    }
+   ]
+  },
+  {
+   "adegan": "radiodial",
+   "eks": {
+    "merah": 1
+   },
+   "tr": 0,
+   "gerak": "tajam",
+   "tegang": 0.95,
+   "kunci": [
+    1,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "radiogetar",
+     "eks": {
+      "merah": 1
+     },
+     "gerak": "tajam"
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "kaget"
+   },
+   "tr": 0,
+   "gerak": "tajam",
+   "tegang": 0.85,
+   "kunci": [
+    2,
+    3,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "lebar",
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut"
+     },
+     "gerak": "dorong"
+    },
+    {
+     "kata": 7,
+     "adegan": "nekstudio",
+     "eks": {
+      "nek": "takut"
+     },
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "telepon",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "kunci": [
+    1,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "ratihtelepon",
+     "eks": {
+      "ratih": "kaget"
+     },
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "ratihteldekat",
+   "eks": {
+    "ratih": "tenang"
+   },
+   "gerak": "dorong",
+   "tegang": 0.4,
+   "kunci": [
+    4,
+    5
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "telepon",
+     "gerak": "tarik"
+    }
+   ]
+  },
+  {
+   "adegan": "ratihharu",
+   "eks": {
+    "ratih": "senyum"
+   },
+   "gerak": "dorong",
+   "tegang": 0.25,
+   "kunci": [
+    3
+   ]
+  },
+  {
+   "adegan": "telapakkaca",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "kunci": [
+    3,
+    4,
+    8
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "telapakkaca",
+     "gerak": "tajam",
+     "tegang": 0.3,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
+   ]
+  },
+  {
+   "sisip": [
+    {
+     "adegan": "jam14",
+     "durasi": 0.8,
+     "tr": 0,
+     "gerak": "dorong",
+     "tegang": 0.85
+    }
+   ],
+   "lanjut": true,
+   "jeda": 0.02,
+   "adegan": "jam14",
+   "tegang": 0.85,
+   "kunci": [
+    5,
+    8,
+    9
+   ],
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "jam14",
+     "gerak": "geser",
+     "tegang": 0.85,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    },
+    {
+     "kata": 6,
+     "adegan": "jam14",
+     "gerak": "tajam",
+     "tegang": 0.85,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
+   ]
+  },
+  {
+   "sisip": [
+    {
+     "adegan": "kentonganteras",
+     "durasi": 1.0,
+     "tr": 0.3,
+     "gerak": "dorong",
+     "tegang": 0.3
+    }
+   ],
+   "lanjut": true,
+   "jeda": 0.02,
+   "adegan": "kentonganteras",
+   "tegang": 0.3,
+   "kunci": [
+    1,
+    3,
+    9
+   ],
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "kentonganw",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 3,
+     "adegan": "fotosobek",
+     "gerak": "dorong"
+    },
+    {
+     "kata": 6,
+     "adegan": "nekdekat",
+     "eks": {
+      "nek": "takut"
+     },
+     "gerak": "dorong"
+    }
+   ]
+  },
+  {
+   "adegan": "radiotuapadam",
+   "gerak": "dorong",
+   "tegang": 0.25,
+   "kunci": [
+    3,
+    7
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "radiotuapadam",
+     "gerak": "geser",
+     "tegang": 0.25,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "foto",
+   "gerak": "dorong",
+   "tegang": 0.15,
+   "kunci": [
+    2,
+    9
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "radiotuapadam",
+     "gerak": "geser"
+    }
+   ]
+  },
+  {
+   "adegan": "jamtanganjalan",
+   "gerak": "dorong",
+   "tegang": 0.1,
+   "kunci": [
+    2
+   ],
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "jamtanganjalan",
+     "gerak": "tajam",
+     "tegang": 0.1,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "upikpulang",
+   "eks": {
+    "upik": "senyum",
+    "nek": "senyum"
+   },
+   "gerak": "geser",
+   "tegang": 0,
+   "kunci": [
+    2,
+    3
+   ],
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "upikpulang",
+     "gerak": "tajam",
+     "eks": {
+      "upik": "senyum",
+      "nek": "senyum"
+     },
+     "tegang": 0
+    }
+   ]
+  },
+  {
+   "adegan": "ratih",
+   "eks": {
+    "ratih": "senyum"
+   },
+   "gerak": "tarik",
+   "tegang": 0,
+   "kunci": [
+    4,
+    7
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "onairlampu",
+     "gerak": "dorong"
+    }
+   ]
+  }
+ ],
+ "gaya_visual": "noir",
+ "gaya_sub": "dna",
+ "label_mulai": 3,
+ "judul_awal": {
+  "teks": "AKHIRNYA|*01.14*",
+  "sampai": 3,
+  "ukuran": 150
+ },
+ "potong_tr": 0,
+ "potong_gerak": "geser",
  "susun_ulang": {
-  "tanggal": "2026-12-14",
+  "mode": "visual_saja",
   "dari_baris": [
    0,
    1,
    2,
    3,
+   4,
    5,
    6,
    7,
@@ -740,10 +729,10 @@
    18,
    19
   ],
-  "catatan": "tanpa suara baru (0 kredit ElevenLabs)",
+  "catatan": "Bos 14 Des 14.01: cerita & suara asli e712ed1, hanya gaya visual DNA",
   "pecah_bidikan": {
    "maks": 2.5,
-   "tambah": 17
+   "tambah": 6
   }
  }
 }

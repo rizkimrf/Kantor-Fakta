@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — Radio studio membacakan nama penyiar yang hilang
 Rudi, 13 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-17 18:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 7/9 (16 Des) dan urut; slot pertama hari ini.
+**Jadwal:** 2026-12-21 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Pendengar Terakhir II 7/9 (16 Des) dan urut; slot pertama hari ini.
 
 ## YouTube Shorts
 Judul: Radio studio membacakan nama penyiar yang hilang

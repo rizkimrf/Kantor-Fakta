@@ -1,3 +1,51 @@
+KEPUTUSAN: PASS
+SHA256: fe8266c5a4208e44421a60b68547676c97dc151510266b194c24a846e83aa80e (render visual DNA 14 Des + eks tegang Ken, 17.43; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 17.54 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah · Pendengar Terakhir 9/9
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 17.46–17.54):** cek_mulus LULUS (86,0 dtk, 22 transisi) · cek_video LULUS (18,9 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1287, C3 26,3, C4 24,6, C6 89,4, C5 "KABEL DICABUT,|MASIH *BERDERING*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG → cerita & suara = versi yang Bos setujui · dilihat: lembar 2 dtk (8x6), 0–3 dtk (4 fps), 57,5–61,5 dtk (2 fps), thumbnail.png. Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (Bos 14 Des 14.01), bukan temuan. `eks_tegang_14des.py --cek`: ubah 0 (semua baris tegang sudah takut).
+**Judul YouTube (dipasang Ken):** "Bisikan di telepon memanggil nama penyiar, terakhir namaku" — jujur, tidak mengulang kata sampul.
+**Temuan lama:** Nek Ijah ±59–60,3 dtk ("…waktu Laila pergi") kini takut/sedih, tanpa senyum ✓ BERES (`linimasa.json` baris 15 eks & kedua potong = `nek: takut`). Ratih 4–7 & 51–53 dtk tetap takut ✓.
+**Temuan wajib:** tidak ada.
+**Catatan:** lembar 2 dtk: tidak ada wajah tersenyum di seluruh video; bidikan pembuka = colokan & kabel tercabut seperti sampul, judul tidak menutupi kabel; puncak ("Wiryo", "bukan Kakak") tidak bocor di sampul; tidak ada telur A1–A5 ditunjuk, tulisan aneh, atau lompatan. Larut Nek→Ratih ±60,5 dtk = transisi.
+
+## Riwayat QC
+
+### QC visual DNA 14 Des 16.53 (render perbaikan eks 16.36)
+KEPUTUSAN: REVISI
+SHA256: 4bc82d6d91e27bd02abdadc7de7bf9be75ee714372ae1ac4ee91eb68065424aa (render visual DNA 14 Des + perbaikan eks, 16.36; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.53 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 16.43–16.53):** cek_mulus LULUS (86,0 dtk, 22 transisi) · cek_video LULUS (18,9 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1287, C3 26,3, C4 24,6, C6 89,4, C5 "KABEL DICABUT,|MASIH *BERDERING*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG → cerita & suara = versi yang Bos setujui · dilihat: lembar 2 dtk (8x6), 0–3 dtk (4 fps), thumbnail.png, potongan wajah 4–7 · 51–53 · 58,4–60,4 dtk (2–4 fps). Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (Bos 14 Des 14.01), bukan temuan.
+**Judul YouTube:** "Bisikan di telepon memanggil nama penyiar, terakhir namaku" — jujur, tidak mengulang kata sampul.
+**Temuan wajib lama:** (1) Ratih ±4,3–6,5 dtk kini takut ✓ BERES · (2) Ratih ±51,5–52,5 dtk kini takut/sedih ✓ BERES · (3) Nek Ijah ±58,5–60 dtk **BELUM BERES** (lihat bawah).
+**Temuan wajib (Kiki, 0 kredit):**
+1. **±59,0–60,3 dtk (Nek Ijah: "…waktu Laila pergi", [sad], tegang 0,55):** Nek Ijah masih tersenyum. "Nenek. Nenek ada di sini" (±58,5 dtk) sudah takut, tapi potongan berikut tidak. Sebab: `linimasa.json` baris 15 hanya `eks` induk yang diganti `nek: takut`; `potong[1]` (kata 7, `nekstudio`, `geser`) tidak punya `eks` → jatuh ke bawaan `tenang` (senyum). Perbaikan: tambah `"eks": {"nek": "takut"}` di baris 15 `potong[1]`, render visual ulang. Dasar: kentongan-inti §Visual (tidak ada wajah tersenyum di dalam kasus).
+**Catatan:** Judul pembuka 0–3 dtk di atas colokan, kabel tercabut tetap terbaca ✓. Sampul jujur (bidikan pembuka sama), puncak ("Penyiar pertama: Wiryo", "bukan Kakak") tidak bocor, tidak ada telur A1–A5 ditunjuk, tidak ada tulisan aneh/lompatan. Lainnya di lembar 2 dtk: tidak ada wajah tersenyum lain. Saran untuk Kiki: periksa semua `potong` yang memakai adegan tokoh tanpa `eks` (bawaan `tenang`). REVISI ke-2 berturut-turut untuk versi visual DNA.
+
+### QC visual DNA 14 Des 16.10 (render sebelum perbaikan eks)
+KEPUTUSAN: REVISI
+SHA256: 2bbd450345b80c60765e859566345952c59cd15a03907b32608cecdcfe70ccc7 (render visual DNA 14 Des, ±14.3x–15.4x; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.10 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 15.48–16.10):** cek_mulus LULUS (86,0 dtk, 22 transisi) · cek_video LULUS (18,9 MB, audio ada) · sampul.py LULUS (C1 4 kata, C2 y 1000–1287, C3 26,3, C4 24,6, C6 89,4, C5 "KABEL DICABUT,|MASIH *BERDERING*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG, `cepat`/`jeda` sama, susun_ulang `visual_saja` urutan baris 0..n utuh → cerita & suara = versi yang Bos setujui · dilihat: lembar frame tiap 2 dtk, 3 dtk pertama (4 fps), thumbnail.png, potongan wajah di detik yang dicurigai. Gerbang audio/naskah DNA (S1, S2, S5, S12 `cek_standar --suntingan`) GAGAL by design = keputusan Bos 14 Des 14.01, bukan temuan.
+**Judul YouTube:** "Bisikan di telepon memanggil nama penyiar, terakhir namaku" (58 huruf) — jujur (bisikan menyebut nama satu per satu, lalu namaku ±18–24 dtk), tidak mengulang kata sampul; unggah.json masih judul lama → Ken ganti sebelum diajukan.
+**Temuan wajib (detik):**
+1. **±4,3–6,5 dtk ("Aku Ratih, penyiar Radio Kentongan. Tujuh tahun lalu…", [nervous]):** Ratih tersenyum tipis di sela kata — `linimasa.json` baris 1 eks `ratih: tenang` (juga di potongan). Ganti `takut`.
+2. **±51,5–52,5 dtk ("Tujuh tahun, suaranya nggak berubah sedikit pun", [sad], tegang 0,5):** Ratih tersenyum — baris 14 eks `tenang` (+ potongan). Ganti `takut`/sedih.
+3. **±58,5–60 dtk (Nek Ijah: "…Nenek ada di sini waktu Laila pergi", [sad], tegang 0,55):** Nek Ijah tersenyum saat pengakuan — baris 15 eks `nek: tenang`. Ganti `takut`.
+4. Dasar: kentongan-inti §Visual "di dalam kasus … tidak ada wajah kartun tersenyum". Eks ini sama dengan e712ed1 (lolos QC lama saya — kekeliruan saya), tetap wajib karena visual kini diaudit ulang. Perbaikan Kiki: 3 kunci eks, render visual ulang, 0 kredit.
+**Catatan:** Bidikan pembuka = colokan & kabel tercabut seperti sampul ✓; judul 0–3 dtk di atas benda, tidak menutupi kabel ✓; subtitle aman; puncak ("Penyiar pertama: Wiryo", "bukan Kakak") tidak dibocorkan sampul; tidak ada telur A1–A5 ditunjuk; tidak ada tulisan aneh. Larut ganda Ratih/Nek ±66 dtk = transisi, bukan kedip.
+
+### QC sebelumnya (render sebelum visual DNA 14 Des)
+KEPUTUSAN: PASS
+SHA256: 19ad0df6028097ac424c9febf44ff2f824216d0bc5bb7c1fa925e7e098388851 (render perbaikan 14 Des putaran 4, 13.18; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 4 · fiksi Pendengar Terakhir 9/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (87,2 dtk, 36 transisi) · cek_standar --suntingan LULUS (S1 SARAN suara asli, S2, S4 telepon tajam, S5 1,04, S6, S12 3 hantaman, S13 48 bidikan zoom 15%/diam 2/sentak 16/potong keras 98%/noir, C5, D1 87,2, D2 1,90) · cek_video LULUS (17,9 MB) · sampul.py LULUS (C1 4 kata, C2 y 1000–1287, C3 26,3, C4 24,6, C6 89,4, C5). Dilihat: lembar 2 dtk (8x6), 4,5–10,5 & 49,5–61,5 dtk per 0,5 dtk, potongan wajah 5,5/7/8,5/9,8/50/51,5/53/53,7 dtk. Gelombang (puncak per 10 ms) final.mp4 59,8–61,4 dtk & narasi.mp3 61,55–61,95 dtk.
+**Temuan wajib putaran 3 — BERES:** ekor "-na" hilang. Final: ekor "pergi." 60,15–60,28 dtk → hanya latar ±-26 dBFS 60,29–60,78 → "yang" mulai 60,78–60,80 dtk (tanpa letupan). narasi.mp3: hening digital 61,55–61,68, sisa ±-50 dBFS 61,69–61,75 (tak terdengar, tenggelam di bawah latar), "yang" 61,76 — `susun_ulang.json` baris 17 `geser0: 0.1` bekerja, awal "yang" tidak terpotong.
+**Wajah:** 5–10 dtk & 49,5–54 dtk Ratih & Dodi takut ✓ · 54–61 dtk Nek Ijah sedih/takut, menangis ✓ · lembar 2 dtk: tidak ada wajah tersenyum di seluruh kasus ✓.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi):** subtitle 60,8 dtk masih huruf kecil "yang dipilih radio ini" — boleh dibiarkan (ikut gaya potongan subtitle), ubah jadi "Yang" hanya bila ada render ulang lain. Sampul/judul tetap setuju (putaran 2).
+**Rubrik 10/10:** 1–10 ✓. **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 108/166 kata = 65%, ada Nek Ijah & Penelepon — PENGECUALIAN keputusan Bos (bukan cacat render).
+
+
+### QC 14 Des putaran 3
 KEPUTUSAN: REVISI
 SHA256: 1a8837ae3b98e7bdb5d7f12aed4b34118972f3ff6f043550a15becca27450aa1 (render perbaikan 14 Des putaran 3; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 3 · fiksi Pendengar Terakhir 9/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
@@ -8,8 +56,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 1. **60,64–60,70 dtk (final), tepat sebelum "yang dipilih…":** sisa suku kata akhir "Karena" ("-na") tertinggal ±60–80 ms, puncak ±-7 dBFS (setara suara bicara), muncul dari hening digital lalu putus — terdengar sebagai letupan/potongan kata. Bukti: di narasi.mp3 ada ledakan 61,69–61,76 dtk yang pola peluruhannya identik dengan ekor "Karena" di narasi e712ed1 (79,95–80,37 dtk). Perbaikan: geser titik potong awal baris 13 (NEK IJAH "yang dipilih…") ±0,12 dtk lebih lambat (mulai tepat di "yang", ±61,78 di narasi) atau potong dengan fade 10 ms; render ulang, cek ulang gelombang di titik itu.
 **Catatan:** subtitle 60,8 dtk diawali huruf kecil "yang dipilih radio ini" — ubah jadi "Yang" (opsional, ikut render ulang). Sampul/judul tetap setuju (lihat putaran 2).
 **Rubrik 10/10 (dinilai ulang):** 1–8 ✓ · 9 ✗ (potongan suara 60,64 dtk) · 10 ✓. **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 108/166 kata = 65%, ada Nek Ijah & Penelepon — PENGECUALIAN keputusan Bos (bukan cacat render).
-
-## Riwayat QC
 
 ### QC 14 Des putaran sebelumnya
 KEPUTUSAN: REVISI

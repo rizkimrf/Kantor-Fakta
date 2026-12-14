@@ -1,9 +1,9 @@
-# Paket unggah MANUAL Bos — Telepon merah berdering sendiri, suaranya Laila
+# Paket unggah MANUAL Bos — Adikku pergi 7 tahun lalu supaya aku selamat
 Rudi, 12 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-16 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 6/9.
+**Jadwal:** 2026-12-20 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Pendengar Terakhir II 6/9.
 
 ## YouTube Shorts
-Judul: Telepon merah berdering sendiri, suaranya Laila
+Judul: Adikku pergi 7 tahun lalu supaya aku selamat
 Deskripsi:
 ```
 Pendengar Terakhir II · Bagian 7/9

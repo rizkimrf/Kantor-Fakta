@@ -1,5 +1,5 @@
 {
- "label": "PENDENGAR TERAKHIR · BAGIAN 9",
+ "label": "101,3 • PENDENGAR TERAKHIR • 9/9",
  "cepat": 1.22,
  "jeda": 0.05,
  "mulai": 0.05,
@@ -9,17 +9,24 @@
   "tglrek": "10-12-2019"
  },
  "sampul": {
-  "adegan": "ratih",
-  "eks": {
-   "ratih": "takut"
+  "gaya": "dna",
+  "adegan": "kabel",
+  "teks": "KABEL DICABUT,|MASIH *BERDERING*",
+  "kamera": {
+   "y": -120
   },
-  "teks": "KABELNYA DICABUT",
-  "sub": "101,3 FM",
-  "ukuran": 86
+  "terang": 2.03,
+  "sorot": [
+   560,
+   430,
+   460,
+   0.75
+  ],
+  "kontras": 1.24
  },
  "baris": [
   {
-   "adegan": "ratih",
+   "adegan": "kabel",
    "eks": {
     "ratih": "takut"
    },
@@ -34,19 +41,28 @@
     {
      "kata": 4,
      "adegan": "telepon",
-     "gerak": "dorong"
+     "gerak": "dorong",
+     "eks": {
+      "ratih": "takut"
+     }
     },
     {
      "kata": 7,
-     "adegan": "kabel",
-     "gerak": "tajam"
+     "adegan": "telepon",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.45
     }
-   ]
+   ],
+   "tr": 0,
+   "ancaman": "telepon merah berdering padahal kabelnya tergeletak tercabut"
   },
   {
    "adegan": "ratih",
    "eks": {
-    "ratih": "tenang"
+    "ratih": "takut"
    },
    "tegang": 0.3,
    "kunci": [
@@ -55,9 +71,21 @@
    ],
    "potong": [
     {
+     "kata": 4,
+     "adegan": "ratih",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.3
+    },
+    {
      "kata": 9,
      "adegan": "sobekanbuka",
-     "gerak": "dorong"
+     "gerak": "dorong",
+     "eks": {
+      "ratih": "takut"
+     }
     }
    ]
   },
@@ -68,6 +96,21 @@
    "kunci": [
     6,
     7
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "kursigores",
+     "gerak": "tajam",
+     "tegang": 0.4,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   },
   {
@@ -79,6 +122,21 @@
     6,
     7,
     8
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "jam",
+     "gerak": "geser",
+     "tegang": 0.45,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   },
   {
@@ -87,6 +145,21 @@
    "tegang": 0.55,
    "kunci": [
     5
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "lebar",
+     "gerak": "tajam",
+     "tegang": 0.55,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   },
   {
@@ -106,6 +179,19 @@
      "kata": 5,
      "adegan": "fotobelakang",
      "gerak": "geser"
+    },
+    {
+     "kata": 10,
+     "adegan": "fotobelakang",
+     "gerak": "tajam",
+     "tegang": 0.6,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
     }
    ]
   },
@@ -120,6 +206,17 @@
    "kunci": [
     5,
     6
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "ratih",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "kaget"
+     },
+     "tegang": 0.8
+    }
    ]
   },
   {
@@ -131,6 +228,17 @@
    "kunci": [
     1,
     2
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "nekstudio",
+     "gerak": "geser",
+     "eks": {
+      "nek": "takut"
+     },
+     "tegang": 0.6
+    }
    ]
   },
   {
@@ -154,7 +262,18 @@
    "eks": {
     "ratih": "takut"
    },
-   "tegang": 0.7
+   "tegang": 0.7,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "ratih",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.7
+    }
+   ]
   },
   {
    "adegan": "penelepon",
@@ -176,6 +295,17 @@
    "kunci": [
     3,
     4
+   ],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "ratih",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "kaget"
+     },
+     "tegang": 0.9
+    }
    ]
   },
   {
@@ -187,6 +317,17 @@
    "tegang": 0.85,
    "kunci": [
     6
+   ],
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "ratih",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.85
+    }
    ]
   },
   {
@@ -195,20 +336,46 @@
    "kunci": [
     1,
     2
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "penelepon",
+     "gerak": "geser",
+     "tegang": 0.8,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   },
   {
    "adegan": "ratih",
    "eks": {
-    "ratih": "tenang"
+    "ratih": "takut"
    },
    "tegang": 0.5,
-   "gerak": "tarik"
+   "gerak": "tarik",
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "ratih",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.5
+    }
+   ]
   },
   {
    "adegan": "nekstudio",
    "eks": {
-    "nek": "tenang"
+    "nek": "takut"
    },
    "tegang": 0.55,
    "kunci": [
@@ -218,12 +385,18 @@
     {
      "kata": 3,
      "adegan": "rekaman",
-     "gerak": "dorong"
+     "gerak": "dorong",
+     "eks": {
+      "nek": "takut"
+     }
     },
     {
      "kata": 7,
      "adegan": "nekstudio",
-     "gerak": "geser"
+     "gerak": "geser",
+     "eks": {
+      "nek": "takut"
+     }
     }
    ]
   },
@@ -232,7 +405,18 @@
    "eks": {
     "ratih": "takut"
    },
-   "tegang": 0.6
+   "tegang": 0.6,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "ratih",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.6
+    }
+   ]
   },
   {
    "adegan": "nekstudio",
@@ -243,6 +427,17 @@
    "kunci": [
     6,
     7
+   ],
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "nekstudio",
+     "gerak": "tajam",
+     "eks": {
+      "nek": "takut"
+     },
+     "tegang": 0.7
+    }
    ]
   },
   {
@@ -253,6 +448,17 @@
    "tegang": 0.75,
    "kunci": [
     1
+   ],
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "ratih",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.75
+    }
    ]
   },
   {
@@ -279,6 +485,34 @@
     5,
     6,
     7
+   ],
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "radio",
+     "gerak": "tajam",
+     "tegang": 0.8,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    },
+    {
+     "kata": 7,
+     "adegan": "radio",
+     "gerak": "geser",
+     "tegang": 0.8,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   },
   {
@@ -288,6 +522,21 @@
    "kunci": [
     0,
     1
+   ],
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "fotosobek",
+     "gerak": "tajam",
+     "tegang": 0.9,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   },
   {
@@ -299,6 +548,21 @@
    "gerak": "tajam",
    "kunci": [
     5
+   ],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "penelepon",
+     "gerak": "geser",
+     "tegang": 1,
+     "eks": {
+      "ratih": "takut",
+      "dodi": "takut",
+      "nek": "takut",
+      "upik": "takut",
+      "upikx": "takut"
+     }
+    }
    ]
   }
  ],
@@ -468,5 +732,49 @@
   }
  ],
  "jeda_napas_maks": 0.3,
- "versi": 2
+ "versi": 2,
+ "gaya_visual": "noir",
+ "gaya_sub": "dna",
+ "label_mulai": 3,
+ "judul_awal": {
+  "teks": "KABEL DICABUT,|MASIH *BERDERING*",
+  "sampai": 3,
+  "ukuran": 150
+ },
+ "potong_tr": 0,
+ "potong_gerak": "geser",
+ "hook_penuh": true,
+ "susun_ulang": {
+  "mode": "visual_saja",
+  "dari_baris": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "catatan": "Bos 14 Des 14.01: cerita & suara asli e712ed1, hanya gaya visual DNA",
+  "pecah_bidikan": {
+   "maks": 2.5,
+   "tambah": 20
+  }
+ }
 }

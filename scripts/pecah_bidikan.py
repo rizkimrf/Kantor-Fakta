@@ -16,7 +16,7 @@ H = json.loads((F / "_kerja/linimasa_hasil.json").read_text())
 seg, B, DUR = H["adegan"], H["baris"], H["durasi"]
 akhir_suara = B[-1]["t1"]
 GERAK = ["tajam", "geser"]
-TAKUT = {"ratih": "takut", "dodi": "takut", "nek": "takut", "upik": "takut"}
+TAKUT = {"ratih": "takut", "dodi": "takut", "nek": "takut", "upik": "takut", "upikx": "takut"}
 kata = [(k, w, ln["mulai"] + off - .12) for k, ln in enumerate(B) for w, off in enumerate(ln["kw"])]
 tambah, sisa = [], []
 for i, s in enumerate(seg):

@@ -1,101 +1,121 @@
 {
- "tahap": "disetujui",
- "id_usulan": "M2-06",
- "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
- "format_resep": "pendengar-terakhir",
- "playlist": "pendengar-terakhir",
- "rencana_tayang": "2026-12-16 18:30 WITA",
- "catatan_bos": "",
- "masalah": null,
- "terbit": {
-  "youtube": {
-   "catatan": "unggah manual"
+  "tahap": "menunggu_persetujuan",
+  "id_usulan": "M2-06",
+  "judul": "Di jadwal siaran besok tertulis nama Upik",
+  "format_resep": "pendengar-terakhir",
+  "playlist": "pendengar-terakhir",
+  "rencana_tayang": "2026-12-19 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
   },
-  "tiktok": {
-   "catatan": "unggah manual"
+  "riwayat": [
+    {
+      "waktu": "2026-12-12T09:58+08:00",
+      "siapa": "Ken",
+      "teks": "Produksi 09.47 Sab 12 Des: M2-06 dari kantor/usulan (disetujui), Sab 12 Des (2/2 hari ini). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
+    },
+    {
+      "waktu": "2026-12-12T10:10+08:00",
+      "siapa": "Laras",
+      "teks": "rencana_bagian.md selesai: jawab II 5, bayar II-E05 & II-E03, tanam II-E06 (bayar II 7). Tahap -> pilih."
+    },
+    {
+      "waktu": "2026-12-12T10:30+08:00",
+      "siapa": "Rudi",
+      "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Di jadwal siaran besok tertulis nama Upik. Tahap -> naskah."
+    },
+    {
+      "waktu": "2026-12-12T10:50+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt v1: 16 adegan, ±152 kata (±66 dtk), 3 suara (Ratih/Upik/Nek Ijah). Hook 'Di jadwal siaran besok, penyiarnya anak sembilan tahun: Upik.'; detik 4-10 = HP Dodi & grup RT; hangat tes mikrofon Upik detik ±10-14; bayar II-E05 & II-E03, tanam II-E06; penutup Nek Ijah 'Tujuh tahun lalu... Laila menggantikan kamu.' Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
+    },
+    {
+      "dari": "cek_fakta",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-12T10:40+08:00",
+      "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 18.30 WITA (Sel 15 sudah II 4 & II 5)."
+    },
+    {
+      "waktu": "2026-12-12T11:05+08:00",
+      "siapa": "Kiki",
+      "teks": "Produksi selesai. Suara sekali buat: 1.221 huruf ≈ 635 kredit (eleven_v4, 153 kata; tercatat di aset/log_kredit.csv; celah mentah terpanjang 1,04 dtk, tanpa pemadatan). Cetakan horor: 26 adegan/63,9 dtk ≈ 23,5 ganti gambar/mnt; adegan 0 = HP jadwal 'PENYIAR: UPIK' + wajah Ratih kaget, teks sejak frame 0; label 'PENDENGAR TERAKHIR II · 6/9'. Adegan baru: hpjadwal, hpgrup, pemancar, kabelcabut, jarum (+ goresan kecil 'L' di dasar = tanam II-E06, tidak ditunjuk), klon zoom saklar, lapakstempel (bayar II-E03 '10 12 2019'), fotokaca (bayar II-E05 bayangan anak berkuncir di kaca foto 1979), nekdekat; SFX baru getar. Tiap benda yang disebut punya close-up (HP, grup RT, pemancar, kabel, saklar, jarum, radio, stempel, buku log, foto). Tanpa darah, hantu tidak tampil. Hasil: cek_video LULUS (63,9 dtk, 15,8 MB) · cek_mulus LULUS (putaran 2: putaran 1 gagal 'frame dobel' 17,57 & 33,33 dtk = pergantian kotak subtitle + kedip mata; diperbaiki cepat baris 5 = 1,22 dan kedip ≥ 5 frame di cetakan) · -14,1 LUFS, LRA 2,9 · subtitle y 1110 · sampul wajah Upik senyum + PENYIAR CILIK / 101,3 FM. SHA256 c86d7a85c3b36359…. Tahap -> review."
+    },
+    {
+      "waktu": "2026-12-12T11:20+08:00",
+      "siapa": "Ken",
+      "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. Menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-12T11:40+08:00",
+      "siapa": "Dimas",
+      "teks": "QC REVISI (rubrik 8/10, SHA256 c86d7a85…c811): teknis bersih (cek_video, cek_mulus, cek_standar LULUS; tanpa bingkai hitam; -14,1 LUFS). Temuan: (1) 44–55 dtk kanon patah: foto 1979 menampilkan Nek Ijah dewasa, tapi Nek Ijah mengaku anak 'umur sembilan' di kaca & 'tahun itu' 1979 di luar siklus 7 th — Putri/Ken/Laras ubah 2 baris, Kiki suara ulang 2 baris; (2) komentar tersemat menunjuk goresan II-E06 — Rudi ganti; (3) 58–61 dtk Nek Ijah tersenyum saat puncak — Kiki ganti ekspresi. qc.md."
+    },
+    {
+      "dari": "review",
+      "ke": "produksi",
+      "oleh": "Ken",
+      "waktu": "2026-12-12T11:50+08:00",
+      "catatan": "QC Dimas REVISI putaran 1 diterima. Ken: baris 13–14 diganti (kanon Nek Ijah tidak menua: 'Anak berkuncir di kaca itu Nenek, waktu kecil. Sebaya Upik.' / 'Dulu sekali, Nenek yang hampir terpilih. ...'), cek_standar LULUS; komentar tersemat tanpa petunjuk goresan (Ken atas nama Rudi). Kiki: suara ulang 2 baris saja + ekspresi Nek Ijah sedih di 58–61 dtk, render ulang."
+    },
+    {
+      "waktu": "2026-12-12T12:05+08:00",
+      "siapa": "Kiki",
+      "teks": "Revisi QC Dimas putaran 1 (temuan 1 & 3). Suara ulang HANYA baris 13-14 Nek Ijah (eleven_v4, suara & setelan suara.py, 1 panggilan): 163 huruf ≈ 85 kredit, tercatat di aset/log_kredit.csv (sebagian). Disambung ke narasi.mp3 di celah hening asli (59,38 & 71,30 dtk, + jeda 0,30/0,25), waktu_kata.json: 20 kata baru + baris 15-16 digeser +0,47 dtk; celah mentah terpanjang 1,04 dtk. Narasi, waktu_kata & final lama disimpan di _kerja/narasi_lama/. Linimasa: subtitle baris 13-14 ikut teks baru (kunci & potong 'Sebaya Upik' -> upikdekat); baris 14 potong 'Kakak Nenek' -> kursigores (deret tahun berjarak 7, 2026 langsung tampil via gores g 0); nekdekat 58,4-61,2 dtk eks takut + mata basah & setetes air mata (overlay baru #airmata di cetakan, hanya bila eks nek = takut). Hasil: 64,3 dtk, 15,9 MB, -14,2 LUFS (LRA 3,1); cek_video LULUS · cek_mulus LULUS (putaran 1); bingkai 44-61 dtk dilihat sendiri. SHA256 34996c42e6c108d4…. Tahap -> review."
+    },
+    {
+      "waktu": "2026-12-12T13:30+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ulang putaran 1: PASS (rubrik 10/10, SHA256 34996c42…49ba). Temuan 1–3 beres: kanon Nek Ijah tanpa umur/tahun, komentar tersemat tanpa petunjuk goresan, Nek Ijah takut + air mata 58–61 dtk. waktu_kata = naskah_suara 152/152, sambungan suara 46,0/50,6/55,6 dtk mulus tanpa klik/hening; cek_video, cek_mulus, cek_standar LULUS; tanpa kerusakan baru. qc.md."
+    },
+    {
+      "dari": "review",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-12T14:05+08:00",
+      "catatan": "QC ulang Dimas PASS 10/10 (SHA256 34996c42…49ba). Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos (Kantor Visual)",
+      "waktu": "2026-12-12T03:44:36Z",
+      "catatan": "Setujui di Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-14T16:30+08:00",
+      "siapa": "Ken",
+      "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul 'SAKLAR MATI, MASIH SIARAN' (adegan jarum). Judul: 'Di jadwal siaran besok tertulis nama Upik' -> 'Di jadwal siaran besok tertulis nama Upik'."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-14T16:30+08:00",
+      "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+    }
+  ],
+  "versi_lama": {
+    "commit": "e712ed1",
+    "judul": "Penyiar Cilik | Pendengar Terakhir II 6/9",
+    "video_asset_id": "3307c664c425a8e086b2a4ef212444fc",
+    "thumb_asset_id": "cca0be7257f4b6c08b177b0700941de5",
+    "rencana_tayang": "2026-12-16 18:30 WITA",
+    "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-15_m2-06-penyiar-cilik"
   },
-  "instagram": {
-   "catatan": "unggah manual"
-  },
-  "facebook": {
-   "catatan": "unggah manual"
-  }
- },
- "riwayat": [
-  {
-   "waktu": "2026-12-12T09:58+08:00",
-   "siapa": "Ken",
-   "teks": "Produksi 09.47 Sab 12 Des: M2-06 dari kantor/usulan (disetujui), Sab 12 Des (2/2 hari ini). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 3.211/40.000 (8%, API; reset 15 Des) — cukup untuk 2 Shorts (±1.400)."
-  },
-  {
-   "waktu": "2026-12-12T10:10+08:00",
-   "siapa": "Laras",
-   "teks": "rencana_bagian.md selesai: jawab II 5, bayar II-E05 & II-E03, tanam II-E06 (bayar II 7). Tahap -> pilih."
-  },
-  {
-   "waktu": "2026-12-12T10:30+08:00",
-   "siapa": "Rudi",
-   "teks": "Tahap pilih selesai: seo.md, rencana_marketing.md, unggah.json, paket_unggah.md. Judul: Di jadwal siaran besok tertulis nama Upik. Tahap -> naskah."
-  },
-  {
-   "waktu": "2026-12-12T10:50+08:00",
-   "siapa": "Putri",
-   "teks": "naskah.json + naskah_suara.txt v1: 16 adegan, ±152 kata (±66 dtk), 3 suara (Ratih/Upik/Nek Ijah). Hook 'Di jadwal siaran besok, penyiarnya anak sembilan tahun: Upik.'; detik 4-10 = HP Dodi & grup RT; hangat tes mikrofon Upik detik ±10-14; bayar II-E05 & II-E03, tanam II-E06; penutup Nek Ijah 'Tujuh tahun lalu... Laila menggantikan kamu.' Tanpa bisikan. Perlu cek_standar.py oleh Ken. Tahap -> cek_fakta."
-  },
-  {
-   "dari": "cek_fakta",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-12T10:40+08:00",
-   "catatan": "cek_standar.py LULUS setelah perbaikan U6 (1 kata belokan). Cek naskah Ken lolos (cek_fakta.md). Jadwal dikoreksi ke Rab 16 Des 18.30 WITA (Sel 15 sudah II 4 & II 5)."
-  },
-  {
-   "waktu": "2026-12-12T11:05+08:00",
-   "siapa": "Kiki",
-   "teks": "Produksi selesai. Suara sekali buat: 1.221 huruf ≈ 635 kredit (eleven_v4, 153 kata; tercatat di aset/log_kredit.csv; celah mentah terpanjang 1,04 dtk, tanpa pemadatan). Cetakan horor: 26 adegan/63,9 dtk ≈ 23,5 ganti gambar/mnt; adegan 0 = HP jadwal 'PENYIAR: UPIK' + wajah Ratih kaget, teks sejak frame 0; label 'PENDENGAR TERAKHIR II · 6/9'. Adegan baru: hpjadwal, hpgrup, pemancar, kabelcabut, jarum (+ goresan kecil 'L' di dasar = tanam II-E06, tidak ditunjuk), klon zoom saklar, lapakstempel (bayar II-E03 '10 12 2019'), fotokaca (bayar II-E05 bayangan anak berkuncir di kaca foto 1979), nekdekat; SFX baru getar. Tiap benda yang disebut punya close-up (HP, grup RT, pemancar, kabel, saklar, jarum, radio, stempel, buku log, foto). Tanpa darah, hantu tidak tampil. Hasil: cek_video LULUS (63,9 dtk, 15,8 MB) · cek_mulus LULUS (putaran 2: putaran 1 gagal 'frame dobel' 17,57 & 33,33 dtk = pergantian kotak subtitle + kedip mata; diperbaiki cepat baris 5 = 1,22 dan kedip ≥ 5 frame di cetakan) · -14,1 LUFS, LRA 2,9 · subtitle y 1110 · sampul wajah Upik senyum + PENYIAR CILIK / 101,3 FM. SHA256 c86d7a85c3b36359…. Tahap -> review."
-  },
-  {
-   "waktu": "2026-12-12T11:20+08:00",
-   "siapa": "Ken",
-   "teks": "Review 10/10 (review.md). cek_video & cek_mulus LULUS. Menunggu QC Dimas."
-  },
-  {
-   "waktu": "2026-12-12T11:40+08:00",
-   "siapa": "Dimas",
-   "teks": "QC REVISI (rubrik 8/10, SHA256 c86d7a85…c811): teknis bersih (cek_video, cek_mulus, cek_standar LULUS; tanpa bingkai hitam; -14,1 LUFS). Temuan: (1) 44–55 dtk kanon patah: foto 1979 menampilkan Nek Ijah dewasa, tapi Nek Ijah mengaku anak 'umur sembilan' di kaca & 'tahun itu' 1979 di luar siklus 7 th — Putri/Ken/Laras ubah 2 baris, Kiki suara ulang 2 baris; (2) komentar tersemat menunjuk goresan II-E06 — Rudi ganti; (3) 58–61 dtk Nek Ijah tersenyum saat puncak — Kiki ganti ekspresi. qc.md."
-  },
-  {
-   "dari": "review",
-   "ke": "produksi",
-   "oleh": "Ken",
-   "waktu": "2026-12-12T11:50+08:00",
-   "catatan": "QC Dimas REVISI putaran 1 diterima. Ken: baris 13–14 diganti (kanon Nek Ijah tidak menua: 'Anak berkuncir di kaca itu Nenek, waktu kecil. Sebaya Upik.' / 'Dulu sekali, Nenek yang hampir terpilih. ...'), cek_standar LULUS; komentar tersemat tanpa petunjuk goresan (Ken atas nama Rudi). Kiki: suara ulang 2 baris saja + ekspresi Nek Ijah sedih di 58–61 dtk, render ulang."
-  },
-  {
-   "waktu": "2026-12-12T12:05+08:00",
-   "siapa": "Kiki",
-   "teks": "Revisi QC Dimas putaran 1 (temuan 1 & 3). Suara ulang HANYA baris 13-14 Nek Ijah (eleven_v4, suara & setelan suara.py, 1 panggilan): 163 huruf ≈ 85 kredit, tercatat di aset/log_kredit.csv (sebagian). Disambung ke narasi.mp3 di celah hening asli (59,38 & 71,30 dtk, + jeda 0,30/0,25), waktu_kata.json: 20 kata baru + baris 15-16 digeser +0,47 dtk; celah mentah terpanjang 1,04 dtk. Narasi, waktu_kata & final lama disimpan di _kerja/narasi_lama/. Linimasa: subtitle baris 13-14 ikut teks baru (kunci & potong 'Sebaya Upik' -> upikdekat); baris 14 potong 'Kakak Nenek' -> kursigores (deret tahun berjarak 7, 2026 langsung tampil via gores g 0); nekdekat 58,4-61,2 dtk eks takut + mata basah & setetes air mata (overlay baru #airmata di cetakan, hanya bila eks nek = takut). Hasil: 64,3 dtk, 15,9 MB, -14,2 LUFS (LRA 3,1); cek_video LULUS · cek_mulus LULUS (putaran 1); bingkai 44-61 dtk dilihat sendiri. SHA256 34996c42e6c108d4…. Tahap -> review."
-  },
-  {
-   "waktu": "2026-12-12T13:30+08:00",
-   "siapa": "Dimas",
-   "teks": "QC ulang putaran 1: PASS (rubrik 10/10, SHA256 34996c42…49ba). Temuan 1–3 beres: kanon Nek Ijah tanpa umur/tahun, komentar tersemat tanpa petunjuk goresan, Nek Ijah takut + air mata 58–61 dtk. waktu_kata = naskah_suara 152/152, sambungan suara 46,0/50,6/55,6 dtk mulus tanpa klik/hening; cek_video, cek_mulus, cek_standar LULUS; tanpa kerusakan baru. qc.md."
-  },
-  {
-   "dari": "review",
-   "ke": "menunggu_persetujuan",
-   "oleh": "Ken",
-   "waktu": "2026-12-12T14:05+08:00",
-   "catatan": "QC ulang Dimas PASS 10/10 (SHA256 34996c42…49ba). Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
-  },
-  {
-   "dari": "menunggu_persetujuan",
-   "ke": "disetujui",
-   "oleh": "Bos (Kantor Visual)",
-   "waktu": "2026-12-12T03:44:36Z",
-   "catatan": "Setujui di Kantor Visual."
-  }
- ],
- "video_asset_id": "3307c664c425a8e086b2a4ef212444fc",
- "thumb_asset_id": "cca0be7257f4b6c08b177b0700941de5"
+  "video_asset_id": "e56e9a45cd480598f6cd5db6055dd49d",
+  "thumb_asset_id": "4e36563ba9549d2d5462fe44f17d8518"
 }

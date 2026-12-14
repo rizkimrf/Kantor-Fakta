@@ -1,3 +1,40 @@
+KEPUTUSAN: PASS
+SHA256: 41945c07ad42a3f47814773e69fe6f8fa02231742627ffe370c6281021aee985 (render visual DNA 14 Des, 17.56; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · versi "cerita & suara persis e712ed1, ganti visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir II 8/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (65,9 dtk, 22 transisi) · cek_video LULUS (15,3 MB, audio ada) · sampul.py LULUS (C1 3 kata, C2 y 1000–1396, C3 38,3, C4 33,8, C6 91,8, C5 "TINGGAL|SATU *NAMA*") · `git diff e712ed1` naskah_suara.txt & audio/narasi.mp3 KOSONG → cerita & suara = versi Bos · `eks_tegang_14des.py --cek` ubah 0 · dilihat: lembar 2 dtk (8x6), 0–3 dtk @4 fps, thumbnail.png. Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (keputusan Bos 14.01), bukan temuan.
+**Temuan wajib lama (0–3 dtk judul menutup dial, dial tidak merah): BERES** — bidikan pembuka `radiodial` kini `merah:1`, jendela dial merah dengan siluet Upik terbaca di atas judul "TINGGAL SATU NAMA" (diturunkan) sejak frame 0, sama dengan sampul; tepi atas "TINGGAL" hanya menyentuh bingkai bawah dial.
+**Wajah:** tidak ada baris tegang ≤ 0,1. Upik takut (±20–22 dtk), Ratih takut/kaget, Nek Ijah menangis (±42–50 dtk), Dodi tidak tersenyum. Tidak ada senyum di dalam kasus ✓.
+**Judul YouTube:** "Radio studio membacakan nama penyiar yang hilang" (unggah.json) — jujur; siluet Upik di dial tampil di video (0–3, ±22, ±54 dtk) → sampul jujur.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi):** kata "nama" terulang judul–sampul (aturan 7, ringan). Teks bawah 0–2,5 dtk berada di atas speaker, terbaca.
+**Rubrik no. 5:** PENGECUALIAN keputusan Bos. **PASS** — versi baru wajib disetujui ulang Bos.
+
+## Riwayat QC
+
+### QC visual DNA 14 Des 16.10 (render ±14.3x–15.4x)
+KEPUTUSAN: REVISI
+SHA256: 1312ee581c430e76e6963d3a9ae1b5d8e8aa304c999842440f9843ef6f01a915 (render visual DNA 14 Des, ±14.3x–15.4x; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 16.10 · versi "pakai versi ini, ganti gaya visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu, 14 Des 15.48–16.10):** cek_mulus LULUS (65,9 dtk, 22 transisi) · cek_video LULUS (15,3 MB, audio ada) · sampul.py LULUS (C1 3 kata, C2 y 1000–1396, C3 38,3, C4 33,8, C6 91,8, C5 "TINGGAL|SATU *NAMA*") · `git diff e712ed1` naskah_suara.txt & narasi.mp3 KOSONG, `cepat`/`jeda` sama, susun_ulang `visual_saja` urutan baris 0..n utuh → cerita & suara = versi yang Bos setujui · dilihat: lembar frame tiap 2 dtk, 3 dtk pertama (4 fps), thumbnail.png, potongan wajah di detik yang dicurigai. Gerbang audio/naskah DNA (S1, S2, S5, S12 `cek_standar --suntingan`) GAGAL by design = keputusan Bos 14 Des 14.01, bukan temuan.
+**Judul YouTube:** "Radio studio membacakan nama penyiar yang hilang" (unggah.json) — jujur; kata "nama" terulang dengan sampul (aturan 7, ringan).
+**Temuan wajib (detik):**
+1. **0–3,0 dtk (judul pembuka "TINGGAL SATU NAMA"):** judul menimpa tepat jendela dial radio — siluet Upik di dial (kejanggalan sampul) tidak terlihat sama sekali di bingkai pertama; dial juga tidak merah seperti sampul (`eks merah`). Bingkai pertama kehilangan kejanggalannya. Perbaikan Kiki (0 kredit): bidikan pertama `radiodial` pakai kamera & eks sampul (`kamera {y:-220, z:0.95}`, `eks {merah:1}`) sehingga dial di y ±250–500 dan judul di bawahnya, atau turunkan judul_awal ke y ≥ 1000 seperti sampul; render visual ulang.
+**Catatan:** Upik ±20–22 dtk kini takut (temuan `upikx` putaran 3 BERES) ✓; Nek Ijah menangis ±42–50 dtk ✓; Ratih takut ✓. Siluet Upik di dial tampil di video (±22 dtk, ±54 dtk) → sampul jujur. Sampul tidak menyebut siapa nama terakhir; tidak ada telur ditunjuk / tulisan aneh.
+
+### QC sebelumnya (render sebelum visual DNA 14 Des)
+KEPUTUSAN: REVISI
+SHA256: 937b65276cfa55e9c85e43c8f5191cea43a6600e1e4c65d4f6c2e9c432dfb6a0 (render perbaikan 14 Des putaran 3, 13.44; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 3 · fiksi Pendengar Terakhir II 8/9, tanpa klaim fakta
+**ESKALASI KE BOS:** REVISI ke-3 berturut-turut sejak susun ulang DNA 14 Des. Sisa cacat satu kunci JSON (0 kredit, ±5 menit); Bos memutuskan: Kiki perbaiki sekali lagi ATAU terima apa adanya.
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (87,8 dtk, 35 transisi) · cek_standar --suntingan LULUS (S1 SARAN, S2, S4 radiodial tajam, S5 1,0, S6, S12 3 hantaman, S13 50 bidikan zoom 24%/diam 4/sentak 14/potong keras 98%/noir, C5, D1 87,8, D2 1,75) · cek_video LULUS (19,3 MB) · sampul.py LULUS (C1 3 kata, C2 y 1000–1396, C3 38,3, C4 33,8, C6 91,8, C5). Dilihat: lembar 2 dtk (8x6), 28,9–31,1 & 61,0–63,8 dtk per 0,25 dtk. review.md kini punya bagian "Susun ulang DNA tanpa kredit (14 Des 2026)" (baris 22) ✓.
+**Temuan wajib putaran 2 no. 1 — BERES:** 61,4–63,4 dtk ("…Itu Nenek yang masih mendengarkan.") Nek Ijah sedih/takut, menangis, tidak tersenyum ✓.
+**Temuan wajib (Kiki, 0 kredit):**
+1. **29,3–30,7 dtk ("…Suaranya masih samar dari radio", bidikan `upikdekat` potongan ke-2) — BELUM BERES:** Upik masih tersenyum (mata terpejam di ±29,8, lalu senyum). Penyebab pasti: di adegan `upikdekat` tokohnya bernama `upikx` (`cetakan.html` baris 1105 mengganti `upik`→`upikx`; baris 1125 membaca `s.eks[id]`), jadi `eks {upik: takut}` di `linimasa.json` baris 5 potongan kata 10 diabaikan dan wajah kembali `tenang`. Perbaikan: ganti/tambah `"upikx": "takut"` di potongan itu (seperti potongan kata 5 yang sudah benar, wajah takut 27,1–29,3 dtk); render ulang.
+**Wajah lain (lembar 2 dtk):** Dodi, Ratih, Nek Ijah takut di seluruh kasus; tidak ada senyum lain ✓.
+**Rubrik 10/10:** 1–5, 7–10 ✓ · 6 ✗ (tanjakan rusak oleh senyum Upik di 29,3 dtk). **Rubrik no. 5:** Ratih 120/154 kata = 78%, ada Penelepon & Nek Ijah — PENGECUALIAN keputusan Bos.
+
+
+### QC 14 Des putaran 2
 KEPUTUSAN: REVISI
 SHA256: 78d0d9542e8a3f8bafa8aad214138b002906d9fbd3c8bb88a0c012b305adaf64 (render perbaikan 14 Des putaran 2; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir II 8/9, tanpa klaim fakta
@@ -8,8 +45,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 1. **61,4–63,4 dtk ("…Itu Nenek yang masih mendengarkan."):** Nek Ijah TERSENYUM (mata bulat, senyum lebar) tepat di baris kanon paling menyeramkan, sesudah menangis takut di 60–61,4 dtk. Penyebab: `linimasa.json` baris 11 potongan kata 12 `nekdekat` tanpa `eks` → isi `{nek: takut}` (atau `sedih`). Senyum yang disengaja sebagai "seram" tidak diizinkan DNA; bila Ken ingin efek itu, ajukan ke Bos.
 2. **29,3–30,7 dtk ("…Suaranya masih samar dari radio"):** Upik tersenyum mata terpejam (dicatat putaran 1, belum diperbaiki). Penyebab sama: baris 5 potongan kata 10 `upikdekat` tanpa `eks` → isi `{upik: takut}` (kunci `upikx` di potongan kata 5 bekerja, wajah takut 27–29,3 dtk). Render ulang.
 **Rubrik 10/10 (dinilai ulang):** 1–5, 7–10 ✓ · 6 ✗ (tanjakan rusak oleh dua wajah tersenyum di detik 29 & 61). **Rubrik no. 5:** Ratih 120/154 kata = 78%, ada Penelepon & Nek Ijah — PENGECUALIAN keputusan Bos.
-
-## Riwayat QC
 
 ### QC 14 Des putaran sebelumnya
 KEPUTUSAN: REVISI

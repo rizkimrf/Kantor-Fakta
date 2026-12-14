@@ -20,24 +20,10 @@ Dilihat: sampul + bingkai 0,05 · 6 · 30 · 45 · 54,6 · 55 · 55,6 · 56,5 ·
 - Easter egg: bayar II-E07 (W di kentongan = Wiryo) & II-E08 (jam tangan berdetak lagi); tanam II-E09 (kalender 15 "libur siaran", tidak ditunjuk).
 - Catatan Dimas QC M2-08 (umur Nek Ijah di 1979) tidak ditambal di naskah ini — dunia cerita membiarkannya sebagai keganjilan radio ("Nenek yang masih mendengarkan"); dilaporkan ke Bos.
 
-## Susun ulang DNA tanpa kredit (14 Des 2026)
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], `cepat` 1.05, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-17 potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "AKHIRNYA 01.14" (adegan `jam14`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` GAGAL (tempo 1.72 kata/dtk) · `cek_mulus` LULUS · `cek_video` 86.2 dtk | 18.7 MB | audio: ada · -14.00 LUFS.
-- Sampul: C1 3 kata · ok C2 y 964-1400 · ok C3 L 31.7 · ok C4 kontras 34.9 · ok C6 p95 94.1 · ok C5 "AKHIRNYA|*01.14*".
-- 50 bidikan / 86 dtk ≈ 35 per menit · 52 bidikan: zoom pelan 23%, diam 2, sentak 16, potong keras 96%, gaya_visual noir.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 Ratih: "Untuk pertama kali, jam studio ini lewat dari satu lewat tiga belas." (12 kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `jam14` bercahaya sampul + judul "AKHIRNYA 01.14" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap 3 suara (Ratih, Penelepon, Nek Ijah). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | 35 bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, -14.00 LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
-- **Pengecualian S4 (keputusan Bos):** gerbang S4 menolak adegan pembuka `jam14` karena jam ada di daftar POTRET. Di bagian tamat ini, jam studio yang akhirnya lewat 01.13 adalah kejanggalan pusat (QC Dimas: layak diajukan, bukan akal-akalan gerbang). Gerbang tidak diubah.
+## Gaya visual DNA (14 Des 2026)
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "AKHIRNYA 01.14" (adegan `jam14`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+6 potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` LULUS · `cek_video` 73.1 dtk | 16.9 MB | audio: ada · sampul: C1 3 kata · ok C2 y 964-1400 · ok C3 L 31.7 · ok C4 kontras 34.9 · ok C6 p95 94.1 · ok C5 "AKHIRNYA|*01.14*".
+- 45 bidikan / 73 dtk ≈ 37 per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.

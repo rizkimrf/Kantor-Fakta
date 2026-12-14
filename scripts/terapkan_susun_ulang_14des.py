@@ -7,7 +7,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[1]
 A = R / "antrean"
-WAKTU = "2026-12-14T02:40+08:00"
+WAKTU = "2026-12-14T16:30+08:00"
 # judul baru hanya bila judul lama mengulang teks sampul atau berupa label seri (aturan sampul no. 7)
 JUDUL = {   # hanya yang mengulang kata sampul; M2-06/07/08 sudah berjudul kait di unggah.json (dipertahankan)
     "2026-12-12_pt-09-laila-di-telepon": "Bisikan di telepon memanggil nama penyiar, terakhir namaku",
@@ -46,11 +46,10 @@ def main():
         S = L["sampul"]
         st.setdefault("riwayat", []).extend([
             {"waktu": WAKTU, "siapa": "Ken", "teks": (
-                f"Susun ulang DNA tanpa kredit ElevenLabs (perintah Bos chat 14 Des 01.06). Urutan baris {L['susun_ulang']['dari_baris']}; "
-                f"cepat {L['cepat']}, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras, judul pembuka & sampul "
-                f"'{S['teks'].replace('|', ' ').replace('*', '')}' (adegan {S['adegan']}). Judul: '{lama}' -> '{baru}'.")},
+                f"Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, "
+                f"judul pembuka & sampul '{S['teks'].replace('|', ' ').replace('*', '')}' (adegan {S['adegan']}). Judul: '{lama}' -> '{baru}'.")},
             {"dari": "disetujui", "ke": "menunggu_persetujuan", "oleh": "Ken", "waktu": WAKTU,
-             "catatan": "Versi baru berbeda isi; persetujuan lama tidak berlaku (aturan Bos 10 Des). Versi lama di git e712ed1."}])
+             "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."}])
         (f / "status.json").write_text(json.dumps(st, ensure_ascii=False, indent=2))
         u["jadwal"] = jadwal
         u["youtube"]["judul"] = baru

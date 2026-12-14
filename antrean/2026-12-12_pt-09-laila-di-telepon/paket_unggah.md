@@ -1,9 +1,9 @@
-# Paket unggah MANUAL Bos — Semua telepon studio berdering, kabelnya sudah dicabut
+# Paket unggah MANUAL Bos — Bisikan di telepon memanggil nama penyiar, terakhir namaku
 Rudi, 10 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-13 18:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Bagian 8. Urutan tayang seri disusun ulang Ken bila PT-03–08 v2 mengubah slot.
+**Jadwal:** 2026-12-14 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Bagian 8. Urutan tayang seri disusun ulang Ken bila PT-03–08 v2 mengubah slot.
 
 ## YouTube Shorts
-Judul: Semua telepon studio berdering, kabelnya sudah dicabut
+Judul: Bisikan di telepon memanggil nama penyiar, terakhir namaku
 Deskripsi:
 ```
 Pendengar Terakhir · Bagian 9/9

@@ -8,7 +8,7 @@ FOLDER = ["2026-12-12_pt-09-laila-di-telepon", "2026-12-13_m2-01-siaran-belum-di
           "2026-12-14_m2-03-nomor-seri-sama", "2026-12-14_m2-04-siaran-besok", "2026-12-15_m2-05-gantungan-kentongan",
           "2026-12-15_m2-06-penyiar-cilik", "2026-12-16_m2-07-yang-menggantikan", "2026-12-17_m2-08-siaran-tanpa-jeda",
           "2026-12-17_m2-09-pendengar-terakhir"]
-JUDUL_BAGIAN = "## Susun ulang DNA tanpa kredit (14 Des 2026)"
+JUDUL_BAGIAN = "## Gaya visual DNA (14 Des 2026)"
 
 
 def akhir_log(f):
@@ -42,25 +42,12 @@ for nama in FOLDER:
     baris1 = (f / "naskah_suara.txt").read_text().splitlines()[0]
     teks1 = re.sub(r"\[[^\]]*\]\s*", "", baris1.split(":", 1)[1]).strip()
     blok = f"""{JUDUL_BAGIAN}
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris {L['susun_ulang'].get('dari_baris')}, `cepat` {L['cepat']}, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-{L['susun_ulang'].get('pecah_bidikan', {}).get('tambah', 0)} potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "{teks}" (adegan `{S['adegan']}`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` {hasil} (tempo {tempo} kata/dtk{'; ' + saran if saran else ''}) · `cek_mulus` {mulus} · `cek_video` {shorts} · {lufs} LUFS.
-- Sampul: {sampul_baris}.
-- {bidikan} bidikan / {dur:.0f} dtk ≈ {bidikan * 60 / dur:.0f} per menit · {s13}.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 {suara[0].title()}: "{teks1}" ({len(teks1.split())} kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `{H['adegan'][0]['n']}` bercahaya sampul + judul "{teks}" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap {len(pembicara)} suara ({', '.join(p.title() for p in pembicara)}). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | {bidikan * 60 / dur:.0f} bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, {lufs} LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "{teks}" (adegan `{S['adegan']}`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+{L['susun_ulang'].get('pecah_bidikan', {}).get('tambah', 0)} potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` {mulus} · `cek_video` {shorts} · sampul: {sampul_baris}.
+- {bidikan} bidikan / {dur:.0f} dtk ≈ {bidikan * 60 / dur:.0f} per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.
 """
     p = f / "review.md"; lama = p.read_text() if p.exists() else ""
     if JUDUL_BAGIAN in lama:

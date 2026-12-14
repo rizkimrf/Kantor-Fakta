@@ -19,23 +19,10 @@ Ringkas: finale Musim 1 — semua telepon berdering walau kabel dicabut, bisikan
 | 10 Kemasan | ✓ | Judul 54 huruf tanpa nomor seri; sampul wajah + 2 kata; komentar tersemat di dalam cerita. |
 **Nilai: 10/10 → QC Dimas.**
 
-## Susun ulang DNA tanpa kredit (14 Des 2026)
-Versi baru dari suara lama (0 kredit ElevenLabs): urutan baris [0, 4, 5, 6, 2, 7, 8, 10, 1, 11, 12, 13, 15, 17, 18, 19, 20, 21, 22], `cepat` 1.04, jeda 0,3, hening + hantaman sebelum puncak, noir, potong keras,
-20 potong tambahan supaya bidikan ≤ 2,5 dtk (`scripts/pecah_bidikan.py`), sampul DNA "KABEL DICABUT, MASIH BERDERING" (adegan `kabel`) = judul pembuka detik 0–3.
-- `cek_standar --suntingan` LULUS (tempo 1.90 kata/dtk; S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)  — "Semua telepon di studio berdering." (suara asli dipertahankan, 0 kredit)) · `cek_mulus` LULUS · `cek_video` 87.2 dtk | 17.9 MB | audio: ada · -14.00 LUFS.
-- Sampul: C1 4 kata · ok C2 y 1000-1287 · ok C3 L 26.3 · ok C4 kontras 24.6 · ok C6 p95 89.4 · ok C5 "KABEL DICABUT,|MASIH *BERDERING*".
-- 46 bidikan / 87 dtk ≈ 32 per menit · 48 bidikan: zoom pelan 15%, diam 2, sentak 16, potong keras 98%, gaya_visual noir.
-
-| Rubrik 10/10 (arti DNA) | Nilai | Bukti |
-|---|---|---|
-| 1 Hook suara | ✓ | Baris 1 Ratih: "Semua telepon di studio berdering. Termasuk yang kabelnya sudah dicabut." (10 kata), suara mulai ≤ 0,1 dtk. |
-| 2 Ancaman terlihat sejak frame 0 | ✓ | Bidikan pembuka `telepon` bercahaya sampul + judul "KABEL DICABUT, MASIH BERDERING" sejak frame 0. |
-| 3 Berdiri sendiri | ✓ | Kalimat 1–2 tidak berubah isi dari versi yang lulus QC Dimas; hanya urutan. |
-| 4 Kejelasan suara | ✓ | Suara asli yang sudah lulus H9; tanpa bisikan baru. |
-| 5 Ratih satu-satunya narator | ✗ | Tidak bisa tanpa suara baru: tetap 3 suara (Ratih, Nek Ijah, Penelepon). Perlu kredit ElevenLabs (renew 15 Des) bila Bos mau. |
-| 6 Taruhan & tanjakan | ✓ | Puncak dipisah hening ≥ 0,6 dtk + hantaman (S12). |
-| 7 Puncak tuntas | ✓ | Penutup tetap kalimat jawaban versi lama. |
-| 8 Tempo gambar | ✓ | 32 bidikan/menit, potong keras (S13). |
-| 9 Teks & suara | ✓ | Subtitle gaya DNA di zona aman, -14.00 LUFS. |
-| 10 Kemasan | ✓ | Sampul DNA gerbang C1–C6 lulus; judul melengkapi sampul, label seri di deskripsi. |
-**Nilai: 9/10** — no. 5 butuh suara baru (bukan cacat render). Keputusan Bos: setujui versi ini, atau tunggu suara Ratih-saja setelah kredit renew.
+## Gaya visual DNA (14 Des 2026)
+Keputusan Bos (chat 14 Des 14.01): cerita & suara ASLI versi yang Bos setujui (git e712ed1) — naskah, urutan, cepat, jeda tidak diubah, 0 kredit ElevenLabs.
+Yang diganti hanya visual DNA: sampul "KABEL DICABUT, MASIH BERDERING" (adegan `kabel`) = judul pembuka detik 0–3 + bidikan pembuka, noir, subtitle DNA, potong keras,
+20 potong tambahan supaya bidikan ≤ 2,5 dtk, ekspresi takut di potongan wajah.
+- `cek_mulus` LULUS · `cek_video` 86.0 dtk | 18.9 MB | audio: ada · sampul: C1 4 kata · ok C2 y 1000-1287 · ok C3 L 26.3 · ok C4 kontras 24.6 · ok C6 p95 89.4 · ok C5 "KABEL DICABUT,|MASIH *BERDERING*".
+- 51 bidikan / 86 dtk ≈ 36 per menit.
+- Gerbang suara/naskah DNA (S1, S2, S5, S12 di `cek_standar --suntingan`) tidak berlaku: suara & naskah sengaja tidak diubah (keputusan Bos). Rubrik isi cerita tetap nilai versi yang sudah lulus QC Dimas dan disetujui Bos.
