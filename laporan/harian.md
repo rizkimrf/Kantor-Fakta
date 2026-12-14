@@ -1,3 +1,11 @@
+# Riset sampul + gaya visual DNA 10 video — Sen 14 Des 2026 01.06–19.00 WITA (Ken, atas perintah Bos)
+Dokumen riset sampul: https://claude.ai/artifact/DPdtJqwLxk4MpqnvhPpgVD · Kantor Visual: kartu PT-09, M2-01…M2-09.
+- Riset: sampul kita di petak beranda 2:3 kontras 17–21 vs median pemenang niche 27; aturan sampul baru (kejanggalan + 2–4 kata, Poppins putih + 1 kata amber, zona aman y 380–1400, gerbang C1–C6 `scripts/sampul.py`).
+- Percobaan susun ulang suara (tanpa kredit) dibatalkan: QC Dimas menemukan acuan cerita hilang di M2-03/04/05/07/08. Keputusan Bos 14.01: **cerita & suara asli (e712ed1), hanya gaya visual DNA** (`scripts/visual_dna_14des.py`).
+- Visual baru: sampul DNA + judul pembuka detik 0–3, noir, subtitle DNA, potong ≤ 2,5 dtk (`pecah_bidikan.py`), wajah takut di baris tegang (`eks_tegang_14des.py`), cahaya sampul disetel (`setel_sampul.py`).
+- Hasil: 10/10 QC Dimas (M2-02 terakhir), kartu menunggu Setujui ulang Bos. Pengecualian untuk Bos: M2-07 C6 p95 78,8; M2-09 S4 jam14. Judul baru: PT-09, M2-02, M2-03, M2-07, M2-09.
+- Pelajaran mesin: potongan tanpa `eks` = wajah tersenyum; getar HP 11 Hz ber-alias (diturunkan ke 4,5 Hz); dentum tanpa `lihat` = denyut statis penuh; maks 3 render bersamaan (4 = OOM).
+
 # Evaluasi harian — Sen 14 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 9 video/8 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-05 & PT-06).
 **Terbit malam ini: TIDAK ADA video `disetujui` untuk Sen 14 Des.** PT-09 (19.30) & II 1/9 M2-01 (21.00) versi visual DNA = `menunggu_persetujuan` (QC Dimas PASS; persetujuan lama tidak berlaku untuk render baru). M2-02 masih tercatat `disetujui` (versi lama 11 Des, kartu Sel 15 Des) tetapi render visual DNA-nya QC Dimas **REVISI** (frame dobel 64,63 dtk) → bukan untuk malam ini. Bila Bos menyetujui PT-09 & M2-01 malam ini, keduanya langsung siap unggah manual.

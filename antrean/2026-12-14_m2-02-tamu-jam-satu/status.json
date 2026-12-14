@@ -1,13 +1,13 @@
 {
-  "tahap": "disetujui",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "M2-02",
-  "judul": "Tamu jam satu membawa radio kembar, nomor serinya sama",
+  "judul": "Jam satu malam, seorang kakek datang membawa radio Upik",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "latar": "teras & studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; lewat jam satu, hujan deras",
-  "rencana_tayang": "2026-12-14 18:30 WITA",
+  "rencana_tayang": "2026-12-15 19:30 WITA",
   "catatan_bos": "",
-  "masalah": "Render visual DNA 14 Des QC Dimas REVISI (frame dobel 64,63 dtk). Tahap 'disetujui' = versi lama 11 Des (SHA 67d53ed5, video di Kantor Visual); versi DNA wajib disetujui ulang Bos setelah diperbaiki.",
+  "masalah": null,
   "riwayat": [
     {
       "waktu": "2026-12-10T18:40+08:00",
@@ -71,6 +71,18 @@
       "waktu": "2026-12-14T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17: tidak diterbitkan malam ini (jadwal kartu Sel 15 Des; versi DNA masih REVISI). Masalah dicatat untuk produksi 15 Des."
+    },
+    {
+      "waktu": "2026-12-14T16:30+08:00",
+      "siapa": "Ken",
+      "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul 'NOMOR SERINYA SAMA' (adegan noseri). Judul: 'Tamu jam satu membawa radio kembar, nomor serinya sama' -> 'Jam satu malam, seorang kakek datang membawa radio Upik'."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "menunggu_persetujuan",
+      "oleh": "Ken",
+      "waktu": "2026-12-14T16:30+08:00",
+      "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
     }
   ],
   "terbit": {
@@ -87,6 +99,14 @@
       "catatan": "unggah manual"
     }
   },
-  "video_asset_id": "9cdede9afcb964a62159d631079f7bb7",
-  "thumb_asset_id": "0ce107ea0a2ddd39d1bd9168a8ddbe68"
+  "versi_lama": {
+    "commit": "e712ed1",
+    "judul": "Tamu jam satu membawa radio kembar, nomor serinya sama",
+    "video_asset_id": "9cdede9afcb964a62159d631079f7bb7",
+    "thumb_asset_id": "0ce107ea0a2ddd39d1bd9168a8ddbe68",
+    "rencana_tayang": "2026-12-14 18:30 WITA",
+    "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-02-tamu-jam-satu"
+  },
+  "video_asset_id": "bb51bde7486545d2b0f9f61dd4a48b78",
+  "thumb_asset_id": "7428ea15ce1f485d92b0f9dae13e98d6"
 }

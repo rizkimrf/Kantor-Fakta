@@ -103,7 +103,8 @@
    "jenis": "dentum",
    "baris": 15,
    "kata": 3,
-   "g": 0.9
+   "g": 0.9,
+   "lihat": 0
   },
   {
    "jenis": "dentum",
@@ -527,7 +528,8 @@
     {
      "kata": 2,
      "adegan": "tamutangan",
-     "gerak": "diam"
+     "gerak": "diam",
+     "tegang": 1
     },
     {
      "kata": 4,

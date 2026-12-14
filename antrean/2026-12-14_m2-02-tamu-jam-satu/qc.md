@@ -1,3 +1,16 @@
+KEPUTUSAN: PASS
+SHA256: be08b0a727ebe4224784c56ffd7b4897e2a4930117a21a9b7f644a5d52bd4bb8 (render visual DNA 14 Des, 18.50; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · versi "cerita & suara persis e712ed1, ganti visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir II 2/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri):** cek_mulus LULUS (67,3 dtk, 23 transisi; frame dobel 64,63–64,67 hilang) · cek_video LULUS (16,3 MB, audio ada) · sampul.py LULUS (C1 3 kata, C2 y 1000–1302, C3 33,8, C4 34,4, C6 92,9, C5 "NOMOR SERINYA|*SAMA*") · `git diff e712ed1 --stat` naskah_suara.txt & audio/narasi.mp3 KOSONG → cerita & suara = versi Bos · dilihat: lembar 2 dtk (8x6), 60–67 dtk @3 fps (7x3); YAVG 63,5–65,7 dtk mulus tanpa balik arah. Gerbang S1/S2/S5/S12 `cek_standar --suntingan` gagal by design (keputusan Bos 14.01), bukan temuan.
+**Temuan lama 64,40–64,87 dtk: BERES** — tamutangan (jam tangan) → potong keras ke kakek ±63,9 dtk pada "tujuh sembilan."; tidak ada denyut gelap/frame dobel.
+**Judul (akan dipasang Ken):** "Jam satu malam, seorang kakek datang membawa radio Upik" — jujur (jam tangan, kakek membawa radio Upik tampil), tidak mengulang kata sampul. Setuju.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi):** ±64,7–65,5 dtk kilat statis terang lembut di kakek pada kata terakhir (YAVG naik-turun halus 35→63→35), dibaca sebagai hantaman, bukan glitch. Akhir: larut kakek → kartu ON AIR/jam "Masih ada yang belum tidur?" rapi. Wajah: Ratih cemas/takut di 60–63 dtk, Dodi cemas, Upik kaget; kakek tersenyum mata tertutup (±14, ±42–46, 64–66 dtk) sesuai narasi "Kakek itu tersenyum", dibaca seram. 0–1,4 dtk judul pembuka & teks bawah menimpa tepi pelat/label UPIK/TAMU — 790113 tetap terbaca. Tidak ada tulisan aneh.
+**PASS — PENGECUALIAN rubrik no. 5, keputusan Bos (Ratih bukan satu-satunya narator).** Versi baru wajib disetujui ulang Bos.
+
+## Riwayat QC
+
+### QC sebelumnya (render visual DNA 14 Des, 18.02)
 KEPUTUSAN: REVISI
 SHA256: 6c9df4ac7994f47efc3db13515d990e224f9c3c5257630972a43ca3484193d0d (render visual DNA 14 Des, 18.02; PASS hanya untuk render ini — render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · versi "cerita & suara persis e712ed1, ganti visual DNA" (Bos 14 Des 14.01) · fiksi Pendengar Terakhir II 2/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
@@ -7,8 +20,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 1. **64,40–64,87 dtk (bidikan `tamutangan` diam, "…tujuh sembilan.", tepat sebelum potong ke kakek 64,93):** penyebab frame dobel BUKAN gerak tangan (bidikan sudah diam) melainkan denyut gelap: kecerahan rata-rata 39 → 19 → 33 dengan dasar datar 2 frame (64,63–64,70, selisih 0,49/0,39 vs ±2–3 di kiri-kanan). Hilangkan denyut gelap itu di potongan tamutangan (atau potong keras ke kakek tepat di dasar gelap ±64,63) sehingga kecerahan tidak berbalik arah; render visual ulang, cek_mulus wajib LULUS.
 **Catatan (tidak menghalangi):** 0–1,4 dtk judul pembuka menimpa tepi atas pelat & teks bawah menimpa label UPIK/TAMU — angka 790113 tetap terbaca, berubah merah ±0,75 dtk (sampul merah). Wajah: tidak ada baris tegang ≤ 0,1; Ratih/Dodi cemas-takut, Upik kaget; kakek tersenyum mata tertutup (±14, ±42–46, ±62 dtk) sesuai narasi, dibaca seram. Tidak ada tulisan aneh.
 **Rubrik no. 5:** PENGECUALIAN keputusan Bos (Ratih bukan satu-satunya narator). Versi baru wajib disetujui ulang Bos.
-
-## Riwayat QC
 
 ### QC sebelumnya (render susun ulang DNA putaran 3, 11.07)
 KEPUTUSAN: PASS

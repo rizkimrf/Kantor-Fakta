@@ -1,9 +1,9 @@
-# Paket unggah MANUAL Bos — Tamu jam satu membawa radio kembar, nomor serinya sama
+# Paket unggah MANUAL Bos — Jam satu malam, seorang kakek datang membawa radio Upik
 Rudi, 10 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Jadwal:** 2026-12-14 18:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png. Unggah SETELAH Pendengar Terakhir II 1/9.
+**Jadwal:** 2026-12-15 19:30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Pendengar Terakhir". Sampul: thumbnail.png (sampul DNA 14 Des — pasang manual di tiap platform, lihat dokumen sampul). Unggah SETELAH Pendengar Terakhir II 1/9.
 
 ## YouTube Shorts
-Judul: Tamu jam satu membawa radio kembar, nomor serinya sama
+Judul: Jam satu malam, seorang kakek datang membawa radio Upik
 Deskripsi:
 ```
 Pendengar Terakhir II · Bagian 2/9

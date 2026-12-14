@@ -1,4 +1,4 @@
-# Lanjut otomatis — susun ulang DNA + sampul baru 10 video belum tayang (Bos 14 Des 01.06 & 01.55)
+# ✅ SELESAI 14 Des 19.00 — Lanjut otomatis — susun ulang DNA + sampul baru 10 video belum tayang (Bos 14 Des 01.06 & 01.55)
 
 Dibaca oleh jadwal lanjut otomatis 06.00 WITA (kredit Bos reset 05.40; perintah Bos 01.55 & 01.58: "jadwalkan saja mulai jam 06.00").
 Kerjakan dari langkah pertama yang belum ✓. Tandai ✓ di file ini setiap selesai satu langkah (lalu commit), supaya jadwal berikutnya tidak mengulang.
@@ -19,6 +19,9 @@ karena bidikan pembuka memakai cahaya sampul) → render ulang. Skrip lanjut di 
 - Belum QC Dimas: M2-07 (puncak bangku kembali ke akhir, sampul baru "YANG HILANG MENELEPON" — C6 p95 78,8 tetap < 80 walau teks putih besar; catat di review), M2-08 (dirender ulang 09.49; cek frame dobel 4,5 dtk), M2-09 (S4 GAGAL: adegan pembuka jam14 masuk daftar POTRET — jam yang lewat 01.13 memang ancamannya; pengecualian diputuskan Bos, jangan akali gerbang).
 - 10.15: M2-08 render 09.49 masih frame dobel 4,5 & 73,3 dtk (potong geser→geser/guncang) → baris 1 & 14 diganti gerak `tajam`, antre render ulang.
 - Semua render lanjut: `bash scripts/lanjut_render_14des.sh` (maks 3 render bersamaan; 4 = OOM). Jangan jalankan QC saat 3 render jalan.
+
+## Selesai 19.00
+Keputusan Bos 14.01: cerita & suara asli e712ed1, hanya visual DNA (`scripts/visual_dna_14des.py`). 10/10 QC Dimas PASS, Kantor Visual v159 (menunggu Setujui ulang), dokumen sampul lengkap, laporan/harian.md. Langkah di bawah = riwayat rencana awal.
 
 ## Langkah
 1. [x] **Render selesai semua** (putaran 2; sisa render ulang perbaikan QC di Status 10.00). `bash scripts/lanjut_render_14des.sh` (aman diulang; 2 pekerja; melewati yang sudah selesai dan yang masih dirender).
