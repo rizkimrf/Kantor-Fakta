@@ -1,0 +1,321 @@
+{
+ "dibuat": "2026-12-14T08:40+08:00",
+ "sumber": {
+  "statistik_youtube.py": "DILEWATI - kunci YT_CLIENT_ID kosong",
+  "statistik_sosial.py": "DILEWATI - kunci TikTok/IG/FB kosong",
+  "supermetrics": "YT2 LatestVideos & ChannelTotals 7-14 Des (data Analytics sampai 11 Des, 12-14 Des belum ada); TIKBA videos & profile s.d. 13 Des. Uji coba berakhir 29 Nov, jatah AI harian gratis masih jalan.",
+  "snapshot": "data/snapshot_youtube.csv 13 Des 10.18 UTC untuk PT-07 (views 1.346, % ditonton belum ada)",
+  "instagram/facebook": "tidak ditarik minggu ini"
+ },
+ "youtube_rk": [
+  {
+   "folder": "2026-12-08_rk-00-siaran-pertama",
+   "judul": "Siaran pertama kami. Katanya bukan.",
+   "playlist": "pembuka",
+   "views": 1329,
+   "persen_ditonton": 51.33,
+   "rata_dtk": 34,
+   "subs": 2,
+   "likes": 15,
+   "komentar": 0,
+   "share": 1,
+   "unggah_wita": "Sen 8 Des 19.26"
+  },
+  {
+   "folder": "2026-12-10_pt-01-penelepon-0113",
+   "judul": "Penelepon Jam Satu Lewat Tiga Belas | PT 1/9",
+   "playlist": "pendengar-terakhir",
+   "views": 1211,
+   "persen_ditonton": 46.13,
+   "rata_dtk": 31,
+   "subs": 1,
+   "likes": 11,
+   "komentar": 0,
+   "share": 0,
+   "unggah_wita": "Rab 9 Des 20.16"
+  },
+  {
+   "folder": "2026-12-11_pt-02-log-kosong",
+   "judul": "Log Itu Kosong, Rekamannya Ada | PT 2/9",
+   "playlist": "pendengar-terakhir",
+   "views": 1245,
+   "persen_ditonton": 47.42,
+   "rata_dtk": 32,
+   "subs": 0,
+   "likes": 12,
+   "komentar": 0,
+   "share": 0,
+   "unggah_wita": "Rab 9 Des 22.00"
+  },
+  {
+   "folder": "2026-12-12_pt-03-surat-tak-terkirim",
+   "judul": "Ada surat untuk radio kami, dikirim sebelum radionya ada",
+   "playlist": "pendengar-terakhir",
+   "views": 1231,
+   "persen_ditonton": 41.54,
+   "rata_dtk": 26,
+   "subs": 1,
+   "likes": 13,
+   "komentar": 0,
+   "share": 1,
+   "unggah_wita": "Kam 10 Des 19.52"
+  },
+  {
+   "folder": "2026-12-10_pt-04-daftar-lagu",
+   "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
+   "playlist": "pendengar-terakhir",
+   "views": 924,
+   "persen_ditonton": 49.46,
+   "rata_dtk": 33,
+   "subs": 0,
+   "likes": 5,
+   "komentar": 0,
+   "share": 0,
+   "unggah_wita": "Kam 10 Des 22.07"
+  },
+  {
+   "folder": "2026-12-11_pt-05-upik-tidak-ada",
+   "judul": "Jam satu kurang lima, Upik hilang dari studio terkunci",
+   "playlist": "pendengar-terakhir",
+   "views": 3155,
+   "persen_ditonton": 34.54,
+   "rata_dtk": 22,
+   "subs": 3,
+   "likes": 11,
+   "komentar": 1,
+   "share": 0,
+   "unggah_wita": "Jum 11 Des 18.30"
+  },
+  {
+   "folder": "2026-12-11_pt-06-foto-peresmian",
+   "judul": "Suara Upik datang dari bawah lantai studio kami",
+   "playlist": "pendengar-terakhir",
+   "views": 411,
+   "persen_ditonton": 44.75,
+   "rata_dtk": 28,
+   "subs": 0,
+   "likes": 2,
+   "komentar": 0,
+   "share": 0,
+   "unggah_wita": "Jum 11 Des 20.22"
+  },
+  {
+   "folder": "2026-12-11_pt-07-halaman-log",
+   "views": 1346,
+   "persen_ditonton": null,
+   "catatan": "snapshot 13 Des"
+  },
+  {
+   "folder": "2026-12-12_pt-08-tujuh-tahun",
+   "views": null,
+   "catatan": "unggah 13 Des 19.30, belum ada data"
+  }
+ ],
+ "tiktok_rk": [
+  {
+   "video": "PT-07",
+   "views": 383,
+   "rata_tonton_dtk": 16.04,
+   "selesai_persen": 7.42,
+   "durasi_dtk": 64.6,
+   "likes": 12,
+   "komentar": 0,
+   "share": 0,
+   "simpan": 0
+  },
+  {
+   "video": "PT-01",
+   "views": 289,
+   "rata_tonton_dtk": 16.56,
+   "selesai_persen": 7.22,
+   "durasi_dtk": 68.5,
+   "likes": 27,
+   "komentar": 0,
+   "share": 0,
+   "simpan": 1
+  },
+  {
+   "video": "PT-03",
+   "views": 249,
+   "rata_tonton_dtk": 22.35,
+   "selesai_persen": 6.07,
+   "durasi_dtk": 64.5,
+   "likes": 20,
+   "komentar": 0,
+   "share": 0,
+   "simpan": 1
+  },
+  {
+   "video": "PT-05",
+   "views": 211,
+   "rata_tonton_dtk": 16.98,
+   "selesai_persen": 8.64,
+   "durasi_dtk": 63.2,
+   "likes": 14,
+   "komentar": 1,
+   "share": 0,
+   "simpan": 1
+  },
+  {
+   "video": "PT-02",
+   "views": 149,
+   "rata_tonton_dtk": 10.56,
+   "selesai_persen": 4.07,
+   "durasi_dtk": 67.0,
+   "likes": 6,
+   "komentar": 0,
+   "share": 1,
+   "simpan": 0
+  },
+  {
+   "video": "PT-04",
+   "views": 146,
+   "rata_tonton_dtk": 19.77,
+   "selesai_persen": 5.68,
+   "durasi_dtk": 66.2,
+   "likes": 11,
+   "komentar": 2,
+   "share": 0,
+   "simpan": 0
+  },
+  {
+   "video": "Siaran Pertama",
+   "views": 136,
+   "rata_tonton_dtk": 13.38,
+   "selesai_persen": 1.75,
+   "durasi_dtk": 66,
+   "likes": 10,
+   "komentar": 2,
+   "share": 0,
+   "simpan": 0
+  },
+  {
+   "video": "PT-06",
+   "views": 92,
+   "rata_tonton_dtk": 14.65,
+   "selesai_persen": 6.3,
+   "durasi_dtk": 63.4,
+   "likes": 7,
+   "komentar": 0,
+   "share": 0,
+   "simpan": 0
+  },
+  {
+   "video": "PT-08",
+   "views": 71,
+   "rata_tonton_dtk": 16.59,
+   "selesai_persen": 12.5,
+   "durasi_dtk": 62.2,
+   "likes": 6,
+   "komentar": 0,
+   "share": 0,
+   "simpan": 0
+  }
+ ],
+ "channel_youtube_harian": {
+  "2026-11-30": [
+   9567,
+   5775,
+   13,
+   0
+  ],
+  "2026-12-01": [
+   15570,
+   7478,
+   21,
+   4
+  ],
+  "2026-12-02": [
+   6643,
+   3110,
+   25,
+   7
+  ],
+  "2026-12-03": [
+   74,
+   24,
+   0,
+   0
+  ],
+  "2026-12-04": [
+   1623,
+   518,
+   1,
+   0
+  ],
+  "2026-12-05": [
+   353,
+   120,
+   0,
+   1
+  ],
+  "2026-12-06": [
+   69,
+   27,
+   0,
+   0
+  ],
+  "2026-12-07": [
+   39,
+   20,
+   0,
+   0
+  ],
+  "2026-12-08": [
+   1142,
+   334,
+   2,
+   2
+  ],
+  "2026-12-09": [
+   2436,
+   675,
+   1,
+   0
+  ],
+  "2026-12-10": [
+   2183,
+   585,
+   1,
+   0
+  ],
+  "2026-12-11": [
+   3755,
+   596,
+   3,
+   1
+  ],
+  "kolom": "views, menit ditonton, subs didapat, subs hilang"
+ },
+ "subscriber_youtube": {
+  "6 Des": 91,
+  "11 Des": 95,
+  "13 Des (snapshot)": 95
+ },
+ "fakta_lama_pembanding": {
+  "median_persen_ditonton": 58.1,
+  "median_views": 1547,
+  "median_subs_per_1000": 1.15,
+  "sumber": "laporan/2026-12-07/data.json (snapshot 6 Des)"
+ },
+ "ringkas": {
+  "pt_youtube": {
+   "n": 6,
+   "median_persen_ditonton": 45.44,
+   "median_views": 1221,
+   "median_subs_per_1000": 0.41,
+   "total_subs_per_1000": 0.61,
+   "median_komentar_per_1000": 0.0
+  },
+  "tiktok": {
+   "n": 9,
+   "median_views": 149,
+   "median_rata_tonton_dtk": 16.56,
+   "median_selesai_persen": 6.3,
+   "total_share": 1,
+   "total_komentar": 5,
+   "followers": 801,
+   "profile_views_7h": 38
+  }
+ }
+}
