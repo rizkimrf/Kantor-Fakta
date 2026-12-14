@@ -17,6 +17,7 @@ karena bidikan pembuka memakai cahaya sampul) → render ulang. Skrip lanjut di 
 - QC Dimas PASS (render sekarang, SHA256 di qc.md): M2-01, M2-03, M2-04, M2-05.
 - Diperbaiki & dirender ulang 10.00 (lalu QC Dimas ulang): PT-09 (Nek "Karena…" → tanpa "Karena", eks takut di bidikan lebar & Nek), M2-02 (potong terakhir sebelum penutup dibuang: gerak berbalik 74,6 dtk), M2-06 (bidikan hpgrup tidak dipecah: frame dobel; nekdekat eks nek takut).
 - Belum QC Dimas: M2-07 (puncak bangku kembali ke akhir, sampul baru "YANG HILANG MENELEPON" — C6 p95 78,8 tetap < 80 walau teks putih besar; catat di review), M2-08 (dirender ulang 09.49; cek frame dobel 4,5 dtk), M2-09 (S4 GAGAL: adegan pembuka jam14 masuk daftar POTRET — jam yang lewat 01.13 memang ancamannya; pengecualian diputuskan Bos, jangan akali gerbang).
+- 10.15: M2-08 render 09.49 masih frame dobel 4,5 & 73,3 dtk (potong geser→geser/guncang) → baris 1 & 14 diganti gerak `tajam`, antre render ulang.
 - Semua render lanjut: `bash scripts/lanjut_render_14des.sh` (maks 3 render bersamaan; 4 = OOM). Jangan jalankan QC saat 3 render jalan.
 
 ## Langkah
