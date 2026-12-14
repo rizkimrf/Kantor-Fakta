@@ -46,6 +46,11 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 - 10 video stok (PT-09, M2-01–M2-09) disusun ulang dengan DNA **tanpa kredit ElevenLabs** (perintah Bos bila tidak memakan token): suara lama dipotong & disusun ulang, hening sebelum hantaman, noir, sampul baru. Versi baru wajib disetujui ulang Bos; versi lama ada di git `e712ed1`.
 - Bos meminta sampul diriset & diperbaiki: aturan sampul baru di skill `kentongan-inti` §Sampul & bingkai pertama, dokumen https://claude.ai/artifact/DPdtJqwLxk4MpqnvhPpgVD, alat `scripts/sampul.py`.
 
+## Keputusan Bos 14 Des 2026 23.48 (chat) — mengalahkan aturan lama yang bertentangan
+- **Video panjang dirender Bos di laptop dengan Blender** (hemat token mingguan). Cloud hanya menyiapkan paket: naskah, suara, campuran audio, subtitle, gambar lapisan, `panjang.json` → `python scripts/siapkan_paket_panjang.py antrean/<folder>`. Mesin laptop: `blender/bangun_video.py` (seret folder `paket` ke `blender/render-panjang.bat`). Panduan: `blender/README.md`. `scripts/rakit_panjang.py` tidak dipakai lagi untuk video panjang.
+- **Shorts tetap pakai kode seperti biasa**, tapi produksi **sekali seminggu: Jumat 15.00 WITA** (tugas terjadwal mulai 14.47). Satu sesi mengisi stok 7 hari: slot 19.30 untuk semua hari dulu, slot kedua bila kredit & kuota cukup. Ini menggantikan "produksi 09.47 setiap hari" di §Target produksi.
+- **Minggu 14–18 Des: tanpa produksi**, fokus evaluasi konten (sesi 18.17 & laporan Senin tetap jalan) dan persiapan video panjang.
+
 ## HEMAT KUOTA (Bos 30 Nov 2026) — tetap berlaku
 1. **Video panjang maksimal 1 per minggu**, hanya bila Bos menyetujui di `kantor/usulan` (mesin `scripts/rakit_panjang.py` dipakai ulang). Bila kuota menipis: Shorts tetap jalan, video panjang digeser & dilaporkan.
 2. **Cetakan Shorts tetap:** Kiki membuat SEKALI cetakan horor `studio-aset/cetakan-horor/` (set studio, warung Nek Ijah, ruang telepon, efek statis & kedip lampu, logo suara kentongan, outro ON AIR) dari Shorts pertama yang lulus, lalu dipakai ulang. Dilarang menulis ulang mesin dari nol. Perbaikan kemulusan maks 2 putaran per video.
@@ -102,7 +107,7 @@ Skill `.claude/skills/dna-channel`: KLIK (judul+sampul) → TAHAN (hook+retensi)
 Harian (18.17): retensi & performa video ≥ 24 jam → `laporan/harian.md` → dibaca produksi 09.47. Mingguan (Senin 08.23): `/laporan-minggu`. Bandingkan per playlist (Telepon Masuk vs Belum Terjawab vs Pendengar Terakhir), bukan dengan video fakta lama.
 
 ## Jadwal otomatis di cloud
-09.47 produksi harian · 18.17 terbit/evaluasi · Senin 08.23 laporan mingguan. Kunci API & token hanya di pengaturan environment claude.ai/code (lihat `.env.example`), tidak pernah di repo atau chat.
+Jumat 14.47 produksi mingguan Shorts (Bos 14 Des) · 18.17 terbit/evaluasi · Senin 08.23 laporan mingguan. Kunci API & token hanya di pengaturan environment claude.ai/code (lihat `.env.example`), tidak pernah di repo atau chat.
 
 ## Laporan ke pemilik (akhir sesi, singkat)
 ```
