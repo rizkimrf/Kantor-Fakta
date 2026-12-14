@@ -49,6 +49,7 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 ## Keputusan Bos 14 Des 2026 23.48 (chat) — mengalahkan aturan lama yang bertentangan
 - **Video panjang dirender Bos di laptop dengan Blender** (hemat token mingguan). Cloud hanya menyiapkan paket: naskah, suara, campuran audio, subtitle, gambar lapisan, `panjang.json` → `python scripts/siapkan_paket_panjang.py antrean/<folder>`. Mesin laptop: `blender/bangun_video.py` (seret folder `paket` ke `blender/render-panjang.bat`). Panduan: `blender/README.md`. `scripts/rakit_panjang.py` tidak dipakai lagi untuk video panjang.
 - **Shorts tetap pakai kode seperti biasa**, tapi produksi **sekali seminggu: Jumat 15.00 WITA** (tugas terjadwal mulai 14.47). Satu sesi mengisi stok 7 hari: slot 19.30 untuk semua hari dulu, slot kedua bila kredit & kuota cukup. Ini menggantikan "produksi 09.47 setiap hari" di §Target produksi.
+- **Standar video panjang** (Bos 14 Des 23.57 & 15 Des 00.13/00.15): `panduan/standar-video-panjang.md` — CTR & retensi prioritas utama, suara sangat emosional & mencekam, rubrik viral ≥ 90/100, nol kesalahan (termasuk glitch kecil). Cerita video panjang diajukan sebagai pilihan dulu; produksi hanya setelah Bos pilih.
 - **Minggu 14–18 Des: tanpa produksi**, fokus evaluasi konten (sesi 18.17 & laporan Senin tetap jalan) dan persiapan video panjang.
 
 ## HEMAT KUOTA (Bos 30 Nov 2026) — tetap berlaku

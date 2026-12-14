@@ -60,6 +60,13 @@ Ingin mengubah manual (geser lapisan, warna): tambahkan `--simpan`, lalu buka `p
 - **efek** suara (dicampur di cloud): `puncak`, `jeda`, `guntur`, `ketuk`, `derit`.
 - Gambar 16:9 lebar 1920 px cukup; pakai ulang gambar antar-bidikan (hemat RAM laptop).
 
+## Tokoh berakting, teks layar, pratinjau (15 Des)
+- Lapisan tokoh di `panjang.json`: `{"tokoh": "ratih", "ekspresi": [[0, "tenang"], [{"baris": 6, "kata": 2}, "takut"]], "jarak": 7, "tinggi": 1.55, "x": 0, "y": -0.33}`.
+  Kode tokoh: ratih, dodi, nek, upik, tamu_tua, tamu_pria, tamu_anak. Ekspresi: tenang, senyum, takut, kaget. Gerak bibir otomatis dari suara asli, kedip & napas otomatis.
+- `judul_awal`: "BARIS|BARIS *AMBER*" (sama persis dengan teks sampul, tampil penuh sejak bingkai 0). `bab`: [{"baris": n, "teks": "BAB 2|JUDUL BAB"}]. Subtitle & end screen 20 dtk dibuat otomatis sebagai gambar (huruf persis di semua versi Blender).
+- QC sebelum Bos render: `python scripts/pratinjau_paket.py antrean/<folder>/paket` → `pratinjau.mp4` 720p (tiruan cepat mesin Blender) + `cek_mulus.py`.
+- Standar & rubrik viral: `panduan/standar-video-panjang.md`. Prototipe 30 dtk: `blender/prototipe/buat_prototipe.py`.
+
 ## Gerbang mutu (tetap wajib)
 Naskah `cek_standar.py` LULUS → cek naskah Ken → paket → Bos render → Dimas QC (gambar uji + video) → Bos setujui → unggah.
 Video panjang maks 1 per minggu, ceritanya beda dari Shorts (Bos 14 Des 01.06).

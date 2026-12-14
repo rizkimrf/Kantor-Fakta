@@ -121,6 +121,7 @@ for e in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
     try: ADEGAN.render.engine = e; break
     except TypeError: pass
 coba(lambda: setattr(ADEGAN.eevee, "taa_render_samples", 8), "sampel eevee")
+coba(lambda: setattr(ADEGAN.render, "filter_size", 1.0), "filter_size")
 ADEGAN.render.use_motion_blur = False
 ADEGAN.world = bpy.data.worlds.new("Gelap"); ADEGAN.world.use_nodes = True
 coba(lambda: ADEGAN.world.node_tree.nodes["Background"].inputs[0].__setattr__("default_value", (0, 0, 0, 1)), "latar dunia")
@@ -189,6 +190,45 @@ def tampil_hanya(ob, f0, f1):
     if f1 <= NF: ob.hide_render = True; ob.keyframe_insert("hide_render", frame=f1)
 
 
+
+def rentang_tampil(ob, rentang):
+    """Objek terlihat hanya di rentang frame [(a, b), ...] (b eksklusif)."""
+    ob.hide_render = True; ob.keyframe_insert("hide_render", frame=1)
+    for a, z in rentang:
+        if z <= a: continue
+        ob.hide_render = False; ob.keyframe_insert("hide_render", frame=a)
+        ob.hide_render = True; ob.keyframe_insert("hide_render", frame=z)
+
+
+def tokoh_sprite(nama, L, X, j, f0, f1, sat, terang, tint):
+    """Tokoh berakting: satu bidang per keadaan (ekspresi, mulut @1/@2, kedip '!'), ganti sesuai jadwal; napas halus.
+    L = {"sprite": {"keadaan": {kunci: file}, "jadwal": [[detik, kunci], ...]}, "jarak", "tinggi", "x", "y", "napas"}"""
+    S = L["sprite"]; d = float(L.get("jarak", 5)); W = lebar_di(d); H = W * ASPEK
+    jad = sorted(([fr(t), k] for t, k in S["jadwal"]), key=lambda x: x[0])
+    rent = {}
+    for n, (a, k) in enumerate(jad):
+        z = jad[n + 1][0] if n + 1 < len(jad) else f1
+        a, z = max(a, f0), min(z, f1)
+        if z > a: rent.setdefault(k, []).append((a, z))
+    if not rent: rent = {next(iter(S["keadaan"])): [(f0, f1)]}
+    contoh = muat(next(iter(S["keadaan"].values()))); ia = contoh.size[1] / max(contoh.size[0], 1)
+    h = H * float(L.get("tinggi", .8)); w = h / ia
+    poros = bpy.data.objects.new(nama + "_poros", None); KOL.objects.link(poros)          # poros di kaki: napas dari bawah
+    poros.location = (X + W * float(L.get("x", 0)), H * float(L.get("y", 0)) - h / 2, -d + j * 1e-3)
+    out = []
+    for k, rr in rent.items():
+        ob = bidang(f"{nama}_{k}", w, h); ob.parent = poros; ob.location = (0, h / 2, 0)
+        m, kc, _, _ = bahan_gambar(f"m_{nama}_{k}", muat(S["keadaan"][k]), sat, terang, tint)
+        ob.data.materials.append(m); rentang_tampil(ob, rr); out.append(kc)
+    if L.get("napas", True):
+        bpy.context.preferences.edit.keyframe_new_interpolation_type = "BEZIER"
+        per = int(FPS * 1.8)
+        for f in range(f0, f1 + per, per):
+            naik = ((f - f0) // per) % 2 == 1
+            poros.scale = (1, 1.008 if naik else 1.0, 1); poros.keyframe_insert("scale", frame=min(f, f1))
+        bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
+    return out
+
 # ---------------------------------------------------------------- bidikan
 rnd = random.Random(1013)
 BID = sorted(P["bidikan"], key=lambda b: b["mulai"])
@@ -202,6 +242,8 @@ for i, b in enumerate(BID):
     f0, f1 = b["_f0"], b["_f1"]; X = i * 400.0; kuat = float(b.get("kuat", 1.0))
     sat, terang, tint = warna_bidikan(b); cahaya = []
     for j, L in enumerate(b["lapisan"]):
+        if "sprite" in L:
+            cahaya += tokoh_sprite(f"b{i:03d}_l{j}", L, X, j, f0, f1, sat, terang, tint); continue
         img = muat(L["file"]); d = float(L.get("jarak", 10 - 2 * j)); iw, ih = img.size; ia = ih / max(iw, 1)
         W = lebar_di(d); H = W * ASPEK
         if L.get("isi", "penuh" if j == 0 else "asli") == "penuh":
@@ -227,7 +269,7 @@ for i, b in enumerate(BID):
     if k == "guncang":                                                   # sentakan yang meluruh (tanpa bolak-balik lambat)
         for s in range(2, min(n - 1, int(FPS * 2.2)), 2):
             u = s / max(n - 1, 1); a = .09 * kuat * math.exp(-s / (FPS * .7))
-            CAM.location = (awal[0] + rnd.uniform(-a, a), awal[1] + rnd.uniform(-a, a) * .7, awal[2] + (akhir[2] - awal[2]) * u)
+            CAM.location = (awal[0] + (1 if (s // 2) % 2 else -1) * a * rnd.uniform(.6, 1), awal[1] + (1 if (s // 4) % 2 else -1) * a * rnd.uniform(.4, .7), awal[2] + (akhir[2] - awal[2]) * u)
             CAM.keyframe_insert("location", frame=f0 + s)
     CAM.location = akhir; CAM.keyframe_insert("location", frame=max(f0, f1 - 1))
 
@@ -236,10 +278,10 @@ for i, b in enumerate(BID):
     for c in cahaya: kunci(c, dasar, f0); kunci(c, dasar, max(f0, f1 - 1))
     if b.get("lampu") == "kedip":
         f = f0 + int(FPS * rnd.uniform(.6, 1.4))
-        while f < f1 - 8:
+        while f < f1 - 22:
             for c in cahaya:
-                kunci(c, dasar, f - 1); kunci(c, dasar * .28, f + 1); kunci(c, dasar * .9, f + 3); kunci(c, dasar * .3, f + 5); kunci(c, dasar, f + 9)
-            f += int(FPS * rnd.uniform(1.6, 3.8))
+                kunci(c, dasar, f - 1); kunci(c, dasar * .55, f + 4); kunci(c, dasar * .8, f + 8); kunci(c, dasar * .5, f + 12); kunci(c, dasar, f + 20)
+            f += int(FPS * rnd.uniform(2.4, 4.5))
     if b.get("padam") is not None:
         fp = fr(b["padam"])
         for c in cahaya: kunci(c, dasar, fp); kunci(c, dasar * .25, fp + int(FPS * .4)); kunci(c, dasar * .25, max(fp + int(FPS * .4), f1 - 1))
@@ -249,7 +291,7 @@ for i, b in enumerate(BID):
 
     if b.get("transisi") == "pudar":
         h = int(FPS * .35)
-        TIRAI_KUNCI += [(max(1, f0 - h), 0.0), (f0, 1.0), (f0 + h, 0.0)] if f0 > 1 else [(1, 1.0), (1 + 2 * h, 0.0)]
+        TIRAI_KUNCI += [(max(1, f0 - h), 0.0), (f0, .88), (f0 + h, 0.0)] if f0 > 1 else [(1, .88), (1 + 2 * h, 0.0)]
     HUJAN_KUNCI.append((f0, float(b.get("hujan", 0))))
 
 # ---------------------------------------------------------------- lapisan di depan kamera: hujan, vinyet, tirai
@@ -292,7 +334,19 @@ di_depan_kamera("vinyet", .55, img_v)
 img_t = gambar_buatan("tirai", 4, 4, lambda x, y: (0, 0, 0, 1))
 _, _, alfa_t, _, _ = di_depan_kamera("tirai", .5, img_t, skala=1.2)
 kunci(alfa_t, 0.0, 1)
-for f, v in sorted(TIRAI_KUNCI + [(max(1, NF - FPS), 0.0), (NF, 1.0)]): kunci(alfa_t, v, f)
+for f, v in sorted(TIRAI_KUNCI + ([(max(1, NF - FPS), 0.0), (NF, 1.0)] if P.get("pudar_akhir") else [])): kunci(alfa_t, v, f)
+
+# overlay PNG (judul pembuka, subtitle, kartu bab, logo, end screen): {file, mulai, selesai, pudar, x, y, skala}
+for k, o in enumerate(P.get("overlay", [])):
+    img = muat(o["file"]); iw, ih = img.size; z = .45 - k * 2e-5
+    sk = float(o.get("skala", iw / LEBAR)); Wz = lebar_di(z)
+    ob = bidang(f"ov{k:04d}", Wz * sk, Wz * sk * ih / iw); ob.parent = CAM
+    ob.location = (Wz * float(o.get("x", 0)), Wz * ASPEK * float(o.get("y", 0)), -z)
+    m, _, alfa, _ = bahan_gambar(f"m_ov{k:04d}", img, 1.0, 1.0, (1, 1, 1)); ob.data.materials.append(m)
+    a, zf = fr(o["mulai"]), fr(o["selesai"]); rentang_tampil(ob, [(a, zf)])
+    pd = int(FPS * float(o.get("pudar", 0)))
+    if pd:
+        kunci(alfa, 1.0 if o.get("masuk") is False else 0.0, a); kunci(alfa, 1.0, a + pd); kunci(alfa, 1.0, max(a + pd, zf - pd)); kunci(alfa, 0.0, zf)
 
 # ---------------------------------------------------------------- RAKIT: adegan + subtitle + kartu bab + suara
 se = RAKIT.sequence_editor_create()

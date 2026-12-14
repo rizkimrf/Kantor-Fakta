@@ -20,6 +20,7 @@ import numpy as np, scipy.io.wavfile as wf
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / "scripts"))
 from suasana import Suasana, SR  # noqa: E402
+from panjang_umum import ekspor, daftar_sprite, subtitle_png, tulis, jadwal_tokoh  # noqa: E402
 
 F = Path(sys.argv[1]).resolve(); OUT = F / "paket"; OUT.mkdir(exist_ok=True)
 PJ = json.loads((F / "panjang.json").read_text())
@@ -42,6 +43,13 @@ assert len(kata) == sum(b["n"] for b in baris), f"jumlah kata audio {len(kata)} 
 i = 0
 for b in baris: b["w"] = kata[i:i + b["n"]]; i += b["n"]; b["t0"], b["t1"] = b["w"][0]["mulai"], b["w"][-1]["selesai"]
 DUR = round(baris[-1]["t1"] + float(PJ.get("penutup", 4.0)), 2)
+_tmp = Path(tempfile.mkdtemp())
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(F / "audio/narasi.mp3"), "-ac", "1", "-ar", str(SR), str(_tmp / "n.wav")], check=True)
+_, NAR = wf.read(_tmp / "n.wav"); NAR = NAR.astype(np.float64) / 32768
+_hop = SR // 30; _rms = np.sqrt(np.convolve(NAR ** 2, np.ones(_hop) / _hop, "same")[::_hop]); _ref = np.percentile(_rms[_rms > 1e-3], 90)
+def mulut(t):
+    v = _rms[min(len(_rms) - 1, int(t * 30))] / _ref
+    return 0 if v < .18 else (1 if v < .55 else 2)
 
 
 def waktu(x):
@@ -63,7 +71,8 @@ for b in baris:
             subs.append({"mulai": round(buf[0]["mulai"], 2), "selesai": round(buf[-1]["selesai"] + .25, 2), "teks": teks,
                          **({"nama": NAMA.get(b["siapa"], b["siapa"].title())} if NAMA.get(b["siapa"], 1) else {})})
             buf = []
-for a, z in zip(subs, subs[1:]): a["selesai"] = min(a["selesai"], z["mulai"] - .02)
+for a, z in zip(subs, subs[1:]):   # 15 Des: ganti subtitle sekali saja (celah pendek = "frame dobel" di cek_mulus)
+    a["selesai"] = z["mulai"] if z["mulai"] - a["selesai"] < .6 else min(a["selesai"], z["mulai"] - .02)
 
 
 def srt_waktu(t): h, r = divmod(t, 3600); m, s = divmod(r, 60); return f"{int(h):02d}:{int(m):02d}:{s:06.3f}".replace(".", ",")
@@ -75,7 +84,8 @@ bid = []
 for x in PJ["bidikan"]:
     b = {k: v for k, v in x.items() if k not in ("baris", "kata", "detik")}
     b["mulai"] = 0.0 if not bid else round(waktu(x), 3)
-    for L in b.get("lapisan", []): L["file"] = "../" + L["file"]
+    for L in b.get("lapisan", []):
+        if "file" in L: L["file"] = "../" + L["file"]
     if "gambar" in b: b["gambar"] = "../" + b["gambar"]
     if "kilat" in b: b["kilat"] = [round(waktu(k) if isinstance(k, dict) else float(k), 3) for k in b["kilat"]]
     if isinstance(b.get("padam"), dict): b["padam"] = round(waktu(b["padam"]), 3)
@@ -83,8 +93,16 @@ for x in PJ["bidikan"]:
 for k, b in enumerate(bid):
     b["selesai"] = bid[k + 1]["mulai"] if k + 1 < len(bid) else DUR
     assert b["selesai"] > b["mulai"], f"bidikan {k} berdurasi nol (urutan baris/kata?)"
+SPRITE = {}   # kode tokoh -> set ekspresi
 for b in bid:
-    for L in b.get("lapisan", []) + ([{"file": b["gambar"]}] if "gambar" in b else []):
+    for j, L in enumerate(b.get("lapisan", [])):
+        if "tokoh" not in L: continue
+        kode = L.pop("tokoh"); eks = [(0.0 if not k else (waktu(e[0]) if isinstance(e[0], dict) else float(e[0])), e[1]) for k, e in enumerate(L.pop("ekspresi", [[0, "tenang"]]))]
+        eks[0] = (b["mulai"], eks[0][1]); SPRITE.setdefault(kode, set()).update(e for _, e in eks)
+        bicara = [(x["t0"], x["t1"]) for x in baris if x["siapa"] == kode]
+        L.pop("file", None); L["sprite"] = {"kode": kode, "jadwal": jadwal_tokoh(eks, bicara, b["mulai"], b["selesai"], mulut, seed=j + 3)}
+for b in bid:
+    for L in [x for x in b.get("lapisan", []) if "file" in x] + ([{"file": b["gambar"]}] if "gambar" in b else []):
         assert (OUT / L["file"]).resolve().exists(), f"gambar tidak ada: {L['file']}"
 
 # efek suara & kilat dari panjang.json
@@ -94,18 +112,42 @@ for e in efek:
         for b in bid:
             if b["mulai"] <= e["_t"] < b["selesai"]: b.setdefault("kilat", []).append(round(e["_t"], 3))
 
+G = F / "gambar"; daftar = []
+for kode, eks in SPRITE.items():
+    d, peta = daftar_sprite(kode, sorted(eks)); daftar += [x for x in d if not (G / x[0]).exists()]
+    for b in bid:
+        for L in b.get("lapisan", []):
+            if L.get("sprite", {}).get("kode") == kode: L["sprite"]["keadaan"] = {k: "../" + v for k, v in peta.items()}
+if daftar: ekspor(daftar, G)
+overlay = []
+if PJ.get("judul_awal"):
+    tulis(PJ["judul_awal"].split("|"), G / "_teks/judul.png", (1920, 1080), 132, y=120, x=96, rata="kiri", garis=13, jarak_baris=1.0)
+    overlay.append({"file": "../gambar/_teks/judul.png", "mulai": 0, "selesai": PJ.get("judul_sampai", 2.7), "pudar": .3, "masuk": False})
+for k, c in enumerate(PJ.get("bab", [])):
+    t0 = round(waktu(c), 2)
+    if PJ.get("judul_awal"): t0 = max(t0, PJ.get("judul_sampai", 2.7) + .3)   # kartu bab tidak pernah menumpuk judul pembuka
+    a, z = c["teks"].split("|") if "|" in c["teks"] else (f"BAB {k + 1}", c["teks"])
+    tulis([a], G / f"_teks/bab{k}_a.png", (900, 90), 40, x=0, rata="kiri", aksen=(215, 38, 61), warna=(255, 181, 71), garis=6)
+    tulis([z], G / f"_teks/bab{k}_b.png", (900, 120), 76, x=0, rata="kiri", garis=9)
+    overlay += [{"file": f"../gambar/_teks/bab{k}_a.png", "mulai": t0, "selesai": t0 + c.get("durasi", 2.7), "pudar": .35, "x": -.26, "y": .33},
+                {"file": f"../gambar/_teks/bab{k}_b.png", "mulai": t0, "selesai": t0 + c.get("durasi", 2.7), "pudar": .35, "x": -.26, "y": .265}]
+if PJ.get("subtitle_bakar", True):
+    for k, x in enumerate(subs):
+        kode = next((b["siapa"] for b in baris if b["t0"] - .05 <= x["mulai"] <= b["t1"]), None)
+        subtitle_png(x["teks"], G / f"_sub/sub_{k:04d}.png", x.get("nama"), kode)
+        overlay.append({"file": f"../gambar/_sub/sub_{k:04d}.png", "mulai": x["mulai"], "selesai": x["selesai"], "y": -.385})
+if PJ.get("end_screen", True):
+    if not (G / "endscreen.png").exists(): ekspor([("endscreen.png", "SET_PANJANG.endscreen()", 1920, 1080, "")], G)
+    overlay.append({"file": "../gambar/endscreen.png", "mulai": max(0, DUR - 20), "selesai": DUR, "pudar": .4})
 paket = {"judul": PJ.get("judul", F.name), "fps": int(PJ.get("fps", 30)), "ukuran": [1920, 1080], "durasi": DUR,
          "audio": [{"file": "campuran.mp3"}], "warna": PJ.get("warna", {"noir": True, "vinyet": .45}),
-         "subtitle": subs, "subtitle_bakar": PJ.get("subtitle_bakar", True),
-         "bab": [{"detik": round(waktu(c), 2), "teks": c["teks"], "durasi": c.get("durasi", 2.5)} for c in PJ.get("bab", [])],
+         "subtitle_bakar": False, "overlay": overlay,
          "bidikan": bid}
 (OUT / "paket.json").write_text(json.dumps(paket, ensure_ascii=False, indent=1), encoding="utf-8")
 
 # ---------- audio: suara tokoh + suasana + efek, per potongan 60 dtk (hemat memori), lalu -14 LUFS
 if "--tanpa-audio" not in sys.argv:
-    tmp = Path(tempfile.mkdtemp())
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(F / "audio/narasi.mp3"), "-ac", "1", "-ar", str(SR), str(tmp / "n.wav")], check=True)
-    _, nar = wf.read(tmp / "n.wav"); nar = nar.astype(np.float64) / 32768
+    tmp = _tmp; nar = NAR
     ref = float(np.std(nar[np.abs(nar) > 1e-3])) or .1
     BLOK, TUMPANG = 60.0, 1.0; potongan = []; t = 0.0; seed = 7
     while t < DUR:

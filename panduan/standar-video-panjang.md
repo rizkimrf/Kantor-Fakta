@@ -1,0 +1,46 @@
+# STANDAR VIDEO PANJANG Radio Kentongan (Ken, 15 Des 2026 — Bos 14 Des 23.57 & 15 Des 00.13)
+Berlaku untuk semua video panjang 16:9. DNA 13 Des (kentongan-inti §DNA) tetap jadi dasar; aturan di sini menambah, tidak mengurangi.
+Mesin: `scripts/siapkan_paket_panjang.py` (cloud) → `scripts/pratinjau_paket.py` (QC cloud) → `blender/render-panjang.bat` (laptop Bos).
+
+## 1. Bentuk & durasi
+- **12–18 menit**, satu cerita utuh yang BERBEDA dari Shorts (Bos 14 Des). ≥ 8 menit supaya iklan tengah bisa dipasang.
+- **Cold open 0:00–0:45**: ancaman sudah terlihat di bingkai pertama (= sampul), kalimat 1 ≤ 12 kata berisi keanehan + tempat/angka, judul pembuka 2–4 kata sama persis dengan teks sampul, lalu logo kentongan 2,5 dtk. Tidak ada salam, tidak ada "sebelum mulai".
+- **5 bab** @ 2–3,5 menit, kartu bab "BAB n / judul bab" di kiri atas. Tiap bab ditutup **kait mini** (pertanyaan baru atau benda yang belum dijelaskan) supaya ada alasan menonton bab berikutnya. Iklan tengah dipasang tepat di pergantian bab.
+- **Kait ulang setiap 60–90 dtk**: detail janggal baru, suara tanpa sumber, atau perubahan tempat. Tidak ada lebih dari 90 dtk tanpa kejadian.
+- **Twist sesudah 70% durasi** yang mengubah arti kalimat pertama. Akhir: satu kalimat menggantung + **end screen 20 dtk** (studio redup, dua kotak video + tombol langganan, kalimat siaran "radionya jangan dimatikan dulu").
+- Gambar berganti tiap 2–4 dtk (potong keras di kata), kamera tidak pernah benar-benar diam > 3 dtk (gerbang `cek_mulus.py`).
+
+## 2. SUARA — harus benar-benar menyentuh dan mencekam (Bos 15 Des 00.13)
+Tujuan: penonton merasa sedang duduk di studio jam satu malam dan mendengar orang yang benar-benar ketakutan.
+- **Ratih = pencerita intim**, bukan pembaca berita: nada rendah, dekat mikrofon, setengah berbisik tapi jelas. 1,7–2,1 kata/dtk (lebih lambat dari Shorts), `cepat` 1,0. Stability 0,45–0,55 supaya emosi bisa naik-turun; style 0,3–0,5.
+- **Peta emosi per bab** ditulis Putri di `naskah.json` (`emosi`: tenang → curiga → takut → hening → pecah). Tiap baris penting bertag ElevenLabs v3: `[softly]` `[slowly]` `[low voice]` (bercerita) · `[nervous]` `[trembling]` `[scared]` (takut) · `[whispers]` (≤ 6 kata, maks 1 per bab, bukan kalimat kunci) · `[sighs]` `[gasps]` `[swallows]` (napas yang terdengar) · `[pause]` sebelum pengungkapan · `[crying]`/`[voice breaking]` hanya di klimaks tamu.
+- **Suara tamu** (TAMU TUA/PRIA/ANAK) bicara seperti orang yang menceritakan pengalamannya sendiri: kalimat pendek, terputus "...", mengulang kata saat takut ("saya... saya dengar"), logat daerah 1–2 kata per baris. Maks 3 suara per video; anak tidak boleh terdengar ceria.
+- **Hening adalah alat utama**: sebelum setiap hantaman, latar turun ke ≤ 20% selama 0,8–1,5 dtk (`jeda`), lalu satu hantaman berat (`puncak`/dentum). Hantaman tidak pernah jatuh di tengah kalimat. Minimal 1 hening + hantaman per bab, 3–4 per video.
+- **Suasana bertingkat per tempat** (`scripts/suasana.py`): hujan di seng/angin/jangkrik/kodok/ronda jauh di tempat kejadian; hujan & dengung lampu & desis radio tipis di studio. Latar mengalah 6 dB saat tokoh bicara dan **berhenti** sebelum puncak (jangkrik diam = tanda bahaya). Tanpa musik berlirik atau lagu tren; boleh drone rendah yang naik pelan di bab 4–5.
+- **Panggung stereo**: Ratih sedikit kiri, tamu kanan, bunyi tanpa sumber (ketukan, bisik, langkah) di sisi berlawanan dari tokoh yang bicara. Disarankan nonton pakai earphone (tidak diucapkan, cukup terasa).
+- Akhir: -14 LUFS, LRA ≤ 8, bisikan tetap terbaca di speaker HP. Uji dengar Ken & Dimas: kalimat kunci ≥ 90% tertangkap tanpa subtitle.
+- Kredit: ±0,49 kredit/huruf → video 15 menit (±12.000–13.000 huruf) ≈ ±6.000–6.500 kredit ElevenLabs. Hindari ulang baris; uji suara dulu 2–3 baris kunci sebelum seluruh naskah.
+
+## 3. Gambar & akting
+- Gaya cetakan (garis tepi tebal, warna datar, palet malam), noir di tempat kejadian, warna hangat hanya di studio penutup. Set 16:9 berlapis (latar jauh, tengah, depan) untuk paralaks: `blender/aset/set-panjang.js`.
+- **Tokoh berakting**: ekspresi berubah sesuai peta emosi (tenang/senyum/takut/kaget), bibir bergerak dari amplitudo suara, kedip 2,6–4,8 dtk, napas halus; close-up wajah di klimaks.
+- **Ancaman terlihat sebagian** 0,5–1 dtk per kemunculan (siluet, bayangan, tangan di kaca), tidak pernah utuh, tanpa darah/luka (ramah iklan).
+- Bidikan wajib per video: hujan, kedip/padam lampu, kilat, guncang, minimal 2 tempat berbeda + studio.
+
+## 4. Teks layar & sampul
+- Subtitle ditanam (Poppins tebal, garis tepi, 1 baris ≤ 34 huruf), label nama berwarna hanya untuk selain Ratih; **SRT juga diunggah** ke YouTube (penonton bisu & terjemahan otomatis).
+- Sampul 1280×720: satu kejanggalan terlihat jelas + 2–4 kata (satu kata amber) di kiri, merek kecil; kejanggalan tidak tertutup teks dan tidak di pojok kanan bawah (tertutup durasi). 2 konsep sampul diuji `scripts/uji_sampul.py` sebelum unggah.
+- Judul gaya SUARA PUBLIK (siaran yang sedang berjalan), ≤ 60 huruf, tanpa ajakan frontal. Deskripsi memuat bab bertimestamp (chapters YouTube) + "Cerita fiksi. Semua tokoh dan kejadian rekaan." bila fiksi.
+
+## 5. Rubrik VIRAL video panjang (wajib ≥ 90/100 sebelum Bos)
+| Aspek | Bobot | Lulus bila |
+|---|---|---|
+| Klik (sampul + judul) | 15 | 1 kejanggalan, ≤ 4 kata, janji sampul ditepati di bingkai 1 |
+| Cold open | 15 | ancaman di detik 0, kalimat 1 ≤ 12 kata, logo ≤ 3 dtk, belum ada salam |
+| Cerita | 20 | orisinal, tempat Indonesia konkret, aturan yang bisa gagal, kait mini tiap bab, twist > 70% |
+| Suara & emosi | 20 | peta emosi, tag per baris penting, hening+hantaman ≥ 3, tamu terdengar takut sungguhan, uji dengar ≥ 90% |
+| Gambar & akting | 15 | ganti tiap 2–4 dtk, ekspresi sesuai emosi, ancaman sebagian, `cek_mulus` LULUS |
+| Kemasan & kepatuhan | 15 | bab + timestamp, SRT, end screen 20 dtk, ramah iklan, bukan konten daur ulang |
+
+## 6. Alur
+usulan (pilihan cerita) → **Bos pilih** → riset/naskah + peta emosi (`cek_standar.py`) → cek naskah Ken → uji suara 3 baris → suara penuh → gambar & `panjang.json` → `siapkan_paket_panjang.py` → `pratinjau_paket.py` + `cek_mulus.py` + QC Dimas (rubrik) → Bos tonton pratinjau → Bos render Blender di laptop → Bos setujui & unggah.

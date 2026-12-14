@@ -1,0 +1,1217 @@
+{
+ "judul": "Prototipe video panjang 30 dtk (tanpa narasi)",
+ "fps": 30,
+ "ukuran": [
+  1920,
+  1080
+ ],
+ "durasi": 30.0,
+ "audio": [
+  {
+   "file": "campuran.mp3"
+  }
+ ],
+ "warna": {
+  "noir": true,
+  "vinyet": 0.45
+ },
+ "subtitle_bakar": false,
+ "overlay": [
+  {
+   "file": "../gambar/judul.png",
+   "mulai": 0,
+   "selesai": 2.7,
+   "pudar": 0.3,
+   "masuk": false
+  },
+  {
+   "file": "../gambar/sub_000.png",
+   "mulai": 0.0,
+   "selesai": 1.95,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_001.png",
+   "mulai": 1.95,
+   "selesai": 3.4,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_002.png",
+   "mulai": 3.4,
+   "selesai": 6.0,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_003.png",
+   "mulai": 9.2,
+   "selesai": 11.2,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_004.png",
+   "mulai": 11.2,
+   "selesai": 13.7,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_005.png",
+   "mulai": 13.7,
+   "selesai": 16.2,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_006.png",
+   "mulai": 16.5,
+   "selesai": 18.9,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_007.png",
+   "mulai": 18.9,
+   "selesai": 21.0,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_008.png",
+   "mulai": 21.0,
+   "selesai": 22.4,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_009.png",
+   "mulai": 23.6,
+   "selesai": 26.6,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/bab_a.png",
+   "mulai": 8.9,
+   "selesai": 11.6,
+   "pudar": 0.35,
+   "x": -0.26,
+   "y": 0.33
+  },
+  {
+   "file": "../gambar/bab_b.png",
+   "mulai": 8.9,
+   "selesai": 11.6,
+   "pudar": 0.35,
+   "x": -0.26,
+   "y": 0.265
+  },
+  {
+   "file": "../gambar/merek.png",
+   "mulai": 3.4,
+   "selesai": 26.6,
+   "x": 0.385,
+   "y": 0.445
+  },
+  {
+   "file": "../gambar/endscreen.png",
+   "mulai": 26.8,
+   "selesai": 30.0,
+   "pudar": 0.4
+  }
+ ],
+ "bidikan": [
+  {
+   "mulai": 0.0,
+   "kamera": "dorong",
+   "kuat": 0.9,
+   "hujan": 0.8,
+   "ancaman": "sosok tanpa wajah di ujung gang, di bawah lampu",
+   "lapisan": [
+    {
+     "file": "../gambar/gang_langit.png",
+     "jarak": 16,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/gang_rumah.png",
+     "jarak": 11,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/sosok.png",
+     "jarak": 10.5,
+     "isi": "asli",
+     "tinggi": 0.15,
+     "x": 0.002,
+     "y": 0.007
+    },
+    {
+     "file": "../gambar/gang_depan.png",
+     "jarak": 4.2,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 3.4
+  },
+  {
+   "mulai": 3.4,
+   "kamera": "guncang",
+   "kuat": 0.8,
+   "kilat": [
+    4.1
+   ],
+   "transisi": "potong",
+   "lapisan": [
+    {
+     "file": "../gambar/ken_latar.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/ken_benda.png",
+     "jarak": 6,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 6.0
+  },
+  {
+   "mulai": 6.0,
+   "kamera": "napas",
+   "transisi": "pudar",
+   "hangat": true,
+   "lapisan": [
+    {
+     "file": "../gambar/logo_kartu.png",
+     "jarak": 10,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 8.6
+  },
+  {
+   "mulai": 8.6,
+   "kamera": "geser_kanan",
+   "kuat": 0.55,
+   "transisi": "pudar",
+   "hangat": true,
+   "lapisan": [
+    {
+     "file": "../gambar/studio_latar.png",
+     "jarak": 13,
+     "isi": "penuh"
+    },
+    {
+     "sprite": {
+      "keadaan": {
+       "tenang": "../gambar/ratih_tenang.png",
+       "tenang@1": "../gambar/ratih_tenang_m1.png",
+       "tenang@2": "../gambar/ratih_tenang_m2.png",
+       "tenang!": "../gambar/ratih_tenang_k.png",
+       "senyum": "../gambar/ratih_senyum.png",
+       "senyum@1": "../gambar/ratih_senyum_m1.png",
+       "senyum@2": "../gambar/ratih_senyum_m2.png",
+       "senyum!": "../gambar/ratih_senyum_k.png",
+       "takut": "../gambar/ratih_takut.png",
+       "takut@1": "../gambar/ratih_takut_m1.png",
+       "takut@2": "../gambar/ratih_takut_m2.png",
+       "takut!": "../gambar/ratih_takut_k.png"
+      },
+      "jadwal": [
+       [
+        8.6,
+        "senyum"
+       ],
+       [
+        9.489,
+        "senyum@2"
+       ],
+       [
+        9.711,
+        "senyum"
+       ],
+       [
+        9.822,
+        "senyum@1"
+       ],
+       [
+        9.933,
+        "senyum"
+       ],
+       [
+        10.044,
+        "senyum@1"
+       ],
+       [
+        10.156,
+        "senyum"
+       ],
+       [
+        10.267,
+        "senyum@1"
+       ],
+       [
+        10.489,
+        "senyum@2"
+       ],
+       [
+        10.6,
+        "senyum"
+       ],
+       [
+        10.711,
+        "senyum@2"
+       ],
+       [
+        10.933,
+        "senyum!"
+       ],
+       [
+        11.156,
+        "senyum"
+       ],
+       [
+        11.267,
+        "tenang"
+       ],
+       [
+        11.378,
+        "tenang@1"
+       ],
+       [
+        11.489,
+        "tenang"
+       ],
+       [
+        11.711,
+        "tenang@1"
+       ],
+       [
+        11.933,
+        "tenang@2"
+       ],
+       [
+        12.267,
+        "tenang"
+       ],
+       [
+        12.378,
+        "tenang@1"
+       ],
+       [
+        12.711,
+        "tenang@2"
+       ],
+       [
+        12.822,
+        "tenang"
+       ],
+       [
+        12.933,
+        "tenang@1"
+       ],
+       [
+        13.044,
+        "tenang@2"
+       ],
+       [
+        13.156,
+        "tenang@1"
+       ],
+       [
+        13.267,
+        "tenang@2"
+       ],
+       [
+        13.378,
+        "tenang"
+       ],
+       [
+        13.822,
+        "tenang@1"
+       ],
+       [
+        13.933,
+        "tenang"
+       ],
+       [
+        14.044,
+        "tenang@1"
+       ],
+       [
+        14.378,
+        "tenang"
+       ],
+       [
+        14.489,
+        "tenang@1"
+       ],
+       [
+        14.6,
+        "tenang@2"
+       ],
+       [
+        14.711,
+        "takut@2"
+       ],
+       [
+        14.822,
+        "takut@1"
+       ],
+       [
+        15.044,
+        "takut@2"
+       ],
+       [
+        15.156,
+        "takut@1"
+       ],
+       [
+        15.267,
+        "takut@2"
+       ],
+       [
+        15.489,
+        "takut@1"
+       ],
+       [
+        15.6,
+        "takut@2"
+       ],
+       [
+        15.711,
+        "takut@1"
+       ],
+       [
+        15.822,
+        "takut"
+       ],
+       [
+        15.933,
+        "takut!"
+       ],
+       [
+        16.156,
+        "takut"
+       ]
+      ]
+     },
+     "jarak": 7,
+     "tinggi": 1.55,
+     "x": 0.02,
+     "y": -0.33
+    },
+    {
+     "file": "../gambar/studio_meja.png",
+     "jarak": 4.5,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 16.2
+  },
+  {
+   "mulai": 16.2,
+   "kamera": "dorong",
+   "kuat": 0.7,
+   "hujan": 0.55,
+   "lampu": "kedip",
+   "lapisan": [
+    {
+     "file": "../gambar/teras_latar.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "sprite": {
+      "keadaan": {
+       "tenang": "../gambar/tamu_tua_tenang.png",
+       "tenang@1": "../gambar/tamu_tua_tenang_m1.png",
+       "tenang@2": "../gambar/tamu_tua_tenang_m2.png",
+       "tenang!": "../gambar/tamu_tua_tenang_k.png",
+       "takut": "../gambar/tamu_tua_takut.png",
+       "takut@1": "../gambar/tamu_tua_takut_m1.png",
+       "takut@2": "../gambar/tamu_tua_takut_m2.png",
+       "takut!": "../gambar/tamu_tua_takut_k.png",
+       "kaget": "../gambar/tamu_tua_kaget.png",
+       "kaget@1": "../gambar/tamu_tua_kaget_m1.png",
+       "kaget@2": "../gambar/tamu_tua_kaget_m2.png",
+       "kaget!": "../gambar/tamu_tua_kaget_k.png"
+      },
+      "jadwal": [
+       [
+        16.2,
+        "tenang"
+       ],
+       [
+        16.644,
+        "tenang@2"
+       ],
+       [
+        16.756,
+        "tenang"
+       ],
+       [
+        16.867,
+        "tenang@1"
+       ],
+       [
+        17.089,
+        "tenang@2"
+       ],
+       [
+        17.2,
+        "tenang@1"
+       ],
+       [
+        17.311,
+        "tenang@2"
+       ],
+       [
+        17.422,
+        "tenang@1"
+       ],
+       [
+        17.533,
+        "tenang@2"
+       ],
+       [
+        17.644,
+        "tenang@1"
+       ],
+       [
+        17.756,
+        "tenang@2"
+       ],
+       [
+        17.867,
+        "tenang@1"
+       ],
+       [
+        17.978,
+        "tenang"
+       ],
+       [
+        18.089,
+        "tenang@1"
+       ],
+       [
+        18.2,
+        "tenang"
+       ],
+       [
+        18.311,
+        "tenang@2"
+       ],
+       [
+        18.422,
+        "tenang@1"
+       ],
+       [
+        18.533,
+        "tenang@2"
+       ],
+       [
+        18.644,
+        "tenang!"
+       ],
+       [
+        18.867,
+        "tenang"
+       ],
+       [
+        19.089,
+        "tenang@2"
+       ],
+       [
+        19.2,
+        "tenang@1"
+       ],
+       [
+        19.311,
+        "tenang@2"
+       ],
+       [
+        19.422,
+        "tenang@1"
+       ],
+       [
+        19.533,
+        "tenang@2"
+       ],
+       [
+        19.644,
+        "tenang"
+       ],
+       [
+        19.867,
+        "tenang@1"
+       ],
+       [
+        19.978,
+        "tenang@2"
+       ],
+       [
+        20.2,
+        "tenang@1"
+       ],
+       [
+        20.311,
+        "takut@1"
+       ],
+       [
+        20.422,
+        "takut@2"
+       ],
+       [
+        20.756,
+        "takut"
+       ],
+       [
+        21.2,
+        "takut@2"
+       ],
+       [
+        21.644,
+        "takut"
+       ],
+       [
+        21.756,
+        "takut@2"
+       ],
+       [
+        22.089,
+        "takut"
+       ],
+       [
+        22.2,
+        "takut!"
+       ],
+       [
+        22.422,
+        "takut"
+       ],
+       [
+        23.644,
+        "kaget"
+       ],
+       [
+        23.756,
+        "kaget@1"
+       ],
+       [
+        23.867,
+        "kaget@2"
+       ],
+       [
+        23.978,
+        "kaget@1"
+       ],
+       [
+        24.089,
+        "kaget@2"
+       ],
+       [
+        24.2,
+        "kaget@1"
+       ],
+       [
+        24.311,
+        "kaget@2"
+       ],
+       [
+        24.644,
+        "kaget@1"
+       ],
+       [
+        24.756,
+        "kaget@2"
+       ],
+       [
+        24.978,
+        "kaget"
+       ],
+       [
+        25.2,
+        "kaget@1"
+       ],
+       [
+        25.311,
+        "kaget"
+       ],
+       [
+        25.422,
+        "kaget@2"
+       ],
+       [
+        25.533,
+        "kaget@1"
+       ],
+       [
+        25.644,
+        "kaget@2"
+       ],
+       [
+        25.978,
+        "kaget@1"
+       ],
+       [
+        26.089,
+        "kaget@2"
+       ],
+       [
+        26.311,
+        "kaget"
+       ]
+      ]
+     },
+     "jarak": 7,
+     "tinggi": 1.05,
+     "x": -0.14,
+     "y": -0.07
+    },
+    {
+     "file": "../gambar/teras_depan.png",
+     "jarak": 4,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 22.4
+  },
+  {
+   "mulai": 22.4,
+   "kamera": "diam",
+   "terang": 0.8,
+   "hujan": 0.4,
+   "lapisan": [
+    {
+     "file": "../gambar/teras_gelap.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "sprite": {
+      "keadaan": {
+       "tenang": "../gambar/tamu_tua_tenang.png",
+       "tenang@1": "../gambar/tamu_tua_tenang_m1.png",
+       "tenang@2": "../gambar/tamu_tua_tenang_m2.png",
+       "tenang!": "../gambar/tamu_tua_tenang_k.png",
+       "takut": "../gambar/tamu_tua_takut.png",
+       "takut@1": "../gambar/tamu_tua_takut_m1.png",
+       "takut@2": "../gambar/tamu_tua_takut_m2.png",
+       "takut!": "../gambar/tamu_tua_takut_k.png",
+       "kaget": "../gambar/tamu_tua_kaget.png",
+       "kaget@1": "../gambar/tamu_tua_kaget_m1.png",
+       "kaget@2": "../gambar/tamu_tua_kaget_m2.png",
+       "kaget!": "../gambar/tamu_tua_kaget_k.png"
+      },
+      "jadwal": [
+       [
+        16.2,
+        "tenang"
+       ],
+       [
+        16.644,
+        "tenang@2"
+       ],
+       [
+        16.756,
+        "tenang"
+       ],
+       [
+        16.867,
+        "tenang@1"
+       ],
+       [
+        17.089,
+        "tenang@2"
+       ],
+       [
+        17.2,
+        "tenang@1"
+       ],
+       [
+        17.311,
+        "tenang@2"
+       ],
+       [
+        17.422,
+        "tenang@1"
+       ],
+       [
+        17.533,
+        "tenang@2"
+       ],
+       [
+        17.644,
+        "tenang@1"
+       ],
+       [
+        17.756,
+        "tenang@2"
+       ],
+       [
+        17.867,
+        "tenang@1"
+       ],
+       [
+        17.978,
+        "tenang"
+       ],
+       [
+        18.089,
+        "tenang@1"
+       ],
+       [
+        18.2,
+        "tenang"
+       ],
+       [
+        18.311,
+        "tenang@2"
+       ],
+       [
+        18.422,
+        "tenang@1"
+       ],
+       [
+        18.533,
+        "tenang@2"
+       ],
+       [
+        18.644,
+        "tenang!"
+       ],
+       [
+        18.867,
+        "tenang"
+       ],
+       [
+        19.089,
+        "tenang@2"
+       ],
+       [
+        19.2,
+        "tenang@1"
+       ],
+       [
+        19.311,
+        "tenang@2"
+       ],
+       [
+        19.422,
+        "tenang@1"
+       ],
+       [
+        19.533,
+        "tenang@2"
+       ],
+       [
+        19.644,
+        "tenang"
+       ],
+       [
+        19.867,
+        "tenang@1"
+       ],
+       [
+        19.978,
+        "tenang@2"
+       ],
+       [
+        20.2,
+        "tenang@1"
+       ],
+       [
+        20.311,
+        "takut@1"
+       ],
+       [
+        20.422,
+        "takut@2"
+       ],
+       [
+        20.756,
+        "takut"
+       ],
+       [
+        21.2,
+        "takut@2"
+       ],
+       [
+        21.644,
+        "takut"
+       ],
+       [
+        21.756,
+        "takut@2"
+       ],
+       [
+        22.089,
+        "takut"
+       ],
+       [
+        22.2,
+        "takut!"
+       ],
+       [
+        22.422,
+        "takut"
+       ],
+       [
+        23.644,
+        "kaget"
+       ],
+       [
+        23.756,
+        "kaget@1"
+       ],
+       [
+        23.867,
+        "kaget@2"
+       ],
+       [
+        23.978,
+        "kaget@1"
+       ],
+       [
+        24.089,
+        "kaget@2"
+       ],
+       [
+        24.2,
+        "kaget@1"
+       ],
+       [
+        24.311,
+        "kaget@2"
+       ],
+       [
+        24.644,
+        "kaget@1"
+       ],
+       [
+        24.756,
+        "kaget@2"
+       ],
+       [
+        24.978,
+        "kaget"
+       ],
+       [
+        25.2,
+        "kaget@1"
+       ],
+       [
+        25.311,
+        "kaget"
+       ],
+       [
+        25.422,
+        "kaget@2"
+       ],
+       [
+        25.533,
+        "kaget@1"
+       ],
+       [
+        25.644,
+        "kaget@2"
+       ],
+       [
+        25.978,
+        "kaget@1"
+       ],
+       [
+        26.089,
+        "kaget@2"
+       ],
+       [
+        26.311,
+        "kaget"
+       ]
+      ]
+     },
+     "jarak": 6,
+     "tinggi": 2.1,
+     "x": 0.02,
+     "y": -0.62
+    }
+   ],
+   "selesai": 23.6
+  },
+  {
+   "mulai": 23.6,
+   "kamera": "guncang",
+   "kuat": 1.0,
+   "kilat": [
+    23.62
+   ],
+   "padam": 25.6,
+   "hujan": 0.4,
+   "lapisan": [
+    {
+     "file": "../gambar/teras_gelap.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "sprite": {
+      "keadaan": {
+       "tenang": "../gambar/tamu_tua_tenang.png",
+       "tenang@1": "../gambar/tamu_tua_tenang_m1.png",
+       "tenang@2": "../gambar/tamu_tua_tenang_m2.png",
+       "tenang!": "../gambar/tamu_tua_tenang_k.png",
+       "takut": "../gambar/tamu_tua_takut.png",
+       "takut@1": "../gambar/tamu_tua_takut_m1.png",
+       "takut@2": "../gambar/tamu_tua_takut_m2.png",
+       "takut!": "../gambar/tamu_tua_takut_k.png",
+       "kaget": "../gambar/tamu_tua_kaget.png",
+       "kaget@1": "../gambar/tamu_tua_kaget_m1.png",
+       "kaget@2": "../gambar/tamu_tua_kaget_m2.png",
+       "kaget!": "../gambar/tamu_tua_kaget_k.png"
+      },
+      "jadwal": [
+       [
+        16.2,
+        "tenang"
+       ],
+       [
+        16.644,
+        "tenang@2"
+       ],
+       [
+        16.756,
+        "tenang"
+       ],
+       [
+        16.867,
+        "tenang@1"
+       ],
+       [
+        17.089,
+        "tenang@2"
+       ],
+       [
+        17.2,
+        "tenang@1"
+       ],
+       [
+        17.311,
+        "tenang@2"
+       ],
+       [
+        17.422,
+        "tenang@1"
+       ],
+       [
+        17.533,
+        "tenang@2"
+       ],
+       [
+        17.644,
+        "tenang@1"
+       ],
+       [
+        17.756,
+        "tenang@2"
+       ],
+       [
+        17.867,
+        "tenang@1"
+       ],
+       [
+        17.978,
+        "tenang"
+       ],
+       [
+        18.089,
+        "tenang@1"
+       ],
+       [
+        18.2,
+        "tenang"
+       ],
+       [
+        18.311,
+        "tenang@2"
+       ],
+       [
+        18.422,
+        "tenang@1"
+       ],
+       [
+        18.533,
+        "tenang@2"
+       ],
+       [
+        18.644,
+        "tenang!"
+       ],
+       [
+        18.867,
+        "tenang"
+       ],
+       [
+        19.089,
+        "tenang@2"
+       ],
+       [
+        19.2,
+        "tenang@1"
+       ],
+       [
+        19.311,
+        "tenang@2"
+       ],
+       [
+        19.422,
+        "tenang@1"
+       ],
+       [
+        19.533,
+        "tenang@2"
+       ],
+       [
+        19.644,
+        "tenang"
+       ],
+       [
+        19.867,
+        "tenang@1"
+       ],
+       [
+        19.978,
+        "tenang@2"
+       ],
+       [
+        20.2,
+        "tenang@1"
+       ],
+       [
+        20.311,
+        "takut@1"
+       ],
+       [
+        20.422,
+        "takut@2"
+       ],
+       [
+        20.756,
+        "takut"
+       ],
+       [
+        21.2,
+        "takut@2"
+       ],
+       [
+        21.644,
+        "takut"
+       ],
+       [
+        21.756,
+        "takut@2"
+       ],
+       [
+        22.089,
+        "takut"
+       ],
+       [
+        22.2,
+        "takut!"
+       ],
+       [
+        22.422,
+        "takut"
+       ],
+       [
+        23.644,
+        "kaget"
+       ],
+       [
+        23.756,
+        "kaget@1"
+       ],
+       [
+        23.867,
+        "kaget@2"
+       ],
+       [
+        23.978,
+        "kaget@1"
+       ],
+       [
+        24.089,
+        "kaget@2"
+       ],
+       [
+        24.2,
+        "kaget@1"
+       ],
+       [
+        24.311,
+        "kaget@2"
+       ],
+       [
+        24.644,
+        "kaget@1"
+       ],
+       [
+        24.756,
+        "kaget@2"
+       ],
+       [
+        24.978,
+        "kaget"
+       ],
+       [
+        25.2,
+        "kaget@1"
+       ],
+       [
+        25.311,
+        "kaget"
+       ],
+       [
+        25.422,
+        "kaget@2"
+       ],
+       [
+        25.533,
+        "kaget@1"
+       ],
+       [
+        25.644,
+        "kaget@2"
+       ],
+       [
+        25.978,
+        "kaget@1"
+       ],
+       [
+        26.089,
+        "kaget@2"
+       ],
+       [
+        26.311,
+        "kaget"
+       ]
+      ]
+     },
+     "jarak": 6,
+     "tinggi": 2.8,
+     "x": 0.02,
+     "y": -0.98
+    }
+   ],
+   "selesai": 26.6
+  },
+  {
+   "mulai": 26.6,
+   "kamera": "napas",
+   "hangat": true,
+   "lapisan": [
+    {
+     "file": "../gambar/studio_redup.png",
+     "jarak": 10,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 30.0
+  }
+ ]
+}

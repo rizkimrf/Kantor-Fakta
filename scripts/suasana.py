@@ -131,13 +131,14 @@ class Suasana:
             m = int(.6 * SR); x = np.arange(m) / SR
             s = np.sin(2 * np.pi * 520 * x) * np.exp(-x / .1) + .5 * np.sin(2 * np.pi * 1180 * x) * np.exp(-x / .05) + .25 * np.sin(2 * np.pi * 1870 * x) * np.exp(-x / .03)
             s = s + self._bp(self._nz(m), 1500, 5000) * np.exp(-x / .006) * .6
+            s = s * np.clip(x / .012, 0, 1)   # 15 Des: serangan 12 ms
             if jauh: s = self._lp(s, 1500) * .8
             self._taruh(self.fx, s * g, t0 + j * .42, pan=-.5 if jauh else 0)
 
     def puncak_detak(self, t0, g=.35, ganda=True):
         for dt in ((0, .23) if ganda else (0,)):
             n = int(.25 * SR); x = np.arange(n) / SR
-            d = np.sin(2 * np.pi * 52 * x) * np.exp(-x / .07) * (1 - np.exp(-x / .004))
+            d = np.sin(2 * np.pi * 52 * x) * np.exp(-x / .07) * np.clip(x / .025, 0, 1)
             self._taruh(self.fx, d * g * (1 if dt == 0 else .7), t0 + dt)
 
     def puncak(self, t0, detak=4):
@@ -145,7 +146,7 @@ class Suasana:
         self.jeda(t0 - 1.5, t0 + .4, sisa=.35)
         for k in range(detak): self.puncak_detak(t0 - 1.4 + k * .75, .5)
         n = int(1.6 * SR); x = np.arange(n) / SR
-        self._taruh(self.fx, np.sin(2 * np.pi * (50 - 18 * x) * x) * np.exp(-x / .5) * .6, t0)
+        self._taruh(self.fx, np.sin(2 * np.pi * (50 - 18 * x) * x) * np.exp(-x / .5) * np.clip(x / .012, 0, 1) * .6, t0)
 
     def jeda(self, t0, t1, sisa=.3):
         e = np.clip((self.t - t0) / .25, 0, 1) * np.clip((t1 - self.t) / .25, 0, 1)
