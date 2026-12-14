@@ -1,4 +1,12 @@
-# Video panjang dengan Blender (Bos 14 Des 2026 23.48)
+# Video panjang dengan Blender (Bos 14 Des 2026 23.48; gaya & alur gratis Bos 15 Des 00.31–00.34)
+
+**Gaya:** ilustrasi lukis gelap semi-realis (bukan kartun). **Biaya: nol** — gambar dari Stable Diffusion gratis (`sd/`), render Blender di laptop.
+
+## Gambar gratis (Stable Diffusion)
+- **Colab (disarankan, GPU gratis):** buka `sd/Radio_Kentongan_Gambar.ipynb` di https://colab.research.google.com (File › Upload notebook), Runtime › T4 GPU, jalankan sel 1–4, unggah `sd_paket.zip` dari kantor, unduh `hasil.zip`, kirim ke chat Ken.
+- **Laptop (tanpa NVIDIA, lambat ±1–3 mnt/gambar):** seret folder video ke `sd\buat-gambar-laptop.bat`, lalu `sd\kirim-gambar.bat`.
+- Model: SDXL 1.0 + LCM-LoRA (Open RAIL++-M), IP-Adapter (Apache-2.0), rembg (MIT) — boleh untuk YouTube komersial.
+
 
 **Pembagian kerja**
 | Di mana | Siapa | Apa | Biaya |

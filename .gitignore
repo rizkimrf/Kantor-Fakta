@@ -33,3 +33,6 @@ blender/_uji/
 antrean/*/paket/*.mp4
 antrean/*/paket/cek_*.png
 antrean/*/paket/proyek.blend*
+antrean/*/gambar/*_asli.png
+antrean/*/sd_paket.zip
+sd/.venv/

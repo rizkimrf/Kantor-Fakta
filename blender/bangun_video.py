@@ -229,18 +229,44 @@ def tokoh_sprite(nama, L, X, j, f0, f1, sat, terang, tint):
         bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
     return out
 
-# ---------------------------------------------------------------- bidikan
-rnd = random.Random(1013)
-BID = sorted(P["bidikan"], key=lambda b: b["mulai"])
-for i, b in enumerate(BID):
-    b["_f0"] = fr(b["mulai"]); b["_f1"] = fr(BID[i + 1]["mulai"]) if i + 1 < len(BID) else NF + 1
-    if isinstance(b.get("gambar"), str) and not b.get("lapisan"): b["lapisan"] = [{"file": b["gambar"], "jarak": 10, "isi": "penuh"}]
+# ---------------------------------------------------------------- bidikan (rumus gerak bersama: blender/gerak.py)
+sys.path.insert(0, str(SINI)); from gerak import Rencana   # noqa: E402
+RC = Rencana(P); BID = RC.BID; LANGKAH = 3                 # sampel kunci gerak tiap 3 frame (linear, tanpa patah)
 
-TIRAI_KUNCI = []          # (frame, alfa) untuk tirai hitam (pudar)
-KILAT_KUNCI = []          # frame kilat
-HUJAN_KUNCI = []          # (frame, kuat)
+
+def kunci_out(sock, nilai, f):
+    sock.default_value = nilai; sock.keyframe_insert("default_value", frame=f)
+
+
+def bahan_boneka(m, tex, vn, vp, px, aspek):
+    """UV gambar dilengkungkan di shader: kepala miring di poros leher, dada mengembang (napas). Kembali soket (sudut, napas)."""
+    nt = m.node_tree; N, Lk = nt.nodes, nt.links
+    def M(op, a, b=None):
+        n = N.new("ShaderNodeMath"); n.operation = op
+        for k, v in enumerate((a, b)):
+            if v is None: continue
+            if isinstance(v, (int, float)): n.inputs[k].default_value = float(v)
+            else: Lk.new(v, n.inputs[k])
+        return n.outputs[0]
+    tc = N.new("ShaderNodeTexCoord"); sp = N.new("ShaderNodeSeparateXYZ"); Lk.new(tc.outputs["UV"], sp.inputs[0])
+    u, v = sp.outputs[0], sp.outputs[1]
+    sud = N.new("ShaderNodeValue"); nap = N.new("ShaderNodeValue"); sud.outputs[0].default_value = 0; nap.outputs[0].default_value = 0
+    mr = N.new("ShaderNodeMapRange"); mr.interpolation_type = "SMOOTHSTEP"; Lk.new(v, mr.inputs["Value"])
+    mr.inputs["From Min"].default_value = vn - .035; mr.inputs["From Max"].default_value = vn + .035
+    ang = M("MULTIPLY", M("MULTIPLY", sud.outputs[0], mr.outputs[0]), -1.0)
+    c, s_ = M("COSINE", ang), M("SINE", ang)
+    du = M("MULTIPLY", M("SUBTRACT", u, px), aspek); dv = M("SUBTRACT", v, vn)
+    u1 = M("ADD", M("DIVIDE", M("SUBTRACT", M("MULTIPLY", du, c), M("MULTIPLY", dv, s_)), aspek), px)
+    v1 = M("ADD", M("ADD", M("MULTIPLY", du, s_), M("MULTIPLY", dv, c)), vn)
+    wb = M("DIVIDE", M("SUBTRACT", v1, vp), max(.05, vn - vp)); wb = M("MINIMUM", M("MAXIMUM", wb, 0.0), 1.0)
+    v2 = M("ADD", M("DIVIDE", M("SUBTRACT", v1, vp), M("ADD", M("MULTIPLY", nap.outputs[0], wb), 1.0)), vp)
+    cb = N.new("ShaderNodeCombineXYZ"); Lk.new(u1, cb.inputs[0]); Lk.new(v2, cb.inputs[1]); Lk.new(cb.outputs[0], tex.inputs["Vector"])
+    return sud.outputs[0], nap.outputs[0]
+
+
+fokus_kunci = []
 for i, b in enumerate(BID):
-    f0, f1 = b["_f0"], b["_f1"]; X = i * 400.0; kuat = float(b.get("kuat", 1.0))
+    f0, f1 = b["_f0"], b["_f1"]; X = i * 400.0
     sat, terang, tint = warna_bidikan(b); cahaya = []
     for j, L in enumerate(b["lapisan"]):
         if "sprite" in L:
@@ -252,59 +278,63 @@ for i, b in enumerate(BID):
         else:
             h = H * float(L.get("tinggi", .8)); w = h / ia
         ob = bidang(f"b{i:03d}_l{j}", w, h)
-        ob.location = (X + W * float(L.get("x", 0)), H * float(L.get("y", 0)), -d + j * 1e-3)
-        m, kuat_cahaya, alfa, _ = bahan_gambar(f"m{i:03d}_{j}", img, sat, terang, tint)
+        cx, cy, cz = X + W * float(L.get("x", 0)), H * float(L.get("y", 0)), -d + j * 1e-3
+        ob.location = (cx, cy, cz)
+        m, kuat_cahaya, alfa, tex = bahan_gambar(f"m{i:03d}_{j}", img, sat, terang, tint)
         ob.data.materials.append(m); tampil_hanya(ob, f0, f1); cahaya.append(kuat_cahaya)
-        if L.get("ayun"):   # benda tergantung berayun saat dipukul: {"mulai": detik, "derajat": 3, "poros": [fx, fy]}
-            A = L["ayun"]; px, py = A.get("poros", [.5, 0])
+        hidup = L.get("jalan") or L.get("boneka") or L.get("goyang")
+        if L.get("ayun"):   # benda tergantung tersentak tiap dipukul lalu meluruh (tanpa bolak-balik): {"mulai", "derajat", "poros"}
+            A = L["ayun"]; px_, py_ = A.get("poros", [.5, 0])
             poros = bpy.data.objects.new(ob.name + "_poros", None); KOL.objects.link(poros)
-            poros.location = (ob.location.x + (px - .5) * w, ob.location.y + (.5 - py) * h, ob.location.z)
-            ob.parent = poros; ob.location = (-(px - .5) * w, -(.5 - py) * h, 0)
+            poros.location = (cx + (px_ - .5) * w, cy + (.5 - py_) * h, cz); ob.parent = poros; ob.location = (-(px_ - .5) * w, -(.5 - py_) * h, 0)
             fa = fr(A["mulai"])
             for s_ in range(0, int(FPS * 2.6), 2):
-                u = s_ / FPS; poros.rotation_euler = (0, 0, math.radians(A.get("derajat", 3)) * math.exp(-u / .9) * math.sin(2 * math.pi * 1.6 * u))
-                poros.keyframe_insert("rotation_euler", frame=fa + s_)
+                poros.rotation_euler = (0, 0, math.radians(RC.ayun(A, s_ / FPS))); poros.keyframe_insert("rotation_euler", frame=fa + s_)
+        elif hidup:         # tokoh lukisan hidup: poros di kaki (jalan, goyang), kepala & napas di shader
+            poros = bpy.data.objects.new(ob.name + "_poros", None); KOL.objects.link(poros)
+            poros.location = (cx, cy - h / 2, cz); ob.parent = poros; ob.location = (0, h / 2, 0)
+            sud = nap = None
+            if L.get("boneka"):
+                B = L["boneka"]; sud, nap = bahan_boneka(m, tex, 1 - float(B.get("leher", .2)), 1 - float(B.get("pinggang", .5)), float(B.get("x", .5)), iw / ih)
+            for f in sorted(set(list(range(f0, f1, LANGKAH)) + [f1 - 1])):
+                dx, dy, putar, kepala, napas = RC.gerak_lapisan(L, f)
+                poros.location = (cx + dx * W, cy - h / 2 + dy * H, cz); poros.rotation_euler = (0, 0, math.radians(putar))
+                poros.keyframe_insert("location", frame=f); poros.keyframe_insert("rotation_euler", frame=f)
+                if sud is not None:
+                    kunci_out(sud, math.radians(kepala), f); kunci_out(nap, napas, f)
+    # kamera: jalur dasar + guncang + genggam, sampel tiap 3 frame (2 frame saat guncang)
+    langkah = 2 if b.get("kamera") == "guncang" else LANGKAH
+    for f in sorted(set(list(range(f0, f1, langkah)) + [max(f0, f1 - 1)])):
+        CAM.location = RC.kamera(f); CAM.keyframe_insert("location", frame=f)
+    for f, v in b["_c"]:
+        for c in cahaya: kunci(c, v, f)
+    fokus_kunci.append((f0, RC.fokus(i)))
+    sn = b.get("sinar")   # sinar lampu menembus kabut: {"x", "y", "jarak", "kuat"}
+    if sn:
+        d = float(sn.get("jarak", 10)); W = lebar_di(d); H = W * ASPEK
+        ld = bpy.data.lights.new(f"sinar{i}", "SPOT"); ld.energy = float(sn.get("kuat", 900)); ld.color = (1, .72, .42)
+        coba(lambda: setattr(ld, "spot_size", math.radians(55)), "spot_size"); coba(lambda: setattr(ld, "spot_blend", .6), "spot_blend")
+        lo = bpy.data.objects.new(f"sinar{i}", ld); KOL.objects.link(lo)
+        lo.location = (X + W * float(sn.get("x", 0)), H * float(sn.get("y", .3)), -d); lo.rotation_euler = (math.radians(-90), 0, 0)
+        tampil_hanya(lo, f0, f1)
 
-    # gerak kamera (posisi dalam ruang bidikan ini)
-    k = b.get("kamera", "napas"); n = f1 - f0
-    awal, akhir = [X, 0, 0], [X, 0, 0]
-    if k == "dorong": akhir[2] = -1.1 * kuat
-    elif k == "tarik": awal[2] = -1.1 * kuat
-    elif k == "napas": akhir[2] = -.3 * kuat
-    elif k in ("geser_kiri", "geser_kanan", "geser"):
-        s = (.55 if k != "geser_kiri" else -.55) * kuat; awal[0] -= s / 2; akhir[0] += s / 2
-    elif k == "naik": awal[1] -= .3 * kuat; akhir[1] += .3 * kuat
-    elif k == "guncang": akhir[2] = -.4 * kuat
-    CAM.location = awal; CAM.keyframe_insert("location", frame=f0)
-    if k == "guncang":                                                   # sentakan yang meluruh (tanpa bolak-balik lambat)
-        for s in range(2, min(n - 1, int(FPS * 2.2)), 2):
-            u = s / max(n - 1, 1); a = .09 * kuat * math.exp(-s / (FPS * .7))
-            CAM.location = (awal[0] + (1 if (s // 2) % 2 else -1) * a * rnd.uniform(.6, 1), awal[1] + (1 if (s // 4) % 2 else -1) * a * rnd.uniform(.4, .7), awal[2] + (akhir[2] - awal[2]) * u)
-            CAM.keyframe_insert("location", frame=f0 + s)
-    CAM.location = akhir; CAM.keyframe_insert("location", frame=max(f0, f1 - 1))
+# fokus kamera per bidikan (tokoh tajam, latar kabur)
+coba(lambda: setattr(cam_data.dof, "use_dof", True), "dof")
+bpy.context.preferences.edit.keyframe_new_interpolation_type = "CONSTANT"
+for f0, (jarak, fst) in fokus_kunci:
+    cam_data.dof.focus_distance = jarak; cam_data.dof.keyframe_insert("focus_distance", frame=f0)
+    cam_data.dof.aperture_fstop = fst; cam_data.dof.keyframe_insert("aperture_fstop", frame=f0)
+# kabut: volume dunia, kerapatan per bidikan
+if any(v > 0 for _, v in RC.KABUT):
+    wn = ADEGAN.world.node_tree; vol = wn.nodes.new("ShaderNodeVolumePrincipled")
+    vol.inputs["Color"].default_value = (.55, .62, .7, 1); coba(lambda: setattr(vol.inputs["Anisotropy"], "default_value", .35), "anisotropy")
+    wo = next(n for n in wn.nodes if n.type == "OUTPUT_WORLD"); wn.links.new(vol.outputs[0], wo.inputs["Volume"])
+    for f0, v in RC.KABUT: vol.inputs["Density"].default_value = .035 * v; vol.inputs["Density"].keyframe_insert("default_value", frame=f0)
+    for atr, val in (("volumetric_start", .1), ("volumetric_end", 40), ("volumetric_tile_size", "8"), ("volumetric_samples", 48)):
+        coba(lambda: setattr(ADEGAN.eevee, atr, val), atr)
+bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
 
-    # cahaya: dasar, redup, kedip, padam, kilat
-    dasar = float(b.get("terang", 1.0)) * (.72 if b.get("lampu") == "redup" else 1.0)
-    for c in cahaya: kunci(c, dasar, f0); kunci(c, dasar, max(f0, f1 - 1))
-    if b.get("lampu") == "kedip":
-        f = f0 + int(FPS * rnd.uniform(.6, 1.4))
-        while f < f1 - 22:
-            for c in cahaya:
-                kunci(c, dasar, f - 1); kunci(c, dasar * .55, f + 4); kunci(c, dasar * .8, f + 8); kunci(c, dasar * .5, f + 12); kunci(c, dasar, f + 20)
-            f += int(FPS * rnd.uniform(2.4, 4.5))
-    if b.get("padam") is not None:
-        fp = fr(b["padam"])
-        for c in cahaya: kunci(c, dasar, fp); kunci(c, dasar * .25, fp + int(FPS * .4)); kunci(c, dasar * .25, max(fp + int(FPS * .4), f1 - 1))
-    for t in b.get("kilat", []):   # 15 Des QC: kilat = cahaya putih rata seluruh layar (bukan memutihkan lapisan depan saja)
-        fk = fr(t); KILAT_KUNCI.append(fk)
-        for c in cahaya: kunci(c, dasar, fk - 1); kunci(c, dasar * 1.25, fk); kunci(c, dasar, fk + 9)
-
-    if b.get("transisi") == "pudar":
-        h = int(FPS * .35)
-        TIRAI_KUNCI += [(max(1, f0 - h), 0.0), (f0, .88), (f0 + h, 0.0)] if f0 > 1 else [(1, .88), (1 + 2 * h, 0.0)]
-    HUJAN_KUNCI.append((f0, float(b.get("hujan", 0))))
-
-# ---------------------------------------------------------------- lapisan di depan kamera: hujan, vinyet, tirai
+# ---------------------------------------------------------------- lapisan di depan kamera: hujan, vinyet, kilat, tirai, butir film
 def gambar_buatan(nama, w, h, fpx):
     img = bpy.data.images.new(nama, w, h, alpha=True); px = [0.0] * (w * h * 4)
     for y in range(h):
@@ -319,7 +349,7 @@ def di_depan_kamera(nama, z, img, ulang=False, skala=1.0):
     ob.data.materials.append(m); return ob, kc, alfa, tex, m
 
 
-# hujan: garis tipis acak, tekstur diulang & digulir turun
+rnd = random.Random(7)
 garis = {}
 for _ in range(260):
     x0, y0, pj, a = rnd.randrange(256), rnd.randrange(512), rnd.randrange(18, 46), rnd.uniform(.18, .45)
@@ -329,28 +359,37 @@ _, _, alfa_h, tex_h, m_h = di_depan_kamera("hujan", .6, img_h, ulang=True)
 nt = m_h.node_tree; mp = nt.nodes.new("ShaderNodeMapping"); tc = nt.nodes.new("ShaderNodeTexCoord")
 nt.links.new(tc.outputs["UV"], mp.inputs["Vector"]); nt.links.new(mp.outputs["Vector"], tex_h.inputs["Vector"])
 mp.inputs["Scale"].default_value = (3.2, 1.6, 1)
-kunci(mp.inputs["Location"], (0, 0, 0), 1); kunci(mp.inputs["Location"], (.05, NF / FPS * 2.6, 0), NF)
+kunci(mp.inputs["Location"], (0, 0, 0), 1); kunci(mp.inputs["Location"], (.05, NF / FPS * 2.6, 0), NF)   # lokasi UV naik = hujan TURUN
 bpy.context.preferences.edit.keyframe_new_interpolation_type = "CONSTANT"
 kunci(alfa_h, 0.0, 1)
-for f, v in HUJAN_KUNCI: kunci(alfa_h, v, f)
+for f, v in RC.HUJAN: kunci(alfa_h, v, f)
 bpy.context.preferences.edit.keyframe_new_interpolation_type = "LINEAR"
 
-# vinyet
 vk = float(WARNA.get("vinyet", .45))
 img_v = gambar_buatan("vinyet", 192, 108, lambda x, y: (0, 0, 0, min(1, max(0, (math.hypot((x / 191 - .5) * 1.25, (y / 107 - .5)) - .32) * 2.2)) * vk))
 di_depan_kamera("vinyet", .55, img_v)
 
-# kilat: bidang putih di depan kamera, terang rata seluruh layar
 img_k = gambar_buatan("kilat", 4, 4, lambda x, y: (1, 1, 1, 1))
 _, _, alfa_k, _, _ = di_depan_kamera("kilat", .48, img_k, skala=1.2)
-kunci(alfa_k, 0.0, 1)
-for fk in KILAT_KUNCI: kunci(alfa_k, 0.0, fk - 1); kunci(alfa_k, .55, fk); kunci(alfa_k, .3, fk + 2); kunci(alfa_k, 0.0, fk + 9)
+for f, v in RC.KL: kunci(alfa_k, v, f)
 
-# tirai hitam: pudar antar-bidikan + pudar ke hitam di akhir
 img_t = gambar_buatan("tirai", 4, 4, lambda x, y: (0, 0, 0, 1))
 _, _, alfa_t, _, _ = di_depan_kamera("tirai", .5, img_t, skala=1.2)
-kunci(alfa_t, 0.0, 1)
-for f, v in sorted(TIRAI_KUNCI + ([(max(1, NF - FPS), 0.0), (NF, 1.0)] if P.get("pudar_akhir") else [])): kunci(alfa_t, v, f)
+for f, v in RC.TK: kunci(alfa_t, v, f)
+
+# butir film: derau prosedural 4D yang berganti tiap frame, sangat tipis
+bt = float(P.get("butir", .06))
+if bt > 0:
+    W = lebar_di(.42) * 1.06; ob = bidang("butir", W, W * ASPEK); ob.parent = CAM; ob.location = (0, 0, -.42)
+    m = bpy.data.materials.new("m_butir"); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); N, Lk = nt.nodes, nt.links
+    nz = N.new("ShaderNodeTexNoise"); coba(lambda: setattr(nz, "noise_dimensions", "4D"), "noise 4D")
+    nz.inputs["Scale"].default_value = 900.0; coba(lambda: setattr(nz.inputs["Detail"], "default_value", 0.0), "detail")
+    em = N.new("ShaderNodeEmission"); tr = N.new("ShaderNodeBsdfTransparent"); mx = N.new("ShaderNodeMixShader"); out = N.new("ShaderNodeOutputMaterial")
+    Lk.new(nz.outputs["Fac"], em.inputs["Color"]); mx.inputs[0].default_value = bt
+    Lk.new(tr.outputs[0], mx.inputs[1]); Lk.new(em.outputs[0], mx.inputs[2]); Lk.new(mx.outputs[0], out.inputs["Surface"])
+    transparan(m); ob.data.materials.append(m)
+    w4 = nz.inputs.get("W")
+    if w4 is not None: kunci(w4, 0.0, 1); kunci(w4, NF * .37, NF)
 
 # overlay PNG (judul pembuka, subtitle, kartu bab, logo, end screen): {file, mulai, selesai, pudar, x, y, skala}
 for k, o in enumerate(P.get("overlay", [])):
