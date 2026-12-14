@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "PT-09",
   "judul": "Bisikan di telepon memanggil nama penyiar, terakhir namaku",
   "format_resep": "pendengar-terakhir",
@@ -78,6 +78,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-14T16:30+08:00",
       "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos",
+      "waktu": "2026-12-14T19:05+08:00",
+      "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
     }
   ],
   "terbit": {
@@ -103,5 +110,7 @@
     "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-12_pt-09-laila-di-telepon"
   },
   "video_asset_id": "71250b3a2d9dd5450523d88e3b1325bf",
-  "thumb_asset_id": "e42252d368054f0f8813fac6f6e63ef2"
+  "thumb_asset_id": "e42252d368054f0f8813fac6f6e63ef2",
+  "jadwal_tayang": "2026-12-14T19:30:00+08:00",
+  "unggah_manual_bos": true
 }

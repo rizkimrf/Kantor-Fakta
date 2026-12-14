@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "M2-04",
   "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
   "format_resep": "pendengar-terakhir",
@@ -90,6 +90,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-14T16:30+08:00",
       "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos",
+      "waktu": "2026-12-14T19:05+08:00",
+      "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
     }
   ],
   "versi_lama": {
@@ -101,5 +108,7 @@
     "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-04-siaran-besok"
   },
   "video_asset_id": "d78edc51de4ee986bfd669c619012e6a",
-  "thumb_asset_id": "64aa5c6647a8a23a9936b79430534661"
+  "thumb_asset_id": "64aa5c6647a8a23a9936b79430534661",
+  "jadwal_tayang": "2026-12-17T19:30:00+08:00",
+  "unggah_manual_bos": true
 }

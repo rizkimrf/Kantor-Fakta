@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "M2-06",
   "judul": "Di jadwal siaran besok tertulis nama Upik",
   "format_resep": "pendengar-terakhir",
@@ -106,6 +106,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-14T16:30+08:00",
       "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos",
+      "waktu": "2026-12-14T19:05+08:00",
+      "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
     }
   ],
   "versi_lama": {
@@ -117,5 +124,7 @@
     "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-15_m2-06-penyiar-cilik"
   },
   "video_asset_id": "e56e9a45cd480598f6cd5db6055dd49d",
-  "thumb_asset_id": "4e36563ba9549d2d5462fe44f17d8518"
+  "thumb_asset_id": "4e36563ba9549d2d5462fe44f17d8518",
+  "jadwal_tayang": "2026-12-19T19:30:00+08:00",
+  "unggah_manual_bos": true
 }

@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "M2-03",
   "judul": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
   "format_resep": "pendengar-terakhir",
@@ -78,6 +78,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-14T16:30+08:00",
       "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos",
+      "waktu": "2026-12-14T19:05+08:00",
+      "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
     }
   ],
   "terbit": {
@@ -103,5 +110,7 @@
     "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-03-nomor-seri-sama"
   },
   "video_asset_id": "035e2a3b10646983bd057bc3c4fc4d05",
-  "thumb_asset_id": "602755a2d70e0816d284b07c245b3a20"
+  "thumb_asset_id": "602755a2d70e0816d284b07c245b3a20",
+  "jadwal_tayang": "2026-12-16T19:30:00+08:00",
+  "unggah_manual_bos": true
 }

@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "M2-02",
   "judul": "Jam satu malam, seorang kakek datang membawa radio Upik",
   "format_resep": "pendengar-terakhir",
@@ -83,6 +83,13 @@
       "oleh": "Ken",
       "waktu": "2026-12-14T16:30+08:00",
       "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+    },
+    {
+      "dari": "menunggu_persetujuan",
+      "ke": "disetujui",
+      "oleh": "Bos",
+      "waktu": "2026-12-14T19:05+08:00",
+      "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
     }
   ],
   "terbit": {
@@ -108,5 +115,7 @@
     "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-02-tamu-jam-satu"
   },
   "video_asset_id": "bb51bde7486545d2b0f9f61dd4a48b78",
-  "thumb_asset_id": "7428ea15ce1f485d92b0f9dae13e98d6"
+  "thumb_asset_id": "7428ea15ce1f485d92b0f9dae13e98d6",
+  "jadwal_tayang": "2026-12-15T19:30:00+08:00",
+  "unggah_manual_bos": true
 }
