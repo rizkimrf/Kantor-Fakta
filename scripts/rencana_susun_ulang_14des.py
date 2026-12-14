@@ -52,7 +52,7 @@ RENCANA = {}
 
 # ---------- PT-09 · Pendengar Terakhir 9/9 ----------
 RENCANA["2026-12-12_pt-09-laila-di-telepon"] = rencana(
-    U(0, 4, 5, 6, 2, 7, 8, 10, {"dari": 1, "kata": [5, None]}, 11, 12, 13, 15, {"dari": 17, "kata": [1, None]}, 18, 19, 20, 21, 22),
+    U(0, 4, 5, 6, 2, 7, 8, 10, {"dari": 1, "kata": [5, None]}, 11, 12, 13, 15, {"dari": 17, "kata": [1, None], "geser0": .1}, 18, 19, 20, 21, 22),
     sampul={"adegan": "kabel", "teks": "KABEL DICABUT,|MASIH *BERDERING*", "kamera": {"y": -120}, "terang": 1.55, "sorot": [560, 430, 460, .45]},
     judul_awal="KABEL DICABUT,|MASIH *BERDERING*", label="101,3 • PENDENGAR TERAKHIR • 9/9", cepat=1.04,
     baris={0: {"adegan": "telepon", "gerak": "tajam", "potong": [{"kata": 7, "adegan": "kabel"}],

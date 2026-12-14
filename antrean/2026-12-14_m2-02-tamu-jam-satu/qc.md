@@ -1,3 +1,17 @@
+KEPUTUSAN: PASS
+SHA256: 2eb5e740a52f55ede5fef2a1d6bfd6d29a1523c31f5df0bc4912b72943201cab (render susun ulang DNA 14 Des putaran 3, 11.07; PASS hanya untuk render ini — render ulang = QC ulang)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 3 · fiksi Pendengar Terakhir II 2/9, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (76,0 dtk, 30 transisi; temuan 74,63 hilang) · cek_standar --suntingan LULUS (S1 10 kata, S2, S4 noseri tajam, S5 1,04, S6, S12 2 hantaman, S13 44 bidikan zoom 25%/diam 1/sentak 12/potong keras 98%/noir, C5, D1 76,0, D2 1,74) · cek_video LULUS (18,1 MB) · sampul.py LULUS (C1 3 kata, C2 y 1000–1302, C3 33,8, C4 34,4, C6 92,9, C5). Dilihat: lembar 1/4 dtk, 0–3 dtk @4 fps, 66–76 dtk @2 fps, 70–76 dtk @5 fps, thumbnail.png.
+**Naskah vs e712ed1:** sama dengan putaran 1–2 — baris "Pabrik nggak pernah…" jadi kalimat 1, perkenalan Ratih dibuang; acuan utuh ("Pintu kubuka" ↔ kakek di pintu), puncak "tahun tujuh sembilan" + baju kering tidak bocor, jawaban kanon tetap.
+**Temuan lama 74,2–75,0 dtk: BERES** — siluet kakek → kilat statis 73,4 dtk → siluet diam → larut ke kartu ON AIR 74,6–75,0 tanpa gerak berbalik. Temuan 67,8–70,1 tetap beres (Ratih cemas di hening).
+**Sampul/judul:** pelat 790113 UPIK/TAMU "NOMOR SERINYA SAMA" (ada di 0–3 & ±44 dtk, jujur). Judul "Jam satu malam, seorang kakek datang membawa radio Upik" (55 huruf): jujur (lewat jam satu, kakek membawa radio milik Upik), kait di 40 huruf pertama, tidak mengulang kata sampul. Setuju.
+**Rubrik 10/10 (penilaian ulang mandiri):** 1 ✓ Ratih 10 kata mulai ≤0,3 dtk · 2 ✓ pelat kembar bergerak + teks sejak frame 0 · 3 ✓ · 4 ✓ · 5 PENGECUALIAN, keputusan Bos (Ratih 101/132 kata = 77%, ada Upik & Dodi; tak bisa tanpa suara baru) · 6 ✓ · 7 ✓ "tahun tujuh sembilan" di close-up jam tangan · 8 ✓ 44 bidikan · 9 ✓ · 10 ✓.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi):** 0–2,7 dtk teks bawah menimpa label UPIK/TAMU pelat (terbaca). Kakek tersenyum mata tertutup 55–57 & 70–72 dtk sesuai narasi, dibaca seram. Skrip lanjut_render_14des.sh menulis "selesai v2" walau cek_mulus GAGAL (lihat M2-07) — Ken perlu menjadikan cek_mulus syarat "selesai".
+**PASS — PENGECUALIAN rubrik no. 5, keputusan Bos.** Versi baru wajib disetujui ulang Bos.
+
+## Riwayat QC
+
 KEPUTUSAN: REVISI
 SHA256: 8ddf840aefbaff2fe82a9ce7ce1b6bddc13ea92afe287df4d3be3c7e67bed553 (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
@@ -9,8 +23,6 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 1. 74,2–75,0 dtk: sambungan bidikan siluet kakek (hujan) → kartu penutup ON AIR — potongan terakhir hasil pecah_bidikan berbalik arah gerak tepat saat larut ke penutup (cek_mulus 74,63). Samakan arah gerak potongan terakhir dengan potongan sebelumnya atau jadikan `diam`, lalu potong keras/larut ke penutup; render ulang, cek_mulus harus LULUS.
 **Catatan:** kakek tersenyum mata tertutup di 55–57 dan ±70–72 dtk — sesuai narasi "Kakek itu tersenyum", dibaca seram; biarkan. 0–2,7 dtk teks bawah menimpa label UPIK/TAMU (terbaca).
 **Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 101/132 = 77%, ada Upik & Dodi kata — PENGECUALIAN keputusan Bos (bukan cacat render).
-
-## Riwayat QC
 
 KEPUTUSAN: REVISI
 SHA256: 67aa7e20f8e84e68aa1f42f0029d30e368bfcea66fa6cc8a43c2ea1ea5d6df39 (render susun ulang DNA 14 Des; PASS hanya untuk render ini)

@@ -1195,7 +1195,7 @@ function gambarAdegan(s,t,op){
  if(s.n=='laptoptangan'){$('tanganupik').setAttribute('transform',`translate(0 ${(1-eo((t-s.a)/.6))*260})`)}
  if(s.n=='duagantungan'){[0,1,2].forEach(i=>el.querySelectorAll('.tanda'+i).forEach(e=>e.setAttribute('opacity',cl((t-s.a-.25-i*.75)/.25))))}
  if(s.n=='hpjadwal')el.querySelectorAll('.sorotupik').forEach(e=>e.setAttribute('opacity',.6+.4*(.5+.5*Math.sin(t*5))));
- if(s.n=='hpgrup'){const u=t-s.a;$('hpgr').setAttribute('transform',u<1.6?`translate(${Math.sin(t*Math.PI*22)*6} ${Math.cos(t*Math.PI*18)*2})`:'');el.querySelectorAll('.pesan').forEach((p,i)=>{const v=eo((u-.1-i*.3)/.3);p.setAttribute('opacity',v);p.setAttribute('transform',`translate(0 ${(1-v)*40})`)})}
+ if(s.n=='hpgrup'){const u=t-s.a;$('hpgr').setAttribute('transform',u<1.6?`translate(${Math.sin(t*Math.PI*9)*6} ${Math.cos(t*Math.PI*7)*2})`:'');el.querySelectorAll('.pesan').forEach((p,i)=>{const v=eo((u-.1-i*.3)/.3);p.setAttribute('opacity',v);p.setAttribute('transform',`translate(0 ${(1-v)*40})`)})}
  if(s.n=='pemancar'){el.querySelectorAll('.tetes').forEach((d,i)=>d.setAttribute('transform',`translate(0 ${(t*420+i*230)%900})`));el.querySelectorAll('.lampup').forEach(e=>e.setAttribute('opacity',(.5+.5*Math.sin(t*8))>.5?1:.25));el.querySelectorAll('.skalap').forEach(e=>e.setAttribute('opacity',.35+.2*Math.sin(t*3)))}
  if(s.n=='kabelcabut')el.querySelectorAll('.ayunk').forEach((g,i)=>g.setAttribute('transform',`rotate(${sm(t+i*1.7,1.5)*5} ${g.dataset.x} -40)`));
  if(s.n=='jarum'||s.n=='saklar'){el.querySelectorAll('.jarumj').forEach(j=>j.setAttribute('transform',`translate(${sm(t,9)*1.2} 0)`));el.querySelectorAll('.skalaj').forEach(e=>e.setAttribute('opacity',.4+.2*(.5+.5*Math.sin(t*2.5))))}

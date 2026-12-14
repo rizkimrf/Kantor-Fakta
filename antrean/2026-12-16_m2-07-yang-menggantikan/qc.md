@@ -1,4 +1,32 @@
 KEPUTUSAN: REVISI
+SHA256: 084c7e084e28ebe8c7bf973102ed76c2029b8c6cff686ee2f643e975dfd7f961 (render perbaikan 14 Des putaran 3; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 3 · fiksi Pendengar Terakhir II 7/9, tanpa klaim fakta
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (78,7 dtk, 28 transisi; frame dobel 70,37 dtk hilang) · cek_standar --suntingan LULUS (S1 SARAN, S2, S4 telepon tajam, S5 1,0, S6, S12 2 hantaman, S13 43 bidikan zoom 16%/diam 3/sentak 13/potong keras 98%/noir, C5, D1 78,7, D2 1,84) · cek_video LULUS (17,6 MB) · **sampul.py GAGAL hanya C6 p95 78,8 < 80** (C1 3 kata, C2 y 1000–1357, C3 32,7, C4 26,2, C5 ok). Dilihat: lembar 1/4 dtk, 0–2,9 dtk, 8–10,2, 17,3–20,5, 70,30–73 dtk per frame, thumbnail.png.
+**Naskah vs e712ed1:** hanya selingan Nek Ijah "Minum dulu…" dibuang (baik); puncak tidak bocor, tuntas.
+**Perbaikan putaran 2:** kilat putih mulai 70,33 dtk (1 frame sebelum potong keras 70,36) dan berlanjut di bidikan Ratih & Dodi; "Upik!" 70,41 dtk — hantaman kini satu kesatuan, tidak patah ✓. Judul baru "Adikku pergi 7 tahun lalu supaya aku selamat" (44 huruf): jujur, tidak mengulang kata sampul, puncak tidak bocor ✓ — TETAPI `unggah.json` masih "Telepon merah berdering sendiri, suaranya Laila"; wajib diganti Ken sebelum diajukan ke Bos (paket_unggah.md juga).
+**Sampul C6:** satu-satunya gerbang gagal; teks putih besar ada, telepon pucat salmon. Diterima sebagai PENGECUALIAN HANYA bila Bos menyetujuinya secara tertulis (bukan keputusan QC/Ken) — catat di status.json.
+**Temuan wajib (Kiki, 0 kredit):**
+1. **9,0–10,8 dtk ("Aku yang menggantikan", bidikan `lebar`):** Ratih tersenyum tipis, Dodi datar — di dalam kasus (DNA: tidak ada wajah kartun tersenyum). Penyebab: `linimasa.json` baris 1 potongan kata 6 `lebar` tanpa `eks` → isi `{ratih: takut, dodi: takut}`. (Putaran 2 kutulis sebagai catatan; kunaikkan menjadi wajib karena aturan & penyebabnya sama dengan temuan PT-09 yang sudah diperbaiki.)
+2. **19,0–20,8 dtk ("putus… lewat siaran yang", `upik`):** potongan baris 3 kata 5 tanpa `eks` → Upik kembali ke wajah datar/senyum kecil sesudah takut di 17–19 dtk. Isi `eks {upik: takut}`; render ulang.
+**Rubrik 10/10 (dinilai ulang):** 1–8 ✓ · 9 ✓ · 10 ✗ sampai judul unggah.json diganti & C6 diputus Bos; tanjakan (no. 6) cacat ringan oleh wajah tersenyum. **Rubrik no. 5:** Ratih 115/145 kata = 79%, ada Penelepon & Nek Ijah — PENGECUALIAN keputusan Bos.
+
+## Riwayat QC
+
+### QC 14 Des putaran sebelumnya
+KEPUTUSAN: REVISI
+SHA256: 87f079a019d61e63b1dcbbf6d5880d2b8d9a34d4e0a3c1b4f32ea950ec0f41cc (render susun ulang DNA 14 Des putaran 2, 09.33; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir II 7/9, tanpa klaim fakta
+**Bukti (dijalankan Dimas sendiri, satu per satu):** **cek_mulus TIDAK LULUS: "gerak tersendat (frame dobel) di 70,37 dtk"** (78,7 dtk, 28 transisi; ulang 2x hasil sama; log render juga GAGAL tapi skrip tetap menulis "selesai v2") · cek_standar --suntingan LULUS (S1 SARAN, S2, S4 telepon tajam, S5 1,0, S6, S12 2 hantaman, S13 43 bidikan zoom 16%/diam 3/sentak 13/potong keras 98%/noir, C5, D1 78,7, D2 1,84) · cek_video LULUS (17,5 MB) · **sampul.py GAGAL: C6 p95 78,8 < 80** (C1 3 kata, C2 y 1000–1357, C3 32,7, C4 26,2, C5 ok). Dilihat: lembar 1/4 dtk, 0–3 dtk @4 fps, 62–78,7 @2 fps, 69,4–71,4 @10 fps, 70,2–70,57 per frame, thumbnail.png.
+**Naskah vs e712ed1:** sama persis kecuali selingan Nek Ijah "Minum dulu…" dibuang (baik). Pembuka telepon merah, "Bangku warung itu kosong…" kembali di akhir sesudah "Upik!" → puncak tidak bocor, tuntas (rubrik 7 ✓). Temuan putaran 1 no. 1 BERES.
+**Judul baru "Adikku hilang 7 tahun lalu supaya aku selamat" (45 huruf):** jujur (baris 3 naskah), tidak membocorkan puncak (Upik hilang) — TETAPI mengulang kata sampul "HILANG" (aturan sampul no. 7). Usul: "Adikku pergi 7 tahun lalu supaya aku selamat" atau "Tujuh tahun kucari, ternyata adikku pergi supaya aku selamat". unggah.json masih judul lama "Telepon merah berdering sendiri, suaranya Laila" — samakan.
+**Temuan wajib (Kiki/Ken, 0 kredit):**
+1. 70,30–70,37 dtk: potong keras jam "…dua belas" → Ratih & Dodi "Upik!" — 2 frame bidikan Ratih/Dodi tampil normal, baru kilat putih hantaman mulai di frame ke-3 (frame dobel/patah tepat di hantaman). Mulai kilat tepat di frame pertama bidikan (atau potong keras tanpa jeda 2 frame), render ulang; cek_mulus harus LULUS.
+2. Sampul C6 78,8: teks putih besar ada, tetapi telepon pucat salmon (beda dari merah pekat di video). Karena render ulang sudah wajib, naikkan p95 lewat setel_sampul (telepon lebih terang/teks sedikit lebih besar) sebelum render — 0 kredit. Penilaianku: C6 LAYAK diajukan ke Bos sebagai pengecualian bila penyetelan gagal (maksud aturan "ada putih" terpenuhi secara visual), tetapi jangan dipakai bila bisa diperbaiki.
+3. Ganti judul (lihat atas) + perbarui unggah.json/paket_unggah.md.
+**Catatan:** ±8 dtk Ratih & Dodi kecil tampak tersenyum tipis saat "Aku yang menggantikan" — pertimbangkan eks takut. Rubrik no. 5: Ratih 115/145 kata = 79%, ada Penelepon & Nek Ijah — PENGECUALIAN, keputusan Bos. Rubrik lain 10/10 kecuali no. 9/10 tertahan temuan 1–3.
+
+### QC lebih lama
+KEPUTUSAN: REVISI
 SHA256: 55b4b0a58ca483bb90592447d61009edd52a71fd373ff5c61efd6d47aa2f15ab (render susun ulang DNA 14 Des; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · fiksi Pendengar Terakhir II 7/9; isi, suara & fakta tidak berubah dari QC lama
 **Bukti (dijalankan Dimas sendiri, 14 Des):** cek_mulus LULUS (78,3 dtk, 26 transisi) · cek_standar --suntingan LULUS (S1 SARAN "Bangku warung itu kosong.", S2 ok, S4 bangkuradio tajam, S5 1,0, S6, S12 1 hantaman, S13 43 bidikan zoom 19%/potong keras 98%, C5, D1 78,3, D2 1,85) · cek_video LULUS · sampul.py LULUS (C1 2 kata, C3 29,0, C4 25,7, C6 89,8, C5).

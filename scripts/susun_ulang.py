@@ -71,6 +71,7 @@ def main(folder, uji=False):
         kiri = (kata[g0 - 1]["selesai"] + w0["mulai"]) / 2 if g0 > 0 else max(0, w0["mulai"] - .08)
         kanan = (w1["selesai"] + kata[g1 + 1]["mulai"]) / 2 if g1 + 1 < len(kata) else w1["selesai"] + .3
         c0 = max(kiri, w0["mulai"] - .1); c1 = min(kanan, w1["selesai"] + .16)
+        c0 += U.get("geser0", 0)                               # QC 14 Des: buang ekor kata sebelumnya yang ikut terpotong
         seg = a[int(c0 * SR):int(c1 * SR)].copy()
         fd = int(.012 * SR); seg[:fd] *= np.linspace(0, 1, fd); seg[-fd:] *= np.linspace(1, 0, fd)
         for w in kata[g0:g1 + 1]:

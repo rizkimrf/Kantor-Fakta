@@ -1,4 +1,18 @@
 KEPUTUSAN: REVISI
+SHA256: 78d0d9542e8a3f8bafa8aad214138b002906d9fbd3c8bb88a0c012b305adaf64 (render perbaikan 14 Des putaran 2; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir II 8/9, tanpa klaim fakta
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (87,8 dtk, 35 transisi; mpdecimate 3,5–5,5 & 72,5–74,5 dtk: 60/60 frame berbeda) · cek_standar --suntingan LULUS (S1 SARAN, S2, S4 radiodial tajam, S5 1,0, S6, S12 3 hantaman, S13 50 bidikan zoom 24%/diam 4/sentak 14/potong keras 98%/noir, C5, D1 87,8, D2 1,75) · cek_video LULUS (19,3 MB) · sampul.py LULUS (C1 3 kata, C2 y 1000–1396, C3 38,3, C4 33,8, C6 91,8, C5). Dilihat: lembar 1/4 dtk, 0–2,9 dtk, 4,4–4,6, 28–30,6, 57,5–63,3, 65–75, 86,6 dtk, thumbnail.png.
+**Naskah vs e712ed1:** IDENTIK (diff kosong) — dua jawaban kanon kembali: "Yang di kaca itu bukan Nenek yang berdiri. Itu Nenek yang masih mendengarkan." (57,1–62,8 dtk, di atas bidikan fotokaca → nekdekat) dan "Suara yang menjawab Laila di rekaman tujuh tahun lalu... itu suaranya sendiri." (65,0–72,6 dtk, di atas bidikan rekaman 10 DES 2019). Utang kanon II-E05 & rekaman 2019 terbayar ✓. Frame dobel 4,5 & 73,3 dtk hilang ✓. Catatan perintah: review.md bagian lama masih menyebut versi lama; bagian baru Ken harus menggantikannya sebelum diajukan.
+**Sampul/judul:** dial radio kuning + siluet kuncir + "TINGGAL SATU NAMA" — ada di video 0–4 dtk, jujur. Judul "Radio studio membacakan nama penyiar yang hilang" (48 huruf) jujur, tidak mengulang kata sampul ✓.
+**Temuan wajib (Kiki, 0 kredit):**
+1. **61,4–63,4 dtk ("…Itu Nenek yang masih mendengarkan."):** Nek Ijah TERSENYUM (mata bulat, senyum lebar) tepat di baris kanon paling menyeramkan, sesudah menangis takut di 60–61,4 dtk. Penyebab: `linimasa.json` baris 11 potongan kata 12 `nekdekat` tanpa `eks` → isi `{nek: takut}` (atau `sedih`). Senyum yang disengaja sebagai "seram" tidak diizinkan DNA; bila Ken ingin efek itu, ajukan ke Bos.
+2. **29,3–30,7 dtk ("…Suaranya masih samar dari radio"):** Upik tersenyum mata terpejam (dicatat putaran 1, belum diperbaiki). Penyebab sama: baris 5 potongan kata 10 `upikdekat` tanpa `eks` → isi `{upik: takut}` (kunci `upikx` di potongan kata 5 bekerja, wajah takut 27–29,3 dtk). Render ulang.
+**Rubrik 10/10 (dinilai ulang):** 1–5, 7–10 ✓ · 6 ✗ (tanjakan rusak oleh dua wajah tersenyum di detik 29 & 61). **Rubrik no. 5:** Ratih 120/154 kata = 78%, ada Penelepon & Nek Ijah — PENGECUALIAN keputusan Bos.
+
+## Riwayat QC
+
+### QC 14 Des putaran sebelumnya
+KEPUTUSAN: REVISI
 SHA256: bea28873db35a3c84966211be9d14bac1cc3106a7fd5c649a102ffa41e7a8c12 (render susun ulang DNA 14 Des; PASS hanya untuk render ini)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · fiksi Pendengar Terakhir II 8/9; isi, suara & fakta tidak berubah dari QC lama
 **Bukti (dijalankan Dimas sendiri, 14 Des):** cek_mulus **TIDAK LULUS: gerak tersendat (frame dobel) di 4,50 dtk** (73,9 dtk, 30 transisi; juga tercatat di _kerja/susun_log.txt, tetapi render tetap ditandai "selesai v2") · cek_standar --suntingan LULUS (S1 SARAN, S2 ok, S4 radiodial tajam, S5 1,0, S6, S12 3 hantaman, S13 42 bidikan zoom 26%/potong keras 98%, C5, D1 73,9, D2 1,72) · cek_video LULUS · sampul.py LULUS (C1 3 kata, C3 38,3, C4 33,8, C6 91,8, C5).
@@ -10,8 +24,7 @@ KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2
 **Catatan:** Upik tersenyum mata tertutup (±28 dtk, "masih samar dari radio") — tidak menakutkan; pertimbangkan wajah takut/siluet. Periksa bug eks pecah_bidikan.
 **Rubrik no. 5:** Ratih 106/127 kata = 83%, ada Penelepon & Nek Ijah — PENGECUALIAN, keputusan Bos.
 
-## Riwayat QC versi lama (e712ed1)
-
+### Riwayat QC versi lama (e712ed1)
 KEPUTUSAN: PASS
 SHA256: d884edf83a583e133e0bf03b12b85ba8784c7c3dc25e54ab78d0ecc57fa9e579 (render 13 Des + koreksi loudness Ken; render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 24 hari) · QC Dimas 13 Des 2026 · fiksi Pendengar Terakhir II 8/9, tanpa klaim fakta

@@ -16,6 +16,7 @@ H = json.loads((F / "_kerja/linimasa_hasil.json").read_text())
 seg, B, DUR = H["adegan"], H["baris"], H["durasi"]
 akhir_suara = B[-1]["t1"]
 GERAK = ["tajam", "geser"]
+TAKUT = {"ratih": "takut", "dodi": "takut", "nek": "takut", "upik": "takut"}
 kata = [(k, w, ln["mulai"] + off - .12) for k, ln in enumerate(B) for w, off in enumerate(ln["kw"])]
 tambah, sisa = [], []
 for i, s in enumerate(seg):
@@ -40,6 +41,7 @@ for i, s in enumerate(seg):
         A = {"kata": w, "adegan": s["n"], "gerak": g}
         for kk in ("eks", "tegang"):   # QC Dimas 14 Des: potongan kedua harus mewarisi ekspresi (wajah takut tidak kembali tenang)
             if kk in L["baris"][k]: A[kk] = L["baris"][k][kk]
+        A.setdefault("eks", TAKUT)     # tanpa eks = wajah bawaan tersenyum (QC Dimas putaran 3)
         P.append(A)
         P.sort(key=lambda p: p["kata"])
         tambah.append(f"{t:.1f}s {s['n']} {g}"); batas.append(t)

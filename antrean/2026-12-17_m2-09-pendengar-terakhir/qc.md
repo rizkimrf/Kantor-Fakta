@@ -1,3 +1,16 @@
+KEPUTUSAN: PASS — PENGECUALIAN S4, keputusan Bos
+SHA256: 529b96de2895d3bee909c20542d8e966815aca7e55d97959f5570e62cf442be1 (render susun ulang DNA 14 Des, 09.4x; PASS hanya untuk render ini — render ulang = QC ulang; hash 13 Des b7df54f7… GUGUR)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 (versi susun ulang pertama kali diaudit) · fiksi Pendengar Terakhir II 9/9 (tamat), tanpa klaim fakta
+**Bukti (dijalankan Dimas sendiri, satu per satu):** cek_mulus LULUS (86,2 dtk, 35 transisi) · **cek_standar --suntingan GAGAL 1 batas: S4 adegan pertama `jam14` ada di daftar POTRET** (lainnya LULUS: S1 12 kata, S2, S5 1,05, S6 "AKHIRNYA 01.14", S12 1 hantaman, S13 52 bidikan zoom 23%/diam 2/sentak 16/potong keras 96%/noir, C5, D1 86,2, D2 1,72) · cek_video LULUS (18,7 MB) · sampul.py LULUS (C1 3 kata, C2 y 964–1400, C3 31,7, C4 34,9, C6 94,1, C5). Dilihat: lembar 1/4 dtk, 0–3 dtk @4 fps, 44–66 dtk @1 fps, thumbnail.png.
+**Naskah vs e712ed1:** hanya baris 5 lama dibuang ("Siaran tanpa jeda tinggal beberapa menit… tidak boleh beranjak"). Logika utuh: taruhan tetap jelas lewat "Kalau siaran putus, Upik tidak kembali" (±10 dtk). Jawaban kanon lengkap: yang terakhir dibacakan = kami yang bertahan; Laila pamit + telapak memudar; jam 01.14; Wiryo = kakak Nek Ijah = bapak tua, radionya padam, sejak '79; jam tangan berdetak; Upik pulang. Kalimat 1 (jam lewat 01.13) = keganjilan kedua (buka dari tengah), puncak "bukan nama = kami" + Wiryo tidak bocor.
+**S4 — penilaianku: LAYAK diajukan sebagai pengecualian.** Di bagian tamat, jam studio yang macet di 01.13 selama 18 bagian adalah ancaman/kejanggalan pusat; bingkai 0 close-up jam (bukan potret tokoh/studio lebar), bergetar, "AKHIRNYA 01.14" = "angka mustahil" yang dibolehkan aturan sampul no. 1, dan C5 menyatukan sampul–bingkai pertama. Mengganti ke radio kuning (4 dtk) akan memutus C5 dan kalimat 1. Bukan mengakali gerbang. Catatan: penonton baru tanpa seri kurang merasakan bobot 01.13 — risiko diterima di finale.
+**Sampul/judul:** jam 01.14 ada di video (0–3 & ±48 dtk), jujur. Judul "Nama terakhir yang dibacakan radio kami ternyata bukan nama" (59 huruf ≤ 60): jujur (baris 7–8), menggoda tanpa membuka jawabannya, tidak mengulang kata sampul (terakhir ≠ akhirnya). Setuju.
+**Rubrik 10/10 (penilaian ulang mandiri):** 1 ✓ Ratih 12 kata · 2 ✓ dengan PENGECUALIAN S4 · 3 ✓ · 4 ✓ · 5 ✓ Ratih 126/148 = 85%, Penelepon 2 baris + Nek Ijah 1 · 6 ✓ · 7 ✓ · 8 ✓ 52 bidikan, close-up log nama/kentongan W/telepon/kaca/foto 1979/jam tangan · 9 ✓ · 10 ✓.
+**Temuan wajib:** tidak ada (selain keputusan Bos atas S4).
+**Catatan kecil:** 0–3 dtk jarum menunjuk ±01.12–01.13 sedangkan teks "01.14" (wajar: belum bergerak; sampul ±01.14). ±40 dtk Ratih tersenyum separuh saat Laila pamit — sesuai momen haru, bukan selingan lucu.
+
+## Riwayat QC
+
 KEPUTUSAN: PASS
 SHA256: b7df54f738fc286c8c3f8039819992abee52b6d9cf470f05a686d2f8a1bf980d (render 13 Des Kiki putaran 2; render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 24 hari) · QC Dimas 13 Des 2026 · fiksi Pendengar Terakhir II 9/9 (finale), tanpa klaim fakta

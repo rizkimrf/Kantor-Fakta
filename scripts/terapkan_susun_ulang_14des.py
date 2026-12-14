@@ -13,7 +13,7 @@ JUDUL = {   # hanya yang mengulang kata sampul; M2-06/07/08 sudah berjudul kait 
     "2026-12-12_pt-09-laila-di-telepon": "Bisikan di telepon memanggil nama penyiar, terakhir namaku",
     "2026-12-14_m2-02-tamu-jam-satu": "Jam satu malam, seorang kakek datang membawa radio Upik",
     "2026-12-14_m2-03-nomor-seri-sama": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
-    "2026-12-16_m2-07-yang-menggantikan": "Adikku hilang 7 tahun lalu supaya aku selamat",   # sampul baru "YANG HILANG MENELEPON"
+    "2026-12-16_m2-07-yang-menggantikan": "Adikku pergi 7 tahun lalu supaya aku selamat",   # sampul baru "YANG HILANG MENELEPON"
     "2026-12-17_m2-09-pendengar-terakhir": "Nama terakhir yang dibacakan radio kami ternyata bukan nama",
 }
 # usulan jadwal: Musim 1 tamat + Musim 2 bagian 1 malam ini, lalu 1 bagian Musim 2 per malam (slot kedua untuk kasus DNA baru)

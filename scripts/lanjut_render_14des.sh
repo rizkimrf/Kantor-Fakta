@@ -31,9 +31,9 @@ kerjakan() {
     fi
     python3 scripts/sampul.py $d
     python3 scripts/cek_standar.py $d --suntingan | tail -14
-    python3 scripts/cek_mulus.py $d
+    python3 scripts/cek_mulus.py $d | tee $K/mulus_$n.txt
     python3 scripts/cek_video.py $d
-    render_ok $n && echo "selesai v2 $(date +%H:%M:%S)"
+    render_ok $n && ! grep -q "TIDAK LULUS" $K/mulus_$n.txt && echo "selesai v2 $(date +%H:%M:%S)"
   } >> $L 2>&1
 }
 
