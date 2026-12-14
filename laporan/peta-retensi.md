@@ -1,9 +1,11 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-13 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-14 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | Suara Upik datang dari bawah lantai studio ka | 1:04 | 118% | 39% | 25% | 0.62 | – | 0:06 Ratih: "Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat." |
+| 2026-12-11 | Jam satu kurang lima, Upik hilang dari studio | 1:04 | 106% | 27% | 14% | 0.59 | – | 0:05 Ratih: "Pintu studio masih digerendel dari dalam." |
 | 2026-12-10 | Surat tua ini tahu semua lagu yang kami putar | 1:07 | 127% | 44% | 32% | 0.63 | – | 0:06 Ratih: "Surat itu kami temukan di gudang bekas kantor pos." |
 | 2026-12-10 | Ada surat untuk radio kami, dikirim sebelum r | 1:05 | 110% | 31% | 20% | 0.6 | – | 0:06 Ratih: "Semalam, penelepon jam satu lewat tiga belas tahu namaku." |
 | 2026-12-09 | Log Itu Kosong, Rekamannya Ada | Pendengar Te | 1:08 | 116% | 40% | 22% | 0.72 | – | 0:07 Ratih: "Tapi di buku log nggak ada nomor masuk, Dod." |

@@ -1,3 +1,42 @@
+# Evaluasi harian — Sen 14 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 9 video/8 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-05 & PT-06).
+**Terbit malam ini: TIDAK ADA video `disetujui` untuk Sen 14 Des.** PT-09 (19.30) & II 1/9 M2-01 (21.00) versi visual DNA = `menunggu_persetujuan` (QC Dimas PASS; persetujuan lama tidak berlaku untuk render baru). M2-02 masih tercatat `disetujui` (versi lama 11 Des, kartu Sel 15 Des) tetapi render visual DNA-nya QC Dimas **REVISI** (frame dobel 64,63 dtk) → bukan untuk malam ini. Bila Bos menyetujui PT-09 & M2-01 malam ini, keduanya langsung siap unggah manual.
+Keputusan ide Bos (Kantor Visual 14 Des 11.54 WITA): **K02 Sandekala ojol, K03 Kamar nomor tujuh, BT-02 Flores → disetujui** (diterapkan di `kantor/usulan`).
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views | TikTok share |
+|---|---|---|---|---|---|---|---|---|
+| ±143 jam (±7 hari) | Siaran pertama kami. Katanya bukan. | pembuka | 1.334 | 51,3% | 1,5 (2) | 0 | UNKNOWN (belum cocok) | UNKNOWN |
+| ±118 jam | PT-01 v1 Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir | 1.213 | 46,1% | 0,8 (1) | 0 | 289 | 0 |
+| ±116 jam | PT-02 v1 Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir | 1.251 | 47,4% | 0 | 0 | 149 | 1 |
+| ±94 jam | PT-03 v2 Surat tak terkirim | Pendengar Terakhir | 1.242 | 41,5% | 0,8 (1) | 0 | 249 | 0 |
+| ±92 jam | PT-04 v2 Daftar lagu | Pendengar Terakhir | 931 | 49,5% | 0 | 0 | 146 | 0 |
+| ±72 jam | PT-05 v2 Upik tidak ada | Pendengar Terakhir | **3.157** | **34,5%** | 1,0 (3) | 2 | 213 | 0 |
+| ±70 jam (±72) | PT-06 v2 Foto peresmian | Pendengar Terakhir | 421 | 44,8% | 0 | 0 | 92 | 0 |
+| ±47 jam | PT-07 v2 Jam mati jalan sendiri | Pendengar Terakhir | 1.410 | UNKNOWN | UNKNOWN | 0 | **384** | 0 |
+| ±23 jam (±24) | PT-08 v2 Tujuh tahun | Pendengar Terakhir | 1.262 | UNKNOWN | UNKNOWN | 0 | 365 | 0 |
+- Pendengar Terakhir (n=7 dengan angka % ditonton) median **46,1%** (34,5–49,5); target ≥ 75%. Total 7 video berumur ≥ 70 jam: 7 subscriber dari 9.549 views = **0,7/1.000** (fakta lama median 0,9).
+- PT-05 = views tertinggi sekaligus % ditonton terendah (34,5%): banyak yang disodori, sedikit yang bertahan. PT-08 di 24 jam 1.262 ≈ PT-07 di 23 jam (1.346) — stabil, belum ada lonjakan.
+- TikTok: PT-07 384 & PT-08 365 = dua tertinggi RK; share masih 0 di 8/9 video.
+- ±30 hari: belum ada video RK. Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa (baru Pendengar Terakhir).
+- Akun: subscriber YouTube 95 (tetap), follower TikTok 801 → 800, suka 3.004 → 3.024, Facebook 47.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- ±7–10 hari: T-06 Sinyal penuh lemot 1.881 views · 67,6% · 0,5 subs/1.000 (tetap); E-toll 1.219 · 56,8% · 0. Rapor 14 Des (40 video, semua): median 52,8% ditonton · 0,9 subs/1.000.
+
+## Pola tempat penonton pergi (≥ 2 video) → ATURAN NASKAH
+- Kurva baru: PT-05 0:05 Ratih "Pintu studio masih digerendel dari dalam." (−11,1) · PT-06 0:06 Ratih "Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat." (−12,3). Kini **7 video**, bocor terbesar selalu detik 5–7.
+- Dua kalimat ini SUDAH waktu sekarang (lolos N2), tapi tetap bocor: isinya **keadaan benda yang diam** (pintu digerendel, ada pintu kayu) — tidak ada yang bergerak, berbunyi, atau mengancam.
+- **Aturan N3 (mulai produksi 15 Des):** kalimat detik 4–8 wajib berisi **sesuatu yang BERUBAH saat itu juga** (bunyi, gerak, suara orang, benda bergeser) yang lebih buruk dari detik 0–3. Dilarang kalimat keadaan ("masih …", "ada … yang …", "biasa …"). Contoh arah: bukan "Pintunya masih digerendel" tetapi "Gerendelnya bergeser sendiri — dari dalam." Ken cek di `cek_fakta`, Dimas di QC; berlaku juga untuk Kasus 01 (cek baris 2–3).
+
+## Komentar berisi teori Pendengar Terakhir
+- Jumlah komentar tidak bertambah (YouTube PT-05 2; TikTok PT-04 2, PT-05 1) — isinya sama seperti kemarin, belum ada teori penonton. Tidak ada yang dibalas.
+
+## 3 langkah untuk produksi besok (Sel 15 Des 09.47)
+1. Kasus 01 bagian 1 & 2: Ken cek baris detik 4–8 dengan N1+N2+N3 sebelum suara dibuat (hemat kredit — tidak ada ulang baris).
+2. Kiki perbaiki M2-02 visual DNA (denyut gelap 64,40–64,87 dtk, 0 kredit) → cek_mulus LULUS → QC ulang Dimas → ajukan ke Bos.
+3. Bos mohon Setujui ulang PT-09 & II 1/9 (malam ini kosong tanpa itu) + tangkapan Studio "tetap menonton" PT-05–PT-08 (API belum memberi angkanya).
+
 # Riset lanjutan & bedah visual — Sen 14 Des 2026 00.47–00.58 WITA (Ken, atas perintah Bos)
 Dokumen: https://claude.ai/artifact/7JfnFuHNVBYfNN4ffwDrEv (peta niche diperluas, retensi, mesin "ditunggu", fans, bedah visual/suara/cerita, uang, rencana 30 hari).
 - Uang: Nadia Omara ±US$70 rb/bln (perkiraan vidIQ), 361 jt tayangan/30 hari → RPM ±US$0,19; KHW 400 (2 jam 41 mnt, 118,9 jt) ≈ Rp 0,4–1,06 miliar. Shorts RPM median US$0,03 vs video panjang US$2,32. YPP mulai 1 Feb 2027: 8.000 jam/365 hari atau 20 jt Shorts/90 hari; bagi hasil Shorts hanya untuk kanal ≥10 jt Shorts/90 hari. Jalan uang tercepat: Facebook Monetisasi Konten, lalu YPP lewat video panjang.

@@ -7,7 +7,7 @@
   "latar": "teras & studio Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; lewat jam satu, hujan deras",
   "rencana_tayang": "2026-12-14 18:30 WITA",
   "catatan_bos": "",
-  "masalah": null,
+  "masalah": "Render visual DNA 14 Des QC Dimas REVISI (frame dobel 64,63 dtk). Tahap 'disetujui' = versi lama 11 Des (SHA 67d53ed5, video di Kantor Visual); versi DNA wajib disetujui ulang Bos setelah diperbaiki.",
   "riwayat": [
     {
       "waktu": "2026-12-10T18:40+08:00",
@@ -66,6 +66,11 @@
       "oleh": "Bos (Kantor Visual)",
       "waktu": "2026-12-11T02:17:52Z",
       "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
+    },
+    {
+      "waktu": "2026-12-14T18:25+08:00",
+      "siapa": "Ken",
+      "teks": "Sesi 18.17: tidak diterbitkan malam ini (jadwal kartu Sel 15 Des; versi DNA masih REVISI). Masalah dicatat untuk produksi 15 Des."
     }
   ],
   "terbit": {

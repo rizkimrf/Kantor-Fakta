@@ -1,5 +1,5 @@
 # Peta retensi — Barcode Kasir: Harganya Ternyata Nggak Ada di Garis Itu
-YouTube `r3xDkMBQP8M` · durasi 0:56 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
+YouTube `r3xDkMBQP8M` · durasi 0:56 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -1,5 +1,5 @@
 # Peta retensi — Sinyal penuh, kok internet lemot?
-YouTube `ZNQpBDUn834` · durasi 0:50 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
+YouTube `ZNQpBDUn834` · durasi 0:50 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -16,7 +16,7 @@ Dibanding video YouTube lain sepanjang ini: **di atas rata-rata** (skor 0.74; 0,
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
 | 0:02 | −8.9 poin | Tebe: "Sinyal penuh tapi internet lemot, kok bisa?" |
-| 0:06 | −6.5 poin | Tebe: "Bukan." |
+| 0:06 | −6.6 poin | Tebe: "Bukan." |
 | 0:10 | −3.3 poin | Tebe: "Garis sinyal cuma nunjukin seberapa kuat hape-mu nangkep tawer." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)

@@ -1,5 +1,5 @@
 # Peta retensi — Gunting Sjafruddin: Uang Dipotong Dua, Kanannya Jadi Apa?
-YouTube `l2AuBwu_zD0` · durasi 1:16 · penonton organik · data s.d. 2026-12-10 (dibuat `scripts/peta_retensi.py`)
+YouTube `l2AuBwu_zD0` · durasi 1:16 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -16,7 +16,7 @@ Dibanding video YouTube lain sepanjang ini: **di atas rata-rata** (skor 0.61; 0,
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
 | 0:09 | −8.5 poin | "Pecahan besar dipotong betulan." |
-| 0:11 | −5.4 poin | "Terus, kiri dan kanannya jadi apa?" |
+| 0:11 | −5.3 poin | "Terus, kiri dan kanannya jadi apa?" |
 | 1:11 | −5.1 poin | "Sekarang cek dompetmu..." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)
