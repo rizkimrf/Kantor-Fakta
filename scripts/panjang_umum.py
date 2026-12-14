@@ -50,9 +50,10 @@ def daftar_sprite(kode, ekspresi, lebar=1200):
     """Semua keadaan satu tokoh: ekspresi x (diam, mulut @1, mulut @2, kedip !). Kembali (daftar ekspor, {kunci: file})."""
     fn = GAMBAR_TOKOH[kode]; d, peta = [], {}
     for e in ekspresi:
-        for suf in ("", "@1", "@2", "!"):
+        for suf in ("", "@1", "@2", "!", "@1!", "@2!"):
             k = e + suf; f = f"{kode}_{e}{suf.replace('@', '_m').replace('!', '_k')}.png"
-            d.append((f, f"{fn}('{k}')", lebar, int(lebar * 2.5), ""))
+            # 15 Des QC Dimas: garis lidah merah muda di mulut terbuka terbaca "melet" di close-up -> warna rongga mulut
+            d.append((f, f"{fn}('{k}').replace(/#C8505A/g,'#3A1418')", lebar, int(lebar * 2.5), ""))
             peta[k] = f"gambar/{f}"
     return d, peta
 
@@ -64,15 +65,19 @@ def _bayang(im, r=10, a=200):
 
 
 def tulis(teks_baris, keluar, ukuran=(1920, 200), huruf=56, y=None, warna=(255, 255, 255), aksen=(255, 181, 71),
-          garis=9, rata="tengah", x=None, font=FONT_P, jarak_baris=1.1, chip=None):
+          garis=9, rata="tengah", x=None, font=FONT_P, jarak_baris=1.1, chip=None, kotak=None):
     """Teks bergaris tepi + bayangan lembut. teks_baris: list baris; '*kata*' = warna aksen. chip = (nama, warna_rgb) di atas teks."""
     W, H = ukuran; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(str(font), huruf)
     tinggi = int(huruf * jarak_baris) * len(teks_baris); yy = (H - tinggi) // 2 if y is None else y
+    if kotak:   # latar gelap transparan di belakang teks (kontras kartu bab)
+        lw = max(d.textlength(b.replace("*", ""), font=f) for b in teks_baris)
+        x0 = (W - lw) / 2 if rata == "tengah" else (x or 0)
+        d.rounded_rectangle((x0 - 28, yy - 16, x0 + lw + 28, yy + tinggi + 10), 14, fill=kotak)
     if chip:
-        fc = ImageFont.truetype(str(FONT_P), int(huruf * .5)); nm, wc = chip; tw = d.textlength(nm, font=fc)
-        cx = W / 2 if rata == "tengah" else (x or 0) + tw / 2 + 22
-        d.rounded_rectangle((cx - tw / 2 - 22, yy - huruf * .95, cx + tw / 2 + 22, yy - huruf * .28), 10, fill=wc + (255,), outline=(5, 9, 11, 255), width=4)
-        d.text((cx - tw / 2, yy - huruf * .92), nm, font=fc, fill=(10, 20, 24))
+        fc = ImageFont.truetype(str(FONT_P), int(huruf * .66)); nm, wc = chip; tw = d.textlength(nm, font=fc)
+        cx = W / 2 if rata == "tengah" else (x or 0) + tw / 2 + 26
+        d.rounded_rectangle((cx - tw / 2 - 26, yy - huruf * 1.12, cx + tw / 2 + 26, yy - huruf * .2), 12, fill=wc + (255,), outline=(5, 9, 11, 255), width=5)
+        d.text((cx - tw / 2, yy - huruf * 1.1), nm, font=fc, fill=(10, 20, 24))
     for b in teks_baris:
         bag = [(p.strip("*"), p.startswith("*")) for p in re.split(r"(\*[^*]+\*)", b) if p]
         lw = sum(d.textlength(t, font=f) for t, _ in bag)
@@ -100,17 +105,15 @@ def jadwal_tokoh(ekspresi, bicara, t_awal, t_akhir, mulut=None, seed=3):
         for tt, ee in ekspresi:
             if tt <= t: e = ee
         return e
-    t = t_awal; langkah = 1 / 9; kedip_berikut = t_awal + rnd.uniform(1.2, 2.6); sisa_kedip = 0
+    # 15 Des QC: kedip 2,6-4,8 dtk SELALU (juga saat bicara: keadaan "@1!"), tidak pernah di 1 dtk pertama bidikan
+    t = t_awal; langkah = 1 / 9; kedip_berikut = t_awal + rnd.uniform(1.0, 2.4); sisa_kedip = 0
     while t < t_akhir:
         e = eks_pada(t); ngomong = any(a <= t < b for a, b in bicara)
-        if ngomong:
-            lv = mulut(t) if mulut else rnd.choice((1, 2, 2, 1, 0))
-            k = e + ("" if lv == 0 else f"@{lv}")
-        elif sisa_kedip > 0:
-            k = e + "!"; sisa_kedip -= 1
-        else:
-            k = e
-            if t >= kedip_berikut: k = e + "!"; sisa_kedip = 1; kedip_berikut = t + rnd.uniform(2.6, 4.8)
+        lv = (mulut(t) if mulut else rnd.choice((1, 2, 2, 1, 0))) if ngomong else 0
+        kd = False
+        if sisa_kedip > 0: kd = True; sisa_kedip -= 1
+        elif t >= kedip_berikut: kd = True; sisa_kedip = 1; kedip_berikut = t + rnd.uniform(2.6, 4.6)
+        k = e + ("" if lv == 0 else f"@{lv}") + ("!" if kd else "")
         if not ev or ev[-1][1] != k: ev.append([round(t, 3), k])
         t += langkah
     return ev

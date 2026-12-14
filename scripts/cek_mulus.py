@@ -146,4 +146,4 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(v), "-vf", f"select='no
 print(f"Durasi {D:.1f} dtk · transisi terdeteksi {len(grup)}")
 if masalah:
     print("TIDAK LULUS kemulusan:"); [print(" -", m) for m in masalah[:20]]; sys.exit(1)
-print("LULUS kemulusan. Tetap lihat _kerja/cek_transisi.jpg dan _kerja/cek_zona_aman.jpg (teks & wajah Tebe tidak boleh di area merah).")
+print("LULUS kemulusan. Tetap lihat _kerja/cek_transisi.jpg dan _kerja/cek_zona_aman.jpg (teks & wajah tokoh tidak boleh di area merah).")

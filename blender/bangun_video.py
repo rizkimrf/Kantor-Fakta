@@ -237,6 +237,7 @@ for i, b in enumerate(BID):
     if isinstance(b.get("gambar"), str) and not b.get("lapisan"): b["lapisan"] = [{"file": b["gambar"], "jarak": 10, "isi": "penuh"}]
 
 TIRAI_KUNCI = []          # (frame, alfa) untuk tirai hitam (pudar)
+KILAT_KUNCI = []          # frame kilat
 HUJAN_KUNCI = []          # (frame, kuat)
 for i, b in enumerate(BID):
     f0, f1 = b["_f0"], b["_f1"]; X = i * 400.0; kuat = float(b.get("kuat", 1.0))
@@ -254,6 +255,15 @@ for i, b in enumerate(BID):
         ob.location = (X + W * float(L.get("x", 0)), H * float(L.get("y", 0)), -d + j * 1e-3)
         m, kuat_cahaya, alfa, _ = bahan_gambar(f"m{i:03d}_{j}", img, sat, terang, tint)
         ob.data.materials.append(m); tampil_hanya(ob, f0, f1); cahaya.append(kuat_cahaya)
+        if L.get("ayun"):   # benda tergantung berayun saat dipukul: {"mulai": detik, "derajat": 3, "poros": [fx, fy]}
+            A = L["ayun"]; px, py = A.get("poros", [.5, 0])
+            poros = bpy.data.objects.new(ob.name + "_poros", None); KOL.objects.link(poros)
+            poros.location = (ob.location.x + (px - .5) * w, ob.location.y + (.5 - py) * h, ob.location.z)
+            ob.parent = poros; ob.location = (-(px - .5) * w, -(.5 - py) * h, 0)
+            fa = fr(A["mulai"])
+            for s_ in range(0, int(FPS * 2.6), 2):
+                u = s_ / FPS; poros.rotation_euler = (0, 0, math.radians(A.get("derajat", 3)) * math.exp(-u / .9) * math.sin(2 * math.pi * 1.6 * u))
+                poros.keyframe_insert("rotation_euler", frame=fa + s_)
 
     # gerak kamera (posisi dalam ruang bidikan ini)
     k = b.get("kamera", "napas"); n = f1 - f0
@@ -285,9 +295,9 @@ for i, b in enumerate(BID):
     if b.get("padam") is not None:
         fp = fr(b["padam"])
         for c in cahaya: kunci(c, dasar, fp); kunci(c, dasar * .25, fp + int(FPS * .4)); kunci(c, dasar * .25, max(fp + int(FPS * .4), f1 - 1))
-    for t in b.get("kilat", []):
-        fk = fr(t)
-        for c in cahaya: kunci(c, dasar, fk - 1); kunci(c, dasar * 2.8, fk); kunci(c, dasar * 2.4, fk + 2); kunci(c, dasar, fk + 9)
+    for t in b.get("kilat", []):   # 15 Des QC: kilat = cahaya putih rata seluruh layar (bukan memutihkan lapisan depan saja)
+        fk = fr(t); KILAT_KUNCI.append(fk)
+        for c in cahaya: kunci(c, dasar, fk - 1); kunci(c, dasar * 1.25, fk); kunci(c, dasar, fk + 9)
 
     if b.get("transisi") == "pudar":
         h = int(FPS * .35)
@@ -330,6 +340,12 @@ vk = float(WARNA.get("vinyet", .45))
 img_v = gambar_buatan("vinyet", 192, 108, lambda x, y: (0, 0, 0, min(1, max(0, (math.hypot((x / 191 - .5) * 1.25, (y / 107 - .5)) - .32) * 2.2)) * vk))
 di_depan_kamera("vinyet", .55, img_v)
 
+# kilat: bidang putih di depan kamera, terang rata seluruh layar
+img_k = gambar_buatan("kilat", 4, 4, lambda x, y: (1, 1, 1, 1))
+_, _, alfa_k, _, _ = di_depan_kamera("kilat", .48, img_k, skala=1.2)
+kunci(alfa_k, 0.0, 1)
+for fk in KILAT_KUNCI: kunci(alfa_k, 0.0, fk - 1); kunci(alfa_k, .55, fk); kunci(alfa_k, .3, fk + 2); kunci(alfa_k, 0.0, fk + 9)
+
 # tirai hitam: pudar antar-bidikan + pudar ke hitam di akhir
 img_t = gambar_buatan("tirai", 4, 4, lambda x, y: (0, 0, 0, 1))
 _, _, alfa_t, _, _ = di_depan_kamera("tirai", .5, img_t, skala=1.2)
@@ -346,7 +362,8 @@ for k, o in enumerate(P.get("overlay", [])):
     a, zf = fr(o["mulai"]), fr(o["selesai"]); rentang_tampil(ob, [(a, zf)])
     pd = int(FPS * float(o.get("pudar", 0)))
     if pd:
-        kunci(alfa, 1.0 if o.get("masuk") is False else 0.0, a); kunci(alfa, 1.0, a + pd); kunci(alfa, 1.0, max(a + pd, zf - pd)); kunci(alfa, 0.0, zf)
+        kunci(alfa, 1.0 if o.get("masuk") is False else 0.0, a); kunci(alfa, 1.0, a + pd); kunci(alfa, 1.0, max(a + pd, zf - pd))
+        kunci(alfa, 1.0 if o.get("keluar") is False else 0.0, zf)
 
 # ---------------------------------------------------------------- RAKIT: adegan + subtitle + kartu bab + suara
 se = RAKIT.sequence_editor_create()

@@ -45,41 +45,47 @@
   {
    "file": "../gambar/sub_003.png",
    "mulai": 9.2,
-   "selesai": 11.2,
+   "selesai": 10.1,
    "y": -0.385
   },
   {
    "file": "../gambar/sub_004.png",
-   "mulai": 11.2,
-   "selesai": 13.7,
+   "mulai": 10.1,
+   "selesai": 11.6,
    "y": -0.385
   },
   {
    "file": "../gambar/sub_005.png",
-   "mulai": 13.7,
-   "selesai": 16.2,
+   "mulai": 11.6,
+   "selesai": 13.9,
    "y": -0.385
   },
   {
    "file": "../gambar/sub_006.png",
+   "mulai": 13.9,
+   "selesai": 16.2,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/sub_007.png",
    "mulai": 16.5,
    "selesai": 18.9,
    "y": -0.385
   },
   {
-   "file": "../gambar/sub_007.png",
+   "file": "../gambar/sub_008.png",
    "mulai": 18.9,
    "selesai": 21.0,
    "y": -0.385
   },
   {
-   "file": "../gambar/sub_008.png",
+   "file": "../gambar/sub_009.png",
    "mulai": 21.0,
    "selesai": 22.4,
    "y": -0.385
   },
   {
-   "file": "../gambar/sub_009.png",
+   "file": "../gambar/sub_010.png",
    "mulai": 23.6,
    "selesai": 26.6,
    "y": -0.385
@@ -89,7 +95,7 @@
    "mulai": 8.9,
    "selesai": 11.6,
    "pudar": 0.35,
-   "x": -0.26,
+   "x": -0.215,
    "y": 0.33
   },
   {
@@ -97,7 +103,7 @@
    "mulai": 8.9,
    "selesai": 11.6,
    "pudar": 0.35,
-   "x": -0.26,
+   "x": -0.215,
    "y": 0.265
   },
   {
@@ -111,7 +117,8 @@
    "file": "../gambar/endscreen.png",
    "mulai": 26.8,
    "selesai": 30.0,
-   "pudar": 0.4
+   "pudar": 0.4,
+   "keluar": false
   }
  ],
  "bidikan": [
@@ -120,7 +127,7 @@
    "kamera": "dorong",
    "kuat": 0.9,
    "hujan": 0.8,
-   "ancaman": "sosok tanpa wajah di ujung gang, di bawah lampu",
+   "ancaman": "sosok tinggi tanpa wajah di tengah gang, di bawah lampu",
    "lapisan": [
     {
      "file": "../gambar/gang_langit.png",
@@ -134,11 +141,11 @@
     },
     {
      "file": "../gambar/sosok.png",
-     "jarak": 10.5,
+     "jarak": 9,
      "isi": "asli",
-     "tinggi": 0.15,
-     "x": 0.002,
-     "y": 0.007
+     "tinggi": 0.24,
+     "x": 0,
+     "y": -0.07
     },
     {
      "file": "../gambar/gang_depan.png",
@@ -151,7 +158,7 @@
   {
    "mulai": 3.4,
    "kamera": "guncang",
-   "kuat": 0.8,
+   "kuat": 0.7,
    "kilat": [
     4.1
    ],
@@ -165,7 +172,15 @@
     {
      "file": "../gambar/ken_benda.png",
      "jarak": 6,
-     "isi": "penuh"
+     "isi": "penuh",
+     "ayun": {
+      "mulai": 3.45,
+      "derajat": 4,
+      "poros": [
+       0.49,
+       0
+      ]
+     }
     }
    ],
    "selesai": 6.0
@@ -203,14 +218,20 @@
        "tenang@1": "../gambar/ratih_tenang_m1.png",
        "tenang@2": "../gambar/ratih_tenang_m2.png",
        "tenang!": "../gambar/ratih_tenang_k.png",
+       "tenang@1!": "../gambar/ratih_tenang_m1_k.png",
+       "tenang@2!": "../gambar/ratih_tenang_m2_k.png",
        "senyum": "../gambar/ratih_senyum.png",
        "senyum@1": "../gambar/ratih_senyum_m1.png",
        "senyum@2": "../gambar/ratih_senyum_m2.png",
        "senyum!": "../gambar/ratih_senyum_k.png",
+       "senyum@1!": "../gambar/ratih_senyum_m1_k.png",
+       "senyum@2!": "../gambar/ratih_senyum_m2_k.png",
        "takut": "../gambar/ratih_takut.png",
        "takut@1": "../gambar/ratih_takut_m1.png",
        "takut@2": "../gambar/ratih_takut_m2.png",
-       "takut!": "../gambar/ratih_takut_k.png"
+       "takut!": "../gambar/ratih_takut_k.png",
+       "takut@1!": "../gambar/ratih_takut_m1_k.png",
+       "takut@2!": "../gambar/ratih_takut_m2_k.png"
       },
       "jadwal": [
        [
@@ -226,83 +247,63 @@
         "senyum"
        ],
        [
-        9.822,
-        "senyum@1"
-       ],
-       [
         9.933,
-        "senyum"
-       ],
-       [
-        10.044,
-        "senyum@1"
+        "senyum!"
        ],
        [
         10.156,
         "senyum"
        ],
        [
-        10.267,
+        10.378,
         "senyum@1"
        ],
        [
         10.489,
-        "senyum@2"
-       ],
-       [
-        10.6,
         "senyum"
        ],
        [
-        10.711,
+        10.6,
+        "senyum@1"
+       ],
+       [
+        10.822,
         "senyum@2"
        ],
        [
         10.933,
-        "senyum!"
-       ],
-       [
-        11.156,
         "senyum"
        ],
        [
+        11.044,
+        "senyum@2"
+       ],
+       [
         11.267,
-        "tenang"
-       ],
-       [
-        11.378,
-        "tenang@1"
-       ],
-       [
-        11.489,
-        "tenang"
+        "senyum"
        ],
        [
         11.711,
         "tenang@1"
        ],
        [
-        11.933,
-        "tenang@2"
-       ],
-       [
-        12.267,
+        11.822,
         "tenang"
        ],
        [
-        12.378,
+        12.044,
         "tenang@1"
        ],
        [
-        12.711,
+        12.267,
         "tenang@2"
        ],
        [
-        12.822,
+        12.6,
         "tenang"
        ],
        [
-        12.933,
+        12.711,
         "tenang@1"
        ],
        [
@@ -311,50 +312,54 @@
        ],
        [
         13.156,
-        "tenang@1"
-       ],
-       [
-        13.267,
-        "tenang@2"
-       ],
-       [
-        13.378,
         "tenang"
        ],
        [
-        13.822,
+        13.267,
         "tenang@1"
        ],
        [
-        13.933,
+        13.378,
+        "tenang@2"
+       ],
+       [
+        13.489,
+        "tenang@1!"
+       ],
+       [
+        13.6,
+        "tenang!"
+       ],
+       [
+        13.711,
         "tenang"
        ],
        [
         14.044,
-        "tenang@1"
-       ],
-       [
-        14.378,
-        "tenang"
-       ],
-       [
-        14.489,
-        "tenang@1"
-       ],
-       [
-        14.6,
         "tenang@2"
        ],
        [
+        14.156,
+        "tenang@1"
+       ],
+       [
+        14.267,
+        "tenang"
+       ],
+       [
+        14.378,
+        "tenang@1"
+       ],
+       [
         14.711,
-        "takut@2"
+        "takut"
        ],
        [
         14.822,
         "takut@1"
        ],
        [
-        15.044,
+        14.933,
         "takut@2"
        ],
        [
@@ -362,7 +367,7 @@
         "takut@1"
        ],
        [
-        15.267,
+        15.378,
         "takut@2"
        ],
        [
@@ -374,19 +379,11 @@
         "takut@2"
        ],
        [
-        15.711,
+        15.822,
         "takut@1"
        ],
        [
-        15.822,
-        "takut"
-       ],
-       [
         15.933,
-        "takut!"
-       ],
-       [
-        16.156,
         "takut"
        ]
       ]
@@ -423,14 +420,20 @@
        "tenang@1": "../gambar/tamu_tua_tenang_m1.png",
        "tenang@2": "../gambar/tamu_tua_tenang_m2.png",
        "tenang!": "../gambar/tamu_tua_tenang_k.png",
+       "tenang@1!": "../gambar/tamu_tua_tenang_m1_k.png",
+       "tenang@2!": "../gambar/tamu_tua_tenang_m2_k.png",
        "takut": "../gambar/tamu_tua_takut.png",
        "takut@1": "../gambar/tamu_tua_takut_m1.png",
        "takut@2": "../gambar/tamu_tua_takut_m2.png",
        "takut!": "../gambar/tamu_tua_takut_k.png",
+       "takut@1!": "../gambar/tamu_tua_takut_m1_k.png",
+       "takut@2!": "../gambar/tamu_tua_takut_m2_k.png",
        "kaget": "../gambar/tamu_tua_kaget.png",
        "kaget@1": "../gambar/tamu_tua_kaget_m1.png",
        "kaget@2": "../gambar/tamu_tua_kaget_m2.png",
-       "kaget!": "../gambar/tamu_tua_kaget_k.png"
+       "kaget!": "../gambar/tamu_tua_kaget_k.png",
+       "kaget@1!": "../gambar/tamu_tua_kaget_m1_k.png",
+       "kaget@2!": "../gambar/tamu_tua_kaget_m2_k.png"
       },
       "jadwal": [
        [
@@ -487,11 +490,7 @@
        ],
        [
         18.089,
-        "tenang@1"
-       ],
-       [
-        18.2,
-        "tenang"
+        "tenang@1!"
        ],
        [
         18.311,
@@ -507,10 +506,6 @@
        ],
        [
         18.644,
-        "tenang!"
-       ],
-       [
-        18.867,
         "tenang"
        ],
        [
@@ -574,88 +569,12 @@
         "takut@2"
        ],
        [
+        21.867,
+        "takut@2!"
+       ],
+       [
         22.089,
         "takut"
-       ],
-       [
-        22.2,
-        "takut!"
-       ],
-       [
-        22.422,
-        "takut"
-       ],
-       [
-        23.644,
-        "kaget"
-       ],
-       [
-        23.756,
-        "kaget@1"
-       ],
-       [
-        23.867,
-        "kaget@2"
-       ],
-       [
-        23.978,
-        "kaget@1"
-       ],
-       [
-        24.089,
-        "kaget@2"
-       ],
-       [
-        24.2,
-        "kaget@1"
-       ],
-       [
-        24.311,
-        "kaget@2"
-       ],
-       [
-        24.644,
-        "kaget@1"
-       ],
-       [
-        24.756,
-        "kaget@2"
-       ],
-       [
-        24.978,
-        "kaget"
-       ],
-       [
-        25.2,
-        "kaget@1"
-       ],
-       [
-        25.311,
-        "kaget"
-       ],
-       [
-        25.422,
-        "kaget@2"
-       ],
-       [
-        25.533,
-        "kaget@1"
-       ],
-       [
-        25.644,
-        "kaget@2"
-       ],
-       [
-        25.978,
-        "kaget@1"
-       ],
-       [
-        26.089,
-        "kaget@2"
-       ],
-       [
-        26.311,
-        "kaget"
        ]
       ]
      },
@@ -674,7 +593,8 @@
   },
   {
    "mulai": 22.4,
-   "kamera": "diam",
+   "kamera": "tarik",
+   "kuat": 0.35,
    "terang": 0.8,
    "hujan": 0.4,
    "lapisan": [
@@ -690,246 +610,32 @@
        "tenang@1": "../gambar/tamu_tua_tenang_m1.png",
        "tenang@2": "../gambar/tamu_tua_tenang_m2.png",
        "tenang!": "../gambar/tamu_tua_tenang_k.png",
+       "tenang@1!": "../gambar/tamu_tua_tenang_m1_k.png",
+       "tenang@2!": "../gambar/tamu_tua_tenang_m2_k.png",
        "takut": "../gambar/tamu_tua_takut.png",
        "takut@1": "../gambar/tamu_tua_takut_m1.png",
        "takut@2": "../gambar/tamu_tua_takut_m2.png",
        "takut!": "../gambar/tamu_tua_takut_k.png",
+       "takut@1!": "../gambar/tamu_tua_takut_m1_k.png",
+       "takut@2!": "../gambar/tamu_tua_takut_m2_k.png",
        "kaget": "../gambar/tamu_tua_kaget.png",
        "kaget@1": "../gambar/tamu_tua_kaget_m1.png",
        "kaget@2": "../gambar/tamu_tua_kaget_m2.png",
-       "kaget!": "../gambar/tamu_tua_kaget_k.png"
+       "kaget!": "../gambar/tamu_tua_kaget_k.png",
+       "kaget@1!": "../gambar/tamu_tua_kaget_m1_k.png",
+       "kaget@2!": "../gambar/tamu_tua_kaget_m2_k.png"
       },
       "jadwal": [
        [
-        16.2,
-        "tenang"
-       ],
-       [
-        16.644,
-        "tenang@2"
-       ],
-       [
-        16.756,
-        "tenang"
-       ],
-       [
-        16.867,
-        "tenang@1"
-       ],
-       [
-        17.089,
-        "tenang@2"
-       ],
-       [
-        17.2,
-        "tenang@1"
-       ],
-       [
-        17.311,
-        "tenang@2"
-       ],
-       [
-        17.422,
-        "tenang@1"
-       ],
-       [
-        17.533,
-        "tenang@2"
-       ],
-       [
-        17.644,
-        "tenang@1"
-       ],
-       [
-        17.756,
-        "tenang@2"
-       ],
-       [
-        17.867,
-        "tenang@1"
-       ],
-       [
-        17.978,
-        "tenang"
-       ],
-       [
-        18.089,
-        "tenang@1"
-       ],
-       [
-        18.2,
-        "tenang"
-       ],
-       [
-        18.311,
-        "tenang@2"
-       ],
-       [
-        18.422,
-        "tenang@1"
-       ],
-       [
-        18.533,
-        "tenang@2"
-       ],
-       [
-        18.644,
-        "tenang!"
-       ],
-       [
-        18.867,
-        "tenang"
-       ],
-       [
-        19.089,
-        "tenang@2"
-       ],
-       [
-        19.2,
-        "tenang@1"
-       ],
-       [
-        19.311,
-        "tenang@2"
-       ],
-       [
-        19.422,
-        "tenang@1"
-       ],
-       [
-        19.533,
-        "tenang@2"
-       ],
-       [
-        19.644,
-        "tenang"
-       ],
-       [
-        19.867,
-        "tenang@1"
-       ],
-       [
-        19.978,
-        "tenang@2"
-       ],
-       [
-        20.2,
-        "tenang@1"
-       ],
-       [
-        20.311,
-        "takut@1"
-       ],
-       [
-        20.422,
-        "takut@2"
-       ],
-       [
-        20.756,
+        22.4,
         "takut"
-       ],
-       [
-        21.2,
-        "takut@2"
-       ],
-       [
-        21.644,
-        "takut"
-       ],
-       [
-        21.756,
-        "takut@2"
-       ],
-       [
-        22.089,
-        "takut"
-       ],
-       [
-        22.2,
-        "takut!"
-       ],
-       [
-        22.422,
-        "takut"
-       ],
-       [
-        23.644,
-        "kaget"
-       ],
-       [
-        23.756,
-        "kaget@1"
-       ],
-       [
-        23.867,
-        "kaget@2"
-       ],
-       [
-        23.978,
-        "kaget@1"
-       ],
-       [
-        24.089,
-        "kaget@2"
-       ],
-       [
-        24.2,
-        "kaget@1"
-       ],
-       [
-        24.311,
-        "kaget@2"
-       ],
-       [
-        24.644,
-        "kaget@1"
-       ],
-       [
-        24.756,
-        "kaget@2"
-       ],
-       [
-        24.978,
-        "kaget"
-       ],
-       [
-        25.2,
-        "kaget@1"
-       ],
-       [
-        25.311,
-        "kaget"
-       ],
-       [
-        25.422,
-        "kaget@2"
-       ],
-       [
-        25.533,
-        "kaget@1"
-       ],
-       [
-        25.644,
-        "kaget@2"
-       ],
-       [
-        25.978,
-        "kaget@1"
-       ],
-       [
-        26.089,
-        "kaget@2"
-       ],
-       [
-        26.311,
-        "kaget"
        ]
       ]
      },
      "jarak": 6,
-     "tinggi": 2.1,
-     "x": 0.02,
-     "y": -0.62
+     "tinggi": 1.6,
+     "x": -0.12,
+     "y": -0.38
     }
    ],
    "selesai": 23.6
@@ -943,6 +649,7 @@
    ],
    "padam": 25.6,
    "hujan": 0.4,
+   "terang": 0.85,
    "lapisan": [
     {
      "file": "../gambar/teras_gelap.png",
@@ -956,246 +663,113 @@
        "tenang@1": "../gambar/tamu_tua_tenang_m1.png",
        "tenang@2": "../gambar/tamu_tua_tenang_m2.png",
        "tenang!": "../gambar/tamu_tua_tenang_k.png",
+       "tenang@1!": "../gambar/tamu_tua_tenang_m1_k.png",
+       "tenang@2!": "../gambar/tamu_tua_tenang_m2_k.png",
        "takut": "../gambar/tamu_tua_takut.png",
        "takut@1": "../gambar/tamu_tua_takut_m1.png",
        "takut@2": "../gambar/tamu_tua_takut_m2.png",
        "takut!": "../gambar/tamu_tua_takut_k.png",
+       "takut@1!": "../gambar/tamu_tua_takut_m1_k.png",
+       "takut@2!": "../gambar/tamu_tua_takut_m2_k.png",
        "kaget": "../gambar/tamu_tua_kaget.png",
        "kaget@1": "../gambar/tamu_tua_kaget_m1.png",
        "kaget@2": "../gambar/tamu_tua_kaget_m2.png",
-       "kaget!": "../gambar/tamu_tua_kaget_k.png"
+       "kaget!": "../gambar/tamu_tua_kaget_k.png",
+       "kaget@1!": "../gambar/tamu_tua_kaget_m1_k.png",
+       "kaget@2!": "../gambar/tamu_tua_kaget_m2_k.png"
       },
       "jadwal": [
        [
-        16.2,
-        "tenang"
+        23.6,
+        "kaget"
        ],
        [
-        16.644,
-        "tenang@2"
+        23.711,
+        "kaget@2"
        ],
        [
-        16.756,
-        "tenang"
+        23.822,
+        "kaget@1"
        ],
        [
-        16.867,
-        "tenang@1"
+        24.156,
+        "kaget"
        ],
        [
-        17.089,
-        "tenang@2"
+        24.267,
+        "kaget@1"
        ],
        [
-        17.2,
-        "tenang@1"
+        24.378,
+        "kaget@2"
        ],
        [
-        17.311,
-        "tenang@2"
+        24.489,
+        "kaget"
        ],
        [
-        17.422,
-        "tenang@1"
+        24.6,
+        "kaget@1"
        ],
        [
-        17.533,
-        "tenang@2"
+        24.711,
+        "kaget"
        ],
        [
-        17.644,
-        "tenang@1"
+        24.822,
+        "kaget@2"
        ],
        [
-        17.756,
-        "tenang@2"
+        24.933,
+        "kaget@1"
        ],
        [
-        17.867,
-        "tenang@1"
-       ],
-       [
-        17.978,
-        "tenang"
-       ],
-       [
-        18.089,
-        "tenang@1"
-       ],
-       [
-        18.2,
-        "tenang"
-       ],
-       [
-        18.311,
-        "tenang@2"
-       ],
-       [
-        18.422,
-        "tenang@1"
-       ],
-       [
-        18.533,
-        "tenang@2"
-       ],
-       [
-        18.644,
-        "tenang!"
-       ],
-       [
-        18.867,
-        "tenang"
-       ],
-       [
-        19.089,
-        "tenang@2"
-       ],
-       [
-        19.2,
-        "tenang@1"
-       ],
-       [
-        19.311,
-        "tenang@2"
-       ],
-       [
-        19.422,
-        "tenang@1"
-       ],
-       [
-        19.533,
-        "tenang@2"
-       ],
-       [
-        19.644,
-        "tenang"
-       ],
-       [
-        19.867,
-        "tenang@1"
-       ],
-       [
-        19.978,
-        "tenang@2"
-       ],
-       [
-        20.2,
-        "tenang@1"
-       ],
-       [
-        20.311,
+        25.044,
         "takut@1"
        ],
        [
-        20.422,
+        25.156,
+        "takut@1!"
+       ],
+       [
+        25.267,
+        "takut@2!"
+       ],
+       [
+        25.378,
+        "takut@1"
+       ],
+       [
+        25.489,
+        "takut"
+       ],
+       [
+        25.6,
+        "takut@1"
+       ],
+       [
+        25.822,
+        "takut"
+       ],
+       [
+        25.933,
+        "takut@1"
+       ],
+       [
+        26.044,
         "takut@2"
        ],
        [
-        20.756,
+        26.156,
         "takut"
-       ],
-       [
-        21.2,
-        "takut@2"
-       ],
-       [
-        21.644,
-        "takut"
-       ],
-       [
-        21.756,
-        "takut@2"
-       ],
-       [
-        22.089,
-        "takut"
-       ],
-       [
-        22.2,
-        "takut!"
-       ],
-       [
-        22.422,
-        "takut"
-       ],
-       [
-        23.644,
-        "kaget"
-       ],
-       [
-        23.756,
-        "kaget@1"
-       ],
-       [
-        23.867,
-        "kaget@2"
-       ],
-       [
-        23.978,
-        "kaget@1"
-       ],
-       [
-        24.089,
-        "kaget@2"
-       ],
-       [
-        24.2,
-        "kaget@1"
-       ],
-       [
-        24.311,
-        "kaget@2"
-       ],
-       [
-        24.644,
-        "kaget@1"
-       ],
-       [
-        24.756,
-        "kaget@2"
-       ],
-       [
-        24.978,
-        "kaget"
-       ],
-       [
-        25.2,
-        "kaget@1"
-       ],
-       [
-        25.311,
-        "kaget"
-       ],
-       [
-        25.422,
-        "kaget@2"
-       ],
-       [
-        25.533,
-        "kaget@1"
-       ],
-       [
-        25.644,
-        "kaget@2"
-       ],
-       [
-        25.978,
-        "kaget@1"
-       ],
-       [
-        26.089,
-        "kaget@2"
-       ],
-       [
-        26.311,
-        "kaget"
        ]
       ]
      },
      "jarak": 6,
-     "tinggi": 2.8,
-     "x": 0.02,
-     "y": -0.98
+     "tinggi": 3.6,
+     "x": 0.06,
+     "y": -1.33,
+     "napas": false
     }
    ],
    "selesai": 26.6

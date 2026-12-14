@@ -29,8 +29,7 @@
     <path d="M1180 200 Q1300 120 1420 190 Q1520 140 1640 210 Q1760 180 1820 240 L1180 250 Z" fill="#10262E" opacity=".9"/>
     <path d="M100 160 Q260 90 420 150 Q560 110 700 170 L100 190 Z" fill="#10262E" opacity=".8"/>
     <path d="M0 640 L0 560 L140 560 L180 520 L300 520 L340 560 L520 560 L560 500 L700 500 L740 560 L900 570 L960 540 L1020 570 L1200 560 L1240 510 L1380 510 L1420 560 L1600 560 L1640 520 L1780 520 L1820 560 L1920 560 L1920 640 Z" fill="#0C1B22"/>
-    ${kelapa(250, 560, .9)}${kelapa(1650, 560, 1.05)}${kelapa(1100, 570, .7)}
-    ${hujanGaris(90, 0, 1920, 0, 600, .14)}`, 1920, 1080,
+    ${kelapa(250, 560, .9)}${kelapa(1650, 560, 1.05)}${kelapa(1100, 570, .7)}`, 1920, 1080,
     `<linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#081820"/><stop offset=".6" stop-color="#16384A"/><stop offset="1" stop-color="#1D4556"/></linearGradient>`);
 
   S.gang_rumah = () => {
@@ -82,9 +81,9 @@
   S.ken_latar = () => svg(`
     ${papan(-10, -10, 1940, 1100, "#33251A", "#1E150E", 16)}
     <rect x="-10" y="80" width="1940" height="70" fill="#5A4030" ${g(8)}/>
-    <g transform="translate(330 330) rotate(-3)"><rect x="-160" y="-50" width="320" height="100" rx="8" fill="#D8C69A" ${g(7)}/><text x="0" y="16" text-anchor="middle" font-family="P" font-size="44" fill="${K}">POS RONDA</text><text x="0" y="40" text-anchor="middle" font-family="P" font-size="20" fill="#5A4030">RT 03</text></g>
+    <g transform="translate(470 380) rotate(-3)"><rect x="-160" y="-50" width="320" height="100" rx="8" fill="#D8C69A" ${g(7)}/><text x="0" y="16" text-anchor="middle" font-family="P" font-size="44" fill="${K}">POS RONDA</text><text x="0" y="40" text-anchor="middle" font-family="P" font-size="20" fill="#5A4030">RT 03</text></g>
     <rect width="1920" height="1080" fill="url(#rr)"/>
-    <rect x="1560" y="150" width="360" height="930" fill="#0A1A20"/>${hujanGaris(40, 1560, 1920, 150, 1050, .3)}`, 1920, 1080,
+    <rect x="1560" y="150" width="360" height="930" fill="#0A1A20"/>`, 1920, 1080,
     `<radialGradient id="rr" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="rgba(255,170,80,.18)"/><stop offset=".6" stop-color="rgba(8,14,18,.25)"/><stop offset="1" stop-color="rgba(4,9,12,.8)"/></radialGradient>`);
   S.ken_benda = () => svg(`
     ${kentongan(940, 300, 1.45)}
@@ -110,7 +109,6 @@
     <rect x="1250" y="120" width="560" height="520" rx="10" fill="#0B2229" ${g(14)}/>
     ${[...Array(14)].map(() => `<rect x="${1280 + rnd() * 500}" y="${420 + rnd() * 160}" width="${6 + rnd() * 8}" height="${6 + rnd() * 8}" fill="#E8913A" opacity="${.5 + rnd() * .5}"/>`).join("")}
     <path d="M1250 470 L1400 430 L1520 455 L1650 420 L1810 450 L1810 640 L1250 640 Z" fill="#081A20"/>
-    ${hujanGaris(70, 1255, 1805, 125, 630, .32)}
     <path d="M1530 120 V640 M1250 380 H1810" stroke="${K}" stroke-width="12"/>
     <rect x="90" y="800" width="560" height="24" fill="#5A4030" ${g(6)}/>
     <g transform="translate(160 700)" ${g(7)}><rect width="190" height="100" rx="14" fill="#7A5A2A"/><circle cx="55" cy="50" r="30" fill="#3A2A1E"/><rect x="105" y="25" width="65" height="20" rx="4" fill="#EDE6D6"/></g>
@@ -133,8 +131,6 @@
     <g ${g(9)}><rect x="760" y="260" width="300" height="560" fill="#3A2A1E"/><rect x="790" y="290" width="240" height="500" fill="#2E2118"/><circle cx="1000" cy="560" r="12" fill="#C9A24A"/></g>
     <g ${g(9)}><rect x="1260" y="300" width="420" height="300" fill="#2E2118"/><path d="M1470 300 V600" /><path d="M1280 340 H1450 M1280 400 H1450 M1280 460 H1450 M1280 520 H1450 M1490 340 H1660 M1490 400 H1660 M1490 460 H1660 M1490 520 H1660" stroke="#1E150E" stroke-width="6"/></g>
     <path d="M560 160 L1940 120 L1940 40 L520 90 Z" fill="#3A4650" ${g(9)}/>
-    ${hujanGaris(60, 520, 1920, 160, 1040, .3)}
-    ${[...Array(26)].map((_, i) => `<path d="M${560 + i * 54} 165 v${40 + rnd() * 70}" stroke="rgba(200,225,235,.45)" stroke-width="3"/>`).join("")}
     <path d="M520 940 L1940 940 L1940 1080 L380 1080 Z" fill="#5A4030" ${g(8)}/>${[...Array(8)].map((_, i) => `<path d="M${470 + i * 200} 1080 L${620 + i * 170} 940" stroke="#3A2A1E" stroke-width="5"/>`).join("")}
     <g transform="translate(1180 210)" ${g(6)}><path d="M0 -60 V0" fill="none"/><rect x="-28" y="0" width="56" height="80" rx="10" fill="rgba(255,190,110,.9)"/><rect x="-36" y="-8" width="72" height="14" rx="4" fill="#3A2A1E"/><rect x="-36" y="78" width="72" height="16" rx="4" fill="#3A2A1E"/></g>
     <circle cx="1180" cy="260" r="420" fill="url(#lt)"/>
@@ -154,7 +150,10 @@
     <rect x="950" y="300" width="720" height="405" rx="18" fill="rgba(255,255,255,.05)" stroke="rgba(237,230,214,.75)" stroke-width="5" stroke-dasharray="18 12"/>
     <text x="510" y="760" text-anchor="middle" font-family="P" font-size="34" fill="#FFB547">Kasus berikutnya</text>
     <text x="1310" y="760" text-anchor="middle" font-family="P" font-size="34" fill="#FFB547">Pilihan Warga</text>
-    <text x="960" y="920" text-anchor="middle" font-family="L" font-weight="700" font-size="44" fill="#EDE6D6">Warga Yang Belum Tidur, radionya jangan dimatikan dulu.</text>`);
+    <circle cx="1560" cy="860" r="100" fill="rgba(255,255,255,.05)" stroke="rgba(237,230,214,.75)" stroke-width="5" stroke-dasharray="14 10"/>
+    <text x="1560" y="1000" text-anchor="middle" font-family="P" font-size="30" fill="#FFB547">Langganan</text>
+    <text x="150" y="880" font-family="P" font-size="40" fill="#EDE6D6">Warga Yang Belum Tidur,</text>
+    <text x="150" y="935" font-family="P" font-size="40" fill="#EDE6D6">radionya jangan dimatikan dulu.</text>`);
 
   root.SET_PANJANG = S;
 })(typeof window !== "undefined" ? window : globalThis);

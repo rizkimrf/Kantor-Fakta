@@ -117,9 +117,21 @@ class Suasana:
 
     # ---------- kejadian ----------
     def derit(self, t0, g):
-        n = int(.9 * SR); x = np.arange(n) / SR; f = 300 + 120 * np.sin(2 * np.pi * 1.4 * x)
-        c = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (.5 + .5 * np.abs(np.sin(2 * np.pi * 11 * x)))
-        self._taruh(self.fx, self._norm(self._bp(c, 250, 1800)) * np.hanning(n) * g, t0, pan=self.r.uniform(-.8, .8))
+        """Derit kayu realistis (Bos 15 Des: derit lama bernada 'ooeeneet' terdengar konyol): gesekan stick-slip berbutir
+        22-52 kali/dtk, disaring 220-1100 Hz, tanpa nada siul/vibrato."""
+        n = int(.75 * SR); x = np.arange(n) / SR
+        laju = 22 + 30 * np.sin(np.pi * x / .75); fase = np.cumsum(laju) / SR
+        pulsa = (np.diff(np.floor(fase), prepend=0) > 0) * (.6 + .4 * self.r.random(n))
+        exc = np.convolve(pulsa, np.exp(-np.arange(int(.004 * SR)) / (.0012 * SR)), "same") + .04 * self._nz(n)
+        c = self._bp(exc, 220, 1100)
+        self._taruh(self.fx, self._norm(c) * np.hanning(n) * g, t0, pan=self.r.uniform(-.8, .8))
+
+    def langkah(self, t0, n=4, jarak=.52, g=.35, pan=.3):
+        """Langkah kaki di lantai papan: dentum rendah pendek + gesek, serangan 12 ms."""
+        for j in range(n):
+            m = int(.22 * SR); x = np.arange(m) / SR; ser = np.clip(x / .012, 0, 1)
+            s = (self._lp(self._nz(m), 380) * np.exp(-x / .04) + .6 * np.sin(2 * np.pi * 85 * x) * np.exp(-x / .055)) * ser
+            self._taruh(self.fx, self._norm(s) * g * (.85 + .3 * self.r.random()), t0 + j * jarak, pan=pan)
 
     def guntur(self, t0, g):
         n = int(3.5 * SR); x = np.arange(n) / SR
