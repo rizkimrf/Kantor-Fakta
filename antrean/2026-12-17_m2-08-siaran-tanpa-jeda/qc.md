@@ -1,3 +1,17 @@
+KEPUTUSAN: REVISI
+SHA256: bea28873db35a3c84966211be9d14bac1cc3106a7fd5c649a102ffa41e7a8c12 (render susun ulang DNA 14 Des; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · fiksi Pendengar Terakhir II 8/9; isi, suara & fakta tidak berubah dari QC lama
+**Bukti (dijalankan Dimas sendiri, 14 Des):** cek_mulus **TIDAK LULUS: gerak tersendat (frame dobel) di 4,50 dtk** (73,9 dtk, 30 transisi; juga tercatat di _kerja/susun_log.txt, tetapi render tetap ditandai "selesai v2") · cek_standar --suntingan LULUS (S1 SARAN, S2 ok, S4 radiodial tajam, S5 1,0, S6, S12 3 hantaman, S13 42 bidikan zoom 26%/potong keras 98%, C5, D1 73,9, D2 1,72) · cek_video LULUS · sampul.py LULUS (C1 3 kata, C3 38,3, C4 33,8, C6 91,8, C5).
+**Naskah baru vs e712ed1:** dua baris lama DIBUANG: 12 Nek Ijah "Yang di kaca itu bukan Nenek yang berdiri. Itu Nenek yang masih mendengarkan." dan 14 Ratih "Suara yang menjawab Laila di rekaman tujuh tahun lalu... itu suaranya sendiri." Keduanya adalah pembayaran utang kanon (data/easter_egg.json kanon_v2 13 Des; syarat QC Dimas "II 8–9 wajib menjelaskan" kaca foto 1979 & rekaman 2019) dan TIDAK ada di naskah M2-09. Tanpa itu, misteri kaca foto (II-E05) dan rekaman 2019 (Musim 1) tidak pernah terjawab; review.md no. 7 Ken masih mengklaim jawaban kanon ada. Urutan sisa logis, puncak tidak bocor di kalimat 1.
+**Sampul:** dial radio kuning merah dengan siluet kuncir + "TINGGAL SATU NAMA" — ada di video, jujur, tidak menunjuk A1–A5. Teks = kalimat terakhir video (penggoda akhir, bukan jawaban); boleh, catat sebagai pilihan Bos. Judul "Radio studio membacakan nama penyiar yang hilang" (48 huruf) jujur, tidak mengulang kata sampul.
+**Temuan wajib (Ken/Kiki, 0 kredit):**
+1. Kembalikan baris lama 12 (sesudah "Wiryo itu kakakku…", ±52 dtk) dan baris lama 14 (sesudah PENELEPON "Laila.", ±58 dtk) — suara sudah ada. Durasi ±82 dtk, masih ≤ 90.
+2. 4,3–4,7 dtk (bidikan kentongan teras masuk/radio bergetar): perbaiki frame dobel (gerak bidikan/potongan di sambungan), render ulang sampai cek_mulus LULUS.
+**Catatan:** Upik tersenyum mata tertutup (±28 dtk, "masih samar dari radio") — tidak menakutkan; pertimbangkan wajah takut/siluet. Periksa bug eks pecah_bidikan.
+**Rubrik no. 5:** Ratih 106/127 kata = 83%, ada Penelepon & Nek Ijah — PENGECUALIAN, keputusan Bos.
+
+## Riwayat QC versi lama (e712ed1)
+
 KEPUTUSAN: PASS
 SHA256: d884edf83a583e133e0bf03b12b85ba8784c7c3dc25e54ab78d0ecc57fa9e579 (render 13 Des + koreksi loudness Ken; render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 24 hari) · QC Dimas 13 Des 2026 · fiksi Pendengar Terakhir II 8/9, tanpa klaim fakta

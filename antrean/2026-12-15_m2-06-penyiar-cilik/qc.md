@@ -1,3 +1,17 @@
+KEPUTUSAN: REVISI
+SHA256: a4d3d9ca3d2d5d2518fdca63167aa1adab1b834ba302917904437cea5b19f75a (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** **cek_mulus TIDAK LULUS: 8× "gerak tersendat (frame dobel)" di 10,10 · 10,37 · 12,10 · 14,10 · 16,10 · 16,60 · 17,87 · 18,10 dtk** (77,1 dtk, 28 transisi) · cek_standar --suntingan LULUS (S1 SARAN suara asli, S2 ok, S4 saklar tajam, S5 1,0, S6, S12 1 hantaman, S13 44 bidikan zoom 16%/diam 2/potong keras 98%/noir, C5, D1 77,1, D2 1,84) · cek_video LULUS · sampul.py LULUS (C1 4 kata, C2 y 1000–1334, C3 37,0, C4 29,1, C6 80,4, C5); thumbnail identik byte.
+**Naskah vs e712ed1:** "Saklar sudah mati. Tapi jarumnya tetap di 101,3" dipindah ke kalimat 1 (keanehan + angka, dipahami tanpa video lain); selingan lucu Upik "Tes, tes!" dibuang (benar untuk tanjakan); perkenalan Ratih dipersingkat. Logika utuh ("Dodi cabut kabel" → "radio tetap memutar"); jawaban kanon "Laila menggantikan kamu" ada dan tidak bocor di kalimat 1.
+**Sampul/judul:** panel pemancar saklar MATI + jarum ±101 + "SAKLAR MATI, MASIH SIARAN" — ada di video 0–4 dtk, jujur. Judul "Di jadwal siaran besok tertulis nama Upik" (41 huruf) jujur.
+**Temuan wajib (Kiki/Ken, 0 kredit):**
+1. 9,4–18,6 dtk (bidikan `hpgrup` "HP Dodi bergetar… belum bilang ke siapa-siapa", gerak tarik/diam): frame dobel berpola tiap 2 dtk (x,10) = sambungan potongan pecah_bidikan. Jangan memecah bidikan `diam`/gerak sangat pelan, atau sambung gerak potongan secara kontinu; render ulang, cek_mulus harus LULUS.
+2. 66,6–69,5 dtk ("Lalu Nek Ijah menoleh padaku", hening sebelum puncak): Nek Ijah tersenyum, mata terpejam. Penyebab: `linimasa.json` baris 13 `nekdekat` berisi `eks {"ratih": "takut"}` (kunci salah) → ganti `{"nek": "takut"}`. Bukan bug pewarisan pecah_bidikan, tetapi akibatnya sama.
+**Catatan (tidak menghalangi):** 1,5–4 dtk judul pembuka menutupi angka skala jarum "101,3" — kejanggalan inti; geser panel turun atau kecilkan judul (Kiki). Judul memakai kata "siaran" yang juga ada di sampul (pengulangan ringan).
+**Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 109/142 = 77%, ada Upik & Nek Ijah kata — PENGECUALIAN keputusan Bos (bukan cacat render).
+
+## Riwayat QC
+
 KEPUTUSAN: PASS
 SHA256: 34996c42e6c108d4ce83f87acb7a198f25caf743936e868f7e310ee51dc249ba (render ulang 12 Des 12.05; render ulang lagi = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 23 hari) · QC ulang Dimas 12 Des 2026 · fiksi Pendengar Terakhir II 6/9, tanpa klaim fakta

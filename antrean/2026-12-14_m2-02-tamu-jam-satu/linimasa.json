@@ -60,7 +60,17 @@
     2,
     9
    ],
-   "potong": [],
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "noseri",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.65
+    }
+   ],
    "gerak": "tajam",
    "ancaman": "dua pelat nomor seri kembar 790113, angkanya memerah",
    "tr": 0,
@@ -94,8 +104,20 @@
    ],
    "potong": [
     {
+     "kata": 3,
+     "adegan": "pintu",
+     "gerak": "geser",
+     "tegang": 0.35
+    },
+    {
      "kata": 5,
      "adegan": "tamubelakang"
+    },
+    {
+     "kata": 9,
+     "adegan": "tamubelakang",
+     "gerak": "tajam",
+     "tegang": 0.35
     }
    ],
    "gerak": "tarik",
@@ -112,7 +134,21 @@
     5
    ],
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "tamutangan",
+     "gerak": "geser",
+     "tegang": 0.45
+    },
+    {
+     "kata": 8,
+     "adegan": "tamutangan",
+     "gerak": "tajam",
+     "tegang": 0.45
+    }
+   ]
   },
   {
    "adegan": "upikstudio",
@@ -131,6 +167,15 @@
      "kata": 3,
      "adegan": "duaradio",
      "gerak": "dorong"
+    },
+    {
+     "kata": 8,
+     "adegan": "duaradio",
+     "gerak": "geser",
+     "eks": {
+      "upik": "kaget"
+     },
+     "tegang": 0.5
     }
    ],
    "jeda": 0.3
@@ -144,7 +189,21 @@
     8
    ],
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "tamubelakang",
+     "gerak": "tajam",
+     "tegang": 0.45
+    },
+    {
+     "kata": 7,
+     "adegan": "tamubelakang",
+     "gerak": "tajam",
+     "tegang": 0.45
+    }
+   ]
   },
   {
    "adegan": "ratih",
@@ -157,6 +216,15 @@
     9
    ],
    "potong": [
+    {
+     "kata": 3,
+     "adegan": "ratih",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.5
+    },
     {
      "kata": 6,
      "adegan": "tamutangan",
@@ -197,7 +265,21 @@
     3
    ],
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "duaradio",
+     "gerak": "geser",
+     "tegang": 0.55
+    },
+    {
+     "kata": 7,
+     "adegan": "duaradio",
+     "gerak": "tajam",
+     "tegang": 0.55
+    }
+   ]
   },
   {
    "adegan": "noseri",
@@ -209,7 +291,15 @@
     2,
     3
    ],
-   "jeda": 0.7
+   "jeda": 0.7,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "noseri",
+     "gerak": "geser",
+     "tegang": 0.65
+    }
+   ]
   },
   {
    "adegan": "dodi",
@@ -226,6 +316,15 @@
      "kata": 5,
      "adegan": "duaradio",
      "gerak": "dorong"
+    },
+    {
+     "kata": 6,
+     "adegan": "duaradio",
+     "gerak": "tajam",
+     "eks": {
+      "dodi": "takut"
+     },
+     "tegang": 0.7
     }
    ],
    "gerak": "geser",
@@ -243,9 +342,22 @@
    ],
    "potong": [
     {
+     "kata": 3,
+     "adegan": "tamu",
+     "gerak": "geser",
+     "tegang": 0.7
+    },
+    {
      "kata": 4,
      "adegan": "gedung",
-     "gerak": "geser"
+     "gerak": "geser",
+     "tegang": 0.7
+    },
+    {
+     "kata": 8,
+     "adegan": "gedung",
+     "gerak": "tajam",
+     "tegang": 0.7
     }
    ],
    "tr": 0,
@@ -261,9 +373,22 @@
    ],
    "potong": [
     {
+     "kata": 3,
+     "adegan": "tamu",
+     "gerak": "geser",
+     "tegang": 0.85
+    },
+    {
      "kata": 6,
      "adegan": "tamukaki",
-     "gerak": "tajam"
+     "gerak": "tajam",
+     "tegang": 0.85
+    },
+    {
+     "kata": 9,
+     "adegan": "tamukaki",
+     "gerak": "geser",
+     "tegang": 0.85
     }
    ],
    "tr": 0,
@@ -281,7 +406,18 @@
    ],
    "gerak": "diam",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "ratih",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.85
+    }
+   ]
   },
   {
    "adegan": "tamu",
@@ -407,6 +543,10 @@
    14,
    15
   ],
-  "catatan": "tanpa suara baru (0 kredit ElevenLabs)"
+  "catatan": "tanpa suara baru (0 kredit ElevenLabs)",
+  "pecah_bidikan": {
+   "maks": 2.5,
+   "tambah": 18
+  }
  }
 }

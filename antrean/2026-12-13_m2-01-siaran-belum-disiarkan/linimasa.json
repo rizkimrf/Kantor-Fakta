@@ -16,7 +16,7 @@
    "y": -300,
    "z": 0.95
   },
-  "terang": 1.45
+  "terang": 1.85
  },
  "penutup": [
   {
@@ -30,7 +30,7 @@
   {
    "adegan": "akhir",
    "durasi": 1.4,
-   "tr": 0.3,
+   "tr": 0,
    "gerak": "tarik",
    "tegang": 0.3,
    "hangat": true
@@ -62,7 +62,26 @@
     1,
     4
    ],
-   "potong": [],
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "radioupik",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.45
+    },
+    {
+     "kata": 7,
+     "adegan": "radioupik",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.45
+    }
+   ],
    "ancaman": "radio saku kuning menyala, memutar suara Ratih sebelum dia bicara",
    "tr": 0,
    "jeda": 0.05
@@ -79,7 +98,18 @@
     6,
     7
    ],
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "upikstudio",
+     "gerak": "tajam",
+     "eks": {
+      "upik": "kaget"
+     },
+     "tegang": 0.5
+    }
+   ]
   },
   {
    "adegan": "radio",
@@ -90,7 +120,21 @@
     6
    ],
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "radio",
+     "gerak": "geser",
+     "tegang": 0.55
+    },
+    {
+     "kata": 9,
+     "adegan": "radio",
+     "gerak": "tajam",
+     "tegang": 0.55
+    }
+   ]
   },
   {
    "adegan": "radio",
@@ -106,7 +150,27 @@
    ],
    "gerak": "geser",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "radio",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.6
+    },
+    {
+     "kata": 8,
+     "adegan": "radio",
+     "gerak": "tajam",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.6
+    }
+   ]
   },
   {
    "adegan": "dodi",
@@ -119,6 +183,15 @@
     1
    ],
    "potong": [
+    {
+     "kata": 3,
+     "adegan": "dodi",
+     "gerak": "tajam",
+     "eks": {
+      "dodi": "tenang"
+     },
+     "tegang": 0.55
+    },
     {
      "kata": 7,
      "adegan": "rekamandua",
@@ -140,7 +213,21 @@
    ],
    "gerak": "tarik",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "rekamandua",
+     "gerak": "tajam",
+     "tegang": 0.65
+    },
+    {
+     "kata": 7,
+     "adegan": "rekamandua",
+     "gerak": "geser",
+     "tegang": 0.65
+    }
+   ]
   },
   {
    "adegan": "radio",
@@ -152,9 +239,22 @@
    ],
    "potong": [
     {
+     "kata": 5,
+     "adegan": "radio",
+     "gerak": "tajam",
+     "tegang": 0.7
+    },
+    {
      "kata": 8,
      "adegan": "telepon",
-     "gerak": "tajam"
+     "gerak": "tajam",
+     "tegang": 0.7
+    },
+    {
+     "kata": 11,
+     "adegan": "telepon",
+     "gerak": "geser",
+     "tegang": 0.7
     }
    ],
    "tr": 0,
@@ -172,7 +272,18 @@
    ],
    "gerak": "geser",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "dodi",
+     "gerak": "tajam",
+     "eks": {
+      "dodi": "takut"
+     },
+     "tegang": 0.75
+    }
+   ]
   },
   {
    "adegan": "radio",
@@ -185,7 +296,18 @@
    ],
    "gerak": "diam",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "radio",
+     "gerak": "geser",
+     "eks": {
+      "ratih": "takut"
+     },
+     "tegang": 0.8
+    }
+   ]
   },
   {
    "adegan": "radio",
@@ -195,7 +317,15 @@
     5
    ],
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "radio",
+     "gerak": "tajam",
+     "tegang": 0.85
+    }
+   ]
   },
   {
    "adegan": "radioupik",
@@ -206,7 +336,15 @@
     5
    ],
    "gerak": "geser",
-   "tr": 0
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "radio",
+     "gerak": "geser",
+     "tegang": 0.95
+    }
+   ]
   },
   {
    "adegan": "pintu",
@@ -219,7 +357,18 @@
    "kunci": [
     4
    ],
-   "jeda": 0.3
+   "jeda": 0.3,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "pintu",
+     "gerak": "tajam",
+     "eks": {
+      "upik": "takut"
+     },
+     "tegang": 0.9
+    }
+   ]
   },
   {
    "adegan": "pintu",
@@ -231,7 +380,15 @@
     7
    ],
    "tr": 0,
-   "jeda": 0.7
+   "jeda": 0.7,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "pintu",
+     "gerak": "geser",
+     "tegang": 1
+    }
+   ]
   }
  ],
  "sfx": [
@@ -345,6 +502,10 @@
    14,
    15
   ],
-  "catatan": "tanpa suara baru (0 kredit ElevenLabs)"
+  "catatan": "tanpa suara baru (0 kredit ElevenLabs)",
+  "pecah_bidikan": {
+   "maks": 2.5,
+   "tambah": 18
+  }
  }
 }

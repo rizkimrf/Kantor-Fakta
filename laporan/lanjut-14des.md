@@ -13,8 +13,14 @@ PT-09 C3 L 25,5 & C4 kontras 23,5; M2-01 C3 L 23,9. Perbaikan (putaran 2, tanpa 
 (potong tambahan di kata terdekat supaya bidikan ≤ 2,5 dtk) → `scripts/setel_sampul.py` (naikkan terang/kontras sampai C3/C4/C6 lulus, SEBELUM render
 karena bidikan pembuka memakai cahaya sampul) → render ulang. Skrip lanjut di bawah sudah memuat urutan ini bila skrip-skrip itu ada.
 
+## Status 10.00 (putaran QC Dimas ke-2)
+- QC Dimas PASS (render sekarang, SHA256 di qc.md): M2-01, M2-03, M2-04, M2-05.
+- Diperbaiki & dirender ulang 10.00 (lalu QC Dimas ulang): PT-09 (Nek "Karena…" → tanpa "Karena", eks takut di bidikan lebar & Nek), M2-02 (potong terakhir sebelum penutup dibuang: gerak berbalik 74,6 dtk), M2-06 (bidikan hpgrup tidak dipecah: frame dobel; nekdekat eks nek takut).
+- Belum QC Dimas: M2-07 (puncak bangku kembali ke akhir, sampul baru "YANG HILANG MENELEPON" — C6 p95 78,8 tetap < 80 walau teks putih besar; catat di review), M2-08 (dirender ulang 09.49; cek frame dobel 4,5 dtk), M2-09 (S4 GAGAL: adegan pembuka jam14 masuk daftar POTRET — jam yang lewat 01.13 memang ancamannya; pengecualian diputuskan Bos, jangan akali gerbang).
+- Semua render lanjut: `bash scripts/lanjut_render_14des.sh` (maks 3 render bersamaan; 4 = OOM). Jangan jalankan QC saat 3 render jalan.
+
 ## Langkah
-1. [ ] **Render selesai semua.** `bash scripts/lanjut_render_14des.sh` (aman diulang; 2 pekerja; melewati yang sudah selesai dan yang masih dirender).
+1. [x] **Render selesai semua** (putaran 2; sisa render ulang perbaikan QC di Status 10.00). `bash scripts/lanjut_render_14des.sh` (aman diulang; 2 pekerja; melewati yang sudah selesai dan yang masih dirender).
    Selesai = tabel akhir skrip menulis SELESAI untuk 10 folder. Log tiap video: `antrean/<folder>/_kerja/susun_log.txt`.
 2. [ ] **Cek Ken per video:** gerbang `cek_standar --suntingan` (S1 boleh SARAN), `cek_mulus` LULUS (tanpa hening mati/patah/beku),
    `cek_video` (≤ 90 dtk, ≤ 20 MB), sampul C1–C6 di log. Sampul yang gagal C3/C4/C6 (calon: kabel PT-09, radioupik M2-01, jarum M2-06):

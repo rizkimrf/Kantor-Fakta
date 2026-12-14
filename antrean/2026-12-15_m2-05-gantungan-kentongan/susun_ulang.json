@@ -4,6 +4,13 @@
    "dari": 0
   },
   {
+   "dari": 1,
+   "kata": [
+    7,
+    null
+   ]
+  },
+  {
    "dari": 3
   },
   {
@@ -58,7 +65,7 @@
   },
   "sampul": {
    "gaya": "dna",
-   "adegan": "foto79",
+   "adegan": "duagantungan",
    "teks": "SUDAH ADA|SEJAK *1979*",
    "kamera": {
     "y": -200,
@@ -71,63 +78,70 @@
  },
  "baris": {
   "0": {
-   "adegan": "foto79",
+   "adegan": "duagantungan",
    "gerak": "tajam",
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "foto79"
+    }
+   ],
    "ancaman": "gantungan radio Upik sudah ada di foto peresmian 1979",
    "tr": 0,
    "jeda": 0.05
   },
   "1": {
-   "adegan": "gantunganku",
-   "potong": [],
+   "adegan": "radiomati",
    "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
   },
-  "3": {
+  "2": {
+   "adegan": "gantunganku",
+   "potong": [],
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "4": {
    "adegan": "duagantungan",
    "gerak": "geser",
    "potong": [],
    "tr": 0,
    "jeda": 0.3
   },
-  "5": {
+  "6": {
    "adegan": "tamubelakang",
    "gerak": "tajam",
    "tr": 0,
    "jeda": 0.3
   },
-  "9": {
+  "10": {
    "adegan": "nekstudio",
    "gerak": "guncang",
    "tr": 0,
    "jeda": 0.3
   },
-  "11": {
+  "12": {
    "adegan": "radioupik",
    "gerak": "diam",
    "tr": 0,
    "jeda": 0.7
   },
-  "13": {
+  "14": {
    "adegan": "upikdekat",
    "gerak": "tajam",
    "potong": [],
    "tr": 0,
    "jeda": 0.7
   },
-  "2": {
-   "gerak": "tarik",
-   "tr": 0,
-   "jeda": 0.3
-  },
-  "4": {
-   "gerak": "geser",
-   "tr": 0,
-   "jeda": 0.3
-  },
-  "6": {
+  "3": {
    "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "5": {
+   "gerak": "tarik",
    "tr": 0,
    "jeda": 0.3
   },
@@ -141,13 +155,18 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "10": {
-   "gerak": "geser",
+  "9": {
+   "gerak": "dorong",
    "tr": 0,
    "jeda": 0.3
   },
-  "12": {
-   "gerak": "dorong",
+  "11": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "13": {
+   "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
   }
@@ -155,17 +174,17 @@
  "hapus_sfx": [
   [
    "dentum",
-   13
+   14
   ],
   [
    "riser",
-   13
+   14
   ]
  ],
  "sfx_tambah": [
   {
    "jenis": "jeda",
-   "baris": 11,
+   "baris": 12,
    "kata": "awal",
    "geser": -0.78,
    "dur": 0.72,
@@ -173,7 +192,7 @@
   },
   {
    "jenis": "dentum",
-   "baris": 11,
+   "baris": 12,
    "kata": "awal",
    "geser": -0.05,
    "g": 1.0,
@@ -181,7 +200,7 @@
   },
   {
    "jenis": "jeda",
-   "baris": 13,
+   "baris": 14,
    "kata": "awal",
    "geser": -0.78,
    "dur": 0.72,
@@ -189,7 +208,7 @@
   },
   {
    "jenis": "dentum",
-   "baris": 13,
+   "baris": 14,
    "kata": "awal",
    "geser": -0.05,
    "g": 1.0,

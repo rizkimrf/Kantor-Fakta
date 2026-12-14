@@ -34,7 +34,13 @@
    "dari": 10
   },
   {
+   "dari": 11
+  },
+  {
    "dari": 12
+  },
+  {
+   "dari": 13
   },
   {
    "dari": 14
@@ -115,15 +121,6 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "11": {
-   "adegan": "radiodial",
-   "gerak": "guncang",
-   "eks": {
-    "merah": 1
-   },
-   "tr": 0,
-   "jeda": 0.7
-  },
   "12": {
    "adegan": "radiodial",
    "gerak": "guncang",
@@ -133,19 +130,28 @@
    "tr": 0,
    "jeda": 0.7
   },
-  "13": {
+  "14": {
+   "adegan": "radiodial",
+   "gerak": "guncang",
+   "eks": {
+    "merah": 1
+   },
+   "tr": 0,
+   "jeda": 0.7
+  },
+  "15": {
    "adegan": "radiogetar",
    "gerak": "tajam",
    "tr": 0,
    "jeda": 0.3
   },
-  "14": {
+  "16": {
    "adegan": "jam",
    "gerak": "diam",
    "tr": 0,
    "jeda": 0.3
   },
-  "15": {
+  "17": {
    "adegan": "telepon",
    "gerak": "tajam",
    "tr": 0,
@@ -180,45 +186,39 @@
    "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
+  },
+  "11": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "13": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
   }
  },
  "hapus_sfx": [
   [
    "dentum",
-   11
+   12
   ],
   [
    "dentum",
-   12
+   14
   ],
   [
    "riser",
-   12
+   14
   ],
   [
    "dentum",
-   15
+   17
   ]
  ],
  "sfx_tambah": [
   {
    "jenis": "jeda",
-   "baris": 11,
-   "kata": "awal",
-   "geser": -0.78,
-   "dur": 0.72,
-   "sisa": 0.1
-  },
-  {
-   "jenis": "dentum",
-   "baris": 11,
-   "kata": "awal",
-   "geser": -0.05,
-   "g": 1.0,
-   "lihat": 0.35
-  },
-  {
-   "jenis": "jeda",
    "baris": 12,
    "kata": "awal",
    "geser": -0.78,
@@ -235,7 +235,7 @@
   },
   {
    "jenis": "jeda",
-   "baris": 15,
+   "baris": 14,
    "kata": "awal",
    "geser": -0.78,
    "dur": 0.72,
@@ -243,7 +243,23 @@
   },
   {
    "jenis": "dentum",
-   "baris": 15,
+   "baris": 14,
+   "kata": "awal",
+   "geser": -0.05,
+   "g": 1.0,
+   "lihat": 0.35
+  },
+  {
+   "jenis": "jeda",
+   "baris": 17,
+   "kata": "awal",
+   "geser": -0.78,
+   "dur": 0.72,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 17,
    "kata": "awal",
    "geser": -0.05,
    "g": 1.0,

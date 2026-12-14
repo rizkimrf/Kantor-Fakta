@@ -1,9 +1,6 @@
 {
  "urutan": [
   {
-   "dari": 14
-  },
-  {
    "dari": 0
   },
   {
@@ -41,6 +38,9 @@
   },
   {
    "dari": 13
+  },
+  {
+   "dari": 14
   }
  ],
  "linimasa": {
@@ -52,14 +52,14 @@
   "label": "101,3 • PENDENGAR TERAKHIR II • 7/9",
   "label_mulai": 3,
   "judul_awal": {
-   "teks": "BANGKUNYA|*KOSONG*",
+   "teks": "YANG HILANG|*MENELEPON*",
    "sampai": 3,
    "ukuran": 150
   },
   "sampul": {
    "gaya": "dna",
-   "adegan": "bangkuradio",
-   "teks": "BANGKUNYA|*KOSONG*",
+   "adegan": "telepon",
+   "teks": "YANG HILANG|*MENELEPON*",
    "kamera": {
     "y": -220,
     "z": 0.95
@@ -71,21 +71,14 @@
  },
  "baris": {
   "0": {
-   "adegan": "bangkuradio",
+   "adegan": "telepon",
    "gerak": "tajam",
    "potong": [],
-   "ancaman": "bangku warung kosong, sarung tertinggal, radio kuning menyala sendiri",
+   "ancaman": "telepon merah studio berdering sendiri, suaranya adik Ratih yang hilang 7 tahun",
    "tr": 0,
    "jeda": 0.05
   },
   "1": {
-   "adegan": "telepon",
-   "gerak": "tajam",
-   "potong": [],
-   "tr": 0,
-   "jeda": 0.3
-  },
-  "2": {
    "adegan": "telepon",
    "gerak": "diam",
    "potong": [
@@ -97,7 +90,7 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "5": {
+  "4": {
    "adegan": "telepon",
    "potong": [
     {
@@ -105,42 +98,54 @@
      "adegan": "sobekanbuka"
     }
    ],
-   "gerak": "tarik",
+   "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
   },
-  "8": {
+  "7": {
    "adegan": "onairlampu",
    "potong": [],
-   "gerak": "tarik",
+   "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
   },
-  "10": {
+  "9": {
    "adegan": "nek",
    "gerak": "tarik",
    "tr": 0,
    "jeda": 0.3
   },
-  "12": {
+  "11": {
    "adegan": "jam12",
    "gerak": "diam",
    "tr": 0,
    "jeda": 0.3
   },
-  "13": {
+  "12": {
    "adegan": "lebar",
    "gerak": "guncang",
    "tr": 0,
    "jeda": 0.7
+  },
+  "13": {
+   "adegan": "bangkuradio",
+   "gerak": "tajam",
+   "potong": [],
+   "tr": 0,
+   "jeda": 0.7
+  },
+  "2": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
   },
   "3": {
    "gerak": "dorong",
    "tr": 0,
    "jeda": 0.3
   },
-  "4": {
-   "gerak": "geser",
+  "5": {
+   "gerak": "tarik",
    "tr": 0,
    "jeda": 0.3
   },
@@ -149,23 +154,26 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "7": {
-   "gerak": "geser",
-   "tr": 0,
-   "jeda": 0.3
-  },
-  "9": {
-   "gerak": "dorong",
-   "tr": 0,
-   "jeda": 0.3
-  },
-  "11": {
+  "8": {
    "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "10": {
+   "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
   }
  },
  "hapus_sfx": [
+  [
+   "dentum",
+   12
+  ],
+  [
+   "riser",
+   12
+  ],
   [
    "dentum",
    13
@@ -176,6 +184,22 @@
   ]
  ],
  "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 12,
+   "kata": "awal",
+   "geser": -0.78,
+   "dur": 0.72,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 12,
+   "kata": "awal",
+   "geser": -0.05,
+   "g": 1.0,
+   "lihat": 0.35
+  },
   {
    "jenis": "jeda",
    "baris": 13,

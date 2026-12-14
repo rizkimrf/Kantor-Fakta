@@ -4,6 +4,13 @@
    "dari": 0
   },
   {
+   "dari": 1,
+   "kata": [
+    7,
+    null
+   ]
+  },
+  {
    "dari": 2
   },
   {
@@ -11,6 +18,9 @@
   },
   {
    "dari": 4
+  },
+  {
+   "dari": 5
   },
   {
    "dari": 6
@@ -81,25 +91,25 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "4": {
+  "6": {
    "adegan": "jam12",
    "gerak": "diam",
    "tr": 0,
    "jeda": 0.3
   },
-  "5": {
+  "7": {
    "adegan": "jam",
    "gerak": "tajam",
    "tr": 0,
    "jeda": 0.3
   },
-  "8": {
+  "10": {
    "adegan": "radiokembar",
    "gerak": "diam",
    "tr": 0,
    "jeda": 0.3
   },
-  "10": {
+  "12": {
    "adegan": "filerek",
    "gerak": "tajam",
    "potong": [],
@@ -116,13 +126,18 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "6": {
-   "gerak": "dorong",
+  "4": {
+   "gerak": "geser",
    "tr": 0,
    "jeda": 0.3
   },
-  "7": {
-   "gerak": "geser",
+  "5": {
+   "gerak": "tarik",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "8": {
+   "gerak": "tarik",
    "tr": 0,
    "jeda": 0.3
   },
@@ -136,8 +151,13 @@
    "tr": 0,
    "jeda": 0.3
   },
-  "12": {
-   "gerak": "dorong",
+  "13": {
+   "gerak": "geser",
+   "tr": 0,
+   "jeda": 0.3
+  },
+  "14": {
+   "gerak": "tarik",
    "tr": 0,
    "jeda": 0.3
   }
@@ -145,13 +165,13 @@
  "hapus_sfx": [
   [
    "dentum",
-   10
+   12
   ]
  ],
  "sfx_tambah": [
   {
    "jenis": "jeda",
-   "baris": 10,
+   "baris": 12,
    "kata": "awal",
    "geser": -0.78,
    "dur": 0.72,
@@ -159,7 +179,7 @@
   },
   {
    "jenis": "dentum",
-   "baris": 10,
+   "baris": 12,
    "kata": "awal",
    "geser": -0.05,
    "g": 1.0,

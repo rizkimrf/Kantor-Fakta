@@ -37,7 +37,10 @@ for i, s in enumerate(seg):
         g = GERAK[len(tambah) % 2]
         if g == s.get("gerak"):
             g = GERAK[(len(tambah) + 1) % 2]
-        P.append({"kata": w, "adegan": s["n"], "gerak": g})
+        A = {"kata": w, "adegan": s["n"], "gerak": g}
+        for kk in ("eks", "tegang"):   # QC Dimas 14 Des: potongan kedua harus mewarisi ekspresi (wajah takut tidak kembali tenang)
+            if kk in L["baris"][k]: A[kk] = L["baris"][k][kk]
+        P.append(A)
         P.sort(key=lambda p: p["kata"])
         tambah.append(f"{t:.1f}s {s['n']} {g}"); batas.append(t)
     if b - batas[-1] > MAKS + .6:

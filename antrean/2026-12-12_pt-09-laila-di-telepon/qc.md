@@ -1,3 +1,18 @@
+KEPUTUSAN: REVISI
+SHA256: 921a30e0d5b24cfb7adac6bdc7d7385e60e76114cddbe683a26f329efe32f2e8 (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** cek_mulus LULUS (87,9 dtk, 37 transisi) · cek_standar --suntingan LULUS (S1 SARAN suara asli, S2 ok, S4 telepon tajam, S5 1,04, S6 label 3 dtk/judul 0–3, S12 3 hantaman, S13 48 bidikan zoom 15%/diam 2/potong keras 98%/noir, C5, D1 87,9, D2 1,90) · cek_video LULUS · sampul.py LULUS (C1 4 kata, C2 y 1000–1287, C3 26,3, C4 24,6, C6 89,4, C5); thumbnail hasil sampul.py identik byte dengan sebelumnya.
+**Naskah baru vs e712ed1:** perkenalan Ratih dibuang, "Tujuh tahun lalu, adikku Laila hilang…" dipindah sesudah "Ini Laila" (37,4 dtk) — berdiri sendiri tetap terjaga; kalimat 1 tidak membocorkan puncak (Laila = penelepon; "yang dipilih bukan Kakak"). Tetapi pertanyaan Ratih "Nek tahu dari dulu? Kenapa diam tujuh tahun?" ikut dibuang, sehingga jawaban Nek Ijah "**Karena** yang dipilih radio ini nggak bisa ditolak, Nak." (61,8–66,0 dtk) menggantung tanpa pertanyaan — logika putus.
+**Sampul/judul:** telepon merah + kabel tercabut "KABEL DICABUT, MASIH BERDERING" — ada di video 0–4,6 dtk, jujur, bingkai pertama = sampul. Judul "Bisikan di telepon memanggil nama penyiar, terakhir namaku" (58 huruf): jujur (5–21 dtk), tidak mengulang kata sampul, tidak membocorkan puncak. Setuju.
+**Temuan wajib (Ken/Kiki, 0 kredit):**
+1. 61,8 dtk: kembalikan potongan suara lama "Nek tahu dari dulu? Kenapa diam tujuh tahun?" sebelum "Karena…", ATAU potong kata "Karena" sehingga menjadi "Yang dipilih radio ini nggak bisa ditolak, Nak."
+2. 5,1–10,1 dtk ("Di bawah deringnya, ada yang berbisik…") dan 50,3–54,3 dtk (Penelepon "Aku yang jaga siarannya…"): bidikan `lebar` tanpa `eks` → Ratih & Dodi tersenyum di dalam kasus (DNA: tidak ada wajah kartun tersenyum). Beri `eks {ratih: takut, dodi: takut}` atau ganti bidikan (telepon/kabel). 
+3. ±58–61 dtk ("Nenek ada di sini waktu Laila pergi" [sad]): Nek Ijah tersenyum tipis (eks `tenang`) → `sedih`/`takut`.
+**Catatan:** S1 hanya SARAN (suara asli). Lainnya sesuai QC 10 Des (gantungan E12 terbuka di sini; Penelepon 4 kalimat untuk finale).
+**Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 108/167 = 65%, ada Nek Ijah & Penelepon kata — PENGECUALIAN keputusan Bos (bukan cacat render).
+
+## Riwayat QC
+
 KEPUTUSAN: PASS
 SHA256: 35479a198cc70774aa662d3aaa73ae87c528093053fc7c3440cb81598d450f12 (PASS hanya untuk render ini; render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC Dimas 10 Des 2026, audit pertama · fiksi Pendengar Terakhir 9/9 (finale M1), tanpa klaim fakta

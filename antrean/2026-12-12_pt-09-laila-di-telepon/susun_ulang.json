@@ -44,7 +44,11 @@
    "dari": 15
   },
   {
-   "dari": 17
+   "dari": 17,
+   "kata": [
+    1,
+    null
+   ]
   },
   {
    "dari": 18
@@ -112,7 +116,13 @@
    "adegan": "lebar",
    "gerak": "tarik",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "eks": {
+    "ratih": "takut",
+    "dodi": "takut",
+    "nek": "takut",
+    "upik": "takut"
+   }
   },
   "3": {
    "adegan": "ratih",
@@ -152,7 +162,13 @@
    "adegan": "lebar",
    "gerak": "tarik",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "eks": {
+    "ratih": "takut",
+    "dodi": "takut",
+    "nek": "takut",
+    "upik": "takut"
+   }
   },
   "13": {
    "adegan": "kursigores",
@@ -202,7 +218,10 @@
   "12": {
    "gerak": "dorong",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "eks": {
+    "nek": "takut"
+   }
   },
   "14": {
    "gerak": "tarik",

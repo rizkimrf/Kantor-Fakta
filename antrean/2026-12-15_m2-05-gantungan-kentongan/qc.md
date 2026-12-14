@@ -1,4 +1,32 @@
 KEPUTUSAN: PASS
+SHA256: 1ed9b8c4448fa083750a5104a0ecc1976fc2123e640e3bbc0bb2dfa003c54807 (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** cek_mulus LULUS (80,4 dtk, 31 transisi) · cek_standar --suntingan LULUS (S1 10 kata, S2 ok, S4 duagantungan tajam, S5 1,0, S6, S12 2 hantaman, S13 44 bidikan zoom 23%/diam 1/potong keras 98%/noir, C5, D1 80,4, D2 1,74) · cek_video LULUS · sampul.py LULUS (C1 4 kata, C2 y 1000–1396, C3 30,6, C4 26,3, C6 89,8, C5); thumbnail identik byte (linimasa 09.21 lebih baru dari final.mp4 09.15 — hanya kolom sampul/thumbnail; video sesuai naskah & frame).
+**Temuan lama: BERES.** (1) "siaranku untuk besok malam putus di tengah kalimat." kembali (4,1–6,9 dtk) → aturan "kalau siaran besok putus… pilihannya pindah" punya bukti. (2) Sampul & bingkai pertama kini dua gantungan FOTO 1979 vs UPIK + "SUDAH ADA SEJAK 1979" — kejanggalan tergambar, kaca foto/telur II-E05 tidak lagi ditonjolkan. (3) Puncak 62–76 dtk: Ratih cemas/takut di hening sebelum "Padahal Upik di sampingku", Upik cemas — tanpa senyum.
+**Naskah vs e712ed1:** dibuang perkenalan Ratih & Nek Ijah merajut tali; "Biar nggak putus lagi, Pik" kini menyambung ke siaran yang putus + kentongan penjaga — masih logis. Puncak (suara Upik membuka siaran besok) tidak bocor.
+**Judul:** "Gantungan Upik kembar dengan foto penyiar pertama kami" (54 huruf) jujur, tidak mengulang kata sampul. Setuju.
+**Temuan wajib:** tidak ada.
+**Catatan (tidak menghalangi):** subtitle 4,1 dtk mulai huruf kecil "siaranku…". 0–3 dtk judul pembuka menimpa kepala kedua gantungan (badan tetap terbaca). Dodi tersenyum di "Dodi memperbesar foto" (±12 dtk) — pertimbangkan eks cemas (Kiki).
+**Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 112/140 = 80%, ada Nek Ijah & Upik kata — PENGECUALIAN keputusan Bos (bukan cacat render).
+
+## Riwayat QC
+
+KEPUTUSAN: REVISI
+SHA256: 3c1a3c7289a016d6918ea5d643d85246fa3ec6766859974d54c0ef1d8403adcf (render susun ulang DNA 14 Des; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · fiksi Pendengar Terakhir II 5/9; isi, suara & fakta tidak berubah dari QC lama
+**Bukti (dijalankan Dimas sendiri, 14 Des):** cek_mulus LULUS (77,0 dtk, 29 transisi) · cek_standar --suntingan LULUS (S1 10 kata, S2 ok, S4 foto79 tajam, S5 1,0, S6, S12 2 hantaman, S13 42 bidikan zoom 26%/potong keras 98%, C5, D1 77,0, D2 1,71) · cek_video LULUS · sampul.py LULUS (C1 4 kata, C3 38,5, C4 36,1, C6 93,3, C5).
+**Naskah baru vs e712ed1:** baris lama 2 ("siaranku untuk besok malam putus di tengah kalimat") dan 3 (Nek Ijah merajut tali merah baru) dibuang. Akibatnya: (a) kalimat 2 Nek Ijah "Biar nggak putus **lagi**" kehilangan acuan; (b) aturan "Kalau siaran besok putus di tengah kalimat, pilihannya sudah pindah" (±45 dtk) tidak lagi punya bukti bahwa siaran Ratih MEMANG putus — taruhan & alasan twist (suara Upik membuka siaran besok) melemah bagi penonton baru. Puncak tidak bocor di kalimat 1.
+**Sampul:** foto peresmian 1979 + "SUDAH ADA SEJAK 1979". Masalah: (1) benda yang "sudah ada" (gantungan kentongan) TIDAK terlihat di sampul — kejanggalan tidak tergambar (aturan sampul no. 1); (2) gambar memperbesar kaca jendela berisi bayangan anak berkuncir = telur II-E05 dan Nek Ijah dewasa di foto 1979 (rahasia tokoh) — menonjolkan telur (aturan no. 5). Tidak menyangkut A1–A5. Judul "Gantungan Upik kembar dengan foto penyiar pertama kami" jujur, tidak mengulang kata sampul.
+**Temuan wajib (Ken/Kiki, 0 kredit suara):**
+1. ±3–7 dtk: sisipkan potongan baris lama 2 "siaranku untuk besok malam putus di tengah kalimat." (tanpa "Aku Ratih…" & "Semalam,") sesudah kalimat 1, sebelum Nek Ijah.
+2. Sampul & judul pembuka (C5): pakai adegan yang memperlihatkan gantungan di samping kertas "Penyiar pertama: Wiryo" (adegan ±0,8–2 dtk & ±28 dtk) atau gantungan Upik berdampingan dengan versi foto 1979; jangan memusatkan kaca jendela foto.
+3. 68,5–70,0 dtk (hening sebelum "Padahal Upik di sampingku"): bidikan Ratih hasil pecah_bidikan kembali ke wajah tenang/tersenyum — beri eks takut (bug sama dengan M2-02).
+**Catatan:** Upik tersenyum di bingkai puncak "Mulutnya tidak bergerak" — bisa dibaca seram (diam, tidak bicara); biarkan.
+**Rubrik no. 5:** Ratih 104/132 kata = 79%, ada Nek Ijah & Upik — PENGECUALIAN, keputusan Bos.
+
+## Riwayat QC versi lama (e712ed1)
+
+KEPUTUSAN: PASS
 SHA256: 75351b9e9eff2ca182b6658bf054c8b43171a65555c88357d7ba13e966e7c2f5 (QC ulang setelah REVISI ke-1; hash lama 6a6e39d7…01c5 gugur; render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 22 hari) · QC Dimas 11 Des 2026 · fiksi Pendengar Terakhir II 5/9, tanpa klaim fakta
 QC ulang (Dimas, 11 Des 2026, render baru, gambar saja): cek_video LULUS (70,5 dtk, 17,9 MB) · cek_mulus LULUS (10 transisi) · cek_standar LULUS · 1080x1920 30 fps, 2114 frame · black/freeze/silence bersih · -14,2 LUFS, LRA 2,7. Temuan 1 SELESAI: 28,8–30,4 dtk bingkai foto79 turun, label seri dan judul "PERESMIAN RADIO KENTONGAN 101,3 FM" terpisah dan terbaca; II-E05 (bayangan anak berkuncir di jendela) tetap terlihat. Temuan 2 SELESAI: 33,4–36,6 dtk `tamubelakang` kakek dari belakang di teras hujan, tangan kosong. Temuan 3 SELESAI: 64,5–66,5 dtk `ratihupik` Upik di samping Ratih tangan kosong, `upikx` close-up tanpa radio. Regresi: tidak ada (frame 0–3 dtk, lembar tiap 3 dtk, 27,5–37,5 & 55–70,5 dtk dicek; sampul tidak berubah). RUBRIK kini 10/10 (no. 9 ✓). Catatan kecil: chip KAK RATIH menutupi plakat "1979" di bawah foto (29–30 dtk), tidak menghalangi (Kiki bila menyentuh cetakan). "Kemarin" diterima Ken sebagai bahasa lisan.

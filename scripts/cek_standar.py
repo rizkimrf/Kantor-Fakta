@@ -38,7 +38,7 @@ KASUS_CELAH_DTK = 10      # kata belokan / pergantian suara paling lambat tiap 1
 KASUS_DURASI_MAKS = 90
 KASUS_TEMPO = (1.7, 2.6)  # kata/dtk video jadi (Ratih 2,0-2,4 + jeda & kartu tanpa suara)
 PANTANGAN = r"\b(jangan|pantang|pamali|tidak boleh|nggak boleh|gak boleh|ndak boleh|dilarang|kalau|kalo|satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh|sebelas|belas|puluh|ratus|ribu)\b|\d"
-MASA_LALU = r"\b(semalam|tadi|kemarin|dulu|dahulu|biasanya|ceritanya|waktu itu|sejak|konon|suatu hari|suatu malam|pada suatu)\b"
+MASA_LALU = r"\b(semalam|tadi|kemarin|(?<!cek )(?<!minum )(?<!tunggu )dulu|dahulu|biasanya|ceritanya|waktu itu|sejak|konon|suatu hari|suatu malam|pada suatu)\b"
 POTRET = ("ratih", "dodi", "nek", "upik", "lebar", "lampustudio", "onairlampu", "putarsiar", "pemancar", "rencanasiar", "jam", "jam12", "jam14", "akhir")
 
 

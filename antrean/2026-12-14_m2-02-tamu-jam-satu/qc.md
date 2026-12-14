@@ -1,3 +1,31 @@
+KEPUTUSAN: REVISI
+SHA256: 8ddf840aefbaff2fe82a9ce7ce1b6bddc13ea92afe287df4d3be3c7e67bed553 (render susun ulang DNA 14 Des putaran 2; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 putaran 2 · fiksi Pendengar Terakhir, tanpa klaim fakta; SUARA PUBLIK, label_ai & "Cerita fiksi…" tidak berubah
+**Bukti (dijalankan Dimas sendiri, 14 Des putaran 2):** **cek_mulus TIDAK LULUS: "gerak patah/berbalik arah di 74,63 dtk"** (76,0 dtk, 30 transisi; render pagi LULUS) · cek_standar --suntingan LULUS (S1 10 kata, S2 ok, S4 noseri tajam, S5 1,04, S6, S12 2 hantaman, S13 44 bidikan zoom 25%/potong keras 98%/noir, C5, D1 76,0, D2 1,74) · cek_video LULUS · sampul.py LULUS (C1 3 kata, C3 33,8, C4 34,4, C6 92,9, C5); thumbnail identik byte.
+**Naskah:** sama dengan putaran 1 (logika utuh, puncak "tahun tujuh sembilan" tidak bocor).
+**Temuan lama 67,8–70,1 dtk: BERES** — Ratih kini cemas/takut di hening sebelum "Jawabnya pelan. Tahun tujuh sembilan" (lembar 1 fps 63–75 dtk).
+**Sampul/judul:** pelat 790113 UPIK/TAMU, jujur. Judul "Jam satu malam, seorang kakek datang membawa radio Upik" (55 huruf): jam tangan 01.13 tampil, tidak mengulang kata sampul. Setuju.
+**Temuan wajib (Kiki/Ken, 0 kredit):**
+1. 74,2–75,0 dtk: sambungan bidikan siluet kakek (hujan) → kartu penutup ON AIR — potongan terakhir hasil pecah_bidikan berbalik arah gerak tepat saat larut ke penutup (cek_mulus 74,63). Samakan arah gerak potongan terakhir dengan potongan sebelumnya atau jadikan `diam`, lalu potong keras/larut ke penutup; render ulang, cek_mulus harus LULUS.
+**Catatan:** kakek tersenyum mata tertutup di 55–57 dan ±70–72 dtk — sesuai narasi "Kakek itu tersenyum", dibaca seram; biarkan. 0–2,7 dtk teks bawah menimpa label UPIK/TAMU (terbaca).
+**Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 101/132 = 77%, ada Upik & Dodi kata — PENGECUALIAN keputusan Bos (bukan cacat render).
+
+## Riwayat QC
+
+KEPUTUSAN: REVISI
+SHA256: 67aa7e20f8e84e68aa1f42f0029d30e368bfcea66fa6cc8a43c2ea1ea5d6df39 (render susun ulang DNA 14 Des; PASS hanya untuk render ini)
+KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 25 hari) · QC Dimas 14 Des 2026 · fiksi Pendengar Terakhir II 2/9; isi, suara & fakta tidak berubah dari QC lama
+**Bukti (dijalankan Dimas sendiri, 14 Des ±07.50):** cek_mulus LULUS (76,0 dtk, 30 transisi) · cek_standar --suntingan LULUS (S1 10 kata, S2 ok, S4 noseri tajam, S5 1,04, S6 judul 0–3 dtk/label 3 dtk, S12 2 hantaman sesudah hening, S13 44 bidikan zoom 25%/potong keras 98%/noir, C5 cocok, D1 76,0, D2 1,74) · cek_video LULUS · sampul.py LULUS (C1 3 kata, C2 y 1000–1302, C3 33,8, C4 34,4, C6 92,9, C5).
+**Naskah baru vs e712ed1:** baris lama 11 ("Pabrik nggak pernah…") dipindah ke kalimat 1, baris perkenalan Ratih dibuang. Urutan logis, tidak ada rujukan yang hilang ("Pintu kubuka" tetap menyambung "Kakek di pintu studio"). Puncak (tahun 79, baju kering) tidak bocor.
+**Sampul:** dua pelat 790113 UPIK/TAMU — ada di video (0–3 dtk & ±44 dtk), jujur, tidak menunjuk A1–A5. Catatan: 790113 juga detail II-E03 (79 + 01.13); tidak ditunjuk/dijelaskan, boleh.
+**Judul baru Ken** "Jam satu malam, seorang kakek datang membawa radio Upik" (55 huruf): jujur (latar naskah "lewat jam satu", jam tangan 01.13 tampil, kalimat 2 = kakek membawa radio milik Upik), tidak mengulang kata sampul. Setuju; judul lama mengulang "nomor serinya sama".
+**Temuan wajib (Kiki/Ken, 0 kredit):**
+1. 67,8–70,1 dtk (hening 0,7 dtk tepat sebelum hantaman "Jawabnya pelan. Tahun tujuh sembilan"): bidikan Ratih hasil pecah_bidikan kehilangan `eks takut` — wajah Ratih tenang/tersenyum tipis di detik paling tegang. Perbaikan: beri `eks: {ratih: takut}` pada potongan kedua (atau ganti dengan `tamutangan`/jam tangan 01.13), render ulang, QC ulang. Pola sama terlihat di M2-05 — kemungkinan bug pecah_bidikan.py (eks tidak diwariskan ke potongan); cek semua folder.
+**Catatan:** 0–2,7 dtk teks bawah menimpa label "UPIK/TAMU" pelat (terbaca, tidak kritis). Kakek tampil utuh & tersenyum (52–67 dtk) sama seperti versi lama yang lulus; tanpa darah.
+**Rubrik no. 5 (Ratih satu-satunya narator):** Ratih 101/132 kata = 77% (< 80%), ada Dodi & Upik. Tidak bisa dipenuhi tanpa suara baru — PENGECUALIAN, keputusan diserahkan ke Bos (bukan cacat render).
+
+## Riwayat QC versi lama (e712ed1)
+
 KEPUTUSAN: PASS
 SHA256: 67d53ed5de500989d0fc09bd3fbb3dc9398529821f0f75574e45eba98a28eb57 (QC ulang setelah REVISI ke-1; hash lama f0ff6979…e0fe9160 GUGUR; render ulang = QC ulang)
 KEPATUHAN: CLEAR (kebijakan diperiksa 19 Nov 2026, 21 hari) · QC Dimas 10 Des 2026 · fiksi Pendengar Terakhir II 2/9, tanpa klaim fakta · label_ai true · untuk_anak false

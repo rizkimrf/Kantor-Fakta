@@ -85,7 +85,13 @@
     5
    ],
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "eks": {
+    "ratih": "takut",
+    "dodi": "takut",
+    "nek": "takut",
+    "upik": "takut"
+   }
   },
   {
    "adegan": "fotobelakang",
@@ -228,12 +234,18 @@
    ],
    "gerak": "tarik",
    "tr": 0,
-   "jeda": 0.3
+   "jeda": 0.3,
+   "eks": {
+    "ratih": "takut",
+    "dodi": "takut",
+    "nek": "takut",
+    "upik": "takut"
+   }
   },
   {
    "adegan": "nekstudio",
    "eks": {
-    "nek": "tenang"
+    "nek": "takut"
    },
    "tegang": 0.55,
    "kunci": [
