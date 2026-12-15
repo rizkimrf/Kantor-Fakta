@@ -1,3 +1,38 @@
+# Evaluasi harian — Sel 15 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 10 video/9 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-07) · `rapor_konten.py` (41 video).
+**Terbit malam ini (unggah manual Bos 19.30–22.00):** (1) **II 1/9 M2-01** "Radio anak ini memutar suaraku sebelum aku bicara" — jadwal Sen 21.00 tapi belum terlihat di YouTube/TikTok dan belum ditandai "Sudah saya unggah" → unggah DULU; (2) **II 2/9 M2-02** "Jam satu malam, seorang kakek datang membawa radio Upik". SHA256 M2-02 di Kantor Visual = SHA QC Dimas (be08b0a7…) → tidak perlu QC ulang. PT-09 dicatat `tayang` (Bos tandai 4 platform, Sen 14 Des ±20.06 WITA).
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views (Δ 24 jam) | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views |
+|---|---|---|---|---|---|---|---|
+| ±24 jam (22 j) | PT-09 Bisikan di telepon | Pendengar Terakhir | 1.267 (baru) | UNKNOWN | UNKNOWN | 0 | 180 |
+| ±47 jam | PT-08 Tujuh tahun | Pendengar Terakhir | 1.263 (+1) | UNKNOWN | UNKNOWN | 0 | 412 (+47) |
+| ±72 jam (71 j) | PT-07 Jam mati jalan sendiri | Pendengar Terakhir | 1.427 (+17) | 47,4% | 0,7 (1) | 0 | 385 |
+| ±94–142 jam | PT-01…PT-06 | Pendengar Terakhir | 421–3.157 (**semua +0**) | 34,5–49,3% | 0–1,0 | PT-05 2 | 92–289 |
+| ±7 hari (167 j) | Siaran pertama kami. Katanya bukan. | pembuka | 1.334 (+0) | 51,9% | 1,5 (2) | 0 | UNKNOWN |
+| ±30 hari | — (belum ada video RK) | — | — | — | — | — | — |
+- Pendengar Terakhir (n=7 dengan % ditonton) median **46,1%** (34,5–49,3); target ≥ 75%. 8 video RK berumur ≥ 70 jam: 8 subscriber dari 10.976 views = **0,7/1.000** (fakta lama 0,9).
+- **Temuan baru:** dalam 24 jam terakhir 7 dari 9 Shorts RK di YouTube tidak bertambah satu view pun; PT-07 +17, PT-08 +1. Setiap Shorts RK berhenti di ±1.200–1.400 views (kecuali PT-05 3.157) — lolos kolam uji pertama, tidak didorong lagi.
+- PT-09 di 22 jam 1.267 ≈ PT-08 di 23 jam (1.262) ≈ PT-07 (1.346). TikTok PT-09 180 di 22 jam < PT-08 365 di 23 jam.
+- Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa.
+- Akun: subscriber YouTube 95 (tetap 2 hari), follower TikTok 799 (−1), suka 3.038 (+14), Facebook 48 (+1), Instagram UNKNOWN.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- Rapor 15 Des (41 video, semua): median 52,4% ditonton · 0,9 subs/1.000 · views 1.497. Tidak ada video fakta di umur ±24/72 jam/7/30 hari yang baru.
+
+## Pola tempat penonton pergi (≥ 2 video) → ATURAN NASKAH
+- Kurva baru PT-07: 0:02 "Jam studio kami macet di satu lewat tiga belas." (−5,4) · **0:05 "Malam ini jarumnya jalan sendiri." (−6,9)** · 0:07 "Padahal baterainya sudah dicopot Dodi sejak minggu lalu." (−5,1). Kini **8/8 video RK bocor terbesar di detik 5–7**.
+- Bukti pertama untuk N3: kalimat detik 5 PT-07 berisi sesuatu yang BERUBAH (jarum jalan) → bocor −6,9; kalimat keadaan PT-05 (−11,1) & PT-06 (−12,3) → bocor hampir dua kali lipat. **N3 tetap berlaku** (n=1 yang patuh, belum final).
+- **Aturan N4 (mulai produksi Jum 18 Des):** detik 4–8 tidak boleh hanya mengulang benda yang sama dari detik 0–3 (PT-07: jam macet → jarum jalan → baterai = tiga kalimat tentang jam yang sama, penonton pergi di setiap batas kalimat 0:02/0:05/0:07). Kalimat kedua wajib memasukkan **pihak/ancaman baru** (suara, orang, nama penonton) — bukan detail tambahan benda yang sama. Ken cek di `cek_fakta`, Dimas di QC.
+
+## Komentar berisi teori Pendengar Terakhir
+- Tidak ada komentar baru (YouTube PT-05 2; TikTok PT-04 2, PT-05 1 — isi sama). Belum ada teori penonton; tidak ada yang dibalas.
+
+## 3 langkah untuk produksi berikutnya (Jum 18 Des 15.00 — minggu ini tanpa produksi)
+1. Naskah Kasus 01/K02/K03: baris detik 4–8 lulus N1+N2+N3+N4 sebelum suara dibuat.
+2. Slot kedua harian kosong mulai Rab 16 Des (stok hanya II 3/9–9/9, 1 per hari s.d. Sel 22 Des) → produksi Jumat isi slot kedua 19–22 Des dulu.
+3. Bos mohon tangkapan Studio "tetap menonton" + sumber trafik PT-07/PT-08/PT-09 (API tidak memberinya) untuk menjelaskan kenapa semua berhenti di ±1.300 views.
+
 # Riset sampul + gaya visual DNA 10 video — Sen 14 Des 2026 01.06–19.00 WITA (Ken, atas perintah Bos)
 Dokumen riset sampul: https://claude.ai/artifact/DPdtJqwLxk4MpqnvhPpgVD · Kantor Visual: kartu PT-09, M2-01…M2-09.
 - Riset: sampul kita di petak beranda 2:3 kontras 17–21 vs median pemenang niche 27; aturan sampul baru (kejanggalan + 2–4 kata, Poppins putih + 1 kata amber, zona aman y 380–1400, gerbang C1–C6 `scripts/sampul.py`).

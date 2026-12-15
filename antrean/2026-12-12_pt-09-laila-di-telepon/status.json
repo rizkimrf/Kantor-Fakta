@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "PT-09",
   "judul": "Bisikan di telepon memanggil nama penyiar, terakhir namaku",
   "format_resep": "pendengar-terakhir",
@@ -85,19 +85,38 @@
       "oleh": "Bos",
       "waktu": "2026-12-14T19:05+08:00",
       "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-15T18:20+08:00",
+      "catatan": "Bos menandai sudah diunggah manual (YouTube/TikTok/IG/FB, Sen 14 Des ±20.06–20.10 WITA); diterapkan sesi 18.17."
     }
   ],
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "id": "BnR4p_lMHFE",
+      "waktu": "2026-12-14T12:06:38.043Z",
+      "catatan": "unggah manual",
+      "url": "https://youtube.com/shorts/BnR4p_lMHFE",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-14T12:10:10.415Z",
+      "catatan": "unggah manual",
+      "video_id": "7719130559653481746",
+      "url": "https://www.tiktok.com/@ternyatabegitu_official/video/7719130559653481746?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
+      "id": "manual",
+      "waktu": "2026-12-14T12:10:15.528Z",
       "catatan": "unggah manual"
     },
     "facebook": {
+      "id": "manual",
+      "waktu": "2026-12-14T12:10:16.970Z",
       "catatan": "unggah manual"
     }
   },
@@ -112,5 +131,24 @@
   "video_asset_id": "71250b3a2d9dd5450523d88e3b1325bf",
   "thumb_asset_id": "e42252d368054f0f8813fac6f6e63ef2",
   "jadwal_tayang": "2026-12-14T19:30:00+08:00",
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-15T10:18+00:00",
+      "video_id": "BnR4p_lMHFE",
+      "umur_jam": 22.2,
+      "views": 1267,
+      "likes": 13,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-15T10:18+00:00",
+      "platform_id": "7719130559653481746",
+      "umur_jam": 22.2,
+      "views": 180,
+      "likes": 15,
+      "komentar": 0,
+      "share": 0
+    }
+  }
 }
