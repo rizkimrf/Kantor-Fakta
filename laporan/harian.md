@@ -1,3 +1,40 @@
+# Evaluasi harian — Rab 16 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 11 video/10 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-08) · `rapor_konten.py` (42 video).
+**Terbit malam ini (unggah manual Bos 19.30–22.00):** (1) **II 2/9 M2-02** "Jam satu malam, seorang kakek datang membawa radio Upik" — jadwal Sel 15 Des, belum ada di YouTube & belum ditandai → unggah DULU; (2) **II 3/9 M2-03** "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada". SHA256 video M2-03 di Kantor Visual = SHA QC Dimas (253b17ac…), M2-02 sudah dicek kemarin (be08b0a7…) → tidak perlu QC ulang. **M2-01 dicatat `tayang`** (Bos tandai 4 platform, Sel 15 Des ±23.43–23.48 WITA).
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views (Δ 24 jam) | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views |
+|---|---|---|---|---|---|---|---|
+| ±24 jam (18,5 j) | II 1/9 M2-01 Radio anak ini memutar suaraku | Pendengar Terakhir | **303** (baru) | UNKNOWN | UNKNOWN | 0 | 91 |
+| ±46 jam | PT-09 Bisikan di telepon | Pendengar Terakhir | 1.271 (+4) | UNKNOWN | UNKNOWN | 0 | 201 (+21) |
+| ±72 jam (71 j) | PT-08 Tujuh tahun | Pendengar Terakhir | 1.263 (+0) | 48,8% | 0 | 0 | 414 (+2) |
+| ±95–166 jam | PT-01…PT-07 | Pendengar Terakhir | 421–3.157 (**semua +0**) | 34,6–49,5% | 0–1,0 | PT-05 2 | 92–385 |
+| ±7 hari (166 j) | PT-01 Penelepon 01.13 | Pendengar Terakhir | 1.213 (+0) | 46,2% | 0,8 (1) | 0 | 289 |
+| ±8 hari (191 j) | Siaran pertama kami. Katanya bukan. | pembuka | 1.334 (+0) | 51,9% | 1,5 (2) | 0 | UNKNOWN |
+| ±30 hari | — (belum ada video RK) | — | — | — | — | — | — |
+- Pendengar Terakhir (n=8 dengan % ditonton) median **46,9%** (34,6–49,5); target ≥ 75%. 9 video RK berumur ≥ 70 jam: 8 subscriber dari 12.239 views = **0,7/1.000** (fakta lama 0,9).
+- **Dalam 24 jam, 9 dari 10 Shorts RK lama +0 views YouTube** (PT-09 +4). Semua berhenti di ±1.200–1.400 (PT-05 3.157).
+- **Temuan baru — M2-01 jauh di bawah:** 303 views YouTube di 18,5 jam vs PT-09 1.267 di 22 jam (±¼); TikTok 91 vs PT-09 180. Dua penyebab yang belum bisa dipisahkan: (a) diunggah ±23.48 WITA, di luar jendela 19.30–22.00; (b) bagian lanjutan "II" yang butuh cerita sebelumnya. M2-02 malam ini (diunggah di jam biasa) jadi pembanding.
+- Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa (baru Pendengar Terakhir).
+- Akun: subscriber YouTube 95 (tetap 3 hari), follower TikTok 799 (tetap), suka 3.044 (+6), Facebook 49 (+1), Instagram UNKNOWN.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- Rapor 16 Des (42 video, semua): median 52,1% ditonton · 0,9 subs/1.000. Tidak ada video fakta di umur ±24/72 jam/7/30 hari yang baru.
+
+## Pola tempat penonton pergi (≥ 2 video) → ATURAN NASKAH
+- Kurva baru PT-08: **0:05 "Malam ini goresannya bertambah sendiri." (−4,3)** · **0:07 "Semuanya angka tahun." (−7,8)** · 0:11 "Tahun Laila hilang." (−5,5). Kini 9/9 video RK bocor terbesar di detik 5–7.
+- **N3 bukti ke-2:** kalimat detik 5 yang BERUBAH — PT-07 "jarumnya jalan sendiri" −6,9, PT-08 "goresannya bertambah sendiri" −4,3 — vs kalimat keadaan PT-05 −11,1 & PT-06 −12,3. N3 tetap (n=2 patuh, arah konsisten).
+- **N4 bukti ke-2:** PT-08 kalimat ketiga hanya menambah detail benda yang sama (goresan → angka tahun) → bocor terbesar −7,8, sama seperti PT-07 (jam → jarum → baterai). N4 resmi untuk produksi Jum 18 Des.
+- **Aturan N5 (mulai produksi Jum 18 Des):** detik 8–12 tidak boleh bergantung pada nama/kejadian dari video lain (PT-08 0:11 "Tahun Laila hilang." −5,5; PT-06 lanjutan 421 views; M2-01 bagian II 303 views). Setiap nama yang muncul dijelaskan di kalimat yang sama dengan apa yang sedang terjadi padanya. Ken cek di `cek_fakta`, Dimas di QC.
+
+## Komentar berisi teori Pendengar Terakhir
+- Tidak ada komentar baru (YouTube PT-05 2; TikTok PT-04 2, PT-05 1 — isi sama). Belum ada teori penonton; tidak ada yang dibalas.
+
+## 3 langkah untuk produksi berikutnya (Jum 18 Des 15.00)
+1. Naskah Kasus K02/K03: baris detik 4–12 lulus N1–N5 sebelum suara dibuat (cerita tuntas, tanpa nama dari video lain).
+2. Slot kedua harian kosong (stok II 3/9–9/9, 1 per hari s.d. Sel 22 Des) → produksi Jumat isi slot kedua 19–22 Des dulu.
+3. Bos mohon unggah di 19.30–22.00 (M2-01 naik 23.48 → ¼ views biasa) + tangkapan Studio "tetap menonton" & sumber trafik PT-08/PT-09/M2-01.
+
 # Evaluasi harian — Sel 15 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.18 UTC) · `statistik_sosial.py` (TikTok OK 10 video/9 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-07) · `rapor_konten.py` (41 video).
 **Terbit malam ini (unggah manual Bos 19.30–22.00):** (1) **II 1/9 M2-01** "Radio anak ini memutar suaraku sebelum aku bicara" — jadwal Sen 21.00 tapi belum terlihat di YouTube/TikTok dan belum ditandai "Sudah saya unggah" → unggah DULU; (2) **II 2/9 M2-02** "Jam satu malam, seorang kakek datang membawa radio Upik". SHA256 M2-02 di Kantor Visual = SHA QC Dimas (be08b0a7…) → tidak perlu QC ulang. PT-09 dicatat `tayang` (Bos tandai 4 platform, Sen 14 Des ±20.06 WITA).

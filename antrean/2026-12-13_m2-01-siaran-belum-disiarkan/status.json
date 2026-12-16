@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "M2-01",
   "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
   "format_resep": "pendengar-terakhir",
@@ -100,20 +100,35 @@
       "waktu": "2026-12-15T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Sel 15 Des: belum terlihat di YouTube/TikTok & belum ditandai diunggah (jadwal Sen 21.00 lewat) → unggah malam ini SEBELUM II 2/9."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-16T18:20+08:00",
+      "catatan": "Bos tandai \"Sudah saya unggah\" 4 platform (Sel 15 Des ±23.43–23.48 WITA)."
     }
   ],
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "id": "2Xlapkit-UU",
+      "waktu": "2026-12-15T15:48:02.846Z",
+      "url": "https://youtube.com/shorts/2Xlapkit-UU",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-15T15:46:42.887Z",
+      "video_id": "7719557762635681042",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7719557762635681042?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-15T15:43:25.651Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-15T15:43:24.813Z"
     }
   },
   "versi_lama": {
@@ -127,5 +142,24 @@
   "video_asset_id": "c93f32ca692303d336592825dfab6c75",
   "thumb_asset_id": "ff1886e75e0064f797ed1f6e78257f76",
   "jadwal_tayang": "2026-12-14T21:00:00+08:00",
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-16T10:18+00:00",
+      "video_id": "2Xlapkit-UU",
+      "umur_jam": 18.5,
+      "views": 303,
+      "likes": 2,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-16T10:18+00:00",
+      "platform_id": "7719557762635681042",
+      "umur_jam": 18.5,
+      "views": 91,
+      "likes": 5,
+      "komentar": 0,
+      "share": 0
+    }
+  }
 }
