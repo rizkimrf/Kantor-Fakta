@@ -16,7 +16,7 @@ import json, sys, time
 from pathlib import Path
 
 import torch
-from diffusers import StableDiffusionXLPipeline, LCMScheduler
+from diffusers import StableDiffusionXLPipeline, LCMScheduler, DPMSolverMultistepScheduler
 from PIL import Image
 
 PJ = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")); OUT = Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
@@ -27,8 +27,14 @@ print(f"[info] {'GPU ' + torch.cuda.get_device_name(0) if GPU else 'prosesor (ta
 
 pipe = StableDiffusionXLPipeline.from_pretrained("stabilityai/stable-diffusion-xl-base-1.0", torch_dtype=dtype,
                                                  variant="fp16" if GPU else None, use_safetensors=True)
-pipe.load_lora_weights("latent-consistency/lcm-lora-sdxl"); pipe.fuse_lora()
-pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
+# 16 Des: di GPU (Colab) pakai MUTU PENUH (28 langkah, patuh prompt, gaya lukis); mode cepat LCM hanya untuk prosesor/laptop
+CEPAT = (not GPU) or "--cepat" in sys.argv
+if CEPAT:
+    pipe.load_lora_weights("latent-consistency/lcm-lora-sdxl"); pipe.fuse_lora()
+    pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
+else:
+    pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
+print(f"[info] mode {'cepat (LCM 6 langkah)' if CEPAT else 'mutu penuh (28 langkah)'}", flush=True)
 butuh_acuan = any(g.get("acuan") for g in PJ["gambar"])
 if butuh_acuan:
     from transformers import CLIPVisionModelWithProjection
@@ -47,13 +53,14 @@ def potong(im):
     return remove(im, session=sesi_rembg, alpha_matting=True)
 
 gaya, negatif = PJ.get("gaya", ""), PJ.get("negatif", "")
+GAGAL = []
 urut = sorted(PJ["gambar"], key=lambda g: 1 if g.get("acuan") else 0)   # gambar acuan (lembar tokoh) dibuat dulu
 for n, g in enumerate(urut, 1):
     f = OUT / f"{g['nama']}.png"
     if f.exists() and g["nama"] not in ULANG: print(f"[lewat] {f.name} sudah ada"); continue
     w, h = g.get("ukuran", [1344, 768]); t0 = time.time()
-    arg = dict(prompt=f"{g['prompt']}, {gaya}", negative_prompt=negatif, width=w, height=h,
-               num_inference_steps=int(g.get("langkah", 6)), guidance_scale=float(g.get("panduan", 1.5)),
+    arg = dict(prompt=f"{g['prompt']}, {gaya}", negative_prompt=", ".join(x for x in (g.get("negatif", ""), negatif) if x), width=w, height=h,
+               num_inference_steps=int(g.get("langkah", 6 if CEPAT else 28)), guidance_scale=float(g.get("panduan", 1.5 if CEPAT else 6.5)),
                generator=torch.Generator("cpu").manual_seed(int(g.get("seed", 1013 + n))))
     if butuh_acuan:
         if g.get("acuan"):
@@ -61,9 +68,13 @@ for n, g in enumerate(urut, 1):
             pipe.set_ip_adapter_scale(float(g.get("kuat_acuan", .65))); arg["ip_adapter_image"] = ref
         else:
             pipe.set_ip_adapter_scale(0.0); arg["ip_adapter_image"] = Image.new("RGB", (224, 224), (40, 40, 40))
-    im = pipe(**arg).images[0]
-    if g.get("potong", g.get("jenis") in ("tokoh", "benda")):
-        im.save(OUT / f"{g['nama']}_asli.png"); im = potong(im)
-    im.save(f)
-    print(f"[{n}/{len(urut)}] {f.name}  {time.time() - t0:.0f} dtk", flush=True)
-print(f"[ok] selesai: {OUT}")
+    try:   # satu gambar gagal tidak menghentikan yang lain
+        im = pipe(**arg).images[0]
+        if g.get("potong", g.get("jenis") in ("tokoh", "benda")):
+            im.save(OUT / f"{g['nama']}_asli.png"); im = potong(im)
+        im.save(f)
+        print(f"[{n}/{len(urut)}] {f.name}  {time.time() - t0:.0f} dtk", flush=True)
+    except Exception as e:
+        GAGAL.append(g["nama"]); print(f"[GAGAL {n}/{len(urut)}] {g['nama']}: {type(e).__name__}: {e}", flush=True)
+        if GPU: torch.cuda.empty_cache()
+print("[ok] selesai:", OUT, ("| GAGAL: " + ", ".join(GAGAL) + " (kirim tangkapan layar ke Ken)") if GAGAL else "")

@@ -1,29 +1,124 @@
 {
- "_catatan": "Prototipe 30 dtk gaya ilustrasi lukis gelap (Bos 15 Des 00.31). Dibuat dengan sd/buat_gambar.py (gratis). Semua tempat & tokoh fiksi.",
- "gaya": "dark painterly digital illustration, semi-realistic, mature horror film still, Indonesian setting, cinematic low-key lighting, deep shadows, muted teal and near-black palette, warm sodium-orange lamp light, wet surfaces, mist, visible brush texture, highly detailed, no text",
- "negatif": "cartoon, chibi, anime, cute, childish, bright saturated colors, flat colors, thick outlines, text, letters, watermark, logo, signature, gore, blood, wound, nudity, deformed hands, extra fingers, extra limbs, duplicate person, lowres, blurry, jpeg artifacts",
+ "_catatan": "Prototipe 30 dtk gaya ilustrasi lukis gelap. v2 16 Des: prompt dipadatkan (SDXL hanya membaca ±77 token), subjek dulu lalu gaya; mutu penuh 28 langkah di GPU.",
+ "gaya": "dark horror concept art painting, painterly brushstrokes, muted teal and black, warm orange lamplight, cinematic night",
+ "negatif": "photo, photograph, daylight, dusk, blue hour, bright, cartoon, anime, cute, text, letters, watermark, logo, blood, gore, nudity, deformed hands, extra fingers, blurry, lowres",
  "gambar": [
-  {"nama": "latar_gang", "jenis": "latar", "ukuran": [1344, 768], "seed": 1301,
-   "prompt": "narrow wooden kampung alley beside a river in Banjarmasin at 1 AM after rain, old stilt houses with rusty zinc roofs, wet wooden boardwalk path leading into the distance, a small empty wooden night-watch hut on the right side, a single dim street lamp at the far end of the alley glowing orange in the fog, power lines, puddles reflecting the lamp, no people"},
-  {"nama": "hantu", "jenis": "tokoh", "ukuran": [832, 1216], "seed": 1302,
-   "prompt": "a terrifying ghost, unnaturally tall and thin figure standing still, very long wet black hair covering the entire face, head tilted sideways at an impossible angle, arms far too long hanging below the knees with long thin pale fingers, wearing a faded old brown striped lurik shirt and dark sarong, grey bloodless skin, full body from head to feet, standing on plain flat dark grey studio background"},
-  {"nama": "pos_dalam", "jenis": "latar", "ukuran": [1344, 768], "seed": 1303,
-   "prompt": "inside an empty small wooden night-watch hut (pos ronda) at night, rough wooden plank walls, a rusty nail on the wall, a wooden bench, rain falling outside the open side, cold blue moonlight and a weak orange lamp glow, empty center area, no people"},
-  {"nama": "kentongan", "jenis": "benda", "ukuran": [832, 1216], "seed": 1304,
-   "prompt": "an old bamboo kentongan slit drum hanging vertically from a frayed rope, weathered yellow-brown bamboo with a long dark vertical slit, a faded red thread tied around it, wet and dripping, single object centered, plain flat dark grey studio background"},
-  {"nama": "studio", "jenis": "latar", "ukuran": [1344, 768], "seed": 1305,
-   "prompt": "small old community radio studio at 1 AM, empty host chair at a wooden desk, vintage microphone on a boom arm, analog mixing console with faders, glowing red ON AIR lamp on the wall, rain streaking down a dark window, warm desk lamp, stacks of cassette tapes, cozy but eerie, no people"},
-  {"nama": "ratih", "jenis": "tokoh", "ukuran": [832, 1216], "seed": 1306,
-   "prompt": "Indonesian woman radio host in her late twenties, maroon hijab, mustard cardigan over a cream blouse, headphones around her neck, calm warm intimate expression, slightly tired eyes, upper body from waist up, facing the viewer, plain flat dark grey studio background"},
-  {"nama": "ratih_cemas", "jenis": "tokoh", "ukuran": [832, 1216], "seed": 1307, "acuan": "ratih",
-   "prompt": "the same Indonesian woman radio host in maroon hijab and mustard cardigan, leaning slightly forward, worried uneasy expression, eyes looking sideways, upper body from waist up, plain flat dark grey studio background"},
-  {"nama": "teras", "jenis": "latar", "ukuran": [1344, 768], "seed": 1308,
-   "prompt": "front porch of an old wooden Banjar stilt house at night in heavy rain, closed wooden door and shutters, a kerosene lantern hanging under the roof glowing orange, rain dripping from the roof edge, an old wooden bench on the left, dark banana trees and mist behind, wet wooden floor planks, no people"},
-  {"nama": "iman", "jenis": "tokoh", "ukuran": [832, 1216], "seed": 1309,
-   "prompt": "old Indonesian man in his sixties, thin and tired, deep wrinkles, grey stubble, wearing a black peci cap, faded brown striped shirt and a checkered sarong, holding a small flashlight, standing, full body from head to feet, facing three-quarter to the viewer, plain flat dark grey studio background"},
-  {"nama": "iman_takut", "jenis": "tokoh", "ukuran": [832, 1216], "seed": 1310, "acuan": "iman",
-   "prompt": "the same old Indonesian man in black peci and striped shirt, close-up of head and shoulders, terrified wide eyes, mouth slightly open, sweat on his forehead, lit from below by a flashlight, plain flat dark grey studio background"},
-  {"nama": "jendela", "jenis": "latar", "ukuran": [1344, 768], "seed": 1311,
-   "prompt": "a rain-wet window glass of a wooden house at night seen from inside, a long pale grey hand with unnaturally long thin fingers pressed flat against the glass from outside, darkness and mist beyond, water droplets running down, faint orange lantern reflection"}
+  {
+   "nama": "latar_gang",
+   "jenis": "latar",
+   "ukuran": [
+    1344,
+    768
+   ],
+   "seed": 1301,
+   "prompt": "narrow wooden boardwalk alley between old stilt houses by a river in Banjarmasin at 1 AM, pitch black sky, small empty wooden guard hut on the right, one dim street lamp far away, fog, wet planks, no people"
+  },
+  {
+   "nama": "hantu",
+   "jenis": "tokoh",
+   "ukuran": [
+    832,
+    1216
+   ],
+   "seed": 1302,
+   "prompt": "tall thin ghost of an old night watchman, long wet black hair completely covering the face, head tilted sideways unnaturally, arms too long, faded brown striped shirt, dark sarong, grey skin, full body, plain dark grey background",
+   "negatif": "visible face, eyes, nose, mouth, smiling, bare chest, muscular"
+  },
+  {
+   "nama": "pos_dalam",
+   "jenis": "latar",
+   "ukuran": [
+    1344,
+    768
+   ],
+   "seed": 1303,
+   "prompt": "inside an empty small wooden night guard hut at night, rough plank walls, a rusty nail on the wall, wooden bench, rain outside, cold moonlight and weak orange lamp, no people"
+  },
+  {
+   "nama": "kentongan",
+   "jenis": "benda",
+   "ukuran": [
+    832,
+    1216
+   ],
+   "seed": 1304,
+   "prompt": "old bamboo kentongan slit drum hanging vertically from a frayed rope, long dark slit, faded red thread, wet, single object, plain dark grey background"
+  },
+  {
+   "nama": "studio",
+   "jenis": "latar",
+   "ukuran": [
+    1344,
+    768
+   ],
+   "seed": 1305,
+   "prompt": "small old community radio studio at night, empty chair, vintage microphone on boom arm, analog mixing console, glowing red on-air light box, rain on dark window, warm desk lamp, cassette tapes, no people"
+  },
+  {
+   "nama": "ratih",
+   "jenis": "tokoh",
+   "ukuran": [
+    832,
+    1216
+   ],
+   "seed": 1306,
+   "prompt": "Indonesian woman radio host in her late twenties, maroon hijab, mustard cardigan, cream blouse, headphones around neck, calm intimate expression, waist-up portrait, plain dark grey background",
+   "negatif": "multiple people, extra arms"
+  },
+  {
+   "nama": "ratih_cemas",
+   "jenis": "tokoh",
+   "ukuran": [
+    832,
+    1216
+   ],
+   "seed": 1307,
+   "acuan": "ratih",
+   "prompt": "the same Indonesian woman, maroon hijab, mustard cardigan, leaning forward, worried expression, glancing sideways, waist-up, plain dark grey background",
+   "negatif": "multiple people, extra arms"
+  },
+  {
+   "nama": "teras",
+   "jenis": "latar",
+   "ukuran": [
+    1344,
+    768
+   ],
+   "seed": 1308,
+   "prompt": "porch of an old wooden Banjar stilt house at night in heavy rain, closed wooden door and shutters, kerosene lantern glowing orange, old wooden bench, dark banana trees, mist, no people"
+  },
+  {
+   "nama": "iman",
+   "jenis": "tokoh",
+   "ukuran": [
+    832,
+    1216
+   ],
+   "seed": 1309,
+   "prompt": "thin old Indonesian man in his sixties, tired wrinkled face, grey stubble, black peci cap, faded brown striped shirt, checkered sarong, holding a flashlight, full body standing, plain dark grey background",
+   "negatif": "multiple people, extra arms"
+  },
+  {
+   "nama": "iman_takut",
+   "jenis": "tokoh",
+   "ukuran": [
+    832,
+    1216
+   ],
+   "seed": 1310,
+   "acuan": "iman",
+   "prompt": "the same thin old Indonesian man, black peci cap, striped shirt, head and shoulders close-up, terrified wide eyes, mouth slightly open, sweat, lit from below by a flashlight, plain dark grey background",
+   "negatif": "multiple people, extra arms"
+  },
+  {
+   "nama": "jendela",
+   "jenis": "latar",
+   "ukuran": [
+    1344,
+    768
+   ],
+   "seed": 1311,
+   "prompt": "rain-wet window of a wooden house at night seen from inside, a long pale grey hand with unnaturally long fingers pressed against the glass from outside, darkness and mist beyond"
+  }
  ]
 }
