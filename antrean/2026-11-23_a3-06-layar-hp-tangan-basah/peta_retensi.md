@@ -1,5 +1,5 @@
 # Peta retensi — Kenapa Layar HP Error Saat Tangan Basah? Tebak Dulu
-YouTube `oFEi2uET2Js` · durasi 0:59 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
+YouTube `oFEi2uET2Js` · durasi 0:59 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -1,5 +1,5 @@
 # Peta retensi — Cabai Asli Indonesia atau Bukan? Namanya Ternyata Dipinjam
-YouTube `RKo72AsEddM` · durasi 0:55 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
+YouTube `RKo72AsEddM` · durasi 0:55 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -1,5 +1,5 @@
 # Peta retensi — Cara Kerja Sabun Menghilangkan Minyak? Ternyata Dibungkus
-YouTube `P3l1Qzi-1hU` · durasi 0:54 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
+YouTube `P3l1Qzi-1hU` · durasi 0:54 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "M2-02",
   "judul": "Jam satu malam, seorang kakek datang membawa radio Upik",
   "format_resep": "pendengar-terakhir",
@@ -95,20 +95,38 @@
       "waktu": "2026-12-15T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Sel 15 Des: SHA256 video Kantor Visual (bb51…) = SHA QC Dimas be08b0a7… → siap unggah manual malam ini sesudah II 1/9."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-17T18:25+08:00",
+      "catatan": "Bos tandai \"Sudah saya unggah\" TikTok/IG/FB (Rab 16 Des ±19.07–19.11 WITA); YouTube NSgYG8AyNq4 dicocokkan statistik_youtube.py."
     }
   ],
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "NSgYG8AyNq4",
+      "url": "https://youtube.com/shorts/NSgYG8AyNq4",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "video_id": "7719858141290286344",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7719858141290286344?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i",
+      "id": "manual",
+      "waktu": "2026-12-16T11:11:30.079Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-16T11:07:55.705Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-16T11:07:56.851Z"
     }
   },
   "versi_lama": {
@@ -122,5 +140,24 @@
   "video_asset_id": "bb51bde7486545d2b0f9f61dd4a48b78",
   "thumb_asset_id": "7428ea15ce1f485d92b0f9dae13e98d6",
   "jadwal_tayang": "2026-12-15T19:30:00+08:00",
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-17T10:22+00:00",
+      "video_id": "NSgYG8AyNq4",
+      "umur_jam": 23.1,
+      "views": 1199,
+      "likes": 17,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-17T10:22+00:00",
+      "platform_id": "7719858141290286344",
+      "umur_jam": 23.2,
+      "views": 79,
+      "likes": 4,
+      "komentar": 0,
+      "share": 0
+    }
+  }
 }

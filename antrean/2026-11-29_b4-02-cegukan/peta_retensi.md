@@ -1,5 +1,5 @@
 # Peta retensi — Cegukan katanya ada yang ngomongin? Ternyata bukan
-YouTube `oaknYr5V9pk` · durasi 0:56 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
+YouTube `oaknYr5V9pk` · durasi 0:56 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

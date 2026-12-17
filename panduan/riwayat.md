@@ -87,3 +87,4 @@
 - 2026-12-10 · M2-01 "Radio anak ini memutar suaraku sebelum aku bicara" (Pendengar Terakhir II 1/9) · latar: studio malam sesudahnya, jam jalan lewat 01.13 · teror: radio saku mengucap kalimat Ratih 3 dtk lebih dulu → meramal telepon → bicara saat Ratih diam · cliffhanger: suara tanpa sumber (3 ketukan di pintu terkunci) · bayar E13, tanam II-E01
 - 2026-12-12 18.30 WITA | PT-07 v2 "Jam mati di studio kami jalan sendiri malam ini" (Pendengar Terakhir 7/9) | Bos unggah manual 4 platform (TikTok/IG/FB 12 Des, YouTube dikonfirmasi 13 Des, ID rquB7V0hCTw) → tayang
 - 2026-12-14 ±20.06 WITA | PT-09 v-DNA "Bisikan di telepon memanggil nama penyiar, terakhir namaku" (Pendengar Terakhir 9/9) | Bos unggah manual 4 platform (YouTube BnR4p_lMHFE) → tayang
+- 2026-12-16 ±19.07 WITA | M2-02 "Jam satu malam, seorang kakek datang membawa radio Upik" (Pendengar Terakhir II 2/9) | Bos unggah manual 4 platform (YouTube NSgYG8AyNq4) → tayang

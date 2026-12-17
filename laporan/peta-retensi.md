@@ -1,12 +1,13 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-16 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-17 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-14 | Bisikan di telepon memanggil nama penyiar, te | 1:27 | 112% | 36% | 16% | 0.63 | – | 0:06 Ratih: "Aku Ratih, penyiar Radio Kentongan." |
 | 2026-12-13 | Goresan di kursi siaranku bertambah sendiri | 1:03 | 114% | 42% | 21% | 0.62 | – | 0:07 Ratih: "Semuanya angka tahun." |
 | 2026-12-12 | Jam mati di studio kami jalan sendiri malam i | 1:05 | 111% | 40% | 25% | 0.51 | – | 0:05 Ratih: "Malam ini jarumnya jalan sendiri." |
-| 2026-12-11 | Suara Upik datang dari bawah lantai studio ka | 1:04 | 118% | 39% | 25% | 0.62 | – | 0:06 Ratih: "Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat." |
+| 2026-12-11 | Suara Upik datang dari bawah lantai studio ka | 1:04 | 118% | 38% | 24% | 0.62 | – | 0:06 Ratih: "Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat." |
 | 2026-12-11 | Jam satu kurang lima, Upik hilang dari studio | 1:04 | 106% | 27% | 14% | 0.59 | – | 0:05 Ratih: "Pintu studio masih digerendel dari dalam." |
 | 2026-12-10 | Surat tua ini tahu semua lagu yang kami putar | 1:07 | 124% | 41% | 30% | 0.61 | – | 0:06 Ratih: "Surat itu kami temukan di gudang bekas kantor pos." |
 | 2026-12-10 | Ada surat untuk radio kami, dikirim sebelum r | 1:05 | 110% | 32% | 22% | 0.6 | – | 0:06 Ratih: "Semalam, penelepon jam satu lewat tiga belas tahu namaku." |

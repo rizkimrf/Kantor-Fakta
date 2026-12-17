@@ -1,5 +1,5 @@
 # Peta retensi — Micin Bikin Bodoh? Awalnya dari Surat yang Cuma Menebak
-YouTube `hkBA8147FRY` · durasi 1:30 · penonton organik · data s.d. 2026-12-14 (dibuat `scripts/peta_retensi.py`)
+YouTube `hkBA8147FRY` · durasi 1:30 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
