@@ -1,126 +1,139 @@
 {
-  "tahap": "disetujui",
-  "id_usulan": "M2-03",
-  "judul": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
-  "format_resep": "pendengar-terakhir",
-  "playlist": "pendengar-terakhir",
-  "latar": "studio & teras Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam yang sama, lewat jam satu, hujan",
-  "rencana_tayang": "2026-12-16 19:30 WITA",
-  "catatan_bos": "",
-  "masalah": null,
-  "riwayat": [
-    {
-      "waktu": "2026-12-10T18:40+08:00",
-      "siapa": "Ken",
-      "teks": "Produksi atas perintah Bos (chat 10 Des malam: 'lanjutkan produksi 2 konten berikutnya'): M2-03 dari kantor/usulan (disetujui). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 7.856/40.000."
-    },
-    {
-      "waktu": "2026-12-10T18:45+08:00",
-      "siapa": "Laras",
-      "teks": "rencana_bagian.md dari data/easter_egg.json alur_musim2."
-    },
-    {
-      "waktu": "2026-12-10T18:50+08:00",
-      "siapa": "Rudi",
-      "teks": "seo.md + rencana_marketing.md + unggah.json/paket_unggah.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
-    },
-    {
-      "waktu": "2026-12-10T19:00+08:00",
-      "siapa": "Putri",
-      "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (156 kata, H9 tanpa bisikan)."
-    },
-    {
-      "dari": "cek_fakta",
-      "ke": "produksi",
-      "oleh": "Ken",
-      "waktu": "2026-12-10T19:05+08:00",
-      "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
-    },
-    {
-      "waktu": "2026-12-10T22:00+08:00",
-      "siapa": "Kiki",
-      "teks": "Kiki: suara 1.299 huruf (±675 kredit). Sebelum render: adegan 0 wajah Ratih, 3 adegan panjang dipotong. Putaran 1 (QC REVISI ke-1): Nek Ijah membelakangi + tangan gemetar, close-up radio kembar menyala. cek_video/cek_mulus/cek_standar LULUS, -14 LUFS."
-    },
-    {
-      "dari": "produksi",
-      "ke": "review",
-      "oleh": "Ken",
-      "waktu": "2026-12-10T22:05+08:00",
-      "catatan": "review.md: rubrik 10/10."
-    },
-    {
-      "waktu": "2026-12-10T22:30+08:00",
-      "siapa": "Dimas",
-      "teks": "QC REVISI ke-1 lalu QC ulang PASS (SHA256 d7430d8b…969d), rubrik 10/10."
-    },
-    {
-      "dari": "review",
-      "ke": "menunggu_persetujuan",
-      "oleh": "Ken",
-      "waktu": "2026-12-10T22:35+08:00",
-      "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
-    },
-    {
-      "dari": "menunggu_persetujuan",
-      "ke": "disetujui",
-      "oleh": "Bos (Kantor Visual)",
-      "waktu": "2026-12-11T02:17:54Z",
-      "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
-    },
-    {
-      "waktu": "2026-12-14T16:30+08:00",
-      "siapa": "Ken",
-      "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul 'PENJUALNYA ADIKKU' (adegan lapak). Judul: 'Radio tamu kami pernah dijual adikku yang hilang' -> 'Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada'."
-    },
-    {
-      "dari": "disetujui",
-      "ke": "menunggu_persetujuan",
-      "oleh": "Ken",
-      "waktu": "2026-12-14T16:30+08:00",
-      "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
-    },
-    {
-      "dari": "menunggu_persetujuan",
-      "ke": "disetujui",
-      "oleh": "Bos",
-      "waktu": "2026-12-14T19:05+08:00",
-      "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
-    },
-    {
-      "waktu": "2026-12-16T18:25+08:00",
-      "siapa": "Ken",
-      "teks": "Sesi 18.17 Rab 16 Des: SHA256 video Kantor Visual (035e…) = SHA QC Dimas 253b17ac… → siap unggah manual malam ini sesudah II 2/9."
-    },
-    {
-      "waktu": "2026-12-17T18:25+08:00",
-      "siapa": "Ken",
-      "teks": "Sesi 18.17 Kam 17 Des: belum diunggah Rab (Bos hanya mengunggah II 2/9) → unggah malam ini SEBELUM II 4/9. SHA256 aset Kantor Visual = QC Dimas (253b17ac…)."
-    }
-  ],
-  "terbit": {
-    "youtube": {
-      "catatan": "unggah manual"
-    },
-    "tiktok": {
-      "catatan": "unggah manual"
-    },
-    "instagram": {
-      "catatan": "unggah manual"
-    },
-    "facebook": {
-      "catatan": "unggah manual"
-    }
+ "tahap": "tayang",
+ "id_usulan": "M2-03",
+ "judul": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
+ "format_resep": "pendengar-terakhir",
+ "playlist": "pendengar-terakhir",
+ "latar": "studio & teras Radio Kentongan di gedung bekas kantor pos, ujung pasar kota kecil; malam yang sama, lewat jam satu, hujan",
+ "rencana_tayang": "2026-12-16 19:30 WITA",
+ "catatan_bos": "",
+ "masalah": null,
+ "riwayat": [
+  {
+   "waktu": "2026-12-10T18:40+08:00",
+   "siapa": "Ken",
+   "teks": "Produksi atas perintah Bos (chat 10 Des malam: 'lanjutkan produksi 2 konten berikutnya'): M2-03 dari kantor/usulan (disetujui). Format cerita baru + rubrik 10/10. Kredit ElevenLabs sisa 7.856/40.000."
   },
-  "versi_lama": {
-    "commit": "e712ed1",
-    "judul": "Radio tamu kami pernah dijual adikku yang hilang",
-    "video_asset_id": "f3889c60fcece3373f918c6e8797387e",
-    "thumb_asset_id": "b0c6efd0d4e6d65adef4a32343e4ecd6",
-    "rencana_tayang": "2026-12-14 19:30 WITA",
-    "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-03-nomor-seri-sama"
+  {
+   "waktu": "2026-12-10T18:45+08:00",
+   "siapa": "Laras",
+   "teks": "rencana_bagian.md dari data/easter_egg.json alur_musim2."
   },
-  "video_asset_id": "035e2a3b10646983bd057bc3c4fc4d05",
-  "thumb_asset_id": "602755a2d70e0816d284b07c245b3a20",
-  "jadwal_tayang": "2026-12-16T19:30:00+08:00",
-  "unggah_manual_bos": true
+  {
+   "waktu": "2026-12-10T18:50+08:00",
+   "siapa": "Rudi",
+   "teks": "seo.md + rencana_marketing.md + unggah.json/paket_unggah.md (judul hook tanpa nomor seri, SUARA PUBLIK)."
+  },
+  {
+   "waktu": "2026-12-10T19:00+08:00",
+   "siapa": "Putri",
+   "teks": "naskah.json + naskah_suara.txt; cek_standar LULUS (156 kata, H9 tanpa bisikan)."
+  },
+  {
+   "dari": "cek_fakta",
+   "ke": "produksi",
+   "oleh": "Ken",
+   "waktu": "2026-12-10T19:05+08:00",
+   "catatan": "Cek naskah Ken lolos (cek_fakta.md)."
+  },
+  {
+   "waktu": "2026-12-10T22:00+08:00",
+   "siapa": "Kiki",
+   "teks": "Kiki: suara 1.299 huruf (±675 kredit). Sebelum render: adegan 0 wajah Ratih, 3 adegan panjang dipotong. Putaran 1 (QC REVISI ke-1): Nek Ijah membelakangi + tangan gemetar, close-up radio kembar menyala. cek_video/cek_mulus/cek_standar LULUS, -14 LUFS."
+  },
+  {
+   "dari": "produksi",
+   "ke": "review",
+   "oleh": "Ken",
+   "waktu": "2026-12-10T22:05+08:00",
+   "catatan": "review.md: rubrik 10/10."
+  },
+  {
+   "waktu": "2026-12-10T22:30+08:00",
+   "siapa": "Dimas",
+   "teks": "QC REVISI ke-1 lalu QC ulang PASS (SHA256 d7430d8b…969d), rubrik 10/10."
+  },
+  {
+   "dari": "review",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-10T22:35+08:00",
+   "catatan": "Video & sampul diunggah ke Kantor Visual; menunggu Setujui Bos."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos (Kantor Visual)",
+   "waktu": "2026-12-11T02:17:54Z",
+   "catatan": "Bos menekan Setujui; diterapkan sesi 18.17 Ken."
+  },
+  {
+   "waktu": "2026-12-14T16:30+08:00",
+   "siapa": "Ken",
+   "teks": "Gaya visual DNA (keputusan Bos chat 14 Des 14.01: cerita & suara asli e712ed1, hanya visual): noir, subtitle DNA, potong keras + bidikan <= 2,5 dtk, judul pembuka & sampul 'PENJUALNYA ADIKKU' (adegan lapak). Judul: 'Radio tamu kami pernah dijual adikku yang hilang' -> 'Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada'."
+  },
+  {
+   "dari": "disetujui",
+   "ke": "menunggu_persetujuan",
+   "oleh": "Ken",
+   "waktu": "2026-12-14T16:30+08:00",
+   "catatan": "Visual baru (cerita & suara sama); persetujuan lama tidak berlaku untuk render baru (aturan Bos 10 Des). Versi lama di git e712ed1."
+  },
+  {
+   "dari": "menunggu_persetujuan",
+   "ke": "disetujui",
+   "oleh": "Bos",
+   "waktu": "2026-12-14T19:05+08:00",
+   "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
+  },
+  {
+   "waktu": "2026-12-16T18:25+08:00",
+   "siapa": "Ken",
+   "teks": "Sesi 18.17 Rab 16 Des: SHA256 video Kantor Visual (035e…) = SHA QC Dimas 253b17ac… → siap unggah manual malam ini sesudah II 2/9."
+  },
+  {
+   "waktu": "2026-12-17T18:25+08:00",
+   "siapa": "Ken",
+   "teks": "Sesi 18.17 Kam 17 Des: belum diunggah Rab (Bos hanya mengunggah II 2/9) → unggah malam ini SEBELUM II 4/9. SHA256 aset Kantor Visual = QC Dimas (253b17ac…)."
+  },
+  {
+   "waktu": "2026-12-18T06:55:00Z",
+   "siapa": "Ken",
+   "teks": "Bos menandai unggah manual 4 platform (TikTok/IG/FB 17 Des ±19.58 WITA, YouTube 18 Des 02.56 WITA) → tayang"
+  }
+ ],
+ "terbit": {
+  "youtube": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-17T18:56:47.268Z"
+  },
+  "tiktok": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-17T12:00:35.975Z"
+  },
+  "instagram": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-17T11:58:48.088Z"
+  },
+  "facebook": {
+   "catatan": "unggah manual",
+   "id": "manual",
+   "waktu": "2026-12-17T11:58:48.801Z"
+  }
+ },
+ "versi_lama": {
+  "commit": "e712ed1",
+  "judul": "Radio tamu kami pernah dijual adikku yang hilang",
+  "video_asset_id": "f3889c60fcece3373f918c6e8797387e",
+  "thumb_asset_id": "b0c6efd0d4e6d65adef4a32343e4ecd6",
+  "rencana_tayang": "2026-12-14 19:30 WITA",
+  "catatan": "versi sebelum susun ulang DNA 14 Des (disetujui Bos 11-13 Des); pulihkan: git checkout e712ed1 -- antrean/2026-12-14_m2-03-nomor-seri-sama"
+ },
+ "video_asset_id": "035e2a3b10646983bd057bc3c4fc4d05",
+ "thumb_asset_id": "602755a2d70e0816d284b07c245b3a20",
+ "jadwal_tayang": "2026-12-16T19:30:00+08:00",
+ "unggah_manual_bos": true
 }
