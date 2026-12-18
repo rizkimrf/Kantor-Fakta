@@ -219,6 +219,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#16384A}
   <div class=frek style="font-size:70px;margin-top:14px">101,3 FM</div>
   <div class=teks style="font-family:PI;font-size:56px;margin-top:60px">Masih ada yang belum tidur?</div></div><div class=vign></div></div>
 
+<!-- adegan kasus per file: studio-aset/cetakan-horor/kasus/*.html (disisipkan mesin.py & sampul.py) -->
+<!--KASUS-->
 <div id=padam></div><div id=tint></div><div id=dingin></div><div id=gelap></div><canvas id=statis width=270 height=480 style="width:1080px;height:1920px"></canvas>
 <div class=label id=label></div><div id=judulawal><div class=judul id=judulawalteks></div></div><div class=handle>@radiokentongan</div>
 <div id=capwrap class=cap></div>
@@ -1136,6 +1138,7 @@ function gambarAdegan(s,t,op){
  // goyang kamera saat tegang: halus, frekuensi rendah
  tx+=sm(t,3.1)*teg*14; ty+=sm(t+5,2.7)*teg*10;
  const cam=el.querySelector('.cam'); if(cam)cam.style.transform=`translate(${tx}px,${ty}px) scale(${z})`;
+ if(window.ANIM_KASUS&&ANIM_KASUS[s.n]){try{ANIM_KASUS[s.n](el,t,lt,u,teg)}catch(e){}}   // 18 Des: animasi adegan kasus dari kasus/*.html
  // ON AIR
  el.querySelectorAll('.fasadonair').forEach(o=>o.setAttribute('fill',t>=D.ev.onair?'#D7263D':'#3A2226'));el.querySelectorAll('.fasadonairt').forEach(o=>o.setAttribute('fill',t>=D.ev.onair?'#fff':'#8A6A6E'));
  el.querySelectorAll('.studioonair,#onairakhir').forEach(o=>{const on=t>=D.ev.onair;o.style.background=on?'#D7263D':'#3A2226';o.style.boxShadow=on?'0 0 70px rgba(215,38,61,.95)':'none';o.style.color=on?'#fff':'#8A6A6E'});

@@ -49,7 +49,7 @@ def html_sampul(L):
     data = {"seg": [{"a": 0, "b": 9, "n": L["sampul"].get("adegan", "lebar"), "eks": {}, "gerak": "diam", "tr": 0, "hangat": False}], "cap": [], "mulut": [{"s": None, "v": 0}] * n, "ev": {"onair": 0, "dering": [], "jamjalan": None, "jamgetar": None},
             "dur": 3, "teg": [0] * n, "statis": [0] * n, "kilat": [0] * n, "label": "", "tglcap": "", "teks": L.get("teks", {}),
             "sampul": L["sampul"], "label_mulai": 0, "judul_awal": {}, "gaya_sub": "", "gaya_visual": L.get("gaya_visual", "")}
-    return (SINI / "cetakan.html").read_text().replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + json.dumps(data) + ";")
+    return (SINI / "cetakan.html").read_text().replace("<!--KASUS-->", "\n".join(k.read_text() for k in sorted((SINI / "kasus").glob("*.html")))).replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + json.dumps(data) + ";")
 
 
 def ukur(png):

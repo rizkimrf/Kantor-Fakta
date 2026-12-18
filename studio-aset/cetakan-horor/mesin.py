@@ -417,7 +417,7 @@ DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur
                    "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""}),
                    "label_mulai": LIN.get("label_mulai", 0), "judul_awal": LIN.get("judul_awal", {}), "gaya_sub": LIN.get("gaya_sub", ""),
                    "gaya_visual": LIN.get("gaya_visual", "")})
-HTML = (SINI / "cetakan.html").read_text().replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + DATA + ";")
+HTML = (SINI / "cetakan.html").read_text().replace("<!--KASUS-->", "\n".join(k.read_text() for k in sorted((SINI / "kasus").glob("*.html")))).replace("/*FONTS*/", FONTS).replace("/*JS*/", JS).replace("/*DATA*/", "const D=" + DATA + ";")
 (tmp / "p.html").write_text(HTML)
 (FOLDER / "_kerja").mkdir(exist_ok=True)
 json.dump({"durasi": DUR, "baris": [{"siapa": b["siapa"], "t0": round(b["t0"], 2), "mulai": round(b["mulai"], 2), "t1": round(b["t1"], 2),
