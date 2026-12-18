@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "M2-03",
   "judul": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
   "format_resep": "pendengar-terakhir",
@@ -95,14 +95,26 @@
       "waktu": "2026-12-17T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Kam 17 Des: belum diunggah Rab (Bos hanya mengunggah II 2/9) → unggah malam ini SEBELUM II 4/9. SHA256 aset Kantor Visual = QC Dimas (253b17ac…)."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-18T18:25+08:00",
+      "catatan": "Sesi 18.17 Jum 18 Des: YouTube Z9V85UpfD70 & TikTok 7720241405007858962 terbaca statistik (diunggah Bos ±20.05 WITA Kam 17 Des). IG/FB belum ditandai Bos."
     }
   ],
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "Z9V85UpfD70",
+      "url": "https://youtube.com/shorts/Z9V85UpfD70",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "video_id": "7720241405007858962",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7720241405007858962?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "catatan": "unggah manual"
@@ -122,5 +134,24 @@
   "video_asset_id": "035e2a3b10646983bd057bc3c4fc4d05",
   "thumb_asset_id": "602755a2d70e0816d284b07c245b3a20",
   "jadwal_tayang": "2026-12-16T19:30:00+08:00",
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-18T10:22+00:00",
+      "video_id": "Z9V85UpfD70",
+      "umur_jam": 22.3,
+      "views": 1290,
+      "likes": 11,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-18T10:22+00:00",
+      "platform_id": "7720241405007858962",
+      "umur_jam": 22.4,
+      "views": 122,
+      "likes": 8,
+      "komentar": 0,
+      "share": 0
+    }
+  }
 }

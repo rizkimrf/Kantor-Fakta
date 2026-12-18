@@ -1,17 +1,18 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-17 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-18 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | Radio anak ini memutar suaraku sebelum aku bi | 1:01 | 125% | 48% | 36% | 0.67 | – | 0:06 Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
 | 2026-12-14 | Bisikan di telepon memanggil nama penyiar, te | 1:27 | 112% | 36% | 16% | 0.63 | – | 0:06 Ratih: "Aku Ratih, penyiar Radio Kentongan." |
 | 2026-12-13 | Goresan di kursi siaranku bertambah sendiri | 1:03 | 114% | 42% | 21% | 0.62 | – | 0:07 Ratih: "Semuanya angka tahun." |
-| 2026-12-12 | Jam mati di studio kami jalan sendiri malam i | 1:05 | 111% | 40% | 25% | 0.51 | – | 0:05 Ratih: "Malam ini jarumnya jalan sendiri." |
+| 2026-12-12 | Jam mati di studio kami jalan sendiri malam i | 1:05 | 110% | 40% | 24% | 0.5 | – | 0:05 Ratih: "Malam ini jarumnya jalan sendiri." |
 | 2026-12-11 | Suara Upik datang dari bawah lantai studio ka | 1:04 | 118% | 38% | 24% | 0.62 | – | 0:06 Ratih: "Di bawah karpet, ada pintu kayu yang tidak pernah kami lihat." |
 | 2026-12-11 | Jam satu kurang lima, Upik hilang dari studio | 1:04 | 106% | 27% | 14% | 0.59 | – | 0:05 Ratih: "Pintu studio masih digerendel dari dalam." |
 | 2026-12-10 | Surat tua ini tahu semua lagu yang kami putar | 1:07 | 124% | 41% | 30% | 0.61 | – | 0:06 Ratih: "Surat itu kami temukan di gudang bekas kantor pos." |
 | 2026-12-10 | Ada surat untuk radio kami, dikirim sebelum r | 1:05 | 110% | 32% | 22% | 0.6 | – | 0:06 Ratih: "Semalam, penelepon jam satu lewat tiga belas tahu namaku." |
-| 2026-12-09 | Log Itu Kosong, Rekamannya Ada | Pendengar Te | 1:08 | 116% | 40% | 23% | 0.72 | – | 0:07 Ratih: "Tapi di buku log nggak ada nomor masuk, Dod." |
+| 2026-12-09 | Log Itu Kosong, Rekamannya Ada | Pendengar Te | 1:08 | 116% | 41% | 23% | 0.73 | – | 0:07 Ratih: "Tapi di buku log nggak ada nomor masuk, Dod." |
 | 2026-12-09 | Penelepon Jam Satu Lewat Tiga Belas | Pendeng | 1:09 | 117% | 37% | 28% | 0.65 | – | 0:06 Ratih: "Persis kayak kemarin." |
 | 2026-12-08 | Siaran pertama kami. Katanya bukan. | 1:07 | 109% | 49% | 13% | 0.65 | – | 0:06 Ratih: "Padahal kami belum mulai siaran." |
 | 2026-12-04 | Sinyal penuh, kok internet lemot? | 0:50 | 117% | 62% | 43% | 0.74 | – | 0:02 Tebe: "Sinyal penuh tapi internet lemot, kok bisa?" |

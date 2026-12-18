@@ -1,12 +1,12 @@
 # Peta retensi — Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/9
-YouTube `PgHBRBo4iv0` · durasi 1:09 · penonton organik · data s.d. 2026-12-15 (dibuat `scripts/peta_retensi.py`)
+YouTube `PgHBRBo4iv0` · durasi 1:09 · penonton organik · data s.d. 2026-12-18 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
 |---|---|
 | detik 3 | 117% |
-| detik 10 | 68% |
-| detik 30 | 38% |
+| detik 10 | 69% |
+| detik 30 | 39% |
 | tengah video | 37% |
 | akhir | 28% |
 

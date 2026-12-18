@@ -1,3 +1,40 @@
+# Evaluasi harian — Jum 18 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC) · `statistik_sosial.py` (TikTok OK 13 video/12 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: M2-01) · `rapor_konten.py` (44 video).
+**Terbit malam ini (unggah manual Bos 19.00–22.00):** (1) **II 4/9 M2-04** "Penelepon Banjarmasin tahu siaran yang belum kami putar" — jadwal Kam 17 Des, belum ada di YouTube/TikTok → unggah DULU; (2) **II 5/9 M2-05** "Gantungan Upik kembar dengan foto penyiar pertama kami". SHA256 kedua video di Kantor Visual = SHA QC Dimas (M2-04 a6e8c005…, M2-05 bc2d15c1…) → tidak perlu QC ulang. **M2-03 dicatat `tayang`** (YouTube Z9V85UpfD70 & TikTok terbaca statistik; diunggah ±20.05 WITA Kam 17 Des; IG/FB belum ditandai Bos).
+
+## Radio Kentongan (mulai 10 Des, dipisah dari data fakta)
+| Umur | Video | Playlist | YT views (Δ 24 jam) | YT % ditonton | YT subs/1.000 | YT komentar | TikTok views (Δ) |
+|---|---|---|---|---|---|---|---|
+| ±24 jam (22 j) | II 3/9 M2-03 | Pendengar Terakhir | **1.290** (baru) | UNKNOWN | UNKNOWN | 0 | 122 |
+| ±47 jam | II 2/9 M2-02 | Pendengar Terakhir | 1.205 (+6) | UNKNOWN | UNKNOWN | 0 | **300 (+221)** |
+| ±72 jam (67 j) | II 1/9 M2-01 Radio anak ini memutar suaraku | Pendengar Terakhir | 382 (+32) | **54,0%** | 0 | 0 | 98 (+0) |
+| ±94–214 jam | PT-01…PT-09 | Pendengar Terakhir | 422–3.159 (+0 s.d. +2) | 34,6–49,5% | 0–1,0 | PT-05 2 | 92–416 |
+| ±7 hari (168 j) | PT-05 Upik tidak ada | Pendengar Terakhir | 3.159 (+2) | 34,6% | 0,9 (3) | 2 | 219 |
+| ±10 hari (239 j) | Siaran pertama kami. Katanya bukan. | pembuka | 1.334 (+0) | 51,9% | 1,5 (2) | 0 | UNKNOWN |
+| ±30 hari | — (belum ada video RK) | — | — | — | — | — | — |
+- Pendengar Terakhir (n=10 dengan % ditonton, termasuk M2-01) median **46,8%** (34,6–54,0); target ≥ 75%. **M2-01 54,0% = tertinggi sejak RK mulai**, dan skor kurva YouTube "di atas rata-rata" (0,67). 10 video RK berumur ≥ 90 jam: 8 subscriber dari 13.519 views = **0,6/1.000** (rapor 44 video: 0,8).
+- **Jam unggah terbukti lagi (n=3):** II 3/9 diunggah ±20.05 → 1.290 views di 22 jam; II 2/9 (19.07) 1.199 di 23 jam; II 1/9 (23.48) 303 di 18,5 jam. Unggah 19.00–22.00 = ±1.200–1.300 views hari pertama.
+- **Temuan baru — TikTok II 2/9 dorongan kedua:** 79 → 300 views (+221) di hari kedua, padahal Shorts YouTube-nya hanya +6. Pertama kali video RK di TikTok naik setelah hari pertama. Belum ada penjelasan dari data API (sumber trafik TikTok tidak terbaca).
+- Semua Shorts RK berumur ≥ 90 jam: +0 s.d. +2 views YouTube dalam 24 jam (pola sama 4 hari berturut-turut).
+- Telepon Masuk & Belum Terjawab: belum ada video tayang → perbandingan playlist belum bisa (baru Pendengar Terakhir).
+- Akun: subscriber YouTube **98 (+1)**, follower TikTok 795 (−3), suka 3.077 (+28), Facebook 50 (tetap), Instagram UNKNOWN.
+
+## Fakta lama (pembanding saja, tidak dicampur)
+- Rapor 18 Des (44 video, semua): median 52,1% ditonton · 0,8 subs/1.000 · views 1.428. Tidak ada video fakta di umur ±24/72 jam/7/30 hari yang baru.
+
+## Pola tempat penonton pergi (≥ 2 video) → ATURAN NASKAH
+- Kurva baru M2-01: **0:06 "Aku Ratih, penyiar malam Radio Kentongan." (−9,9)** · 0:08 kalimat yang sama (−4,0) · **0:12 "Semalam, adikku yang hilang tujuh tahun lalu menelepon studio ini." (−5,9)**. Detik 10 masih 78%, akhir 36%.
+- **N6 bukti ke-2 → DIKUNCI:** perkenalan diri di detik 5–8 bocor terbesar di dua video (PT-09 −10,7; M2-01 −9,9 + −4,0); kilas balik "tujuh tahun lalu" di detik 10–12 bocor di dua video (PT-09 −4,8; M2-01 −5,9). Aturan N6 berlaku tanpa pengecualian untuk produksi berikutnya.
+- Kini 11/11 video RK dengan kurva: bocor terbesar di detik 5–7. Tidak ada pola baru lain yang muncul di ≥ 2 video hari ini → tidak ada aturan baru (N1–N6 tetap).
+
+## Komentar berisi teori Pendengar Terakhir
+- Tidak ada komentar baru (YouTube PT-05 2; TikTok PT-04 2, PT-05 1 — isi sama; M2-02/M2-03 0). Belum ada teori penonton; tidak ada yang dibalas.
+
+## 3 langkah untuk produksi berikutnya
+1. Naskah Kasus K02/K03: baris detik 4–12 lulus N1–N6 (N6 dikunci: tanpa "Aku Ratih…" & tanpa "tujuh tahun lalu" sebelum detik 15) sebelum suara dibuat.
+2. Unggah tetap 19.00–22.00 WITA, dua per malam sampai tidak menumpuk: stok tersisa II 4/9–9/9 (6 video) → dua malam ini (4/9, 5/9), lalu 6/9–9/9.
+3. Bos mohon tangkapan TikTok "Sumber lalu lintas" II 2/9 (dorongan +221 di hari kedua) & Studio "tetap menonton" M2-01 (54,0%) — dua video terbaik minggu ini.
+
 # Evaluasi harian — Kam 17 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC) · `statistik_sosial.py` (TikTok OK 12 video/11 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: PT-09) · `rapor_konten.py` (43 video).
 **Terbit malam ini (unggah manual Bos 19.30–22.00):** (1) **II 3/9 M2-03** "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada" — jadwal Rab 16 Des, belum diunggah → unggah DULU; (2) **II 4/9 M2-04**. SHA256 kedua video di Kantor Visual = SHA QC Dimas (M2-03 253b17ac…, M2-04 a6e8c005…) → tidak perlu QC ulang. **M2-02 dicatat `tayang`** (Bos tandai TikTok/IG/FB Rab 16 Des ±19.07–19.11 WITA; YouTube NSgYG8AyNq4).
