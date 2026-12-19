@@ -8,6 +8,17 @@ Aturan lama channel fakta (Tebe, Nadia, resep "Kamu yang bikin"/"Katanya vs Tern
 **Visi:** channel horor & misteri animasi Indonesia yang membuat penonton merasa ikut menjadi pendengar sebuah radio malam — cerita dari penonton, misteri nyata yang belum terjawab, dan cerita bersambung buatan sendiri.
 **Inti wajib:** skill `.claude/skills/kentongan-inti` (tokoh, suara, tiga playlist, SUARA PUBLIK, aturan naskah horor, visual, garis merah). Blueprint: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD
 
+## ⚠ Keputusan Bos 19 Des 2026 (chat) — SATU VIDEO, SATU CERITA TAMAT (mengalahkan SEMUA aturan lain di file ini & skill yang bertentangan)
+Dasar: `laporan/2026-12-19/bedah-total.md` (tetap menonton 42,4%, 99,7% penonton baru, bocor detik 5–6 di kalimat pengantar, 0 komentar IG; 17 outlier horor Indonesia sebagai pembanding). Rincian kerja: skill `kentongan-inti` §FORMAT 19 DES.
+- **Tidak ada serial bersambung baru.** Tiap Shorts = 1 cerita tamat 60–90 dtk yang dipahami orang yang baru pertama kali melihat akun; penutup = twist/ancaman yang belum selesai. Part 2 hanya bila video itu lulus Gerbang Pasar 48 jam + ada komentar minta lanjut (maks 3 bagian, dibuka "SEBELUMNYA…" ≤ 2 dtk). Fanbase dibangun dari FORMAT (label "KASUS NN · DAERAH", daerah bergilir, narator sama, 3 ketukan kentongan), bukan alur.
+- **Kualitas 100/10 diukur dari penonton, bukan nilai sendiri** → Gerbang Pasar menggantikan Rubrik 10/10 sebagai penentu lulus (rubrik lama boleh dipakai sebagai daftar cek saja).
+- **Ratih tetap narator** dan satu-satunya suara; tanpa perkenalan diri; nada rendah, pelan, setengah berbisik. Dodi, Nek Ijah, Upik, Penelepon 01.13, lore radio (nomor seri, buku log, Laila, 01.13) **tidak dipakai di Shorts**.
+- **Visual: siluet noir buatan kode, di-upgrade** lebih misterius & menyeramkan (spesifikasi di skill §FORMAT 19 DES).
+- **Boleh 1 pertanyaan dilema** di caption + ≤ 2 dtk terakhir video (menggantikan larangan ajakan di SUARA PUBLIK). Tetap tanpa like/subscribe/share/tag.
+- **Stok serial PT II 4–9 tetap diunggah** sesuai jadwal sampai 22 Des; sesudah itu tidak ada bagian serial baru.
+- **PILOT disetujui Bos (chat 19 Des):** P1 "Jangan Bersiul" (Martapura, contoh emas dipadatkan jadi 1 video tamat) · P2 "Bel Kamar 7" (perawat jaga malam dilarang mendatangi bel kamar 7 yang kosong) · P3 "Menyapu Setelah Magrib" (debu yang disapu keluar pintu kembali masuk membawa jejak kaki). Status usulan ketiganya = `disetujui`. Urutan: 3 sampel suara Ratih + pratinjau 3 detik pertama tiap pilot → Bos pilih/setujui → render penuh → tayang mulai 23 Des. Produksi massal hanya setelah pilot lolos Gerbang Pasar 48 jam.
+- Aturan lama yang gugur: Pendengar Terakhir/easter egg sebagai usulan, "2 konten/hari", "produksi 09.47", rotasi playlist, video panjang "rangkuman babak", Rubrik 10/10 sebagai penentu lulus, larangan ajakan apa pun.
+
 ## Tim (tetap)
 | Nama | Agent | Peran |
 |---|---|---|
