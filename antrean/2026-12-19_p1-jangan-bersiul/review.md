@@ -19,3 +19,8 @@ Ratih satu-satunya suara · tanpa perkenalan diri/lore radio · hening 0,7 dtk l
 
 ## (b) 48 jam setelah tayang — diisi evaluasi 18.17
 Target: tetap menonton ≥ 65% · IG rata-rata ditonton ≥ 50% durasi · komentar ≥ 5/1.000 views.
+
+## Sesudah render penuh (Ken)
+- `cek_standar.py` LULUS semua (S4–S6/S12/S13 kini terbaca: 20 bidikan, zoom pelan 35%, potong keras 79%, gaya_visual noir). `scripts/sampul.py` LULUS C1–C6 (L 26,5 · kontras 28,9 · p95 93,3). `cek_video.py` LULUS (69,7 dtk, 13,7 MB). `cek_mulus.py` LULUS di putaran 2 — putaran 1 gagal: ketukan kentongan penutup serangan 3 ms ("terpotong kasar" 66,7 & 67,5 dtk) + 4 layar monoton > 3 dtk (29, 44,5, 52, 56,5 dtk) → serangan ketukan 14 ms + 4 potongan gambar baru (seberang, tangan, dalam, mata).
+- -14,1 LUFS, LRA 4,5. SHA256 b059b07b2c17c81e….
+- Dilihat sendiri dari final.mp4 (0, 8, 28,5, 36,6, 43,5, 47,2, 51, 55,5, 60, 68 dtk): ancaman di bingkai 0 terbaca, tanpa wajah kartun, tanpa darah, tanpa tulisan aneh, hujan lurus. **Kelemahan jujur:** bidikan tengah (tangan, telinga) masih abstrak — bentuk geometris sederhana, kalah detail dari ilustrasi pembanding (@kelamantara). Hook & hantaman kuat; bagian tengah bergantung pada suara. Dicatat sebagai risiko Gerbang Pasar (b).
