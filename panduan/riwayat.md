@@ -88,3 +88,4 @@
 - 2026-12-12 18.30 WITA | PT-07 v2 "Jam mati di studio kami jalan sendiri malam ini" (Pendengar Terakhir 7/9) | Bos unggah manual 4 platform (TikTok/IG/FB 12 Des, YouTube dikonfirmasi 13 Des, ID rquB7V0hCTw) → tayang
 - 2026-12-14 ±20.06 WITA | PT-09 v-DNA "Bisikan di telepon memanggil nama penyiar, terakhir namaku" (Pendengar Terakhir 9/9) | Bos unggah manual 4 platform (YouTube BnR4p_lMHFE) → tayang
 - 2026-12-16 ±19.07 WITA | M2-02 "Jam satu malam, seorang kakek datang membawa radio Upik" (Pendengar Terakhir II 2/9) | Bos unggah manual 4 platform (YouTube NSgYG8AyNq4) → tayang
+- 2026-12-18 ±19.40 WITA | M2-04 "Penelepon Banjarmasin tahu siaran yang belum kami putar" (Pendengar Terakhir II 4/9) | Bos unggah manual (YouTube vkJy7cT31to, TikTok terbaca) → tayang

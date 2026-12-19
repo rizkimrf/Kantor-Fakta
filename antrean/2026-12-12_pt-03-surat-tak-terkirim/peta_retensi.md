@@ -1,5 +1,5 @@
 # Peta retensi — Ada surat untuk radio kami, dikirim sebelum radionya ada
-YouTube `gZufpIPGo2s` · durasi 1:05 · penonton organik · data s.d. 2026-12-16 (dibuat `scripts/peta_retensi.py`)
+YouTube `gZufpIPGo2s` · durasi 1:05 · penonton organik · data s.d. 2026-12-19 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

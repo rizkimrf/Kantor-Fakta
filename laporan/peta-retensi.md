@@ -1,9 +1,10 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-18 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-19 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | Jam satu malam, seorang kakek datang membawa  | 1:08 | 115% | 36% | 23% | 0.66 | – | 0:05 Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
 | 2026-12-15 | Radio anak ini memutar suaraku sebelum aku bi | 1:01 | 125% | 48% | 36% | 0.67 | – | 0:06 Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
 | 2026-12-14 | Bisikan di telepon memanggil nama penyiar, te | 1:27 | 112% | 36% | 16% | 0.63 | – | 0:06 Ratih: "Aku Ratih, penyiar Radio Kentongan." |
 | 2026-12-13 | Goresan di kursi siaranku bertambah sendiri | 1:03 | 114% | 42% | 21% | 0.62 | – | 0:07 Ratih: "Semuanya angka tahun." |

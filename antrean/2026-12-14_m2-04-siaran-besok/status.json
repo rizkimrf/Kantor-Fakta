@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "M2-04",
   "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
   "format_resep": "pendengar-terakhir",
@@ -10,10 +10,15 @@
   "masalah": null,
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "vkJy7cT31to",
+      "url": "https://youtube.com/shorts/vkJy7cT31to",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "video_id": "7720606616273456391",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7720606616273456391?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "catatan": "unggah manual"
@@ -107,6 +112,13 @@
       "waktu": "2026-12-18T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Jum 18 Des: belum ada di YouTube/TikTok. SHA256 aset Kantor Visual = QC Dimas (a6e8c005…) → tidak perlu QC ulang. Unggah DULU malam ini."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Ken",
+      "waktu": "2026-12-19T18:25+08:00",
+      "catatan": "Sesi 18.17 Sab 19 Des: YouTube vkJy7cT31to & TikTok 7720606616273456391 terbaca statistik (diunggah Bos ±19.40 WITA Jum 18 Des). IG/FB belum ditandai Bos."
     }
   ],
   "versi_lama": {
@@ -120,5 +132,24 @@
   "video_asset_id": "d78edc51de4ee986bfd669c619012e6a",
   "thumb_asset_id": "64aa5c6647a8a23a9936b79430534661",
   "jadwal_tayang": "2026-12-17T19:30:00+08:00",
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-19T10:22+00:00",
+      "video_id": "vkJy7cT31to",
+      "umur_jam": 22.7,
+      "views": 1115,
+      "likes": 15,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-19T10:22+00:00",
+      "platform_id": "7720606616273456391",
+      "umur_jam": 22.8,
+      "views": 68,
+      "likes": 4,
+      "komentar": 0,
+      "share": 0
+    }
+  }
 }

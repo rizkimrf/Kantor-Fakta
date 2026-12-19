@@ -1,3 +1,13 @@
+# Evaluasi harian — Sab 19 Des 2026, 18.25 WITA (Rudi; diperiksa Ken) — mode hemat
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC) · `statistik_sosial.py` (TikTok OK 14 video/13 cocok; Instagram GAGAL `media_count` — sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: M2-02) · `rapor_konten.py` (45 video).
+**Belum ada kasus tamat format 19 Des yang tayang** (pilot P1–P3 mulai 23 Des) → Gerbang Pasar belum bisa dinilai; tidak ada aturan baru dibuat hari ini.
+**Terbit malam ini (unggah manual Bos 19.00–22.00):** (1) **II 5/9 M2-05** "Gantungan Upik kembar dengan foto penyiar pertama kami" — jadwal Jum 18 Des, belum ada di YouTube/TikTok → unggah DULU; (2) **II 6/9 M2-06** "Di jadwal siaran besok tertulis nama Upik". SHA256 aset Kantor Visual = SHA QC Dimas (M2-05 bc2d15c1…, M2-06 82d63e3b…) → tidak perlu QC ulang. **M2-04 dicatat `tayang`** (YouTube vkJy7cT31to, diunggah ±19.40 WITA Jum).
+
+## Serial lama (cukup angka, tanpa aturan baru)
+- II 4/9 M2-04 ±23 jam: YT **1.115** views, 15 suka, 0 komentar · TikTok 68 · II 3/9 M2-03 ±46 jam: YT 1.291 (+1) · TikTok 127 (+5) · II 2/9 M2-02 ±71 jam: YT 1.210, **44,3% ditonton**, 2 subs (1,7/1.000), 0 komentar, kurva baru bocor terbesar 0:05 "Aku Ratih, penyiar malam Radio Kentongan." (sudah tercakup N6 / format 19 Des: tanpa perkenalan diri) · TikTok 300 (+0) · II 1/9 M2-01 ±91 jam: YT 383, 51,8% ditonton.
+- Akun: subscriber YouTube **98 (+0)**, follower TikTok 795 (+0), suka 3.082 (+5), Facebook 51 (+1), Instagram UNKNOWN.
+- Komentar pantangan daerah (bahan kasus): tidak ada komentar baru di YouTube/TikTok.
+
 # Evaluasi harian — Jum 18 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC) · `statistik_sosial.py` (TikTok OK 13 video/12 cocok; Instagram GAGAL `media_count` — izin sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: M2-01) · `rapor_konten.py` (44 video).
 **Terbit malam ini (unggah manual Bos 19.00–22.00):** (1) **II 4/9 M2-04** "Penelepon Banjarmasin tahu siaran yang belum kami putar" — jadwal Kam 17 Des, belum ada di YouTube/TikTok → unggah DULU; (2) **II 5/9 M2-05** "Gantungan Upik kembar dengan foto penyiar pertama kami". SHA256 kedua video di Kantor Visual = SHA QC Dimas (M2-04 a6e8c005…, M2-05 bc2d15c1…) → tidak perlu QC ulang. **M2-03 dicatat `tayang`** (YouTube Z9V85UpfD70 & TikTok terbaca statistik; diunggah ±20.05 WITA Kam 17 Des; IG/FB belum ditandai Bos).
