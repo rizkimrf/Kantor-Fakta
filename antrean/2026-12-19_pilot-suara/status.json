@@ -1,0 +1,10 @@
+{
+  "tahap": "menunggu_pilihan_bos",
+  "judul": "Sampel suara Ratih A/B/C (pilot FORMAT 19 DES)",
+  "format_resep": "sampel-suara",
+  "catatan_bos": "",
+  "masalah": null,
+  "pilihan": null,
+  "aset": {"A": "/_blob/a2182d89d7a24a0fc8dbc08a1a368358", "B": "/_blob/6909c69efd9a94b0c9532339fe4e1e61", "C": "/_blob/1c402128e4926adc8b796055adda7294"},
+  "riwayat": [{"waktu": "2026-12-19T17:41+08:00", "siapa": "Kiki", "teks": "3 sampel dibuat (A stability 0,55 low/slow/soft; B = A -1,5 semiton; C berbisik ekspresif). P1 memakai A sampai Bos memilih."}]
+}

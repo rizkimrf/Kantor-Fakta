@@ -395,7 +395,7 @@ if "--audio-saja" in sys.argv:
     shutil.move(str(baru), str(lama)); print("suara diganti:", lama); sys.exit()
 
 # ---------- 6. halaman animasi ----------
-JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text()
+JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text() + (R / "studio-aset/cetakan-horor/noir.js").read_text()  # 19 Des: adegan siluet noir upgrade
 F = lambda n: "data:font/ttf;base64," + base64.b64encode(Path(n).read_bytes()).decode()
 def _font(*nama):
     """cari font di repo dulu (aset/font), lalu di sistem"""

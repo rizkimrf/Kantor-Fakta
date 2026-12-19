@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "M2-04",
   "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
   "format_resep": "pendengar-terakhir",
@@ -10,16 +10,20 @@
   "masalah": null,
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-18T11:39:18Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-18T11:34:46Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-18T11:30:04Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-18T11:30:03Z"
     }
   },
   "riwayat": [
@@ -107,6 +111,11 @@
       "waktu": "2026-12-18T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Jum 18 Des: belum ada di YouTube/TikTok. SHA256 aset Kantor Visual = QC Dimas (a6e8c005…) → tidak perlu QC ulang. Unggah DULU malam ini."
+    },
+    {
+      "waktu": "2026-12-19T17:40+08:00",
+      "siapa": "Ken",
+      "teks": "Bos menandai unggah manual 4 platform (18 Des ±19.30 WITA) → tayang."
     }
   ],
   "versi_lama": {

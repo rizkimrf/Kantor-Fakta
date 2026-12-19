@@ -1,0 +1,37 @@
+{
+  "tahap": "naskah",
+  "id_usulan": "P1",
+  "judul": "Jangan bersiul setelah magrib di Martapura",
+  "format_resep": "satu-kasus",
+  "playlist": "satu-kasus",
+  "rencana_tayang": "2026-12-23 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "suara_sampel": "A",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-19T17:47+08:00",
+      "siapa": "Ken",
+      "teks": "Pilot P1 (perintah Bos 19 Des 12.44: sesi ini hanya P1). Sumber cerita contoh/kasus-01-jangan-bersiul dipadatkan jadi 1 video tamat. Kredit ElevenLabs sisa 26.675/31.322 (API)."
+    },
+    {
+      "waktu": "2026-12-19T17:55+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md: judul 'Jangan bersiul setelah magrib di Martapura' (42 huruf), sampul JANGAN BERSIUL, caption hook + dilema + 'Cerita fiksi', tagar folklor, komentar tersemat gaya Ratih."
+    }
+  ]
+}

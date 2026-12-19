@@ -1,0 +1,170 @@
+{
+ "label": "101,3 • KASUS 01 • MARTAPURA",
+ "label_mulai": 3.5,
+ "judul_awal": {
+  "teks": "JANGAN|*BERSIUL*",
+  "sampai": 3
+ },
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.0,
+ "jeda": 0.35,
+ "jeda_napas_maks": 0.55,
+ "seed": 19,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "kasus01_dermaga",
+  "teks": "JANGAN|*BERSIUL*",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": -60
+  },
+  "sorot": [
+   860,
+   520,
+   320,
+   0.3
+  ],
+  "terang": 1.25,
+  "y": 1020
+ },
+ "baris": [
+  {
+   "adegan": "kasus01_dermaga",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "ancaman": "makhluk terlalu tinggi berkepala miring berdiri di dermaga seberang, dua mata pantul, riak bergerak ke warung lanting"
+  },
+  {
+   "adegan": "kasus01_lanting",
+   "gerak": "geser",
+   "tegang": 0.1,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_receh",
+   "gerak": "tarik",
+   "tegang": 0.15,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_seberang",
+   "gerak": "dorong",
+   "tegang": 0.4,
+   "tr": 0.3
+  },
+  {
+   "adegan": "kasus01_pelita",
+   "gerak": "diam",
+   "tegang": 0.3,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_padam",
+   "gerak": "tarik",
+   "tegang": 0.5,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_riak",
+   "gerak": "dorong",
+   "tegang": 0.6,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "kasus01_dalam",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus01_atap",
+   "gerak": "geser",
+   "tegang": 0.7,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_tangan",
+   "gerak": "dorong",
+   "tegang": 0.75,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_telinga",
+   "gerak": "diam",
+   "tegang": 0.85,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_mata",
+   "gerak": "guncang",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.7
+  },
+  {
+   "adegan": "kasus01_pojok",
+   "gerak": "dorong",
+   "tegang": 0.6,
+   "tr": 0.3
+  },
+  {
+   "adegan": "kasus01_peluk",
+   "gerak": "tarik",
+   "tegang": 0.85,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus01_dermaga",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0.4
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "kasus01_akhir",
+   "durasi": 3.4,
+   "jeda": 0.2,
+   "gerak": "diam",
+   "tr": 0.4,
+   "tegang": 0.2
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "jeda",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.8,
+   "dur": 0.75,
+   "sisa": 0.06
+  },
+  {
+   "jenis": "dentum",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.05
+  },
+  {
+   "jenis": "bisik",
+   "baris": 9,
+   "kata": "awal",
+   "dur": 2.0,
+   "pan": -0.6
+  },
+  {
+   "jenis": "ketukan",
+   "penutup": 0,
+   "geser": 0.4,
+   "n": 3
+  }
+ ]
+}

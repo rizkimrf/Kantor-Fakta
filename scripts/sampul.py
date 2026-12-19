@@ -41,7 +41,7 @@ FONTS = (f"@font-face{{font-family:P;src:url({_uri(_font('Poppins-Bold.ttf'))})}
          f"@font-face{{font-family:PI;src:url({_uri(_font('Poppins-BoldItalic.ttf', 'Poppins-Bold.ttf'))});font-style:normal}}"
          f"@font-face{{font-family:L;src:url({_uri(_font('Lora-Bold.ttf', 'Lora-Variable.ttf'))})}}"
          f"@font-face{{font-family:M;src:url({_uri(_font('DejaVuSansMono-Bold.ttf'))})}}")
-JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text()
+JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text() + (R / "studio-aset/cetakan-horor/noir.js").read_text()  # 19 Des: adegan siluet noir upgrade
 
 
 def html_sampul(L):
