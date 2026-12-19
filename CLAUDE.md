@@ -17,7 +17,8 @@ Dasar: `laporan/2026-12-19/bedah-total.md` (tetap menonton 42,4%, 99,7% penonton
 - **Boleh 1 pertanyaan dilema** di caption + ≤ 2 dtk terakhir video (menggantikan larangan ajakan di SUARA PUBLIK). Tetap tanpa like/subscribe/share/tag.
 - **Stok serial PT II 4–9 tetap diunggah** sesuai jadwal sampai 22 Des; sesudah itu tidak ada bagian serial baru.
 - **PILOT disetujui Bos (chat 19 Des):** P1 "Jangan Bersiul" (Martapura, contoh emas dipadatkan jadi 1 video tamat) · P2 "Bel Kamar 7" (perawat jaga malam dilarang mendatangi bel kamar 7 yang kosong) · P3 "Menyapu Setelah Magrib" (debu yang disapu keluar pintu kembali masuk membawa jejak kaki). Status usulan ketiganya = `disetujui`. Urutan: 3 sampel suara Ratih + pratinjau 3 detik pertama tiap pilot → Bos pilih/setujui → render penuh → tayang mulai 23 Des. Produksi massal hanya setelah pilot lolos Gerbang Pasar 48 jam.
-- Aturan lama yang gugur: Pendengar Terakhir/easter egg sebagai usulan, "2 konten/hari", "produksi 09.47", rotasi playlist, video panjang "rangkuman babak", Rubrik 10/10 sebagai penentu lulus, larangan ajakan apa pun.
+- **Produksi harian kembali (Bos 19 Des 12.45):** tiap pagi 09.47 produksi 2 Shorts kasus tamat; Senin 08.23 audit hasil konten. Produksi mingguan Jumat hanya darurat limit minggu lalu dan tidak berlaku lagi.
+- Aturan lama yang gugur: produksi mingguan Jumat, Pendengar Terakhir/easter egg sebagai usulan, "2 konten/hari", "produksi 09.47", rotasi playlist, video panjang "rangkuman babak", Rubrik 10/10 sebagai penentu lulus, larangan ajakan apa pun.
 
 ## Tim (tetap)
 | Nama | Agent | Peran |
@@ -121,7 +122,7 @@ Skill `.claude/skills/dna-channel`: KLIK (judul+sampul) → TAHAN (hook+retensi)
 Harian (18.17): retensi & performa video ≥ 24 jam → `laporan/harian.md` → dibaca produksi 09.47. Mingguan (Senin 08.23): `/laporan-minggu`. Bandingkan per playlist (Telepon Masuk vs Belum Terjawab vs Pendengar Terakhir), bukan dengan video fakta lama.
 
 ## Jadwal otomatis di cloud
-Jumat 14.47 produksi mingguan Shorts (Bos 14 Des) · 18.17 terbit/evaluasi · Senin 08.23 laporan mingguan. Kunci API & token hanya di pengaturan environment claude.ai/code (lihat `.env.example`), tidak pernah di repo atau chat.
+09.47 produksi harian 2 Shorts (Bos 19 Des) · 18.17 terbit/evaluasi · Senin 08.23 laporan mingguan. Kunci API & token hanya di pengaturan environment claude.ai/code (lihat `.env.example`), tidak pernah di repo atau chat.
 
 ## Laporan ke pemilik (akhir sesi, singkat)
 ```
