@@ -1,0 +1,163 @@
+{
+ "format_resep": "satu-kasus",
+ "judul": "Jangan bersiul setelah magrib di Martapura",
+ "latar": "Warung lanting (rumah apung) di Sungai Martapura, Kalimantan Selatan",
+ "kasus": {
+  "nomor": 1,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Jangan Bersiul",
+  "tempat": "Warung lanting di Sungai Martapura, Kalimantan Selatan",
+  "pantangan": "Bersiul malam hari dipercaya memanggil makhluk halus.",
+  "sumber_pantangan": [
+   "https://id.theasianparent.com/aa000370-mitos-bersiul-di-malam-hari"
+  ],
+  "makhluk": "Tanpa nama; meniru siulan, menyamar jadi adik.",
+  "aturan_kedua": "Kalau siulan dibalas: tiup pelita, peluk adikmu, jangan bersuara sampai subuh.",
+  "pemicu_komentar": [
+   "Pantangan bersiul setelah magrib — versi tiap daerah",
+   "Pesan nenek: tiup pelita (keputusan yang bisa didebat)",
+   "Makhluk tanpa nama yang meniru siulan",
+   "Udin asli tidur di pojok (detail janggal, tidak disebut sebelum twist)",
+   "Pertanyaan dilema: lepaskan atau tetap memeluk",
+   "Warung lanting Sungai Martapura (tempat & logat)"
+  ],
+  "detail_janggal": {
+   "detik": 36.2,
+   "deskripsi": "Bidikan lebar dalam warung saat 'sesuatu berjalan di atas air': di pojok ada anak tidur berselimut sarung, tidak pernah disebut narasi sampai twist."
+  },
+  "dilema": "Kalau kamu Salma... kamu lepaskan, atau tetap memeluknya?"
+ },
+ "catatan": "PILOT P1 FORMAT 19 DES: 1 video = 1 cerita tamat, Ratih satu-satunya suara, tanpa lore radio, tanpa bersambung. Dipadatkan dari contoh/kasus-01-jangan-bersiul.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.6
+   ],
+   "narasi": "Jangan bersiul setelah magrib. Yang membalas... akan mendekat.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, floating stilt shop (rumah lanting) on a black river, one oil lamp inside; on the far jetty a too-tall thin silhouette with a tilted head and two reflective eyes; vertical rain",
+   "pembicara": "ratih",
+   "teks_layar": "JANGAN BERSIUL"
+  },
+  {
+   "dtk": [
+    4.6,
+    10.2
+   ],
+   "narasi": "Malam ini Salma menjaga warung lanting ayahnya di Sungai Martapura.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, wide: the lanting from the river, warm window, fog drifting; a girl's silhouette behind the counter",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    10.2,
+    15.3
+   ],
+   "narasi": "Adiknya, Udin, bersiul sambil menghitung uang receh di kaleng.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, close: a boy's silhouette from behind counting coins into a tin can, lamp light on the coins only",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.3,
+    20.9
+   ],
+   "narasi": "Lalu dari seberang sungai... siulan itu dibalas. Nadanya sama persis.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, the opposite riverbank in fog; two eye-glints appear low near the water, then vanish",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    20.9,
+    27.5
+   ],
+   "narasi": "Salma ingat pesan nenek: tiup pelita, peluk adikmu, jangan bersuara sampai subuh.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, close: an old wrinkled hand holding an oil lamp; flame bends as if someone breathed on it",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.5,
+    31.6
+   ],
+   "narasi": "Pelita padam. Udin meringkuk di pelukannya, gemetar.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, lamp is blown out; palette drops from warm to cold blue; two silhouettes huddled",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    31.6,
+    37.2
+   ],
+   "narasi": "Di luar, sesuatu berjalan di atas air. Tanpa bunyi dayung.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, ripples moving across the black water toward the lanting with nothing visible above them. ODD DETAIL: wide interior shot shows a child asleep under a sarong in the corner (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    37.2,
+    40.3
+   ],
+   "narasi": "Siulan kedua. Dari atap seng.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, zinc roof from below; a sheet dents slowly as something crawls; dust falling",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.3,
+    44.4
+   ],
+   "narasi": "Salma menutup mulut adiknya dengan telapak tangan.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, close: Salma's hand pressed over the small silhouette's mouth",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    44.4,
+    48.5
+   ],
+   "narasi": "Siulan ketiga terdengar... tepat di sebelah telinganya.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, extreme close: Salma's ear in the dark; something too-long-fingered beside it",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    48.5,
+    52.1
+   ],
+   "narasi": "Bibir di balik tangannya... sedang bersiul.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, 0.7 s silence, impact: above Salma's hand two eyes that are not a child's eyes, head tilted wrong, visible 0.8 s",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    52.1,
+    58.2
+   ],
+   "narasi": "Padahal Udin yang asli... dari tadi tidur di pojok, berselimut sarung.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, wide interior, cold light: in the corner the real boy sleeps under a sarong",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    58.2,
+    64.3
+   ],
+   "narasi": "Yang membalas tidak perlu mendekat. Sejak magrib, ia sudah dipeluk Salma.",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, Salma's silhouette still embracing a shape that is too long, its neck bending the wrong way",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    64.3,
+    71.4
+   ],
+   "narasi": "Kalau kamu Salma... kamu lepaskan, atau tetap memeluknya?",
+   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, black frame, three bamboo kentongan knocks, small '101,3'",
+   "pembicara": "ratih"
+  }
+ ]
+}

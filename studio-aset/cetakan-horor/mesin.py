@@ -259,13 +259,13 @@ def jarum_tik(n_=2):
         m = int(.04 * SR); x = np.arange(m) / SR
         out[int(k * SR):int(k * SR) + m] += serang(bp(rng.standard_normal(m), 2000, 7000) * np.exp(-x / .005) + np.sin(2 * np.pi * 1900 * x) * np.exp(-x / .008) * .4, 2)
     return out
-def ketukan(n_=3):
+def ketukan(n_=3, ser=3):   # 19 Des: ser = serangan (ms); 12-15 di latar sepi supaya cek_mulus tidak membaca 'terpotong kasar'
     out = np.zeros(int((n_ * .42 + .7) * SR))
     for j in range(n_):
         m = int(.6 * SR); x = np.arange(m) / SR
         s = np.sin(2 * np.pi * 520 * x) * np.exp(-x / .1) + .5 * np.sin(2 * np.pi * 1180 * x) * np.exp(-x / .05) + .25 * np.sin(2 * np.pi * 1870 * x) * np.exp(-x / .03)
         s = s + bp(rng.standard_normal(m), 1500, 5000) * np.exp(-x / .006) * .6
-        out[int(j * .42 * SR):int(j * .42 * SR) + m] += serang(s, 3)
+        out[int(j * .42 * SR):int(j * .42 * SR) + m] += serang(s, ser)
     return out
 def bisik_latar(dur=2.0):
     """bisikan tanpa kata di bawah suara: noise berformant, pelan, kiri-kanan bergantian"""
@@ -331,7 +331,7 @@ for E in LIN.get("sfx", []):
             n_ = int(.6 * SR); x_ = np.arange(n_) / SR
             s_ = bp(rng.standard_normal(n_), 400, 3000) * np.exp(-x_ / .02) * .8 + (np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 200 * x_)) * np.exp(-x_ / .12) * .5
             add(serang(s_, 15), t0 + jj * .3, .35 * g, pan=.25 - .5 * (jj % 2))
-    elif j == "ketukan": add(ketukan(E.get("n", 3)), t0, .55 * g)
+    elif j == "ketukan": add(ketukan(E.get("n", 3), E.get("serang", 3)), t0, .55 * g)
     elif j == "menit":   # M2-09: jarum menit lompat (tik logam berat, serangan halus)
         n_ = int(.25 * SR); x_ = np.arange(n_) / SR
         add(serang(bp(rng.standard_normal(n_), 1500, 6000) * np.exp(-x_ / .012) + np.sin(2 * np.pi * 1300 * x_) * np.exp(-x_ / .03) * .5, 12), t0, .3 * g, pan=-.2)
@@ -395,7 +395,7 @@ if "--audio-saja" in sys.argv:
     shutil.move(str(baru), str(lama)); print("suara diganti:", lama); sys.exit()
 
 # ---------- 6. halaman animasi ----------
-JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text()
+JS = (R / "studio-aset/tokoh-kentongan.js").read_text() + (R / "studio-aset/tokoh-kentongan-alt.js").read_text() + (R / "studio-aset/cetakan-horor/noir.js").read_text()  # 19 Des: adegan siluet noir upgrade
 F = lambda n: "data:font/ttf;base64," + base64.b64encode(Path(n).read_bytes()).decode()
 def _font(*nama):
     """cari font di repo dulu (aset/font), lalu di sistem"""

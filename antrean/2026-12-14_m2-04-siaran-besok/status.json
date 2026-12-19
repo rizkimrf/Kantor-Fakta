@@ -10,21 +10,25 @@
   "masalah": null,
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual",
-      "id": "vkJy7cT31to",
+      "id": "manual",
+      "waktu": "2026-12-18T11:39:18Z",
       "url": "https://youtube.com/shorts/vkJy7cT31to",
-      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)",
+      "youtube_id": "vkJy7cT31to"
     },
     "tiktok": {
-      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-18T11:34:46Z",
       "video_id": "7720606616273456391",
       "url": "https://www.tiktok.com/@radiokentongan/video/7720606616273456391?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-18T11:30:04Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-18T11:30:03Z"
     }
   },
   "riwayat": [
@@ -114,11 +118,14 @@
       "teks": "Sesi 18.17 Jum 18 Des: belum ada di YouTube/TikTok. SHA256 aset Kantor Visual = QC Dimas (a6e8c005…) → tidak perlu QC ulang. Unggah DULU malam ini."
     },
     {
-      "dari": "disetujui",
-      "ke": "tayang",
-      "oleh": "Ken",
+      "waktu": "2026-12-19T17:40+08:00",
+      "siapa": "Ken",
+      "teks": "Bos menandai unggah manual 4 platform (18 Des ±19.30 WITA) → tayang."
+    },
+    {
       "waktu": "2026-12-19T18:25+08:00",
-      "catatan": "Sesi 18.17 Sab 19 Des: YouTube vkJy7cT31to & TikTok 7720606616273456391 terbaca statistik (diunggah Bos ±19.40 WITA Jum 18 Des). IG/FB belum ditandai Bos."
+      "siapa": "Ken",
+      "teks": "Sesi 18.17 Sab 19 Des: statistik membaca YouTube vkJy7cT31to (1.115 views/23 jam) & TikTok 7720606616273456391 (68)."
     }
   ],
   "versi_lama": {
