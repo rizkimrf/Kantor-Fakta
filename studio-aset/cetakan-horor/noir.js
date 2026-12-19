@@ -462,8 +462,8 @@
     const g = x.createRadialGradient(-50, -70, 20, 0, 10, 300); g.addColorStop(0, 'rgb(214,222,214)'); g.addColorStop(.55, 'rgb(156,170,166)'); g.addColorStop(1, 'rgb(52,64,64)');
     x.fillStyle = g; x.beginPath(); x.moveTo(0, -260); x.bezierCurveTo(150, -260, 195, -120, 185, 20); x.bezierCurveTo(175, 170, 90, 270, 0, 280); x.bezierCurveTo(-90, 270, -175, 170, -185, 20); x.bezierCurveTo(-195, -120, -150, -260, 0, -260); x.fill();
     // rongga mata: hitam pekat, tepi lembut, tanpa bola mata; titik pantul kecil jauh di dalam
-    for (const s of [-1, 1]) { const gm = x.createRadialGradient(s * 72, -30, 6, s * 72, -30, 78); gm.addColorStop(0, 'rgba(0,0,0,1)'); gm.addColorStop(.62, 'rgba(0,0,0,.97)'); gm.addColorStop(1, 'rgba(30,40,40,0)');
-      x.fillStyle = gm; x.beginPath(); x.ellipse(s * 72, -30, 78, 66, s * .18, 0, 7); x.fill();
+    const rg = opsi.rongga || 1; for (const s of [-1, 1]) { const gm = x.createRadialGradient(s * 72, -30, 6, s * 72, -30, 78 * rg); gm.addColorStop(0, 'rgba(0,0,0,1)'); gm.addColorStop(.62, 'rgba(0,0,0,.97)'); gm.addColorStop(1, 'rgba(30,40,40,0)');
+      x.fillStyle = gm; x.beginPath(); x.ellipse(s * 72, -30 + (s > 0 ? 6 : 0) * (rg < 1), 78 * rg * (s > 0 ? 1 : .9), 66 * rg * (s > 0 ? .85 : 1.1), s * .18, 0, 7); x.fill();
       x.fillStyle = `rgba(220,240,205,${.6 * (opsi.pantul == null ? 1 : opsi.pantul)})`; x.beginPath(); x.arc(s * 70, -26, 4, 0, 7); x.fill(); }
     // hidung & pipi cekung (bayang lembut)
     x.fillStyle = 'rgba(30,40,40,.32)'; x.beginPath(); x.ellipse(0, 60, 16, 44, 0, 0, 7); x.fill();
@@ -669,4 +669,320 @@
     N.teks(x, '101,3', 600, 1040, 54, .8);
     N.vinyet(x, .9, 600, 700); N.butir(x, t);
   });
+
+  // ================= KASUS 02 · BEL KAMAR 7 (Purworejo) — pilot P2, Bos 19 Des =================
+  // Perbaikan dari review P1: tokoh tidak lagi bentuk polos — perawat (Sinta) punya profil wajah, jilbab berlipat, kerah seragam,
+  // lengan & tangan, tepi cahaya hangat/dingin; makhluk bergaun pasien dengan kulit pucat, rambut basah, jari panjang.
+  const VX = 600, VY = 900, FL = 700, LW = 1.5, LF = 1.25, LC = -1.35, ZE = 3.4;
+  const P2 = (X, Y, z) => [VX + X * FL / z, VY + Y * FL / z];
+  function poli(x, pts, isi) { x.beginPath(); pts.forEach((p, i) => i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1])); x.closePath(); if (isi) { x.fillStyle = isi; x.fill(); } }
+  const TABUNG = [0.75, 1.2, 1.75, 2.4, 3.1];
+  const PINTU2 = [{ z1: 2.5, z2: 3.0, s: -1, no: 8 }, { z1: 2.5, z2: 3.0, s: 1, no: 9 }, { z1: 1.45, z2: 2.0, s: -1, no: 10 }, { z1: 1.45, z2: 2.0, s: 1, no: 11 }];
+  const kedipNeon = (t, i) => { const v = Math.sin(t * 37 + i * 3.1) * Math.sin(t * 5.3 + i); return v > .93 ? .35 : 1; };   // neon tua: sesekali meredup, bukan glitch
+  function merahKedip(t, f = 1.6) { return .55 + .45 * Math.max(0, Math.sin(t * Math.PI * f)); }
+  // makhluk bergaun pasien: terlalu tinggi, kulit pucat, gaun pucat, rambut basah menutup wajah, lengan sampai di bawah lutut
+  N.pasien = (x, kx, ky, tinggi, miring, t, o = {}) => {
+    const s = tinggi / 1000; x.save(); x.translate(kx, ky); x.scale(s * (o.balik ? -1 : 1), s);
+    const kulit = o.kulit || 'rgb(150,164,160)', gelapKulit = 'rgb(70,82,80)';
+    // kaki kurus pucat
+    for (const k of [-1, 1]) { const g = x.createLinearGradient(k * 30, -380, k * 30, 0); g.addColorStop(0, gelapKulit); g.addColorStop(1, kulit);
+      x.fillStyle = g; x.beginPath(); x.moveTo(k * 14, -380); x.lineTo(k * 40, -380); x.lineTo(k * 34, -20); x.lineTo(k * 46, 0); x.lineTo(k * 16, 0); x.lineTo(k * 20, -20); x.closePath(); x.fill(); }
+    x.save(); x.translate(0, -380); x.rotate(o.condong || 0); x.translate(0, 380);
+    // gaun pasien: pucat kebiruan, lipatan, ujung tak rata
+    const gg = x.createLinearGradient(-90, -800, 90, -380); gg.addColorStop(0, o.gaun || 'rgb(168,186,190)'); gg.addColorStop(1, 'rgb(74,90,96)');
+    x.fillStyle = gg; x.beginPath(); x.moveTo(-52, -800); x.lineTo(52, -800); x.bezierCurveTo(70, -640, 92, -500, 98, -370);
+    for (let i = 0; i <= 8; i++) x.lineTo(98 - i * 24.5, -370 + (i % 2 ? 16 : 0) + Math.sin(t * 1.3 + i) * 4); x.bezierCurveTo(-92, -500, -70, -640, -52, -800); x.closePath(); x.fill();
+    x.strokeStyle = 'rgba(30,40,44,.45)'; x.lineWidth = 4; for (const fx of [-50, -18, 20, 52]) { x.beginPath(); x.moveTo(fx * .6, -780); x.quadraticCurveTo(fx * .9 + Math.sin(t + fx) * 4, -560, fx * 1.4, -380); x.stroke(); }
+    x.strokeStyle = 'rgba(40,52,56,.6)'; x.lineWidth = 3; x.beginPath(); x.moveTo(-40, -800); x.lineTo(0, -760); x.lineTo(40, -800); x.stroke();   // kerah gaun
+    // lengan sangat panjang + jari
+    const ay = Math.sin(t * .7) * 6, ta = o.tangan || [[-1, 0], [1, 0]];
+    for (const [k, angkat] of ta) {
+      const ex = k * (96 + angkat * 60), ey = -230 - angkat * 260 + ay;
+      x.strokeStyle = kulit; x.lineCap = 'round'; x.lineWidth = 20; x.beginPath(); x.moveTo(k * 50, -780); x.quadraticCurveTo(k * (110 + angkat * 40), -560 - angkat * 120, ex, ey); x.stroke();
+      x.strokeStyle = 'rgba(40,50,50,.5)'; x.lineWidth = 6; x.beginPath(); x.moveTo(k * 56, -770); x.quadraticCurveTo(k * (116 + angkat * 40), -560 - angkat * 120, ex + k * 6, ey); x.stroke();
+      x.strokeStyle = kulit; x.lineWidth = 6; for (let j = 0; j < 4; j++) { x.beginPath(); x.moveTo(ex, ey); x.quadraticCurveTo(ex + k * (6 + j * 6), ey + 50, ex + k * (j * 10 - 10), ey + 105 + j * 6); x.stroke(); }
+    }
+    // leher panjang + kepala miring + rambut basah
+    x.save(); x.translate(0, -800); x.rotate(miring);
+    x.fillStyle = kulit; x.fillRect(-12, -110, 24, 112);
+    x.fillStyle = '#000'; x.beginPath(); x.ellipse(0, -165, 50, 66, 0, 0, 7); x.fill();
+    // sisi wajah pucat terlihat sebagian (satu rongga mata gelap) di antara rambut
+    x.fillStyle = kulit; x.beginPath(); x.ellipse(14, -150, 26, 48, .05, 0, 7); x.fill();
+    x.fillStyle = '#000'; x.beginPath(); x.ellipse(18, -166, 11, 9, 0, 0, 7); x.fill();
+    x.fillStyle = 'rgba(0,0,0,.8)'; x.beginPath(); x.ellipse(16, -118, 8, 10, 0, 0, 7); x.fill();
+    x.fillStyle = '#000'; x.beginPath(); x.moveTo(-50, -190); x.bezierCurveTo(-10, -240, 30, -230, 46, -190); x.bezierCurveTo(10, -200, -4, -150, -6, -60); x.lineTo(-56, -40); x.closePath(); x.fill();
+    x.strokeStyle = '#000'; x.lineCap = 'round';
+    for (let j = 0; j < 12; j++) { const hx = -48 + j * 8.5; x.lineWidth = 3 + (j % 3); x.beginPath(); x.moveTo(hx, -200); x.quadraticCurveTo(hx + Math.sin(t * .8 + j) * 6, -60, hx * 1.2 + Math.sin(t * .5 + j) * 10, 80 + (j % 4) * 50); x.stroke(); }
+    x.strokeStyle = 'rgba(190,220,225,.25)'; x.lineWidth = 2; for (const hx of [-40, -10, 30]) { x.beginPath(); x.moveTo(hx, -190); x.quadraticCurveTo(hx + 4, -40, hx * 1.2, 90); x.stroke(); }
+    x.restore(); x.restore();
+    x.restore();
+  };
+  // Sinta (perawat berjilbab) — profil menghadap kanan (arah 1) atau kiri (-1); duduk; wajah profil, kerah, lengan ke meja
+  function perawat(x, cx, cy, s, o = {}) {
+    const tepi = o.tepi || '255,190,120', a = o.arah || 1, nap = Math.sin((o.t || 0) * 1.6) * 3 * (o.napas == null ? 1 : o.napas);
+    x.save(); x.translate(cx, cy); x.scale(s * a, s);
+    // badan + seragam (lengan panjang), bahu turun naik pelan
+    const gb = x.createLinearGradient(-160, -420, 160, 0); gb.addColorStop(0, '#0c1416'); gb.addColorStop(1, '#1d2b2e');
+    x.fillStyle = gb; x.beginPath(); x.moveTo(-170, 0); x.bezierCurveTo(-175, -200, -150, -360 - nap, -60, -400 - nap); x.lineTo(70, -400 - nap); x.bezierCurveTo(150, -370 - nap, 160, -220, 150, 0); x.closePath(); x.fill();
+    // lengan ke depan (ke meja)
+    x.fillStyle = '#152124'; x.beginPath(); x.moveTo(60, -330 - nap); x.bezierCurveTo(140, -300, 210, -190, 300, -150); x.lineTo(310, -112); x.bezierCurveTo(200, -140, 110, -200, 40, -250); x.closePath(); x.fill();
+    x.fillStyle = 'rgb(120,86,64)'; x.beginPath(); x.ellipse(318, -134, 30, 20, .2, 0, 7); x.fill();                       // tangan
+    // jilbab: menutup kepala & jatuh ke bahu, lipatan
+    x.fillStyle = '#0a1113'; x.beginPath(); x.moveTo(-120, -300 - nap); x.bezierCurveTo(-140, -420, -110, -560, -10, -580); x.bezierCurveTo(70, -590, 110, -540, 112, -470);
+    x.lineTo(96, -380); x.bezierCurveTo(110, -340, 90, -310, 40, -300 - nap); x.closePath(); x.fill();
+    // wajah profil (dahi–hidung–bibir–dagu) di dalam bukaan jilbab
+    x.fillStyle = o.kulit || 'rgb(96,70,54)'; x.beginPath(); x.moveTo(62, -540); x.bezierCurveTo(92, -530, 100, -505, 100, -488); x.lineTo(122, -458); x.lineTo(104, -448);
+    x.quadraticCurveTo(110, -436, 104, -428); x.quadraticCurveTo(110, -418, 100, -406); x.quadraticCurveTo(92, -384, 64, -386); x.bezierCurveTo(48, -420, 46, -500, 62, -540); x.fill();
+    x.strokeStyle = `rgba(${tepi},.85)`; x.lineWidth = 4; x.beginPath(); x.moveTo(62, -540); x.bezierCurveTo(92, -530, 100, -505, 100, -488); x.lineTo(122, -458); x.lineTo(104, -448);
+    x.quadraticCurveTo(110, -436, 104, -428); x.quadraticCurveTo(110, -418, 100, -406); x.quadraticCurveTo(92, -384, 64, -386); x.stroke();
+    x.strokeStyle = 'rgba(0,0,0,.7)'; x.lineWidth = 3; x.beginPath(); x.moveTo(78, o.melotot ? -500 : -497); x.lineTo(94, o.melotot ? -501 : -495); x.stroke();   // kelopak mata
+    if (o.melotot) { x.fillStyle = 'rgba(230,230,220,.8)'; x.beginPath(); x.arc(88, -497, 3, 0, 7); x.fill(); }
+    // lipatan jilbab + tepi cahaya
+    x.strokeStyle = 'rgba(0,0,0,.5)'; x.lineWidth = 3; for (const k of [0, 1, 2]) { x.beginPath(); x.moveTo(-60 + k * 30, -560); x.quadraticCurveTo(-90 + k * 30, -420, -70 + k * 40, -310); x.stroke(); }
+    x.strokeStyle = `rgba(${tepi},.6)`; x.lineWidth = 5; x.beginPath(); x.moveTo(-10, -580); x.bezierCurveTo(70, -590, 110, -540, 112, -470); x.stroke();
+    x.beginPath(); x.moveTo(70, -400 - nap); x.bezierCurveTo(150, -370 - nap, 160, -220, 150, 0); x.strokeStyle = `rgba(${tepi},.35)`; x.stroke();
+    // kerah seragam + papan nama kecil
+    x.strokeStyle = 'rgba(200,210,205,.35)'; x.lineWidth = 4; x.beginPath(); x.moveTo(20, -300); x.lineTo(70, -250); x.stroke();
+    x.fillStyle = 'rgba(210,215,205,.35)'; x.fillRect(80, -230, 44, 14);
+    x.restore();
+  }
+  // Sinta dari belakang (jilbab + bahu), tepi cahaya
+  function perawatBelakang(x, cx, cy, s, o = {}) {
+    const tepi = o.tepi || '150,200,215', nap = Math.sin((o.t || 0) * 1.6) * 3;
+    x.save(); x.translate(cx, cy); x.scale(s, s);
+    x.fillStyle = '#081012'; x.beginPath(); x.moveTo(-230, 0); x.bezierCurveTo(-230, -170, -190, -290 - nap, -90, -320 - nap); x.lineTo(90, -320 - nap); x.bezierCurveTo(190, -290 - nap, 230, -170, 230, 0); x.closePath(); x.fill();
+    x.fillStyle = '#0b1416'; x.beginPath(); x.moveTo(-150, -260 - nap); x.bezierCurveTo(-170, -420, -110, -540, 0, -545); x.bezierCurveTo(110, -540, 170, -420, 150, -260 - nap); x.bezierCurveTo(60, -230, -60, -230, -150, -260 - nap); x.fill();
+    x.strokeStyle = 'rgba(0,0,0,.55)'; x.lineWidth = 3; for (const k of [-60, -20, 25, 65]) { x.beginPath(); x.moveTo(k * .5, -530); x.quadraticCurveTo(k * 1.4, -400, k * 1.8, -250); x.stroke(); }
+    x.strokeStyle = `rgba(${tepi},.6)`; x.lineWidth = 5; x.beginPath(); x.moveTo(-150, -260); x.bezierCurveTo(-170, -420, -110, -540, 0, -545); x.bezierCurveTo(110, -540, 170, -420, 150, -260); x.stroke();
+    x.strokeStyle = `rgba(${tepi},.3)`; x.beginPath(); x.moveTo(-230, 0); x.bezierCurveTo(-230, -170, -190, -290, -90, -320); x.stroke();
+    x.restore();
+  }
+  // lorong rumah sakit (perspektif satu titik): neon di plafon, cat hijau bawah, pegangan tangan, pintu 8–11 di sisi, pintu 7 di ujung
+  function lorong(x, t, o = {}) {
+    const ny = o.nyala || (i => kedipNeon(t, i)), merah = o.merah || {};
+    N.langit(x, '#060c0d', '#030607');
+    poli(x, [P2(-LW, LC, .45), P2(LW, LC, .45), P2(LW, LC, ZE), P2(-LW, LC, ZE)], '#0c1517');
+    poli(x, [P2(-LW, LF, .45), P2(LW, LF, .45), P2(LW, LF, ZE), P2(-LW, LF, ZE)], '#0d1819');
+    for (const s of [-1, 1]) {
+      poli(x, [P2(s * LW, LC, .45), P2(s * LW, LC, ZE), P2(s * LW, LF, ZE), P2(s * LW, LF, .45)], s < 0 ? '#16231f' : '#131f1c');
+      poli(x, [P2(s * LW, .3, .45), P2(s * LW, .3, ZE), P2(s * LW, LF, ZE), P2(s * LW, LF, .45)], 'rgba(34,64,54,.7)');
+      x.strokeStyle = 'rgba(150,180,170,.18)'; x.lineWidth = 3; x.beginPath(); x.moveTo(...P2(s * LW, .22, .45)); x.lineTo(...P2(s * LW, .22, ZE)); x.stroke();   // pegangan tangan
+    }
+    x.strokeStyle = 'rgba(120,150,150,.06)'; x.lineWidth = 2; for (let i = 0; i < 9; i++) { const zz = .5 + i * .35; x.beginPath(); x.moveTo(...P2(-LW, LF, zz)); x.lineTo(...P2(LW, LF, zz)); x.stroke(); }   // ubin lantai
+    poli(x, [P2(-LW, LC, ZE), P2(LW, LC, ZE), P2(LW, LF, ZE), P2(-LW, LF, ZE)], '#111c1c');
+    // pintu 7 di ujung
+    const b7 = o.buka7 || 0, d0 = P2(-.48, -.85, ZE), d1 = P2(.48, LF, ZE), dw = d1[0] - d0[0], dh = d1[1] - d0[1];
+    if (b7 > 0) { x.fillStyle = '#010203'; x.fillRect(d0[0], d0[1], dw, dh);
+      if (o.dalam7) { N.cahaya(x, d0[0] + dw / 2, d0[1] + dh * .5, dw * 1.1, '160,205,220', .3 * o.dalam7); x.fillStyle = `rgba(90,125,135,${Math.min(.8, .35 * o.dalam7)})`; x.fillRect(d0[0], d0[1], dw, dh); x.fillStyle = `rgba(170,190,190,${.5 * o.dalam7})`; x.fillRect(d0[0] + dw * .15, d0[1] + dh * .68, dw * .7, dh * .1); x.fillStyle = `rgba(20,30,32,${o.dalam7})`; x.fillRect(d0[0] + dw * .18, d0[1] + dh * .78, 6, dh * .2); x.fillRect(d0[0] + dw * .8, d0[1] + dh * .78, 6, dh * .2); }
+      x.fillStyle = '#1f2d2d'; x.fillRect(d0[0], d0[1], dw * (1 - b7) * .9 + 4, dh); }
+    else { x.fillStyle = '#203030'; x.fillRect(d0[0], d0[1], dw, dh); x.strokeStyle = 'rgba(0,0,0,.6)'; x.lineWidth = 3; x.strokeRect(d0[0], d0[1], dw, dh);
+      x.fillStyle = 'rgba(150,180,185,.25)'; x.fillRect(d0[0] + dw * .3, d0[1] + dh * .12, dw * .4, dh * .2);
+      if (o.rantai !== false) { x.strokeStyle = 'rgba(170,175,165,.6)'; x.lineWidth = 3; x.beginPath(); x.moveTo(d0[0] + dw * .62, d0[1] + dh * .5); x.quadraticCurveTo(d0[0] + dw * .8, d0[1] + dh * .6, d0[0] + dw * .95, d0[1] + dh * .5); x.stroke(); } }
+    N.teks(x, '7', d0[0] + dw / 2, d0[1] - 16, 34, .85);
+    const m7 = merah[7] || 0, l7 = P2(0, -1.05, ZE);
+    x.fillStyle = m7 > .05 ? `rgba(255,40,30,${.4 + .6 * m7})` : '#2a1010'; x.fillRect(l7[0] - 14, l7[1] - 7, 28, 14); if (m7 > .05) N.cahaya(x, l7[0], l7[1], 160, '255,40,30', .55 * m7);
+    if (o.sosok7) o.sosok7(x, d0, dw, dh);
+    if (o.jari7) { const ex = d0[0] + dw * (1 - b7) * .9 + 4; x.save(); x.translate(ex + 34, d0[1] + dh * .42); x.scale(-.42, .42); tanganPucat(x, 0, 0, 1, .15, t); x.restore(); N.cahaya(x, ex, d0[1] + dh * .45, 110, '190,210,205', .22); }
+    // pintu samping 8–11
+    for (const p of PINTU2) { const a = P2(p.s * LW, -.8, p.z1), b = P2(p.s * LW, -.8, p.z2), c = P2(p.s * LW, LF, p.z2), d = P2(p.s * LW, LF, p.z1);
+      poli(x, [a, b, c, d], '#0b1314'); x.strokeStyle = 'rgba(120,150,150,.2)'; x.lineWidth = 3; x.stroke();
+      if (o.celah11 && p.no == 11) { poli(x, [a, P2(p.s * LW, -.8, p.z1 + .12), P2(p.s * LW, LF, p.z1 + .12), d], '#000'); }
+      const m = merah[p.no] || 0, lp_ = P2(p.s * (LW - .02), -1.0, (p.z1 + p.z2) / 2);
+      x.fillStyle = m > .05 ? `rgba(255,40,30,${.4 + .6 * m})` : '#2a1010'; x.fillRect(lp_[0] - 10, lp_[1] - 5, 20, 10); if (m > .05) N.cahaya(x, lp_[0], lp_[1], 150 * 2 / p.z1, '255,40,30', .55 * m);
+      const np = P2(p.s * LW, -.92, (p.z1 + p.z2) / 2); N.teks(x, String(p.no), np[0] - p.s * 6, np[1], 46 / p.z1, .7); }
+    // neon: tabung, cahaya di dinding & genangan di lantai
+    TABUNG.forEach((z, i) => { const b = ny(i); const a = P2(-.35, LC, z), c = P2(.35, LC, z);
+      x.fillStyle = b > .1 ? `rgba(225,245,235,${.35 + .6 * b})` : 'rgba(40,52,52,.9)'; x.fillRect(a[0], a[1], c[0] - a[0], Math.max(4, 22 / z));
+      if (b > .1) { N.cahaya(x, (a[0] + c[0]) / 2, a[1] + 10, 520 / z, '190,230,220', .42 * b); const f = P2(0, LF, z); x.save(); x.globalCompositeOperation = 'screen';
+        const g = x.createRadialGradient(f[0], f[1], 0, f[0], f[1], 600 / z); g.addColorStop(0, `rgba(160,205,195,${.22 * b})`); g.addColorStop(1, 'rgba(160,205,195,0)'); x.fillStyle = g; x.beginPath(); x.ellipse(f[0], f[1], 600 / z, 150 / z, 0, 0, 7); x.fill(); x.restore(); } });
+  }
+  function selesaiNoir(x, t, kuat = .86, cx = 600, cy = 900, debu = true) { if (debu) N.debu(x, t, .3, '200,225,215', 6); N.vinyet(x, kuat, cx, cy); N.butir(x, t); }
+  // sosok di ambang pintu 7
+  const sosokPintu = (t, condong = 0) => (x, d0, dw, dh) => { x.save(); x.beginPath(); x.rect(d0[0] + dw * .1, d0[1] - dh * .3, dw * 1.3, dh * 1.4); x.clip();
+    N.pasien(x, d0[0] + dw * .62, d0[1] + dh, dh * 1.18, .55 + .05 * Math.sin(t * .6), t, { condong, tangan: [[-1, .9], [1, 0]] }); x.restore(); };
+
+  adegan('kasus02_hook', (el, t, s, u) => {        // HOOK: lorong neon, pintu kamar 7 terbuka, lampu merah berkedip, sosok bergaun pasien terlalu tinggi di ambang pintu
+    const x = ctx(el), lt = t - s.a;
+    x.save(); x.translate(600, 1050); x.scale(1.55, 1.55); x.translate(-600, -880);
+    lorong(x, t, { buka7: .62, dalam7: 1.6, merah: { 7: merahKedip(t) }, sosok7: sosokPintu(t), jari7: false }); x.restore();
+    N.kabut(x, t, 700, 600, .16, '', 8, [0, 2]); selesaiNoir(x, t, .8, 600, 880);
+  });
+  adegan('kasus02_meja', (el, t, s, u) => {        // meja perawat: Sinta sendirian, lampu meja hangat, panel bel, jam dinding; lorong gelap di kiri
+    const x = ctx(el), terang = o2k(t); mejaPerawat(x, t, terang, {}); perawat(x, 520, 1500, 1.25, { t, tepi: '255,190,120' });
+    selesaiNoir(x, t, .86, 700, 1100);
+  });
+  function o2k(t) { return .9 + .1 * Math.sin(t * 7.3) * Math.sin(t * 2.1); }
+  function jamDinding(x, cx, cy, r, t, jam = 1, menit = 7) {
+    x.fillStyle = 'rgba(200,205,195,.75)'; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); x.strokeStyle = '#111'; x.lineWidth = r * .08; x.stroke();
+    x.strokeStyle = '#222'; x.lineWidth = 2; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; x.beginPath(); x.moveTo(cx + Math.sin(a) * r * .82, cy - Math.cos(a) * r * .82); x.lineTo(cx + Math.sin(a) * r * .92, cy - Math.cos(a) * r * .92); x.stroke(); }
+    const ah = (jam + menit / 60) / 12 * 6.283, am = menit / 60 * 6.283, as = Math.floor(t) / 60 * 6.283;
+    x.lineCap = 'round'; x.strokeStyle = '#0a0a0a'; x.lineWidth = r * .09; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.sin(ah) * r * .5, cy - Math.cos(ah) * r * .5); x.stroke();
+    x.lineWidth = r * .06; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.sin(am) * r * .78, cy - Math.cos(am) * r * .78); x.stroke();
+    x.strokeStyle = '#8a1a14'; x.lineWidth = r * .025; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.sin(as) * r * .85, cy - Math.cos(as) * r * .85); x.stroke();
+  }
+  // panel bel pasien kecil (dilihat di meja)
+  function panelKecil(x, px, py, k, t, aktif = {}) {
+    x.save(); x.translate(px, py); x.scale(k, k);
+    x.fillStyle = '#c9c6bb'; x.fillRect(0, 0, 300, 150); x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, 140, 300, 10);
+    for (let i = 0; i < 12; i++) { const n = i + 1, cx = 30 + (i % 6) * 48, cy = 45 + Math.floor(i / 6) * 60, m = aktif[n] || 0;
+      x.fillStyle = m > .05 ? `rgba(255,50,35,${.45 + .55 * m})` : '#5a2a26'; x.beginPath(); x.arc(cx, cy, 13, 0, 7); x.fill(); if (m > .05) N.cahaya(x, cx, cy, 80, '255,50,35', .6 * m); }
+    x.restore();
+  }
+  function mejaPerawat(x, t, terang, o = {}) {
+    N.langit(x, '#141d1c', '#070b0b');
+    // dinding belakang + papan pengumuman + jam
+    x.fillStyle = 'rgba(34,62,52,.55)'; x.fillRect(0, 1000, W, 400);
+    x.fillStyle = '#0d1414'; x.fillRect(640, 420, 360, 260); x.fillStyle = 'rgba(200,200,190,.12)'; for (let i = 0; i < 5; i++) x.fillRect(670 + (i % 3) * 105, 450 + Math.floor(i / 3) * 110, 80, 90);
+    jamDinding(x, 300, 520, 95, t, 1, o.menit || 7);
+    // lorong gelap di kiri (bukaan)
+    x.fillStyle = '#020405'; x.fillRect(0, 640, 210, 760); const f = (o.jauh || 0); if (f) N.cahaya(x, 105, 900, 200, '190,230,220', .25 * f);
+    // meja konter
+    x.fillStyle = '#1a2222'; x.fillRect(0, 1400, W, 70); x.fillStyle = '#0b1010'; x.fillRect(0, 1470, W, H - 1470);
+    // lampu meja (leher angsa) + cahaya hangat
+    x.strokeStyle = '#090c0c'; x.lineWidth = 12; x.beginPath(); x.moveTo(1010, 1400); x.quadraticCurveTo(1060, 1200, 930, 1130); x.stroke();
+    x.fillStyle = '#0a0d0d'; x.beginPath(); x.moveTo(880, 1100); x.lineTo(990, 1120); x.lineTo(960, 1190); x.lineTo(860, 1170); x.closePath(); x.fill();
+    const hangat = terang * (o.dingin ? 1 - o.dingin : 1);
+    if (hangat > .02) { N.cahaya(x, 910, 1200, 700, '255,175,95', .55 * hangat); x.save(); x.globalCompositeOperation = 'screen'; x.fillStyle = `rgba(255,190,120,${.22 * hangat})`; x.beginPath(); x.moveTo(870, 1180); x.lineTo(960, 1195); x.lineTo(1150, 1400); x.lineTo(640, 1400); x.closePath(); x.fill(); x.restore(); }
+    if (o.dingin) N.cahaya(x, 910, 1200, 700, '150,200,220', .35 * o.dingin);
+    // map, buku, monitor redup, panel bel
+    x.fillStyle = '#26302f'; x.fillRect(660, 1350, 150, 50); x.fillStyle = '#1b2423'; x.fillRect(680, 1335, 140, 18);
+    panelKecil(x, 820, 1330, .55, t, o.aktif || {});
+  }
+  adegan('kasus02_pintu7', (el, t, s, u) => {       // pintu kamar 7 dari depan: angka 7, jendela kecil → ranjang kosong, rantai + gembok
+    const x = ctx(el), lt = t - s.a; pintuDepan(x, t, { zoom: 1 + .0 * lt });
+    selesaiNoir(x, t, .84, 600, 900);
+  });
+  adegan('kasus02_gembok', (el, t, s, u) => {       // close: rantai & gembok di gagang pintu 7
+    const x = ctx(el); x.save(); x.translate(780, 1180); x.scale(2.3, 2.3); x.translate(-780, -1180); pintuDepan(x, t, {}); x.restore();
+    selesaiNoir(x, t, .86, 600, 900);
+  });
+  function pintuDepan(x, t, o = {}) {
+    N.langit(x, '#101a1a', '#060a0a'); x.fillStyle = 'rgba(34,62,52,.6)'; x.fillRect(0, 1250, W, 500); x.fillStyle = '#0b1212'; x.fillRect(0, 1750, W, H - 1750);
+    N.cahaya(x, 600, 200, 900, '190,230,220', .3 * kedipNeon(t, 2));
+    x.fillStyle = '#05090a'; x.fillRect(250, 330, 700, 1430);                                     // kusen
+    const g = x.createLinearGradient(270, 0, 930, 0); g.addColorStop(0, '#26393a'); g.addColorStop(1, '#162324'); x.fillStyle = g; x.fillRect(275, 350, 650, 1400);
+    x.strokeStyle = 'rgba(0,0,0,.4)'; x.lineWidth = 6; x.strokeRect(330, 420, 540, 480); x.strokeRect(330, 980, 540, 680);
+    // jendela kecil → ranjang kosong di dalam, cahaya dingin
+    x.fillStyle = '#081011'; x.fillRect(450, 470, 300, 330); x.save(); x.beginPath(); x.rect(450, 470, 300, 330); x.clip();
+    N.cahaya(x, 640, 560, 260, '150,200,215', .4); x.fillStyle = 'rgba(190,205,205,.55)'; x.fillRect(470, 690, 260, 40); x.fillStyle = 'rgba(160,175,175,.35)'; x.fillRect(470, 660, 70, 34);
+    x.fillStyle = '#0a1213'; x.fillRect(480, 730, 10, 70); x.fillRect(710, 730, 10, 70); x.strokeStyle = 'rgba(150,170,170,.4)'; x.lineWidth = 4; x.beginPath(); x.moveTo(470, 640); x.lineTo(470, 730); x.stroke();
+    x.restore(); x.strokeStyle = 'rgba(190,210,210,.3)'; x.lineWidth = 4; x.strokeRect(450, 470, 300, 330);
+    // pelat nomor
+    x.fillStyle = 'rgba(210,205,190,.85)'; x.fillRect(510, 860, 180, 100); x.save(); x.font = '700 84px P, Poppins, sans-serif'; x.textAlign = 'center'; x.fillStyle = '#121212'; x.fillText(o.no || '7', 600, 940); x.restore();
+    if (o.celah) { x.fillStyle = '#000'; x.fillRect(895, 350, 30 + 40 * o.celah, 1400); x.fillStyle = '#05090a'; x.fillRect(925 + 40 * o.celah, 330, 25, 1430); }
+    // gagang + rantai + gembok
+    x.fillStyle = '#b9b5a8'; x.fillRect(760, 1150, 90, 22); x.fillRect(760, 1130, 18, 60);
+    if (o.rantai !== false) {
+    x.strokeStyle = 'rgba(175,178,170,.85)'; x.lineWidth = 9; for (let i = 0; i < 9; i++) { const yy = 1110 + i * 22; x.beginPath(); x.ellipse(i % 2 ? 790 : 812, yy, 16, 10, i % 2 ? 0 : 1.57, 0, 7); x.stroke(); }
+    x.fillStyle = '#8f8a7a'; x.beginPath(); x.roundRect ? x.roundRect(760, 1310, 90, 80, 10) : x.rect(760, 1310, 90, 80); x.fill(); x.strokeStyle = '#8f8a7a'; x.lineWidth = 10; x.beginPath(); x.arc(805, 1310, 28, 3.14, 0); x.stroke();
+    x.fillStyle = '#222'; x.beginPath(); x.arc(805, 1345, 8, 0, 7); x.fill(); x.fillRect(801, 1345, 8, 22); }
+    // lampu merah di atas pintu
+    const m = o.merah || 0; x.fillStyle = m > .05 ? `rgba(255,40,30,${.4 + .6 * m})` : '#2a1010'; x.fillRect(560, 250, 80, 36); if (m > .05) N.cahaya(x, 600, 268, 380, '255,40,30', .6 * m);
+  }
+  adegan('kasus02_jam', (el, t, s, u) => {          // jam dinding 01.07, jarum detik berjalan; bel mulai berbunyi
+    const x = ctx(el); N.langit(x, '#121b1a', '#070b0b'); N.cahaya(x, 600, 300, 900, '190,230,220', .25);
+    jamDinding(x, 600, 900, 340, t, 1, 7); x.fillStyle = 'rgba(0,0,0,.25)'; x.beginPath(); x.ellipse(620, 1270, 300, 40, 0, 0, 7); x.fill();
+    selesaiNoir(x, t, .86, 600, 900);
+  });
+  adegan('kasus02_lampu7', (el, t, s, u) => {       // ujung lorong lebih dekat: lampu merah di atas pintu 7 berkedip, rantai masih terpasang
+    const x = ctx(el); x.save(); x.translate(600, 780); x.scale(1.9, 1.9); x.translate(-600, -780);
+    lorong(x, t, { merah: { 7: merahKedip(t, 2) } }); x.restore(); selesaiNoir(x, t, .86, 600, 800);
+  });
+  function panelBesar(x, t, aktif = {}, o = {}) {
+    N.langit(x, '#1a1612', '#080706'); N.cahaya(x, 980, 300, 900, '255,175,95', .4 * (o.hangat == null ? 1 : o.hangat));
+    x.fillStyle = '#100d0b'; x.fillRect(0, 1300, W, H - 1300);
+    x.fillStyle = '#cfcabd'; x.fillRect(150, 340, 900, 760); x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(150, 1080, 900, 20);
+    x.save(); x.font = '700 40px P, Poppins, sans-serif'; x.textAlign = 'left'; x.fillStyle = 'rgba(40,40,36,.8)'; x.fillText('PANGGILAN PASIEN', 200, 405); x.restore();
+    for (let i = 0; i < 12; i++) { const n = i + 1, cx = 270 + (i % 4) * 220, cy = 530 + Math.floor(i / 4) * 210, m = aktif[n] || 0;
+      x.fillStyle = '#9b968a'; x.beginPath(); x.arc(cx, cy, 66, 0, 7); x.fill();
+      x.fillStyle = m > .05 ? `rgba(255,45,30,${.45 + .55 * m})` : '#5b2b26'; x.beginPath(); x.arc(cx, cy, 52, 0, 7); x.fill();
+      if (m > .05) N.cahaya(x, cx, cy, 260, '255,45,30', .65 * m);
+      x.save(); x.font = '700 56px P, Poppins, sans-serif'; x.textAlign = 'center'; x.fillStyle = m > .05 ? 'rgba(255,240,230,.95)' : 'rgba(30,20,18,.85)'; x.fillText(String(n), cx, cy + 20); x.restore(); }
+    if (o.jari != null) { const j = o.jari, tx = 270 + 2 * 220, ty = 530 + 210, ox = 70 * (1 - j), oy = 90 * (1 - j);   // tangan (siluet hangat) dari kanan bawah, telunjuk menekan tombol 7
+      x.save(); x.lineCap = 'round'; x.strokeStyle = '#0d0907'; x.lineWidth = 150; x.beginPath(); x.moveTo(1300, 1500); x.lineTo(tx + 190 + ox, ty + 230 + oy); x.stroke();
+      x.lineWidth = 120; x.beginPath(); x.moveTo(tx + 200 + ox, ty + 240 + oy); x.lineTo(tx + 120 + ox, ty + 200 + oy); x.stroke();
+      x.lineWidth = 46; x.beginPath(); x.moveTo(tx + 130 + ox, ty + 170 + oy); x.lineTo(tx + 18 + ox, ty + 22 + oy); x.stroke();          // telunjuk
+      x.lineWidth = 40; for (const [dx, dy] of [[150, 230], [170, 268]]) { x.beginPath(); x.moveTo(tx + dx + 40 + ox, ty + dy + oy); x.lineTo(tx + dx - 30 + ox, ty + dy + 30 + oy); x.stroke(); }   // jari terlipat
+      x.strokeStyle = 'rgba(255,180,110,.5)'; x.lineWidth = 5; x.beginPath(); x.moveTo(tx + 4 + ox, ty + 12 + oy); x.lineTo(tx + 112 + ox, ty + 158 + oy); x.lineTo(tx + 230 + ox, ty + 180 + oy); x.lineTo(1300, 1420); x.stroke(); x.restore(); }
+  }
+  adegan('kasus02_panel7', (el, t, s, u) => { const x = ctx(el); panelBesar(x, t, { 7: merahKedip(t, 2) }); selesaiNoir(x, t, .84, 600, 1000); });
+  adegan('kasus02_panel8', (el, t, s, u) => { const x = ctx(el); panelBesar(x, t, { 8: merahKedip(t, 2.4) }); selesaiNoir(x, t, .84, 600, 1000); });
+  adegan('kasus02_panel910', (el, t, s, u) => { const x = ctx(el), lt = t - s.a; panelBesar(x, t, lt < 1.1 ? { 9: merahKedip(t, 2.6) } : { 10: merahKedip(t, 2.8) }, { hangat: .8 }); selesaiNoir(x, t, .86, 600, 1000); });
+  adegan('kasus02_panel11', (el, t, s, u) => { const x = ctx(el); panelBesar(x, t, { 11: merahKedip(t, 3.2) }, { hangat: .6 }); selesaiNoir(x, t, .88, 600, 1000); });
+  adegan('kasus02_tombol', (el, t, s, u) => {       // jari menekan tombol 7 → lampu merah padam
+    const x = ctx(el), lt = t - s.a, tekan = eio(lt / .9), mati = lt > .95;
+    panelBesar(x, t, mati ? {} : { 7: merahKedip(t, 2) }, { jari: tekan }); selesaiNoir(x, t, .84, 600, 1000);
+  });
+  adegan('kasus02_belakang', (el, t, s, u) => {     // Sinta dari belakang di meja, menatap lorong panjang ke pintu 7 (masih tertutup)
+    const x = ctx(el); lorong(x, t, { merah: {} });
+    x.fillStyle = '#0b1010'; x.fillRect(0, 1640, W, H - 1640); x.fillStyle = '#1a2222'; x.fillRect(0, 1620, W, 30);
+    N.cahaya(x, 1050, 1560, 500, '255,175,95', .35); perawatBelakang(x, 600, 1700, 1.25, { t, tepi: '255,190,120' });
+    selesaiNoir(x, t, .84, 600, 1000);
+  });
+  adegan('kasus02_profil', (el, t, s, u) => {       // dekat: profil Sinta, lampu meja hangat, napas tertahan
+    const x = ctx(el); N.langit(x, '#151b1a', '#060909'); N.cahaya(x, 1100, 1000, 900, '255,175,95', .5 * o2k(t));
+    x.fillStyle = '#020405'; x.fillRect(0, 300, 260, 1500);
+    perawat(x, 420, 2000, 2.6, { t, tepi: '255,190,120', melotot: (t - s.a) > 1.2 }); selesaiNoir(x, t, .86, 700, 900);
+  });
+  adegan('kasus02_janggal', (el, t, s, u) => {      // DETAIL JANGGAL: lorong lebar, pintu 7 yang dirantai kini terbuka sedikit, jari pucat panjang di tepinya (tidak disebut)
+    const x = ctx(el); lorong(x, t, { buka7: .22, jari7: true, merah: {} }); selesaiNoir(x, t, .84, 600, 900);
+  });
+  adegan('kasus02_padam', (el, t, s, u) => {        // neon padam satu per satu dari ujung ke dekat kamera; lampu merah 9 & 10 menyala
+    const x = ctx(el), lt = t - s.a;
+    lorong(x, t, { buka7: .55, nyala: i => kedipNeon(t, i) * (1 - cl((lt - .25 - (4 - i) * .6) / .3)), merah: { 9: merahKedip(t, 2.6), 10: merahKedip(t, 2.6) } });
+    selesaiNoir(x, t, .88, 600, 900);
+  });
+  adegan('kasus02_pintu11', (el, t, s, u) => {      // pintu kamar 11 di samping meja perawat: terbuka sedikit, celah gelap, lampu merah berkedip
+    const x = ctx(el), lt = t - s.a; pintuDepan(x, t, { no: '11', rantai: false, celah: .5 + .5 * eio(lt / 1.5), merah: merahKedip(t, 3.2) });
+    x.fillStyle = '#0b1010'; x.fillRect(0, 1700, W, H - 1700); x.fillStyle = '#1a2222'; x.fillRect(0, 1680, W, 30); N.cahaya(x, 1150, 1650, 400, '255,175,95', .25);
+    selesaiNoir(x, t, .9, 650, 900);
+  });
+  adegan('kasus02_beku', (el, t, s, u) => {         // Sinta membeku; lampu meja berkedip lalu dingin; uap napas
+    const x = ctx(el), lt = t - s.a, dg = cl((lt - .4) / .8);
+    mejaPerawat(x, t, o2k(t) * (lt < .9 ? .7 + .3 * Math.cos(lt * 14) : 1), { dingin: dg, jauh: 0 });
+    perawat(x, 520, 1500, 1.25, { t, tepi: dg > .5 ? '150,200,220' : '255,190,120', melotot: true, napas: 0 });
+    x.save(); x.strokeStyle = `rgba(210,230,235,${.25 * dg})`; x.lineWidth = 4; for (let j = 0; j < 3; j++) { const p = (lt * .6 + j / 3) % 1; x.globalAlpha = 1 - p; x.beginPath(); x.arc(680 + p * 60, 900 - p * 80, 12 + p * 26, -1, 1); x.stroke(); } x.restore();
+    selesaiNoir(x, t, .88, 650, 1000);
+  });
+  function tanganPucat(x, cx, cy, k, rot, t) {      // tangan pucat kurus, 4 jari panjang beruas, menjuntai di atas bahu
+    x.save(); x.translate(cx, cy); x.rotate(rot); x.scale(k, k);
+    const kul = 'rgb(142,156,150)', bay = 'rgba(30,40,38,.6)';
+    const gp = x.createLinearGradient(-150, 0, 20, 0); gp.addColorStop(0, 'rgba(60,72,70,0)'); gp.addColorStop(.5, 'rgb(96,110,106)'); gp.addColorStop(1, kul); x.fillStyle = gp; x.beginPath(); x.moveTo(-150, -22); x.quadraticCurveTo(-60, -50, 10, -36); x.lineTo(18, 26); x.quadraticCurveTo(-60, 24, -150, 14); x.closePath(); x.fill();   // pergelangan & punggung tangan
+    x.lineCap = 'round';
+    [[-10, 1.0], [8, 1.12], [24, 1.05], [38, .85]].forEach(([dy, p], j) => { const L = 150 * p, a = .9 + j * .08 + Math.sin(t * 1.5 + j) * .03;
+      const x1 = 10 + Math.cos(-.2) * L * .45, y1 = dy + 10 + Math.sin(-.2) * L * .45, x2 = x1 + Math.cos(a) * L * .55, y2 = y1 + Math.sin(a) * L * .55;
+      x.strokeStyle = kul; x.lineWidth = 15 - j; x.beginPath(); x.moveTo(5, dy); x.lineTo(x1, y1); x.lineTo(x2, y2); x.stroke();
+      x.fillStyle = bay; x.beginPath(); x.arc(x1, y1, 6, 0, 7); x.fill(); x.fillStyle = 'rgba(70,80,76,.9)'; x.beginPath(); x.ellipse(x2, y2, 6, 4, a, 0, 7); x.fill(); });
+    x.strokeStyle = bay; x.lineWidth = 3; for (let j = 0; j < 3; j++) { x.beginPath(); x.moveTo(-120 + j * 30, -40); x.lineTo(-10 + j * 6, -10 + j * 10); x.stroke(); }
+    x.restore();
+  }
+  adegan('kasus02_wajah', (el, t, s, u) => {        // HANTAMAN: dari balik bahu Sinta muncul wajah pucat tanpa mata (separuh dalam gelap, rambut basah melintang), tangan pucat di bahunya
+    const x = ctx(el), lt = t - s.a; N.langit(x, '#0b1315', '#020405'); N.cahaya(x, 380, 520, 700, '150,200,215', .3);
+    const muncul = eo(lt / .18); x.save(); x.translate(400 + 320 * (1 - muncul), 900); x.scale(1 + .1 * eo(lt / .5), 1 + .1 * eo(lt / .5)); x.translate(-400, -900);
+    wajahPucat(x, 400, 860, .95, -.38, t, { pantul: 0, rongga: .7 });
+    x.save(); x.translate(400, 860); x.rotate(-.38); x.scale(.95, .95); const gv = x.createRadialGradient(-40, -120, 40, 0, 40, 300); gv.addColorStop(0, 'rgba(10,20,22,0)'); gv.addColorStop(1, 'rgba(10,20,22,.55)'); x.fillStyle = gv; x.beginPath(); x.ellipse(0, 10, 200, 285, 0, 0, 7); x.fill(); x.restore();
+    x.save(); x.translate(400, 860); x.rotate(-.38); x.scale(.95, .95);
+    x.fillStyle = 'rgb(58,70,68)'; x.beginPath(); x.ellipse(0, 182, 40, 54, 0, 0, 7); x.fill(); x.fillStyle = '#020303'; x.beginPath(); x.ellipse(0, 188, 26, 44, 0, 0, 7); x.fill();   // mulut menganga
+    const gs = x.createLinearGradient(-60, 0, 220, 0); gs.addColorStop(0, 'rgba(2,4,5,0)'); gs.addColorStop(1, 'rgba(2,4,5,.92)'); x.fillStyle = gs; x.fillRect(-60, -300, 300, 620);   // separuh kanan tenggelam gelap
+    x.strokeStyle = '#000'; x.lineCap = 'round'; [[-120, -240, -40, 40, -70, 330, 9], [-30, -250, 30, -60, 10, 300, 6], [60, -250, 20, 0, 90, 320, 7]].forEach(([a, b, c, d, e, f, w]) => { x.lineWidth = w; x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(c + Math.sin(t * .8) * 4, d, e, f); x.stroke(); });
+    x.restore(); x.restore();
+    perawat(x, 690, 2000, 2.25, { t, tepi: '150,200,220', melotot: true, napas: 0, kulit: 'rgb(84,70,62)' });
+    tanganPucat(x, 560, 1360, 1.5, -.15, t);
+    x.save(); x.strokeStyle = 'rgba(210,230,235,.22)'; x.lineWidth = 4; for (let j = 0; j < 3; j++) { const p = (lt * .8 + j / 3) % 1; x.globalAlpha = 1 - p; x.beginPath(); x.arc(560 + p * 120, 1060 + p * 40, 14 + p * 30, -1, 1); x.stroke(); } x.restore();
+    selesaiNoir(x, t, .8, 480, 900, false);
+  });
+  adegan('kasus02_pintu7buka', (el, t, s, u) => {   // lorong: pintu 7 terbuka lebar, kosong, ranjang terlihat, rantai tergantung
+    const x = ctx(el); x.save(); x.translate(600, 800); x.scale(1.5, 1.5); x.translate(-600, -800);
+    lorong(x, t, { buka7: 1, dalam7: 1.7, rantai: false, nyala: i => (i >= 3 ? kedipNeon(t, i) * .7 : 0) }); x.restore(); selesaiNoir(x, t, .88, 600, 800);
+  });
+  adegan('kasus02_twist', (el, t, s, u) => {        // TWIST: Sinta di meja, makhluk bergaun pasien membungkuk dari belakang; jauh di ujung lorong kamar 7 terbuka & kosong
+    const x = ctx(el), lt = t - s.a; mejaPerawat(x, t, .5, { dingin: 1, jauh: 1 });
+    N.cahaya(x, 520, 560, 700, '150,200,215', .28);
+    N.pasien(x, 470, 1640, 1450, .3 + .03 * Math.sin(t * .7), t, { condong: .22, tangan: [[-1, .15], [1, .35]] });
+    x.fillStyle = '#1a2222'; x.fillRect(0, 1400, W, 70); x.fillStyle = '#0b1010'; x.fillRect(0, 1470, W, H - 1470); panelKecil(x, 820, 1330, .55, t, {});
+    perawat(x, 600, 1520, 1.25, { t, tepi: '150,200,220', melotot: true, napas: 0 });
+    tanganPucat(x, 520, 1150, .8, .25, t);
+    selesaiNoir(x, t, .84, 550, 1000, false);
+  });
+
 })();

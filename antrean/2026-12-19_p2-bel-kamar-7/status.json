@@ -1,0 +1,57 @@
+{
+  "tahap": "review",
+  "id_usulan": "P2",
+  "judul": "Jangan datangi bel kamar 7 lewat tengah malam di Purworejo",
+  "format_resep": "satu-kasus",
+  "playlist": "satu-kasus",
+  "rencana_tayang": "2026-12-24 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "suara_sampel": "A",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-19T23:10+08:00",
+      "siapa": "Ken",
+      "teks": "Pilot P2 (perintah Bos 19 Des: sesi ini hanya P2, produksi langsung tanpa menunggu pratinjau; Gerbang Pasar internal tetap). Kredit ElevenLabs terpakai 5.516/31.322 (sisa ±25.806, API). Bos belum memilih sampel suara → A. Sinkron A: Setujui P1 v2 dari Kantor Visual diterapkan."
+    },
+    {
+      "waktu": "2026-12-19T23:15+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md: judul 'Jangan datangi bel kamar 7 lewat tengah malam di Purworejo' (57 huruf), sampul BEL KAMAR 7, caption hook + dilema + 'Cerita fiksi', tagar rumah sakit/perawat, komentar tersemat gaya Ratih."
+    },
+    {
+      "waktu": "2026-12-19T23:25+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt: 129 kata, 841 huruf (tanpa tag), Ratih 100%, bel berpindah kamar 8→11 (pertanyaan baru tiap ±10 dtk), twist 'yang ada di kamar tujuh... datang kepadanya', dilema di akhir."
+    },
+    {
+      "waktu": "2026-12-19T23:35+08:00",
+      "siapa": "Ken",
+      "teks": "Cek naskah: 3 cek Bos 18.41 dicentang ('bangsal' → 'rumah sakit kecil'); cek_standar LULUS → produksi."
+    },
+    {
+      "waktu": "2026-12-19T23:40+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A (970 huruf ±504 kredit, 63,9 dtk). 20 adegan noir baru kasus02_* (lorong RS, meja perawat, panel bel, pintu 7/11, perawat berjilbab profil detail, makhluk bergaun pasien, tangan pucat) + SFX bel pasien. Gerbang Pasar (a): putaran 1 kalah, putaran 2 lulus."
+    },
+    {
+      "waktu": "2026-12-20T00:40+08:00",
+      "siapa": "Kiki",
+      "teks": "Render 69,5 dtk 12,3 MB, −14,0 LUFS; cek_mulus LULUS putaran 2 (kedip/padam dihaluskan); jari & panel diperbaiki setelah dilihat Ken; sampul LULUS C1–C6; cek_standar LULUS. SHA256 e4dab1a6…. Menunggu QC Dimas."
+    }
+  ]
+}

@@ -226,6 +226,16 @@ def dering(dur=1.0):
     n = int(dur * SR); x = np.arange(n) / SR
     r = (np.sin(2 * np.pi * 900 * x) + .6 * np.sin(2 * np.pi * 1350 * x)) * (.55 + .45 * np.clip(np.sin(2 * np.pi * 22 * x) * 3, -1, 1))  # getar halus, tidak on/off tajam
     return serang(bp(r, 500, 4000) * np.minimum(1, (dur - x) / .03), 10)
+def belpasien(dur=1.8, jarak=.9):
+    """P2 (19 Des): bel panggilan pasien — dua nada 'ting-tong' (988 -> 784 Hz) berulang, speaker kecil, serangan halus"""
+    n = int(dur * SR); out = np.zeros(n)
+    k = 0.0
+    while k < dur - .1:
+        for d0, f in ((0, 988.0), (.28, 784.0)):
+            m = int(.55 * SR); x = np.arange(m) / SR; i0 = int((k + d0) * SR); kk = min(m, n - i0)
+            if kk > 0: out[i0:i0 + kk] += ((np.sin(2 * np.pi * f * x) + .3 * np.sin(2 * np.pi * 2 * f * x)) * np.exp(-x / .22))[:kk]
+        k += jarak
+    return serang(bp(out, 450, 4500) * np.minimum(1, (dur - np.arange(n) / SR) / .05).clip(0), 15)
 def dentum(dur=2.2):
     """impact berat: sub turun 55->28 Hz + retak noise + ekor gema"""
     n = int(dur * SR); x = np.arange(n) / SR
@@ -302,6 +312,7 @@ for E in LIN.get("sfx", []):
     j, t0, g = E["jenis"], E["_t"], E.get("g", 1.0)
     if j == "dering": add(dering(E.get("dur", 1.0)), t0, .09 * g, pan=-.2)
     elif j == "angkat": add(klik(1.0), t0, .9 * g)
+    elif j == "bel": add(belpasien(E.get("dur", 1.8), E.get("jarak", .9)), t0, .1 * g, pan=E.get("pan", -.25))
     elif j == "dentum": add(dentum(E.get("ekor", 2.2)), t0, .55 * g)
     elif j == "statis": add(statis_suara(E.get("dur", .35)), t0, .16 * g, pan=rng.uniform(-.5, .5))
     elif j == "riser": d = E.get("dur", 2.5); add(riser(d), t0 - d, .22 * g)

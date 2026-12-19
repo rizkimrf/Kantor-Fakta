@@ -1,0 +1,294 @@
+{
+ "label": "101,3 • KASUS 02 • PURWOREJO",
+ "label_mulai": 3.5,
+ "judul_awal": {
+  "teks": "BEL|*KAMAR 7*",
+  "sampai": 3
+ },
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "seed": 24,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "kasus02_hook",
+  "teks": "BEL|*KAMAR 7*",
+  "kamera": {
+   "z": 1.15,
+   "x": 0,
+   "y": -300
+  },
+  "sorot": [
+   600,
+   620,
+   320,
+   0.45
+  ],
+  "terang": 3.0,
+  "y": 880,
+  "kontras": 1.25,
+  "vinyet": 0.2
+ },
+ "baris": [
+  {
+   "adegan": "kasus02_hook",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "ancaman": "lorong rumah sakit neon; di ujung, pintu kamar 7 terbuka, lampu merah di atasnya berkedip, sosok bergaun pasien yang terlalu tinggi berkepala miring berdiri di ambang pintu"
+  },
+  {
+   "adegan": "kasus02_meja",
+   "gerak": "geser",
+   "tegang": 0.1,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus02_pintu7",
+   "gerak": "dorong",
+   "tegang": 0.2,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "kasus02_gembok",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_jam",
+   "gerak": "diam",
+   "tegang": 0.3,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "kasus02_lampu7",
+     "gerak": "dorong",
+     "tr": 0
+    },
+    {
+     "kata": 8,
+     "adegan": "kasus02_panel7",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_belakang",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "kasus02_profil",
+     "gerak": "geser",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_tombol",
+   "gerak": "diam",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "kasus02_janggal",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_meja",
+   "gerak": "tarik",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "kasus02_panel8",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_panel910",
+   "gerak": "guncang",
+   "tegang": 0.6,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "kasus02_padam",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_panel11",
+   "gerak": "tajam",
+   "tegang": 0.75,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "kasus02_pintu11",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_beku",
+   "gerak": "diam",
+   "tegang": 0.8,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus02_wajah",
+   "gerak": "guncang",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.7,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "kasus02_profil",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_pintu7buka",
+   "gerak": "dorong",
+   "tegang": 0.85,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "kasus02_twist",
+     "gerak": "tarik",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus02_twist",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0.3,
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "kasus02_twist",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "kasus01_akhir",
+   "durasi": 3.0,
+   "jeda": 0.2,
+   "gerak": "diam",
+   "tr": 0.4,
+   "tegang": 0.2
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "bel",
+   "baris": 3,
+   "kata": 4,
+   "dur": 2.6,
+   "jarak": 0.9
+  },
+  {
+   "jenis": "bel",
+   "baris": 6,
+   "kata": 1,
+   "dur": 1.8,
+   "jarak": 0.9,
+   "pan": -0.1
+  },
+  {
+   "jenis": "bel",
+   "baris": 7,
+   "kata": 0,
+   "dur": 1.0,
+   "jarak": 0.9,
+   "pan": 0
+  },
+  {
+   "jenis": "bel",
+   "baris": 7,
+   "kata": 2,
+   "dur": 1.0,
+   "jarak": 0.9,
+   "pan": 0.1
+  },
+  {
+   "jenis": "bel",
+   "baris": 8,
+   "kata": 0,
+   "dur": 2.6,
+   "jarak": 0.6,
+   "pan": 0.3,
+   "g": 1.3
+  },
+  {
+   "jenis": "detak",
+   "baris": 8,
+   "kata": 2,
+   "n": 4,
+   "jarak": 0.62
+  },
+  {
+   "jenis": "bisik",
+   "baris": 9,
+   "kata": "awal",
+   "dur": 1.6,
+   "pan": -0.6
+  },
+  {
+   "jenis": "jeda",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.8,
+   "dur": 0.75,
+   "sisa": 0.06
+  },
+  {
+   "jenis": "dentum",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0
+  },
+  {
+   "jenis": "ketukan",
+   "penutup": 0,
+   "geser": 0.4,
+   "n": 3,
+   "serang": 25
+  }
+ ]
+}

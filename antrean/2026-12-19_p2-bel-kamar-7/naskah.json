@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 1,
+ "judul": "Jangan datangi bel kamar 7 lewat tengah malam di Purworejo",
+ "latar": "Bangsal rumah sakit kecil (fiktif, tanpa nama di layar) di Purworejo, Jawa Tengah: lorong panjang, lampu neon, meja perawat, panel bel pasien, pintu kamar bernomor",
+ "kasus": {
+  "nomor": 2,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Bel Kamar 7",
+  "tempat": "Bangsal rumah sakit kecil fiktif ('RS Sekar Wening', tidak disebut di layar) di Purworejo, Jawa Tengah",
+  "pantangan": "Aturan jaga malam (fiksi): bel dari kamar yang kosong lewat tengah malam tidak boleh didatangi. Berpijak pada cerita horor rumah sakit yang dikenal luas (bel/panggilan dari kamar kosong).",
+  "sumber_pantangan": [
+   "Aturan kerja fiksi buatan tim (premis disetujui Bos 19 Des, pilot P2); bukan kepercayaan yang diklaim nyata"
+  ],
+  "makhluk": "Tanpa nama; penghuni kamar tujuh, terlalu tinggi, bergaun pasien pucat, wajah pucat tanpa mata, berpindah lewat bel kamar demi kamar.",
+  "aturan_kedua": "Jangan datang, jangan jawab, tunggu sampai pagi — dipatuhi, tapi justru makhluk yang datang.",
+  "pemicu_komentar": [
+   "Aturan tak tertulis jaga malam di tempat kerja penonton",
+   "Bel kamar 8–11 yang juga kosong: berpindah kamar demi kamar",
+   "Pintu kamar tujuh yang dikunci tapi terbuka (detail janggal, tidak disebut)",
+   "Pertanyaan dilema: lari ke lorong gelap atau diam di meja",
+   "Pesan perawat senior — menolong atau menjebak?"
+  ],
+  "detail_janggal": {
+   "detik": 33.0,
+   "deskripsi": "Saat 'Ia mematikan belnya. Sepi.' dipotong ke lorong lebar: pintu kamar tujuh yang dirantai kini terbuka sedikit dan jari panjang pucat memegang tepinya — tidak disebut narasi."
+  },
+  "dilema": "Kalau kamu Sinta... kamu lari ke lorong gelap, atau tetap diam?"
+ },
+ "catatan": "PILOT P2 (Bos 19 Des): cerita orisinal, rumah sakit fiktif tanpa nama di layar, tanpa darah, tanpa menyinggung pasien/tenaga kesehatan nyata; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "adegan": [
+  {
+   "dtk": [
+    0.0,
+    6.3
+   ],
+   "narasi": "Kalau bel kamar tujuh berbunyi lewat tengah malam... jangan didatangi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, long hospital corridor at night under flickering fluorescent tubes; at the far end the door of room 7 stands ajar, a red call light above it blinking; a too-tall thin figure in a pale hospital gown with long wet hair and a tilted head stands half inside the doorway, long fingers on the door edge",
+   "pembicara": "ratih",
+   "teks_layar": "BEL KAMAR 7"
+  },
+  {
+   "dtk": [
+    6.3,
+    11.3
+   ],
+   "narasi": "Malam ini Sinta jaga malam sendirian di rumah sakit kecil di Purworejo.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, nurse station at night: a young nurse silhouette in a nurse cap and cardigan sits alone at the desk under one warm desk lamp; corridor behind dark",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    11.3,
+    16.3
+   ],
+   "narasi": "Kamar tujuh sudah tiga tahun kosong. Pintunya dikunci dari luar.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: door with the number 7, a padlock and chain on the handle; through the small window an empty hospital bed with a folded white sheet",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    16.3,
+    25.3
+   ],
+   "narasi": "Tapi jam satu lewat, bel kamar tujuh berbunyi. Di meja perawat, lampu merah menyala... nomor tujuh.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: nurse call panel on the desk, row of numbered buttons 1-12, number 7 blinking red; wall clock 01.07",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    25.3,
+    31.1
+   ],
+   "narasi": "Sinta ingat pesan perawat senior: jangan datang, jangan jawab, tunggu sampai pagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, nurse silhouette from behind at the desk looking down the long dark corridor toward room 7",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    31.1,
+    33.9
+   ],
+   "narasi": "Ia mematikan belnya. Sepi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: finger presses the call panel off button, red light dies. ODD DETAIL: cut to the wide corridor where the door of room 7 is now ajar and long pale fingers hold its edge (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    33.9,
+    39.0
+   ],
+   "narasi": "Lalu bel berbunyi lagi. Kali ini... dari kamar delapan.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, call panel: number 8 blinks red",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.0,
+    45.6
+   ],
+   "narasi": "Kamar sembilan. Kamar sepuluh. Lampu di lorong padam satu per satu... mendekat.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, corridor: fluorescent tubes go out one by one from the far end toward the camera; panel numbers 9 and 10 blink",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    45.6,
+    49.6
+   ],
+   "narasi": "Kamar sebelas. Kamar terakhir sebelum meja perawat.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, panel number 11 blinks; the door of room 11 next to the desk, dark gap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    49.6,
+    51.9
+   ],
+   "narasi": "Lalu belnya berhenti.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, nurse at the desk frozen, desk lamp flickers and turns cold",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    51.9,
+    55.3
+   ],
+   "narasi": "Ada napas dingin... tepat di belakang lehernya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, then sudden fast push-in: over the nurse's shoulder a pale grey face with no eyes (dark hollows), long wet black hair, head tilted wrong, long fingers on her shoulder; visible about 1.3 s; no blood",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    55.3,
+    62.1
+   ],
+   "narasi": "Sinta tidak datang ke kamar tujuh. Jadi yang ada di kamar tujuh... datang kepadanya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, wide: the nurse at the desk, a too-tall figure in a pale hospital gown bent over her from behind; far down the corridor room 7 stands open and empty",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    62.1,
+    69.5
+   ],
+   "narasi": "Kalau kamu Sinta... kamu lari ke lorong gelap, atau tetap diam?",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, black frame, a bamboo kentongan hanging, three knocks, small '101,3'",
+   "pembicara": "ratih"
+  }
+ ]
+}
