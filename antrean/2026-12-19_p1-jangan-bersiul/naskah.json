@@ -1,162 +1,163 @@
 {
  "format_resep": "satu-kasus",
+ "versi": 2,
  "judul": "Jangan bersiul setelah magrib di Martapura",
- "latar": "Warung lanting (rumah apung) di Sungai Martapura, Kalimantan Selatan",
+ "latar": "Rumah kayu di pinggir sungai, Martapura, Kalimantan Selatan (kamar tidur, teras, atap seng)",
  "kasus": {
   "nomor": 1,
   "bagian": 1,
   "total_bagian": 1,
   "judul": "Jangan Bersiul",
-  "tempat": "Warung lanting di Sungai Martapura, Kalimantan Selatan",
+  "tempat": "Rumah di pinggir sungai, Martapura, Kalimantan Selatan",
   "pantangan": "Bersiul malam hari dipercaya memanggil makhluk halus.",
   "sumber_pantangan": [
    "https://id.theasianparent.com/aa000370-mitos-bersiul-di-malam-hari"
   ],
-  "makhluk": "Tanpa nama; meniru siulan, menyamar jadi adik.",
-  "aturan_kedua": "Kalau siulan dibalas: tiup pelita, peluk adikmu, jangan bersuara sampai subuh.",
+  "makhluk": "Tanpa nama; naik dari sungai, meniru siulan, menyamar jadi adik di dalam gelap.",
+  "aturan_kedua": "Kalau siulan dibalas: matikan lampu, peluk adikmu, jangan bersuara sampai subuh.",
   "pemicu_komentar": [
    "Pantangan bersiul setelah magrib — versi tiap daerah",
-   "Pesan nenek: tiup pelita (keputusan yang bisa didebat)",
-   "Makhluk tanpa nama yang meniru siulan",
-   "Udin asli tidur di pojok (detail janggal, tidak disebut sebelum twist)",
+   "Pesan nenek: matikan lampu (keputusan yang bisa didebat)",
+   "Makhluk tanpa nama dari sungai yang meniru siulan",
+   "Udin asli tetap tidur di kasur pojok (terlihat di bidikan lebar sebelum twist, tidak disebut)",
    "Pertanyaan dilema: lepaskan atau tetap memeluk",
-   "Warung lanting Sungai Martapura (tempat & logat)"
+   "Petunjuk 'badannya dingin, basah' yang baru terasa sesudah twist"
   ],
   "detail_janggal": {
-   "detik": 36.2,
-   "deskripsi": "Bidikan lebar dalam warung saat 'sesuatu berjalan di atas air': di pojok ada anak tidur berselimut sarung, tidak pernah disebut narasi sampai twist."
+   "detik": 30.9,
+   "deskripsi": "Bidikan lebar kamar saat 'langkah pelan naik ke teras': Salma di kasur memeluk sosok kecil, dan di kasur pojok Udin masih tidur berselimut sarung — tidak disebut narasi sampai twist."
   },
   "dilema": "Kalau kamu Salma... kamu lepaskan, atau tetap memeluknya?"
  },
- "catatan": "PILOT P1 FORMAT 19 DES: 1 video = 1 cerita tamat, Ratih satu-satunya suara, tanpa lore radio, tanpa bersambung. Dipadatkan dari contoh/kasus-01-jangan-bersiul.",
+ "catatan": "PILOT P1 v2 (revisi catatan Bos 19 Des 18.41/18.49): bahasa sehari-hari (tanpa 'pelita', 'lanting', 'warung'), tempat yang dikenal semua orang (rumah pinggir sungai, kamar, kasur, saklar lampu, teras, atap), twist satu kalimat sederhana + gambar yang sama, hantu puncak wajah pucat tanpa mata dengan dorong cepat. Versi v1 di git 843c1fa.",
  "adegan": [
   {
    "dtk": [
     0,
-    4.6
+    6.0
    ],
-   "narasi": "Jangan bersiul setelah magrib. Yang membalas... akan mendekat.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, floating stilt shop (rumah lanting) on a black river, one oil lamp inside; on the far jetty a too-tall thin silhouette with a tilted head and two reflective eyes; vertical rain",
+   "narasi": "Jangan bersiul setelah magrib. Yang membalas... akan datang.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, riverside wooden house at night with a lit porch bulb; across the black river a too-tall thin figure with a tilted head and two glowing eyes stands in the shallow water under a foggy moon; vertical rain",
    "pembicara": "ratih",
    "teks_layar": "JANGAN BERSIUL"
   },
   {
    "dtk": [
-    4.6,
-    10.2
+    6.0,
+    12.0
    ],
-   "narasi": "Malam ini Salma menjaga warung lanting ayahnya di Sungai Martapura.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, wide: the lanting from the river, warm window, fog drifting; a girl's silhouette behind the counter",
+   "narasi": "Malam ini Salma menjaga adiknya, Udin, di rumah pinggir sungai di Martapura.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, wide: plain wooden house on stilts by the river, one warm bedroom window; a girl's silhouette and a small boy's silhouette inside",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    10.2,
-    15.3
+    12.0,
+    16.2
    ],
-   "narasi": "Adiknya, Udin, bersiul sambil menghitung uang receh di kaleng.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, close: a boy's silhouette from behind counting coins into a tin can, lamp light on the coins only",
+   "narasi": "Udin berbaring di kasur pojok kamar... sambil bersiul.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, bedroom, warm hanging bulb: a small boy lies on a floor mattress in the corner under a striped sarung, whistling; the girl sits on the bed",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    15.3,
-    20.9
+    16.2,
+    22.5
    ],
-   "narasi": "Lalu dari seberang sungai... siulan itu dibalas. Nadanya sama persis.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, the opposite riverbank in fog; two eye-glints appear low near the water, then vanish",
+   "narasi": "Lalu dari seberang sungai, siulan itu dibalas. Nadanya sama persis.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, the opposite riverbank in fog; two eye-glints appear low near the water, then vanish",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    20.9,
-    27.5
+    22.5,
+    28.9
    ],
-   "narasi": "Salma ingat pesan nenek: tiup pelita, peluk adikmu, jangan bersuara sampai subuh.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, close: an old wrinkled hand holding an oil lamp; flame bends as if someone breathed on it",
+   "narasi": "Salma ingat pesan nenek: matikan lampu, peluk adikmu, jangan bersuara sampai subuh.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, close: a hand on a white wall light switch under a hanging bulb, the bulb flickers",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    27.5,
-    31.6
+    28.9,
+    35.0
    ],
-   "narasi": "Pelita padam. Udin meringkuk di pelukannya, gemetar.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, lamp is blown out; palette drops from warm to cold blue; two silhouettes huddled",
+   "narasi": "Lampu dimatikan. Dalam gelap, Udin naik ke kasur Salma dan memeluknya erat.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, the bulb goes out; bedroom turns cold blue moonlight; a small dark shape climbs onto the girl's bed and hugs her",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    31.6,
-    37.2
+    35.0,
+    39.9
    ],
-   "narasi": "Di luar, sesuatu berjalan di atas air. Tanpa bunyi dayung.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, ripples moving across the black water toward the lanting with nothing visible above them. ODD DETAIL: wide interior shot shows a child asleep under a sarong in the corner (never mentioned)",
+   "narasi": "Badannya dingin. Basah. Seperti baru naik dari sungai.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, close: the girl's arm around a small back; water drips from it onto the sheet",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    37.2,
-    40.3
+    39.9,
+    46.6
    ],
-   "narasi": "Siulan kedua. Dari atap seng.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, zinc roof from below; a sheet dents slowly as something crawls; dust falling",
+   "narasi": "Di luar, ada langkah pelan naik ke teras. Satu... dua... tiga.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, porch planks in moonlight: wet footprints, too long and too narrow, appear one by one toward the door. ODD DETAIL: cut to a wide bedroom shot where the corner mattress still has the sleeping boy under the sarung (never mentioned)",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    40.3,
-    44.4
+    46.6,
+    49.8
    ],
-   "narasi": "Salma menutup mulut adiknya dengan telapak tangan.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, close: Salma's hand pressed over the small silhouette's mouth",
+   "narasi": "Siulan kedua. Dari atas atap.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, corrugated zinc roof from below; a dent crawls slowly across it, dust falls",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    44.4,
-    48.5
+    49.8,
+    52.5
    ],
-   "narasi": "Siulan ketiga terdengar... tepat di sebelah telinganya.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, extreme close: Salma's ear in the dark; something too-long-fingered beside it",
+   "narasi": "Salma menutup mulut adiknya dengan tangan.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, close: the girl's hand pressed over the small figure's mouth in the dark",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    48.5,
-    52.1
+    52.5,
+    55.9
    ],
-   "narasi": "Bibir di balik tangannya... sedang bersiul.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, 0.7 s silence, impact: above Salma's hand two eyes that are not a child's eyes, head tilted wrong, visible 0.8 s",
+   "narasi": "Siulan ketiga... tepat di telinganya.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, extreme close: the girl's ear; long thin fingers creep out of the dark beside it",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    55.9,
+    59.0
+   ],
+   "narasi": "Mulut di balik tangannya... sedang bersiul.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, then sudden fast push-in: a pale grey face with no eyes (only dark hollows), wet black hair, head tilted wrong, small round whistling mouth, rising over the girl's hand; visible 1.3 s; no blood",
    "pembicara": "ratih",
    "jeda": true
   },
   {
    "dtk": [
-    52.1,
-    58.2
+    59.0,
+    64.9
    ],
-   "narasi": "Padahal Udin yang asli... dari tadi tidur di pojok, berselimut sarung.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, wide interior, cold light: in the corner the real boy sleeps under a sarong",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    58.2,
-    64.3
-   ],
-   "narasi": "Yang membalas tidak perlu mendekat. Sejak magrib, ia sudah dipeluk Salma.",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, Salma's silhouette still embracing a shape that is too long, its neck bending the wrong way",
+   "narasi": "Yang ia peluk dari tadi... bukan adiknya. Udin masih tidur di pojok kamar.",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, wide bedroom, cold moonlight: the girl on the bed hugs a long thin dark figure whose legs hang far past the bed and whose long fingers wrap her back; in the corner the real boy sleeps under the sarung, lit by moonlight",
    "pembicara": "ratih",
    "twist": true
   },
   {
    "dtk": [
-    64.3,
-    71.4
+    64.9,
+    72.3
    ],
    "narasi": "Kalau kamu Salma... kamu lepaskan, atau tetap memeluknya?",
-   "visual": "silhouette noir, black and teal night, single warm oil-lamp light, drifting layered fog, film grain, heavy vignette, no cartoon faces, black frame, three bamboo kentongan knocks, small '101,3'",
+   "visual": "silhouette noir, black and teal night, one warm light bulb that turns cold when the ghost comes, drifting fog, film grain, heavy vignette, no cartoon faces, everyday places only, black frame, a bamboo kentongan hanging, three knocks, small '101,3'",
    "pembicara": "ratih"
   }
  ]

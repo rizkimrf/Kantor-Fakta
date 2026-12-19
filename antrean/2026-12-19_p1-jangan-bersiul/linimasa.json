@@ -9,15 +9,15 @@
  "gaya_visual": "noir",
  "hook_penuh": true,
  "cepat": 1.0,
- "jeda": 0.35,
- "jeda_napas_maks": 0.55,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
  "seed": 19,
  "maxrate": "1900k",
  "potong_tr": 0,
  "potong_gerak": "diam",
  "sampul": {
   "gaya": "dna",
-  "adegan": "kasus01_dermaga",
+  "adegan": "kasus01b_hook",
   "teks": "JANGAN|*BERSIUL*",
   "kamera": {
    "z": 1.0,
@@ -25,8 +25,8 @@
    "y": -60
   },
   "sorot": [
-   800,
-   640,
+   820,
+   620,
    280,
    0.38
   ],
@@ -35,20 +35,20 @@
  },
  "baris": [
   {
-   "adegan": "kasus01_dermaga",
+   "adegan": "kasus01b_hook",
    "gerak": "dorong",
    "tegang": 0.3,
-   "ancaman": "makhluk terlalu tinggi berkepala miring berdiri di dermaga seberang, dua mata pantul, riak bergerak ke warung lanting"
+   "ancaman": "sosok terlalu tinggi berkepala miring berdiri di air seberang sungai, dua mata menyala, riak bergerak ke rumah yang bohlam terasnya menyala"
   },
   {
-   "adegan": "kasus01_lanting",
+   "adegan": "kasus01b_rumah",
    "gerak": "geser",
    "tegang": 0.1,
    "tr": 0
   },
   {
-   "adegan": "kasus01_receh",
-   "gerak": "tarik",
+   "adegan": "kasus01b_kamar",
+   "gerak": "geser",
    "tegang": 0.15,
    "tr": 0
   },
@@ -59,35 +59,69 @@
    "tr": 0.3
   },
   {
-   "adegan": "kasus01_pelita",
-   "gerak": "diam",
-   "tegang": 0.3,
-   "tr": 0
-  },
-  {
-   "adegan": "kasus01_padam",
+   "adegan": "kasus01b_kamar",
    "gerak": "tarik",
-   "tegang": 0.5,
+   "tegang": 0.35,
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
-     "adegan": "kasus01_seberang",
+     "kata": 4,
+     "adegan": "kasus01b_saklar",
      "gerak": "dorong",
      "tr": 0
     }
    ]
   },
   {
-   "adegan": "kasus01_riak",
+   "adegan": "kasus01b_gelap",
    "gerak": "dorong",
-   "tegang": 0.6,
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "kasus01b_naik",
+     "gerak": "geser",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus01b_dingin",
+   "gerak": "dorong",
+   "tegang": 0.55,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "kasus01_riak",
+     "gerak": "geser",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus01b_teras",
+   "gerak": "dorong",
+   "tegang": 0.65,
    "tr": 0,
    "potong": [
     {
      "kata": 7,
-     "adegan": "kasus01_dalam",
+     "adegan": "kasus01b_pintu",
      "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "kata": 8,
+     "adegan": "kasus01b_teras",
+     "gerak": "tajam",
+     "tr": 0
+    },
+    {
+     "kata": 9,
+     "adegan": "kasus01b_pintu",
+     "gerak": "geser",
      "tr": 0
     }
    ]
@@ -99,7 +133,7 @@
    "tr": 0
   },
   {
-   "adegan": "kasus01_tangan",
+   "adegan": "kasus01b_tangan",
    "gerak": "dorong",
    "tegang": 0.75,
    "tr": 0
@@ -111,59 +145,61 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 3,
-     "adegan": "kasus01_tangan",
+     "kata": 2,
+     "adegan": "kasus01b_tangan",
      "gerak": "tajam",
      "tr": 0
     }
    ]
   },
   {
-   "adegan": "kasus01_mata",
+   "adegan": "kasus01b_wajah",
    "gerak": "guncang",
    "tegang": 1.0,
    "tr": 0,
-   "jeda": 0.7
-  },
-  {
-   "adegan": "kasus01_pojok",
-   "gerak": "dorong",
-   "tegang": 0.6,
-   "tr": 0.3,
+   "jeda": 0.7,
    "potong": [
     {
-     "kata": 6,
-     "adegan": "kasus01_dalam",
-     "gerak": "diam",
+     "kata": 4,
+     "adegan": "kasus01b_tangan",
+     "gerak": "tajam",
      "tr": 0
     }
    ]
   },
   {
-   "adegan": "kasus01_peluk",
+   "adegan": "kasus01b_twist",
    "gerak": "tarik",
    "tegang": 0.85,
    "tr": 0,
    "potong": [
     {
-     "kata": 5,
-     "adegan": "kasus01_mata",
-     "gerak": "tajam",
+     "kata": 7,
+     "adegan": "kasus01b_pojok",
+     "gerak": "dorong",
      "tr": 0
     }
    ]
   },
   {
-   "adegan": "kasus01_dermaga",
+   "adegan": "kasus01b_twist",
    "gerak": "dorong",
    "tegang": 0.5,
-   "tr": 0.4
+   "tr": 0.3,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "kasus01b_twist",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
   }
  ],
  "penutup": [
   {
    "adegan": "kasus01_akhir",
-   "durasi": 3.4,
+   "durasi": 3.0,
    "jeda": 0.2,
    "gerak": "diam",
    "tr": 0.4,
@@ -173,7 +209,7 @@
  "sfx": [
   {
    "jenis": "jeda",
-   "baris": 10,
+   "baris": 11,
    "kata": "awal",
    "geser": -0.8,
    "dur": 0.75,
@@ -181,13 +217,14 @@
   },
   {
    "jenis": "dentum",
-   "baris": 10,
+   "baris": 11,
    "kata": "awal",
-   "geser": -0.05
+   "geser": -0.05,
+   "lihat": 0.3
   },
   {
    "jenis": "bisik",
-   "baris": 9,
+   "baris": 10,
    "kata": "awal",
    "dur": 2.0,
    "pan": -0.6
@@ -197,7 +234,7 @@
    "penutup": 0,
    "geser": 0.4,
    "n": 3,
-   "serang": 14
+   "serang": 25
   }
  ]
 }
