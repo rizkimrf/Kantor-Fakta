@@ -19,7 +19,7 @@ Dasar: `laporan/2026-12-19/bedah-total.md` (tetap menonton 42,4%, 99,7% penonton
 - **PILOT disetujui Bos (chat 19 Des):** P1 "Jangan Bersiul" (Martapura, contoh emas dipadatkan jadi 1 video tamat) · P2 "Bel Kamar 7" (perawat jaga malam dilarang mendatangi bel kamar 7 yang kosong) · P3 "Menyapu Setelah Magrib" (debu yang disapu keluar pintu kembali masuk membawa jejak kaki). Status usulan ketiganya = `disetujui`. Urutan: 3 sampel suara Ratih + pratinjau 3 detik pertama tiap pilot → Bos pilih/setujui → render penuh → tayang mulai 23 Des. Produksi massal hanya setelah pilot lolos Gerbang Pasar 48 jam.
 - **Bahasa & visual mudah dipahami (Bos 19 Des 18.41, semua konten):** kata sehari-hari yang dipahami semua orang Indonesia (tanpa kata lama/daerah seperti "pelita", "lanting"), twist paham sekali tonton, visual hanya tempat/benda yang dikenal semua orang, hantu di puncak jelas menegangkan. Rincian skill §BAHASA & VISUAL MUDAH DIPAHAMI. P1 "Jangan Bersiul" v1 dikembalikan ke naskah (catatan_bos).
 - **Produksi harian kembali (Bos 19 Des 12.45):** tiap pagi 09.47 produksi 2 Shorts kasus tamat; Senin 08.23 audit hasil konten. Produksi mingguan Jumat hanya darurat limit minggu lalu dan tidak berlaku lagi.
-- Aturan lama yang gugur: produksi mingguan Jumat, Pendengar Terakhir/easter egg sebagai usulan, "2 konten/hari", "produksi 09.47", rotasi playlist, video panjang "rangkuman babak", Rubrik 10/10 sebagai penentu lulus, larangan ajakan apa pun.
+- Aturan lama yang gugur: produksi mingguan Jumat, Pendengar Terakhir/easter egg sebagai usulan, rotasi playlist, video panjang "rangkuman babak", Rubrik 10/10 sebagai penentu lulus, larangan ajakan apa pun.
 
 ## Tim (tetap)
 | Nama | Agent | Peran |
