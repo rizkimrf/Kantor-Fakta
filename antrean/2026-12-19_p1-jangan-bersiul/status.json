@@ -1,11 +1,11 @@
 {
-  "tahap": "naskah",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "P1",
   "judul": "Jangan bersiul setelah magrib di Martapura",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
   "rencana_tayang": "2026-12-23 19:30 WITA",
-  "catatan_bos": "Bos 19 Des 18.41: bahasa masih sulit dipahami (kata lama/daerah seperti 'pelita', 'warung lanting') sehingga membingungkan, bukan seram. Tulis ulang naskah dengan bahasa sehari-hari yang dipahami semua orang Indonesia (skill kentongan-inti §BAHASA & VISUAL MUDAH DIPAHAMI 19 Des), twist harus langsung dimengerti sekali tonton. Visual: hanya tempat/benda yang dikenal semua orang; hantu di puncak harus benar-benar menegangkan. Suara & render ulang, lalu Bos setujui ulang.",
+  "catatan_bos": "",
   "masalah": null,
   "suara_sampel": "A",
   "terbit": {
@@ -52,8 +52,34 @@
       "waktu": "2026-12-19T18:55+08:00",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Usulan tayang Rab 23 Des 19.30 WITA. Tidak disetel disetujui; Bos unggah manual."
+    },
+    {
+      "waktu": "2026-12-19T18:50+08:00",
+      "siapa": "Ken",
+      "teks": "Revisi v2 atas catatan Bos 18.41/18.49 (bahasa sulit, benda tak dikenal, hantu kurang menegangkan). Kredit ElevenLabs sisa 26.200/31.322 sebelum suara."
+    },
+    {
+      "waktu": "2026-12-19T19:00+08:00",
+      "siapa": "Putri",
+      "teks": "Naskah v2: 124 kata, 984 huruf, rumah pinggir sungai/kamar/lampu/teras; tanpa pelita/lanting/warung; twist 'Yang ia peluk dari tadi... bukan adiknya.' cek_standar LULUS; Ken centang 3 cek."
+    },
+    {
+      "waktu": "2026-12-19T19:05+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A ulang (±512 kredit). 11 adegan noir baru kasus01b_* (rumah, kamar, saklar, naik ke kasur, punggung basah, teras jejak kaki, bayangan kaki di balik pintu, tangan, wajah pucat tanpa mata, twist, pojok). Gerbang Pasar (a) lulus putaran 2; render 72,3 dtk 14,4 MB; cek_mulus LULUS putaran 3; sampul LULUS C1–C6."
+    },
+    {
+      "waktu": "2026-12-19T19:50+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS v2, SHA256 ed42f037…. Wajah puncak 1,43 dtk. Catatan: wajah bisa terbaca seperti topeng & terlihat kecil ±7,9 dtk di bidikan twist/dilema; lengan/tangan/telinga masih abstrak; ekor dilema+kentongan 7,4 dtk (> 6)."
+    },
+    {
+      "waktu": "2026-12-19T19:55+08:00",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan v2 (persetujuan v1 tidak berlaku). Usulan tayang Rab 23 Des 19.30 WITA. catatan_bos dikosongkan. Tidak disetel disetujui; Bos unggah manual."
     }
   ],
-  "video_asset_id": "2fea18d533005fc49e19ff2c38ceb503",
-  "thumb_asset_id": "72de6ef5a3ce0a187ff2a8474d108aa5"
+  "video_asset_id": "8a11e21018076014deffec0706d7cbbd",
+  "thumb_asset_id": "9a85865bb49770a0dbc449ceea697dd7",
+  "versi": 2
 }
