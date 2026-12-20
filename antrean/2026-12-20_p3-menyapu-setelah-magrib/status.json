@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "P3",
   "judul": "Jangan buang debu keluar pintu setelah magrib di Makassar",
   "format_resep": "satu-kasus",
@@ -72,6 +72,11 @@
       "waktu": "2026-12-20T12:00+08:00",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Usulan tayang Jum 25 Des 19.30 WITA. Tidak disetel disetujui; Bos unggah manual. Video & sampul diunggah ke Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-20T10:25:00Z",
+      "tahap": "disetujui",
+      "oleh": "Bos (Kantor Visual 04.46 UTC)"
     }
   ],
   "video_asset_id": "2493bfba7d15671685d9f5307fdbcd82",

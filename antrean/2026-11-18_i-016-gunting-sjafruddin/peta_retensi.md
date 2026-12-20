@@ -1,5 +1,5 @@
 # Peta retensi — Gunting Sjafruddin: Uang Dipotong Dua, Kanannya Jadi Apa?
-YouTube `l2AuBwu_zD0` · durasi 1:16 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
+YouTube `l2AuBwu_zD0` · durasi 1:16 · penonton organik · data s.d. 2026-12-20 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

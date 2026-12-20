@@ -1,3 +1,14 @@
+# Evaluasi harian — Min 20 Des 2026, 18.25 WITA (Rudi; diperiksa Ken) — mode hemat
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.23 UTC) · `statistik_sosial.py` (TikTok OK 15 video/14 cocok; Instagram GAGAL `media_count` — sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (30 kurva diperbarui, tidak ada kurva Shorts RK baru) · `rapor_konten.py` (46 video).
+**Belum ada kasus tamat format 19 Des yang tayang** (pilot mulai 23 Des) → Gerbang Pasar belum bisa dinilai; tidak ada aturan baru hari ini.
+**Terbit malam ini (unggah manual Bos 19.00–22.00):** (1) **II 6/9 M2-06** "Di jadwal siaran besok tertulis nama Upik" (telat dari Sab 19 Des → unggah DULU); (2) **II 7/9 M2-07** "Adikku pergi 7 tahun lalu supaya aku selamat". SHA256 aset Kantor Visual = SHA QC Dimas (M2-06 82d63e3b…, M2-07 e9503d8c…) → tidak perlu QC ulang. Sisa stok serial: II 8/9 Sen 21 Des, II 9/9 Sel 22 Des (terakhir), lalu pilot P1 Rab 23 Des. **M2-05 dicatat `tayang`** (Bos tandai YouTube 20 Des 08.46 UTC; YouTube IOcK6NVP0D0).
+**Persetujuan Bos diterapkan:** P3 "Menyapu Setelah Magrib" → `disetujui` (Kantor Visual 04.46 UTC). Ketiga pilot P1–P3 kini siap tayang mulai 23 Des.
+
+## Serial lama (cukup angka, tanpa aturan baru)
+- II 5/9 M2-05 ±24 jam: YT **1.139** views, 3 suka, 0 komentar · TikTok 62, 2 komentar · II 4/9 M2-04 ±47 jam: YT 1.120 (+5), **3 komentar** · TikTok 156 (+88) · II 3/9 M2-03 ±70 jam: YT 1.295, 37,1% ditonton, 1 subs · TikTok 127 · II 2/9 M2-02 ±95 jam: YT 1.213, 44,2% · TikTok 300 (+0).
+- Akun: subscriber YouTube **100 (+2)**, follower TikTok 795 (+0), suka 3.100 (+18), Facebook 51 (+0), Instagram UNKNOWN.
+- Komentar pantangan daerah (bahan kasus): isi komentar tidak terbaca skrip (M2-04 YT 3, M2-05 TikTok 2) → UNKNOWN; Bos boleh teruskan tangkapan layar bila ada yang menceritakan pantangan daerah.
+
 # Evaluasi harian — Sab 19 Des 2026, 18.25 WITA (Rudi; diperiksa Ken) — mode hemat
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC) · `statistik_sosial.py` (TikTok OK 14 video/13 cocok; Instagram GAGAL `media_count` — sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: M2-02) · `rapor_konten.py` (45 video).
 **Belum ada kasus tamat format 19 Des yang tayang** (pilot P1–P3 mulai 23 Des) → Gerbang Pasar belum bisa dinilai; tidak ada aturan baru dibuat hari ini.

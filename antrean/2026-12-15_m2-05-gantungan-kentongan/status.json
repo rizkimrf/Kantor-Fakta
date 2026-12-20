@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "M2-05",
   "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
   "format_resep": "pendengar-terakhir",
@@ -10,12 +10,18 @@
   "masalah": null,
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "IOcK6NVP0D0",
+      "waktu": "2026-12-20T08:46:33.938Z",
+      "url": "https://youtube.com/shorts/IOcK6NVP0D0",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "catatan": "unggah manual",
       "id": "manual",
-      "waktu": "2026-12-19T10:43:38.468Z"
+      "waktu": "2026-12-19T10:43:38.468Z",
+      "video_id": "7720964098204208392",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7720964098204208392?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "catatan": "unggah manual",
@@ -118,6 +124,11 @@
       "waktu": "2026-12-19T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Sab 19 Des: belum ada di YouTube/TikTok (jadwal Jum 18 Des). SHA256 aset Kantor Visual = QC Dimas (bc2d15c1…, dicek 18 Des) → tidak perlu QC ulang. Unggah DULU malam ini."
+    },
+    {
+      "waktu": "2026-12-20T10:25:00Z",
+      "tahap": "tayang",
+      "oleh": "Ken (Bos tandai YouTube manual)"
     }
   ],
   "versi_lama": {
@@ -131,5 +142,24 @@
   "video_asset_id": "72f4fc705333b6c083fb75d2fe2036e0",
   "thumb_asset_id": "0ed8a4db8dc0f6ac52f5334963c6b659",
   "jadwal_tayang": "2026-12-18T19:30:00+08:00",
-  "unggah_manual_bos": true
+  "unggah_manual_bos": true,
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-20T10:23+00:00",
+      "video_id": "IOcK6NVP0D0",
+      "umur_jam": 23.6,
+      "views": 1139,
+      "likes": 3,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-20T10:23+00:00",
+      "platform_id": "7720964098204208392",
+      "umur_jam": 23.7,
+      "views": 62,
+      "likes": 7,
+      "komentar": 2,
+      "share": 0
+    }
+  }
 }

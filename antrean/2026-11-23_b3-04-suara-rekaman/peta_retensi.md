@@ -1,5 +1,5 @@
 # Peta retensi — Suara Sendiri di Rekaman Aneh? Temanmu Dengar yang Mirip
-YouTube `aIlD14Q3sdw` · durasi 0:57 · penonton organik · data s.d. 2026-12-17 (dibuat `scripts/peta_retensi.py`)
+YouTube `aIlD14Q3sdw` · durasi 0:57 · penonton organik · data s.d. 2026-12-20 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
