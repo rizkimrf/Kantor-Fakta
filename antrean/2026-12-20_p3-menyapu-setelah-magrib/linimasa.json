@@ -156,10 +156,10 @@
    "gerak": "guncang",
    "tegang": 1.0,
    "tr": 0,
-   "jeda": 0.7,
+   "jeda": 0.9,
    "potong": [
     {
-     "kata": 5,
+     "kata": 3,
      "adegan": "kasus03_rambut",
      "gerak": "tajam",
      "tr": 0
@@ -255,8 +255,8 @@
    "jenis": "jeda",
    "baris": 10,
    "kata": "awal",
-   "geser": -0.8,
-   "dur": 0.75,
+   "geser": -1.1,
+   "dur": 1.02,
    "sisa": 0.06
   },
   {

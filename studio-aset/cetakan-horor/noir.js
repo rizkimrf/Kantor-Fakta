@@ -1087,13 +1087,17 @@
     x.fillStyle = '#05090a'; x.beginPath(); x.moveTo(-230, -40); x.bezierCurveTo(-200, -330, 200, -330, 230, -40); x.closePath(); x.fill();
     x.strokeStyle = 'rgba(150,195,210,.35)'; x.lineWidth = 5; x.beginPath(); x.moveTo(-200, -120); x.bezierCurveTo(-150, -300, 150, -300, 200, -120); x.stroke();
     // lengan panjang: siku menjulang di kiri-kanan, telapak di lantai depan
-    for (const sd of [-1, 1]) { x.strokeStyle = kul; x.lineWidth = 22; x.beginPath(); x.moveTo(sd * 140, -150); x.lineTo(sd * 330, -360 + sd * ger); x.lineTo(sd * 300, 60); x.stroke();
-      x.strokeStyle = 'rgba(30,40,40,.55)'; x.lineWidth = 7; x.beginPath(); x.moveTo(sd * 148, -140); x.lineTo(sd * 338, -350 + sd * ger); x.lineTo(sd * 308, 60); x.stroke();
+    for (const sd of [-1, 1]) { const ex = sd * 250, ey = -250 + sd * ger;   // lengan atas tebal gelap → lengan bawah pucat meruncing
+      x.fillStyle = '#0a1113'; x.beginPath(); x.moveTo(sd * 120, -200); x.quadraticCurveTo(sd * 190, -300, ex + sd * 20, ey - 20); x.lineTo(ex - sd * 20, ey + 30); x.quadraticCurveTo(sd * 170, -190, sd * 150, -110); x.closePath(); x.fill();
+      const gl = x.createLinearGradient(ex, ey, sd * 300, 60); gl.addColorStop(0, 'rgb(60,72,70)'); gl.addColorStop(1, kul); x.fillStyle = gl;
+      x.beginPath(); x.moveTo(ex + sd * 20, ey - 20); x.quadraticCurveTo(sd * 300, -120, sd * 312, 60); x.lineTo(sd * 288, 60); x.quadraticCurveTo(sd * 262, -100, ex - sd * 20, ey + 30); x.closePath(); x.fill();
+      x.strokeStyle = 'rgba(150,195,210,.35)'; x.lineWidth = 3; x.beginPath(); x.moveTo(ex + sd * 20, ey - 20); x.quadraticCurveTo(sd * 300, -120, sd * 312, 60); x.stroke();
       x.strokeStyle = kul; x.lineWidth = 7; for (let j = 0; j < 4; j++) { x.beginPath(); x.moveTo(sd * 300, 60); x.lineTo(sd * (250 + j * 34), 120 + (j % 2) * 8); x.stroke(); } }
     // rambut terurai di lantai ke depan
     rambutLantai(x, 0, -60, 520, 300, t, 0, 1);
     // kepala rendah: wajah pucat setengah tertutup rambut
-    x.save(); x.beginPath(); x.ellipse(0, -60, 95, 125, 0, 0, 7); x.clip(); wajahPucat(x, 0, -50, .42, o.miring == null ? .35 : o.miring, t, { pantul: .8, rongga: .75 }); x.restore();
+    if (o.wajah !== false) { x.save(); x.beginPath(); x.ellipse(0, -60, 95, 125, 0, 0, 7); x.clip(); wajahPucat(x, 0, -50, .42, o.miring == null ? .35 : o.miring, t, { pantul: .8, rongga: .75 }); x.restore(); }
+    else { x.fillStyle = '#000'; x.beginPath(); x.ellipse(0, -70, 100, 120, 0, 0, 7); x.fill(); }   // kepala tertunduk: hanya rambut terlihat
     x.strokeStyle = '#000'; x.lineWidth = 7; for (const hx of [-60, -30, 40, 70]) { x.beginPath(); x.moveTo(hx, -180); x.quadraticCurveTo(hx * 1.2, -60, hx * 1.4, 40); x.stroke(); }
     x.restore();
   }
@@ -1250,11 +1254,11 @@
     const sx = 560 + .05 * 1000, sy = 720;                                                        // titik genggam di gagang
     x.fillStyle = '#0d1416'; x.beginPath(); x.moveTo(1260, 520); x.lineTo(sx + 150, 610); x.lineTo(sx + 150, 860); x.lineTo(1260, 980); x.closePath(); x.fill();   // lengan baju
     x.strokeStyle = 'rgba(255,190,120,.3)'; x.lineWidth = 4; x.beginPath(); x.moveTo(1260, 520); x.lineTo(sx + 150, 610); x.stroke();
-    const kul = 'rgb(118,86,64)'; x.fillStyle = kul; x.beginPath(); x.roundRect ? x.roundRect(sx - 20, 620, 190, 230, 60) : x.rect(sx - 20, 620, 190, 230); x.fill();   // punggung tangan
-    for (let j = 0; j < 4; j++) { x.fillStyle = j % 2 ? 'rgb(128,94,70)' : 'rgb(122,90,67)'; x.beginPath(); x.roundRect ? x.roundRect(sx - 70, 630 + j * 54, 120, 50, 24) : x.rect(sx - 70, 630 + j * 54, 120, 50); x.fill();
-      x.strokeStyle = 'rgba(40,28,20,.6)'; x.lineWidth = 3; x.beginPath(); x.moveTo(sx - 30, 632 + j * 54); x.lineTo(sx - 30, 676 + j * 54); x.stroke(); }
-    x.fillStyle = 'rgb(108,78,58)'; x.beginPath(); x.ellipse(sx + 40, 610, 70, 26, -.5, 0, 7); x.fill();   // ibu jari
-    x.strokeStyle = 'rgba(255,190,120,.4)'; x.lineWidth = 4; x.beginPath(); x.moveTo(sx - 70, 640); x.lineTo(sx - 70, 830); x.stroke();
+    const kul = '#140e0a'; x.fillStyle = kul; x.beginPath(); x.roundRect ? x.roundRect(sx - 20, 620, 190, 230, 60) : x.rect(sx - 20, 620, 190, 230); x.fill();   // punggung tangan
+    for (let j = 0; j < 4; j++) { x.fillStyle = j % 2 ? '#1c140e' : '#18110c'; x.beginPath(); x.roundRect ? x.roundRect(sx - 70, 630 + j * 54, 120, 50, 24) : x.rect(sx - 70, 630 + j * 54, 120, 50); x.fill();
+      x.strokeStyle = 'rgba(255,180,110,.35)'; x.lineWidth = 3; x.beginPath(); x.moveTo(sx - 30, 632 + j * 54); x.lineTo(sx - 30, 676 + j * 54); x.stroke(); }
+    x.fillStyle = '#120c08'; x.beginPath(); x.ellipse(sx + 40, 610, 70, 26, -.5, 0, 7); x.fill(); x.strokeStyle = 'rgba(255,180,110,.45)'; x.lineWidth = 4; x.beginPath(); x.ellipse(sx + 40, 610, 70, 26, -.5, 3.4, 5.6); x.stroke();   // ibu jari
+    x.strokeStyle = 'rgba(255,190,120,.6)'; x.lineWidth = 5; x.beginPath(); x.moveTo(sx - 70, 640); x.lineTo(sx - 70, 830); x.stroke(); x.beginPath(); x.moveTo(sx - 20, 620); x.lineTo(sx + 160, 620); x.stroke();
     x.restore(); x.restore(); selesaiNoir(x, t, .88, 650, 800, false);
   });
   adegan('kasus03_wajah', (el, t, s, u) => {       // HANTAMAN: di lantai kamar, wajah pucat tanpa mata naik dari bawah, kepala miring, rambut terurai di lantai; dorong cepat; tenggelam <= 1,5 dtk
@@ -1275,7 +1279,7 @@
   adegan('kasus03_rambut', (el, t, s, u) => {      // lantai kamar dari dekat: sosok merangkak menghadap kamera, rambut panjangnya terseret di lantai bergerak kiri-kanan seperti sapu
     const x = ctx(el), lt = t - s.a; kamar(x, t, 0, { pojok: false, bohlam: 0 });
     N.cahaya(x, 600, 1300, 700, '130,180,200', .3);
-    merangkak(x, 600 + Math.sin(lt * 2.2) * 12, 1420 + 30 * eo(lt / 2), 1.45, t);
+    merangkak(x, 600 + Math.sin(lt * 2.2) * 12, 1420 + 30 * eo(lt / 2), 1.45, t, { wajah: false });
     N.debu(x, t, .3, '170,210,220', 8); selesaiNoir(x, t, .86, 600, 1200, false);
   });
   adegan('kasus03_rina', (el, t, s, u) => {        // profil Rina membeku di ambang kamar, cahaya dingin, napas tertahan
@@ -1290,7 +1294,7 @@
     kamar(x, t, 0, { pojok: false, bohlam: 0 });
     for (let k = 0; k < 9; k++) jejak3(x, 300 + (k % 3) * 300 + (k % 2) * 40, 1420 + Math.floor(k / 3) * 190, .9 + Math.floor(k / 3) * .25, k % 2 == 0, .75);
     N.cahaya(x, 760, 1250, 500, '130,180,200', .3);
-    x.save(); x.globalAlpha = 1 - pudar; merangkak(x, 770, 1300, .85, t, { miring: .55 }); x.restore();
+    x.save(); x.globalAlpha = 1 - pudar; merangkak(x, 770, 1300, .85, t, { wajah: false }); x.restore();
     rinaBelakang(x, 260, 2160, 1.2, t, { tepi: '150,200,220' });
     selesaiNoir(x, t, .84, 600, 1100, false);
   });

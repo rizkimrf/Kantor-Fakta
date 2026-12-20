@@ -1,5 +1,5 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "P3",
   "judul": "Jangan buang debu keluar pintu setelah magrib di Makassar",
   "format_resep": "satu-kasus",
@@ -52,6 +52,28 @@
       "waktu": "2026-12-20T11:10+08:00",
       "siapa": "Kiki",
       "teks": "Render 71,1 dtk 14,4 MB, −14,0 LUFS; cek_mulus LULUS putaran 3 (ayunan sapu → melingkar, layar monoton diberi gerak, potong ke Nenek mulai cepat); sampul LULUS C1–C6 (putaran 2); cek_standar LULUS. SHA256 56c33020…. Menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-20T11:20+08:00",
+      "siapa": "Dimas",
+      "teks": "QC REVISI (putaran 1, SHA 56c33020…): makhluk merangkak menampakkan wajah ±5 dtk & berkaki lidi, layar nyaris hitam 55–56,5, kepalan tangan kartun, hening sebelum dentum 0,34–0,42 dtk."
+    },
+    {
+      "waktu": "2026-12-20T11:45+08:00",
+      "siapa": "Kiki",
+      "teks": "Revisi tanpa kredit: wajah hanya di bidikan hantaman (±1,2 dtk), rambut & twist tanpa wajah, tungkai tebal meruncing, potong keras di 'sesuatu' (tanpa layar hitam), tangan siluet, jeda 0,9 + sfx jeda 1,02 (hening 0,62 dtk), serangan plosif narasi dihaluskan 30 ms. Semua alat LULUS. SHA256 db27b2df…."
+    },
+    {
+      "waktu": "2026-12-20T11:55+08:00",
+      "siapa": "Dimas",
+      "teks": "QC ulang PASS (SHA db27b2df…). KEPATUHAN: NEEDS_CURRENT_POLICY_CHECK — panduan kebijakan 31 hari, support.google.com diblokir jaringan sesi cloud; Bos/Ken cek halaman resmi sebelum unggah. Risiko kecil: teks bawah 0–3 dtk melintang di bawah sosok."
+    },
+    {
+      "waktu": "2026-12-20T12:00+08:00",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan. Usulan tayang Jum 25 Des 19.30 WITA. Tidak disetel disetujui; Bos unggah manual. Video & sampul diunggah ke Kantor Visual."
     }
-  ]
+  ],
+  "video_asset_id": "2493bfba7d15671685d9f5307fdbcd82",
+  "thumb_asset_id": "3a4c56ac2c810f4a8e7f0049cb448f51"
 }
