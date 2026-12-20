@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 1,
+ "judul": "Jangan buang debu keluar pintu setelah magrib di Makassar",
+ "latar": "Rumah nenek satu lantai di gang Kota Makassar, Sulawesi Selatan: ruang tamu berlantai keramik, pintu depan, teras gelap, lorong ke kamar tidur",
+ "kasus": {
+  "nomor": 3,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Menyapu Setelah Magrib",
+  "tempat": "Rumah nenek (fiktif) di sebuah gang di Kota Makassar, Sulawesi Selatan",
+  "pantangan": "Pamali menyapu setelah magrib / malam hari dan membuang sapuan lewat pintu — pantangan rumah tangga yang dikenal luas di banyak daerah Indonesia (umumnya dikaitkan dengan rezeki ikut terbuang). Versi horor ('ada yang ikut masuk') = rekaan tim.",
+  "sumber_pantangan": [
+   "Pamali umum yang dikenal luas (dicatat tim sebelumnya di usulan K03: detikJateng 2025, GNFI 2024); tidak ada klaim fakta di naskah — cerita fiksi"
+  ],
+  "makhluk": "Tanpa nama; sosok pucat terlalu panjang yang merangkak, wajah pucat tanpa mata, rambut sangat panjang terseret di lantai seperti sapu.",
+  "aturan_kedua": "Pesan Nenek: jangan menyapu sampai pagi — dilanggar; setiap debu yang dibuang keluar membuka jalan masuk.",
+  "pemicu_komentar": [
+   "Pamali menyapu malam versi daerah penonton",
+   "Kenapa debu kembali membentuk jejak kaki",
+   "Siapa yang menyapu di kamar",
+   "Dilema: lari ke teras gelap atau tetap di dalam",
+   "Apa yang dijaga Nenek dengan larangannya"
+  ],
+  "detail_janggal": {
+   "detik": 41.6,
+   "deskripsi": "Saat 'Dibuang lagi keluar.': debu dilempar ke teras gelap — di gelap teras, rendah dekat lantai, dua mata pucat dan ujung jari panjang di tepi lantai teras, sekejap; tidak disebut narasi."
+  },
+  "dilema": "Kalau kamu Rina... kamu lari ke teras yang gelap, atau tetap di dalam?"
+ },
+ "catatan": "PILOT P3 (disetujui Bos chat 19 Des): cerita orisinal, rumah fiktif; pamali umum; tanpa darah, tanpa olok-olok agama (pengajian hanya alasan Nenek pergi); bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    7.2
+   ],
+   "narasi": "Jangan buang debu keluar pintu setelah magrib... nanti ada yang ikut masuk.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, from inside a small house: the front door stands open to a pitch-dark porch; a little pile of swept dust on the threshold; thin dusty footprints of long narrow bare feet come in from the dark over the threshold; out on the porch a too-tall bent figure with very long hair stands half in the dark",
+   "pembicara": "ratih",
+   "teks_layar": "MENYAPU SETELAH MAGRIB"
+  },
+  {
+   "dtk": [
+    7.2,
+    12.4
+   ],
+   "narasi": "Malam ini Rina sendirian di rumah neneknya di Makassar.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a simple one-storey house in a Makassar alley at night, warm bulb over the porch, one lit window; then a girl in a headscarf seen from behind in the warm living room",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    12.4,
+    18.0
+   ],
+   "narasi": "Nenek pergi pengajian. Pesannya cuma satu: jangan menyapu sampai pagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, an old woman in a prayer veil seen from behind leaving through the front door into the night; cut to close-up: a broom (palm-fibre broom) leaning against the wall in the corner",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.0,
+    26.3
+   ],
+   "narasi": "Tapi lantainya kotor. Rina menyapu... lalu membuang debunya keluar pintu. Ke teras yang gelap.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: the broom sweeps the tiled floor, dust puffs in the warm bulb light; the dust pile is pushed over the threshold out of the open door; the dark porch swallows it",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    26.3,
+    31.9
+   ],
+   "narasi": "Waktu ia berbalik, lantai yang baru disapu... berdebu lagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the girl turns around: on the just-swept floor a thin layer of dust is drifting back in from the door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    31.9,
+    39.1
+   ],
+   "narasi": "Debunya membentuk jejak kaki. Panjang. Tanpa alas. Dari pintu... masuk ke dalam.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, dusty footprints appear one by one on the tiles: long, narrow, bare, from the front door into the house",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.1,
+    43.7
+   ],
+   "narasi": "Rina menyapu lagi, lebih cepat. Dibuang lagi keluar.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, faster sweeping, broom shakes, dust thrown out of the door again; the bulb flickers. ODD DETAIL: in the dark porch, low near the floor, two pale eyes and long fingertips on the porch edge (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    43.7,
+    50.4
+   ],
+   "narasi": "Jejaknya muncul lagi. Lebih banyak. Kali ini... sampai ke pintu kamarnya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, many more footprints, now along the hallway up to a closed bedroom door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    50.4,
+    54.5
+   ],
+   "narasi": "Dari dalam kamar... terdengar orang menyapu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the bedroom door ajar, dark gap; a shadow moves left-right in the gap in a sweeping rhythm; the sound of sweeping from inside",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    54.5,
+    58.6
+   ],
+   "narasi": "Padahal sapunya... masih di tangan Rina.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: the girl's hand gripping the broom handle, trembling",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    58.6,
+    64.9
+   ],
+   "narasi": "Di lantai kamar, sesuatu merangkak... rambut panjangnya menyapu lantai.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, then sudden fast push-in: on the bedroom floor a pale grey crawling figure with no eyes (dark hollows), head tilted wrong, very long black hair spread across the floor like a broom; visible about 1.3 s; no blood",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    64.9,
+    71.6
+   ],
+   "narasi": "Tiap kali Rina membuang debu keluar... ia membukakan jalan untuknya masuk.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, wide: the girl from behind at the bedroom doorway holding the broom; the floor behind her covered in footprints leading from the front door; inside the room the bent figure in the dark, its hair spread on the floor; the figure fades out",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    71.6,
+    79.3
+   ],
+   "narasi": "Kalau kamu Rina... kamu lari ke teras yang gelap, atau tetap di dalam?",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, black frame, a bamboo kentongan hanging, three knocks, small '101,3'",
+   "pembicara": "ratih"
+  }
+ ]
+}

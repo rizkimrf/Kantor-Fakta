@@ -1,0 +1,57 @@
+{
+  "tahap": "review",
+  "id_usulan": "P3",
+  "judul": "Jangan buang debu keluar pintu setelah magrib di Makassar",
+  "format_resep": "satu-kasus",
+  "playlist": "satu-kasus",
+  "rencana_tayang": "2026-12-25 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "suara_sampel": "A",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-20T09:55+08:00",
+      "siapa": "Ken",
+      "teks": "Produksi harian 09.47: pilot P3 (pilot terakhir yang tertinggal). Sinkron A: tidak ada keputusan/pesan baru. Kredit ElevenLabs terpakai 5.904/31.322 (sisa ±25.418, API) — cukup. Video kedua tidak diproduksi: semua usulan disetujui lain (K02–K05, BT-02) antre sesudah pilot lolos Gerbang Pasar 48 jam (CLAUDE.md 19 Des: produksi massal hanya setelah pilot lolos). Bos belum memilih sampel suara → A."
+    },
+    {
+      "waktu": "2026-12-20T10:00+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md: judul 'Jangan buang debu keluar pintu setelah magrib di Makassar' (57 huruf), sampul JANGAN MENYAPU, caption hook + dilema + 'Cerita fiksi', tagar pamali/magrib/makassar, komentar tersemat gaya Ratih."
+    },
+    {
+      "waktu": "2026-12-20T10:10+08:00",
+      "siapa": "Putri",
+      "teks": "naskah.json + naskah_suara.txt: 130 kata, 884 huruf (tanpa tag), Ratih 100%, debu kembali → jejak kaki → sampai pintu kamar → suara menyapu dari dalam, twist 'tiap kali membuang debu keluar... ia membukakan jalan untuknya masuk', dilema di akhir."
+    },
+    {
+      "waktu": "2026-12-20T10:15+08:00",
+      "siapa": "Ken",
+      "teks": "Cek naskah: 3 cek Bos 18.41 dicentang; cek_standar LULUS (S4–S6, S12, S13 menunggu linimasa) → produksi."
+    },
+    {
+      "waktu": "2026-12-20T10:25+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A (1.007 huruf ±524 kredit, 67,8 dtk). 22 adegan noir baru kasus03_* (ruang tamu & pintu ke teras, jejak kaki debu, Nenek bermukena, sapu, lorong & pintu kamar, makhluk merangkak berambut panjang) + SFX sapu. Gerbang Pasar (a): putaran 1 kalah, putaran 2 lulus."
+    },
+    {
+      "waktu": "2026-12-20T11:10+08:00",
+      "siapa": "Kiki",
+      "teks": "Render 71,1 dtk 14,4 MB, −14,0 LUFS; cek_mulus LULUS putaran 3 (ayunan sapu → melingkar, layar monoton diberi gerak, potong ke Nenek mulai cepat); sampul LULUS C1–C6 (putaran 2); cek_standar LULUS. SHA256 56c33020…. Menunggu QC Dimas."
+    }
+  ]
+}

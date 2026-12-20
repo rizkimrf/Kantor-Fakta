@@ -79,3 +79,10 @@ Adegan kasus dibuat baru per kasus dengan awalan `kasus01_`, `kasus02_` …; con
 - SFX baru `bel` {dur, jarak, pan, g} = bel panggilan pasien dua nada (988 → 784 Hz), di bawah suara.
 - Jebakan cek_mulus: kedip lampu gelombang kotak & neon padam mendadak = "frame dobel" → pakai kosinus halus & pudar 0,3 dtk; `dentum` dengan `lihat` > 0 tepat sebelum potong keras juga terbaca frame dobel → `lihat: 0`.
 - Sampul: blok teks dipaku ke y 1400 — set `y` sehingga bawah blok < 1400 (P2: y 880); `terang` 3,0 + `vinyet` 0,2 untuk lorong gelap (C3 L ≥ 26).
+
+## KASUS 03 · MENYAPU SETELAH MAGRIB (pilot P3, 20 Des) — `noir.js`
+- Alat baru: `ruangTamu()` (ruang tamu dari dalam menghadap pintu depan terbuka ke teras berkabut; opsi `hangat`, `dingin`, `tumpuk` debu di ambang, `jejak` [[indeks, alpha]], `teras` = fungsi gambar di balik pintu), `jejak3()` (jejak kaki debu panjang tanpa alas), `JEJAK3` (7 posisi lantai), `sapuIjuk()`, `awanDebu()`, `sosokTeras()` (makhluk + rambut sangat panjang jatuh ke bawah dengan gravitasi, opsi `wajah`), `rinaBelakang()`, `merangkak()` (punggung gelap, siku menjulang, kepala rendah berwajah pucat + rambut terurai), `rambutLantai()`, `lorongRumah()` (lorong ke pintu kamar; `celah`, `jejak` = waktu muncul). `perawat()` kini punya `tanpaNama` (tanpa papan nama, untuk tokoh bukan perawat).
+- Adegan: `kasus03_hook`, `_rumah`, `_ruang`, `_nenek`, `_sapu`, `_menyapu`, `_buang`, `_teras`, `_balik`, `_jejak`, `_jejakpintu`, `_cepat`, `_janggal`, `_lorong`, `_pintukamar`, `_celah`, `_tangan`, `_wajah`, `_rambut`, `_rina`, `_twist`, `_dilema`. Penutup `kasus01_akhir` 2,0 dtk.
+- SFX baru `sapu` {n, jarak, pjg, pan, g} = sapuan serat di lantai keramik, di bawah suara.
+- Jebakan cek_mulus: benda berayun bolak-balik (sin saja) → titik balik terbaca frame dobel → gerak melingkar (sin + cos); adegan sesudah potong keras yang mulai pelan (ease-in) → frame dobel → mulai cepat (ease-out). Rambut makhluk digambar di koordinat dunia (jatuh ke bawah), bukan ikut miring kepala (terbaca lidi).
+- Sampul ruangan gelap: `terang` 6 + `vinyet` 0 + zoom 1,3 untuk C3 L ≥ 26.

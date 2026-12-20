@@ -353,6 +353,11 @@ for E in LIN.get("sfx", []):
     elif j == "lampuhidup":   # M2-09: dengung lampu kembali (naik pelan)
         n_ = int(1.2 * SR); x_ = np.arange(n_) / SR
         add((np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 200 * x_)) * np.minimum(1, x_ / .6) * np.exp(-np.maximum(0, x_ - .6) / .3) * .3, t0, .25 * g)
+    elif j == "sapu":   # P3 (20 Des): sapuan sapu di lantai keramik — desis serat bandpass, n sapuan berirama, serangan halus, di bawah suara
+        for jj in range(E.get("n", 3)):
+            n_ = int(E.get("pjg", .42) * SR); x_ = np.arange(n_) / SR
+            s_ = bp(rng.standard_normal(n_), 1200, 6500) * np.hanning(n_) ** .8 * (1 + .3 * np.sin(2 * np.pi * 31 * x_))
+            add(serang(s_, 40), t0 + jj * E.get("jarak", .75), .09 * g, pan=E.get("pan", .15) * (1 if jj % 2 else -1))
     elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
     elif j == "derit": sua.derit(t0, .35 * g)
