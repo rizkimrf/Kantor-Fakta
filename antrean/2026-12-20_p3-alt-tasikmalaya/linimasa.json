@@ -1,0 +1,286 @@
+{
+ "label": "101,3 • KASUS 03 • TASIKMALAYA",
+ "label_mulai": 3.5,
+ "judul_awal": {
+  "teks": "DEBUNYA|*KEMBALI*",
+  "sampai": 3
+ },
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "seed": 31,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "kasus03_hook",
+  "teks": "DEBUNYA|*KEMBALI*",
+  "kamera": {
+   "z": 1.2,
+   "x": 0,
+   "y": -260
+  },
+  "sorot": [
+   600,
+   760,
+   320,
+   0.45
+  ],
+  "terang": 3.0,
+  "y": 900,
+  "kontras": 1.25,
+  "vinyet": 0.2
+ },
+ "baris": [
+  {
+   "adegan": "kasus03_hook",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "ancaman": "ruang tamu malam; pintu depan terbuka, sosok terlalu tinggi bergaun lusuh pucat berkepala miring berdiri di ambang; debu mengalir masuk membawa jejak kaki telanjang panjang menuju kamera"
+  },
+  {
+   "adegan": "kasus03_celah",
+   "gerak": "diam",
+   "tegang": 0.3,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus03_rumah",
+   "gerak": "geser",
+   "tegang": 0.1,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus03_sapu",
+   "gerak": "dorong",
+   "tegang": 0.15,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 9,
+     "adegan": "kasus03_buang",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_sapu",
+   "gerak": "tarik",
+   "tegang": 0.2,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "kasus03_pojok",
+     "gerak": "geser",
+     "tr": 0
+    },
+    {
+     "kata": 12,
+     "adegan": "kasus03_buang",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_tutup",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "kasus03_lampu",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_lantai",
+   "gerak": "geser",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "kasus03_lantai2",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_jejak",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "kasus03_jejakdekat",
+     "gerak": "tajam",
+     "tr": 0
+    },
+    {
+     "kata": 11,
+     "adegan": "kasus03_jejak",
+     "gerak": "tarik",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_sapu2",
+   "gerak": "geser",
+   "tegang": 0.5,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus03_jejak2",
+   "gerak": "dorong",
+   "tegang": 0.65,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "kasus03_dapur",
+     "gerak": "guncang",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_berhenti",
+   "gerak": "diam",
+   "tegang": 0.75,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus03_tumit",
+   "gerak": "dorong",
+   "tegang": 0.85,
+   "tr": 0
+  },
+  {
+   "adegan": "kasus03_wajah",
+   "gerak": "guncang",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.7,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "kasus03_pintubuka",
+     "gerak": "dorong",
+     "tr": 0
+    },
+    {
+     "kata": 6,
+     "adegan": "kasus03_buang",
+     "gerak": "tajam",
+     "tr": 0
+    },
+    {
+     "kata": 9,
+     "adegan": "kasus03_twist",
+     "gerak": "tarik",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "kasus03_dilema",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "kasus03_dilema",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "kasus01_akhir",
+   "durasi": 2.2,
+   "jeda": 0.2,
+   "gerak": "diam",
+   "tr": 0.4,
+   "tegang": 0.2
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "sapu",
+   "baris": 3,
+   "kata": 7,
+   "n": 3
+  },
+  {
+   "jenis": "sapu",
+   "baris": 3,
+   "kata": 9,
+   "n": 2,
+   "jarak": 0.5
+  },
+  {
+   "jenis": "derit",
+   "baris": 5,
+   "kata": 0
+  },
+  {
+   "jenis": "lampu",
+   "baris": 5,
+   "kata": 3,
+   "n": 2
+  },
+  {
+   "jenis": "sapu",
+   "baris": 8,
+   "kata": 0,
+   "n": 4,
+   "jarak": 0.5
+  },
+  {
+   "jenis": "bisik",
+   "baris": 11,
+   "kata": "awal",
+   "dur": 1.6,
+   "pan": -0.6
+  },
+  {
+   "jenis": "jeda",
+   "baris": 12,
+   "kata": "awal",
+   "geser": -0.8,
+   "dur": 0.75,
+   "sisa": 0.06
+  },
+  {
+   "jenis": "dentum",
+   "baris": 12,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0
+  },
+  {
+   "jenis": "ketukan",
+   "penutup": 0,
+   "geser": 0.3,
+   "n": 3,
+   "serang": 25
+  }
+ ]
+}

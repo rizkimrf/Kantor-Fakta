@@ -79,3 +79,8 @@ Adegan kasus dibuat baru per kasus dengan awalan `kasus01_`, `kasus02_` …; con
 - SFX baru `bel` {dur, jarak, pan, g} = bel panggilan pasien dua nada (988 → 784 Hz), di bawah suara.
 - Jebakan cek_mulus: kedip lampu gelombang kotak & neon padam mendadak = "frame dobel" → pakai kosinus halus & pudar 0,3 dtk; `dentum` dengan `lihat` > 0 tepat sebelum potong keras juga terbaca frame dobel → `lihat: 0`.
 - Sampul: blok teks dipaku ke y 1400 — set `y` sehingga bawah blok < 1400 (P2: y 880); `terang` 3,0 + `vinyet` 0,2 untuk lorong gelap (C3 L ≥ 26).
+
+## KASUS 03 · MENYAPU SETELAH MAGRIB (pilot P3, 20 Des) — `noir.js`
+- Alat baru: `ruangTamu()` (rumah biasa: pintu depan `buka`/`celah`/`sosokPintu`, lubang angin `teras` (lampu teras berkedip), jendela nako `diJendela`, kursi, bohlam `hangat`/`kedip`, lantai keramik + `debu`), `lantai(u,d)` (titik lantai perspektif + skala), `jejakKaki()` (jejak telanjang panjang & kurus, bertepi terang), `sapuIjuk()`, `dewiBelakang()` (seluruh badan + sapu, `sw` ayunan), `dewiDepan()` (wajah tenggelam bayang kerudung, `mataPutih` = kilau kecil), tekstur `DEBU3`.
+- Adegan: `kasus03_hook`, `_celah`, `_rumah`, `_sapu`, `_buang`, `_pojok`, `_tutup`, `_lampu`, `_lantai`, `_lantai2`, `_jejakdekat`, `_jejak`, `_sapu2` (detail janggal di jendela), `_jejak2`, `_dapur`, `_berhenti`, `_tumit`, `_wajah`, `_pintubuka`, `_twist`, `_dilema`. Penutup `kasus01_akhir` 2,2 dtk.
+- SFX baru `sapu` {n, jarak, pan}. Jebakan: gerak berulang memakai `lt % periode` = lompatan → frame dobel; pakai kosinus. SFX `detak` sesudah hening bisa terbaca "audio terpotong kasar" → hindari di baris berbisik. Kilat putih 0,12 dtk saat hantaman = transisi 3 frame → jangan dipakai.

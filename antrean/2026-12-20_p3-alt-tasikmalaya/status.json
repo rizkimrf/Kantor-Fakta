@@ -1,0 +1,79 @@
+{
+  "tahap": "cadangan",
+  "id_usulan": "P3-alt",
+  "judul": "Jangan menyapu setelah magrib di Tasikmalaya",
+  "format_resep": "satu-kasus",
+  "playlist": "satu-kasus",
+  "rencana_tayang": "2026-12-25 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": "Duplikat: tugas P3 terpicu dua kali 20 Des. Sesi pertama sudah memproduksi P3 versi Makassar (main a3d910f, QC PASS, menunggu_persetujuan). Versi Tasikmalaya ini (QC PASS, SHA dbf34e92…) disimpan sebagai cadangan/pembanding; tidak dijadwalkan kecuali Bos memilihnya.",
+  "suara_sampel": "A",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-20T12:35+08:00",
+      "siapa": "Ken",
+      "teks": "Pilot P3 (perintah Bos 19 Des 12.44: sesi ini hanya P3, produksi langsung; Gerbang Pasar internal tetap). Kredit ElevenLabs terpakai 6.307/31.322 (sisa ±25.015, API). Bos belum memilih sampel suara → A. Sinkron A: Setujui P2 dari Kantor Visual diterapkan."
+    },
+    {
+      "waktu": "2026-12-20T12:45+08:00",
+      "siapa": "Laras",
+      "teks": "riset.md READY: pamali menyapu malam (detikJateng, GNFI). Latar Tasikmalaya, Jawa Barat (fiktif)."
+    },
+    {
+      "waktu": "2026-12-20T12:50+08:00",
+      "siapa": "Rudi",
+      "teks": "seo.md: judul 'Jangan menyapu setelah magrib di Tasikmalaya' (44 huruf), sampul DEBUNYA KEMBALI, caption hook + dilema + 'Cerita fiksi'."
+    },
+    {
+      "waktu": "2026-12-20T13:00+08:00",
+      "siapa": "Putri",
+      "teks": "naskah: 144 kata, 979 huruf, Ratih 100%, jejak kaki di debu makin dekat, twist 'yang ikut tersapu keluar tadi... sekarang berdiri di belakang Dewi', dilema di akhir."
+    },
+    {
+      "waktu": "2026-12-20T13:05+08:00",
+      "siapa": "Ken",
+      "teks": "Cek naskah: 3 cek Bos 18.41 dicentang; cek_standar LULUS putaran 2 → produksi."
+    },
+    {
+      "waktu": "2026-12-20T13:10+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A (979 huruf ±509 kredit, 75,1 dtk). 23 adegan noir baru kasus03_* (ruang tamu, pintu depan, debu & jejak kaki telanjang, Dewi berkerudung belakang/depan, dapur, tumit, wajah, twist, dilema) + SFX sapu. Gerbang Pasar (a): putaran 1 kalah, putaran 2 lulus."
+    },
+    {
+      "waktu": "2026-12-20T14:30+08:00",
+      "siapa": "Kiki",
+      "teks": "Render 79,4 dtk 14,9 MB, −14 LUFS; cek_mulus LULUS putaran 3; cek_standar LULUS; sampul LULUS C1–C6. SHA256 dbf34e92…. Menunggu QC Dimas."
+    },
+    {
+      "waktu": "2026-12-20T14:45+08:00",
+      "siapa": "Dimas",
+      "teks": "QC PASS (qc.md), SHA256 dbf34e92…. Syarat: cek kebijakan terkini sebelum unggah. Catatan: jejak di hook kecil, adegan 'pulang sendirian' tanpa petunjuk sosok, ekor 7,4 dtk (> 6), wajah Dewi di dilema sederhana."
+    },
+    {
+      "waktu": "2026-12-20T14:50+08:00",
+      "siapa": "Ken",
+      "teks": "Cek berita kebijakan YouTube: tidak ada perubahan Desember. → menunggu_persetujuan. Usulan tayang Jum 25 Des 19.30 WITA. Tidak disetel disetujui; Bos unggah manual. Video & sampul diunggah ke Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-20T15:00+08:00",
+      "siapa": "Ken",
+      "teks": "Sesudah render ditemukan P3 Makassar dari sesi pagi di main. Versi ini dipindah ke folder p3-alt-tasikmalaya, tahap cadangan; tidak menimpa main."
+    }
+  ],
+  "video_asset_id": "239618ce5be1bb7c4e1913deaec85c23",
+  "thumb_asset_id": "fe54d5bfe51e07793cb31328c13e9fd6"
+}

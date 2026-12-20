@@ -343,6 +343,10 @@ for E in LIN.get("sfx", []):
             s_ = bp(rng.standard_normal(n_), 400, 3000) * np.exp(-x_ / .02) * .8 + (np.sin(2 * np.pi * 100 * x_) + .5 * np.sin(2 * np.pi * 200 * x_)) * np.exp(-x_ / .12) * .5
             add(serang(s_, 15), t0 + jj * .3, .35 * g, pan=.25 - .5 * (jj % 2))
     elif j == "ketukan": add(ketukan(E.get("n", 3), E.get("serang", 3)), t0, .55 * g)
+    elif j == "sapu":    # P3 20 Des: sapu ijuk di lantai keramik (desir derau pita lebar, n sapuan), selalu di bawah suara
+        for jj in range(E.get("n", 3)):
+            n_ = int(.42 * SR); x_ = np.arange(n_) / SR
+            add(serang(bp(rng.standard_normal(n_), 1500, 6500) * np.sin(np.pi * x_ / .42) ** 2 * .5, 20), t0 + jj * E.get("jarak", .55), .16 * g, pan=E.get("pan", .15) * (1 if jj % 2 else -1))
     elif j == "menit":   # M2-09: jarum menit lompat (tik logam berat, serangan halus)
         n_ = int(.25 * SR); x_ = np.arange(n_) / SR
         add(serang(bp(rng.standard_normal(n_), 1500, 6000) * np.exp(-x_ / .012) + np.sin(2 * np.pi * 1300 * x_) * np.exp(-x_ / .03) * .5, 12), t0, .3 * g, pan=-.2)

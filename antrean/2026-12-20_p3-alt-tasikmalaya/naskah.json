@@ -1,0 +1,165 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 1,
+ "judul": "Jangan menyapu setelah magrib di Tasikmalaya",
+ "latar": "Rumah biasa (fiktif) di sebuah gang kampung di Tasikmalaya, Jawa Barat: ruang tamu berlantai keramik, pintu depan, teras, lampu teras, dapur, sapu ijuk",
+ "kasus": {
+  "nomor": 3,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Menyapu Setelah Magrib",
+  "bagian_berikut": null,
+  "tempat": "Rumah biasa fiktif di Tasikmalaya, Jawa Barat",
+  "pantangan": "Pamali menyapu malam hari / setelah magrib (dikenal luas di Jawa & Sunda: membuang rezeki, mengganggu yang tak terlihat).",
+  "sumber_pantangan": [
+   "detikJateng — Kenapa Tidak Boleh Menyapu di Malam Hari? Ini Mitos Menurut Kepercayaan Jawa: https://www.detik.com/jateng/budaya/d-8073826/kenapa-tidak-boleh-menyapu-di-malam-hari-ini-mitos-menurut-kepercayaan-jawa",
+   "GNFI — Menilik makna rasional di balik mitos larangan menyapu malam hari: https://www.goodnewsfromindonesia.id/indonesiana/legenda/menilik-makna-rasional-di-balik-mitos-larangan-menyapu-malam-hari"
+  ],
+  "makhluk": "Tanpa nama; sosok terlalu tinggi dan kurus, kaki telanjang panjang, gaun lusuh pucat, rambut panjang basah, wajah pucat tanpa mata; ikut tersapu keluar lalu pulang lewat debu.",
+  "aturan_kedua": "Pesan ibu: kalau terpaksa menyapu malam, kumpulkan debunya di pojok, jangan dibuang keluar — dilanggar.",
+  "pemicu_komentar": [
+   "Pamali menyapu malam di daerah penonton (versi rezeki vs makhluk)",
+   "Pesan ibu: kumpulkan debu di pojok — pernah dengar?",
+   "Sosok di jendela samping pintu saat Dewi menyapu lagi (detail janggal, tidak disebut)",
+   "Dilema: menoleh atau terus menyapu",
+   "Jejak kaki telanjang panjang & kurus di debu"
+  ],
+  "detail_janggal": {
+   "detik": 48.6,
+   "deskripsi": "Saat 'Dewi menyapunya lagi', di jendela samping pintu depan berdiri sosok terlalu tinggi berwajah pucat di luar — tidak disebut narasi."
+  },
+  "dilema": "Kalau kamu Dewi... kamu menoleh ke belakang, atau terus menyapu?"
+ },
+ "catatan": "PILOT P3 (Bos 19 Des): cerita orisinal, rumah & tokoh fiktif, tanpa darah; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.8
+   ],
+   "narasi": "Jangan menyapu setelah magrib... debu yang dibuang keluar bisa kembali.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, simple Indonesian living room at night seen from inside, tiled floor, front door wide open to a dark porch; a broom lies at the threshold; grey dust flows back in across the tiles carrying long thin bare footprints toward the camera; in the doorway a too-tall thin figure in a dirty pale long dress, long black hair, tilted head, only partly lit",
+   "pembicara": "ratih",
+   "teks_layar": "DEBUNYA KEMBALI"
+  },
+  {
+   "dtk": [
+    5.8,
+    9.9
+   ],
+   "narasi": "Dan debu itu tidak selalu pulang sendirian.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, small ordinary house in a village lane at night, one warm window, everything else dark, light rain",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.9,
+    16.8
+   ],
+   "narasi": "Malam ini Dewi sendirian di rumah, di Tasikmalaya. Ibunya pulang besok pagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a young woman in a headscarf seen from behind sweeping a tiled living room with a palm-fiber broom, one warm ceiling bulb",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    16.8,
+    24.1
+   ],
+   "narasi": "Lantai harus bersih. Jadi setelah magrib, Dewi menyapu... dan membuang debunya keluar pintu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, low angle at the open front door: the broom pushes a pile of dust over the threshold into the dark porch",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.1,
+    32.5
+   ],
+   "narasi": "Padahal pesan ibunya jelas: kalau terpaksa menyapu malam, kumpulkan debunya di pojok. Jangan dibuang keluar.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, warm memory shot: a dustpan and a neat little pile of dust kept in the corner of the room",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.5,
+    36.2
+   ],
+   "narasi": "Dewi menutup pintu. Lampu teras berkedip.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, inside: the front door closes; through the glass vent above it the porch light flickers",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    36.2,
+    41.4
+   ],
+   "narasi": "Sepuluh menit kemudian, lantai yang baru disapu... berdebu lagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the freshly swept tiled floor slowly becomes dusty again",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    41.4,
+    50.8
+   ],
+   "narasi": "Di debu itu ada jejak kaki. Kaki telanjang. Panjang dan kurus. Dari pintu depan... masuk ke dalam.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: long thin bare footprints appearing one by one in the dust, from the front door inward",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    50.8,
+    54.5
+   ],
+   "narasi": "Dewi menyapunya lagi. Membuangnya keluar lagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, woman sweeping again near the door; DETAIL: through the window beside the door a too-tall pale figure stands outside, never mentioned",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    54.5,
+    60.8
+   ],
+   "narasi": "Lalu jejak itu datang lagi. Melewati ruang tamu. Melewati dapur. Makin dekat.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, footprints in dust crossing the living room toward the kitchen doorway, coming closer",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    60.8,
+    65.0
+   ],
+   "narasi": "Dewi berhenti. Jejak itu juga berhenti.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the woman stands still, broom frozen; the trail of footprints stops too",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    65.0,
+    69.2
+   ],
+   "narasi": "Jejak terakhir... ada tepat di belakang tumitnya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close on her heels on the tiles; the last bare footprint is right behind her heel; warm light turns cold",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    69.2,
+    77.0
+   ],
+   "narasi": "Debunya memang kembali. Dan yang ikut tersapu keluar tadi... sekarang berdiri di belakang Dewi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, TWIST: the woman holding the broom, behind her the too-tall figure bending over her; the footprint trail leads from the open front door straight to her feet",
+   "pembicara": "ratih",
+   "twist": true,
+   "jeda": true
+  },
+  {
+   "dtk": [
+    77.0,
+    82.8
+   ],
+   "narasi": "Kalau kamu Dewi... kamu menoleh ke belakang, atau terus menyapu?",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, black frame, a bamboo kentongan hanging, three knocks, small '101,3'",
+   "pembicara": "ratih"
+  }
+ ]
+}
