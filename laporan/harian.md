@@ -1,3 +1,27 @@
+# Evaluasi harian — Sen 21 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK 17 video/16 cocok; Instagram GAGAL `media_count` — sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (6 kurva lama diperbarui; kurva P1 belum ada) · `rapor_konten.py` (48 video).
+**Unggahan Bos diterapkan (Kantor Visual 18.15–18.21 WITA):** **P2 "Bel Kamar 7" sudah tayang di YouTube/TikTok/IG/FB** (lebih awal dari usulan Rab 23) → `tayang`. **II 6/9 M2-06**: Instagram sudah; YouTube/TikTok/FB belum ditandai.
+**Terbit malam ini (unggah manual Bos 19.00–22.00):** (1) sisa platform **II 6/9 M2-06** (YouTube, TikTok, FB) → (2) **II 7/9 M2-07**. Render tidak berubah sejak QC (aset Kantor Visual sama, SHA = qc.md: M2-06 82d63e3b…, M2-07 e9503d8c…) → tanpa QC ulang. Sel 22: II 8/9 + II 9/9 (serial terakhir).
+
+## Kasus tamat format 19 Des — Gerbang Pasar
+| Umur | Kasus | YT views | YT tetap menonton | YT % ditonton | YT komentar/1.000 | YT subs/1.000 | IG rata-rata ditonton | TikTok views / komentar / share |
+|---|---|---|---|---|---|---|---|---|
+| ±24 jam (22,7 j) | P1 Jangan Bersiul · Martapura | **1.307** | UNKNOWN (hanya Studio) | UNKNOWN (Analytics telat) | 1,5 (2) | UNKNOWN | UNKNOWN (API IG gagal; Bos di chat: IG ±2.000 views) | 136 / 2 / 1 |
+| ±0 jam | P2 Bel Kamar 7 | 0 (baru naik) | — | — | — | — | — | 10 |
+- **Gerbang Pasar P1 (±24 jam): BELUM BISA DINILAI.** Dua dari tiga syarat (tetap menonton, IG rata-rata) tidak terbaca API. Komentar YouTube 1,5/1.000 masih di bawah 5/1.000. Pembacaan resmi 48 jam: Sel 22 malam, perlu tangkapan Studio "tetap menonton" + IG "rata-rata waktu tonton" dari Bos. (Bos sudah menyatakan pilot lulus di chat 21 Des 18.18 → produksi 2/hari mulai 22 Des tetap jalan.)
+- P1 views hari pertama 1.307 ≈ serial (II 3/9 1.295, II 4/9 1.120, II 5/9 1.139) — belum terlihat dorongan kedua di YouTube; TikTok P1 136 di 23 jam (II 5/9: 62 di 24 jam).
+- Detik bocor di ≥ 2 kasus: belum ada kurva kasus tamat → **tidak ada aturan baru**.
+
+## Serial lama (cukup angka)
+- II 5/9 M2-05 ±48 jam: YT 1.190 (+51), 0 komentar · TikTok 180 (+118), 2 komentar · II 4/9 ±71 jam: YT 1.340 (+220), 37,5% ditonton, 3 komentar · II 3/9 ±94 jam: 37,1% · II 2/9 ±119 jam: 44,3%.
+- Akun: subscriber YouTube **103 (+3)**, follower TikTok 794 (−1), suka 3.115 (+15), Facebook 51 (+0), Instagram UNKNOWN.
+- Komentar pantangan daerah (bahan kasus): isi komentar tidak terbaca skrip (P1 YT 2, TikTok 2) → UNKNOWN; Bos boleh teruskan tangkapan layar bila ada yang menyebut pantangan daerahnya.
+
+## 3 langkah untuk produksi besok (09.47, K04 + K05)
+1. Pakai daftar usulan **chat Bos 21 Des** (K04 Jemuran Sampai Malam · K05 Dipanggil Sekali, Jangan Jawab). Penomoran K di Kantor Visual berbeda (K04/K05 di sana = judul lama) — jangan tertukar.
+2. Naskah tetap lulus N1–N6 + bahasa & visual mudah dipahami (18.41); detik 3–7 melanjutkan ancaman, tanpa nama tempat/tahun.
+3. Sel 22 malam: baca Gerbang Pasar P1 48 jam dengan tangkapan Studio & IG dari Bos.
+
 # Evaluasi harian — Min 20 Des 2026, 18.25 WITA (Rudi; diperiksa Ken) — mode hemat
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.23 UTC) · `statistik_sosial.py` (TikTok OK 15 video/14 cocok; Instagram GAGAL `media_count` — sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (30 kurva diperbarui, tidak ada kurva Shorts RK baru) · `rapor_konten.py` (46 video).
 **Belum ada kasus tamat format 19 Des yang tayang** (pilot mulai 23 Des) → Gerbang Pasar belum bisa dinilai; tidak ada aturan baru hari ini.

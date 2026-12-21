@@ -1,5 +1,5 @@
 # Peta retensi — Jam mati di studio kami jalan sendiri malam ini
-YouTube `rquB7V0hCTw` · durasi 1:05 · penonton organik · data s.d. 2026-12-18 (dibuat `scripts/peta_retensi.py`)
+YouTube `rquB7V0hCTw` · durasi 1:05 · penonton organik · data s.d. 2026-12-21 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

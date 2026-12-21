@@ -1,5 +1,5 @@
 # Peta retensi — Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/9
-YouTube `h9rGPLIlEZI` · durasi 1:08 · penonton organik · data s.d. 2026-12-18 (dibuat `scripts/peta_retensi.py`)
+YouTube `h9rGPLIlEZI` · durasi 1:08 · penonton organik · data s.d. 2026-12-21 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

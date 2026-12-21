@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "P2",
   "judul": "Jangan datangi bel kamar 7 lewat tengah malam di Purworejo",
   "format_resep": "satu-kasus",
@@ -10,16 +10,28 @@
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "nEohc8DEFVg",
+      "waktu": "2026-12-21T10:20:59.924Z",
+      "url": "https://youtube.com/shorts/nEohc8DEFVg",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-21T10:17:44.596Z",
+      "video_id": "7721699319367257352",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7721699319367257352?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-21T10:15:51.536Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-21T10:15:52.643Z"
     }
   },
   "riwayat": [
@@ -67,8 +79,34 @@
       "waktu": "2026-12-20T12:40+08:00",
       "siapa": "Ken",
       "teks": "Sinkron A: Bos menekan Setujui di Kantor Visual (20 Des 04.22 UTC) → disetujui. Usulan tayang Kam 24 Des 19.30 WITA, Bos unggah manual."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "oleh": "Bos",
+      "waktu": "2026-12-21T18:21+08:00",
+      "catatan": "Bos tandai unggah manual di Kantor Visual (YT/TikTok/IG/FB 21 Des 18.15–18.21 WITA)."
     }
   ],
   "video_asset_id": "192e71b85b774c2f9b0f448cae0290cd",
-  "thumb_asset_id": "95c351f19911284244b1d798320924ca"
+  "thumb_asset_id": "95c351f19911284244b1d798320924ca",
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-21T10:22+00:00",
+      "video_id": "nEohc8DEFVg",
+      "umur_jam": 0.0,
+      "views": 0,
+      "likes": 0,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-21T10:22+00:00",
+      "platform_id": "7721699319367257352",
+      "umur_jam": 0.1,
+      "views": 10,
+      "likes": 1,
+      "komentar": 0,
+      "share": 0
+    }
+  }
 }

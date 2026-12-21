@@ -15,7 +15,9 @@
       "catatan": "unggah manual"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-21T10:15:41.003Z"
     },
     "facebook": {
       "catatan": "unggah manual"
@@ -118,6 +120,11 @@
       "waktu": "2026-12-19T18:25+08:00",
       "siapa": "Ken",
       "teks": "Sesi 18.17 Sab 19 Des: SHA256 aset Kantor Visual = QC Dimas (82d63e3b…) → tidak perlu QC ulang. Unggah malam ini sesudah II 5/9."
+    },
+    {
+      "waktu": "2026-12-21T18:25+08:00",
+      "siapa": "Ken",
+      "teks": "Bos tandai unggah manual: instagram (21 Des)."
     }
   ],
   "versi_lama": {
