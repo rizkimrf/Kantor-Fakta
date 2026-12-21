@@ -36,3 +36,15 @@ Channel berganti niche ke Radio Kentongan (Bos 5 Des) → E0–E5 ditutup dengan
 
 ### Catatan 14 Des (laporan Senin)
 Data: Supermetrics (YouTube Analytics sampai 11 Des, TikTok sampai 13 Des); skrip statistik dilewati (kunci kosong). PT-07 % ditonton & PT-08 semua angka UNKNOWN. Detail: `laporan/2026-12-14/laporan.md`.
+
+### Catatan 21 Des (laporan Senin) — Ken
+Data: snapshot 20 Des 10.23 UTC + Supermetrics YT2; skrip pagi ini tidak jalan (kunci kosong). Detail `laporan/2026-12-21/laporan.md`.
+- **E6 DITUTUP — GAGAL (dicatat apa adanya).** Tidak pernah ada kelompok 80–110 dtk; PT ±65 dtk median 45,3% (n=12) < 50% = kriteria gagal. Durasi bukan variabel utamanya; masalah ada di detik 5–7.
+- **E7 DITUTUP — TIDAK SAH, diganti pengamatan jam unggah.** Unggah 18.45–20.05 WITA: 1.113–1.295 views (n=5, M2-02–M2-05 + PT-09); unggah 23.48 (M2-01): 384. Bukan uji bersih (topik beda), hanya batas aman: unggah sebelum ±20.30.
+- **E8 DITUTUP — TIDAK BISA DIUJI.** Belum Terjawab tidak pernah tayang; Bos 19 Des menghapus serial baru, jadi pembanding "seri vs satuan" kini = PT (n=14) vs Satu Kasus tamat (P1–P3). Diteruskan di E11.
+- **E9 DIGANTI E11.** Kasus 01 dua bagian tidak pernah tayang; format berubah jadi 1 video tamat (keputusan Bos 19 Des).
+- **E10 tetap menunggu** (K02 vs K04/K05 sebagai pasangan judul) — mulai saat produksi massal dibuka.
+
+| ID | Mulai | Hipotesis | Variabel | Kelompok | Metrik sukses | Metrik penjaga | Kriteria gagal | Status / hasil |
+|---|---|---|---|---|---|---|---|---|
+| E11 | 20 Des 2026 | Satu video = satu cerita tamat (format 19 Des: ancaman di bingkai 0, tanpa perkenalan, narator rendah, siluet noir upgrade, 1 pertanyaan dilema) menaikkan tetap menonton dari 42,4% ke ≥ 65% | format | PT (n=14: 45,3% ditonton, 1.227 views, 0,35 subs/1.000) vs pilot P1–P3 | Gerbang Pasar 48 jam: tetap menonton ≥ 65% · IG ≥ 50% durasi · komentar ≥ 5/1.000 | views 24 jam ≥ 1.100; subs/1.000 ≥ 0,35 | 0 dari 3 pilot lolos → bedah ulang bingkai 0 & kalimat 2 sebelum produksi massal | **mulai** — P1 tayang Min 20 Des ±19.40 WITA (dibaca Sel 22 Des malam); P2 Rab 23, P3 Kam 24 (usulan) |

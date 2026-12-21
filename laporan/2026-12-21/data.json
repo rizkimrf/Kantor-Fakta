@@ -1,0 +1,31 @@
+{
+ "dibuat": "2026-12-21T08:50+08:00",
+ "sumber": {
+  "statistik_youtube.py": "DILEWATI - kunci YT_CLIENT_ID kosong di sesi Senin ini (sesi 18.17 kemarin OK)",
+  "statistik_sosial.py": "DILEWATI - kunci TikTok/IG/FB kosong di sesi ini",
+  "snapshot": "data/snapshot_youtube.csv & snapshot_tiktok.csv 20 Des 10.23 UTC (dibuat sesi 18.17 kemarin) = dasar angka",
+  "supermetrics": "YT2 LatestVideos 8-21 Des (jatah harian gratis; Analytics s.d. ±18 Des, cocok dengan snapshot). TikTok tidak ditarik (jatah habis 1 query).",
+  "studio": "tangkapan layar Bos 19 Des (laporan/2026-12-19/bedah-total.md): tetap menonton 42,4% rata-rata 7 hari, 10.652 views, 99,7% penonton baru"
+ },
+ "akun": {"youtube_subscriber": {"13_des": 95, "20_des": 100}, "tiktok_follower": {"13_des": 801, "20_des": 795}, "facebook": {"20_des": 51}, "instagram": "UNKNOWN"},
+ "median_youtube": {
+  "fakta_lama": {"n": 26, "pct_ditonton": 61.1, "views": 1618.5, "subs_per_1000": 0.97, "komentar_per_1000": 0.0},
+  "pembuka_siaran_pertama": {"n": 1, "pct_ditonton": 51.9, "views": 1334, "subs_per_1000": 1.5, "komentar_per_1000": 0.0},
+  "pendengar_terakhir_semua": {"n": 14, "n_pct": 12, "pct_ditonton": 45.3, "views": 1227.5, "subs_per_1000": 0.35, "subs_per_1000_total": 0.52, "komentar_per_1000_total": 0.29},
+  "pt_tayang_14_20des": {"n": 6, "n_pct": 4, "pct_ditonton": 42.7, "views": 1176, "subs_per_1000": 0.39, "subs_per_1000_total": 0.47, "komentar_per_1000_total": 0.47},
+  "pt_tayang_8_13des": {"n": 8, "pct_ditonton": 46.8, "views": 1246.5, "subs_per_1000": 0.35, "subs_per_1000_total": 0.55, "komentar_per_1000_total": 0.18},
+  "telepon_masuk": "belum ada video",
+  "belum_terjawab": "belum ada video (BT-01/BT-02 disetujui, belum diproduksi)",
+  "satu_kasus": "P1 Jangan Bersiul tayang Min 20 Des ±19.40 WITA - belum ada angka (snapshot 10.23 UTC sebelum unggah)"
+ },
+ "video_minggu_ini": [
+  {"folder": "2026-12-12_pt-09-laila-di-telepon", "unggah": "Min 14 Des", "yt_views": 1273, "pct": 41.18, "subs": 0, "komentar": 0, "tt_views": 203},
+  {"folder": "2026-12-13_m2-01-siaran-belum-disiarkan", "unggah": "Sen 15 Des 23.48", "yt_views": 384, "pct": 50.05, "subs": 0, "komentar": 0, "tt_views": 98},
+  {"folder": "2026-12-14_m2-02-tamu-jam-satu", "unggah": "Rab 16 Des 19.07", "yt_views": 1213, "pct": 44.21, "subs": 2, "komentar": 0, "tt_views": 300},
+  {"folder": "2026-12-14_m2-03-nomor-seri-sama", "unggah": "Kam 17 Des ±20.05", "yt_views": 1295, "pct": 37.08, "subs": 1, "komentar": 0, "tt_views": 127},
+  {"folder": "2026-12-14_m2-04-siaran-besok", "unggah": "Jum 18 Des ±19.40", "yt_views": 1120, "pct": null, "subs": null, "komentar": 3, "tt_views": 156},
+  {"folder": "2026-12-15_m2-05-gantungan-kentongan", "unggah": "Sab 19 Des ±18.45", "yt_views": 1139, "pct": null, "subs": null, "komentar": 0, "tt_views": 62, "tt_komentar": 2},
+  {"folder": "2026-12-19_p1-jangan-bersiul", "unggah": "Min 20 Des ±19.40 (Bos tandai 4 platform)", "yt_views": null, "pct": null, "catatan": "Gerbang Pasar 48 jam dibaca Sel 22 Des malam"}
+ ],
+ "tiktok_median_rk_views": 179.5
+}

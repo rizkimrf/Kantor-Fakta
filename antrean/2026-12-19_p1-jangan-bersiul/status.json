@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "P1",
   "judul": "Jangan bersiul setelah magrib di Martapura",
   "format_resep": "satu-kasus",
@@ -10,16 +10,24 @@
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-20T11:42:11.767Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-20T11:40:07.430Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-20T11:37:48.895Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-20T11:37:50.209Z"
     }
   },
   "riwayat": [
@@ -82,6 +90,11 @@
       "waktu": "2026-12-19T21:31+08:00",
       "siapa": "Bos",
       "teks": "Setujui v2 lewat Kantor Visual (diterapkan Ken sesi P2). Usulan tayang Rab 23 Des 19.30 WITA, unggah manual."
+    },
+    {
+      "waktu": "2026-12-21T08:35+08:00",
+      "siapa": "Ken",
+      "teks": "Bos menandai unggah manual YouTube/TikTok/IG/FB Min 20 Des ±19.37–19.42 WITA (lebih awal dari rencana 23 Des) → tayang. Gerbang Pasar 48 jam dibaca Sel 22 Des malam."
     }
   ],
   "video_asset_id": "8a11e21018076014deffec0706d7cbbd",
