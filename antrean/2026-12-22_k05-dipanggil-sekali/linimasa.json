@@ -209,6 +209,12 @@
    "tr": 0,
    "potong": [
     {
+     "kata": 4,
+     "adegan": "k05_geliat",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
      "kata": 7,
      "adegan": "k05_twist",
      "gerak": "diam",

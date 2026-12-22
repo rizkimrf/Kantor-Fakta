@@ -101,7 +101,7 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     for P in L.get("potong", []):                                 # pindah ke benda tepat saat kata itu diucapkan
         # 14 Des: bawaan potong per video (DNA: potong keras tr 0 tepat di kata itu) — linimasa "potong_tr" / "potong_gerak"
         PD = {k: LIN[k2] for k, k2 in (("tr", "potong_tr"), ("gerak", "potong_gerak")) if k2 in LIN}
-        ganti(b["mulai"] + b["kw"][P["kata"]][0] - .12, {**PD, **P})
+        ganti(b["mulai"] + b["kw"][P["kata"]][0] - .12 + P.get("geser", 0), {**PD, **P})
     t = b["t1"]
 t_akhir_suara = t
 for S in LIN.get("penutup", []):

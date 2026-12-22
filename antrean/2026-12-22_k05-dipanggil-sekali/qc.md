@@ -1,16 +1,14 @@
-KEPUTUSAN: REVISI
-SHA256: 39d5a9a136b42f03530feb745b7a0ef031bfcd422ef553871d2e62d5dc9c46f1
-KEPATUHAN: NEEDS_CURRENT_POLICY_CHECK (panduan/kebijakan-youtube.md terakhir dicek 19 Nov 2026 = 33 hari). Isi tidak melanggar: fiksi berlabel, tanpa darah/kata kasar/nasihat, label AI true, untuk_anak false.
-CQS (diagnostik, BUKAN syarat lulus): akurasi 18/20 (fiksi berlabel; sumber pamali lemah, tidak diklaim) · ide 13/15 (suara meniru Bayu supaya Ibu menjawab) · naskah & cerita 22/25 (twist satu kalimat, dilema jelas) · visual & editing 10/20 (tepi set terlihat, leher Ibu putus, hantu utuh terlalu lama) · kemasan 12/15 (jujur; pita hitam di atas sampul) · teknis 5/5
-Alat (22 Des): cek_standar, cek_mulus, cek_video LULUS · 71,0 dtk, 1080x1920, 30 fps · -14,0 LUFS, LRA 4,8, puncak -1,3 dBFS · hening 51,52-52,12 (0,60 dtk) · tidak ada beku >= 2,5 dtk. Alat TIDAK menangkap temuan 1.
-Bingkai dilihat: 0-3 @4 fps, 6-48 @2 fps, 49-59 @2,4 fps, 51,6-54,6 @10 fps, 58-71 @1 fps. Audio diukur, tidak didengar: kualitas akting suara UNKNOWN.
-TIGA CEK BOS 18.41: (a) kata asing/lama/daerah: LULUS · (b) twist sekali tonton: YA · (c) hantu menegangkan: SEBAGIAN — wajah hantaman 52,3-53,7 (1,4 dtk) kuat; sosok sanggul sesudahnya melemahkan (temuan 3).
-PEMBLOKIR (Kiki):
-1. Pinggiran hitam/tepi set terlihat: 0-6,3 (kiri-kanan +-80 px, atas +-410 px, ada garis kotak), 21,5-24,3 (dapur + mata), 52,3-53,7 (atas +-150 px; sekejap juga kiri-kanan). Melanggar STANDAR MUTU no. 1, tepat di hook & hantaman. Perbaikan: lebarkan dinding/lantai/latar melewati 1080x1920 pada zoom terkecil, atau naikkan zoom awal.
-2. 47,9-52,3 "Ibu... menjawab": leher Ibu berupa kotak cokelat yang lepas dari kepala, selimut terpotong kotak. Tampak rusak pada close-up kunci sebelum hantaman. Perbaikan: sambung leher-bahu ke kepala dan tutup dengan selimut, atau potong lebih dekat ke wajah.
-3. 53,7-64,3: sosok tampil jelas +-10,6 dtk (batas <= 1,5 dtk); close-up 57,6-61,2 berwajah oval, mata kucing, mulut bulat = kartun/lucu, dan beda dari wajah hantaman (rambut panjang). Perbaikan: sesudah 53,7 pakai siluet gelap/bayangan menunduk dengan kepala terpotong kusen; twist = tangan panjang + bayangan di atas Ibu; samakan rambut & wajah dengan hantaman.
-BUKAN PEMBLOKIR:
-4. 0-6,3 satu bidikan dengan dorong pelan (aturan perubahan <= 2,5 dtk), dan 31,5-34,9 sosok utuh lagi: tambah potongan ke wajah/tangan di +-3 dtk; lorong cukup siluet. (Kiki)
-5. Pintu sudah renggang bermata di 39,6-42,6, padahal narasi baru membukanya di 52,3; subtitle menutup mulut wajah hantaman. (Kiki)
-6. Teks publik JUJUR: tidak menyebut adat Yogyakarta, label fiksi ada di deskripsi & caption. Saran: ganti #pamali #mitos karena sumber hanya 1 unggahan Threads; komentar tersemat "Aku pernah dengar..." diubah jadi pertanyaan saja. (Rudi)
-7. Sampul: pita hitam 0-325 px + garis tepi di atas; ikut diperbaiki bersama temuan 1. aset_manifest.md tidak ada; status.json masih "naskah". Jadwal 25 Des lebih awal dari keputusan Bos (26 Des dst.): perlu konfirmasi Bos. (Kiki/Ken)
+KEPUTUSAN: PASS
+SHA256: 28faf14c9316e6583d10495ae4fe3444dd5811a51c67f70b982d36e003b8cb0f
+KEPATUHAN: NEEDS_CURRENT_POLICY_CHECK (panduan/kebijakan-youtube.md terakhir dicek 19 Nov 2026 = 33 hari; Bos/Ken cek halaman resmi sebelum unggah). Isi tidak melanggar: fiksi berlabel, tanpa darah/kata kasar/nasihat, label AI true, untuk_anak false.
+CQS (diagnostik, BUKAN syarat lulus): akurasi 18/20 (fiksi berlabel; sumber pamali lemah, tidak diklaim) · ide 13/15 (suara meniru Bayu supaya Ibu menjawab) · naskah & cerita 22/25 (twist satu kalimat, dilema jelas) · visual & editing 15/20 (ancaman jelas, gambar masih gaya kode) · kemasan 13/15 (judul & sampul jujur) · teknis 5/5
+Alat (QC ulang revisi 1, 22 Des): cek_standar, cek_mulus, cek_video LULUS · 71,0 dtk · -14,0 LUFS, LRA 4,8, puncak -1,3 dBFS · hening 51,52-52,12 (0,60 dtk) · tidak ada beku >= 2,5 dtk.
+Bingkai dilihat: 0-7 @4 fps, 7-48 @1,5 fps, 47-71 @2,5 fps, 10 bingkai besar. Audio diukur, tidak didengar: kualitas akting suara UNKNOWN; Bos mendengarkan saat menyetujui.
+TIGA CEK BOS 18.41: (a) kata asing/lama/daerah: LULUS · (b) twist sekali tonton: YA (kalimat langsung + tangan panjang di atas kepala Ibu) · (c) hantu menegangkan: YA (hening, dentum, wajah pucat +-1,4 dtk, siluet bermata di ambang pintu, bayangan, tangan). Tanpa darah.
+Temuan QC lama (SHA 39d5a9a1): 1 pinggiran hitam BERES (hook, dapur, hantaman, sampul penuh) · 2 leher Ibu putus BERES · 3 sosok jelas 10,6 dtk & wajah kartun BERES (siluet/bayangan/tangan, rambut & mata sama dengan hantaman) · 4 hook BERES (2 bidikan, potong di 4,6), lorong siluet · 5 pintu tertutup sampai hantaman BERES · 6 tagar & komentar tersemat BERES · 7 sampul & aset_manifest.md BERES.
+Risiko (bukan pemblokir):
+1. 61,2-64,3 twist: subtitle menutup sebagian tangan dan wajah Ibu; 52,3-53,7 subtitle melintang di mulut wajah hantaman. Berikutnya geser subtitle di dua bidikan ini. (Kiki)
+2. 0-4,6 dtk masih satu bidikan dorong pelan dan sosok terlihat utuh; wajah tertutup rambut. Pantau kurva detik 3-7 sesudah tayang. (Kiki/Rudi)
+3. Tag YouTube "mitos dipanggil malam hari" masih ada; sumbernya hanya 1 unggahan Threads. Jangan disebut adat Yogyakarta saat membalas komentar. (Rudi)
+4. Jadwal 25 Des lebih awal dari keputusan Bos (26 Des dst.): minta konfirmasi. status.json masih "naskah", perlu diperbarui Ken. (Ken)
+PASS hanya untuk SHA256 di atas. Persetujuan tetap di tangan Bos; status tidak diubah oleh Dimas.

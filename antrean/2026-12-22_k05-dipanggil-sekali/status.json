@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "K05",
   "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
   "format_resep": "satu-kasus",
@@ -22,5 +22,28 @@
       "catatan": "unggah manual"
     }
   },
-  "riwayat": []
+  "riwayat": [
+    {
+      "waktu": "2026-12-22T09:55+08:00",
+      "siapa": "Rudi & Putri",
+      "teks": "seo.md, naskah 122 kata; cek_standar LULUS; cek naskah Ken (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-22T10:00+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A (963 huruf ±501 kredit). Adegan noir k05_*; Gerbang Pasar putaran 3 lulus; render 71,0 dtk 12,0 MB, −14,0 LUFS."
+    },
+    {
+      "waktu": "2026-12-22T11:00+08:00",
+      "siapa": "Dimas",
+      "teks": "QC putaran 1 REVISI (pinggiran hitam, leher Ibu terputus, sosok terlalu lama & kartun) → putaran 2 PASS. SHA256 28faf14c…"
+    },
+    {
+      "waktu": "2026-12-22T11:05+08:00",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
+    }
+  ],
+  "video_asset_id": "dbcd97e242af7e85732162b6382ff6f9",
+  "thumb_asset_id": "8c5b4bdca8579f136a71ef4cd772617c"
 }

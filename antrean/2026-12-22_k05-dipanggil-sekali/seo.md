@@ -1,5 +1,5 @@
 # K05 "Dipanggil Sekali, Jangan Jawab" — teks publik (Rudi; diperiksa Ken) · FORMAT 19 DES
-**Kata kunci:** dipanggil tengah malam jangan dijawab, mitos dipanggil malam hari, suara ibu memanggil, cerita horor Jogja, cerita seram rumah. (Tanpa data volume pencarian.)
+**Kata kunci:** dipanggil tengah malam jangan dijawab, dipanggil malam hari, suara ibu memanggil, cerita horor Jogja, cerita seram rumah. (Tanpa data volume pencarian.)
 **Judul (59 huruf):** Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta
 **Label layar:** KASUS 05 · YOGYAKARTA (muncul sesudah detik 3,5)
 **Teks sampul / judul pembuka:** JANGAN | *DIJAWAB*

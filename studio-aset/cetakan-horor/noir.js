@@ -1449,9 +1449,12 @@
   }
   adegan('k04_hook', (el, t, s) => {                 // HOOK: daster di jemuran terisi, di atas kerahnya kepala berambut panjang bermata pucat
     const x = ctx(el), lt = t - s.a; halaman(x, t, { bx: 600 });
-    dasterHidup(x, 600, 850, .8, t, { kepala: 1, kk: 1.18, miring: .24 + .1 * eo((lt - 1.4) / .8), ayun: Math.sin(t * .9) * 22, panjang: 330 });
+    dasterHidup(x, 600, 850, .8, t, { kepala: 1, kk: 1.24, wajah: false, mata: 1, miring: .3 - .55 * eo((lt - 1.2) / .6), ayun: Math.sin(t * .9) * 22, panjang: 330 });
     x.fillStyle = '#c9b58c'; for (const X of [492, 708]) x.fillRect(X - 6, 818, 12, 84); 
     N.kabut(x, t, 1250, 480, .3, '', 26, [2]); selesaiNoir(x, t, .7, 600, 1000);
+  });
+  adegan('k04_hookdekat', (el, t, s) => {            // dekat: kepala di atas kerah daster menoleh ke penonton, mata menyala dari balik rambut
+    const x = ctx(el), lt = t - s.a, m = eo((lt - .15) / .4); halamanZoom(x, 2.05 + .1 * eo(lt / 1.6), 600, 900, () => { halaman(x, t, { bx: 600, jepitan: [230, 960] }); dasterHidup(x, 600, 890, .8, t, { kepala: 1, kk: 1.24, wajah: false, mata: .35 + .65 * m, miring: -.5 + .62 * m, dx: -16 + 16 * m, ayun: Math.sin(t * .9) * 22, panjang: 330 }); }); selesaiNoir(x, t, .74, 600, 950);
   });
   adegan('k04_jemuran', (el, t, s) => { const x = ctx(el); halaman(x, t); daster(x, 600, 836, .62, t, { jepit: 1, ayun: Math.sin(t * .8) * 12 }); N.kabut(x, t, 1200, 500, .3, '', 24, [2]); selesaiNoir(x, t, .8, 600, 1050); });
   adegan('k04_bayi', (el, t, s) => {                 // Lina menunduk di ranjang bayi, lampu kamar hangat
@@ -1485,7 +1488,7 @@
     x.fillStyle = '#23150e'; for (const [a, b, r] of [[-8, 34, .5], [26, 66, .55], [62, 92, .6]]) { x.save(); x.translate(a, b); x.rotate(r); x.beginPath(); x.ellipse(0, 0, 58, 21, 0, 0, 7); x.fill(); x.strokeStyle = 'rgba(255,190,120,.25)'; x.lineWidth = 3; x.stroke(); x.restore(); } x.restore(); selesaiNoir(x, t, .84, 640, 1050, false);
   });
   adegan('k04_gelap', (el, t, s) => {                // lampu padam. DETAIL JANGGAL: kepala tanpa badan melayang di balik kaca (tidak disebut)
-    const x = ctx(el), lt = t - s.a, h = .7 * (1 - eo((lt + .3) / .7)); jendelaDapur(x, t, { hangat: h, luar: () => { halaman(x, t, { jepitan: [230, 330, 500, 700, 880] }); const a = cl((lt - .5) / .5) * (1 - cl((lt - 1.9) / .4)); if (a > .01) { x.save(); x.globalAlpha = a; kepalaUrai(x, 860 - lt * 34, 930 + Math.sin(t * 1.2) * 10, .62, t, { panjang: 520, miring: -.2 }); x.restore(); } } });
+    const x = ctx(el), lt = t - s.a, h = .7 * (1 - eo((lt + .3) / .7)); jendelaDapur(x, t, { hangat: h, luar: () => { halaman(x, t, { jepitan: [230, 330, 880] }); daster(x, 480, 836, .5, t, { jepit: 1, isi: .5, ayun: Math.sin(t * 1.2) * 14 }); const a = cl((lt - .5) / .5) * (1 - cl((lt - 1.9) / .4)); if (a > .01) { x.save(); x.globalAlpha = a; kepalaUrai(x, 860 - lt * 34, 930 + Math.sin(t * 1.2) * 10, .62, t, { panjang: 520, miring: -.2, wajah: false }); x.restore(); } } });
     orangBelakang(x, 330, 2080, 1.75, { t, sisi: 1 }); selesaiNoir(x, t, .8, 640, 950);
   });
   adegan('k04_kosong', (el, t, s) => {               // tali kosong, dua jepitan masih bergoyang
@@ -1546,7 +1549,7 @@
     for (const [f, w, L, b] of [[-.95, 60, 900, -30], [-.72, 34, 760, -14], [-.3, 14, 420, 10], [.24, 10, 520, 26], [.8, 40, 820, 26], [1.0, 60, 940, 40]]) { const a = cx + mir * 260 * k + f * 40 * k, q = cx + f * 190 * k, y0 = cy - 262 * k; x.fillStyle = '#030506'; x.beginPath(); x.moveTo(a - 10, y0); x.bezierCurveTo(q - w + b, y0 + 90, q - w * .8, cy + 120, q + b + Math.sin(t * 1.1 + f * 4) * 14, y0 + L); x.bezierCurveTo(q + w * .4, cy + 120, q + w + b, y0 + 90, a + 10, y0); x.closePath(); x.fill(); }
   }
   adegan('k04_wajah', (el, t, s) => {                // HANTAMAN: kepala di atas kerah menoleh, menerjang kamera
-    const x = ctx(el), lt = t - s.a; kamarBayi(x, t, 0, { gantung: false }); N.cahaya(x, 600, 900, 700, '150,205,215', .4); daster(x, 600, 1420, 2.4, t, { isi: 1, ayun: 0 }); hantaman(x, t, lt, { miring: -.3, lama: .75, putar: .4, y: 790 }); const hl = cl((lt - 1.36) / .24); if (hl > 0) { x.fillStyle = `rgba(3,8,10,${.85 * hl})`; x.fillRect(0, 0, W, H); } selesaiNoir(x, t, .74, 600, 1000, false);
+    const x = ctx(el), lt = t - s.a; kamarBayi(x, t, 0, { gantung: false }); N.cahaya(x, 600, 900, 700, '150,205,215', .4); daster(x, 600, 1420, 2.4, t, { isi: 1, ayun: 0 }); hantaman(x, t, lt, { miring: -.3, lama: .75, putar: .4, y: 790 }); const hl = cl((lt - 1.12) / .24); if (hl > 0) { x.fillStyle = `rgba(3,8,10,${.85 * hl})`; x.fillRect(0, 0, W, H); } selesaiNoir(x, t, .74, 600, 1000, false);
   });
   adegan('k04_menoleh', (el, t, s) => {             // dari jauh: kepala di atas kerah berputar pelan, mata terbuka ke arah Lina
     const x = ctx(el), lt = t - s.a, m = eo((lt - .1) / .7); kamarBayi(x, t, 0, { gantung: false }); ranjangBayi(x, 330, 1690, .98, t); x.save(); const z = 1.25 + .12 * eo(lt / 1.6); x.translate(760, 900); x.scale(z, z); x.translate(-760, -900); dasterHidup(x, 780, 920, .84, t, { kepala: 1, wajah: false, mata: m, miring: -.5 + .85 * m, panjang: 460 }); x.restore(); selesaiNoir(x, t, .78, 640, 1000);

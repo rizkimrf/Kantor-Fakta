@@ -41,7 +41,15 @@
    "gerak": "dorong",
    "tegang": 0.3,
    "tr": 0,
-   "ancaman": "di halaman gelap, daster di jemuran terisi; di atas kerahnya kepala berambut sangat panjang, mata pucat menyala, menoleh miring"
+   "ancaman": "di halaman gelap, daster di jemuran terisi; di atas kerahnya kepala berambut sangat panjang, mata pucat menyala, menoleh miring",
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k04_hookdekat",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
   },
   {
    "adegan": "k04_jemuran",
@@ -186,7 +194,8 @@
      "kata": 4,
      "adegan": "k04_menoleh",
      "gerak": "diam",
-     "tr": 0
+     "tr": 0,
+     "geser": -0.2
     }
    ]
   },
@@ -269,7 +278,7 @@
    "baris": 10,
    "kata": "awal",
    "geser": -1.1,
-   "dur": 1.03,
+   "dur": 1.1,
    "sisa": 0.12
   },
   {
