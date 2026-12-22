@@ -1,3 +1,30 @@
+# Evaluasi harian — Sel 22 Des 2026, 18.35 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: M2-05; P1/P2 belum ada) · Supermetrics: TikTok rata-rata tonton (TIKBA) dan **views + jumlah komentar Reels publik @radiokentongan (IGPD2) — baru terbaca hari ini**, disimpan di `data/ig_publik.csv`.
+**Terbit malam ini (unggah manual Bos):** II 6/9 → II 7/9 (keduanya telat) → II 8/9 → II 9/9 (serial terakhir). Bila hanya sempat dua, dahulukan 6/9 dan 7/9. SHA aset M2-08 41945c07… & M2-09 c7d37338… = qc.md; aset M2-06/07 tidak berganti sejak dicek kemarin → tanpa QC ulang.
+**Perlu dicek Bos:** II 6/9 ditandai sudah diunggah di Instagram, tetapi tidak ada di daftar 16 Reels publik 9–21 Des. Status tidak diubah.
+
+## Kasus tamat format 19 Des — Gerbang Pasar
+| Umur | Kasus | YT views | YT tetap menonton | YT % ditonton | YT komentar/1.000 | YT subs/1.000 | IG views / komentar | IG rata-rata ditonton | TikTok views / komentar / share / rata tonton |
+|---|---|---|---|---|---|---|---|---|---|
+| ±48 jam (46,7 j) | P1 Jangan Bersiul | **1.428** (+121) | UNKNOWN | UNKNOWN | 1,4 (2) | UNKNOWN | **2.403 / 0** | UNKNOWN | 166 / 2 / 1 / 23,2 dtk (32% dari 72,4) |
+| ±24 jam (24,0 j) | P2 Bel Kamar 7 | **1.265** | UNKNOWN | UNKNOWN | 0 (0) | UNKNOWN | **1.827 / 0** | UNKNOWN | 379 / 0 / 1 / 9,5 dtk (14% dari 69,5) |
+- **P1: GAGAL Gerbang Pasar** (dibaca di 46,7 jam). Syarat komentar ≥ 5/1.000 tidak tercapai: YouTube 1,4; IG 0; gabungan YT+IG+TikTok 4 dari 3.997 views = 1,0. Dua syarat lain (tetap menonton, IG rata-rata ditonton) tetap UNKNOWN; hasilnya tidak bisa mengubah putusan, tetapi menentukan apa yang diperbaiki.
+- **P2: belum dinilai** (baru 24 jam; dibaca Rab 23 malam). Sementara 0 komentar di ketiga platform.
+- Produksi harian tetap jalan: Bos sudah menyatakan pilot lulus dari views (chat 21 Des 18.18). Putusan ini hanya catatan mutu.
+- Views IG P1 & P2 (2.403 dan 1.827) jauh di atas 5 bagian serial terakhir (145–653, umurnya lebih tua), tetapi setara beberapa bagian PT 10–14 Des (1.392–2.297) → belum bukti format baru yang menaikkan.
+- Detik bocor di ≥ 2 kasus: kurva P1/P2 belum ada → **tidak ada aturan baru**.
+- Tafsiran (n=2, belum aturan): pertanyaan dilema di caption belum memancing jawaban, 0 komentar IG di dua kasus. TikTok P2 ditinggal jauh lebih cepat daripada P1 (9,5 vs 23,2 dtk), sampel kecil.
+
+## Serial lama (cukup angka)
+- II 5/9 ±72 jam: YT 1.191, 37,0% ditonton, 0 komentar · TikTok 180 · IG 502 | II 4/9 ±95 jam: YT 1.341, 38,2% · IG 145 | II 3/9: 37,0% · IG 372 | II 2/9: 44,2% · IG 555.
+- Akun: subscriber YouTube **104 (+1)**, follower TikTok 794 (+0), suka 3.135 (+20), Facebook 52 (+1), Instagram pengikut UNKNOWN.
+- Komentar pantangan daerah: **tidak ada**. Yang terbaca: P1 YouTube "kaget pas hantunya muncul" (1 dari 2 komentar terbaca), II 4/9 YouTube "Kak boleh open cerita gak....?" (calon Telepon Masuk, layak dibalas Bos); TikTok hanya "pertama" dan promosi.
+
+## 3 langkah untuk produksi besok (09.47: CHAT-K06 Potong Kuku + K07 Cermin)
+1. Pertahankan hantu jelas di puncak: satu-satunya komentar isi di P1 menyebut momen itu.
+2. Pertanyaan penutup dibuat bisa dijawab satu kata dari dua pilihan yang sama berat; bandingkan komentarnya dengan P1/P2.
+3. Rab 23 malam: baca P2 48 jam dan kurva P1 bila sudah masuk.
+
 # Evaluasi harian — Sen 21 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (Data + Analytics OK, snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK 17 video/16 cocok; Instagram GAGAL `media_count` — sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (6 kurva lama diperbarui; kurva P1 belum ada) · `rapor_konten.py` (48 video).
 **Unggahan Bos diterapkan (Kantor Visual 18.15–18.21 WITA):** **P2 "Bel Kamar 7" sudah tayang di YouTube/TikTok/IG/FB** (lebih awal dari usulan Rab 23) → `tayang`. **II 6/9 M2-06**: Instagram sudah; YouTube/TikTok/FB belum ditandai.

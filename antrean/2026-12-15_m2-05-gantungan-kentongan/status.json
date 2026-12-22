@@ -145,17 +145,22 @@
   "unggah_manual_bos": true,
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-21T10:22+00:00",
+      "diambil_utc": "2026-12-22T10:22+00:00",
       "video_id": "IOcK6NVP0D0",
-      "umur_jam": 47.6,
-      "views": 1190,
+      "umur_jam": 71.6,
+      "views": 1191,
       "likes": 4,
-      "komentar": 0
+      "komentar": 0,
+      "menit_ditonton": 177,
+      "rata_durasi_dtk": 26,
+      "persen_ditonton": 36.95,
+      "subscriber_didapat": 0,
+      "share": 0
     },
     "tiktok": {
-      "diambil_utc": "2026-12-21T10:22+00:00",
+      "diambil_utc": "2026-12-22T10:22+00:00",
       "platform_id": "7720964098204208392",
-      "umur_jam": 47.6,
+      "umur_jam": 71.6,
       "views": 180,
       "likes": 8,
       "komentar": 2,

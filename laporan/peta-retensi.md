@@ -1,9 +1,10 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-21 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-22 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | Gantungan Upik kembar dengan foto penyiar per | 1:11 | 110% | 30% | 16% | 0.58 | – | 0:06 Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
 | 2026-12-18 | Penelepon Banjarmasin tahu siaran yang belum  | 1:07 | 113% | 27% | 20% | 0.59 | – | 0:06 Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
 | 2026-12-17 | Iklan radio itu diunggah 7 tahun lalu, akunny | 1:09 | 107% | 31% | 13% | 0.53 | – | 0:06 Ratih: "Aku Ratih, penyiar Radio Kentongan." |
 | 2026-12-16 | Jam satu malam, seorang kakek datang membawa  | 1:08 | 115% | 36% | 23% | 0.66 | – | 0:05 Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
