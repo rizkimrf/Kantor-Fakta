@@ -86,3 +86,9 @@ Adegan kasus dibuat baru per kasus dengan awalan `kasus01_`, `kasus02_` …; con
 - SFX baru `sapu` {n, jarak, pjg, pan, g} = sapuan serat di lantai keramik, di bawah suara.
 - Jebakan cek_mulus: benda berayun bolak-balik (sin saja) → titik balik terbaca frame dobel → gerak melingkar (sin + cos); adegan sesudah potong keras yang mulai pelan (ease-in) → frame dobel → mulai cepat (ease-out). Rambut makhluk digambar di koordinat dunia (jatuh ke bawah), bukan ikut miring kepala (terbaca lidi).
 - Sampul ruangan gelap: `terang` 6 + `vinyet` 0 + zoom 1,3 untuk C3 L ≥ 26.
+
+## KASUS 04 & 05 (22 Des) — `noir.js` bagian "ALAT RUMAH"
+- Alat umum baru (pakai ulang): `daster()` (baju rumah berbunga; `isi`, `ayun`, `warna`, `jepit`), `rambutUrai()` (helai meruncing, jatuh ke bawah), `kepalaUrai()`, `orangBelakang()` (sanggul/`pendek`/`penuh`), `profil()` (tanpa jilbab; `pendek`, `tidur`, `mulut`, `tutup` = tangan menutup mulut, `rot`), `ranjangBayi()`, `halaman()` (jemuran), `jendelaDapur()`, `kamarBayi()`, `lorongBayi()`, `wajahDekat()` + `hantaman()` (wajah puncak baru, pengganti `wajahPucat`), `bayang()` (bayangan lembut murah), `ibuPalsu()` (sosok terlalu tinggi, leher tertekuk), `dapur5()`, `kamar5()` (kamar tidur dengan pintu & ranjang).
+- Adegan `k04_*` dan `k05_*`; penutup tetap `kasus01_akhir`.
+- `mesin.py --bagi N` merender bingkai dengan N browser sekaligus (bawaan 2). Mesin cloud 4 inti: dua video paralel × 2 browser.
+- Setup sesi cloud: `pip install scipy opencv-python-headless playwright==<versi npm playwright>` (tanpa `playwright install`; mesin memakai Chromium di /opt/pw-browsers).

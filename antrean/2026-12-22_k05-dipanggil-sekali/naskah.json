@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 1,
+ "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
+ "latar": "Rumah kecil di kampung Kota Yogyakarta: kamar tidur, lorong, dapur gelap, jam dua malam",
+ "kasus": {
+  "nomor": 5,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Dipanggil Sekali, Jangan Jawab",
+  "tempat": "Rumah (fiktif) di Yogyakarta",
+  "pantangan": "Pesan orang tua: jangan menjawab bila namamu dipanggil tengah malam, karena yang memanggil belum tentu manusia. Versi \"meniru suara anak supaya Ibu menjawab\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Threads @febyindrawan323: \"Jangan pernah menjawab kalau ada yang memanggil namamu saat terbangun tengah malam...\" (pesan nenek; cerita tutur, bukan catatan adat) https://www.threads.com/@febyindrawan323/post/Dak_UVjkuC3/",
+   "Lemah: hanya 1 sumber cerita tutur dan tidak khusus Yogyakarta; naskah tidak mengklaim ini adat Yogyakarta"
+  ],
+  "makhluk": "Tanpa nama; sosok terlalu tinggi berbaju rumah seperti Ibu, leher tertekuk, rambut sangat panjang menutup wajah, mata titik pucat; meniru suara orang rumah.",
+  "pemicu_komentar": [
+   "Pengalaman dipanggil suara orang rumah",
+   "Kenapa suaranya berganti jadi suara Bayu",
+   "Pesan nenek versi daerah penonton",
+   "Dilema: bangunkan Ibu atau pura-pura tidur",
+   "Apakah Ibu salah karena menjawab"
+  ],
+  "detail_janggal": {
+   "detik": 27.6,
+   "deskripsi": "Saat \"Lama... tidak ada suara.\": bidikan lebar kamar; di celah atas pintu kamar ada jari-jari pucat panjang, sekejap; tidak disebut narasi."
+  },
+  "dilema": "Kalau kamu Bayu... kamu bangunkan Ibu, atau pura-pura tidur?"
+ },
+ "catatan": "Usulan K05 disetujui Bos (chat 21 Des): cerita orisinal, rumah & tokoh fiktif; tanpa darah; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    6.4
+   ],
+   "narasi": "Jangan jawab kalau Ibu memanggilmu sekali tengah malam... itu bukan Ibu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a dark kitchen: a woman-like figure far too tall in a flowered house dress, neck bent under the ceiling, very long black hair over her face, two pale eyes",
+   "pembicara": "ratih",
+   "teks_layar": "DIPANGGIL SEKALI, JANGAN JAWAB"
+  },
+  {
+   "dtk": [
+    6.4,
+    12.4
+   ],
+   "narasi": "Jam dua malam. Dari dapur yang gelap, suara Ibu memanggil: Bayu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, wall clock at two; the dark hallway to the kitchen; a boy in bed, awake",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    12.4,
+    18.6
+   ],
+   "narasi": "Bayu hampir menjawab. Padahal Ibu... sedang tidur di sebelahnya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the boy sitting up; next to him his mother asleep under a blanket",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.6,
+    24.4
+   ],
+   "narasi": "Kata Nenek, jangan pernah dijawab. Yang menjawab... akan didatangi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, warm memory: grandmother in a chair from behind, the boy at her feet; then pale eyes open in the dark kitchen",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.4,
+    29.2
+   ],
+   "narasi": "Bayu menutup mulutnya rapat-rapat. Lama... tidak ada suara.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the boy covers his mouth with both hands; wide bedroom. ODD DETAIL: long pale fingers over the top of the door (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.2,
+    35.0
+   ],
+   "narasi": "Lalu kursi di dapur bergeser sendiri. Ada langkah kaki... menuju kamar mereka.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a kitchen chair slides by itself; a too-tall shadow grows along the hallway wall",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    35.0,
+    39.7
+   ],
+   "narasi": "Langkahnya berhenti tepat di depan pintu. Bayu menahan napas.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the gap under the bedroom door, two shadows of feet stop; the boy frozen",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.7,
+    44.6
+   ],
+   "narasi": "Suara itu memanggil lagi. Tapi kali ini... bukan dengan suara Ibu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the closed bedroom door, the handle moves slowly, two shadows of feet under the door; then the mother asleep",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    44.6,
+    47.9
+   ],
+   "narasi": "Itu suara Bayu sendiri. Memanggil Ibu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the boy's profile, hands still over his mouth; the mother stirs",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    47.9,
+    52.4
+   ],
+   "narasi": "Dan Ibu, yang setengah tidur... menjawab.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: the mother's sleeping profile, her lips move",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    52.4,
+    57.6
+   ],
+   "narasi": "Pintu kamar terbuka. Sesuatu yang sangat tinggi... menunduk masuk.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, sudden push-in: a pale eyeless face with long hair about 1.3 s; then a black silhouette fills the open doorway, its head above the frame, it bends and two pale eyes appear",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    57.6,
+    64.3
+   ],
+   "narasi": "Ia meniru suara Bayu, supaya Ibu menjawab. Sekarang... ia datang untuk Ibu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the boy covers his mouth while a long-haired shadow grows on the wall; then a pale hand with too-long fingers lowers over the sleeping mother's face, black hair hanging from above",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    64.3,
+    71.0
+   ],
+   "narasi": "Kalau kamu Bayu... kamu bangunkan Ibu, atau pura-pura tidur?",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the boy's hand near his mother's shoulder, the figure's shadow on the wall; then a bamboo kentongan, small '101,3'",
+   "pembicara": "ratih"
+  }
+ ]
+}

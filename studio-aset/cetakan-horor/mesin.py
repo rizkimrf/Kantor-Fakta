@@ -462,11 +462,24 @@ with sync_playwright() as p:
             pg.evaluate(f"render({c})"); pg.screenshot(path=str(out / f"cek_{c:05.2f}.jpg"), type="jpeg", quality=85)
         if "--sampul" in sys.argv: pg.evaluate("render(1,'sampul')"); pg.screenshot(path=str(out / "cek_sampul.jpg"), type="jpeg", quality=85)
         print("error halaman:", err); br.close(); sys.exit()
-    for f in range(NF):
-        pg.evaluate(f"render({f / FPS})"); pg.screenshot(path=str(fr / f"f{f:05d}.jpg"), type="jpeg", quality=92)
-        if f % 300 == 0: print(f"frame {f}/{NF}", flush=True)
     pg.evaluate("render(1,'sampul')"); pg.screenshot(path=str(FOLDER / "thumbnail.png"))
     print("error halaman:", err); br.close()
+# 22 Des: bingkai dirender beberapa browser sekaligus (--bagi N, bawaan 2). render(t) tidak bergantung urutan, jadi hasil sama.
+def _render_bagian(k, n):
+    with sync_playwright() as p:
+        br = p.chromium.launch(**_exe()); pg = br.new_page(viewport={"width": 1080, "height": 1920})
+        err = []; pg.on("pageerror", lambda e: err.append(str(e)))
+        pg.goto("file://" + str(tmp / "p.html")); pg.wait_for_timeout(500)
+        for f in range(k, NF, n):
+            pg.evaluate(f"render({f / FPS})"); pg.screenshot(path=str(fr / f"f{f:05d}.jpg"), type="jpeg", quality=92)
+            if (f - k) // n % 300 == 0: print(f"frame {f}/{NF}", flush=True)
+        br.close()
+        if err: print("error halaman:", err); sys.exit(1)
+import multiprocessing as mp
+BAGI = int(sys.argv[sys.argv.index("--bagi") + 1]) if "--bagi" in sys.argv else 2
+pros = [mp.get_context("fork").Process(target=_render_bagian, args=(k, BAGI)) for k in range(BAGI)]
+[q.start() for q in pros]; [q.join() for q in pros]
+assert all(q.exitcode == 0 for q in pros) and len(list(fr.glob("f*.jpg"))) == NF, "ada bingkai yang gagal dirender"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(fr / "f%05d.jpg"), "-i", str(tmp / "mix.wav"), "-af", AF,
                 "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", LIN.get("maxrate", "1900k"), "-bufsize", "3800k", "-r", str(FPS), "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(FOLDER / "final.mp4")], check=True)

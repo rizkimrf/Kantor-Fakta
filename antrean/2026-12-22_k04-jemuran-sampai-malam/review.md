@@ -1,0 +1,14 @@
+# Review Ken — K04 "Jemuran Sampai Malam" (22 Des 2026) · GERBANG PASAR
+## (a) Sebelum render penuh — bingkai 0 + kalimat 1 + 3 dtk suara (Ratih sampel A)
+| | Bingkai 0–3 dtk | Kalimat pertama | Paham ancaman ≤ 2 dtk? |
+|---|---|---|---|
+| **Video ini** | halaman gelap; daster di jemuran terisi, di atas kerahnya kepala berambut sangat panjang bermata pucat | "Jangan jemur baju sampai malam... nanti ada yang memakainya." | Ya |
+| @kelamantara.id (IG, 267 rb, 14,2×) | kepala kuyang melayang, mata merah | "Kata orang tua di Kalimantan, kuyang tidak bisa mati…" | Ya |
+| @selepas.terang (TT, 1,4 jt) | pohon tua berakar seperti tangan | "Kata Bapak, jangan menebang pohon tua tanpa permisi" | Ya |
+| @id_niskala (IG, 795 rb) | tangan menyelipkan gunting di bawah bantal | "Ibu mertuaku menyelipkan gunting kecil…" | Ya |
+
+**LULUS.** Benda sehari-hari + larangan + akibat terlihat sekaligus; sama jelas dengan pembanding dan makhluknya langsung tampak. Detail gambar kode masih di bawah ilustrasi pembanding.
+**Kalimat 2 (dtk 5–9):** "Malam ini, daster Lina masih tergantung di jemuran. Sendirian." → melanjutkan ancaman, tanpa nama tempat/tahun/perkenalan.
+
+## Tiga cek Bos 18.41
+- [x] kata mudah · [x] twist sekali tonton (kuyang cuma kepala → meminjam baju) · [x] hantu menegangkan (rambut naik dari kerah saat hening → dentum → wajah ±1,5 dtk)

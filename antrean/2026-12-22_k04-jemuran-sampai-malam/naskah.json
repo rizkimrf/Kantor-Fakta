@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 1,
+ "judul": "Jangan jemur baju sampai malam di Banjarmasin",
+ "latar": "Rumah kecil di gang Kota Banjarmasin, Kalimantan Selatan: halaman belakang dengan tali jemuran, dapur, lorong, kamar bayi",
+ "kasus": {
+  "nomor": 4,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Jemuran Sampai Malam",
+  "tempat": "Rumah (fiktif) di Banjarmasin, Kalimantan Selatan",
+  "pantangan": "Pamali menjemur / membiarkan jemuran sampai malam karena dipercaya didatangi atau ditempeli makhluk halus. Versi \"dipakai kuyang\" = rekaan tim.",
+  "sumber_pantangan": [
+   "detikProperti \"Angkat Jemuran di Malam Hari Cegah Pakaian Ditempelin Setan, Bener Gak Sih?\" https://www.detik.com/properti/tips-dan-panduan/d-7272145/ (mencatat anggapan ini beredar; artikelnya sendiri menyebutnya mitos)",
+   "Kuyang sebagai cerita rakyat Kalimantan (perempuan, terbang malam, mengincar ibu melahirkan & bayi): hasil pencarian Laras 22 Des, dibaca lewat ringkasan pencarian (halaman tidak bisa dibuka dari cloud)"
+  ],
+  "makhluk": "Kuyang: kepala berambut sangat panjang tanpa badan; memakai daster yang dijemur. Tanpa organ, tanpa darah.",
+  "pemicu_komentar": [
+   "Pamali jemuran malam versi daerah penonton",
+   "Kenapa daster bergerak tanpa angin",
+   "Siapa yang menidurkan bayi",
+   "Dilema: rebut bayi atau lari minta tolong",
+   "Cerita kuyang di daerah penonton"
+  ],
+  "detail_janggal": {
+   "detik": 28.5,
+   "deskripsi": "Saat \"Mematikan lampu.\": di balik kaca jendela dapur yang gelap, sebuah kepala tanpa badan melayang dengan mata pucat, sekejap; tidak disebut narasi."
+  },
+  "dilema": "Kalau kamu Lina... kamu rebut bayimu, atau lari minta tolong?"
+ },
+ "catatan": "Usulan K04 disetujui Bos (chat 21 Des): cerita orisinal, rumah & tokoh fiktif; tanpa darah; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.3
+   ],
+   "narasi": "Jangan jemur baju sampai malam... nanti ada yang memakainya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a moonlit back yard, a single flowered house dress on a clothesline hangs as if someone is inside it; above the collar a dark long-haired head with two pale eyes",
+   "pembicara": "ratih",
+   "teks_layar": "JEMURAN SAMPAI MALAM"
+  },
+  {
+   "dtk": [
+    5.3,
+    10.3
+   ],
+   "narasi": "Malam ini, daster Lina masih tergantung di jemuran. Sendirian.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, wide back yard, one dress on a long empty line with pegs",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    10.3,
+    14.8
+   ],
+   "narasi": "Di rumah cuma ada Lina dan bayinya. Suaminya kerja malam.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, warm bedroom, mother leaning over a wooden crib; cut to a man with a helmet leaving through the front door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.8,
+    21.5
+   ],
+   "narasi": "Dari jendela dapur, Lina mengintip. Tidak ada angin... tapi dasternya bergoyang.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, mother from behind at the kitchen window, dress outside; cut closer, the dress sways while the leaves are still",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    21.5,
+    26.3
+   ],
+   "narasi": "Lina berkedip. Daster itu sudah pindah... sekarang lebih dekat ke pintu.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the same window, the dress is suddenly much closer",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    26.3,
+    30.8
+   ],
+   "narasi": "Lina mengunci pintu. Mematikan lampu. Lalu mengintip lagi.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: hand turning the key; the kitchen light goes out. ODD DETAIL: a head without a body floats behind the dark window (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    30.8,
+    35.5
+   ],
+   "narasi": "Sekarang talinya kosong. Dasternya hilang. Tinggal jepitannya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, empty clothesline, two pegs still swinging",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    35.5,
+    40.8
+   ],
+   "narasi": "Dari kamar bayi... terdengar orang bernyanyi. Pelan. Suara perempuan.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, dark hallway, bedroom door ajar, cold light and a moving shadow in the gap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.8,
+    45.4
+   ],
+   "narasi": "Lina berlari ke sana. Di samping ranjang bayinya... dasternya berdiri.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the mother frozen in the doorway; the dress stands upright beside the crib",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    45.4,
+    49.7
+   ],
+   "narasi": "Lengannya kosong. Di bawahnya... tidak ada kaki.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: hollow sleeve; close: hem floating above the floor with nothing underneath",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    49.7,
+    53.1
+   ],
+   "narasi": "Lalu di atas kerahnya... sebuah kepala menoleh.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, sudden push-in: a pale eyeless face with very long hair above the collar, about 1.2 s; no blood",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    53.1,
+    60.4
+   ],
+   "narasi": "Kuyang tidak punya badan. Cuma kepala. Makanya... ia meminjam baju yang dijemur sampai malam.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a long-haired head floating with nothing below it; then wide: mother from behind, the worn dress bending over the crib",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    60.4,
+    66.7
+   ],
+   "narasi": "Kalau kamu Lina... kamu rebut bayimu, atau lari minta tolong?",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the crib under the shadow of the dress; the dark hallway; then a bamboo kentongan, small '101,3'",
+   "pembicara": "ratih"
+  }
+ ]
+}
