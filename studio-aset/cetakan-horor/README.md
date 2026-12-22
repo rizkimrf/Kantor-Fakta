@@ -92,3 +92,4 @@ Adegan kasus dibuat baru per kasus dengan awalan `kasus01_`, `kasus02_` …; con
 - Adegan `k04_*` dan `k05_*`; penutup tetap `kasus01_akhir`.
 - `mesin.py --bagi N` merender bingkai dengan N browser sekaligus (bawaan 2). Mesin cloud 4 inti: dua video paralel × 2 browser.
 - Setup sesi cloud: `pip install scipy opencv-python-headless playwright==<versi npm playwright>` (tanpa `playwright install`; mesin memakai Chromium di /opt/pw-browsers).
+- Pelajaran QC 22 Des: makhluk di hook/twist JANGAN berwajah penuh (oval putih + mulut "O" terbaca topeng kartun & membocorkan puncak) → rambut menutup wajah + dua mata; wajah hanya di `hantaman()` ≤ 1,4 dtk; sesudahnya siluet/bayangan/tangan (`bayang()`, `lenganTurun()`). Tanpa bingkai pintu hitam di tepi layar. Hook dipecah 2 bidikan. `potong` kini punya `geser` (dtk). Subtitle masih menutup mulut wajah puncak (perbaiki berikutnya).

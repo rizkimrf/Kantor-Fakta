@@ -90,3 +90,5 @@
 - 2026-12-16 ±19.07 WITA | M2-02 "Jam satu malam, seorang kakek datang membawa radio Upik" (Pendengar Terakhir II 2/9) | Bos unggah manual 4 platform (YouTube NSgYG8AyNq4) → tayang
 - 2026-12-18 ±19.40 WITA | M2-04 "Penelepon Banjarmasin tahu siaran yang belum kami putar" (Pendengar Terakhir II 4/9) | Bos unggah manual (YouTube vkJy7cT31to, TikTok terbaca) → tayang
 - 2026-12-19 ±18.40 WITA | M2-05 "Gantungan Upik kembar dengan foto penyiar pertama kami" (Pendengar Terakhir II 5/9) | Bos unggah manual 4 platform (YouTube IOcK6NVP0D0, ditandai 20 Des) → tayang
+- 2026-12-22 (produksi, menunggu Bos) | K04 "Jangan jemur baju sampai malam di Banjarmasin" (KASUS 04) | daster di jemuran dipakai kuyang; latar halaman, dapur, kamar bayi; twist: kepala tanpa badan butuh baju
+- 2026-12-22 (produksi, menunggu Bos) | K05 "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta" (KASUS 05) | suara meniru orang rumah; latar kamar tidur, lorong, dapur; twist: meniru anak supaya Ibu menjawab

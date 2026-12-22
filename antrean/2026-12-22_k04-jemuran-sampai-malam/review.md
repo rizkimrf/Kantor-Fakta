@@ -12,3 +12,10 @@ Putaran 1 (wajah pucat penuh di hook) DITOLAK QC Dimas: terbaca topeng kartun da
 
 ## Tiga cek Bos 18.41
 - [x] kata mudah · [x] twist sekali tonton (kuyang cuma kepala → meminjam baju) · [x] hantu menegangkan (rambut naik dari kerah saat hening → dentum → wajah ±1,5 dtk)
+
+## Sesudah render penuh (Ken)
+- cek_standar, cek_mulus, cek_video, sampul LULUS; QC Dimas PASS (SHA `508ebf453a05646e…`). QC putaran 1 REVISI (wajah topeng di hook, hook satu bidikan) → putaran 2 PASS.
+- Batas: video dilihat lewat bingkai, audio hanya diukur (belum didengar manusia) → Bos dengarkan nada Ratih saat menyetujui.
+
+## (b) 48 jam setelah tayang — diisi evaluasi 18.17
+Target: tetap menonton ≥ 65% · IG rata-rata ditonton ≥ 50% durasi · komentar ≥ 5/1.000 views.
