@@ -13,6 +13,12 @@
   2. Dari 100 orang yang ditunjukkan video horor: 58 geser di pintu, 13 lagi hilang sebelum detik 10 (fakta: 34 dan 10). Memperbaiki PINTU menaikkan yang tersisa di dtk 10 dari 29 → 44; memperbaiki bocor detik 5–10 hanya 29 → 36. **Putusan 23 Des (bocor detik 5–8 sebagai masalah utama) kurang tepat: pintu dua kali lebih besar.**
   3. Yang membedakan pintu = KALIMAT PERTAMA, bukan gaya gambar: benda biasa + hal mustahil tanpa nama 58,0% (50–77) · larangan/pamali 51,2% · suasana dulu 41,0% · memakai nama tokoh asing 38,5% (27–48). Selisih 18 poin, uji acak p=0,0006 (kategori dibuat sesudah melihat angka → harus diuji lagi lewat K04–K07).
   4. Noir (P1 51,2%) tidak lebih baik dari kartun (rata-rata ±50%) → gambar bukan akar masalah.
+- **05.50 (selesai: bedah naskah, naskah v3, uji pembaca, gambar, render uji).** Putusan lengkap: `laporan/2026-12-24/akar-masalah-youtube.md`. Naskah v3 + linimasa + paket teks: `kerja/v3/{k04,k05,k06,k07}` (semua LULUS cek_standar & cek_monetisasi). Alat: `kerja/alat/lini3.py` (tulis linimasa), `paket3.py <KODE> <folder> [--pra]` (naskah.json, seo, unggah, paket), `suara_palsu.py` (uji gambar tanpa kredit), `final.sh <folder>` (render + cek).
+  **BERIKUTNYA, sesudah sesi 09.47 merekam suara (`git pull`; cek `kerja/v3/<k>/audio/narasi.mp3`):**
+  1. Salin `kerja/v3/k05` ke `/tmp/ev/uji/v3_k05`, `bash /tmp/ev/final.sh /tmp/ev/uji/v3_k05` (±5,5 menit), lalu `paket3.py K05 /tmp/ev/uji/v3_k05` (tanpa --pra), `cek_standar`, `cek_mulus`, `cek_monetisasi`, `scripts/sampul.py`. Lihat lembar `.aud_*.jpg` sekali. Sama untuk K04, lalu K06, K07.
+  2. Baca `data/akar_youtube.json`; perbarui tabel di `akar-masalah-youtube.md` (tetap menonton semua video, pelanggan vs bukan, sumber trafik). Bila bertentangan dengan putusan, tulis jujur.
+  3. Pasang ke `antrean/` (status `menunggu_persetujuan`, versi 3), satu agen `qc` (±30 alat), Kantor Visual, commit.
+  4. **Malam ini: K05 19.00 dan K04 20.00** (K04 hanya YouTube & TikTok). K06 25 Des, K07 26 Des.
 - **Kunci API:** sesi chat ini TIDAK punya kunci ElevenLabs/YouTube; hanya sesi 09.47/18.17 yang punya. Rekaman suara K04–K07 v3 (izin Bos 24 Des 02.12, maks 2.000 kredit) + tarik data YouTube dititipkan ke sesi 09.47 lewat `laporan/harian.md`.
 
 ## A. Dugaan yang harus dibuktikan atau digugurkan dengan data (tulis tabel: dugaan · bukti · putusan)

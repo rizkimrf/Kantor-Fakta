@@ -59,7 +59,7 @@ L["k06"] = {**umum(6, "BANDUNG", "KUKUNYA|*BALIK LAGI*", 61, {"adegan": "k06b_sa
          *[{"jenis": "jarum", "baris": 3, "kata": q, "dur": 1, "g": 1.1} for q in (3, 4, 5)], {"jenis": "menit", "baris": 5, "kata": 0, "geser": .25, "g": .8}, {"jenis": "derit", "baris": 6, "kata": 3, "g": .5}, {"jenis": "bisik", "baris": 7, "kata": 3, "dur": 1.6, "pan": -.6}, *puncak(8, .85), {"jenis": "bisik", "baris": 9, "kata": 0, "dur": 1.6, "pan": .5}]}
 L["k07"] = {**umum(7, "MEDAN", "PANTULANKU|*DIAM SAJA*", 67, {"adegan": "k07b_sampul", "kamera": {"z": 1.0, "x": 0, "y": -60}, "sorot": [560, 820, 420, .25], "terang": 2.05, "y": 1262, "kontras": 1.24, "vinyet": 0, "ukuran": 130}, "k07b_tukar"),
  "baris": [
-  B("k07b_lambai", "geser", .3, [P(5, "k07b_pantul")], jeda=.05, ancaman="tangan melambai ke cermin tua; pantulannya diam dan menatap keluar"),
+  B("k07b_lambai", "geser", .3, [P(5, "k07b_pantul", "dorong")], jeda=.05, sub_y=265, ancaman="tangan melambai ke cermin tua; pantulannya diam dan menatap keluar"),
   B("k07b_mundur", "tajam", .45, [P(2, "k07b_maju")]),
   B("k07_nangis", "dorong", .5, [P(2, "k07b_senyum", sub_y=265)]),
   B("k07_kamar", "geser", .4, [P(3, "k07_tutupan"), P(8, "k07b_kaca", "tajam", sub_y=200)]),

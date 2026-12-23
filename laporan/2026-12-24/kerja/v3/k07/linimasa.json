@@ -57,11 +57,12 @@
     {
      "kata": 5,
      "adegan": "k07b_pantul",
-     "gerak": "diam",
+     "gerak": "dorong",
      "tr": 0
     }
    ],
    "jeda": 0.05,
+   "sub_y": 265,
    "ancaman": "tangan melambai ke cermin tua; pantulannya diam dan menatap keluar"
   },
   {
