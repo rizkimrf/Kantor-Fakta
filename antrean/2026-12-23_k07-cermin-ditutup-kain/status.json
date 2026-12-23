@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "K07",
   "judul": "Jangan buka kain cermin saat ada yang meninggal di Medan",
   "format_resep": "satu-kasus",
@@ -27,6 +27,23 @@
       "waktu": "2026-12-23T10:05+08:00",
       "siapa": "Rudi & Putri",
       "teks": "seo.md + naskah kasus tamat; sumber pamali dicari Laras."
+    },
+    {
+      "waktu": "2026-12-23T10:20+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A; adegan noir baru; render; Gerbang Pasar putaran 1 lulus."
+    },
+    {
+      "waktu": "2026-12-23T10:45+08:00",
+      "siapa": "Dimas",
+      "teks": "QC putaran 1 REVISI (gambar) → putaran 2 PASS. SHA256 4164153b…"
+    },
+    {
+      "waktu": "2026-12-23T02:31:30Z",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
     }
-  ]
+  ],
+  "video_asset_id": "1c4bf79069eabcd0f7d3e2ee68af4ae1",
+  "thumb_asset_id": "574f98134c7d8d1591baf5dcadc9331a"
 }

@@ -1,5 +1,5 @@
 {
-  "tahap": "naskah",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "K06",
   "judul": "Jangan potong kuku malam hari di Bandung",
   "format_resep": "satu-kasus",
@@ -27,6 +27,23 @@
       "waktu": "2026-12-23T10:05+08:00",
       "siapa": "Rudi & Putri",
       "teks": "seo.md + naskah kasus tamat; sumber pamali dicari Laras."
+    },
+    {
+      "waktu": "2026-12-23T10:20+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A; adegan noir baru; render; Gerbang Pasar putaran 1 lulus."
+    },
+    {
+      "waktu": "2026-12-23T10:45+08:00",
+      "siapa": "Dimas",
+      "teks": "QC putaran 1 REVISI (gambar) → putaran 2 PASS. SHA256 2cb064d3…"
+    },
+    {
+      "waktu": "2026-12-23T02:31:30Z",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
     }
-  ]
+  ],
+  "video_asset_id": "7999dd02783db2747d62b8a329b53850",
+  "thumb_asset_id": "f196eea7323ff6918c759744b157fec5"
 }
