@@ -1792,7 +1792,9 @@
     const x = ctx(el), lt = t - s.a, z = 1.15 + .12 * lt; x.save(); x.translate(600, 1000); x.scale(z, z); x.translate(-600, -900); lorongRumah(x, t, { hangat: .1 }); x.save(); x.beginPath(); x.rect(470, 600, 260, 580); x.clip(); x.translate(600, 890); x.scale(.4, .4); x.translate(-600, -1060); dapur5(x, t, { bingkai: false }); x.restore(); x.strokeStyle = '#04080a'; x.lineWidth = 14; x.strokeRect(470, 600, 260, 586); N.cahaya(x, 600, 900, 420, '150,205,218', .4); x.restore(); selesaiNoir(x, t, .82, 600, 950);
   });
   function dekatBayu(x, t, o = {}) { N.langit(x, '#17313a', '#071013'); N.cahaya(x, 1080, 820, 900, '150,205,220', .5); profil(x, 420, 1800, 2.2, { t, pendek: true, baju: '#2c4a52', ...o }); }
-  adegan('k05_bayu', (el, t, s) => { const x = ctx(el), lt = t - s.a; dekatBayu(x, t, { lirik: 4 * eo((lt - .3) / .3) }); selesaiNoir(x, t, .82, 640, 900); });
+  adegan('k05_bayu', (el, t, s) => {                 // 24 Des v3: sesuatu lewat di depan cahaya pintu; bayangannya menyapu wajah, matanya mengikuti
+    const x = ctx(el), lt = t - s.a, q = (lt - .25) / 1.7, by = Math.sin(Math.PI * cl(q)); dekatBayu(x, t, { lirik: 4 * eo((lt - .3) / .3) - 7 * by, gemetar: .9 }); if (by > .01) { x.save(); x.filter = 'blur(46px)'; x.globalAlpha = .74 * by; x.fillStyle = '#01060a'; x.beginPath(); x.ellipse(1240 - 760 * cl(q), 900, 170, 720, .12, 0, 7); x.fill(); x.restore(); } N.cahaya(x, 1120, 860, 460, '170,214,224', .16 + .1 * Math.sin(lt * 3.1)); selesaiNoir(x, t, .82, 640, 900);
+  });
   adegan('k05_duduk', (el, t, s) => { const x = ctx(el), lt = t - s.a; x.save(); x.translate(600, 1000); x.scale(1.45, 1.45); x.translate(-470, -1240); kamar5(x, t, { bayu: 'duduk', ibu: false, bayuMulut: .8 * eo((lt - .5) / .4) }); x.restore(); selesaiNoir(x, t, .8, 560, 950); });
   adegan('k05_ibu', (el, t, s) => { const x = ctx(el); x.save(); x.translate(600, 1000); x.scale(1.5, 1.5); x.translate(-440, -1330); kamar5(x, t, { bayu: 'duduk' }); x.restore(); selesaiNoir(x, t, .8, 560, 950); });
   adegan('k05_nenek', (el, t, s) => {                // kenangan hangat: Nenek di kursi, Bayu mendengarkan, lampu meja
@@ -1806,7 +1808,7 @@
   adegan('k05_janggal', (el, t, s) => {              // DETAIL JANGGAL: jari pucat panjang di atas daun pintu (tidak disebut)
     const x = ctx(el), lt = t - s.a; kamar5(x, t, { bayu: 'duduk', tutup: 1, jari: cl((lt - .5) / .4) }); selesaiNoir(x, t, .76, 640, 1050);
   });
-  adegan('k05_kursi', (el, t, s) => { const x = ctx(el), lt = t - s.a, g = eio((lt - .92) / 1.25); x.save(); x.translate(600, 1000); x.scale(1.35, 1.35); x.translate(-620, -1280); dapur5(x, t, { bingkai: false, kursi: 260 * g, miringKursi: .045 * Math.sin(lt * 20) * cl((lt - .7) / .2) * (1 - g) }); x.restore(); selesaiNoir(x, t, .8, 640, 1000); });
+  adegan('k05_kursi', (el, t, s) => { const x = ctx(el), lt = t - s.a, mk = s.mulai == null ? .92 : s.mulai, g = eio((lt - mk) / 1.25); x.save(); x.translate(600, 1000); x.scale(1.35, 1.35); x.translate(-620, -1280); dapur5(x, t, { bingkai: false, kursi: 260 * g, miringKursi: .045 * Math.sin(lt * 20) * cl((lt - mk + .22) / .2) * (1 - g) }); x.restore(); selesaiNoir(x, t, .8, 640, 1000); });
   adegan('k05_langkah', (el, t, s) => {              // lorong: siluet gelap terlalu tinggi mendekat, cahaya di belakangnya
     const x = ctx(el), lt = t - s.a; lorongRumah(x, t, { hangat: .12 }); x.fillStyle = 'rgb(84,126,136)'; x.fillRect(470, 600, 260, 580); N.cahaya(x, 600, 880, 760, '155,208,220', .6);
     const m = Math.floor(lt / .55), f = m + eo((lt % .55) / .3), h = 470 + f * 130, kx = 600 + (m % 2 ? 12 : -12), ky = 1180 + f * 95; bayang(x, y => ibuPalsu(y, kx, ky, h, t, { tekuk: .75, mata: 0 }), .96, { blur: 3 }); selesaiNoir(x, t, .8, 600, 950);
@@ -2360,7 +2362,7 @@
     const x = ctx(el), lt = t - s.a, z = 1.46 + .05 * lt; x.save(); x.translate(600, 1000); x.scale(z, z); x.translate(-430, -1330); kamar5(x, t, { bayu: 'duduk', ibu: 'kosong' }); x.restore(); selesaiNoir(x, t, .8, 560, 950);
   });
   adegan('k05c_jawab', (el, t, s) => {               // GAMBAR AKHIR: tangannya turun dari mulut... lalu mulutnya mulai terbuka
-    const x = ctx(el), lt = t - s.a, z = 1 + .035 * lt; x.save(); x.translate(620, 900); x.scale(z, z); x.translate(-620, -900); dekatBayu(x, t, { tutup: 1 - eio((lt - .35) / .75), lirik: 4, mulut: 1.5 * eo((lt - (s.jawab || 1.75)) / .22) }); x.restore(); selesaiNoir(x, t, .8, 640, 900);
+    const x = ctx(el), lt = t - s.a, z = 1 + .035 * lt; x.save(); x.translate(620, 900); x.scale(z, z); x.translate(-620, -900); dekatBayu(x, t, { tutup: Math.max(.04, 1 - .96 * eio((lt - .35) / .75)), lirik: 4, mulut: 1.5 * eo((lt - (s.jawab || 1.75)) / .22) }); x.restore(); selesaiNoir(x, t, .8, 640, 900);
   });
   const jatuhBantal = (x, t, lt, L, o = {}) => {     // potongan kuku jatuh pelan ke bantal di samping wajah; L = [detik mendarat, x, y, putaran]
     const z = 1.3 + .035 * lt; x.save(); x.translate(470, 1000); x.scale(z, z); x.translate(-430, -1010);

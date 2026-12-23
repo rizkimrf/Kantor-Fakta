@@ -1,5 +1,5 @@
 # Paket unggah MANUAL Bos — Ibu memanggil dari dapur, padahal Ibu tidur di sebelahku (K05, versi 3)
-Rudi, 24 Des 2026. Shorts 9:16, 43 detik. Isi sama dengan `unggah.json`.
+Rudi, 24 Des 2026. Shorts 9:16, 44 detik. Isi sama dengan `unggah.json`.
 **Usulan tayang:** 2026-12-24 19:00 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Kasus" · Sampul: thumbnail.png.
 
 ## YouTube Shorts
