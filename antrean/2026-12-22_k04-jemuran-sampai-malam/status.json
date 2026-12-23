@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "K04",
   "judul": "Jangan jemur baju sampai malam di Banjarmasin",
   "format_resep": "satu-kasus",
@@ -42,6 +42,11 @@
       "waktu": "2026-12-22T11:05+08:00",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
+    },
+    {
+      "waktu": "2026-12-22T19:12:33+08:00",
+      "siapa": "Bos",
+      "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des 09.56."
     }
   ],
   "video_asset_id": "c2f61bc84759b01d1c0340e886255289",

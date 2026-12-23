@@ -89,7 +89,7 @@ for b, L in zip(baris, LIN["baris"]):
 # ---------- 2. linimasa ----------
 seg_adegan = []      # (t, adegan, eks, gerak, tr)
 def ganti(t, A):
-    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat"))})
+    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat")), "sub_y": A.get("sub_y", 0)})
 t = LIN.get("mulai", .05)
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     for S in L.get("sisip", []):                                  # gambar benda tanpa suara sebelum baris

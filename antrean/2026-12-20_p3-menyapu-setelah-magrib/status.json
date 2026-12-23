@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "P3",
   "judul": "Jangan buang debu keluar pintu setelah magrib di Makassar",
   "format_resep": "satu-kasus",
@@ -10,16 +10,20 @@
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-22T19:19:07+08:00"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-22T19:17:26+08:00"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-22T19:17:27+08:00"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-22T19:17:28+08:00"
     }
   },
   "riwayat": [
@@ -77,6 +81,11 @@
       "waktu": "2026-12-20T10:25:00Z",
       "tahap": "disetujui",
       "oleh": "Bos (Kantor Visual 04.46 UTC)"
+    },
+    {
+      "waktu": "2026-12-22T19:19+08:00",
+      "siapa": "Bos",
+      "teks": "Unggah manual di 4 platform; dicatat tayang oleh Ken 23 Des 09.56."
     }
   ],
   "video_asset_id": "2493bfba7d15671685d9f5307fdbcd82",

@@ -1,0 +1,155 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 1,
+ "judul": "Jangan potong kuku malam hari di Bandung",
+ "latar": "Kamar tidur kecil di Kota Bandung, malam: kasur, bantal, kolong kasur, langit-langit gelap",
+ "kasus": {
+  "nomor": 6,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Potong Kuku Malam Hari",
+  "tempat": "Rumah (fiktif) di Bandung, Jawa Barat",
+  "pantangan": "Pamali memotong kuku pada malam hari (dikenal di Jawa dan Sunda; dipercaya memperpendek usia / mendatangkan sial). Versi \"kukunya dikembalikan makhluk\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Popbela, \"Mitos Potong Kuku Malam Hari\" (menyebut kepercayaan Jawa dan Sunda) https://www.popbela.com/relationship/single/mitos-potong-kuku-malam-hari-00-925lr-w4bzwt",
+   "merdeka.com Jabar, \"Mitos Potong Kuku Malam Hari, Disebut Bisa Memperpendek Usia\" https://www.merdeka.com/jabar/read/8152963/mitos-potong-kuku-malam-hari-disebut-bisa-memperpendek-usia",
+   "GNFI, \"Mitos Larangan Potong Kuku saat Malam Hari\" https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-larangan-potong-kuku-saat-malam-hari-dari-mendatangkan-musibah-hingga-alasan-keselamatan"
+  ],
+  "makhluk": "Tanpa nama; rambut sangat panjang, lengan & jari terlalu panjang, kuku hitam panjang; mula-mula di kolong kasur, lalu menggantung di langit-langit.",
+  "pemicu_komentar": [
+   "Pamali potong kuku versi daerah penonton",
+   "Kenapa kukunya dikembalikan",
+   "Kuku kesebelas milik siapa",
+   "Dilema: potong kukunya atau lari",
+   "Kapan makhluk itu pindah dari kolong ke atas"
+  ],
+  "detail_janggal": {
+   "detik": 33.5,
+   "deskripsi": "Saat Sari menghitung kuku: di bidikan lebar kamar, helai rambut hitam sangat panjang menjuntai dari langit-langit di atas kasur; tidak disebut narasi."
+  },
+  "dilema": "Kalau kamu Sari... kamu potong kukunya, atau lari ke pintu?"
+ },
+ "catatan": "Usulan K06 disetujui Bos (chat 21 Des): cerita orisinal, rumah & tokoh fiktif; tanpa darah; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.4
+   ],
+   "narasi": "Jangan potong kuku malam hari... nanti ada yang mengembalikannya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, low angle at the floor: the dark gap under a bed, a long pale arm with long black nails reaches out toward the camera over a few nail clippings, two pale eyes behind it",
+   "pembicara": "ratih",
+   "teks_layar": "POTONG KUKU MALAM HARI"
+  },
+  {
+   "dtk": [
+    5.4,
+    12.0
+   ],
+   "narasi": "Malam ini, Sari memotong kukunya di kasur. Potongannya... ia buang ke kolong.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, warm lamp, close hands and nail clipper; then clippings fall past the bed edge into the dark gap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    12.0,
+    17.5
+   ],
+   "narasi": "Lampu ia matikan. Baru mau tidur... ada yang jatuh di bantalnya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the lamp goes out; the girl asleep in profile on the pillow, a small clipping lands beside her face",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    17.5,
+    22.6
+   ],
+   "narasi": "Satu potong kuku. Kukunya sendiri... yang tadi ia buang.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close on the pillow: one nail clipping; then the girl frozen, eyes open",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    22.6,
+    28.0
+   ],
+   "narasi": "Sari membuangnya lagi. Tidak lama... dua potong kembali, lalu tiga.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, her hand throws it under the bed; back on the pillow two, then three clippings",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    28.0,
+    32.5
+   ],
+   "narasi": "Semuanya berjajar rapi di samping tangannya. Seperti ada yang menyusun.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, top view on the sheet: her hand, beside it clippings in a neat row",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.5,
+    38.0
+   ],
+   "narasi": "Sari menghitung. Sepuluh jari, sepuluh kuku. Semuanya sudah kembali.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, wide room, the girl sitting on the bed. ODD DETAIL: very long black hair hangs from the ceiling above the bed (never mentioned); then ten clippings in a row",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    38.0,
+    42.8
+   ],
+   "narasi": "Lalu jatuh satu lagi. Yang kesebelas... panjang, dan hitam.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a long curved black nail drops onto the sheet beside the row",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    42.8,
+    47.5
+   ],
+   "narasi": "Itu bukan kuku Sari. Pelan-pelan, ia mengintip ke kolong kasur.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, girl in profile; then she bends down over the bed edge toward the dark gap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    47.5,
+    51.3
+   ],
+   "narasi": "Kolongnya kosong. Tidak ada siapa-siapa.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the gap under the bed: empty floor, dust",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    51.3,
+    54.7
+   ],
+   "narasi": "Karena yang punya kuku itu... ada di atasnya.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, then a pale upside-down face with hanging hair drops into frame from above, about 1.3 s; then wide: a dark shape clings to the ceiling right above the girl",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    54.7,
+    61.1
+   ],
+   "narasi": "Ia sudah mengembalikan kuku Sari. Sekarang gantian... ia minta kuku panjangnya dipotong.",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a long pale hand with long black nails comes down from above and opens, palm down, in front of the girl; then a finger points to the nail clipper",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    61.1,
+    67.0
+   ],
+   "narasi": "Kalau kamu Sari... kamu potong kukunya, atau lari ke pintu?",
+   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the nail clipper on the sheet under the long nails; the bedroom door; then a bamboo kentongan, small \"101,3\"",
+   "pembicara": "ratih"
+  }
+ ]
+}

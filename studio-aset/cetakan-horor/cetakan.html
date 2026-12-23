@@ -1284,6 +1284,7 @@ function render(t,mode){
  $('kilat').style.opacity=(nilai(D.kilat,t)||0)*.6;
  // subtitle
  const w=$('capwrap');
+ {let y=0;for(const g of D.seg)if(t>=g.a)y=g.sub_y||0;w.style.top=(1110+y)+'px'}   // 23 Des: sub_y per bidikan
  const idx=D.cap.findIndex(c=>t>=c.a&&t<c.b);
  if(idx!==capNow){capNow=idx;if(idx<0)w.innerHTML='';else{const c=D.cap[idx];w.innerHTML=`${c.nama?`<div class=nama style="background:${c.warna}">${c.nama}</div>`:''}<div class=kotak style="border-left-color:${c.warna}"><div class="teks ${c.gaya}">${c.kata.map((x,i)=>`<span class="${c.kunci.includes(i)?'k':''}">${x}</span>`).join(' ')}</div></div>`}}
  if(idx>=0){const c=D.cap[idx];w.querySelectorAll('.teks span').forEach((s,k)=>s.style.opacity=cl((t-c.w[k]+.06)/.1));

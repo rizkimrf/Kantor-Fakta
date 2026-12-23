@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "K05",
   "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
   "format_resep": "satu-kasus",
@@ -42,6 +42,11 @@
       "waktu": "2026-12-22T11:05+08:00",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
+    },
+    {
+      "waktu": "2026-12-22T19:12:40+08:00",
+      "siapa": "Bos",
+      "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des 09.56."
     }
   ],
   "video_asset_id": "dbcd97e242af7e85732162b6382ff6f9",

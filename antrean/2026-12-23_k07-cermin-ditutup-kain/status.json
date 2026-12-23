@@ -1,0 +1,32 @@
+{
+  "tahap": "naskah",
+  "id_usulan": "K07",
+  "judul": "Jangan buka kain cermin saat ada yang meninggal di Medan",
+  "format_resep": "satu-kasus",
+  "playlist": "satu-kasus",
+  "rencana_tayang": "2026-12-27 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "suara_sampel": "A",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-23T10:05+08:00",
+      "siapa": "Rudi & Putri",
+      "teks": "seo.md + naskah kasus tamat; sumber pamali dicari Laras."
+    }
+  ]
+}
