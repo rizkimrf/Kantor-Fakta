@@ -13,5 +13,9 @@
 ## Tiga cek Bos 18.41
 - [x] kata mudah · [x] twist sekali tonton (kain itu supaya mereka tidak keluar, bukan supaya kita tidak melihat) · [x] hantu menegangkan (hening → dentum → wajah kembaran tersenyum → berdiri tepat di belakang Tia)
 
+## Sesudah render penuh (Ken)
+- cek_standar, cek_mulus, cek_video, sampul LULUS; hening 0,61 dtk sebelum hantaman. QC Dimas putaran 1 REVISI (bidikan di belakang Tia terbaca boneka, lengan tanpa telapak, senyum kartun) → diperbaiki tanpa kredit; putaran 2 di `qc.md`.
+- Batas: video dilihat lewat bingkai, audio hanya diukur (belum didengar manusia) → Bos dengarkan nada Ratih dan dentum puncak saat menyetujui.
+
 ## (b) 48 jam setelah tayang — diisi evaluasi 18.17
 Target: tetap menonton ≥ 65% · IG rata-rata ditonton ≥ 50% durasi · komentar ≥ 5/1.000 views.

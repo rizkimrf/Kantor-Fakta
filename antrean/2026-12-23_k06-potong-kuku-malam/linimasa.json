@@ -185,7 +185,7 @@
    "gerak": "tajam",
    "tegang": 1.0,
    "tr": 0,
-   "jeda": 1.0,
+   "jeda": 0.9,
    "potong": [
     {
      "kata": 5,
@@ -303,8 +303,8 @@
    "jenis": "jeda",
    "baris": 10,
    "kata": "awal",
-   "geser": -1.2,
-   "dur": 1.15,
+   "geser": -1.1,
+   "dur": 1.05,
    "sisa": 0.12
   },
   {

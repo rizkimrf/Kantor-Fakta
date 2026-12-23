@@ -13,5 +13,9 @@
 ## Tiga cek Bos 18.41
 - [x] kata mudah · [x] twist sekali tonton (kuku Sari sudah dikembalikan, sekarang gantian makhluk itu minta kukunya dipotong) · [x] hantu menegangkan (hening → dentum → wajah terbalik jatuh dari atas → siluet bergantung tepat di atas Sari)
 
+## Sesudah render penuh (Ken)
+- cek_standar, cek_mulus, cek_video, sampul LULUS; hening 0,61 dtk sebelum hantaman. QC Dimas putaran 1 REVISI (bidikan memotong kuku tak terbaca, tangan yang membuang terlihat seperti tangan hantu, Sari terbaca hantu saat mengintip) → diperbaiki tanpa kredit; putaran 2 di `qc.md`.
+- Batas: video dilihat lewat bingkai, audio hanya diukur (belum didengar manusia) → Bos dengarkan nada Ratih dan dentum puncak saat menyetujui.
+
 ## (b) 48 jam setelah tayang — diisi evaluasi 18.17
 Target: tetap menonton ≥ 65% · IG rata-rata ditonton ≥ 50% durasi · komentar ≥ 5/1.000 views.
