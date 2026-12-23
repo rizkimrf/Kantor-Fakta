@@ -44,6 +44,9 @@ MASA_LALU = r"\b(semalam|tadi|kemarin|(?<!cek )(?<!minum )(?<!tunggu )dulu|dahul
 # 24 Des: kalimat latar/perkenalan yang tidak boleh terdengar sebelum detik 12 bila pembuka = "kejadian"
 LATAR_AWAL = r"\b(malam ini,|namanya|namaku|perkenalkan|tinggal (di|bersama|sendiri)|kerja (malam|di)|bekerja|di (sebuah|kota|desa|kampung|rumah cuma)|baru (pindah|dimakamkan|menikah)|umur\w*|sudah (setahun|sebulan|seminggu|lama)|suatu)\b"
 LATAR_MIN_DTK = 12
+# 24 Des riset akar masalah (laporan/2026-12-24/akar-masalah-youtube.md): naskah sudut "aku"
+AKU_KATA, AKU_TEMPO, AKU_DURASI = (60, 100), (1.45, 2.6), 48
+KELUARGA = {"ibu", "bapak", "ayah", "nenek", "kakek", "kakak", "adik", "mama", "papa", "mbah", "nak", "bu", "pak", "padahal"}
 POTRET = ("ratih", "dodi", "nek", "upik", "lebar", "lampustudio", "onairlampu", "putarsiar", "pemancar", "rencanasiar", "jam", "jam12", "jam14", "akhir")
 
 
@@ -73,6 +76,11 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
         awal12 = " ".join(w[:int(LATAR_MIN_DTK * kpd)]).lower(); la = re.findall(LATAR_AWAL, awal12)
         cek(f"S14 latar (siapa, di mana, kenapa) paling cepat detik {LATAR_MIN_DTK}", not la and ((ld is None and K.get("tanpa_latar") is True) or (ld is not None and float(ld) >= LATAR_MIN_DTK)), f"latar_detik {ld}{' (tanpa_latar)' if K.get('tanpa_latar') else ''}; kata latar di awal: {la[:3] or '-'}")
         cek("S15 kalimat terakhir pernyataan yang bisa dikutip, bukan pertanyaan", ks and not ks[-1].strip().endswith("?"), f"\"{ks[-1] if ks else ''}\"")
+        if K.get("sudut") == "aku":   # orang asing harus paham kalimat 1: benda/keluarga + hal mustahil, tanpa nama tokoh
+            tiga = " ".join(ks[:4]); nama = [x for i, x in enumerate(re.findall(r"(?<![.?!…] )(?<!^)\b[A-Z][a-z]+", tiga)) if x.lower() not in KELUARGA]
+            cek("S17 4 kalimat pertama tanpa nama tokoh (data: kalimat bernama 38,5% bertahan vs 58,0%)", not nama and not K.get("nama_tokoh"), f"nama: {nama or '-'}")
+            cek("S18 sudut \"aku\" + hal mustahil di 2 kalimat pertama", re.search(r"\b(aku|\w+ku)\b", " ".join(ks[:2]).lower()), f"\"{' '.join(ks[:2])}\"")
+            cek(f"S19 durasi <= {AKU_DURASI} dtk", (durasi_nyata or total / 1.75) <= AKU_DURASI, f"{durasi_nyata or total / 1.75:.1f} dtk")
         cek("S16 emosi utama & calon penerima kiriman dicatat (kasus.emosi, kasus.dikirim_ke)", K.get("emosi") and K.get("dikirim_ke"), f"{K.get('emosi')} -> {K.get('dikirim_ke')}")
     else:
         cek("S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)", re.search(PANTANGAN, k1.lower()) and len(kata(k1)) <= 12, f"\"{k1}\"")
@@ -253,8 +261,10 @@ def main(folder):
     total = len(w)
 
     kpd = KATA_PER_DTK.get(fmt, 2.2)
+    aku = (n.get("kasus") or {}).get("sudut") == "aku"
     if fmt in FORMAT:
         lo, hi = FORMAT[fmt]["kata"]
+        if aku: lo, hi = AKU_KATA   # 24 Des (riset akar masalah): 35-45 dtk, puncak sebelum detik 32
         cek(f"U10 panjang {lo}-{hi} kata", lo <= total <= hi, f"{total} kata (±{total / kpd:.0f} dtk)")
     k1 = ks[0] if ks else ""
     cek("U2 kalimat pertama <= 12 kata", 0 < len(kata(k1)) <= 12, f"{len(kata(k1))} kata: \"{k1}\"")
@@ -304,7 +314,7 @@ def main(folder):
             batas = 125 if (fmt == "kamu-yang-bikin" and total > 130) else KASUS_DURASI_MAKS if fmt in DNA else 120 if fmt in HOROR else DURASI_MAKS_DTK
             cek(f"D1 durasi <= {batas} dtk", d <= batas, f"{d:.0f} dtk ({pathlib.Path(sumber).name})")
             if fmt in DNA:  # DNA 13 Des: pelan & jelas, bukan secepat mungkin (pemenang niche 1,3-2,2 kata/dtk)
-                lo_, hi_ = KASUS_TEMPO
+                lo_, hi_ = AKU_TEMPO if aku else KASUS_TEMPO
                 cek(f"D2 tempo {lo_}-{hi_} kata/dtk", lo_ <= total / d <= hi_, f"{total / d:.2f} kata/dtk")
             else:
                 cek(f"D2 tempo >= {TEMPO_MIN} kata/dtk", total / d >= TEMPO_MIN, f"{total / d:.2f} kata/dtk")

@@ -1,0 +1,152 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 3,
+ "judul": "Hujan dari sore, tapi dasterku di jemuran masih hangat",
+ "latar": "Rumah kecil di gang Kota Banjarmasin, Kalimantan Selatan: halaman belakang dengan tali jemuran, dapur, lorong, kamar bayi",
+ "kasus": {
+  "nomor": 4,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Jemuran Sampai Malam",
+  "tempat": "Rumah (fiktif) di Banjarmasin, Kalimantan Selatan",
+  "pantangan": "Pamali menjemur / membiarkan jemuran sampai malam karena dipercaya didatangi atau ditempeli makhluk halus. Versi \"dipakai kuyang\" = rekaan tim.",
+  "sumber_pantangan": [
+   "detikProperti \"Angkat Jemuran di Malam Hari Cegah Pakaian Ditempelin Setan, Bener Gak Sih?\" https://www.detik.com/properti/tips-dan-panduan/d-7272145/ (mencatat anggapan ini beredar; artikelnya sendiri menyebutnya mitos)",
+   "Kuyang sebagai cerita rakyat Kalimantan (perempuan, terbang malam, mengincar ibu melahirkan & bayi): hasil pencarian Laras 22 Des, dibaca lewat ringkasan pencarian (halaman tidak bisa dibuka dari cloud)"
+  ],
+  "makhluk": "Kuyang (folklor Kalimantan): hanya kepala berambut panjang; meminjam daster supaya punya badan; rambutnya menjadi lengan. Bayi hanya digendong dan tidur, tidak dilukai.",
+  "pemicu_komentar": [
+   "\"Kecuali malam ini\": jemurannya masih di luar",
+   "Bayinya aman atau tidak",
+   "Kenapa dia menidurkan bayi orang",
+   "Pantangan jemuran versi daerah penonton"
+  ],
+  "detail_janggal": {
+   "detik": 14.7,
+   "deskripsi": "Saat \"Bayiku... sendirian di kamar\": bayangan daster lewat di dinding kamar bayi; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 0.7,
+    "deskripsi": "Di pembuka: uap hangat keluar dari kerah daster yang kosong; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Dasterku di jemuran... hangat. Padahal hujan dari sore."
+  },
+  "latar_detik": null,
+  "emosi": "cemas seorang ibu pada bayinya",
+  "dikirim_ke": "ibu, kakak yang baru punya bayi, atau teman kos yang jemurannya masih di luar",
+  "anak_aman": true,
+  "tanpa_latar": true,
+  "sudut": "aku",
+  "nama_tokoh": []
+ },
+ "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): orang pertama, kalimat 1 = benda biasa + hal mustahil tanpa nama, 35-45 dtk, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.7
+   ],
+   "narasi": "Dasterku di jemuran... hangat. Padahal hujan dari sore.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, night rain; a flowered house dress on the line, warm vapour from its empty collar; a hand touches it",
+   "pembicara": "ratih",
+   "teks_layar": "DASTERKU MASIH HANGAT"
+  },
+  {
+   "dtk": [
+    4.7,
+    7.0
+   ],
+   "narasi": "Seperti baru dipakai orang.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, close: the cloth swells and sinks under the palm like breathing",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    7.0,
+    10.7
+   ],
+   "narasi": "Di kerahnya ada rambut panjang. Bukan rambutku.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, long black hair in the collar; fingers pull one strand, it does not end",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    10.7,
+    13.8
+   ],
+   "narasi": "Di lengannya... ada bedak bayi.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the sleeve: a baby-powder handprint",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    13.8,
+    16.4
+   ],
+   "narasi": "Bayiku... sendirian di kamar.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, dark baby room, a dress-shaped shadow crosses the wall (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    16.4,
+    20.2
+   ],
+   "narasi": "Aku lari. Dari kamar, ada yang bernyanyi.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, mother runs down the hallway; the bedroom door is ajar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    20.2,
+    23.9
+   ],
+   "narasi": "Kubuka pintunya. Nyanyiannya berhenti. Bayiku masih tidur.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the door opens; the baby sleeps in the crib",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    23.9,
+    27.5
+   ],
+   "narasi": "Tapi di luar, jemuranku... sudah kosong.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, outside in the rain the line is empty, two pegs swing",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.5,
+    30.1
+   ],
+   "narasi": "Ssst... bayimu baru kutidurkan.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then a pale human face half covered by wet hair; it turns beside the crib",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    30.1,
+    37.1
+   ],
+   "narasi": "Kuyang cuma punya kepala. Makanya tiap malam... dia pinjam dasterku, untuk menggendong bayiku.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a head with long hair floats in the rain; hair rises inside the collar; the dress holds the swaddled baby with arms made of hair",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    37.1,
+    42.6
+   ],
+   "narasi": "Sejak itu, jemuran selalu kuangkat sebelum magrib. Kecuali... malam ini.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, orange dusk, the dress is taken from the line; then night rain, the dress is out there again",
+   "pembicara": "ratih"
+  }
+ ],
+ "pembuka": "kejadian"
+}

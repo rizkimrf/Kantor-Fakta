@@ -1,0 +1,161 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 3,
+ "judul": "Ibu memanggil dari dapur, padahal Ibu tidur di sebelahku",
+ "latar": "Rumah kecil di kampung Kota Yogyakarta: kamar tidur, lorong, dapur gelap, jam dua malam",
+ "kasus": {
+  "nomor": 5,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Dipanggil Sekali, Jangan Jawab",
+  "tempat": "Rumah (fiktif) di Yogyakarta",
+  "pantangan": "Pesan orang tua: jangan menjawab bila namamu dipanggil tengah malam, karena yang memanggil belum tentu manusia. Versi \"meniru suara anak supaya Ibu menjawab\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Threads @febyindrawan323: \"Jangan pernah menjawab kalau ada yang memanggil namamu saat terbangun tengah malam...\" (pesan nenek; cerita tutur, bukan catatan adat) https://www.threads.com/@febyindrawan323/post/Dak_UVjkuC3/",
+   "Lemah: hanya 1 sumber cerita tutur dan tidak khusus Yogyakarta; naskah tidak mengklaim ini adat Yogyakarta"
+  ],
+  "makhluk": "Tanpa nama; sosok terlalu tinggi berbaju rumah seperti Ibu, leher tertekuk, rambut panjang; meniru suara orang rumah. Ibu hilang tanpa diperlihatkan (tanpa kekerasan).",
+  "pemicu_komentar": [
+   "Jangan dijawab, atau jawab karena rindu",
+   "\"Mulut yang salah\": siapa yang seharusnya dibungkam",
+   "Mata Ibu yang sempat terbuka",
+   "Pesan nenek versi daerah penonton",
+   "Pernah dipanggil suara orang rumah"
+  ],
+  "detail_janggal": {
+   "detik": 29.1,
+   "deskripsi": "Saat \"Aku menutup mulut yang salah\": Ibu di belakang anak itu membuka mata sebentar; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 7.7,
+    "deskripsi": "Saat \"jangan dijawab. Nanti dia datang\": tangan pucat merayap di dinding; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Ibu memanggilku dari dapur. Padahal Ibu... tidur di sebelahku."
+  },
+  "latar_detik": null,
+  "emosi": "rindu dan takut pada suara Ibu sendiri",
+  "dikirim_ke": "kakak, adik, atau teman sekamar",
+  "tanpa_latar": true,
+  "sudut": "aku",
+  "nama_tokoh": []
+ },
+ "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): orang pertama, kalimat 1 = benda biasa + hal mustahil tanpa nama, 35-45 dtk, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.1
+   ],
+   "narasi": "Ibu memanggilku dari dapur. Padahal Ibu... tidur di sebelahku.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, dark kitchen doorway, a figure like Mother whose neck bends too far; Mother asleep right beside the child",
+   "pembicara": "ratih",
+   "teks_layar": "IBU TIDUR DI SEBELAHKU"
+  },
+  {
+   "dtk": [
+    5.1,
+    11.2
+   ],
+   "narasi": "Kata Nenek, kalau dipanggil cuma sekali... jangan dijawab. Nanti dia datang.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child listens; a pale hand crawls on the wall (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    11.2,
+    15.2
+   ],
+   "narasi": "Aku menutup mulutku. Lalu... ada langkah kaki.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child covers their own mouth; one wide eye in the dark",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.2,
+    18.6
+   ],
+   "narasi": "Dapur... ruang tengah... depan kamar.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a kitchen chair slides; the figure walks down the hallway; two bare feet stop in the gap under the bedroom door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.6,
+    19.4
+   ],
+   "narasi": "Berhenti.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the feet stand still",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    19.4,
+    24.3
+   ],
+   "narasi": "Dia memanggil lagi. Kali ini... pakai suaraku. Bu...",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the door handle moves; the child hears their own voice; sleeping Mother's face",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.3,
+    28.1
+   ],
+   "narasi": "Dan Ibu, setengah tidur, menjawab. Iya, Nak?",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, Mother's lips move, half asleep",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    28.1,
+    30.9
+   ],
+   "narasi": "Aku menutup mulut yang salah.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child still covers their own mouth; behind them Mother's eyes open for a moment (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    30.9,
+    32.5
+   ],
+   "narasi": "Pintunya... terbuka.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then the door opens on a body taller than the frame; the head comes down",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    32.5,
+    35.3
+   ],
+   "narasi": "Sejak malam itu, sebelahku kosong.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the bed: Mother's pillow is dented and empty",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    35.3,
+    40.3
+   ],
+   "narasi": "Tapi tiap malam... Ibu memanggilku dari dapur. Cuma sekali.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child listens; the figure stands in the kitchen doorway again",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    40.3,
+    43.4
+   ],
+   "narasi": "Malam ini... aku mau menjawab.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the hand leaves the mouth; the mouth begins to open",
+   "pembicara": "ratih"
+  }
+ ],
+ "pembuka": "kejadian"
+}

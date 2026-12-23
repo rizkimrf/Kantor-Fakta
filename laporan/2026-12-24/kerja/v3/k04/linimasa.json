@@ -1,0 +1,234 @@
+{
+ "label": "101,3 • KASUS 04 • BANJARMASIN",
+ "judul_awal": {
+  "teks": "DASTERKU|*MASIH HANGAT*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 41,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "DASTERKU|*MASIH HANGAT*",
+  "adegan": "k04c_hujan",
+  "kamera": {
+   "z": 1.12,
+   "x": 0,
+   "y": 0
+  },
+  "sorot": [
+   540,
+   800,
+   330,
+   0.2
+  ],
+  "terang": 1.5,
+  "y": 1240,
+  "kontras": 1.12,
+  "vinyet": 0
+ },
+ "penutup": [
+  {
+   "adegan": "k04c_hujan",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "latar": {
+  "hujan": -25,
+  "jangkrik": null,
+  "kodok": null,
+  "ronda": null
+ },
+ "baris": [
+  {
+   "adegan": "k04c_hujan",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "jeda": 0.05,
+   "sub_y": 120,
+   "ancaman": "daster di jemuran mengembang seperti ada isinya, uap hangat keluar dari kerahnya di tengah hujan malam"
+  },
+  {
+   "adegan": "k04c_hangat",
+   "gerak": "diam",
+   "tegang": 0.4,
+   "tr": 0,
+   "sub_y": 200
+  },
+  {
+   "adegan": "k04c_rambut",
+   "gerak": "diam",
+   "tegang": 0.5,
+   "tr": 0,
+   "sub_y": 200
+  },
+  {
+   "adegan": "k04c_bedak",
+   "gerak": "dorong",
+   "tegang": 0.55,
+   "tr": 0,
+   "sub_y": 150
+  },
+  {
+   "adegan": "k04b_bayi",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k04b_lari",
+   "gerak": "tajam",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k04_lorong",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04c_buka",
+   "gerak": "diam",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k04c_tidur",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k04c_jepit",
+   "gerak": "geser",
+   "tegang": 0.8,
+   "tr": 0
+  },
+  {
+   "adegan": "k04b_wajah",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "k04_menoleh",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.95,
+   "p": {
+    "padam": 99
+   },
+   "sub_y": 265
+  },
+  {
+   "adegan": "k04c_kepala",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k04_naik",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    },
+    {
+     "kata": 10,
+     "adegan": "k04c_gendong",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.7
+  },
+  {
+   "adegan": "k04c_angkat",
+   "gerak": "diam",
+   "tegang": 0.2,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k04c_hujan",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 120
+    }
+   ],
+   "jeda": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "lagu",
+   "baris": 5,
+   "kata": 4,
+   "dur": 3.2,
+   "g": 0.8,
+   "pan": 0.4
+  },
+  {
+   "jenis": "derit",
+   "baris": 6,
+   "kata": 0,
+   "g": 0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": 3,
+   "dur": 1.2,
+   "pan": -0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0,
+   "g": 0.9
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "bisik",
+   "baris": 9,
+   "kata": 4,
+   "dur": 2.0,
+   "pan": 0.5
+  }
+ ]
+}

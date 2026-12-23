@@ -1,0 +1,305 @@
+{
+ "label": "101,3 • KASUS 05 • YOGYAKARTA",
+ "judul_awal": {
+  "teks": "IBU TIDUR|*DI SEBELAHKU*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 53,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "IBU TIDUR|*DI SEBELAHKU*",
+  "adegan": "k05b_tekuk",
+  "kamera": {
+   "z": 1.1,
+   "x": 0,
+   "y": 0
+  },
+  "sorot": [
+   600,
+   760,
+   300,
+   0.2
+  ],
+  "terang": 1.6,
+  "y": 1050,
+  "kontras": 1.1,
+  "vinyet": 0
+ },
+ "penutup": [
+  {
+   "adegan": "k05c_jawab",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k05b_panggil",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05_ibu",
+     "gerak": "tajam",
+     "tr": 0,
+     "sub_y": 200
+    },
+    {
+     "kata": 6,
+     "adegan": "k05b_tidur",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 200
+    }
+   ],
+   "jeda": 0.05,
+   "p": {
+    "tekuk": 0.45
+   },
+   "ancaman": "di ambang dapur berdiri sosok seperti Ibu; lehernya menekuk terlalu jauh dan matanya terbuka"
+  },
+  {
+   "adegan": "k05_bayu",
+   "gerak": "dorong",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k05b_dinding",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 260
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05_tutup",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k05b_mata",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 260
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05_kursi",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "k05b_langkah",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "lompat": 0.9
+     }
+    },
+    {
+     "kata": 3,
+     "adegan": "k05b_kaki",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k05b_kaki",
+   "gerak": "diam",
+   "tegang": 0.7,
+   "tr": 0,
+   "lanjut": true,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k05_pintu",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k05_sendiri",
+     "gerak": "tajam",
+     "tr": 0,
+     "sub_y": 200
+    },
+    {
+     "kata": 7,
+     "adegan": "k05b_dengar",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k05b_menjawab",
+   "gerak": "diam",
+   "tegang": 0.8,
+   "tr": 0,
+   "p": {
+    "bicara": "k:5",
+    "lama": 0.9
+   },
+   "sub_y": 265
+  },
+  {
+   "adegan": "k05b_sepi",
+   "gerak": "dorong",
+   "tegang": 0.85,
+   "tr": 0,
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05b_buka",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "k05b_tunduk",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.9
+  },
+  {
+   "adegan": "k05c_kosong",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "sub_y": 265,
+   "jeda": 1.1
+  },
+  {
+   "adegan": "k05_bayu",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k05b_panggil",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "tekuk": 1.6
+     }
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05c_jawab",
+   "gerak": "diam",
+   "tegang": 0.4,
+   "tr": 0,
+   "p": {
+    "jawab": "k:4:.05"
+   },
+   "sub_y": 200,
+   "jeda": 0.5
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "detak",
+   "baris": 2,
+   "kata": 5,
+   "n": 3,
+   "jarak": 0.62,
+   "serang": 0.03,
+   "g": 0.8
+  },
+  {
+   "jenis": "derit",
+   "baris": 3,
+   "kata": 0,
+   "g": 0.6
+  },
+  {
+   "jenis": "detak",
+   "baris": 3,
+   "kata": 1,
+   "n": 4,
+   "jarak": 0.5,
+   "serang": 0.03
+  },
+  {
+   "jenis": "bisik",
+   "baris": 5,
+   "kata": "awal",
+   "dur": 1.6,
+   "pan": 0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 5,
+   "kata": 7,
+   "dur": 1.0,
+   "pan": 0.5
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0,
+   "g": 1.0
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": 1,
+   "geser": 0.5,
+   "lihat": 0,
+   "g": 0.85
+  },
+  {
+   "jenis": "bisik",
+   "baris": 10,
+   "kata": 3,
+   "dur": 1.8,
+   "pan": 0.6
+  }
+ ]
+}

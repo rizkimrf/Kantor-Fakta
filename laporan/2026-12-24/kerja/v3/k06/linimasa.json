@@ -1,0 +1,300 @@
+{
+ "label": "101,3 • KASUS 06 • BANDUNG",
+ "judul_awal": {
+  "teks": "KUKUNYA|*BALIK LAGI*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 61,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "KUKUNYA|*BALIK LAGI*",
+  "adegan": "k06b_sampul",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": 0
+  },
+  "sorot": [
+   380,
+   760,
+   330,
+   0.25
+  ],
+  "terang": 1.6,
+  "y": 1240,
+  "kontras": 1.2,
+  "vinyet": 0,
+  "ukuran": 126
+ },
+ "penutup": [
+  {
+   "adegan": "k06_gantian",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k06c_jatuh",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "jeda": 0.05,
+   "p": {
+    "jatuh": "k:4:.2"
+   },
+   "sub_y": 265,
+   "ancaman": "potongan kuku jatuh pelan dari atas ke bantal di samping wajah yang tidur; di tepi atas ada ujung rambut panjang"
+  },
+  {
+   "adegan": "k06_buanglagi",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k06c_dua",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "jatuh": "k:5:.05"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "k06c_jendela",
+   "gerak": "tajam",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k06_jajar",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "kata": 10,
+     "adegan": "k06b_susun",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k06_lampu",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k06c_tik",
+     "gerak": "diam",
+     "tr": 0,
+     "geser": -0.3,
+     "p": {
+      "tik": [
+       "k:3",
+       "k:4",
+       "k:5"
+      ]
+     },
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k06_sepuluh",
+   "gerak": "diam",
+   "tegang": 0.55,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k06b_hitung",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k06_hitam",
+   "gerak": "diam",
+   "tegang": 0.65,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k06_hitamdekat",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k06_bukan",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k06_intip",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "kata": 6,
+     "adegan": "k06_kosong",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k06c_sadar",
+   "gerak": "diam",
+   "tegang": 0.8,
+   "tr": 0,
+   "p": {
+    "atas": "k:7"
+   },
+   "sub_y": 200
+  },
+  {
+   "adegan": "k06b_wajah",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.95,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k06b_langit",
+   "gerak": "dorong",
+   "tegang": 0.9,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "k06_gantian",
+     "gerak": "tajam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.5,
+   "sub_y": 265
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "jarum",
+   "baris": 0,
+   "kata": 4,
+   "geser": 0.2,
+   "dur": 1,
+   "g": 0.9
+  },
+  {
+   "jenis": "jarum",
+   "baris": 1,
+   "kata": 5,
+   "geser": 0.05,
+   "dur": 1,
+   "g": 0.8
+  },
+  {
+   "jenis": "jarum",
+   "baris": 2,
+   "kata": 7,
+   "dur": 1,
+   "g": 0.8
+  },
+  {
+   "jenis": "jarum",
+   "baris": 3,
+   "kata": 3,
+   "dur": 1,
+   "g": 1.1
+  },
+  {
+   "jenis": "jarum",
+   "baris": 3,
+   "kata": 4,
+   "dur": 1,
+   "g": 1.1
+  },
+  {
+   "jenis": "jarum",
+   "baris": 3,
+   "kata": 5,
+   "dur": 1,
+   "g": 1.1
+  },
+  {
+   "jenis": "menit",
+   "baris": 5,
+   "kata": 0,
+   "geser": 0.25,
+   "g": 0.8
+  },
+  {
+   "jenis": "derit",
+   "baris": 6,
+   "kata": 3,
+   "g": 0.5
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": 3,
+   "dur": 1.6,
+   "pan": -0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0,
+   "g": 0.85
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "bisik",
+   "baris": 9,
+   "kata": 0,
+   "dur": 1.6,
+   "pan": 0.5
+  }
+ ]
+}

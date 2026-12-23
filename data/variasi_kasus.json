@@ -1,12 +1,61 @@
 {
  "_catatan": "Dipakai scripts/cek_monetisasi.py (24 Des 2026). YouTube tidak memonetisasi 'karakter dalam situasi yang sama berulang dengan akhir yang sama'. Isi satu baris per kasus SEBELUM suara dibuat. puncak = cara makhluk/keanehan terungkap.",
  "kasus": [
-  {"id": "K01", "judul": "Jangan Bersiul", "ancaman": "suara siulan mendekat", "puncak": "orang yang dipeluk ternyata bukan dia", "tempat": "rumah di atas sungai", "nasib": "terjebak bersama makhluk"},
-  {"id": "K02", "judul": "Bel Kamar 7", "ancaman": "bel berbunyi dari kamar kosong", "puncak": "napas di belakang leher", "tempat": "rumah sakit", "nasib": "didatangi"},
-  {"id": "K03", "judul": "Menyapu Setelah Magrib", "ancaman": "bunyi sapu dari kamar", "puncak": "sosok merangkak di lantai", "tempat": "rumah", "nasib": "makhluk masuk rumah"},
-  {"id": "K04", "judul": "Jemuran Sampai Malam", "ancaman": "daster berpindah sendiri", "puncak": "wajah muncul mendadak", "tempat": "rumah dengan bayi", "nasib": "makhluk di kamar bayi, bayi tidak disentuh"},
-  {"id": "K05", "judul": "Dipanggil Sekali, Jangan Jawab", "ancaman": "suara Ibu dari dapur", "puncak": "sosok tinggi menunduk masuk pintu", "tempat": "kamar tidur", "nasib": "makhluk datang untuk Ibu"},
-  {"id": "K06", "judul": "Potong Kuku Malam Hari", "ancaman": "potongan kuku kembali satu per satu", "puncak": "wajah muncul mendadak", "tempat": "kamar tidur", "nasib": "dimintai memotong kuku makhluk"},
-  {"id": "K07", "judul": "Cermin Ditutup Kain", "ancaman": "pantulan tidak ikut bergerak", "puncak": "wajah muncul mendadak", "tempat": "kamar mendiang nenek", "nasib": "tertukar dengan pantulan"}
+  {
+   "id": "K01",
+   "judul": "Jangan Bersiul",
+   "ancaman": "suara siulan mendekat",
+   "puncak": "orang yang dipeluk ternyata bukan dia",
+   "tempat": "rumah di atas sungai",
+   "nasib": "terjebak bersama makhluk"
+  },
+  {
+   "id": "K02",
+   "judul": "Bel Kamar 7",
+   "ancaman": "bel berbunyi dari kamar kosong",
+   "puncak": "napas di belakang leher",
+   "tempat": "rumah sakit",
+   "nasib": "didatangi"
+  },
+  {
+   "id": "K03",
+   "judul": "Menyapu Setelah Magrib",
+   "ancaman": "bunyi sapu dari kamar",
+   "puncak": "sosok merangkak di lantai",
+   "tempat": "rumah",
+   "nasib": "makhluk masuk rumah"
+  },
+  {
+   "id": "K04",
+   "judul": "Jemuran Sampai Malam",
+   "ancaman": "daster di jemuran hangat seperti baru dipakai",
+   "puncak": "bisikan tepat di belakang, lalu makhluk di samping ranjang",
+   "tempat": "rumah dengan bayi",
+   "nasib": "tiap malam makhluk itu menidurkan bayinya; bayi tidak dilukai"
+  },
+  {
+   "id": "K05",
+   "judul": "Dipanggil Sekali, Jangan Jawab",
+   "ancaman": "suara Ibu dari dapur padahal Ibu di sebelah",
+   "puncak": "sosok tinggi menunduk masuk pintu",
+   "tempat": "kamar tidur",
+   "nasib": "Ibu hilang, suaranya masih memanggil"
+  },
+  {
+   "id": "K06",
+   "judul": "Potong Kuku Malam Hari",
+   "ancaman": "potongan kuku yang dibuang jatuh lagi satu per satu",
+   "puncak": "wajah terbalik jatuh dari langit-langit",
+   "tempat": "kamar tidur",
+   "nasib": "kukunya dikembalikan, jarinya diminta"
+  },
+  {
+   "id": "K07",
+   "judul": "Cermin Ditutup Kain",
+   "ancaman": "pantulan tidak ikut bergerak",
+   "puncak": "kembaran sendiri berdiri di belakang bahu",
+   "tempat": "kamar mendiang nenek",
+   "nasib": "tertukar dengan pantulan"
+  }
  ]
 }

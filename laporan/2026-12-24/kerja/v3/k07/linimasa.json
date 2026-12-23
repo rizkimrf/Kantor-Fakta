@@ -1,0 +1,259 @@
+{
+ "label": "101,3 • KASUS 07 • MEDAN",
+ "judul_awal": {
+  "teks": "PANTULANKU|*DIAM SAJA*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 67,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "PANTULANKU|*DIAM SAJA*",
+  "adegan": "k07b_sampul",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": -60
+  },
+  "sorot": [
+   560,
+   820,
+   420,
+   0.25
+  ],
+  "terang": 2.05,
+  "y": 1262,
+  "kontras": 1.24,
+  "vinyet": 0,
+  "ukuran": 130
+ },
+ "penutup": [
+  {
+   "adegan": "k07b_tukar",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k07b_lambai",
+   "gerak": "geser",
+   "tegang": 0.3,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k07b_pantul",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.05,
+   "ancaman": "tangan melambai ke cermin tua; pantulannya diam dan menatap keluar"
+  },
+  {
+   "adegan": "k07b_mundur",
+   "gerak": "tajam",
+   "tegang": 0.45,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k07b_maju",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k07_nangis",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k07b_senyum",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k07_kamar",
+   "gerak": "geser",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k07_tutupan",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "kata": 8,
+     "adegan": "k07b_kaca",
+     "gerak": "tajam",
+     "tr": 0,
+     "sub_y": 200
+    }
+   ]
+  },
+  {
+   "adegan": "k07_tutup",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k07_kain",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 200
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k07_sibak",
+   "gerak": "diam",
+   "tegang": 0.75,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k07_kosong",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "kata": 4,
+     "adegan": "k07_kosong2",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k07b_wajah",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k07b_belakang",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.95,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07b_jari",
+   "gerak": "dorong",
+   "tegang": 0.8,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k07_lantai",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.5,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07b_tukar",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "jeda": 0.5,
+   "sub_y": 200
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "detak",
+   "baris": 1,
+   "kata": 2,
+   "n": 3,
+   "jarak": 0.5,
+   "serang": 0.03
+  },
+  {
+   "jenis": "sapu",
+   "baris": 4,
+   "kata": 1,
+   "n": 1,
+   "pjg": 0.7,
+   "g": 1.2
+  },
+  {
+   "jenis": "bisik",
+   "baris": 4,
+   "kata": 5,
+   "dur": 1.8,
+   "pan": -0.5
+  },
+  {
+   "jenis": "sapu",
+   "baris": 5,
+   "kata": 0,
+   "n": 1,
+   "pjg": 0.8,
+   "g": 0.9
+  },
+  {
+   "jenis": "dentum",
+   "baris": 6,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0,
+   "g": 0.85
+  },
+  {
+   "jenis": "jeda",
+   "baris": 6,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": 3,
+   "dur": 1.6,
+   "pan": 0.6
+  },
+  {
+   "jenis": "sapu",
+   "baris": 7,
+   "kata": 8,
+   "n": 1,
+   "pjg": 0.6,
+   "g": 0.7
+  }
+ ]
+}
