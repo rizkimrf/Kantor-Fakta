@@ -1,0 +1,108 @@
+{
+ "urutan": [
+  {
+   "dari": 1,
+   "kata": [
+    3,
+    null
+   ]
+  },
+  {
+   "dari": 2,
+   "kata": [
+    3,
+    null
+   ]
+  },
+  {
+   "dari": 2,
+   "kata": [
+    0,
+    3
+   ]
+  },
+  {
+   "dari": 3
+  },
+  {
+   "dari": 4
+  },
+  {
+   "dari": 5
+  },
+  {
+   "dari": 6
+  },
+  {
+   "dari": 7
+  },
+  {
+   "dari": 8
+  },
+  {
+   "dari": 9
+  },
+  {
+   "dari": 10
+  },
+  {
+   "dari": 11
+  },
+  {
+   "dari": 0
+  }
+ ],
+ "linimasa": {
+  "judul_awal": {
+   "teks": "ITU BUKAN|*SUARA IBU*",
+   "sampai": 3
+  }
+ },
+ "baris": {
+  "0": {
+   "adegan": "k05_lorong",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "jeda": 0.05,
+   "ancaman": "lorong gelap menuju dapur, tempat suara Ibu memanggil"
+  },
+  "1": {
+   "adegan": "k05_ibu",
+   "gerak": "diam",
+   "tr": 0
+  },
+  "12": {
+   "adegan": "k05_lorong",
+   "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.7
+  }
+ },
+ "hapus_sfx": [
+  [
+   "ketukan",
+   null
+  ]
+ ],
+ "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.05,
+   "sisa": 0.12
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "k05_lorong",
+   "durasi": 0.5,
+   "jeda": 0.05,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.3
+  }
+ ]
+}

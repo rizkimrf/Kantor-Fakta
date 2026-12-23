@@ -1,0 +1,90 @@
+{
+ "urutan": [
+  {
+   "dari": 3,
+   "kata": [
+    6,
+    null
+   ]
+  },
+  {
+   "dari": 4
+  },
+  {
+   "dari": 5
+  },
+  {
+   "dari": 6
+  },
+  {
+   "dari": 7
+  },
+  {
+   "dari": 1
+  },
+  {
+   "dari": 2,
+   "kata": [
+    0,
+    3
+   ]
+  },
+  {
+   "dari": 8
+  },
+  {
+   "dari": 9
+  },
+  {
+   "dari": 10
+  },
+  {
+   "dari": 11
+  },
+  {
+   "dari": 12
+  }
+ ],
+ "linimasa": {
+  "judul_awal": {
+   "teks": "PANTULANNYA|*DIAM SAJA*",
+   "sampai": 3
+  }
+ },
+ "baris": {
+  "0": {
+   "adegan": "k07_lambai",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "jeda": 0.05,
+   "ancaman": "Tia melambai di depan cermin, pantulannya tidak ikut melambai"
+  }
+ },
+ "hapus_sfx": [
+  [
+   "ketukan",
+   null
+  ]
+ ],
+ "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.05,
+   "sisa": 0.12
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "k07_lambai",
+   "durasi": 0.5,
+   "jeda": 0.05,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.3
+  }
+ ]
+}

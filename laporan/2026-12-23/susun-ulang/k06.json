@@ -1,0 +1,89 @@
+{
+ "urutan": [
+  {
+   "dari": 2,
+   "kata": [
+    3,
+    null
+   ]
+  },
+  {
+   "dari": 3
+  },
+  {
+   "dari": 4
+  },
+  {
+   "dari": 5
+  },
+  {
+   "dari": 6
+  },
+  {
+   "dari": 7
+  },
+  {
+   "dari": 8
+  },
+  {
+   "dari": 9
+  },
+  {
+   "dari": 10
+  },
+  {
+   "dari": 11
+  },
+  {
+   "dari": 0
+  }
+ ],
+ "linimasa": {
+  "judul_awal": {
+   "teks": "KUKUNYA|*KEMBALI LAGI*",
+   "sampai": 3
+  }
+ },
+ "baris": {
+  "0": {
+   "adegan": "k06_bantal",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "jeda": 0.05,
+   "ancaman": "potongan kuku jatuh di bantal orang yang baru mau tidur"
+  },
+  "10": {
+   "adegan": "k06_gunting",
+   "gerak": "dorong",
+   "tr": 0,
+   "jeda": 0.7
+  }
+ },
+ "hapus_sfx": [
+  [
+   "ketukan",
+   null
+  ]
+ ],
+ "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.05,
+   "sisa": 0.12
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "k06_bantal",
+   "durasi": 0.5,
+   "jeda": 0.05,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.3
+  }
+ ]
+}

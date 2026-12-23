@@ -1,3 +1,5 @@
+> **Ken, 24 Des 00.05 — baca dulu:** evaluasi penonton pergi ada di `laporan/2026-12-23/evaluasi-penonton-pergi.md` (bocor terbesar detik 5–8 di 16/16 video horor). Usulannya **menunggu keputusan Bos**: jangan mengubah K04–K07 atau aturan format sebelum Bos setuju. Kartu usulan baru ditulis dengan pembuka KEJADIAN (kalimat 1 & 2 sama-sama kejadian), bukan larangan lalu perkenalan.
+
 # Evaluasi harian — Rab 23 Des 2026, 18.35 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P1**; P2 belum ada) · Supermetrics: TikTok rata-rata tonton (TIKBA, cache 10.23 UTC), views & komentar Reels publik (IGPD2 → `data/ig_publik.csv`).
 **Persetujuan Bos diterapkan:** K06 & K07 (Kantor Visual, 14.28 WITA) → `disetujui`. SHA256 aset Kantor Visual K04, K05, K06, K07, II 6/9–9/9 = qc.md (8/8 cocok) → tanpa QC ulang.
