@@ -6,6 +6,7 @@
 - Lanjutan 15.05 WITA SUDAH dijadwalkan sebagai cadangan (limit bisa habis mendadak sebelum sempat menjadwalkan). Bila semua selesai lebih awal, batalkan jadwal itu.
 - **Simpan setiap tahap:** begitu satu bagian selesai (data, bedah pesaing, bedah naskah, naskah baru, tiap render), tulis hasilnya ke `laporan/2026-12-24/`, isi "Catatan kemajuan" di bawah, commit & push. Jangan menumpuk hasil hanya di chat atau /tmp.
 - Sekitar 10.00: rapikan, push, lalu lanjut hanya bila masih ada limit.
+- **Urutan & tenggat (Bos 02.14: "kemudian baru lanjut perbaiki kontennya, agar bisa kejar tayang di jam 19.00/20.00")** — mengalahkan urutan di pesan pengingat 15.05: riset dulu, BARU perbaiki. Bila riset belum tuntas saat 15.05: selesaikan paling lambat 16.30 dengan bukti yang ada, lalu K04 (naskah → suara → render → QC). K04 masuk Kantor Visual paling lambat 18.30 supaya Bos sempat menonton dan menyetujui; tayang 19.00–20.00. K05–K07 sesudahnya.
 **Catatan kemajuan:** (kosong; isi: jam · yang selesai · yang berikutnya)
 
 ## A. Dugaan yang harus dibuktikan atau digugurkan dengan data (tulis tabel: dugaan · bukti · putusan)
