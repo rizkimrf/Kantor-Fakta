@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "K06",
   "judul": "Jangan potong kuku malam hari di Bandung",
   "format_resep": "satu-kasus",
@@ -42,6 +42,11 @@
       "waktu": "2026-12-23T02:31:30Z",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
+    },
+    {
+      "waktu": "2026-12-23T14:28:48+08:00",
+      "siapa": "Bos",
+      "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des sesi 18.17."
     }
   ],
   "video_asset_id": "7999dd02783db2747d62b8a329b53850",

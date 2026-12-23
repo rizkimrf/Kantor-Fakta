@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "K07",
   "judul": "Jangan buka kain cermin saat ada yang meninggal di Medan",
   "format_resep": "satu-kasus",
@@ -42,6 +42,11 @@
       "waktu": "2026-12-23T02:31:30Z",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
+    },
+    {
+      "waktu": "2026-12-23T14:28:45+08:00",
+      "siapa": "Bos",
+      "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des sesi 18.17."
     }
   ],
   "video_asset_id": "1c4bf79069eabcd0f7d3e2ee68af4ae1",

@@ -1,3 +1,31 @@
+# Evaluasi harian — Rab 23 Des 2026, 18.35 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P1**; P2 belum ada) · Supermetrics: TikTok rata-rata tonton (TIKBA, cache 10.23 UTC), views & komentar Reels publik (IGPD2 → `data/ig_publik.csv`).
+**Persetujuan Bos diterapkan:** K06 & K07 (Kantor Visual, 14.28 WITA) → `disetujui`. SHA256 aset Kantor Visual K04, K05, K06, K07, II 6/9–9/9 = qc.md (8/8 cocok) → tanpa QC ulang.
+**Malam ini:** tidak ada kasus tamat yang dijadwalkan 23 Des (P3 sudah naik 22 Des). Supaya tanggal tidak kosong: II 6/9 lalu II 7/9 (unggah manual Bos). II 8/9 & 9/9 di slot kedua sesudahnya. II 6/9 ditandai sudah di Instagram, tetapi tetap tidak ada di daftar Reels publik.
+
+## Kasus tamat format 19 Des — Gerbang Pasar
+| Umur | Kasus | YT views | YT tetap menonton | YT % ditonton | YT komentar/1.000 | YT subs/1.000 | IG views / komentar | IG rata-rata ditonton | TikTok views / komentar / rata tonton |
+|---|---|---|---|---|---|---|---|---|---|
+| ±72 jam (70,7 j) | P1 Jangan Bersiul | 1.429 (+1) | UNKNOWN | **46,7%** (34 dtk) | 1,4 (2) | **2,8** (4) | 2.412 / 0 | UNKNOWN | 166 / 2 / 23,2 dtk (32%) |
+| ±48 jam (48,0 j) | P2 Bel Kamar 7 | 1.276 (+11) | UNKNOWN | UNKNOWN | 0 (0) | UNKNOWN | 1.833 / 0 | UNKNOWN | 424 / 0 / 10,6 dtk (15%) |
+| ±24 jam (23,0 j) | P3 Menyapu | 1.385 | UNKNOWN | UNKNOWN | 0 (0) | UNKNOWN | 1.848 / 0 | UNKNOWN | 269 / 0 / 12,2 dtk (17%) |
+- **P2: GAGAL Gerbang Pasar** (48 jam): 0 komentar dari 3.533 views gabungan; syarat ≥ 5/1.000. Dua syarat lain UNKNOWN, tidak bisa mengubah putusan.
+- **P1: tetap GAGAL** di 72 jam (4 komentar dari 4.007 views gabungan = 1,0/1.000). **P3: belum dinilai**, dibaca Kam 24 malam.
+- Kabar baik P1: 4 subscriber = terbanyak dari 16 video Radio Kentongan yang datanya sudah ada (berikutnya PT-05: 3 dari 3.161 views). % ditonton 46,7% di atas II 2/9–5/9 (37,0–44,2%), tetapi setara PT-01/02/07 (46–48%) → belum bukti format baru menahan lebih lama.
+- Views berhenti cepat: P1 +1 dan P2 +11 di YouTube dalam 24 jam terakhir → belum ada dorongan kedua.
+- **Kurva P1:** detik 3 112% · detik 10 64% · tengah 40% · akhir 25%. Bocor terbesar 0:06 (−7,3) dan 0:08 (−9,1), keduanya di kalimat 2 "Malam ini Salma menjaga adiknya, Udin, di rumah pinggir sungai di Martapura."
+- Detik bocor di ≥ 2 kasus: baru 1 kurva → **tidak ada aturan baru**. Catatan: ini cocok dengan aturan yang sudah ada (kalimat 2 tanpa perkenalan & nama tempat). P2 memakai pola kalimat 2 yang sama ("Malam ini Sinta jaga malam… di Purworejo"), jadi kurvanya akan menguji ini. K04–K07 sudah tanpa nama daerah di kalimat 2.
+
+## Serial lama (cukup angka)
+- YT: II 5/9 1.192, 37,8% ditonton | II 4/9 1.342, 38,2% | II 3/9 1.299, 37,0% | II 2/9 1.216, 44,2%. IG: 503 · 145 · 372 · 556.
+- Akun: subscriber YouTube **104 (+0)**, follower TikTok 791 (−3), suka 3.147 (+12), Facebook 52 (+0), pengikut Instagram 22 (angka publik, pertama kali terbaca).
+- Komentar pantangan daerah: tidak ada komentar baru.
+
+## 3 langkah untuk produksi besok (09.47)
+1. Kalimat 2 langsung kejadian yang mengancam: tanpa "X menjaga Y di [tempat]"; nama daerah cukup di label layar (bukti: P1 bocor −7,3 dan −9,1 poin di kalimat itu).
+2. Pertanyaan "Kalau kamu X, A atau B?" sudah dipakai P1–P3 dan menghasilkan 0 komentar Instagram. K04–K07 memakai pola yang sama; untuk naskah baru coba satu pertanyaan tentang pengalaman penonton sendiri ("Di rumahmu, ini dilarang juga?"), lalu bandingkan.
+3. Kam 24 malam: baca P3 48 jam dan kurva P2 bila sudah masuk.
+
 # Evaluasi harian — Sel 22 Des 2026, 18.35 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, sama seperti kemarin; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: M2-05; P1/P2 belum ada) · Supermetrics: TikTok rata-rata tonton (TIKBA) dan **views + jumlah komentar Reels publik @radiokentongan (IGPD2) — baru terbaca hari ini**, disimpan di `data/ig_publik.csv`.
 **Terbit malam ini (unggah manual Bos):** II 6/9 → II 7/9 (keduanya telat) → II 8/9 → II 9/9 (serial terakhir). Bila hanya sempat dua, dahulukan 6/9 dan 7/9. SHA aset M2-08 41945c07… & M2-09 c7d37338… = qc.md; aset M2-06/07 tidak berganti sejak dicek kemarin → tanpa QC ulang.

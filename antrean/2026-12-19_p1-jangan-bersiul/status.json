@@ -106,17 +106,22 @@
   "versi": 2,
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-22T10:22+00:00",
+      "diambil_utc": "2026-12-23T10:22+00:00",
       "video_id": "4emfJVwMahE",
-      "umur_jam": 46.7,
-      "views": 1428,
+      "umur_jam": 70.7,
+      "views": 1429,
       "likes": 28,
-      "komentar": 2
+      "komentar": 2,
+      "menit_ditonton": 430,
+      "rata_durasi_dtk": 34,
+      "persen_ditonton": 46.7,
+      "subscriber_didapat": 4,
+      "share": 1
     },
     "tiktok": {
-      "diambil_utc": "2026-12-22T10:22+00:00",
+      "diambil_utc": "2026-12-23T10:22+00:00",
       "platform_id": "7721349221990878482",
-      "umur_jam": 46.7,
+      "umur_jam": 70.7,
       "views": 166,
       "likes": 13,
       "komentar": 2,
