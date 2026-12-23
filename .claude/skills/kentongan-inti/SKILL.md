@@ -23,7 +23,12 @@ Bukti: 16 dari 16 video horor kita bocor paling besar di detik 5–8, tepat saat
 - Yang disebut narasi harus terlihat saat itu juga. Benda tetap di tempat yang sama antar bidikan (daster yang sudah dekat pintu tidak boleh mundur lagi). Lampu yang dimatikan tetap mati.
 - Tidak ada tokoh membeku: bernapas, berkedip, gemetar (`profil()` sudah otomatis). `audit_gerak.py`: %beku ≤ 25 per bidikan > 1 dtk, tanpa lonjakan.
 - Wajah di puncak memakai `wajahHalus`/`wajahTia` (kulit, mata manusia). DILARANG lagi `wajahDekat`/`wajah7` (terbaca topeng). Mulut terbuka memakai `mulut` milik `profil()`, bukan oval hitam.
-- Tangan memakai `tangan6`. Gemetar ≤ 22 rad/dtk (lebih cepat = patah-patah di 30 fps).
+- Tangan memakai `tangan6`/`tanganJepit`, kaki `kakiDepan` (satu bentuk menyatu; ruas pipa bercincin terbaca robot). Ibu jari di sisi yang benar; telapak menempel di kaca = jempol ke arah wajah. Gemetar ≤ 22 rad/dtk (lebih cepat = patah-patah di 30 fps).
+- *Tepat di katanya:* benda bergerak, mulut terbuka, atau bunyi jatuh terjadi saat katanya diucapkan (±0,1 dtk), bukan sebelum. Yang melakukan harus terlihat melakukan ("Tia menutup cermin" = tangannya yang mengangkat kain).
+- *Jumlah hanya bertambah:* benda yang dihitung penonton (kuku, langkah, bayangan) memakai satu susunan yang sama dari bidikan ke bidikan.
+- *Rahasia puncak tidak bocor:* arah tangan/rambut/mata sebelum puncak tidak boleh menunjuk tempat makhluknya. Detail janggal terlihat ≥ 0,5 dtk TANPA tertutup teks bawah.
+- *Hening sebelum puncak tetap segelap bidikan sebelumnya* dan wajah puncak tidak digelapkan (kurva gambar `teg_v` di mesin, terpisah dari kurva suara).
+- `audit_gerak` menghitung geseran kamera sebagai gerak: tokoh yang diam total tetap harus dicari dengan mata.
 - Teks bawah satu kalimat per kotak (`sub_kalimat`, bawaan) dan tidak menutup wajah/benda penting (`sub_y`). `penutup` memakai `durasi: 0, jeda: .45` supaya gambar akhir tidak melompat.
 **Teks publik.** Judul = kejadian (≤ 60 huruf). Caption baris 1 = peringatan di dalam dunia cerita yang pantas diteruskan ("Yang jemurannya masih di luar jam segini… masukkan dulu."). **Maks 5 tagar** (batas TikTok & Instagram). Komentar tersemat = *pernyataan* Ratih yang membuat orang memutar ulang, bukan pertanyaan. `unggah.json.pendukung` wajib: 3 balasan siap pakai, 1 teks Threads, 1 Story.
 **Ukuran 48–72 jam.** Tetap menonton ≥ 65%; bertahan detik 5→10 ≥ 80%; rata-rata ditonton ≥ 70% durasi; dibagikan ≥ 5/1.000 views. (Syarat lama "komentar ≥ 5/1.000" dicabut: angkanya tidak punya dasar.) Rencana lengkap: `panduan/strategi-percepatan.md`.

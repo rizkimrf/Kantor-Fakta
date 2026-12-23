@@ -43,3 +43,7 @@ Baca angka 48–72 jam sesudah tayang; ubah hanya satu hal per video. Dua kali k
 ## 6. Monetisasi
 Tiap video wajib LULUS `scripts/cek_monetisasi.py`. Tabel per platform: `panduan/kebijakan-monetisasi.md`. Yang bisa Bos lakukan hari ini: formulir minat Facebook Content Monetization.
 **Risiko yang harus dijaga:** K04, K06, K07 sama-sama berpuncak "wajah muncul mendadak". Ceritanya berbeda, tetapi mulai kasus berikutnya bentuk puncak wajib lain.
+
+## Uji "apakah terlalu seram?" (pertanyaan Bos 24 Des 01.22)
+**Data sekarang: tidak.** Persen penonton yang pergi per detik (median 16 video horor YouTube, `data/retensi/`): detik 0–5 3,3 · **5–8 10,8** · 8–12 5,8 · 12–20 3,0 · 20–30 1,8 · 30–40 1,2 · 40–50 1,0 · 50–60 0,9. Video siul (P1): wajah hantu di detik 55 → ±1% per detik; kalimat perkenalan di detik 6 → ±9% per detik. P1 dibuka dengan sosok hantu dan bertahan 51% di awal (video horor lain 28–54%). Catatan: yang masih ada di detik 40 memang sudah betah, jadi ini petunjuk, bukan bukti mutlak.
+**Ujinya gratis:** K06 dibuka dengan gambar paling seram (tangan berkuku panjang di atas orang tidur), K07 paling tenang (melambai ke cermin), K04 dan K05 di tengah. Rudi membandingkan "tetap menonton" 72 jam sesudah tayang, per platform. K06 lebih rendah ≥ 10 poin dari K07 **dan** K04 → pembuka berikutnya tanpa sosok (benda yang bergerak sendiri), hantu tetap di puncak. Selisih < 10 poin → pembuka seram boleh dipakai terus. Satu pasang video belum membuktikan apa-apa: ulangi sekali sebelum dijadikan aturan.

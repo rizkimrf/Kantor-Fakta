@@ -1276,8 +1276,9 @@ function render(t,mode){
  {const ja=D.judul_awal||{},sp=ja.sampai||3;$('judulawal').style.opacity=ja.teks?(t<sp-.35?1:cl((sp-t)/.35)):0}   // DNA 13 Des: judul hanya detik 0-3
  {const lm=D.label_mulai||0;$('label').style.opacity=lm>0?.85*cl((t-lm)/.4):''}   // DNA 13 Des: kode kasus baru muncul setelah detik lm
  const teg=nilai(D.teg,t)||0;
- $('tint').style.opacity=cl((teg-.35)/.65)*.95;
- $('gelap').style.opacity=D.gaya_visual=='noir'?Math.max(.4,teg*.85):teg*.8;
+ const nr=D.gaya_visual=='noir'&&D.tegv, tv=nr?nilai(D.tegv,t)||0:teg;   // 24 Des: noir memakai kurva gambar (tidak jatuh di hening, wajah puncak tidak digelapkan)
+ $('tint').style.opacity=cl((tv-.35)/.65)*(nr?.6:.95);
+ $('gelap').style.opacity=D.gaya_visual=='noir'?Math.max(.4,tv*(nr?.7:.85)):teg*.8;
  // statis: amplop halus dari mesin (0..1), pola digeser
  const st=nilai(D.statis,t)||0; $('statis').style.opacity=st*.28;
  if(st>0){sc.clearRect(0,0,270,480);const off=Math.floor((t*30*137)%480);sc.drawImage(noise,0,off,270,480,0,0,270,480)}

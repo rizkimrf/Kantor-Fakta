@@ -71,7 +71,7 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
         kp, ld = K.get("kejadian_pertama") or {}, K.get("latar_detik")
         cek("S1 detik 0 = kejadian aneh, bukan larangan/perkenalan (<= 12 kata)", kp.get("apa") and float(kp.get("detik", 99)) <= 1 and len(kata(k1)) <= 12 and not re.match(r"(jangan|kalau|konon|katanya|malam ini)\b", k1.lower()), f"\"{k1}\"")
         awal12 = " ".join(w[:int(LATAR_MIN_DTK * kpd)]).lower(); la = re.findall(LATAR_AWAL, awal12)
-        cek(f"S14 latar (siapa, di mana, kenapa) paling cepat detik {LATAR_MIN_DTK}", not la and (ld is None or float(ld) >= LATAR_MIN_DTK), f"latar_detik {ld}; kata latar di awal: {la[:3] or '-'}")
+        cek(f"S14 latar (siapa, di mana, kenapa) paling cepat detik {LATAR_MIN_DTK}", not la and ((ld is None and K.get("tanpa_latar") is True) or (ld is not None and float(ld) >= LATAR_MIN_DTK)), f"latar_detik {ld}{' (tanpa_latar)' if K.get('tanpa_latar') else ''}; kata latar di awal: {la[:3] or '-'}")
         cek("S15 kalimat terakhir pernyataan yang bisa dikutip, bukan pertanyaan", ks and not ks[-1].strip().endswith("?"), f"\"{ks[-1] if ks else ''}\"")
         cek("S16 emosi utama & calon penerima kiriman dicatat (kasus.emosi, kasus.dikirim_ke)", K.get("emosi") and K.get("dikirim_ke"), f"{K.get('emosi')} -> {K.get('dikirim_ke')}")
     else:

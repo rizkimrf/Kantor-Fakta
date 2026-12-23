@@ -40,6 +40,13 @@ def urai(baris):
     return awalan, tag, kata
 
 
+def sunyi(a, t0, t1, akhir=False):
+    """detik paling sunyi (RMS 14 ms) di antara t0 dan t1; bila sama sunyinya: yang paling awal, atau paling akhir bila akhir=True"""
+    if t1 - t0 < .02: return max(0, (t0 + t1) / 2)
+    n = int(.014 * SR); ts = np.arange(max(0, t0), t1, .004); e = np.array([np.sqrt(np.mean(a[max(0, int(t * SR) - n // 2):int(t * SR) + n // 2] ** 2) + 1e-12) for t in ts])
+    ok = np.where(e <= e.min() * 1.25 + 1e-5)[0]; return float(ts[ok[-1] if akhir else ok[0]])
+
+
 def main(folder, uji=False):
     f = Path(folder)
     P = json.loads((f / "susun_ulang.json").read_text())
@@ -70,10 +77,12 @@ def main(folder, uji=False):
         w0, w1 = kata[g0], kata[g1]
         kiri = (kata[g0 - 1]["selesai"] + w0["mulai"]) / 2 if g0 > 0 else max(0, w0["mulai"] - .08)
         kanan = (w1["selesai"] + kata[g1 + 1]["mulai"]) / 2 if g1 + 1 < len(kata) else w1["selesai"] + .3
-        c0 = max(kiri, w0["mulai"] - .1); c1 = min(kanan, w1["selesai"] + .16)
+        # 24 Des (QC): potong di titik PALING SUNYI antara dua kata, bukan di tengah jarak waktunya (dulu awal kata berikutnya ikut terdengar)
+        c0 = sunyi(a, max(kata[g0 - 1]["selesai"] - .02 if g0 > 0 else 0, w0["mulai"] - .18), w0["mulai"] + .01, akhir=True)
+        c1 = sunyi(a, w1["selesai"] - .05, min(kata[g1 + 1]["mulai"] + .02, w1["selesai"] + .24)) if g1 + 1 < len(kata) else w1["selesai"] + .3
         c0 += U.get("geser0", 0)                               # QC 14 Des: buang ekor kata sebelumnya yang ikut terpotong
         seg = a[int(c0 * SR):int(c1 * SR)].copy()
-        fd = int(.012 * SR); seg[:fd] *= np.linspace(0, 1, fd); seg[-fd:] *= np.linspace(1, 0, fd)
+        fd = int(.008 * SR); seg[:fd] *= np.linspace(0, 1, fd); fk = min(len(seg) // 4, int(.03 * SR)); seg[-fk:] *= np.linspace(1, 0, fk)
         for w in kata[g0:g1 + 1]:
             kata_baru.append({**w, "mulai": round(t + w["mulai"] - c0, 3), "selesai": round(t + w["selesai"] - c0, 3)})
         keluar += [seg, np.zeros(int(JEDA * SR))]

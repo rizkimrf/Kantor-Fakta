@@ -126,6 +126,10 @@ for b, L in zip(baris, LIN["baris"]):
 for S in [*LIN.get("penutup", [])] + [S for L in LIN["baris"] for S in L.get("sisip", [])]:
     teg[int(S["_t"] * FPS):int((S["_t"] + S["durasi"]) * FPS) + 1] = S.get("tegang", 0)
 teg = np.convolve(np.pad(teg, 15, mode="edge"), np.hanning(31) / np.hanning(31).sum(), "valid")[:NF]
+# 24 Des (QC): kurva untuk GAMBAR dipisah. Dulu nilainya jatuh ke 0 di hening sebelum hantaman, jadi gambar mendadak terang lalu wajah puncak malah digelapkan.
+teg_v = np.zeros(NF); _t = [(int(b["t0"] * FPS), min(.85, L.get("tegang", 0)) if L.get("tegang", 0) < .95 else .5) for b, L in zip(baris, LIN["baris"])]
+for _k, (_a, _v) in enumerate(_t): teg_v[(0 if _k == 0 else _a):(_t[_k + 1][0] if _k + 1 < len(_t) else NF)] = _v
+teg_v = np.convolve(np.pad(teg_v, 5, mode="edge"), np.hanning(11) / np.hanning(11).sum(), "valid")[:NF]
 statis = np.zeros(NF); kilat = np.zeros(NF)
 EV = {"onair": LIN.get("onair", 0), "dering": [], "jamjalan": None, "jamgetar": None}
 for E in LIN.get("sfx", []):
@@ -457,7 +461,7 @@ FONTS = (f"@font-face{{font-family:P;src:url({F(_font('Poppins-Bold.ttf'))})}}"
 if CAP and CAP[0]["a"] < .4:
     CAP[0]["a"] = -.15; CAP[0]["w"][0] = min(CAP[0]["w"][0], -.06)   # a < 0: kotak sudah penuh terlihat di frame 0
     if LIN.get("hook_penuh") or DNA_SUB: CAP[0]["w"] = [min(x, -.06) for x in CAP[0]["w"]]   # M2-09: seluruh potongan kalimat pertama terbaca sejak frame 0
-DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg],
+DATA = json.dumps({"seg": seg_adegan, "cap": CAP, "mulut": mulut, "ev": EV, "dur": DUR, "teg": [round(float(x), 3) for x in teg], "tegv": [round(float(x), 3) for x in teg_v],
                    "statis": [round(float(x), 3) for x in statis], "kilat": [round(float(x), 3) for x in kilat],
                    "label": LIN.get("label", ""), "tglcap": LIN.get("tanggal_cap", ""), "teks": LIN.get("teks", {}), "sampul": LIN.get("sampul", {"adegan": "jam", "teks": ""}),
                    "label_mulai": LIN.get("label_mulai", 0), "judul_awal": LIN.get("judul_awal", {}), "gaya_sub": LIN.get("gaya_sub", ""),
