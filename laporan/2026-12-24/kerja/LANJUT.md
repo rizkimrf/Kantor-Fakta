@@ -1,6 +1,13 @@
 # PERINTAH BOS 24 Des 02.09 (dikerjakan mulai 05.00, SEBELUM langkah render di bawah)
 "riset ulang lagi secara detail dan mendalam semua aspek, langkah langkah apa kekurangan kita sehingga konten kita masih stuck di 1.2-1.3 [ribu] views saja di youtube, temukan sampai akar masalahnya baru perbaiki konten kita yang belum terupload"
 **Urutan: (A) akar masalah → (B) tulis putusan → (C) baru perbaiki K04–K07 dan konten lama yang belum terunggah (M2-06 dst.) → (D) render, QC, Kantor Visual.** ElevenLabs hanya sesuai A2 butir 5. Jangan mengulang isi `laporan/2026-12-23/evaluasi-penonton-pergi.md`; mulai dari yang BELUM diuji.
+## ATURAN LIMIT (Bos 24 Des 02.13)
+"kalo di jam 10.00 nanti mendekati limit lagi langsung jadwalkan lagi riset otomatisnya di jam 15.05"
+- Lanjutan 15.05 WITA SUDAH dijadwalkan sebagai cadangan (limit bisa habis mendadak sebelum sempat menjadwalkan). Bila semua selesai lebih awal, batalkan jadwal itu.
+- **Simpan setiap tahap:** begitu satu bagian selesai (data, bedah pesaing, bedah naskah, naskah baru, tiap render), tulis hasilnya ke `laporan/2026-12-24/`, isi "Catatan kemajuan" di bawah, commit & push. Jangan menumpuk hasil hanya di chat atau /tmp.
+- Sekitar 10.00: rapikan, push, lalu lanjut hanya bila masih ada limit.
+**Catatan kemajuan:** (kosong; isi: jam · yang selesai · yang berikutnya)
+
 ## A. Dugaan yang harus dibuktikan atau digugurkan dengan data (tulis tabel: dugaan · bukti · putusan)
 1. **Mentok di gelombang uji pertama.** Hampir semua video, fakta maupun horor, berhenti di 1,2–1,8 rb. Cek `data/snapshot_youtube.csv`: berapa jam sampai mendatar, berapa ukuran gelombang pertama. Bandingkan 4 yang tembus (Eskalator 27,2 rb · Layar mati 4,0 rb · Jari keriput 3,9 rb · Barkod 2,9 rb) dengan sisanya: tetap menonton, sisa 5→10, rata-rata ditonton, bingkai pertama, topik.
 2. **Salah penonton karena ganti niche.** Channel ini channel fakta sampai 5 Des. Bila YouTube masih menguji video horor ke penonton lama, mereka menggeser. Uji: video yang sama di YouTube vs Instagram vs TikTok (P1: IG 2,4 rb, YT 1,4 rb); tren sebelum/sesudah 8 Des; Studio → Penonton ("channel/video lain yang ditonton penonton Anda"). Bila terbukti: timbang channel baru khusus horor (keputusan Bos).
