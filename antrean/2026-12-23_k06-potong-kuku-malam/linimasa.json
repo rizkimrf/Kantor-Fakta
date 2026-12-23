@@ -41,13 +41,15 @@
    "gerak": "dorong",
    "tegang": 0.3,
    "tr": 0,
+   "sub_y": 330,
    "ancaman": "dari kolong kasur gelap, tangan pucat berkuku hitam panjang terulur ke potongan kuku di lantai; dua mata menyala di belakangnya",
    "potong": [
     {
      "kata": 5,
      "adegan": "k06_hookdekat",
      "gerak": "tajam",
-     "tr": 0
+     "tr": 0,
+     "sub_y": 330
     }
    ]
   },
@@ -56,7 +58,15 @@
    "gerak": "diam",
    "tegang": 0.1,
    "tr": 0,
+   "sub_y": 260,
    "potong": [
+    {
+     "kata": 4,
+     "adegan": "k06_guntingdekat",
+     "gerak": "tajam",
+     "tr": 0,
+     "sub_y": 260
+    },
     {
      "kata": 7,
      "adegan": "k06_buang",
@@ -175,14 +185,15 @@
    "gerak": "tajam",
    "tegang": 1.0,
    "tr": 0,
-   "jeda": 0.9,
+   "jeda": 1.0,
    "potong": [
     {
      "kata": 5,
      "adegan": "k06_langit",
      "gerak": "diam",
      "tr": 0,
-     "geser": -0.3
+     "geser": -0.3,
+     "sub_y": 260
     }
    ]
   },
@@ -196,7 +207,8 @@
      "kata": 7,
      "adegan": "k06_tunjuk",
      "gerak": "dorong",
-     "tr": 0
+     "tr": 0,
+     "sub_y": 330
     }
    ]
   },
@@ -291,8 +303,8 @@
    "jenis": "jeda",
    "baris": 10,
    "kata": "awal",
-   "geser": -1.1,
-   "dur": 1.05,
+   "geser": -1.2,
+   "dur": 1.15,
    "sisa": 0.12
   },
   {
@@ -300,7 +312,8 @@
    "baris": 10,
    "kata": "awal",
    "geser": -0.05,
-   "lihat": 0
+   "lihat": 0,
+   "g": 0.78
   },
   {
    "jenis": "ketukan",

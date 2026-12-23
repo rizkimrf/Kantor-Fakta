@@ -104,7 +104,15 @@
    "adegan": "k07_mundur",
    "gerak": "diam",
    "tegang": 0.45,
-   "tr": 0
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k07_pantul",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
   },
   {
    "adegan": "k07_maju",
@@ -180,7 +188,7 @@
    "gerak": "tajam",
    "tegang": 1.0,
    "tr": 0,
-   "jeda": 0.9,
+   "jeda": 1.0,
    "sub_y": 250,
    "potong": [
     {
@@ -189,7 +197,14 @@
      "gerak": "diam",
      "tr": 0,
      "geser": -0.35,
-     "sub_y": 250
+     "sub_y": 330
+    },
+    {
+     "kata": 6,
+     "adegan": "k07_jaribahu",
+     "gerak": "tajam",
+     "tr": 0,
+     "sub_y": 330
     }
    ]
   },
@@ -289,8 +304,8 @@
    "jenis": "jeda",
    "baris": 11,
    "kata": "awal",
-   "geser": -1.1,
-   "dur": 1.05,
+   "geser": -1.2,
+   "dur": 1.15,
    "sisa": 0.12
   },
   {
@@ -298,7 +313,8 @@
    "baris": 11,
    "kata": "awal",
    "geser": -0.05,
-   "lihat": 0
+   "lihat": 0,
+   "g": 0.78
   },
   {
    "jenis": "ketukan",
