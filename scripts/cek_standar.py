@@ -5,6 +5,7 @@ naskah.json wajib punya "format_resep": "kamu-yang-bikin" (format A) atau "katan
 RADIO KENTONGAN (Bos 5 Des 2026): format horor "pendengar-terakhir" (fiksi bersambung), "telepon-masuk" (kiriman penonton),
 "belum-terjawab" (misteri nyata, tetap wajib tabel klaim). Aturan: .claude/skills/kentongan-inti/SKILL.md
 DNA 13 Des (Bos): format utama "satu-kasus" = Satu Malam, Satu Kasus (gerbang S1-S11, skill kentongan-inti §DNA 13 DES).
+STANDAR 24 DES: naskah.json "pembuka": "kejadian" = kejadian aneh di detik 0, latar paling cepat detik 12, 45-60 dtk (16/16 video horor kita bocor terbesar di detik 5-8 saat perkenalan). Wajib untuk semua kasus mulai K04 versi 2.
 Dokumen DNA: https://claude.ai/artifact/WdH2y5TbUav1JFmDsKUBUw
 """
 import json, re, sys, pathlib
@@ -31,7 +32,8 @@ FORMAT = {
     "telepon-masuk": {"kata": (120, 220), "nama": "TELEPON MASUK (kiriman penonton, DNA 13 Des)"},
     "belum-terjawab": {"kata": (120, 220), "nama": "BELUM TERJAWAB (misteri nyata, DNA 13 Des)"},
     # DNA 13 Des: bagian 70-90 dtk. Pemenang niche: Kelir Malam bagian 73-86 dtk; contoh Kasus 01 = 126 kata ±68 dtk
-    "satu-kasus": {"kata": (120, 220), "nama": "SATU MALAM, SATU KASUS (DNA 13 Des)"},
+    # 24 Des: pembuka "kejadian" 45-60 dtk = 90-130 kata (dulu 120-220)
+    "satu-kasus": {"kata": (90, 220), "nama": "SATU MALAM, SATU KASUS (DNA 13 Des)"},
 }
 # ---- DNA 13 Des (format satu-kasus) ----
 KASUS_CELAH_DTK = 10      # kata belokan / pergantian suara paling lambat tiap 10 dtk
@@ -39,6 +41,9 @@ KASUS_DURASI_MAKS = 90
 KASUS_TEMPO = (1.7, 2.6)  # kata/dtk video jadi (Ratih 2,0-2,4 + jeda & kartu tanpa suara)
 PANTANGAN = r"\b(jangan|pantang|pamali|tidak boleh|nggak boleh|gak boleh|ndak boleh|dilarang|kalau|kalo|satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh|sebelas|belas|puluh|ratus|ribu)\b|\d"
 MASA_LALU = r"\b(semalam|tadi|kemarin|(?<!cek )(?<!minum )(?<!tunggu )dulu|dahulu|biasanya|ceritanya|waktu itu|sejak|konon|suatu hari|suatu malam|pada suatu)\b"
+# 24 Des: kalimat latar/perkenalan yang tidak boleh terdengar sebelum detik 12 bila pembuka = "kejadian"
+LATAR_AWAL = r"\b(malam ini,|namanya|namaku|perkenalkan|tinggal (di|bersama|sendiri)|kerja (malam|di)|bekerja|di (sebuah|kota|desa|kampung|rumah cuma)|baru (pindah|dimakamkan|menikah)|umur\w*|sudah (setahun|sebulan|seminggu|lama)|suatu)\b"
+LATAR_MIN_DTK = 12
 POTRET = ("ratih", "dodi", "nek", "upik", "lebar", "lampustudio", "onairlampu", "putarsiar", "pemancar", "rencanasiar", "jam", "jam12", "jam14", "akhir")
 
 
@@ -61,7 +66,16 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
     K = n.get("kasus") or {}
     k1 = ks[0] if ks else ""
     bagian = int(K.get("bagian") or 1)
-    cek("S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)", re.search(PANTANGAN, k1.lower()) and len(kata(k1)) <= 12, f"\"{k1}\"")
+    kejadian = n.get("pembuka") == "kejadian"
+    if kejadian:
+        kp, ld = K.get("kejadian_pertama") or {}, K.get("latar_detik")
+        cek("S1 detik 0 = kejadian aneh, bukan larangan/perkenalan (<= 12 kata)", kp.get("apa") and float(kp.get("detik", 99)) <= 1 and len(kata(k1)) <= 12 and not re.match(r"(jangan|kalau|konon|katanya|malam ini)\b", k1.lower()), f"\"{k1}\"")
+        awal12 = " ".join(w[:int(LATAR_MIN_DTK * kpd)]).lower(); la = re.findall(LATAR_AWAL, awal12)
+        cek(f"S14 latar (siapa, di mana, kenapa) paling cepat detik {LATAR_MIN_DTK}", not la and (ld is None or float(ld) >= LATAR_MIN_DTK), f"latar_detik {ld}; kata latar di awal: {la[:3] or '-'}")
+        cek("S15 kalimat terakhir pernyataan yang bisa dikutip, bukan pertanyaan", ks and not ks[-1].strip().endswith("?"), f"\"{ks[-1] if ks else ''}\"")
+        cek("S16 emosi utama & calon penerima kiriman dicatat (kasus.emosi, kasus.dikirim_ke)", K.get("emosi") and K.get("dikirim_ke"), f"{K.get('emosi')} -> {K.get('dikirim_ke')}")
+    else:
+        cek("S1 kalimat 1 = pantangan atau keanehan berangka (<= 12 kata)", re.search(PANTANGAN, k1.lower()) and len(kata(k1)) <= 12, f"\"{k1}\"")
     # S2: 10 dtk pertama tanpa latar/masa lalu. Bagian 2 dst.: kalimat rekap pertama boleh ("Kemarin Salma memeluk ...")
     mulai = len(kata(k1)) if bagian > 1 else 0
     jendela = " ".join(w[mulai:int(10 * kpd)]).lower()
@@ -91,7 +105,8 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
     dur = durasi_nyata or (float(dtk[-1][1]) if rencana else total / kpd)
     dj = (K.get("detail_janggal") or {})
     pos = float(dj.get("detik", -1)) / dur if dur else -1
-    cek("S8 detail janggal tercatat di 35-65% durasi", dj.get("deskripsi") and .35 <= pos <= .65, f"detik {dj.get('detik')} = {pos:.0%} dari {dur:.0f} dtk")
+    lo8, hi8 = (.15, .75) if kejadian else (.35, .65)   # 24 Des: kebocoran terbesar di detik 5-10, jadi detail boleh ditanam lebih awal
+    cek(f"S8 detail janggal tercatat di {lo8:.0%}-{hi8:.0%} durasi", dj.get("deskripsi") and lo8 <= pos <= hi8, f"detik {dj.get('detik')} = {pos:.0%} dari {dur:.0f} dtk")
     it = [i for i, a in enumerate(adegan) if a.get("twist")]
     if not it:
         cek("S9 twist ditandai (adegan \"twist\": true)", False, "tidak ada adegan twist")

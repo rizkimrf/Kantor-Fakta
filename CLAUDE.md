@@ -69,6 +69,14 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 - **Nama tokoh video panjang harus khas & akrab Indonesia, tidak sama dengan channel lain** (Bos 15 Des 00.24): Kentongan Titir = Pak Imansyah, Bu Rusmini, Fadlan, Gang Purun.
 - **Minggu 14–18 Des: tanpa produksi**, fokus evaluasi konten (sesi 18.17 & laporan Senin tetap jalan) dan persiapan video panjang.
 
+## Keputusan Bos 24 Des 2026 (chat 00.08–00.37) — mengalahkan aturan lama yang bertentangan
+- **TANPA kredit ElevenLabs sampai Bos bilang lanjut.** "Perbaiki konten yang sudah ada dulu." Sesi 09.47 tidak membuat suara baru; cerita baru (*Asin*, *Kak, Silau*) menunggu perintah Bos.
+- **K04–K07 versi 2** (suara asli disusun ulang, gambar baru) menggantikan versi lama; persetujuan lama tidak berlaku, Bos menyetujui ulang. K04 versi lama sudah ditandai Bos terunggah di Instagram & Facebook (23 Des 18.41): jangan mengunggah cerita yang sama dua kali di sana.
+- **Standar cerita & gambar:** skill `kentongan-inti` §STANDAR 24 DES (kejadian aneh di detik 0, latar paling cepat detik 12, tanpa pertanyaan di akhir, hasil audit gambar).
+- **Monetisasi:** tiap konten wajib LULUS `scripts/cek_monetisasi.py` sebelum `menunggu_persetujuan`; aturan per platform di `panduan/kebijakan-monetisasi.md`.
+- **Strategi percepatan** `panduan/strategi-percepatan.md` diterapkan di semua tahap: emosi penonton, pendukung di luar video (`unggah.json.pendukung`), kalender, syarat "DNA terbukti".
+- **Iklan** hanya di Instagram & TikTok, hanya setelah DNA terbukti menurut syarat di strategi, dan tiap iklan disetujui Bos dulu.
+
 ## HEMAT KUOTA (Bos 30 Nov 2026) — tetap berlaku
 1. **Video panjang maksimal 1 per minggu**, hanya bila Bos menyetujui di `kantor/usulan` (mesin `scripts/rakit_panjang.py` dipakai ulang). Bila kuota menipis: Shorts tetap jalan, video panjang digeser & dilaporkan.
 2. **Cetakan Shorts tetap:** Kiki membuat SEKALI cetakan horor `studio-aset/cetakan-horor/` (set studio, warung Nek Ijah, ruang telepon, efek statis & kedip lampu, logo suara kentongan, outro ON AIR) dari Shorts pertama yang lulus, lalu dipakai ulang. Dilarang menulis ulang mesin dari nol. Perbaikan kemulusan maks 2 putaran per video.
