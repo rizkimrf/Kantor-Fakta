@@ -1120,6 +1120,7 @@ function gambarAdegan(s,t,op){
  // 14 Des (bedah visual): gaya_visual 'noir' = kasus dingin & gelap; bidikan bertanda hangat (studio penutup) tetap warna asli
  if(D.gaya_visual=='noir'){const pembuka=s.a<=.01&&D.sampul&&D.sampul.gaya=='dna';   // 14 Des (riset sampul): bidikan pembuka = cahaya sampul (janji sampul di frame 0); noir sedikit diterangkan supaya tidak keruh di HP
   const S=D.sampul||{};el.style.filter=s.hangat?'':pembuka?`saturate(${S.saturasi??.9}) contrast(${S.kontras??1.12}) brightness(${Math.min(1.45,S.terang??1.3)})`:'saturate(.6) contrast(1.15) brightness(.93)'}
+ if(s.p&&!s._p){Object.assign(s,s.p);s._p=1}   // 24 Des: parameter adegan dari linimasa ("p")
  const NR=window.NOIR&&NOIR[s.n]; if(NR&&!window._sampul)el.style.filter='';   // 19 Des: adegan noir.js sudah di-grade sendiri
  const lt=t-s.a, u=cl(lt/Math.max(.1,s.b-s.a)), M=nilai(D.mulut,t)||{s:null,v:0}, teg=nilai(D.teg,t)||0;
  // tokoh: mulut, kedip, ekspresi dari linimasa

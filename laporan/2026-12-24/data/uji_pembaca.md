@@ -11,3 +11,11 @@ Batas: ini pembaca AI, bukan penonton asli. Dipakai untuk mencari kalimat yang m
 | K07 Cermin | lama | 7 · 6 · 7 · 7 · 5 · 6 | kalimat 6 | tidak | "tiba-tiba mundur waktu, kukira video lain" |
 | K07 Cermin | baru | 8 · 8 · 7 · 5 · 5 · 6 | kalimat 5 | ya (bingung) | sama: loncat waktu; "lagi" membingungkan → ditulis ulang berurutan |
 Rata-rata kalimat 1: lama 6,75 → baru 7,75. Rata-rata akhir: lama 6,25 → baru 7,25 (K04 & K05 8,5).
+
+## Putaran 2 (06.00): naskah K04, K06, K07 sesudah diperbaiki, pembaca B
+| Cerita | niat lanjut 1 · 2 · 3 · 4 · 6 · akhir | berhenti | putar ulang | komentar yang akan ditulis |
+|---|---|---|---|---|
+| K04 | 8 · 7 · 8 · 9 · 9 · **9** | habis | ya | "Kecuali malam ini??? KAK ANGKAT JEMURANNYA." |
+| K06 | 7 · 8 · 9 · 8 · 9 · **9** | habis | ya, "nyambung mulus ke awal" | "JARIMU?? aku tidur ngepal malam ini." |
+| K07 | 8 · 8 · 8 · 7 · 7 · 7 | habis | tidak | "Cermin kamarku langsung kututupin handuk." |
+Sesudah putaran 2: K04 kalimat 2 dipendekkan; K07 kalimat 8 ("kata mutiara, memotong tegang") diganti sebab-akibat "Kain itu supaya dia tidak keluar. Dan aku… membukanya."

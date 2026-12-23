@@ -89,7 +89,16 @@ for b, L in zip(baris, LIN["baris"]):
 # ---------- 2. linimasa ----------
 seg_adegan = []      # (t, adegan, eks, gerak, tr)
 def ganti(t, A):
-    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat")), "sub_y": A.get("sub_y", 0)})
+    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat")), "sub_y": A.get("sub_y", 0), **({"p": dict(A["p"])} if A.get("p") else {})})
+def isi_p(b):
+    """24 Des (naskah v3): "p" di baris/potong = parameter adegan. "k:5" = saat kata ke-5 baris ini diucapkan, "k:5:-.2" = 0,2 dtk sebelumnya (detik dihitung dari awal bidikan)."""
+    s = seg_adegan[-1]
+    def ubah(v):
+        if isinstance(v, list): return [ubah(q) for q in v]
+        if isinstance(v, str) and v.startswith("k:"):
+            q = v.split(":"); return round(b["mulai"] + b["kw"][int(q[1])][0] + (float(q[2]) if len(q) > 2 else 0) - s["a"], 3)
+        return v
+    if "p" in s: s["p"] = {k: ubah(v) for k, v in s["p"].items()}
 t = LIN.get("mulai", .05)
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     for S in L.get("sisip", []):                                  # gambar benda tanpa suara sebelum baris
@@ -97,11 +106,11 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     t += L.get("jeda", LIN.get("jeda", .1))
     b["t0"] = t; b["mulai"] = t + b["lead"]; b["t1"] = t + b["dur"]
     A = dict(L); A.setdefault("eks", {}); A["eks"] = {**A["eks"]}
-    if not L.get("lanjut"): ganti(b["t0"] - .05 if k else 0, A)
+    if not L.get("lanjut"): ganti(b["t0"] - .05 if k else 0, A); isi_p(b)
     for P in L.get("potong", []):                                 # pindah ke benda tepat saat kata itu diucapkan
         # 14 Des: bawaan potong per video (DNA: potong keras tr 0 tepat di kata itu) — linimasa "potong_tr" / "potong_gerak"
         PD = {k: LIN[k2] for k, k2 in (("tr", "potong_tr"), ("gerak", "potong_gerak")) if k2 in LIN}
-        ganti(b["mulai"] + b["kw"][P["kata"]][0] - .12 + P.get("geser", 0), {**PD, **P})
+        ganti(b["mulai"] + b["kw"][P["kata"]][0] - .12 + P.get("geser", 0), {**PD, **P}); isi_p(b)
     t = b["t1"]
 t_akhir_suara = t
 for S in LIN.get("penutup", []):
@@ -239,7 +248,7 @@ for c, d in zip(CAP, CAP[1:]): c["b"] = min(c["b"], d["a"] - .02)
 # ---------- 5. audio: suara + suasana + SFX mencekam ----------
 sys.path.insert(0, str(R)); from scripts.suasana import Suasana
 PLAYLIST = json.loads((FOLDER / "status.json").read_text()).get("playlist", "pendengar-terakhir")
-sua = Suasana(DUR + .5, PLAYLIST, seed=LIN.get("seed", 21))
+sua = Suasana(DUR + .5, PLAYLIST, seed=LIN.get("seed", 21), ubah=LIN.get("latar"))   # 24 Des: "latar" di linimasa menimpa lapisan (mis. {"hujan": -25, "jangkrik": null})
 N = sua.N; tt = np.arange(N) / SR; rng = np.random.default_rng(5)
 def bp(x, lo, hi): b_, a_ = sg.butter(2, [lo / (SR / 2), hi / (SR / 2)], "band"); return sg.lfilter(b_, a_, x)
 def lp(x, f): b_, a_ = sg.butter(2, f / (SR / 2)); return sg.lfilter(b_, a_, x)

@@ -40,9 +40,9 @@ def db(x): return 10 ** (x / 20)
 
 
 class Suasana:
-    def __init__(self, durasi, playlist="pendengar-terakhir", seed=7):
+    def __init__(self, durasi, playlist="pendengar-terakhir", seed=7, ubah=None):
         self.N = int(durasi * SR); self.t = np.arange(self.N) / SR
-        self.p = PRESET[playlist]; self.r = np.random.default_rng(seed)
+        self.p = {**PRESET[playlist], **(ubah or {})}; self.r = np.random.default_rng(seed)
         self.latar = np.zeros((self.N, 2)); self.fx = np.zeros((self.N, 2)); self.vo = np.zeros((self.N, 2))
         self.redam = np.ones(self.N)
         self._bangun_latar()
