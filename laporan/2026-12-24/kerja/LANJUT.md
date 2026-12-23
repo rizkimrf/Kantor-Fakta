@@ -7,7 +7,13 @@
 - **Simpan setiap tahap:** begitu satu bagian selesai (data, bedah pesaing, bedah naskah, naskah baru, tiap render), tulis hasilnya ke `laporan/2026-12-24/`, isi "Catatan kemajuan" di bawah, commit & push. Jangan menumpuk hasil hanya di chat atau /tmp.
 - Sekitar 10.00: rapikan, push, lalu lanjut hanya bila masih ada limit.
 - **Urutan & tenggat (Bos 02.14: "kemudian baru lanjut perbaiki kontennya, agar bisa kejar tayang di jam 19.00/20.00")** — mengalahkan urutan di pesan pengingat 15.05: riset dulu, BARU perbaiki. Bila riset belum tuntas saat 15.05: selesaikan paling lambat 16.30 dengan bukti yang ada, lalu K04 (naskah → suara → render → QC). K04 masuk Kantor Visual paling lambat 18.30 supaya Bos sempat menonton dan menyetujui; tayang 19.00–20.00. K05–K07 sesudahnya.
-**Catatan kemajuan:** (kosong; isi: jam · yang selesai · yang berikutnya)
+**Catatan kemajuan:**
+- **05.25 (selesai: data sendiri + riset web; berikutnya: bedah naskah K04–K07 → naskah v3).** Temuan sementara, angka di `data/pintu_vs_kalimat.txt`:
+  1. ±1,2–1,3 rb = jatah tayang gelombang pertama, bukan ukuran mutu. P1 1.429 · P2 1.276 · P3 1.385 jatuh di kotak yang sama. Median 41 video tanpa iklan = 1.385; hanya 5 yang lewat ±1.900.
+  2. Dari 100 orang yang ditunjukkan video horor: 58 geser di pintu, 13 lagi hilang sebelum detik 10 (fakta: 34 dan 10). Memperbaiki PINTU menaikkan yang tersisa di dtk 10 dari 29 → 44; memperbaiki bocor detik 5–10 hanya 29 → 36. **Putusan 23 Des (bocor detik 5–8 sebagai masalah utama) kurang tepat: pintu dua kali lebih besar.**
+  3. Yang membedakan pintu = KALIMAT PERTAMA, bukan gaya gambar: benda biasa + hal mustahil tanpa nama 58,0% (50–77) · larangan/pamali 51,2% · suasana dulu 41,0% · memakai nama tokoh asing 38,5% (27–48). Selisih 18 poin, uji acak p=0,0006 (kategori dibuat sesudah melihat angka → harus diuji lagi lewat K04–K07).
+  4. Noir (P1 51,2%) tidak lebih baik dari kartun (rata-rata ±50%) → gambar bukan akar masalah.
+- **Kunci API:** sesi chat ini TIDAK punya kunci ElevenLabs/YouTube; hanya sesi 09.47/18.17 yang punya. Rekaman suara K04–K07 v3 (izin Bos 24 Des 02.12, maks 2.000 kredit) + tarik data YouTube dititipkan ke sesi 09.47 lewat `laporan/harian.md`.
 
 ## A. Dugaan yang harus dibuktikan atau digugurkan dengan data (tulis tabel: dugaan · bukti · putusan)
 1. **Mentok di gelombang uji pertama.** Hampir semua video, fakta maupun horor, berhenti di 1,2–1,8 rb. Cek `data/snapshot_youtube.csv`: berapa jam sampai mendatar, berapa ukuran gelombang pertama. Bandingkan 4 yang tembus (Eskalator 27,2 rb · Layar mati 4,0 rb · Jari keriput 3,9 rb · Barkod 2,9 rb) dengan sisanya: tetap menonton, sisa 5→10, rata-rata ditonton, bingkai pertama, topik.
