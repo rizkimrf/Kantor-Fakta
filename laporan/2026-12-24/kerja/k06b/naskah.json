@@ -1,0 +1,150 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 2,
+ "judul": "Kuku yang ia buang, kembali lagi ke bantalnya",
+ "latar": "Kamar tidur kecil di Kota Bandung, malam: kasur, bantal, kolong kasur, langit-langit gelap",
+ "kasus": {
+  "nomor": 6,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Potong Kuku Malam Hari",
+  "tempat": "Rumah (fiktif) di Bandung, Jawa Barat",
+  "pantangan": "Pamali memotong kuku pada malam hari (dikenal di Jawa dan Sunda; dipercaya memperpendek usia / mendatangkan sial). Versi \"kukunya dikembalikan makhluk\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Popbela, \"Mitos Potong Kuku Malam Hari\" (menyebut kepercayaan Jawa dan Sunda) https://www.popbela.com/relationship/single/mitos-potong-kuku-malam-hari-00-925lr-w4bzwt",
+   "merdeka.com Jabar, \"Mitos Potong Kuku Malam Hari, Disebut Bisa Memperpendek Usia\" https://www.merdeka.com/jabar/read/8152963/mitos-potong-kuku-malam-hari-disebut-bisa-memperpendek-usia",
+   "GNFI, \"Mitos Larangan Potong Kuku saat Malam Hari\" https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-larangan-potong-kuku-saat-malam-hari-dari-mendatangkan-musibah-hingga-alasan-keselamatan"
+  ],
+  "makhluk": "Tanpa nama; rambut sangat panjang, lengan & jari terlalu panjang, kuku hitam panjang; mula-mula di kolong kasur, lalu menggantung di langit-langit.",
+  "pemicu_komentar": [
+   "Pamali potong kuku versi daerah penonton",
+   "Kenapa kukunya dikembalikan",
+   "Kuku kesebelas milik siapa",
+   "Dilema: potong kukunya atau lari",
+   "Kapan makhluk itu pindah dari kolong ke atas"
+  ],
+  "detail_janggal": {
+   "detik": 19.9,
+   "deskripsi": "Saat Sari menghitung kuku: rambut hitam sangat panjang menjuntai dari langit-langit di atas kasur; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 15.8,
+    "deskripsi": "Saat \"Seperti ada yang menyusun\": bayangan jari panjang di atas deretan kuku; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Baru mau tidur... ada yang jatuh di bantalnya."
+  },
+  "latar_detik": null,
+  "emosi": "geli dan ngeri pada kebiasaan sendiri",
+  "dikirim_ke": "orang rumah yang suka potong kuku malam"
+ },
+ "catatan": "Versi 2, 24 Des 2026 (perintah Bos 00.08: perbaiki tanpa kredit ElevenLabs): suara asli dipotong & disusun ulang, kejadian aneh di detik 0, gambar baru, tanpa pertanyaan di akhir, gambar akhir menyambung ke gambar pertama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3.9
+   ],
+   "narasi": "Baru mau tidur... ada yang jatuh di bantalnya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a pale hand with long nails puts a nail clipping on the pillow beside a sleeping woman",
+   "pembicara": "ratih",
+   "teks_layar": "KUKUNYA KEMBALI LAGI"
+  },
+  {
+   "dtk": [
+    3.9,
+    8.8
+   ],
+   "narasi": "Satu potong kuku. Kukunya sendiri... yang tadi ia buang.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the clipping on the sheet; her frozen profile; she throws it away",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.8,
+    14.3
+   ],
+   "narasi": "Sari membuangnya lagi. Tidak lama... dua potong kembali, lalu tiga.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she throws it under the bed again; two, then three come back",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.3,
+    18.9
+   ],
+   "narasi": "Semuanya berjajar rapi di samping tangannya. Seperti ada yang menyusun.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, clippings in a neat row beside her hand; the shadow of long fingers moves the last one (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.9,
+    24.4
+   ],
+   "narasi": "Sari menghitung. Sepuluh jari, sepuluh kuku. Semuanya sudah kembali.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, wide bedroom, very long hair hangs from the ceiling (never mentioned); ten clippings",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.4,
+    29.2
+   ],
+   "narasi": "Lalu jatuh satu lagi. Yang kesebelas... panjang, dan hitam.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, an eleventh one falls: long and black",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.2,
+    34.0
+   ],
+   "narasi": "Itu bukan kuku Sari. Pelan-pelan, ia mengintip ke kolong kasur.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, her profile; the view goes down to the gap under the bed",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    34.0,
+    37.8
+   ],
+   "narasi": "Kolongnya kosong. Tidak ada siapa-siapa.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the gap is empty, a phone light sweeps",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    37.8,
+    41.3
+   ],
+   "narasi": "Karena yang punya kuku itu... ada di atasnya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then an upside-down pale human face drops from above; the figure hangs over her",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    41.3,
+    48.0
+   ],
+   "narasi": "Ia sudah mengembalikan kuku Sari. Sekarang gantian... ia minta kuku panjangnya dipotong.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a long pale hand opens in front of her, then pushes the nail clipper forward",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    48.0,
+    52.9
+   ],
+   "narasi": "Jangan potong kuku malam hari... nanti ada yang mengembalikannya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a nail being cut; the same pillow and hand as the first frame",
+   "pembicara": "ratih"
+  }
+ ],
+ "pembuka": "kejadian"
+}

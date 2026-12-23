@@ -1,0 +1,291 @@
+{
+ "label": "101,3 • KASUS 04 • BANJARMASIN",
+ "judul_awal": {
+  "teks": "DASTERNYA|*PINDAH SENDIRI*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 3.5,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 41,
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "k04_dekat",
+  "teks": "DASTERNYA|*PINDAH SENDIRI*",
+  "kamera": {
+   "z": 1.15,
+   "x": 0,
+   "y": 0
+  },
+  "sorot": [
+   540,
+   760,
+   300,
+   0.2
+  ],
+  "terang": 1.5,
+  "y": 1000,
+  "kontras": 1.1,
+  "vinyet": 0
+ },
+ "penutup": [
+  {
+   "adegan": "k04_goyang",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.3
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k04_goyang",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k04b_intip",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "ancaman": "daster tergantung di jemuran malam, bergoyang sendiri tanpa angin",
+   "jeda": 0.05
+  },
+  {
+   "adegan": "k04_kedip",
+   "gerak": "diam",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k04b_dekat",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04b_kunci",
+   "gerak": "diam",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k04b_gelap",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k04b_kosong",
+   "gerak": "diam",
+   "tegang": 0.55,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k04_jepit",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04b_bayi",
+   "gerak": "diam",
+   "tegang": 0.1,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k04b_telepon",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04_lorong",
+   "gerak": "diam",
+   "tegang": 0.65,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k04_celah",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04b_lari",
+   "gerak": "diam",
+   "tegang": 0.75,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k04_berdiri",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04_lengan",
+   "gerak": "geser",
+   "tegang": 0.8,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k04_kaki",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 265
+    },
+    {
+     "kata": 6,
+     "adegan": "k04_naik",
+     "gerak": "diam",
+     "tr": 0,
+     "geser": 0.45,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k04b_wajah",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.9,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k04_menoleh",
+     "gerak": "dorong",
+     "tr": 0,
+     "geser": -0.2
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k04_kepala",
+   "gerak": "dorong",
+   "tegang": 0.85,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k04b_beku",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "kata": 7,
+     "adegan": "k04_twist",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k04_jemuran",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "ancaman": "di halaman gelap, daster di jemuran terisi; di atas kerahnya kepala berambut sangat panjang, mata pucat menyala, menoleh miring",
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k04_goyang",
+     "gerak": "dorong",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "kunci",
+   "baris": 2,
+   "kata": 1
+  },
+  {
+   "jenis": "detak",
+   "baris": 3,
+   "kata": 0,
+   "n": 5,
+   "jarak": 0.62,
+   "serang": 0.03
+  },
+  {
+   "jenis": "lagu",
+   "baris": 5,
+   "kata": 3,
+   "dur": 4.0,
+   "g": 0.8,
+   "pan": 0.4
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": "awal",
+   "dur": 1.4,
+   "pan": -0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  }
+ ],
+ "susun_ulang": {
+  "tanggal": "2026-12-24",
+  "dari_baris": [
+   3,
+   4,
+   5,
+   6,
+   2,
+   7,
+   8,
+   9,
+   10,
+   11,
+   0
+  ],
+  "catatan": "tanpa suara baru (0 kredit ElevenLabs)"
+ }
+}

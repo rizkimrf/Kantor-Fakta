@@ -1,0 +1,300 @@
+{
+ "label": "101,3 • KASUS 06 • BANDUNG",
+ "judul_awal": {
+  "teks": "KUKUNYA|*KEMBALI LAGI*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 3.5,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 61,
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "k06b_sampul",
+  "teks": "KUKUNYA|*KEMBALI LAGI*",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": 0
+  },
+  "sorot": [
+   380,
+   760,
+   330,
+   0.25
+  ],
+  "terang": 1.6,
+  "y": 1240,
+  "kontras": 1.2,
+  "vinyet": 0,
+  "ukuran": 126
+ },
+ "penutup": [
+  {
+   "adegan": "k06b_tutupan",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k06b_hook",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "jeda": 0.05,
+   "sub_y": 265,
+   "ancaman": "tangan pucat berkuku panjang di samping kepala perempuan yang tidur, menaruh potongan kuku di bantalnya"
+  },
+  {
+   "adegan": "k06_satu",
+   "gerak": "dorong",
+   "tegang": 0.3,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k06_beku",
+     "gerak": "tajam",
+     "tr": 0
+    },
+    {
+     "kata": 5,
+     "adegan": "k06_buang",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k06_buanglagi",
+   "gerak": "diam",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k06_tiga",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k06_jajar",
+   "gerak": "geser",
+   "tegang": 0.45,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k06b_susun",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "sub_y": 260
+  },
+  {
+   "adegan": "k06b_hitung",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k06_sepuluh",
+     "gerak": "geser",
+     "tr": 0
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k06_hitam",
+   "gerak": "tajam",
+   "tegang": 0.6,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k06_hitamdekat",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 200
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k06_bukan",
+   "gerak": "guncang",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k06_intip",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 260
+    }
+   ],
+   "sub_y": 260
+  },
+  {
+   "adegan": "k06_kosong",
+   "gerak": "dorong",
+   "tegang": 0.75,
+   "tr": 0,
+   "sub_y": 260
+  },
+  {
+   "adegan": "k06b_wajah",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.9,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k06b_langit",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k06_gantian",
+   "gerak": "diam",
+   "tegang": 0.85,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k06_tunjuk",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 260
+  },
+  {
+   "adegan": "k06_gunting",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "sub_y": 265,
+   "ancaman": "dari kolong kasur gelap, tangan pucat berkuku hitam panjang terulur ke potongan kuku di lantai; dua mata menyala di belakangnya",
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k06b_tutupan",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "jarum",
+   "baris": 0,
+   "kata": 3,
+   "dur": 1,
+   "g": 0.7
+  },
+  {
+   "jenis": "jarum",
+   "baris": 2,
+   "kata": 8,
+   "dur": 1,
+   "g": 0.7
+  },
+  {
+   "jenis": "detak",
+   "baris": 4,
+   "kata": 0,
+   "n": 5,
+   "jarak": 0.62,
+   "serang": 0.03
+  },
+  {
+   "jenis": "menit",
+   "baris": 5,
+   "kata": 0,
+   "geser": 0.25,
+   "g": 0.8
+  },
+  {
+   "jenis": "derit",
+   "baris": 6,
+   "kata": 5,
+   "g": 0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": "awal",
+   "dur": 1.4,
+   "pan": -0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 9,
+   "kata": 5,
+   "dur": 1.8,
+   "pan": 0.5
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0,
+   "g": 0.78
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  }
+ ],
+ "susun_ulang": {
+  "tanggal": "2026-12-24",
+  "dari_baris": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   0
+  ],
+  "catatan": "tanpa suara baru (0 kredit ElevenLabs)"
+ }
+}

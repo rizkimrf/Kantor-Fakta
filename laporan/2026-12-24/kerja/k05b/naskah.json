@@ -1,0 +1,158 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 2,
+ "judul": "Dipanggil dari dapur, padahal Ibu tidur di sebelahnya",
+ "latar": "Rumah kecil di kampung Kota Yogyakarta: kamar tidur, lorong, dapur gelap, jam dua malam",
+ "kasus": {
+  "nomor": 5,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Dipanggil Sekali, Jangan Jawab",
+  "tempat": "Rumah (fiktif) di Yogyakarta",
+  "pantangan": "Pesan orang tua: jangan menjawab bila namamu dipanggil tengah malam, karena yang memanggil belum tentu manusia. Versi \"meniru suara anak supaya Ibu menjawab\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Threads @febyindrawan323: \"Jangan pernah menjawab kalau ada yang memanggil namamu saat terbangun tengah malam...\" (pesan nenek; cerita tutur, bukan catatan adat) https://www.threads.com/@febyindrawan323/post/Dak_UVjkuC3/",
+   "Lemah: hanya 1 sumber cerita tutur dan tidak khusus Yogyakarta; naskah tidak mengklaim ini adat Yogyakarta"
+  ],
+  "makhluk": "Tanpa nama; sosok terlalu tinggi berbaju rumah seperti Ibu, leher tertekuk, rambut sangat panjang menutup wajah, mata titik pucat; meniru suara orang rumah.",
+  "pemicu_komentar": [
+   "Pengalaman dipanggil suara orang rumah",
+   "Kenapa suaranya berganti jadi suara Bayu",
+   "Pesan nenek versi daerah penonton",
+   "Dilema: bangunkan Ibu atau pura-pura tidur",
+   "Apakah Ibu salah karena menjawab"
+  ],
+  "detail_janggal": {
+   "detik": 15.0,
+   "deskripsi": "Saat \"Lama... tidak ada suara\": Ibu yang tidur di belakang Bayu membuka mata sebentar; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 9.7,
+    "deskripsi": "Saat \"Yang menjawab... akan didatangi\": tangan pucat merayap di dinding dapur; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Dari dapur yang gelap, suara Ibu memanggil: Bayu."
+  },
+  "latar_detik": null,
+  "emosi": "rasa aman yang dicuri (suara Ibu sendiri)",
+  "dikirim_ke": "kakak, adik, atau teman sekamar"
+ },
+ "catatan": "Versi 2, 24 Des 2026 (perintah Bos 00.08: perbaiki tanpa kredit ElevenLabs): suara asli dipotong & disusun ulang, kejadian aneh di detik 0, gambar baru, tanpa pertanyaan di akhir, gambar akhir menyambung ke gambar pertama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.5
+   ],
+   "narasi": "Dari dapur yang gelap, suara Ibu memanggil: Bayu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, dark kitchen doorway, a figure like Mother whose neck bends too far; the boy sits up",
+   "pembicara": "ratih",
+   "teks_layar": "ITU BUKAN SUARA IBU"
+  },
+  {
+   "dtk": [
+    4.5,
+    8.2
+   ],
+   "narasi": "Padahal Ibu... sedang tidur di sebelahnya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, Mother asleep right beside him",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.2,
+    14.0
+   ],
+   "narasi": "Kata Nenek, jangan pernah dijawab. Yang menjawab... akan didatangi.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, grandmother's warning; a pale hand crawls on the kitchen wall (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.0,
+    18.9
+   ],
+   "narasi": "Bayu menutup mulutnya rapat-rapat. Lama... tidak ada suara.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the boy covers his mouth; behind him Mother's eyes open for a moment (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.9,
+    24.6
+   ],
+   "narasi": "Lalu kursi di dapur bergeser sendiri. Ada langkah kaki... menuju kamar mereka.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a kitchen chair slides by itself; bare feet walk down the hallway",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.6,
+    27.9
+   ],
+   "narasi": "Langkahnya berhenti tepat di depan pintu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, feet stop in the gap under the bedroom door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.9,
+    32.8
+   ],
+   "narasi": "Suara itu memanggil lagi. Tapi kali ini... bukan dengan suara Ibu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the door from inside; the boy's wide eye",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.8,
+    36.2
+   ],
+   "narasi": "Itu suara Bayu sendiri. Memanggil Ibu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the boy alone in the dark; he hears his own voice",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    36.2,
+    40.6
+   ],
+   "narasi": "Dan Ibu, yang setengah tidur... menjawab.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, Mother, half asleep, answers",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.6,
+    45.9
+   ],
+   "narasi": "Pintu kamar terbuka. Sesuatu yang sangat tinggi... menunduk masuk.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then the door opens on a body taller than the frame; the head comes down",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    45.9,
+    52.8
+   ],
+   "narasi": "Ia meniru suara Bayu, supaya Ibu menjawab. Sekarang... ia datang untuk Ibu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the copied voice; long shadow over sleeping Mother",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    52.8,
+    58.8
+   ],
+   "narasi": "Jangan jawab kalau Ibu memanggilmu sekali tengah malam... itu bukan Ibu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the same figure in the kitchen doorway as the first frame",
+   "pembicara": "ratih"
+  }
+ ],
+ "pembuka": "kejadian"
+}

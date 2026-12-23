@@ -1,0 +1,159 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 2,
+ "judul": "Ia melambai ke cermin, pantulannya diam saja",
+ "latar": "Rumah keluarga di Kota Medan, malam setelah pemakaman Nenek: kamar Nenek dengan cermin besar tertutup kain putih",
+ "kasus": {
+  "nomor": 7,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Cermin Ditutup Kain",
+  "tempat": "Rumah (fiktif) di Medan, Sumatra Utara",
+  "pantangan": "Kebiasaan menutup cermin dengan kain saat ada yang meninggal di rumah (dikenal di masyarakat Melayu dan ditanyakan juga oleh warganet Indonesia). Versi \"pantulannya keluar\" = rekaan tim.",
+  "sumber_pantangan": [
+   "says.com, \"Amalan Tutup Cermin Ketika Orang Meninggal Dunia, Perlu Ke Dalam Islam?\" (Malaysia; menyebutnya amalan biasa masyarakat Melayu) https://says.com/my/seismik/amalan-tutup-cermin-ketika-orang-meninggal-dunia-perlu-ke-dalam-islam",
+   "Threads @uki_1801, \"Kenapa ya saat ada yg meninggal cermin2 di tutup kain?\" (cerita warganet, lemah) https://www.threads.com/@uki_1801/post/DEToRLhym4a",
+   "Tidak ditemukan sumber yang khusus Medan; naskah tidak mengklaim ini adat Medan/Batak/Melayu Deli"
+  ],
+  "makhluk": "Pantulan Tia sendiri: baju & rambut sama, tetapi tidak ikut bergerak, tersenyum saat Tia menangis, lalu keluar dari cermin.",
+  "pemicu_komentar": [
+   "Kebiasaan menutup cermin di daerah penonton",
+   "Kapan pantulan itu keluar",
+   "Kenapa pantulannya tersenyum",
+   "Dilema: menoleh atau lari",
+   "Salah Tia atau salah kakaknya"
+  ],
+  "detail_janggal": {
+   "detik": 16.5,
+   "deskripsi": "Saat cermin ditutup lagi: ujung jari pucat mencengkeram bingkai bawah cermin di bawah tepi kain; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 46.0,
+    "deskripsi": "Gambar terakhir: yang melambai di luar cermin bukan Tia lagi; Tia terkurung di dalam kaca dan menangis. Tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Tia melambaikan tangan... pantulannya diam saja."
+  },
+  "latar_detik": 18.1,
+  "emosi": "penasaran yang ingin diperdebatkan (yang asli yang mana)",
+  "dikirim_ke": "teman menonton, untuk menebak bareng"
+ },
+ "catatan": "Versi 2, 24 Des 2026 (perintah Bos 00.08: perbaiki tanpa kredit ElevenLabs): suara asli dipotong & disusun ulang, kejadian aneh di detik 0, gambar baru, tanpa pertanyaan di akhir, gambar akhir menyambung ke gambar pertama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3.7
+   ],
+   "narasi": "Tia melambaikan tangan... pantulannya diam saja.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a girl waves at an old mirror; her reflection stands still and looks out of the glass",
+   "pembicara": "ratih",
+   "teks_layar": "PANTULANNYA DIAM SAJA"
+  },
+  {
+   "dtk": [
+    3.7,
+    7.6
+   ],
+   "narasi": "Tia mundur satu langkah. Pantulannya tidak ikut mundur.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she steps back toward us; the reflection does not move, its head tilts",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    7.6,
+    11.2
+   ],
+   "narasi": "Ia malah maju... sampai wajahnya menempel di kaca.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the reflection walks forward until face and palms press on the glass",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    11.2,
+    15.5
+   ],
+   "narasi": "Lalu ia tersenyum. Padahal Tia... sedang menangis.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, it slowly smiles too wide; the real girl is crying",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.5,
+    18.1
+   ],
+   "narasi": "Cepat-cepat, Tia menutup cermin itu lagi.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a white cloth covers the mirror; pale fingertips hold the lower frame (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.1,
+    23.7
+   ],
+   "narasi": "Malam ini, Nenek baru dimakamkan. Semua cermin di rumah ditutup kain putih.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, grandmother's empty room, a covered portrait; all mirrors in the house covered with white cloth",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    23.7,
+    25.4
+   ],
+   "narasi": "Tia dilarang mendekat.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the girl in front of the covered mirror",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    25.4,
+    30.6
+   ],
+   "narasi": "Sunyi. Tapi kainnya bergerak... seperti ada yang bernapas di baliknya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, her profile; a face and hands breathe behind the cloth",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    30.6,
+    34.2
+   ],
+   "narasi": "Tia memberanikan diri, lalu membuka kainnya sedikit.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, her hand lifts the edge of the cloth",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    34.2,
+    39.6
+   ],
+   "narasi": "Cerminnya kosong. Kamarnya ada... tapi Tia tidak ada di sana.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the cloth falls by itself; the mirror shows the room but not her",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.6,
+    44.5
+   ],
+   "narasi": "Pantulannya sudah keluar. Ia berdiri... tepat di belakang Tia.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then her own face, pale, smiling, outside the mirror; it stands behind her, fingers on her shoulder",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    44.5,
+    50.9
+   ],
+   "narasi": "Kain itu bukan supaya kita tidak melihat. Kain itu... supaya mereka tidak keluar.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, open mirror, cloth on the floor; same picture as the first frame, but the crying girl is now inside the glass",
+   "pembicara": "ratih",
+   "twist": true
+  }
+ ],
+ "pembuka": "kejadian"
+}

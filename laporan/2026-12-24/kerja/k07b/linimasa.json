@@ -1,0 +1,307 @@
+{
+ "label": "101,3 • KASUS 07 • MEDAN",
+ "judul_awal": {
+  "teks": "PANTULANNYA|*DIAM SAJA*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 3.5,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 67,
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "k07b_sampul",
+  "teks": "PANTULANNYA|*DIAM SAJA*",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": -60
+  },
+  "sorot": [
+   560,
+   820,
+   420,
+   0.25
+  ],
+  "terang": 2.05,
+  "y": 1262,
+  "kontras": 1.24,
+  "vinyet": 0,
+  "ukuran": 130
+ },
+ "penutup": [
+  {
+   "adegan": "k07b_tukar",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k07b_lambai",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k07b_pantul",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.05,
+   "sub_y": 265,
+   "ancaman": "Tia melambai di depan cermin, tetapi pantulannya diam dan menatap ke luar cermin"
+  },
+  {
+   "adegan": "k07b_mundur",
+   "gerak": "diam",
+   "tegang": 0.45,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k07b_diam",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07b_maju",
+   "gerak": "diam",
+   "tegang": 0.55,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k07b_kaca",
+     "gerak": "guncang",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07b_senyum",
+   "gerak": "diam",
+   "tegang": 0.65,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k07_nangis",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 260
+    }
+   ]
+  },
+  {
+   "adegan": "k07_tutup",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "sub_y": 60
+  },
+  {
+   "adegan": "k07_kamar",
+   "gerak": "dorong",
+   "tegang": 0.2,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k07_tutupan",
+     "gerak": "geser",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07_takut",
+   "gerak": "dorong",
+   "tegang": 0.6,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "k07_kain",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 260
+  },
+  {
+   "adegan": "k07_sibak",
+   "gerak": "diam",
+   "tegang": 0.75,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07_kosong",
+   "gerak": "diam",
+   "tegang": 0.8,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k07_kosong2",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 265
+  },
+  {
+   "adegan": "k07b_wajah",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.9,
+   "sub_y": 265,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k07b_belakang",
+     "gerak": "diam",
+     "tr": 0,
+     "geser": -0.35,
+     "sub_y": 265
+    },
+    {
+     "kata": 5,
+     "adegan": "k07b_jari",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 115
+    }
+   ]
+  },
+  {
+   "adegan": "k07_lantai",
+   "gerak": "dorong",
+   "tegang": 0.5,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k07b_tukar",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "jeda": 0.6,
+   "sub_y": 265
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "detak",
+   "baris": 2,
+   "kata": 0,
+   "n": 5,
+   "jarak": 0.62,
+   "serang": 0.03
+  },
+  {
+   "jenis": "sapu",
+   "baris": 4,
+   "kata": 1,
+   "n": 1,
+   "pjg": 0.7,
+   "g": 1.2
+  },
+  {
+   "jenis": "bisik",
+   "baris": 6,
+   "kata": 3,
+   "dur": 2.2,
+   "pan": -0.5
+  },
+  {
+   "jenis": "sapu",
+   "baris": 7,
+   "kata": 4,
+   "n": 1,
+   "pjg": 0.8,
+   "g": 0.9
+  },
+  {
+   "jenis": "derit",
+   "baris": 8,
+   "kata": 1,
+   "g": 0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 10,
+   "kata": 7,
+   "dur": 2,
+   "pan": 0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0,
+   "g": 0.78
+  },
+  {
+   "jenis": "jeda",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "sapu",
+   "baris": 8,
+   "kata": "awal",
+   "g": 0.8
+  }
+ ],
+ "susun_ulang": {
+  "tanggal": "2026-12-24",
+  "dari_baris": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   1,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "catatan": "tanpa suara baru (0 kredit ElevenLabs)"
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "label": "101,3 • KASUS 05 • YOGYAKARTA",
+ "judul_awal": {
+  "teks": "ITU BUKAN|*SUARA IBU*",
+  "sampai": 3,
+  "y": 205
+ },
+ "label_mulai": 3.5,
+ "gaya_sub": "dna",
+ "gaya_visual": "noir",
+ "hook_penuh": true,
+ "cepat": 1.05,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.5,
+ "maxrate": "1900k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 53,
+ "sampul": {
+  "gaya": "dna",
+  "adegan": "k05b_tekuk",
+  "teks": "ITU BUKAN|*SUARA IBU*",
+  "kamera": {
+   "z": 1.1,
+   "x": 0,
+   "y": 0
+  },
+  "sorot": [
+   600,
+   760,
+   300,
+   0.2
+  ],
+  "terang": 1.6,
+  "y": 1050,
+  "kontras": 1.1,
+  "vinyet": 0
+ },
+ "penutup": [
+  {
+   "adegan": "k05b_tekuk",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "k05b_panggil",
+   "gerak": "dorong",
+   "tegang": 0.35,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k05_bayu",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.05,
+   "ancaman": "di ambang dapur berdiri sosok seperti Ibu; lehernya menekuk terlalu jauh dan matanya terbuka"
+  },
+  {
+   "adegan": "k05_ibu",
+   "gerak": "dorong",
+   "tegang": 0.25,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k05b_tidur",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k05_tutup",
+   "gerak": "dorong",
+   "tegang": 0.4,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05b_sepi",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05_nenek",
+   "gerak": "geser",
+   "tegang": 0.15,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k05b_dinding",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "sub_y": 260
+  },
+  {
+   "adegan": "k05_kursi",
+   "gerak": "diam",
+   "tegang": 0.55,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k05b_langkah",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "k05b_kaki",
+   "gerak": "diam",
+   "tegang": 0.65,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k05_pintu",
+   "gerak": "dorong",
+   "tegang": 0.7,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k05b_mata",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 260
+    }
+   ]
+  },
+  {
+   "adegan": "k05_sendiri",
+   "gerak": "tajam",
+   "tegang": 0.8,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05b_dengar",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05b_menjawab",
+   "gerak": "diam",
+   "tegang": 0.8,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "k05b_buka",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.9,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k05b_tunduk",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ]
+  },
+  {
+   "adegan": "k05_tiru",
+   "gerak": "dorong",
+   "tegang": 0.85,
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05b_bayangibu",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    },
+    {
+     "kata": 7,
+     "adegan": "k05b_untukibu",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 265
+    }
+   ],
+   "sub_y": 200
+  },
+  {
+   "adegan": "k05b_diam",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "ancaman": "di dapur gelap berdiri 'Ibu' yang terlalu tinggi: leher panjang tertekuk, wajah pucat bermata menyala, lengan sampai lutut",
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "k05b_tekuk",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "derit",
+   "baris": 4,
+   "kata": 4,
+   "g": 0.7
+  },
+  {
+   "jenis": "detak",
+   "baris": 4,
+   "kata": 6,
+   "n": 4,
+   "jarak": 0.6,
+   "serang": 0.03
+  },
+  {
+   "jenis": "bisik",
+   "baris": 6,
+   "kata": "awal",
+   "dur": 1.6,
+   "pan": 0.6
+  },
+  {
+   "jenis": "bisik",
+   "baris": 7,
+   "kata": 4,
+   "dur": 1.2,
+   "pan": 0.6
+  },
+  {
+   "jenis": "dentum",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -0.05,
+   "lihat": 0
+  },
+  {
+   "jenis": "jeda",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "dentum",
+   "baris": 9,
+   "kata": 7,
+   "geser": 0.5,
+   "lihat": 0,
+   "g": 0.85
+  }
+ ],
+ "susun_ulang": {
+  "tanggal": "2026-12-24",
+  "dari_baris": [
+   1,
+   2,
+   4,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   0
+  ],
+  "catatan": "tanpa suara baru (0 kredit ElevenLabs)"
+ }
+}

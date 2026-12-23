@@ -1,0 +1,150 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 2,
+ "judul": "Daster di jemuran itu pindah sendiri",
+ "latar": "Rumah kecil di gang Kota Banjarmasin, Kalimantan Selatan: halaman belakang dengan tali jemuran, dapur, lorong, kamar bayi",
+ "kasus": {
+  "nomor": 4,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Jemuran Sampai Malam",
+  "tempat": "Rumah (fiktif) di Banjarmasin, Kalimantan Selatan",
+  "pantangan": "Pamali menjemur / membiarkan jemuran sampai malam karena dipercaya didatangi atau ditempeli makhluk halus. Versi \"dipakai kuyang\" = rekaan tim.",
+  "sumber_pantangan": [
+   "detikProperti \"Angkat Jemuran di Malam Hari Cegah Pakaian Ditempelin Setan, Bener Gak Sih?\" https://www.detik.com/properti/tips-dan-panduan/d-7272145/ (mencatat anggapan ini beredar; artikelnya sendiri menyebutnya mitos)",
+   "Kuyang sebagai cerita rakyat Kalimantan (perempuan, terbang malam, mengincar ibu melahirkan & bayi): hasil pencarian Laras 22 Des, dibaca lewat ringkasan pencarian (halaman tidak bisa dibuka dari cloud)"
+  ],
+  "makhluk": "Kuyang: kepala berambut sangat panjang tanpa badan; memakai daster yang dijemur. Tanpa organ, tanpa darah.",
+  "pemicu_komentar": [
+   "Pamali jemuran malam versi daerah penonton",
+   "Kenapa daster bergerak tanpa angin",
+   "Siapa yang menidurkan bayi",
+   "Dilema: rebut bayi atau lari minta tolong",
+   "Cerita kuyang di daerah penonton"
+  ],
+  "detail_janggal": {
+   "detik": 19.2,
+   "deskripsi": "Saat \"Di rumah cuma ada Lina dan bayinya\": bayangan daster lewat di dinding kamar bayi; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 10.8,
+    "deskripsi": "Saat lampu dapur dimatikan: kepala berambut panjang di luar jendela, sekejap; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Tidak ada angin... tapi dasternya bergoyang."
+  },
+  "latar_detik": 17.7,
+  "emosi": "cemas di rumah sendiri (ibu sendirian dengan bayi)",
+  "dikirim_ke": "ibu, istri, atau teman kos yang jemurannya masih di luar",
+  "anak_aman": true
+ },
+ "catatan": "Versi 2, 24 Des 2026 (perintah Bos 00.08: perbaiki tanpa kredit ElevenLabs): suara asli dipotong & disusun ulang, kejadian aneh di detik 0, gambar baru, tanpa pertanyaan di akhir, gambar akhir menyambung ke gambar pertama.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.0
+   ],
+   "narasi": "Tidak ada angin... tapi dasternya bergoyang.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, flowered house dress on a clothesline sways with no wind; seen from inside the kitchen window",
+   "pembicara": "ratih",
+   "teks_layar": "DASTERNYA PINDAH SENDIRI"
+  },
+  {
+   "dtk": [
+    4.0,
+    8.7
+   ],
+   "narasi": "Lina berkedip. Daster itu sudah pindah... sekarang lebih dekat ke pintu.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, an eye blinks; same window, the dress is now much closer to the door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.7,
+    13.1
+   ],
+   "narasi": "Lina mengunci pintu. Mematikan lampu. Lalu mengintip lagi.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a hand turns the door key; kitchen lamp goes out; a long-haired head outside the window for a moment (never mentioned)",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    13.1,
+    17.7
+   ],
+   "narasi": "Sekarang talinya kosong. Dasternya hilang. Tinggal jepitannya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, same window, the line is empty, two pegs still swing",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    17.7,
+    22.1
+   ],
+   "narasi": "Di rumah cuma ada Lina dan bayinya. Suaminya kerja malam.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, dark baby room, the shadow of a dress crosses the wall (never mentioned); a phone screen: husband, no answer",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    22.1,
+    27.4
+   ],
+   "narasi": "Dari kamar bayi... terdengar orang bernyanyi. Pelan. Suara perempuan.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, dark hallway, bedroom door ajar, the dress stands behind the gap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.4,
+    31.8
+   ],
+   "narasi": "Lina berlari ke sana. Di samping ranjang bayinya... dasternya berdiri.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, mother runs down the hallway; the dress stands upright beside the crib",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    31.8,
+    36.1
+   ],
+   "narasi": "Lengannya kosong. Di bawahnya... tidak ada kaki.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, empty sleeve; hem above the floor, no feet; dark hair rises from the collar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    36.1,
+    39.5
+   ],
+   "narasi": "Lalu di atas kerahnya... sebuah kepala menoleh.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then a pale human face half covered by wet hair; it turns in the room",
+   "pembicara": "ratih",
+   "jeda": true
+  },
+  {
+   "dtk": [
+    39.5,
+    46.9
+   ],
+   "narasi": "Kuyang tidak punya badan. Cuma kepala. Makanya... ia meminjam baju yang dijemur sampai malam.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a head with very long hair floats, no body; mother frozen; the dress bends over the crib",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    46.9,
+    51.9
+   ],
+   "narasi": "Jangan jemur baju sampai malam... nanti ada yang memakainya.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the dress on the line again, the same picture as the first frame",
+   "pembicara": "ratih"
+  }
+ ],
+ "pembuka": "kejadian"
+}

@@ -1,0 +1,279 @@
+{
+ "urutan": [
+  {
+   "dari": 1,
+   "kata": [
+    3,
+    null
+   ]
+  },
+  {
+   "dari": 2,
+   "kata": [
+    3,
+    null
+   ]
+  },
+  {
+   "dari": 4
+  },
+  {
+   "dari": 3
+  },
+  {
+   "dari": 5
+  },
+  {
+   "dari": 6,
+   "kata": [
+    0,
+    6
+   ]
+  },
+  {
+   "dari": 7
+  },
+  {
+   "dari": 8
+  },
+  {
+   "dari": 9
+  },
+  {
+   "dari": 10
+  },
+  {
+   "dari": 11
+  },
+  {
+   "dari": 0
+  }
+ ],
+ "linimasa": {
+  "judul_awal": {
+   "teks": "ITU BUKAN|*SUARA IBU*",
+   "sampai": 3,
+   "y": 205
+  },
+  "cepat": 1.05,
+  "sampul": {
+   "gaya": "dna",
+   "adegan": "k05b_panggil",
+   "teks": "ITU BUKAN|*SUARA IBU*",
+   "kamera": {
+    "z": 1.1,
+    "x": 0,
+    "y": 0
+   },
+   "sorot": [
+    600,
+    760,
+    300,
+    0.2
+   ],
+   "terang": 1.6,
+   "y": 1050,
+   "kontras": 1.1,
+   "vinyet": 0
+  }
+ },
+ "baris": {
+  "0": {
+   "adegan": "k05b_panggil",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "jeda": 0.05,
+   "ancaman": "di ambang dapur berdiri sosok seperti Ibu; lehernya menekuk terlalu jauh dan matanya terbuka",
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k05_bayu",
+     "gerak": "tajam",
+     "tr": 0
+    }
+   ]
+  },
+  "1": {
+   "adegan": "k05_ibu",
+   "gerak": "dorong",
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 2,
+     "adegan": "k05b_tidur",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  "2": {
+   "adegan": "k05_nenek",
+   "gerak": "geser",
+   "tr": 0,
+   "sub_y": 260,
+   "potong": [
+    {
+     "kata": 5,
+     "adegan": "k05b_dinding",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  "3": {
+   "adegan": "k05_tutup",
+   "gerak": "dorong",
+   "tr": 0,
+   "sub_y": 200,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05b_sepi",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  "4": {
+   "adegan": "k05_kursi",
+   "gerak": "diam",
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "k05b_langkah",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  "5": {
+   "adegan": "k05_bawah",
+   "gerak": "tajam",
+   "tr": 0
+  },
+  "6": {
+   "adegan": "k05_pintu",
+   "gerak": "dorong",
+   "tr": 0,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k05b_mata",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 260
+    }
+   ]
+  },
+  "7": {
+   "adegan": "k05_sendiri",
+   "gerak": "tajam",
+   "tr": 0,
+   "sub_y": 200,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05b_dengar",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 330
+    }
+   ]
+  },
+  "8": {
+   "adegan": "k05b_menjawab",
+   "gerak": "diam",
+   "tr": 0,
+   "sub_y": 330
+  },
+  "9": {
+   "adegan": "k05b_buka",
+   "gerak": "diam",
+   "tegang": 1.0,
+   "tr": 0,
+   "jeda": 0.9,
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "k05b_tunduk",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 360
+    }
+   ]
+  },
+  "10": {
+   "adegan": "k05_tiru",
+   "gerak": "dorong",
+   "tr": 0,
+   "sub_y": 200,
+   "potong": [
+    {
+     "kata": 4,
+     "adegan": "k05b_bayangibu",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 330
+    },
+    {
+     "kata": 7,
+     "adegan": "k05b_untukibu",
+     "gerak": "diam",
+     "tr": 0,
+     "sub_y": 330
+    }
+   ]
+  },
+  "11": {
+   "adegan": "k05b_diam",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "jeda": 0.6,
+   "potong": [
+    {
+     "kata": 8,
+     "adegan": "k05b_tekuk",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  }
+ },
+ "hapus_sfx": [
+  [
+   "ketukan",
+   null
+  ]
+ ],
+ "sfx_tambah": [
+  {
+   "jenis": "jeda",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.0,
+   "sisa": 0.12
+  },
+  {
+   "jenis": "dentum",
+   "baris": 9,
+   "kata": 7,
+   "geser": 0.5,
+   "lihat": 0,
+   "g": 0.85
+  }
+ ],
+ "penutup": [
+  {
+   "adegan": "k05b_tekuk",
+   "durasi": 0,
+   "jeda": 0.45,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.35
+  }
+ ]
+}

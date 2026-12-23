@@ -1,0 +1,54 @@
+{
+  "tahap": "disetujui",
+  "id_usulan": "K04",
+  "judul": "Jangan jemur baju sampai malam di Banjarmasin",
+  "format_resep": "satu-kasus",
+  "playlist": "satu-kasus",
+  "rencana_tayang": "2026-12-24 19:30 WITA",
+  "catatan_bos": "",
+  "masalah": null,
+  "suara_sampel": "A",
+  "terbit": {
+    "youtube": {
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "catatan": "unggah manual"
+    },
+    "facebook": {
+      "catatan": "unggah manual"
+    }
+  },
+  "riwayat": [
+    {
+      "waktu": "2026-12-22T09:55+08:00",
+      "siapa": "Rudi & Putri",
+      "teks": "seo.md, naskah 122 kata; cek_standar LULUS; cek naskah Ken (cek_fakta.md)."
+    },
+    {
+      "waktu": "2026-12-22T10:00+08:00",
+      "siapa": "Kiki",
+      "teks": "Suara Ratih A (989 huruf ±514 kredit). Adegan noir k04_*; Gerbang Pasar putaran 2 lulus; render 66,7 dtk 12,4 MB, −14,1 LUFS."
+    },
+    {
+      "waktu": "2026-12-22T11:00+08:00",
+      "siapa": "Dimas",
+      "teks": "QC putaran 1 REVISI (wajah topeng di hook, hook satu bidikan) → putaran 2 PASS. SHA256 508ebf45…"
+    },
+    {
+      "waktu": "2026-12-22T11:05+08:00",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan. Video & sampul diunggah ke Kantor Visual. Tidak disetel disetujui; Bos unggah manual."
+    },
+    {
+      "waktu": "2026-12-22T19:12:33+08:00",
+      "siapa": "Bos",
+      "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des 09.56."
+    }
+  ],
+  "video_asset_id": "c2f61bc84759b01d1c0340e886255289",
+  "thumb_asset_id": "af13aee71c63e0f82a5563fe36aa3903"
+}
