@@ -100,3 +100,13 @@ Adegan kasus dibuat baru per kasus dengan awalan `kasus01_`, `kasus02_` …; con
 - Bentuk yang menekan kain JANGAN digambar dengan lingkaran + garis (terbaca hantu kartun/kucing); hitung sebagai permukaan (`KBENTUK`).
 - Pelajaran QC 23 Des: tangan pucat berkuku hitam hanya untuk makhluk (tangan tokoh pakai KG/KD); tokoh utama jangan digambar siluet berambut terurai tanpa wajah (terbaca hantu); lengan `tiaDepan` wajib bertelapak; kalimat 2 = satu aksi close-up yang langsung terbaca. Hening sebelum hantaman hanya aman di ±0,60–0,61 dtk (QC minta ≥ 0,6 di −40 dB, `cek_mulus` menolak > 0,6 di −50 dB): `jeda` .9 dengan sfx jeda geser −1,1/dur 1,05. Gerak yang mulai pelan sesudah potong keras (`eio`, tunda .1) = frame dobel → pakai `eo` yang sudah berjalan sejak lt 0.
 - Pratinjau adegan tanpa audio: `python scripts/pratinjau_noir.py k07_ lembar.jpg [adegan@detik …]` (beberapa detik).
+
+## 24 Des 2026 · audit visual K04–K07 (Bos 00.10)
+- **Teks bawah per kalimat:** `gaya_sub: "dna"` memotong kotak teks di akhir kalimat dan membagi kalimat panjang sama rata (`sub_kalimat: false` untuk mematikan). `sub_y` per bidikan (piksel 1080×1920, 0 = tepi atas 1110) supaya teks tidak menutup wajah, tangan, atau benda penting.
+- **Gambar akhir tidak melompat:** `"penutup": [{"adegan": "<adegan terakhir>", "durasi": 0, "jeda": .45, "gerak": "diam", "tr": 0}]` memperpanjang bidikan terakhir tanpa mengulang waktunya.
+- **Wajah:** `lukisWajah(id, {kulit, senyum, buka, urat, tirus, seed})` + `mataHalus` → `wajahHalus()` (makhluk, rambut basah, `balik` = terbalik) dan `wajahTia()` (manusia dari depan: `senyum`, `takut`, `pucat`). Jangan memakai `wajahDekat`/`wajah7` lagi.
+- **Tokoh samping `profil()`** bernapas, berkedip tiap 2,7 dtk, `gemetar`, `belalak`, `mulut` (celah mulut di garis bibir). Tangan: `tangan6` (`tekuk`, `buka`), telapak di kaca: `telapakKaca`.
+- **Gemetar maks 22 rad/dtk.** Lebih cepat terbaca patah-patah di 30 fps (`cek_mulus`: "frame dobel").
+- **Sampul:** adegan sampul dirender di detik ke-1 adegan itu; pilih adegan yang keanehannya sudah terlihat di detik itu.
+- **Audit:** `python3 scripts/audit_gerak.py antrean/<folder> /tmp/audit` → tabel gerak per bidikan (%beku, lonjakan) + lembar 5 bingkai per bidikan berikut narasinya. Wajib dilihat sebelum QC.
+

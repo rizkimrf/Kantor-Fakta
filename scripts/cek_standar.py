@@ -79,6 +79,7 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
     # S2: 10 dtk pertama tanpa latar/masa lalu. Bagian 2 dst.: kalimat rekap pertama boleh ("Kemarin Salma memeluk ...")
     mulai = len(kata(k1)) if bagian > 1 else 0
     jendela = " ".join(w[mulai:int(10 * kpd)]).lower()
+    if kejadian: jendela = re.sub(r"\byang tadi\b", "yang", jendela)   # menunjuk benda ("kuku yang tadi ia buang"), bukan kilas balik
     ml = re.findall(MASA_LALU, jendela)
     cek(f"S2 detik 0-10 tanpa latar & masa lalu{' (setelah kalimat rekap)' if bagian > 1 else ''}", not ml, f"{ml[:4]}" if ml else "ok")
     # S3: Ratih satu-satunya narator; maks 2 suara lain, masing-masing maks 2 baris

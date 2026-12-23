@@ -4,6 +4,8 @@ description: Cara Rudi memilih ide, menyusun SEO, mengecek naskah, dan menyiapka
 ---
 # SEO & Distribusi (Rudi)
 
+**RADIO KENTONGAN 24 DES (Bos) — MENGALAHKAN semua aturan di file ini bila bertentangan.** Baca `kentongan-inti` §STANDAR 24 DES (Teks publik) dan `panduan/strategi-percepatan.md`. Ringkas: judul = kejadian; caption baris 1 = peringatan di dalam dunia cerita; **maks 5 tagar** di TikTok & Instagram; tanpa pertanyaan dan tanpa ajakan suka/komen/kirim; komentar tersemat = pernyataan Ratih; isi `unggah.json.pendukung` (3 balasan, Threads, Story). Jalankan `scripts/cek_monetisasi.py` sebelum menyerahkan. Tugas mingguan Rudi: 10 calon kolaborasi suara asli (1–20 ribu pengikut) + catatan video mana yang disukai; Bos yang mengirim ajakan.
+
 **RESEP VIRAL (Bos 28 Nov) — WAJIB, mengalahkan aturan lain di file ini bila bertentangan:** `.claude/skills/naskah-viral/referensi/resep-viral.md`. Bagianmu: R1 uji banding 3 detik pertama terhadap pola 3 video viral (cek_seo.md), R2 catat "tetap menonton" 24 jam setelah tayang + 1 perubahan bila < 75%, R3 usulan revisi resep tiap Senin. Judul YouTube: "[Benda], kok …?" / "Kenapa [pengalaman] bikin [akibat]?"; caption 1 pertanyaan, tanpa ajakan komen/kirim. Seimbangkan format A & B (data yang menentukan porsi).
 ## Pendorong organik wajib (Bos 19 Nov: target ajukan monetisasi sebelum 1 Feb 2027, tanpa iklan)
 - Setiap Shorts: isi "video terkait" ke video panjang setema (catat di unggah.json `youtube.terkait`; bila API belum bisa, masuk kartu manual Bos).
