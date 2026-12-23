@@ -175,6 +175,34 @@ NAMA = {"ratih": "KAK RATIH", "dodi": "DODI", "nek": "NEK IJAH", "upik": "UPIK",
 NAMA.update({k: v.upper() for k, v in LIN.get("nama_tamu", {}).items()})
 DNA_SUB = LIN.get("gaya_sub") == "dna"
 if DNA_SUB: NAMA["ratih"] = ""
+def potong_kalimat(kata, maxh=27):
+    """24 Des (audit visual Bos): satu kotak = satu kalimat/anak kalimat, tidak pernah menyambung dua kalimat ("Lina berkedip. Daster itu").
+    Kalimat panjang dibelah seimbang; kata sambung/depan tidak ditinggal di ujung baris."""
+    frasa, cur = [], []
+    for i, w in enumerate(kata):
+        cur.append(i)
+        if re.search(r"[.?!…]$", w) or (re.search(r"[,:;]$", w) and len(cur) >= 3): frasa.append(cur); cur = []
+    if cur: frasa.append(cur)
+    lemah = {"di", "ke", "dari", "yang", "dan", "atau", "untuk", "dengan", "ada", "itu", "ini", "sedang", "sudah", "tidak", "bukan", "akan", "kalau", "supaya", "tepat", "sangat", "lebih", "cuma", "ia", "seperti", "jangan", "pernah", "nanti", "sampai", "lalu"}
+    keluar = []
+    for f in frasa:
+        t = lambda ix: len(" ".join(kata[x] for x in ix))
+        if t(f) <= maxh: keluar.append(f); continue
+        n = 2
+        while True:
+            best = None
+            def jalan(mulai, sisa, bagian):
+                global_best = best
+                if sisa == 1:
+                    b = bagian + [f[mulai:]]
+                    if not b[-1]: return
+                    pj = [t(x) for x in b]; nilai = max(pj) * 1.0 + (max(pj) - min(pj)) * .5 + sum(14 for x in b[:-1] if re.sub(r"\W", "", kata[x[-1]].lower()) in lemah) + (999 if max(pj) > maxh else 0)
+                    calon.append((nilai, b)); return
+                for e in range(mulai + 1, len(f)): jalan(e, sisa - 1, bagian + [f[mulai:e]])
+            calon = []; jalan(0, n, []); calon.sort(key=lambda q: q[0])
+            if calon and (calon[0][0] < 999 or n >= 5): keluar += calon[0][1]; break
+            n += 1
+    return keluar
 CAP = []
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     gaya = L.get("gaya", "telp" if b["siapa"] == "penelepon" else "")
@@ -193,6 +221,7 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     if cur:
         if potong and len(cur) < 3 and len(" ".join(b["kata"][x] for x in potong[-1] + cur)) <= MAXH: potong[-1] += cur
         else: potong.append(cur)
+    if DNA_SUB and LIN.get("sub_kalimat", True): potong = potong_kalimat(b["kata"], MAXH + 1) if k > 0 else potong_kalimat(b["kata"], 46)
     kunci = set() if DNA_SUB else set(L.get("kunci", []))
     for j, idx in enumerate(potong):
         a = b["mulai"] + b["kw"][idx[0]][0] - .08
