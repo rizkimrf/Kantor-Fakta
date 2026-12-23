@@ -2430,7 +2430,7 @@
     const x = ctx(el), lt = t - s.a, d = s.jatuh || 1, f = cl((lt - d + .3) / .3); kain6(x, t, { seed: 33 }); potongan(x, 430, 890, 3.1, -.15); if (f > 0) potongan(x, 760, 260 + 720 * f * f, 3.1, .12 + 3 * (1 - f), { bayang: f > .98 ? 1 : 0 }); selesaiNoir(x, t, .84, 600, 950);
   });
   adegan('k04c_angkat', (el, t, s) => {              // jemuran diangkat sebelum magrib: langit jingga, tanganku menarik dasternya dari tali
-    const x = ctx(el), lt = t - s.a, m = eio((lt - .55) / .9), g0 = eo(lt / .45); halamanZoom(x, 1.62, 600, 1090, () => { halaman(x, t); x.save(); x.globalCompositeOperation = 'overlay'; const g = x.createLinearGradient(0, 300, 0, 1500); g.addColorStop(0, 'rgba(255,150,70,.75)'); g.addColorStop(.6, 'rgba(255,120,60,.6)'); g.addColorStop(1, 'rgba(120,50,30,.5)'); x.fillStyle = g; x.fillRect(0, 0, W, H); x.restore(); daster(x, 600 + 620 * m, 836 + 90 * m, .8, t, { jepit: m < .02 ? 1 : 0, ayun: 60 * m, rot: -.18 * m }); });
+    const x = ctx(el), lt = t - s.a, m = eio((lt - (s.tarik || .55)) / 1.25), g0 = eo(lt / .7); halamanZoom(x, 1.62, 600, 1090, () => { halaman(x, t); x.save(); x.globalCompositeOperation = 'overlay'; const g = x.createLinearGradient(0, 300, 0, 1500); g.addColorStop(0, 'rgba(255,150,70,.75)'); g.addColorStop(.6, 'rgba(255,120,60,.6)'); g.addColorStop(1, 'rgba(120,50,30,.5)'); x.fillStyle = g; x.fillRect(0, 0, W, H); x.restore(); daster(x, 600 + 620 * m, 836 + 90 * m, .8, t, { jepit: m < .02 ? 1 : 0, ayun: 60 * m, rot: -.18 * m }); });
     tanganKain(x, 1160 - 330 * g0 + 1000 * m, 990 + 140 * m, 1.12, t, { rot: .2 }); selesaiNoir(x, t, .74, 600, 980);
   });
 })();

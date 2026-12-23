@@ -106,12 +106,12 @@
   },
   {
    "adegan": "k04c_buka",
-   "gerak": "diam",
+   "gerak": "dorong",
    "tegang": 0.7,
    "tr": 0,
    "potong": [
     {
-     "kata": 4,
+     "kata": 2,
      "adegan": "k04c_tidur",
      "gerak": "diam",
      "tr": 0,
@@ -159,6 +159,12 @@
      "sub_y": 265
     },
     {
+     "kata": 7,
+     "adegan": "k04_kaki",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
      "kata": 10,
      "adegan": "k04c_gendong",
      "gerak": "dorong",
@@ -170,7 +176,7 @@
   },
   {
    "adegan": "k04c_angkat",
-   "gerak": "diam",
+   "gerak": "geser",
    "tegang": 0.2,
    "tr": 0,
    "potong": [
@@ -182,6 +188,9 @@
      "sub_y": 120
     }
    ],
+   "p": {
+    "tarik": "k:3"
+   },
    "jeda": 0.6
   }
  ],

@@ -37,11 +37,11 @@ L["k04"] = {**umum(4, "BANJARMASIN", "DASTERKU|*MASIH HANGAT*", 41, {"adegan": "
   B("k04c_bedak", "dorong", .55, sub_y=150),
   B("k04b_bayi", "diam", .6, sub_y=265),
   B("k04b_lari", "tajam", .7, [P(2, "k04_lorong", "dorong")]),
-  B("k04c_buka", "diam", .7, [P(4, "k04c_tidur", sub_y=265)]),
+  B("k04c_buka", "dorong", .7, [P(2, "k04c_tidur", sub_y=265)]),
   B("k04c_jepit", "geser", .8),
   B("k04b_wajah", "diam", 1.0, [P(1, "k04_menoleh", sub_y=265)], jeda=.95, p={"padam": 99}, sub_y=265),
-  B("k04c_kepala", "dorong", .7, [P(4, "k04_naik", sub_y=265), P(10, "k04c_gendong", "dorong", sub_y=265)], jeda=.7),
-  B("k04c_angkat", "diam", .2, [P(7, "k04c_hujan", "dorong", sub_y=120)], jeda=.6)],
+  B("k04c_kepala", "dorong", .7, [P(4, "k04_naik", sub_y=265), P(7, "k04_kaki"), P(10, "k04c_gendong", "dorong", sub_y=265)], jeda=.7),
+  B("k04c_angkat", "geser", .2, p={"tarik": "k:3"}, potong=[P(7, "k04c_hujan", "dorong", sub_y=120)], jeda=.6)],
  "sfx": [{"jenis": "lagu", "baris": 5, "kata": 4, "dur": 3.2, "g": .8, "pan": .4}, {"jenis": "derit", "baris": 6, "kata": 0, "g": .6}, {"jenis": "bisik", "baris": 7, "kata": 3, "dur": 1.2, "pan": -.6}, *puncak(8, .9), {"jenis": "bisik", "baris": 9, "kata": 4, "dur": 2.0, "pan": .5}]}
 L["k06"] = {**umum(6, "BANDUNG", "KUKUNYA|*BALIK LAGI*", 61, {"adegan": "k06b_sampul", "kamera": {"z": 1.0, "x": 0, "y": 0}, "sorot": [380, 760, 330, .25], "terang": 1.6, "y": 1240, "kontras": 1.2, "vinyet": 0, "ukuran": 126}, "k06_gantian"),
  "baris": [
@@ -52,7 +52,7 @@ L["k06"] = {**umum(6, "BANDUNG", "KUKUNYA|*BALIK LAGI*", 61, {"adegan": "k06b_sa
   B("k06_sepuluh", "diam", .55, [P(2, "k06b_hitung", sub_y=265)], sub_y=200),
   B("k06_hitam", "diam", .65, [P(4, "k06_hitamdekat", "dorong")], sub_y=265),
   B("k06_bukan", "dorong", .7, [P(3, "k06_intip"), P(6, "k06_kosong")]),
-  B("k06c_sadar", "diam", .8, p={"atas": "k:7"}, sub_y=200),
+  B("k06c_sadar", "dorong", .7, [P(3, "k06c_jatuh", p={"jatuh": "k:6:.1"}, sub_y=265), P(7, "k06c_sadar", "tajam", p={"atas": .3}, sub_y=200)], p={"atas": 99}, sub_y=200),
   B("k06b_wajah", "diam", 1.0, jeda=.95, sub_y=265),
   B("k06b_langit", "dorong", .9, [P(1, "k06_gantian", "tajam", sub_y=265)], jeda=.5, sub_y=265)],
  "sfx": [{"jenis": "jarum", "baris": 0, "kata": 4, "geser": .2, "dur": 1, "g": .9}, {"jenis": "jarum", "baris": 1, "kata": 5, "geser": .05, "dur": 1, "g": .8}, {"jenis": "jarum", "baris": 2, "kata": 7, "dur": 1, "g": .8},

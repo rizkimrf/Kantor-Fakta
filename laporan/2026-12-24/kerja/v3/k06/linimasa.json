@@ -174,11 +174,33 @@
   },
   {
    "adegan": "k06c_sadar",
-   "gerak": "diam",
-   "tegang": 0.8,
+   "gerak": "dorong",
+   "tegang": 0.7,
    "tr": 0,
+   "potong": [
+    {
+     "kata": 3,
+     "adegan": "k06c_jatuh",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "jatuh": "k:6:.1"
+     },
+     "sub_y": 265
+    },
+    {
+     "kata": 7,
+     "adegan": "k06c_sadar",
+     "gerak": "tajam",
+     "tr": 0,
+     "p": {
+      "atas": 0.3
+     },
+     "sub_y": 200
+    }
+   ],
    "p": {
-    "atas": "k:7"
+    "atas": 99
    },
    "sub_y": 200
   },
