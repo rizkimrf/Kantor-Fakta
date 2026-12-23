@@ -9,6 +9,13 @@
 5. **Bentuk visual & suara:** gambar siluet + suara AI vs yang dipakai pemenang horor Indonesia 60 hari terakhir dari channel kecil (foto/rekaman nyata, gambar AI realistis, suara manusia). Sandingkan 10 dtk pertama mereka dengan K04–K07.
 6. **Kebijakan & label:** label AI, "konten tidak autentik/berulang", peringatan di Studio, dua unggahan dalam satu jam yang saling memakan.
 7. **Pasar:** apakah horor berbahasa Indonesia di Shorts memang mendapat jutaan views dari channel < 1.000 subscriber; berapa persen yang berhasil.
+## A2. NASKAH = PRIORITAS UTAMA (Bos 24 Des 02.10)
+"terutama dibagian naskah cerita harus benar benar kuat, dan cari dimana kurang menariknya dan naskah cerita seperti apa yang membuat orang tertarik menonton sampai selesai"
+1. **Bedah K04–K07 kalimat demi kalimat.** Tiap kalimat: apa yang baru, pertanyaan apa yang terbuka di kepala penonton, apa yang dipertaruhkan. Tandai kalimat mati (hanya menjelaskan gambar, mengulang, atau menutup pertanyaan terlalu cepat). Cocokkan dengan kurva video yang sudah tayang.
+2. **Bedah 5–8 naskah pemenang** (horor Indonesia ≥ 500 rb views, utamakan channel kecil) + Eskalator milik sendiri (sisa 5→10 = 93%): detik kejadian pertama, jumlah belokan, sudut pandang (aku/dia), dialog, benda konkret, pilihan tokoh, kalimat akhir. Ambil POLA saja, jangan menyalin cerita atau kalimat.
+3. **Dugaan kelemahan kita yang diuji:** narator merangkum, bukan tokoh yang ingin sesuatu dan harus memilih · tanpa dialog · orang ketiga terasa jauh · akhir mudah ditebak dari judul pamali · puncak dijelaskan, bukan dibiarkan disadari penonton · tokoh tidak punya sesuatu yang bisa hilang · semua kalimat berirama sama · akhir berupa nasihat.
+4. **Hasil:** (a) satu halaman "naskah yang ditonton habis" dengan bukti, (b) naskah baru K04–K07 berdampingan dengan yang lama + alasan tiap perubahan, (c) dicek satu pembaca independen: di kalimat mana ia ingin berhenti.
+5. **Batas suara:** Bos melarang kredit ElevenLabs sampai ia bilang lanjut. Naskah ditulis dulu sebagai TEKS. Yang bisa dicapai dengan memotong suara lama langsung dikerjakan; kalimat baru menunggu izin Bos (±500 kredit per video; terpakai 9.325 dari 31.322).
 ## Sumber & kuota
 Data sendiri dulu (gratis). Web: resmi YouTube dulu, maks 20 panggilan. **vidIQ & Supermetrics baru pulih ±08.00 WITA**: bila dibutuhkan, kerjakan yang lain lebih dulu lalu jadwalkan lanjutan 08.10. Kredit vidIQ harian boleh dipakai sebatas jatah gratis; di atas itu tanya Bos.
 ## B. Hasil
