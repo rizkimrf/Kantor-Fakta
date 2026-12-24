@@ -5,45 +5,47 @@
  "untuk_anak": false,
  "jadwal": "2026-12-27 19:30 WITA",
  "youtube": {
-  "judul": "Di foto ini ada yang nutup mata. Itu siapa? #horor",
-  "deskripsi": "Kata orang tua, jangan foto bertiga. Di album rumah itu, yang di tengah sudah digunting.\nSurabaya, 1998. \"Cucu Kakek cuma satu.\"\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #pamali #hororindonesia #surabaya",
+  "judul": "Lampu ini nyala tiap malam, padahal kabelnya sudah dipotong",
+  "deskripsi": "Lampu sumur di rumah Rara nyala lagi. Padahal kabelnya sudah dipotong Kakek. Katanya boros. Tiap malam, lampunya makin dekat ke rumah.\nPekanbaru, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #hororindonesia #ceritaseram #pekanbaru",
   "playlist": "Rara & Nenek",
   "tag": [
    "animasi horor",
    "animasi horor indonesia",
    "cerita horor",
-   "cerita horor surabaya",
+   "cerita horor animasi",
    "cerita seram",
-   "horor indonesia"
+   "horor indonesia",
+   "cerita horor pekanbaru"
   ],
-  "komentar_tersemat": "Rara cuma menekan tombolnya tiga kali. Di rol filmnya... ada empat foto. — Ratih, 101,3"
+  "komentar_tersemat": "Aku tidur lampunya nyala. Kamu? — Ratih, 101,3"
  },
  "tiktok": {
-  "caption": "Kata orang tua, jangan foto bertiga. Di album rumah itu, yang di tengah sudah digunting.\nSurabaya, 1998. \"Cucu Kakek cuma satu.\"\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #pamali #hororindonesia #surabaya"
+  "caption": "Yang di rumahnya sering bilang \"matikan lampunya, boros\"... malam ini biarkan menyala.\nLampu sumur itu kabelnya sudah dipotong Kakek. Tapi tiap malam nyala lagi. Pekanbaru, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #hororindonesia #ceritaseram #pekanbaru"
  },
  "instagram": {
-  "caption": "Kata orang tua, jangan foto bertiga. Di album rumah itu, yang di tengah sudah digunting.\nSurabaya, 1998. \"Cucu Kakek cuma satu.\"\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #pamali #hororindonesia #surabaya"
+  "caption": "Yang di rumahnya sering bilang \"matikan lampunya, boros\"... malam ini biarkan menyala.\nLampu sumur itu kabelnya sudah dipotong Kakek. Tapi tiap malam nyala lagi. Pekanbaru, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #hororindonesia #ceritaseram #pekanbaru"
  },
  "facebook": {
-  "caption": "Kata orang tua, jangan foto bertiga. Di album rumah itu, yang di tengah sudah digunting.\nSurabaya, 1998. \"Cucu Kakek cuma satu.\"\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #pamali #hororindonesia #surabaya"
+  "caption": "Yang di rumahnya sering bilang \"matikan lampunya, boros\"... malam ini biarkan menyala.\nLampu sumur itu kabelnya sudah dipotong Kakek. Tapi tiap malam nyala lagi. Pekanbaru, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #hororindonesia #ceritaseram #pekanbaru"
  },
  "pendukung": {
-  "threads": "\"Nek... di foto ini ada yang nutup mata. Itu siapa?\"\n\n\"Kamu motretnya di kamar gelap? Jangan lagi, Nak.\"\n\n(cerita fiksi) — Ratih, 101,3",
-  "story": "Satu foto bertiga. Yang di tengah digunting.",
-  "stiker_pilihan": "Tempel lagi · Biarkan",
+  "threads": "\"Nek, lampu sumur nyala lagi. Padahal kabelnya sudah dipotong Kakek.\"\n\n\"Biar gelap. Boros.\"\n\nMalam kedua, lampunya sudah di jendela.\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Malam ini lampu kamarmu...",
+  "stiker_pilihan": "Nyala · Mati",
   "balasan_siap": [
    {
-    "bila": "bertanya siapa yang digunting",
-    "balas": "Kata Kakek, cucunya cuma satu. — Ratih"
-   },
-   {
     "bila": "bertanya Kakek bagaimana",
-    "balas": "Lampunya belum menyala lagi. — Ratih"
+    "balas": "Lampunya belum mau menyala. Tidak ada yang berani mengganti. — Ratih"
    },
    {
-    "bila": "bilang punya foto seperti itu",
-    "balas": "Coba hitung lagi orangnya malam ini. — Ratih"
+    "bila": "bilang bapaknya juga suka mematikan lampu",
+    "balas": "Malam ini biarkan satu menyala. — Ratih"
+   },
+   {
+    "bila": "bertanya siapa abangnya",
+    "balas": "Yang takut gelap. Sekarang gantian. — Ratih"
    }
   ]
- }
+ },
+ "alasan_teks": "25 Des: judul = kejadian biasa yang tidak mungkin benar, tanpa tagar (laporan/2026-12-25/riset-akun-selalu-ramai.md §4–5); komentar tersemat = pertanyaan ringan yang bisa dijawab satu kata."
 }

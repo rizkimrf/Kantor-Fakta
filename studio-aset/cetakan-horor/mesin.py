@@ -215,9 +215,9 @@ for b in baris:
 
 # ---------- 4. subtitle per tokoh ----------
 WARNA = {"ratih": "#E8913A", "dodi": "#8FC4E8", "nek": "#9FD27E", "upik": "#FF6B7A", "penelepon": "#D7263D", "narator": "#EDE6D6",
-         "tamu_anak": "#F2C14E", "tamu_tua": "#C9B6E4", "tamu_pria": "#7FD1C7"}
+         "tamu_anak": "#F2C14E", "tamu_tua": "#C9B6E4", "tamu_pria": "#7FD1C7", "kakek": "#7FD1C7", "buyut": "#D9D9D9", "abang": "#D9D9D9"}
 NAMA = {"ratih": "KAK RATIH", "dodi": "DODI", "nek": "NEK IJAH", "upik": "UPIK", "penelepon": "PENELEPON", "narator": "",
-        "tamu_anak": "TAMU", "tamu_tua": "TAMU", "tamu_pria": "TAMU"}
+        "tamu_anak": "TAMU", "tamu_tua": "TAMU", "tamu_pria": "TAMU", "kakek": "KAKEK", "buyut": "BUYUT", "abang": "ABANG"}
 # DNA 13 Des (format satu-kasus): tokoh tamu memakai nama dari linimasa "nama_tamu", mis. {"tamu_tua": "NENEK"};
 # "gaya_sub": "dna" = teks bawah satu baris tanpa karaoke, label nama hanya saat suara selain Ratih bicara.
 NAMA.update({k: v.upper() for k, v in LIN.get("nama_tamu", {}).items()})

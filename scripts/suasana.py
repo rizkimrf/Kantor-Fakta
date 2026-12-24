@@ -33,7 +33,7 @@ PRESET = {
 }
 # posisi tokoh di panggung stereo (-1 kiri .. 1 kanan) — penonton duduk di tengah, di antara mereka
 POSISI = {"ratih": -0.12, "dodi": 0.30, "nek": -0.35, "upik": 0.40, "penelepon": 0.0, "narator": 0.0,
-          "tamu_anak": 0.35, "tamu_tua": -0.32, "tamu_pria": 0.28}
+          "tamu_anak": 0.35, "tamu_tua": -0.32, "tamu_pria": 0.28, "kakek": 0.28, "buyut": -0.05, "abang": 0.05}
 
 
 def db(x): return 10 ** (x / 20)

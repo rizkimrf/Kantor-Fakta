@@ -5,28 +5,48 @@
  "untuk_anak": false,
  "jadwal": "2026-12-25 19:30 WITA",
  "youtube": {
-  "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
-  "deskripsi": "Jangan jawab kalau Ibu memanggilmu sekali tengah malam... itu bukan Ibu.\nKalau kamu Bayu... kamu bangunkan Ibu, atau pura-pura tidur?\nKasus 05 · Yogyakarta.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #ceritaseram #misteri #hororindonesia #hantu #yogyakarta #radiokentongan",
-  "playlist": "Kasus",
+  "judul": "Tiap jam satu malam Ibu memanggilku. Kata Bapak, cuma angin",
+  "deskripsi": "Kalau namamu dipanggil cuma sekali malam-malam, jangan dijawab. Rara menjawab... karena itu suara Ibu.\nYogyakarta, 1994. Kata Bapak, cuma angin.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #pamali #hororindonesia #yogyakarta",
+  "playlist": "Rara & Nenek",
   "tag": [
+   "animasi horor",
+   "animasi horor indonesia",
    "cerita horor",
    "dipanggil tengah malam",
-   "dipanggil malam hari",
-   "suara ibu memanggil",
-   "yogyakarta",
-   "horor jogja",
+   "jangan jawab kalau dipanggil malam",
+   "cerita horor jogja",
    "cerita seram",
    "horor indonesia"
   ],
-  "komentar_tersemat": "Pernah dengar namamu dipanggil, padahal di rumah sedang sendirian? Dari arah mana suaranya? — Ratih, 101,3"
+  "komentar_tersemat": "Aku pernah dipanggil begitu. Cuma sekali, jam satu. Kamu pernah? — Ratih, 101,3"
  },
  "tiktok": {
-  "caption": "Jangan jawab kalau Ibu memanggilmu sekali tengah malam... itu bukan Ibu.\nKalau kamu Bayu... kamu bangunkan Ibu, atau pura-pura tidur?\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #ceritaseram #misteri #hororindonesia #hantu #yogyakarta #radiokentongan"
+  "caption": "Kalau namamu dipanggil cuma sekali malam-malam, jangan dijawab. Rara menjawab... karena itu suara Ibu.\nYogyakarta, 1994. Kata Bapak, cuma angin.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #pamali #hororindonesia #yogyakarta"
  },
  "instagram": {
-  "caption": "Jangan jawab kalau Ibu memanggilmu sekali tengah malam... itu bukan Ibu.\nKalau kamu Bayu... kamu bangunkan Ibu, atau pura-pura tidur?\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #ceritaseram #misteri #hororindonesia #hantu #yogyakarta #radiokentongan"
+  "caption": "Kalau namamu dipanggil cuma sekali malam-malam, jangan dijawab. Rara menjawab... karena itu suara Ibu.\nYogyakarta, 1994. Kata Bapak, cuma angin.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #pamali #hororindonesia #yogyakarta"
  },
  "facebook": {
-  "caption": "Jangan jawab kalau Ibu memanggilmu sekali tengah malam... itu bukan Ibu.\nKalau kamu Bayu... kamu bangunkan Ibu, atau pura-pura tidur?\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #ceritaseram #misteri #hororindonesia #hantu #yogyakarta #radiokentongan"
- }
+  "caption": "Kalau namamu dipanggil cuma sekali malam-malam, jangan dijawab. Rara menjawab... karena itu suara Ibu.\nYogyakarta, 1994. Kata Bapak, cuma angin.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #pamali #hororindonesia #yogyakarta"
+ },
+ "pendukung": {
+  "threads": "\"Nek... ada yang manggil Rara. Di luar pagar.\"\n\n\"Kalau cuma sekali, jangan dijawab. Itu bukan orang.\"\n\n\"Tapi... itu suara Ibu.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Jam satu malam. Namamu dipanggil. Cuma sekali.",
+  "stiker_pilihan": "Jawab · Pura-pura tidur",
+  "balasan_siap": [
+   {
+    "bila": "bertanya Bapak menjawab atau tidak",
+    "balas": "Paginya gordennya belum dibuka. Fotonya sudah menghadap depan lagi. — Ratih"
+   },
+   {
+    "bila": "bertanya kenapa Bapak tidak membukakan",
+    "balas": "Kata Bapak, waktu itu cuma angin. — Ratih"
+   },
+   {
+    "bila": "bilang pernah dipanggil juga",
+    "balas": "Dari arah mana? Malam ini jangan dijawab dulu. — Ratih"
+   }
+  ]
+ },
+ "alasan_teks": "25 Des: judul = kejadian biasa yang tidak mungkin benar, tanpa tagar (laporan/2026-12-25/riset-akun-selalu-ramai.md §4–5); komentar tersemat = pertanyaan ringan yang bisa dijawab satu kata."
 }

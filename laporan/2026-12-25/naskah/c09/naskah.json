@@ -1,0 +1,71 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Lampu ini nyala tiap malam, padahal kabelnya sudah dipotong",
+ "latar": "Halaman belakang rumah di Pekanbaru 1998 (kota & tahun hanya di label kertas): sumur timba, lampu bohlam dengan kabel terpotong, jendela kamar Rara, kamar Kakek; kain motif pucuk rebung digambar sendiri",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "gema_dari": "awal",
+  "nomor": 9,
+  "judul": "Boros",
+  "tempat": "Rumah (fiktif) di Pekanbaru",
+  "kota_label": "Pekanbaru, 1998",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan. Kebiasaan rumah: orang tua menyuruh mematikan lampu karena boros."
+  ],
+  "pantangan": "-",
+  "tokoh": {
+   "Rara": "anak",
+   "Nenek": "nenek Rara",
+   "Kakek": "hemat listrik; mematikan lampu sumur di malam abangnya keluar",
+   "Abang": "hantu; abang Rara yang meninggal waktu kecil, takut gelap",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "Biar gelap. Boros.",
+   "Jangan, Kek. Boros."
+  ],
+  "kebohongan": "boros",
+  "kata_kembali": "Boros",
+  "menerkam": "Dik",
+  "jawaban_satu_kata": [
+   "nyala",
+   "mati"
+  ],
+  "makhluk": "Abang hitam-putih seperti foto lama, umur 5 tahun, memegang bohlam yang menyala dengan kabel terpotong; pupilnya sangat lebar karena terlalu lama di gelap. Tanpa darah, jatuhnya tidak diperlihatkan (cuma sandal kecil di bibir sumur).",
+  "pemicu_komentar": [
+   "Tidur lampu nyala atau mati",
+   "Bapakku juga selalu bilang boros",
+   "Kakek diapakan sesudah itu",
+   "Kenapa Rara tidak pernah diberi tahu"
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "anak hitam-putih di samping sumur memegang bohlam menyala yang kabelnya terpotong"
+  },
+  "emosi": "kasihan pada anak yang takut gelap, lalu merinding karena ia membalas dengan kata Kakeknya",
+  "dikirim_ke": "bapak atau kakek yang suka bilang boros",
+  "kebiasaan_tokoh": {
+   "Kakek": "mematikan semua lampu, 'boros'",
+   "Rara": "menyalakan lampu untuk yang takut gelap"
+  },
+  "orisinal": "Cerita karangan tim. cek_orisinal bersih (5 kata) terhadap 4.290 teks dan (4 kata) terhadap 24 transkrip pembanding 25 Des.",
+  "gambar_per_baris": [
+   "Abang memegang bohlam menyala di samping sumur, menatap penonton",
+   "Kakek memegang tang, kabel terpotong di tangannya, menutup pintu dapur",
+   "titik lampu di sumur; lalu titik yang sama di balik jendela kamar",
+   "bohlam menyala tepat di wajah Abang, memenuhi jendela",
+   "Rara mengukur tinggi: tangannya di atas kepala Abang",
+   "Nenek; lalu sandal kecil di bibir sumur, lampunya padam",
+   "rumah dari luar, semua jendela menyala satu per satu; Abang duduk di tengah cahaya, tersenyum",
+   "satu jendela tetap hitam",
+   "Kakek menekan sakelar berkali-kali; gelap",
+   "bohlam menyala pelan di samping Kakek, wajah Abang; lalu ia meniupnya",
+   "Ratih di meja radio; lampu studio berkedip"
+  ]
+ }
+}

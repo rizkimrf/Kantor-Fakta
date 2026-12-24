@@ -1,0 +1,58 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Tahun baru sudah lewat, kok di luar masih ada yang ngitung?",
+ "latar": "Rumah di gang Jakarta, malam tahun baru 1997 (hanya di label kertas): ruang tamu, jendela, pagar; terminal malam, bangku kayu",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "gema_dari": "tengah",
+  "nomor": 10,
+  "judul": "Nanti Dijemput",
+  "tempat": "Rumah (fiktif) di Jakarta",
+  "kota_label": "Jakarta, 1997",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "tokoh": {
+   "Rara": "anak",
+   "Nenek": "hantu; ditinggal di terminal setahun lalu",
+   "Bapak": "berjanji 'nanti saya jemput'",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "Nanti saya jemput.",
+   "Nanti... Ibu jemput."
+  ],
+  "kebohongan": "nanti|jemput",
+  "kata_kembali": "Nanti",
+  "menerkam": "Enam",
+  "jawaban_satu_kata": [
+   "ibu",
+   "bapak",
+   "nenek",
+   "anakku"
+  ],
+  "makhluk": "Nenek hitam-putih, wajahnya penuh garis hitungan (coretan lima-lima) karena setahun menghitung. Tanpa luka.",
+  "pemicu_komentar": [
+   "Siapa yang dijanjikan nanti",
+   "Bapak dijemput atau tidak",
+   "Sudah telepon orang tua malam ini",
+   "Kenapa Nenek tidak pulang sendiri"
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "kembang api habis; di balik jendela ada bibir yang masih menghitung"
+  },
+  "emosi": "kangen orang tua di malam tahun baru, lalu bersalah, lalu merinding",
+  "dikirim_ke": "saudara yang belum pulang atau menelepon orang tua",
+  "kebiasaan_tokoh": {
+   "Rara": "menyuruh hantu masuk karena dingin"
+  },
+  "orisinal": "Cerita karangan tim. cek_orisinal bersih (5 kata) terhadap 4.290 teks dan (4 kata) terhadap 24 transkrip pembanding 25 Des."
+ }
+}

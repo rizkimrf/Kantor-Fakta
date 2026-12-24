@@ -1,0 +1,77 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Gelasku kosong tiap pagi, padahal aku nggak minum",
+ "latar": "Kamar Rara di rumah Nenek, Semarang 1995 (kota & tahun hanya di label kertas): kasur, gelas di meja kecil, jendela; kilas balik: ruang tengah, Mas Danu main gim di TV tabung, Buyut di ranjang",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "gema_dari": "tengah",
+  "nomor": 8,
+  "judul": "Sebentar",
+  "tempat": "Rumah (fiktif) di Semarang",
+  "kota_label": "Semarang, 1995",
+  "sumber_pantangan": [
+   "Pesan orang tua yang umum: gelas minum malam hari ditutup. Tidak diklaim sebagai adat daerah tertentu."
+  ],
+  "pantangan": "Gelas minum malam hari ditutup.",
+  "tokoh": {
+   "Rara": "anak",
+   "Nenek": "nenek Rara, anak Buyut",
+   "Buyut": "hantu; meninggal kehausan menunggu Mas Danu",
+   "Mas Danu": "sepupu Rara, menjawab 'sebentar' lalu lupa",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "Sebentar, Buyut.",
+   "Sebentar... Nak."
+  ],
+  "kebohongan": "sebentar",
+  "kata_kembali": "Sebentar",
+  "menerkam": "Asin",
+  "jawaban_satu_kata": [
+   "ibu",
+   "mama",
+   "nenek",
+   "adikku",
+   "bapak"
+  ],
+  "makhluk": "Buyut hitam-putih seperti foto lama; kulit & bibir retak seperti tanah kering karena menunggu minum semalaman. Tanpa darah.",
+  "pemicu_komentar": [
+   "Siapa yang terakhir minta tolong dan dijawab sebentar",
+   "Mas Danu dikasih minum atau tidak",
+   "Kebiasaan bilang sebentar ke orang tua",
+   "Gelas malam harus ditutup di rumahmu?"
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Buyut minum dari gelas Rara sambil menatap penonton"
+  },
+  "emosi": "rasa bersalah kecil pada orang tua, lalu lega karena Rara memberi minum, lalu merinding",
+  "dikirim_ke": "saudara atau anak yang suka menjawab 'sebentar'",
+  "kebiasaan_tokoh": {
+   "Nenek": "selalu punya jebakan kecil dari dapur",
+   "Rara": "menawari hantu dengan sopan"
+  },
+  "orisinal": "Cerita karangan tim. cek_orisinal bersih (5 kata) terhadap 4.290 teks dan (4 kata) terhadap 24 transkrip pembanding 25 Des.",
+  "gambar_per_baris": [
+   "Buyut minum dari gelas Rara (gelas.py)",
+   "tangan Nenek menabur garam ke gelas",
+   "gelas di meja, airnya turun sendiri dua kali",
+   "wajah Buyut memenuhi layar, bibir retak",
+   "Nenek menutup mulut, mata membesar",
+   "Rara memegang tangan Buyut, menunjuk foto",
+   "kilas balik berwarna pudar: tangan Buyut meraih gelas kosong",
+   "punggung Mas Danu di depan TV gim, tanpa menoleh",
+   "jendela dari gelap ke terang; tangan itu sudah jatuh; TV masih menyala",
+   "Rara menyodorkan gelas baru; retakan memudar, Buyut tersenyum pelan",
+   "Mas Danu telentang, cuma matanya bergerak; bibirnya mulai retak",
+   "tangan Mas Danu meraih gelas kosong (posisi sama dengan Buyut)",
+   "wajah Buyut di samping kasur, berbisik, tidak menoleh",
+   "Ratih di meja radio, gelas di sampingnya tinggal setengah"
+  ]
+ }
+}

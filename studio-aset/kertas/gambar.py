@@ -13,7 +13,7 @@ class Konteks:
         for d, w in ((-FPS // 30, .25), (0, .5), (FPS // 30, .25)):
             q = MULUT[min(NF - 1, max(0, s.f + d))]; a += w * (min(1, max(0, (q.get('a', 0) - .16) * 1.25)) if q['s'] == siapa else 0)
         return a
-WS = {'tamu_anak': '#FFE9A8', 'tamu_tua': '#FFD6C2', 'tamu_pria': '#CFE6F2', 'ratih': '#FFF6E2'}
+WS = {'tamu_anak': '#FFE9A8', 'tamu_tua': '#FFD6C2', 'tamu_pria': '#CFE6F2', 'kakek': '#CFE6F2', 'buyut': '#E6E6E6', 'abang': '#E6E6E6', 'ratih': '#FFF6E2'}
 _ck = {}
 def _teks(c):                                                   # kotak teks bawah: huruf tebal krem, garis tepi gelap, tanpa latar
     k = c['a']
