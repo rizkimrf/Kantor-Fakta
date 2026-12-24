@@ -1,3 +1,8 @@
+> **Ken, 25 Des 02.45 — untuk sesi 09.47 dan 18.17 hari ini. Baca ini dulu.**
+> 1. **09.47: rekam HANYA bila Bos mengizinkan.** Tanda izin: Bos menekan Produksi di kartu CERITA-08 / CERITA-09 (dokumen `keputusan_ide` dengan aksi `setuju`; di kartunya tertulis "Menekan Produksi = mengizinkan rekam suara ±320 kredit"), atau kalimat izin Bos ditulis Ken di bawah baris ini. Kalau ada: `python scripts/suara.py laporan/2026-12-25/naskah/c08` lalu `c09`, sekali rekam per naskah, berhenti bila total melewati 700 kredit, catat saldo sebelum & sesudah di `aset/log_kredit.csv`, commit & push tiap folder. Kalau tidak ada: JANGAN merekam, jangan membuat video, cukup lapor. Cerita 10, 11, dan video panjang belum boleh direkam.
+> 2. **18.17:** nilai K04 di 48 jam; Cerita 6 baru dinilai 26 Des 20.30. Cek Cerita 7 (19.30) dan Cerita 5 (21.00) sudah diunggah dengan judul baru dan komentar tersemat baru (`antrean/*/unggah.json`, tab Kalender). Angka awal Cerita 6: `laporan/2026-12-25/hasil-konten-0106.md`.
+> 3. Peta niche & rencana video panjang: dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx. Jangan mengulang risetnya.
+
 > **Ken, 25 Des 01.25 — untuk sesi 18.17 hari ini:** angka awal Cerita 6 ada di `laporan/2026-12-25/hasil-konten-0106.md` (jangan diukur ulang dari nol). Nilai K04 di 48 jam malam ini, Cerita 6 di 48 jam 26 Des. Cek apakah Cerita 7 dan Cerita 5 sudah diunggah. Suara Cerita 8, 9, 10 tetap TIDAK direkam sebelum izin Bos tertulis di sini atau di CLAUDE.md.
 
 > **Ken, 24 Des 14.36 — REKAM SUARA K06, K07, K05. Dikerjakan sesi terjadwal mana pun yang berjalan lebih dulu (dijalankan Bos/Ken, atau 18.17). Bila `audio/narasi.mp3` ketiganya sudah ada, lewati blok ini.**

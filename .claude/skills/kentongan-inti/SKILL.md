@@ -1,6 +1,6 @@
 ---
 name: kentongan-inti
-description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. DNA TERKUNCI 24 DES (panggung kertas & batik) di bagian paling atas mengalahkan aturan lain yang bertentangan. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
+description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. DNA TERKUNCI 24 DES (panggung kertas & batik) di bagian paling atas mengalahkan aturan lain yang bertentangan; Cerita 8–10 memakai §UJI CERITA 8–10. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
 ---
 
 # Radio Kentongan — 1 halaman yang wajib diingat semua orang
@@ -38,6 +38,18 @@ Bukti: `laporan/2026-12-24/dna-akun.md` (16 akun, 25 naskah). Bos: "saya tidak i
 **Gerak (Bos 24 Des 16.25: "animasi yang patah patah").** 60 bingkai per detik (`"fps": 60`). Kamera TIDAK melompat atau menyapu cepat: pindah bidikan = potong keras, di dalam bidikan hanya dorongan pelan (`bidik()`, ≤ 6 px per bingkai di 60 fps). Gerak lengan/kepala ≥ 0,5 dtk. Tokoh selalu bernapas/berkedip/menggerakkan tangan. Bidikan berganti tiap 2–4 dtk. Peralihan sobekan kertas paling banyak 3 kali per video (ganti waktu/tempat).
 **Tidak menyalin.** Sebelum rekam, naskah dicek terhadap `data/akun` (tidak ada 5 kata berurutan yang sama) dan ujung cerita tidak sama dengan video pesaing.
 Contoh: `laporan/2026-12-24/kerja/v5/{k06,k05,k07}/naskah_suara.txt`. Nilai 72 jam: rata-rata ditonton 70%, detik 5→10 80%, tetap menonton 57%. Dua dari tiga video lewat 5.000 = lanjut; kalau tidak, yang diganti CERITANYA, bukan gambarnya.
+
+## UJI CERITA 8–10 — SATU KATA YANG KEMBALI (Bos 25 Des 01.32: "jika ada langsung perbaiki untuk tahap cerita 8 dan 9 nya")
+Bukti: `laporan/2026-12-25/riset-akun-selalu-ramai.md` (116 akun, 15 negara) dan peta niche 1.089 kanal (dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx, `data/peta_niche.csv`). **Gambar, pemeran, dan suara tetap terkunci (§DNA TERKUNCI).** Yang diuji hanya bentuk ceritanya, di Cerita 8, 9, 10; Cerita 5–7 tetap bentuk lama.
+1. **Kalimat 1 = kejadian rumah biasa + kebalikannya** ("Gelas Rara kosong lagi. Padahal Rara nggak minum."). Akibat dan sebab yang bertabrakan, diucapkan tokoh, ≤ 5 dtk.
+2. **Satu kata biasa yang diucapkan semua orang** jadi kesalahan orang dewasa, lalu diucapkan kembali oleh hantunya sebagai kalimat menerkam (≤ kata ke-34). Bank: `data/kata_kembali.json`; satu kata dipakai satu kali.
+3. **65–92 kata, ≤ 620 huruf, 34–54 dtk.** Kota & tahun hanya di label kertas, tidak diucapkan. Kalimat yang menjelaskan gambar dibuang.
+4. **Hantunya tidak jahat: ia korban kata itu.** Penonton sayang dulu, baru takut.
+5. **Penutup Ratih = pertanyaan yang bisa dijawab satu kata** ("lampunya nyala, atau mati?"). Komentar tersemat = jawaban Ratih sendiri, bukan perintah.
+6. Judul = kalimat 1 versi "aku" (≤ 60 huruf). Naskah.json `"bentuk": "pendek"`; gerbang `scripts/cek_kertas.py` 12 butir sebelum rekam.
+**Tidak terbukti menentukan (jangan dikejar lagi):** jam unggah, tagar, panjang judul, durasi, jumlah unggahan per hari, terang/kontras gambar, wajah besar di detik 0.
+**Nilai di 48 jam:** tetap menonton ≥ 60% (Cerita 6: 50,2%), rata-rata ditonton ≥ 75%, minimal 5 komentar. Dua dari tiga lolos = bentuk ini diusulkan ke Bos jadi bentuk tetap; kalau tidak, kembali ke 60–80 dtk.
+**Jangan mirip:** Frekuensi Remang ("siaran untuk yang belum tidur") dan Kentong Malam (kentongan) sudah lebih dulu jalan. Sapaan & sampul kita tidak memakai kalimat mereka.
 
 ## STANDAR 24 DES (v3) — PEMBUKA UNTUK ORANG ASING (mengalahkan SEMUA aturan di bawah bila bertentangan)
 Bukti: `laporan/2026-12-24/akar-masalah-youtube.md` (43 video, data penuh). 99,6% penonton bukan pelanggan, 46% berumur 13–17. Di detik 5 horor kita sama dengan video fakta; seluruh selisihnya terjadi di **detik 5–12**, saat naskah memperkenalkan orang/tempat. Video kita yang tembus 2.500 views hampir selalu ditonton rata-rata ≥ 70% durasi (horor kita 44,5%). Contoh naskah: `laporan/2026-12-24/kerja/v3/k05/naskah_suara.txt` dan `k04`. Gerbang: `cek_standar.py` (naskah.json `"pembuka": "kejadian"`, `kasus.sudut: "aku"` → S1, S14–S19), `scripts/cek_monetisasi.py`, `scripts/audit_gerak.py`.

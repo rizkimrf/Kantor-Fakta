@@ -12,7 +12,7 @@
     "tamu_pria": {"nama": "Tamu pria (nama per kasus)", "suara": "Jonathan - News Anchor (dipakai ulang)", "voice_id": "QC3gSHMyKh8m20lGyUNZ", "stability": 0.5, "similarity_boost": 0.75},
     "kakek":     {"nama": "Kakek hidup (25 Des, Cerita 9)", "suara": "Jonathan - News Anchor (dipakai ulang; linimasa nada -1.8 supaya lebih tua)", "voice_id": "QC3gSHMyKh8m20lGyUNZ", "stability": 0.45, "similarity_boost": 0.75},
     "buyut":     {"nama": "Buyut, hantu (25 Des, Cerita 8)", "suara": "Bunaya - Mysterious, Clear and Chilling (dipakai ulang; linimasa nada -2.0)", "voice_id": "dvWFQHCY2Y64dYruqGaE", "stability": 0.3, "similarity_boost": 0.8},
-    "abang":     {"nama": "Abang, hantu anak (25 Des, Cerita 9)", "suara": "Kak Ceria - Cute Kids Storyteller (dipakai ulang; linimasa nada -1.2 supaya beda dari Rara)", "voice_id": "d15jrIAARvF899pDoC6T", "stability": 0.35, "similarity_boost": 0.75}
+    "abang":     {"nama": "Abang, hantu anak (25 Des, Cerita 9)", "suara": "Kak Ceria - Cute Kids Storyteller (dipakai ulang; linimasa nada +1.0 dan gema sumur: anak yang lebih kecil dari Rara)", "voice_id": "d15jrIAARvF899pDoC6T", "stability": 0.35, "similarity_boost": 0.75}
   },
   "alias": {"KAK RATIH": "ratih", "RATIH": "ratih", "DODI": "dodi", "NEK IJAH": "nek", "NEK": "nek", "UPIK": "upik", "PENELEPON": "penelepon", "TAMU ANAK": "tamu_anak", "TAMU TUA": "tamu_tua", "TAMU PRIA": "tamu_pria", "KAKEK": "kakek", "BUYUT": "buyut", "ABANG": "abang"},
   "efek_telepon": {"perlambat": 0.88, "filter": "highpass=f=380,lowpass=f=3000,acompressor=threshold=-18dB:ratio=4,volume=1.4", "desis_db": -38}

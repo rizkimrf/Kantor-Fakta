@@ -2,6 +2,18 @@
 Berlaku untuk semua video panjang 16:9. DNA 13 Des (kentongan-inti §DNA) tetap jadi dasar; aturan di sini menambah, tidak mengurangi.
 Mesin: `scripts/siapkan_paket_panjang.py` (cloud) → `scripts/pratinjau_paket.py` (QC cloud) → `blender/render-panjang.bat` (laptop Bos).
 
+## 0. PERBAIKAN 25 DES (riset 107 kanal baru, 1.900 video; dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx) — mengalahkan butir di bawah bila bertentangan
+- **Gaya gambar: menunggu keputusan Bos.** Usul: panggung kertas yang sama dengan Shorts (gaya terkunci 24 Des), menggantikan lukisan gelap + Blender. Jangan memulai gambar sebelum Bos memilih.
+- **Pembuka 0:00–1:30:** kejadian mustahil diceritakan "aku" (≤ 20 dtk) → tiga kebiasaan kecil yang membuat penonton sayang pada orangnya. Tanpa logo, salam, bab, atau minta subscribe. (Kanal yang gagal membuka dengan ajakan subscribe atau menjelaskan ritual.)
+- **Hitungan** diperkenalkan di 1:30–3:00 (lima orang, empat puluh malam, tujuh nama) dan berjalan sampai menit 9; tiap 60–90 dtk satu bukti baru, tiap penjelasan masuk akal gugur satu per satu.
+- **Kebenaran ±65–75%:** pelakunya orang dekat, kesalahannya satu kata sehari-hari (`data/kata_kembali.json`). Sesudahnya satu kebaikan kecil, lalu kata itu kembali. Penutup = pertanyaan satu kata, penonton menebak pelakunya.
+- **Durasi 12–20 menit.** Di kanal yang sama, 1,6× lebih panjang dari biasanya = 2,3× views; lebih pendek = 0,4–0,65× (hubungan, belum tentu sebab). Sesudah 6 cerita panjang: gabungan ±1 jam (bukan kumpulan Shorts).
+- **Dicari:** judul = kejadiannya dalam kalimat biasa + " | Animasi Horor Indonesia"; frasa yang sama sekali di baris 1 deskripsi. Bukan huruf besar semua. Kata yang dicari: cerita horor animasi, animasi horor indonesia, cerita horor pengantar tidur, radio horor.
+- **Beranda:** total menit yang ditonton lebih penting daripada persennya (support.google.com/youtube/answer/141805). Uji 3 judul/sampul lewat fitur "Uji & bandingkan" kalau tersedia di akun.
+- **Sampul:** 2–4 kata + satu benda + satu cahaya hangat.
+- **Sering:** satu per minggu cukup; jeda unggahan tidak memengaruhi pertumbuhan menurut YouTube.
+- Ukuran pertama: 1.000 tayangan dalam 7 hari, rata-rata ditonton > 4 menit.
+
 ## 1. Bentuk & durasi
 - **12–18 menit**, satu cerita utuh yang BERBEDA dari Shorts (Bos 14 Des). ≥ 8 menit supaya iklan tengah bisa dipasang.
 - **Cold open 0:00–0:45**: ancaman sudah terlihat di bingkai pertama (= sampul), kalimat 1 ≤ 12 kata berisi keanehan + tempat/angka, judul pembuka 2–4 kata sama persis dengan teks sampul, lalu logo kentongan 2,5 dtk. Tidak ada salam, tidak ada "sebelum mulai".
