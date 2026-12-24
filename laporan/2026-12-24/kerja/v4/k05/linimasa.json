@@ -159,7 +159,9 @@
    ],
    "p": {
     "sudah": 1,
-    "lepas": -5
+    "lepas": -5,
+    "basah": 1,
+    "fajar": 0.15
    },
    "jeda": 0.7
   },

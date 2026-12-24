@@ -12,7 +12,7 @@ Cerita fiksi. Semua tokoh dan kejadian rekaan.
 
 #animasi #horor #misteri
 ```
-Komentar tersemat: Plester di pipinya pindah sebelah. Kak Ratih baru lihat waktu diputar ulang. — Ratih, 101,3
+Komentar tersemat: Bayangannya di dinding sudah beda sejak detik pertama. Kak Ratih baru lihat waktu diputar ulang. — Ratih, 101,3
 
 ## TikTok / Instagram Reels / Facebook Reels
 ```

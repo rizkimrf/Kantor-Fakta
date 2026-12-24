@@ -25,12 +25,12 @@
    "jangan dijawab",
    "Nggak dijawab"
   ],
-  "makhluk": "Tanpa nama; memakai wajah Rara. Yang janggal: bayangan berambut panjang, plester di pipi yang salah, mata tanpa kilau. Tidak ada kekerasan; nasib Rara tidak diperlihatkan.",
+  "makhluk": "Tanpa nama; memakai wajah Rara. Yang janggal: bayangan berambut panjang dengan jari panjang, plester di pipi sebaliknya (dibanding video kuku), mata tanpa kilau. Tidak ada kekerasan; nasib Rara tidak diperlihatkan.",
   "pemicu_komentar": [
    "Rara yang asli ada di mana",
    "Bayangan di dinding yang tidak cocok",
-   "Plester di pipi yang berpindah sisi",
-   "Kasihan pada yang menangis di dapur"
+   "Kasihan pada yang menangis di dapur",
+   "Penonton video kuku: plester Rara ada di pipi yang lain"
   ],
   "detail_janggal": {
    "detik": 0.3,
@@ -65,7 +65,7 @@
     5.5
    ],
    "narasi": "Nek, nanti malam kalau Rara manggil dari dapur, jangan dijawab, ya.",
-   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara holds Grandma's arm on the bed and warns her; her shadow on the wall has long loose hair and long fingers",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara holds Grandma's arm on the bed and warns her; her shadow on the wall has long loose hair and a long clawed hand above Grandma",
    "pembicara": "tamu_anak",
    "teks_layar": "SUARA RARA DARI DAPUR"
   },
@@ -102,7 +102,7 @@
     17.8
    ],
    "narasi": "Nek... bukain pintunya. Gelap.",
-   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, small fingers reach out under the dark kitchen door",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the door handle turns twice; small fingers reach out under the dark kitchen door",
    "pembicara": "tamu_anak"
   },
   {
@@ -129,7 +129,7 @@
     29.1
    ],
    "narasi": "Menjelang subuh, suara itu hilang. Nenek membuka pintu dapur.",
-   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the gap is empty; at dawn Grandma opens the kitchen door",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the gap is empty, damp drops on the floor, dawn light; Grandma opens the kitchen door",
    "pembicara": "ratih"
   },
   {

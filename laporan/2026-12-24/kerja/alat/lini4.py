@@ -53,7 +53,7 @@ L["k05"] = {**umum(5, "YOGYAKARTA", "SUARA RARA|*DARI DAPUR*", 53, {"adegan": "r
   B("r5_celah", "diam", .55, efek="jauh", jeda=.95),
   B("r5_diam", "diam", .6, p={"melek": "k:7:.2"}, jeda=.45),
   B("r5_celah", "diam", .65, p={"sudah": 1, "lepas": "k:2:.1"}, efek="jauh", jeda=.55),
-  B("r5_celah", "diam", .3, [P(5, "r5_subuh", p={"buka5": "k:6:-.1"})], p={"sudah": 1, "lepas": -5}, jeda=.7),
+  B("r5_celah", "diam", .3, [P(5, "r5_subuh", p={"buka5": "k:6:-.1"})], p={"sudah": 1, "lepas": -5, "basah": 1, "fajar": .15}, jeda=.7),
   B("r5_subuh", "diam", .45, [P(1, "r5_tepung", p={"baris2": "k:10:-.1"})], lanjut=True, jeda=.2),
   B("r5_tepung", "diam", .7, [P(1, "r5_akhir")], lanjut=True, jeda=1.0)],
  "sfx": [musik(0, 3, 6, 1.0, .1), {"jenis": "ketukan", "baris": 4, "kata": "awal", "geser": -.85, "n": 2, "serang": 14, "g": .45}, {"jenis": "bisik", "baris": 5, "kata": 5, "dur": 1.8, "pan": .5}, {"jenis": "detak", "baris": 5, "kata": 3, "n": 4, "jarak": .8, "serang": .03, "g": .55},

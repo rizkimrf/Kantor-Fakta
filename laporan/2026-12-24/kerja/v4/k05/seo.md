@@ -17,7 +17,7 @@ Nenek cuma menuruti pesan cucunya.
 Cerita fiksi. Semua tokoh dan kejadian rekaan.
 #ceritahoror #animasihoror #hororindonesia #ceritamisteri #radiokentongan
 ```
-**Komentar tersemat (Ratih; pernyataan):** "Plester di pipinya pindah sebelah. Kak Ratih baru lihat waktu diputar ulang. — Ratih, 101,3"
+**Komentar tersemat (Ratih; pernyataan):** "Bayangannya di dinding sudah beda sejak detik pertama. Kak Ratih baru lihat waktu diputar ulang. — Ratih, 101,3"
 **Balasan siap pakai (30 menit pertama):**
 - Penonton bertanya Rara yang asli di mana: "Kak Ratih juga masih menunggu ada yang memanggil lagi. — Ratih"
 - Penonton bilang kasihan: "Suaranya sempat jelas sekali. — Ratih"

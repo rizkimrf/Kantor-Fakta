@@ -1,0 +1,403 @@
+{
+ "judul": "Prototipe video panjang 30 dtk — ilustrasi lukis gelap (tanpa narasi)",
+ "fps": 30,
+ "ukuran": [
+  1920,
+  1080
+ ],
+ "durasi": 30.0,
+ "audio": [
+  {
+   "file": "campuran.mp3"
+  }
+ ],
+ "warna": {
+  "noir": true,
+  "vinyet": 0.5,
+  "saturasi": 0.75,
+  "terang": 1.0
+ },
+ "butir": 0.06,
+ "genggam": 0.025,
+ "subtitle_bakar": false,
+ "overlay": [
+  {
+   "file": "../gambar/_teks/judul.png",
+   "mulai": 0,
+   "selesai": 2.7,
+   "pudar": 0.3,
+   "masuk": false
+  },
+  {
+   "file": "../gambar/_teks/sub_000.png",
+   "mulai": 0.0,
+   "selesai": 1.95,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_001.png",
+   "mulai": 1.95,
+   "selesai": 3.4,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_002.png",
+   "mulai": 3.4,
+   "selesai": 6.0,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_003.png",
+   "mulai": 9.2,
+   "selesai": 10.1,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_004.png",
+   "mulai": 10.1,
+   "selesai": 11.6,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_005.png",
+   "mulai": 11.6,
+   "selesai": 13.9,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_006.png",
+   "mulai": 13.9,
+   "selesai": 16.2,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_007.png",
+   "mulai": 16.5,
+   "selesai": 18.9,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_008.png",
+   "mulai": 18.9,
+   "selesai": 21.0,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_009.png",
+   "mulai": 21.0,
+   "selesai": 22.4,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/sub_010.png",
+   "mulai": 23.6,
+   "selesai": 26.6,
+   "y": -0.385
+  },
+  {
+   "file": "../gambar/_teks/bab_a.png",
+   "mulai": 8.9,
+   "selesai": 11.6,
+   "pudar": 0.35,
+   "x": -0.215,
+   "y": 0.33
+  },
+  {
+   "file": "../gambar/_teks/bab_b.png",
+   "mulai": 8.9,
+   "selesai": 11.6,
+   "pudar": 0.35,
+   "x": -0.215,
+   "y": 0.265
+  },
+  {
+   "file": "../gambar/_teks/merek.png",
+   "mulai": 3.4,
+   "selesai": 26.6,
+   "x": 0.385,
+   "y": 0.445
+  },
+  {
+   "file": "../gambar/_teks/endscreen.png",
+   "mulai": 26.8,
+   "selesai": 30.0,
+   "pudar": 0.4,
+   "keluar": false
+  }
+ ],
+ "bidikan": [
+  {
+   "mulai": 0.0,
+   "kamera": "dorong",
+   "kuat": 0.9,
+   "hujan": 0.7,
+   "kabut": 0.7,
+   "sinar": {
+    "x": 0,
+    "y": 0.1,
+    "jarak": 11,
+    "kuat": 700
+   },
+   "ancaman": "sosok sangat tinggi berambut panjang menutup wajah di ujung gang, kepala miring",
+   "lapisan": [
+    {
+     "file": "../gambar/latar_gang.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/hantu.png",
+     "jarak": 9.5,
+     "isi": "asli",
+     "boneka": {
+      "leher": 0.585,
+      "pinggang": 0.781,
+      "x": 0.465,
+      "toleh": [
+       {
+        "mulai": 0.8,
+        "sudut": -9,
+        "durasi": 2.4
+       }
+      ],
+      "napas": 0
+     },
+     "tinggi": 0.46,
+     "x": 0.02,
+     "y": -0.07
+    }
+   ],
+   "selesai": 3.4
+  },
+  {
+   "mulai": 3.4,
+   "kamera": "guncang",
+   "kuat": 0.5,
+   "kilat": [
+    4.1
+   ],
+   "kabut": 0.3,
+   "hujan": 0.4,
+   "lapisan": [
+    {
+     "file": "../gambar/pos_dalam.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/kentongan.png",
+     "jarak": 6,
+     "isi": "asli",
+     "tinggi": 0.95,
+     "x": 0,
+     "y": 0.06,
+     "ayun": {
+      "mulai": 3.45,
+      "derajat": 5,
+      "poros": [
+       0.5,
+       0
+      ]
+     }
+    }
+   ],
+   "selesai": 6.0
+  },
+  {
+   "mulai": 6.0,
+   "kamera": "napas",
+   "transisi": "pudar",
+   "hangat": true,
+   "genggam": 0,
+   "lapisan": [
+    {
+     "file": "../gambar/_teks/logo_kartu.png",
+     "jarak": 10,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 8.6
+  },
+  {
+   "mulai": 8.6,
+   "kamera": "geser_kanan",
+   "kuat": 0.45,
+   "transisi": "pudar",
+   "hangat": true,
+   "lapisan": [
+    {
+     "file": "../gambar/studio.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/ratih.png",
+     "jarak": 6.5,
+     "isi": "asli",
+     "boneka": {
+      "leher": 0.475,
+      "pinggang": 0.763,
+      "x": 0.51,
+      "toleh": [
+       {
+        "mulai": 11.0,
+        "sudut": 4,
+        "durasi": 1.6
+       }
+      ]
+     },
+     "tinggi": 0.8,
+     "x": 0.17,
+     "y": -0.18
+    }
+   ],
+   "selesai": 13.9
+  },
+  {
+   "mulai": 13.9,
+   "kamera": "dorong",
+   "kuat": 0.6,
+   "hangat": true,
+   "lapisan": [
+    {
+     "file": "../gambar/studio.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/ratih_cemas.png",
+     "jarak": 5.5,
+     "isi": "asli",
+     "boneka": {
+      "leher": 0.562,
+      "pinggang": 0.802,
+      "x": 0.526,
+      "toleh": [
+       {
+        "mulai": 15.0,
+        "sudut": -5,
+        "durasi": 1.2
+       }
+      ]
+     },
+     "tinggi": 0.92,
+     "x": 0.12,
+     "y": -0.13
+    }
+   ],
+   "selesai": 16.2
+  },
+  {
+   "mulai": 16.2,
+   "kamera": "dorong",
+   "kuat": 0.6,
+   "hujan": 0.55,
+   "kabut": 0.35,
+   "lampu": "kedip",
+   "sinar": {
+    "x": 0.12,
+    "y": 0.3,
+    "jarak": 12,
+    "kuat": 500
+   },
+   "lapisan": [
+    {
+     "file": "../gambar/teras.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/iman.png",
+     "jarak": 7,
+     "isi": "asli",
+     "boneka": {
+      "leher": 0.393,
+      "pinggang": 0.726,
+      "x": 0.501,
+      "toleh": [
+       {
+        "mulai": 20.2,
+        "sudut": -8,
+        "durasi": 1.8
+       }
+      ]
+     },
+     "tinggi": 1.0,
+     "x": 0.12,
+     "y": -0.1,
+     "jalan": {
+      "mulai": 16.2,
+      "selesai": 18.2,
+      "dari": 0.55,
+      "ke": 0.12
+     }
+    }
+   ],
+   "selesai": 22.4
+  },
+  {
+   "mulai": 22.4,
+   "kamera": "tarik",
+   "kuat": 0.35,
+   "terang": 0.6,
+   "hujan": 0.4,
+   "kabut": 0.3,
+   "lapisan": [
+    {
+     "file": "../gambar/teras.png",
+     "jarak": 12,
+     "isi": "penuh"
+    },
+    {
+     "file": "../gambar/iman_takut.png",
+     "jarak": 5,
+     "isi": "asli",
+     "boneka": {
+      "leher": 0.424,
+      "pinggang": 0.74,
+      "x": 0.51,
+      "napas": 0.014
+     },
+     "tinggi": 1.15,
+     "x": 0,
+     "y": -0.05
+    }
+   ],
+   "selesai": 23.6
+  },
+  {
+   "mulai": 23.6,
+   "kamera": "guncang",
+   "kuat": 1.0,
+   "kilat": [
+    23.62
+   ],
+   "padam": 25.6,
+   "terang": 0.9,
+   "hujan": 0.3,
+   "lapisan": [
+    {
+     "file": "../gambar/jendela.png",
+     "jarak": 12,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 26.6
+  },
+  {
+   "mulai": 26.6,
+   "kamera": "napas",
+   "hangat": true,
+   "terang": 0.5,
+   "genggam": 0.4,
+   "lapisan": [
+    {
+     "file": "../gambar/studio.png",
+     "jarak": 12,
+     "isi": "penuh"
+    }
+   ],
+   "selesai": 30.0
+  }
+ ]
+}
