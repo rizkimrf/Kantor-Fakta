@@ -1,5 +1,5 @@
 {
-  "tahap": "menunggu_persetujuan",
+  "tahap": "disetujui",
   "id_usulan": "K07",
   "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
   "format_resep": "satu-kasus",
@@ -72,6 +72,11 @@
       "waktu": "2026-12-24T20:07+08:00",
       "siapa": "Ken",
       "teks": "→ menunggu_persetujuan. Pratinjau 19.42 & berkas unggah dikirim di chat; kartu ada di Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-24T20:06+08:00",
+      "siapa": "Bos",
+      "teks": "Chat: \"kirimkan saja semua ke kantor radio kentongan, lengkap seperti biasa anggap saya sudah setujui semua di kantor\"."
     }
   ],
   "video_asset_id": "129affc04dfada54b2885957a17f3c5c",
