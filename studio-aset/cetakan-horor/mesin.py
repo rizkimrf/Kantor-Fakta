@@ -57,6 +57,23 @@ def regang(seg, f, nada=0.0):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "a.wav"), "-af", f"rubberband=tempo={f}:pitch={2 ** (nada / 12):.5f}:transients=crisp:formant=preserved:pitchq=quality", str(tmp / "b.wav")], check=True)
     _, y = wf.read(tmp / "b.wav"); return y.astype(np.float64) / 32768
 
+def ayun(seg, k, lo=80, hi=560):
+    """25 Des (riset suara 03.35): naik-turun nada di dalam frasa dilebarkan k kali di sekitar nada tengahnya; tempo, nada tengah, dan warna suara tetap (PSOLA Praat, tanpa biaya).
+    Dasar: 5 Shorts yang ramai mengayun 2,5-3,5 setengah nada, rekaman kita 2,0-2,7. k 1,0 = tidak diubah; wajar 1,15-1,3."""
+    if abs(k - 1) < .02 or len(seg) < SR // 4: return seg
+    try: import parselmouth
+    except ImportError: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "praat-parselmouth"], check=True); import parselmouth
+    from parselmouth.praat import call
+    M = call(parselmouth.Sound(np.asarray(seg, np.float64), SR), "To Manipulation", .01, lo, hi); T = call(M, "Extract pitch tier"); n = call(T, "Get number of points")
+    if n < 5: return seg
+    t = np.array([call(T, "Get time from index", i + 1) for i in range(n)]); f = np.array([call(T, "Get value at index", i + 1) for i in range(n)]); g = f.copy(); a = 0
+    for i in range(1, n + 1):
+        if i == n or t[i] - t[i - 1] > .25:   # satu frasa; loncatan > 8 setengah nada = salah baca nada, dibiarkan
+            m = np.median(f[a:i]); d = 12 * np.log2(f[a:i] / m); e = d * k; e = np.where(np.abs(e) > 9, np.sign(e) * (9 + (np.abs(e) - 9) * .35), e); g[a:i] = m * 2 ** (np.where(np.abs(d) > 8, d, e) / 12); a = i
+    call(T, "Remove points between", 0, len(seg) / SR)
+    for x, y in zip(t, g): call(T, "Add point", float(x), float(y))
+    call([T, M], "Replace pitch tier"); o = call(M, "Get resynthesis (overlap-add)").values[0][:len(seg)]
+    return np.pad(o, (0, len(seg) - len(o)))
 def ratakan(x, target=-20.0, kuat=.8, naik=17.0):
     """24 Des (K06 v5): bisikan ElevenLabs bisa 20 dB di bawah kalimat biasa -> hilang di speaker HP. Ratakan keras-lembut per frasa (warna bisik tetap), jeda tidak ikut dinaikkan."""
     from scipy.ndimage import uniform_filter1d as uf, gaussian_filter1d as gf
@@ -109,6 +126,7 @@ for b, L in zip(baris, LIN["baris"]):
         for d_, g_ in ((.071, .34), (.118, .30), (.187, .24), (.262, .19), (.349, .14), (.468, .09), (.611, .05)): n_ = int(d_ * SR); ek[n_:] += bs[:-n_] * g_ * L.get("gema", 1.0)
         seg = ek * .9
     b["seg"] = regang(seg, f, LIN.get("nada", {}).get(b["siapa"], 0) if KERTAS else 0); b["f"] = f
+    if KERTAS: b["seg"] = ayun(b["seg"], L.get("ayun", (LIN.get("ayun") or {}).get(b["siapa"], 1.0)))
     if KERTAS: b["seg"] = ratakan(b["seg"], LIN.get("perata", -20.0) + L.get("keras", 0))
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
     if KERTAS and b is baris[0]:                                # 24 Des: tidak ada hening di awal; potong sampai bunyi pertama (akun viral: suara mulai 0,00 dtk)

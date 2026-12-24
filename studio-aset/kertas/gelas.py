@@ -5,20 +5,20 @@ from pemeran import _puter
 FOTO = (.96, .92, .86)
 RETAK = '#26211c'
 def _retak(*jalur): return banyak(*[G(w, *t) for w, *t in jalur])
-@sprite('by_belakang', 'by_kepala', 'by_pki', 'by_pka', 'by_kki', 'by_kka', 'by_m0', 'by_m1')
-def _buyut():
-    """poros dagu (540,1015); tua, pipi cekung, rambut putih terurai, retakan menyebar dari bibir"""
-    kl, gl, rb = '#8f897e', '#5d574d', '#8b877e'; o = {}; r = np.random.default_rng(5)
+_BYN = ('belakang', 'kepala', 'pki', 'pka', 'kki', 'kka', 'm0', 'm1')
+def _wajah_buyut(pre, kl, gl, rb, cekung, mt, retak):
+    """poros dagu (540,1015); tua, pipi cekung, rambut putih terurai, retakan menyebar dari bibir (retak=True)"""
+    o = {}; r = np.random.default_rng(5)
     K = Sprite(); K.lapis(P(('M', 540, 470), ('C', 360, 466, 300, 600, 312, 780), ('C', 320, 930, 262, 1060, 286, 1240), ('L', 316, 1196), ('L', 338, 1270), ('L', 372, 1192), ('L', 408, 1262), ('L', 446, 1180), ('L', 634, 1180), ('L', 670, 1258), ('L', 706, 1196), ('L', 742, 1274), ('L', 766, 1198), ('L', 796, 1236), ('C', 818, 1060, 760, 930, 768, 780), ('C', 780, 600, 720, 466, 540, 470), ('Z',)), kertas(rb, .10, .14), by=12, bl=14)
     for x0, x1 in ((330, 300), (356, 344), (724, 738), (752, 780)): K.datar(G(4, (x0, 700), (x0 - 8, 900), (x1, 1160)), kertas('#5f5b53'), alpha=.8)
     o['by_belakang'] = K.jadi((540, 1015)); K = Sprite()
     K.lapis(P(('M', 384, 736), ('C', 376, 600, 448, 548, 540, 548), ('C', 632, 548, 704, 600, 696, 736), ('C', 700, 792, 664, 836, 660, 890), ('C', 652, 956, 598, 1016, 540, 1018), ('C', 482, 1016, 428, 956, 420, 890), ('C', 416, 836, 380, 792, 384, 736), ('Z',)), kertas(kl, .07, .04), by=14, bl=16, dalam=.40)
     for s in (-1, 1): K.datar(E(540 + s * 104, 884, 34, 58, s * .25), kertas(gl), kasar=3, alpha=.38)                                                                                     # pipi cekung
-    for cx in (462, 618): K.datar(E(cx, 776, 70, 60), kertas('#2f2a24', .05), kasar=1.6, alpha=.85); K.lapis(E(cx, 774, 47, 44), kertas('#d9d5c9', .035), by=5, bl=5, ba=.6, tepi=.25, dalam=.3, kasar=.7)
+    for cx in (462, 618): K.datar(E(cx, 776, 70, 60), kertas(cekung, .05), kasar=1.6, alpha=.85 if retak else .55); K.lapis(E(cx, 774, 47, 44), kertas(mt, .035), by=5, bl=5, ba=.6, tepi=.25, dalam=.3, kasar=.7)
     for y, l in ((612, 130), (640, 156), (668, 140)): K.datar(G(4.5, (540 - l / 2, y + 7), (540 - l / 4, y - 6, 540 + l / 4, y - 6, 540 + l / 2, y + 7)), kertas('#575146'), alpha=.85)
     for s in (-1, 1): K.datar(banyak(*[G(4, (540 + s * 126, 770 + d), (540 + s * 140, 764 + d * 1.6), (540 + s * 150, 758 + d * 2.4)) for d in (-14, 0, 14)]), kertas('#575146'), alpha=.8); K.datar(G(5.5, (540 + s * 42, 866), (540 + s * 72, 892, 540 + s * 78, 930, 540 + s * 62, 968)), kertas('#575146'), alpha=.85)
     K.lapis(P(('M', 532, 780), ('C', 524, 834, 502, 852, 512, 872), ('C', 526, 884, 554, 884, 568, 872), ('C', 578, 852, 556, 834, 548, 780), ('Z',)), kertas('#7f796e'), by=5, bl=6, ba=.55, dalam=.12)
-    K.datar(_retak((5.5, (500, 930), (470, 916), (452, 884), (424, 872)), (4, (470, 916), (446, 930), (436, 958)), (3.5, (452, 884), (462, 856)), (5.5, (582, 928), (612, 910), (626, 876), (652, 866)), (4, (612, 910), (636, 924), (640, 952)), (3.5, (626, 876), (616, 850)),
+    if retak: K.datar(_retak((5.5, (500, 930), (470, 916), (452, 884), (424, 872)), (4, (470, 916), (446, 930), (436, 958)), (3.5, (452, 884), (462, 856)), (5.5, (582, 928), (612, 910), (626, 876), (652, 866)), (4, (612, 910), (636, 924), (640, 952)), (3.5, (626, 876), (616, 850)),
                    (5, (520, 972), (506, 992), (512, 1012)), (4, (562, 974), (578, 990), (572, 1010)), (3.5, (506, 992), (478, 996)), (3.5, (578, 990), (604, 986)), (4, (540, 548), (552, 580), (534, 606)), (3.2, (552, 580), (580, 592)), (3.6, (400, 700), (424, 716), (420, 742)), (3.6, (682, 690), (660, 704), (664, 734))), kertas(RETAK), kasar=1.3, alpha=.92)
     K.lapis(P(('M', 540, 520), ('C', 476, 540, 420, 590, 398, 700), ('C', 384, 780, 372, 860, 342, 960), ('C', 322, 900, 330, 820, 332, 740), ('C', 330, 566, 420, 462, 540, 462), ('C', 660, 462, 750, 566, 748, 740), ('C', 750, 820, 758, 900, 738, 960), ('C', 708, 860, 696, 780, 682, 700), ('C', 660, 590, 604, 540, 540, 520), ('Z',)), kertas(rb, .10, .14), by=10, bl=11)
     for a in ((534, 470, 440, 520, 372, 700), (538, 486, 470, 540, 410, 660), (546, 470, 640, 520, 708, 700), (542, 486, 610, 540, 670, 660)): K.datar(G(3.6, (a[0], a[1]), (a[2], a[3], a[2], a[3], a[4], a[5])), kertas('#5b574f'))
@@ -27,14 +27,37 @@ def _buyut():
     for k, cx in (('by_pki', 462), ('by_pka', 618)): K = Sprite(); K.datar(E(cx, 776, 10.5, 10.5), kertas('#141210', .03), kasar=.4); o[k] = K.jadi((cx, 776))
     for k, cx in (('by_kki', 462), ('by_kka', 618)): K = Sprite(); K.lapis(P(('M', cx - 54, 720), ('L', cx + 54, 720), ('L', cx + 50, 758), ('C', cx + 24, 772, cx - 24, 772, cx - 50, 758), ('Z',)), kertas('#79736a', .07), by=5, bl=6, ba=.55); o[k] = K.jadi((cx, 720))
     K = Sprite(); K.lapis(P(('M', 488, 944), ('C', 510, 930, 530, 934, 540, 940), ('C', 550, 934, 570, 930, 592, 944), ('C', 572, 962, 508, 962, 488, 944), ('Z',)), kertas('#4a443c', .08), by=2, bl=3, ba=.4, tepi=.15, dalam=0); K.datar(banyak(G(4, (490, 945), (520, 950, 560, 950, 590, 945)), *[G(3, (x, 934), (x + 2, 958)) for x in (508, 528, 552, 574)]), kertas('#231f1b')); o['by_m0'] = K.jadi((540, 944))
-    K = Sprite(); K.lapis(E(540, 946, 58, 40), kertas('#4a443c', .08), by=3, bl=4, ba=.5, tepi=.25, dalam=0); K.datar(E(540, 948, 45, 29), kertas('#17120f')); K.datar(banyak(*[G(3.4, (540 + 52 * math.cos(a), 946 + 35 * math.sin(a)), (540 + 64 * math.cos(a), 946 + 46 * math.sin(a))) for a in (.4, 1.0, 1.7, 2.4, 2.9, 3.7, 4.3, 5.0, 5.7)]), kertas('#231f1b')); o['by_m1'] = K.jadi((540, 946)); return o
-def buyut(im, cam, xy, s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.55, belakang=True, alpha=1.0, mulut=True):
-    c = di(cam, (540, 1015), xy, s); r = rot + .010 * halus(t, .9, 4); k = dict(rot=r, cam=c, p=(540, 1015), alpha=alpha); f = dict(cam=c, alpha=alpha)
-    if belakang: tempel(im, S['by_belakang'], **{**k, 'rot': r * .8})
-    tempel(im, S['by_kepala'], **k)
-    for q, cx in (('by_pki', 462), ('by_pka', 618)): ox, oy = _puter((540, 1015), (cx, 776), r); tempel(im, S[q], dx=ox + max(-28, min(28, lirik[0])), dy=oy + max(-20, min(22, lirik[1])), **f)
-    for q, cx in (('by_kki', 462), ('by_kka', 618)): ox, oy = _puter((540, 1015), (cx, 720), r); sipit > .03 and tempel(im, S[q], rot=r, dx=ox, dy=oy, sx=1, sy=sipit, **f)
-    if mulut: ox, oy = _puter((540, 1015), (540, 945), r); q, ks = ('by_m1', dict(sx=.75 + .35 * m, sy=.35 + 1.0 * m)) if m > .07 else ('by_m0', {}); tempel(im, S[q], rot=r, dx=ox, dy=oy, **ks, **f)
+    K = Sprite(); K.lapis(E(540, 946, 58, 40), kertas('#4a443c', .08), by=3, bl=4, ba=.5, tepi=.25, dalam=0); K.datar(E(540, 948, 45, 29), kertas('#17120f')); K.datar(banyak(*[G(3.4, (540 + 52 * math.cos(a), 946 + 35 * math.sin(a)), (540 + 64 * math.cos(a), 946 + 46 * math.sin(a))) for a in (.4, 1.0, 1.7, 2.4, 2.9, 3.7, 4.3, 5.0, 5.7)]), kertas('#231f1b')); o['by_m1'] = K.jadi((540, 946)); return {pre + k[2:]: v for k, v in o.items()}
+@sprite(*['by_' + q for q in _BYN])
+def _buyut(): return _wajah_buyut('by', '#8f897e', '#5d574d', '#8b877e', '#2f2a24', '#d9d5c9', True)
+@sprite(*['bz_' + q for q in _BYN])
+def _buyut_utuh(): return _wajah_buyut('bz', '#989287', '#666055', '#8b877e', '#3a342d', '#d9d5c9', False)          # hantu yang sudah diberi minum: retakannya hilang
+@sprite(*['bh_' + q for q in _BYN])
+def _buyut_hidup(): return _wajah_buyut('bh', '#a37a60', '#6f4a39', '#cfcabd', '#7a5145', '#efe8d6', False)         # kilas balik: masih hidup
+@sprite('by_ms', 'bh_ms')
+def _senyum_buyut():
+    o = {}
+    for k, a, b in (('by_ms', '#4a443c', '#231f1b'), ('bh_ms', '#7a4a40', '#4d2a26')): K = Sprite(); K.lapis(P(('M', 480, 928), ('C', 506, 950, 574, 950, 600, 926), ('C', 578, 974, 504, 976, 480, 928), ('Z',)), kertas(a, .08), by=2, bl=3, ba=.4, tepi=.15, dalam=0); K.datar(G(4, (482, 930), (508, 958, 572, 958, 598, 928)), kertas(b)); o[k] = K.jadi((540, 944))
+    return o
+def buyut(im, cam, xy, s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.55, belakang=True, alpha=1.0, mulut=True, rupa_='by', retak=1.0, senyum=False, badan=False):
+    """rupa_ 'by' = hantu retak, 'bh' = masih hidup; retak 1..0 = retakannya memudar; badan = ikut badan kebaya dari depan"""
+    c = di(cam, (540, 1015), xy, s); r = rot + .010 * halus(t, .9, 4); k = dict(rot=r, cam=c, p=(540, 1015), alpha=alpha); f = dict(cam=c, alpha=alpha); n = rupa_
+    if belakang: tempel(im, S[n + '_belakang'], **{**k, 'rot': r * .8})
+    if badan: tempel(im, S[('bh' if n == 'bh' else 'by') + '_badan'], sx=1, sy=1 + .005 * math.sin(t * 1.7), cam=c, alpha=alpha)
+    if n == 'by' and retak < 1: tempel(im, S['bz_kepala'], **k)
+    if n != 'by' or retak > 0: tempel(im, S[n + '_kepala'], **{**k, 'alpha': alpha * (retak if n == 'by' else 1)})
+    for q, cx in (('_pki', 462), ('_pka', 618)): ox, oy = _puter((540, 1015), (cx, 776), r); tempel(im, S[n + q], dx=ox + max(-28, min(28, lirik[0])), dy=oy + max(-20, min(22, lirik[1])), **f)
+    for q, cx in (('_kki', 462), ('_kka', 618)): ox, oy = _puter((540, 1015), (cx, 720), r); sipit > .03 and tempel(im, S[n + q], rot=r, dx=ox, dy=oy, sx=1, sy=sipit, **f)
+    if mulut: ox, oy = _puter((540, 1015), (540, 945), r); q, ks = ('_m1', dict(sx=.75 + .35 * m, sy=.35 + 1.0 * m)) if m > .07 else ('_ms' if senyum else '_m0', {}); tempel(im, S[n + q], rot=r, dx=ox, dy=oy, **ks, **f)
+@sprite('by_badan', 'bh_badan')
+def _badan_buyut():
+    """kebaya lurik dari depan (poros dagu 540,1015)"""
+    o = {}
+    for k, a, b, c, d in (('by_badan', '#8a857a', '#5f594f', '#a7a196', '#6d675c'), ('bh_badan', '#6d5a48', '#46382c', '#c9b48a', '#84604a')):
+        K = Sprite(); K.lapis(P(('M', 540, 1092), ('C', 440, 1098, 352, 1140, 306, 1216), ('C', 268, 1296, 252, 1440, 244, 1990), ('L', 836, 1990), ('C', 828, 1440, 812, 1296, 774, 1216), ('C', 728, 1140, 640, 1098, 540, 1092), ('Z',)), pola(lurik(34, .32, 0), a, b), by=16, bl=20); K.lapis(poli((484, 960), (596, 960), (612, 1110), (540, 1184), (468, 1110)), kertas(d), by=5, bl=7)
+        for s_ in (-1, 1): x_ = lambda v: 540 + s_ * v; K.lapis(P(('M', x_(70), 1084), ('L', x_(108), 1100), ('L', x_(20), 1330), ('L', x_(0), 1300), ('L', x_(4), 1190), ('Z',)), kertas(c, .05), by=5, bl=6)
+        K.datar(G(4, (542, 1320), (546, 1980)), kertas('#241c16'), alpha=.5); o[k] = K.jadi((540, 1500))
+    return o
 # ---------------------------------------------------------------- gelas kertas kalkir: poros dasar tengah (540,1300), tinggi 470, bibir atas y 830
 GA, GB, GX0, GX1 = 830, 1300, 172, 134                            # y bibir, y dasar, setengah lebar atas, bawah
 _gw = lambda y: GX0 + (GX1 - GX0) * (y - GA) / (GB - GA)
