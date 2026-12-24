@@ -6,7 +6,7 @@ Sesi 09.47, berurutan, SATU KALI per cerita, berhenti bila total melewati 750 kr
 2. `python scripts/suara.py laporan/2026-12-25/naskah/c08` → commit & push `audio/`.
 3. `python scripts/suara.py laporan/2026-12-25/naskah/c09` → commit & push `audio/`.
 4. Catat saldo sesudahnya di `aset/log_kredit.csv` dan satu baris di `laporan/harian.md`.
-Tidak mengubah naskah, tidak merender, tidak menyentuh kartu Kantor. `audio/narasi.mp3` sudah ada = lewati. Galat `set_status` di akhir (folder tidak punya `status.json`) boleh diabaikan bila `narasi.mp3` dan `waktu_kata.json` sudah tersimpan.
+Tidak mengubah naskah, tidak merender, tidak menyentuh kartu Kantor. `audio/narasi.mp3` sudah ada = lewati.
 
 | | Huruf dikirim (dengan tag) | Perkiraan kredit |
 |---|---|---|
