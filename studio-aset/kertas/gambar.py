@@ -35,7 +35,7 @@ def _label():                                                   # secarik kertas
     if 'L' not in _ck:
         F = huruf('Poppins-Bold.ttf', 30); tx = REN['label']; w = int(F.getlength(tx)) + 56; K = Sprite(); K.lapis(poli((70, 236), (70 + w, 230), (74 + w, 288), (66, 292)), kertas('#e2d6b8', .06, .04), by=6, bl=7, ba=.55, tepi=.5, dalam=.1); K.datar(tulis(tx, 70 + w / 2, 261, 30, putar=.4), kertas('#3a2a22'), kasar=.3); s = K.jadi((70, 260)); s['im'][:, :, :3] = np.minimum(255, s['im'][:, :, :3].astype(np.float32) * 1.35).astype(np.uint8); s['im'][:, :, :3] = np.minimum(s['im'][:, :, :3], s['im'][:, :, 3:]); _ck['L'] = s
     return _ck['L']
-def _adegan(s, t, f): return AD.ADEGAN[s['n']](t - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f))
+def _adegan(s, t, f): KAM.clear(); im = AD.ADEGAN[s['n']](t - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f)); return kabur(im, t - s['a'])
 def _tepi(k):                                                   # garis sobekan tetap per peralihan (tinggi 2400, simpangan mendatar)
     if ('s', k) not in _ck:
         r = np.random.default_rng(90 + k); n = 2600; q = sum(a * np.interp(np.arange(n), np.arange(0, n + st, st), r.uniform(-1, 1, n // st + 2)[:len(np.arange(0, n + st, st))]) for a, st in ((46, 330), (17, 74), (6, 19), (2.2, 5))); q2 = q + 13 + 7 * np.interp(np.arange(n), np.arange(0, n + 27, 27), r.uniform(-1, 1, n // 27 + 2)[:len(np.arange(0, n + 27, 27))]); _ck[('s', k)] = (q, q2)
@@ -57,6 +57,12 @@ def bingkai(f, polos=False):
     return im
 if __name__ == '__main__':
     KELUAR.mkdir(parents=True, exist_ok=True)
+    if '--sampul' in sys.argv:                                 # sampul: gambar khusus + potongan kertas bertulisan (seperti huruf ditempel)
+        im = AD.sampul(); K = AD.SAMPUL; y = K.get('y', 1420); r = np.random.default_rng(4)
+        for i, tx in enumerate(K['teks']):
+            uk = K.get('ukuran', 118); F = huruf('Poppins-Bold.ttf', uk); w = F.getlength(tx) + 84; uk = int(uk * min(1, 960 / w)); F = huruf('Poppins-Bold.ttf', uk); w = F.getlength(tx) + 84; h = uk * 1.28; cy = y + i * (h + 6); x0 = W / 2 - w / 2 + (-14, 16)[i % 2]; g = (-1.6, 1.3)[i % 2]
+            S_ = Sprite(); S_.lapis(poli((x0 + r.uniform(-8, 6), cy - h / 2 + r.uniform(-5, 5)), (x0 + w + r.uniform(-6, 8), cy - h / 2 + r.uniform(-5, 5)), (x0 + w + r.uniform(-8, 8), cy + h / 2 + r.uniform(-5, 5)), (x0 + r.uniform(-8, 8), cy + h / 2 + r.uniform(-5, 5))), kertas('#efe3c4' if i % 2 == 0 else '#b4322b', .06, .05), by=10, bl=12, ba=.6, tepi=.6, dalam=.08); S_.datar(tulis(tx, x0 + w / 2, cy + uk * .02, uk), kertas('#2a1b14' if i % 2 == 0 else '#fbefd2'), kasar=.3); sp = S_.jadi((W // 2, int(cy))); q_ = sp['im'].astype(np.float32); q_[:, :, :3] *= 1.32; q_[:, :, :3] = np.minimum(q_[:, :, :3], q_[:, :, 3:]); sp['im'] = q_.astype(np.uint8); tempel(im, sp, rot=math.radians(g))
+        cv2.imwrite(sys.argv[sys.argv.index('--sampul') + 1], im); sys.exit()
     if '--cek' in sys.argv:
         ts = [float(x) for x in sys.argv[sys.argv.index('--cek') + 1:] if not x.startswith('--')]
         for q in ts: cv2.imwrite(str(KELUAR / f'cek_{q:05.2f}.jpg'), bingkai(min(NF - 1, int(q * FPS))), [1, 88])

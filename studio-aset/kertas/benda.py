@@ -135,9 +135,9 @@ def _radio():
     K = Sprite(); K.lapis(kotak(764, 1236, 296, 238, 22), kertas('#7b5230', .08, .14), by=14, bl=16); K.lapis(kotak(782, 1254, 150, 200, 10), kertas('#c8b084', .06, .05), by=3, bl=4, ba=.5)
     for i in range(8): K.datar(G(4, (792, 1274 + i * 23), (922, 1274 + i * 23)), kertas('#6e4b2c'), alpha=.85)
     K.lapis(E(994, 1306, 40, 40), kertas('#efdca0', .04), by=4, bl=5, ba=.5, tepi=.5); K.datar(G(5, (994, 1306), (1016, 1282)), kertas('#8a2f2a')); K.lapis(E(972, 1414, 20, 20), kertas('#2b2019'), by=4, bl=4); K.lapis(E(1022, 1414, 20, 20), kertas('#2b2019'), by=4, bl=4); o['radio'] = K.jadi((912, 1474)); return o
-def panggung_radio(isi, u, t=0, tutup=0.0, intip=0.0, redup=.92):
+def panggung_radio(isi, u, t=0, tutup=0.0, intip=0.0, redup=.92, tk='tk'):
     """isi = bingkai cerita yang SUDAH jadi (H,W,3 uint8). u 0..1 = kamera mundur dari panggung sepenuh layar ke meja radio; tutup = tirai; intip = jari pucat di celah tirai"""
-    x, y, w, h = PANG; e = eio(u); z = math.exp(campur(math.log(W / w), 0, e)); cx, cy = campur(x + w / 2, 540, e), campur(y + h / 2, 960, e); cam = (z, cx, cy, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['bg_radio'], cam=cam); tk = 'tk'
+    x, y, w, h = PANG; e = eio(u); z = math.exp(campur(math.log(W / w), 0, e)) * (1 + .013 * max(0, u - .55)); cx, cy = campur(x + w / 2, 540, e), campur(y + h / 2, 960, e); cam = (z, cx, cy, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['bg_radio'], cam=cam)
     def depan(d):
         tr = lambda q, k=0: tempel(d, S[q], sx=.10 + .93 * eio(tutup) - k, sy=1, cam=cam) if tutup > 0 else None; ce = eio(intip) if intip > 0 else 0
         if ce > 0: (xa, ya), (xb, yb) = layar(cam, x + w * .5 - 46, y), layar(cam, x + w * .5 + 14, y + h); d[int(ya):int(yb), int(xa):int(xb)] = (9, 7, 6)

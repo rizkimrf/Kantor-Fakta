@@ -153,16 +153,35 @@ campur = lambda a, b, u: a + (b - a) * u
 def jaga(cam, batas=(0, 0, W, H)):
     """geser kamera supaya tepi dunia tidak pernah kelihatan (tanpa pinggiran hitam)"""
     z, x, y, ox, oy = cam; z = max(z, W / (batas[2] - batas[0] - 16)); a, b = W / 2 / z + 8, H / 2 / z + 8; return (z, min(max(x, batas[0] + a), batas[2] - a), min(max(y, batas[1] + b), batas[3] - b), ox, oy)
+KAM = {}                                                        # kamera utama bingkai ini (dipakai kabur gerak)
+def kabur(im, t, fps=30, rana=.55):
+    """kabur gerak seperti kamera sungguhan (rana 0,55 bingkai) supaya geseran cepat tidak terlihat patah-patah"""
+    f = KAM.get('f')
+    if f is None: return im
+    d = rana / 2 / fps; c0 = f(t); qs = [f(t + d * k) for k in (-1, -.6, -.2, .2, .6, 1)]
+    def T(c): z = c[0] / c0[0]; return np.float32([[z, 0, W / 2 + (c0[1] - c[1]) * c[0] - z * W / 2], [0, z, H / 2 + (c0[2] - c[2]) * c[0] - z * H / 2]])
+    A, B = T(qs[0]), T(qs[-1]); sudut = np.float32([[0, 0, 1], [W, 0, 1], [0, H, 1], [W, H, 1]]).T; g = float(np.abs((B - A) @ sudut).max())
+    if g < 5: return im
+    n = int(min(15, max(6, g / 5))); o = np.zeros((H, W, 3), np.uint16)
+    for k in range(n): o += cv2.warpAffine(im, T(f(t + d * (2 * k / (n - 1) - 1))), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return cv2.convertScaleAbs(o.astype(np.float32) / n)
 def kamera(*kunci, batas=(0, 0, W, H)):
-    """kamera berkunci: (t, z, x, y) ... -> fungsi(t) halus, plus napas tangan sangat pelan, selalu di dalam batas dunia"""
+    """kamera berkunci: (t, z, x, y) ... -> fungsi(t) yang mengalir melewati kunci (PCHIP, tidak berhenti-jalan), plus napas tangan sangat pelan, selalu di dalam batas dunia"""
+    K = [kunci[0]]
+    for q in kunci[1:]: K.append((max(q[0], K[-1][0] + .04), *q[1:]))
+    T = np.array([q[0] for q in K], float); V = np.array([[math.log(q[1]) * 700, q[2], q[3]] for q in K], float); n = len(T); h = np.diff(T); d = np.diff(V, axis=0) / h[:, None]; m = np.zeros_like(V)
+    for i in range(1, n - 1):
+        for c in range(3):
+            if d[i - 1, c] * d[i, c] > 0: w1, w2 = 2 * h[i] + h[i - 1], h[i] + 2 * h[i - 1]; m[i, c] = (w1 + w2) / (w1 / d[i - 1, c] + w2 / d[i, c])
+    def jalur(t):
+        if t <= T[0]: return V[0]
+        if t >= T[-1]: return V[-1]
+        i = int(np.searchsorted(T, t) - 1); u = (t - T[i]) / h[i]; return (2 * u ** 3 - 3 * u * u + 1) * V[i] + (u ** 3 - 2 * u * u + u) * h[i] * m[i] + (3 * u * u - 2 * u ** 3) * V[i + 1] + (u ** 3 - u * u) * h[i] * m[i + 1]
+    BB = (-.15, -.09, -.03, .03, .09, .15); BW = (.09, .18, .23, .23, .18, .09)
     def f(t):
-        k = kunci
-        if t <= k[0][0]: q = k[0][1:]
-        elif t >= k[-1][0]: q = k[-1][1:]
-        else:
-            for a, b in zip(k, k[1:]):
-                if a[0] <= t <= b[0]: u = eio((t - a[0]) / max(1e-6, b[0] - a[0])); q = [math.exp(campur(math.log(a[1]), math.log(b[1]), u)), campur(a[2], b[2], u), campur(a[3], b[3], u)]; break
-        z, x, y = q; return jaga((z * (1 + .0025 * halus(t, 1.0)), x + 2.2 * halus(t, .7, 3), y + 2.2 * halus(t, .8, 5), W / 2, H / 2), batas)
+        KAM['f'] = f if KAM.get('f') is None else KAM['f']
+        q = sum(w * jalur(t + b) for b, w in zip(BB, BW)) if t > .16 else jalur(t) * (1 - t / .16) + sum(w * jalur(t + b) for b, w in zip(BB, BW)) * (t / .16) if t > 0 else jalur(t); z, x, y = math.exp(q[0] / 700), q[1], q[2]
+        return jaga((z * (1 + .0025 * halus(t, 1.0) + .0042 * t), x + 2.2 * halus(t, .7, 3), y + 2.2 * halus(t, .8, 5), W / 2, H / 2), batas)
     return f
 # ---- cahaya & warna akhir ----
 VIN = np.clip(1.12 - .42 * (((XX - 540) / 760) ** 2 + ((YY - 900) / 1250) ** 2), .35, 1.05).astype(np.float32)
@@ -188,7 +207,7 @@ CACHE = Path(os.environ.get('KERTAS_CACHE', '/tmp/kertas_cache')); CACHE.mkdir(e
 _buat = {}
 class _Gudang(dict):
     def __missing__(s, k):
-        f = _buat[k]; h = hashlib.md5((inspect.getsource(f) + _dasar).encode()).hexdigest()[:16]; b = CACHE / f'{f.__name__}_{h}.pkl'
+        f = _buat[k]; nm = getattr(f, 'kunci', f.__name__); h = hashlib.md5((getattr(f, 'sumber', None) or inspect.getsource(f)).encode() + (_dasar + nm).encode()).hexdigest()[:16]; b = CACHE / f'{nm}_{h}.pkl'
         if b.exists(): isi = pickle.loads(b.read_bytes())
         else: isi = f(); b.write_bytes(pickle.dumps(isi, 4))
         s.update(isi); return dict.__getitem__(s, k)

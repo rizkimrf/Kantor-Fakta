@@ -295,9 +295,14 @@
    "gerak": "diam"
   },
   {
-   "n": "radio",
+   "n": "kunci",
    "a": 68.99,
    "gerak": "diam"
+  },
+  {
+   "n": "radio",
+   "a": 70.93,
+   "gerak": "dorong"
   }
  ],
  "sfx": [
@@ -436,6 +441,10 @@
   {
    "jenis": "cetik",
    "t": 2.53
+  },
+  {
+   "jenis": "sobek",
+   "t": 58.18
   }
  ]
 }

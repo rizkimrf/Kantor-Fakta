@@ -1,0 +1,62 @@
+"""Gerbang DNA TERKUNCI 24 DES (panggung kertas & batik) — kasus.sudut = "panggung". Dasar: laporan/2026-12-24/dna-akun.md (16 akun, 25 naskah, 757 video).
+Pakai: python3 scripts/cek_kertas.py <folder video>. LULUS = sesuai pola akun yang terbukti, BUKAN jaminan viral."""
+import json, re, sys, pathlib
+
+def kata(t): return re.findall(r"[\w'’-]+", t)
+AJAK = r"\b(subscribe|like|follow|komen|komentar|share|bagikan|jangan lewatkan|tonton sampai habis|part selanjutnya)\b"
+JELAS = r"\b(jadi sebenarnya|artinya|pesan moral|itulah|maka dari itu|sejak saat itu|hikmah|pelajaran)\b"
+
+def periksa(f):
+    f = pathlib.Path(f); H = []; T = []
+    def cek(k, ok, b=""): H.append((k, bool(ok), b))
+    n = json.loads((f / "naskah.json").read_text()); K = n["kasus"]; L = json.loads((f / "linimasa.json").read_text())
+    B = [b for b in (f / "naskah_suara.txt").read_text().splitlines() if b.strip()]
+    siapa = [b.split(":", 1)[0].strip() for b in B]; teks = [re.sub(r"\[[^\]]*\]\s*", "", b.split(":", 1)[1]).strip() for b in B]
+    w = [len(kata(t)) for t in teks]; total = sum(w); dialog = sum(a for a, s in zip(w, siapa) if s != "RATIH"); semua = " ".join(teks); hrf = len(semua)
+    k0 = re.split(r"(?<=[?!])\s|(?<=[^.]\.)\s", teks[0])[0]
+    cek("P1 kalimat pertama diucapkan tokoh, <= 14 kata", siapa[0] != "RATIH" and len(kata(k0)) <= 14, f"{siapa[0]}: \"{k0}\"")
+    cek("P2 100-145 kata dan <= 1.050 huruf", 100 <= total <= 145 and hrf <= 1050, f"{total} kata, {hrf} huruf")
+    cek("P3 dialog >= 25% kata, >= 3 suara", dialog / total >= .25 and len(set(siapa)) >= 3, f"{100 * dialog / total:.0f}% dialog, {sorted(set(siapa))}")
+    b = K.get("kebohongan", ""); kena = [i for i, t in enumerate(teks) if b and all(q.lower() in t.lower() for q in b.split("|"))]
+    cek("P4 kebohongan orang dewasa muncul di tengah dan kembali di akhir", len(kena) >= 2 and .3 <= kena[0] / len(B) <= .7 and kena[-1] >= len(B) - 3, f"\"{b}\" di baris {[i + 1 for i in kena]} dari {len(B)}")
+    cek("P5 penutup Ratih: satu pertanyaan, tanpa ajakan", siapa[-1] == "RATIH" and teks[-1].endswith("?") and w[-1] <= 14 and not re.search(AJAK, semua.lower()), f"\"{teks[-1]}\"")
+    cek("P6 tidak menjelaskan / menasihati", not re.search(JELAS, semua.lower()), "")
+    cek("P7 emosi, penerima kiriman, >= 3 pemicu, orisinalitas dicatat", all(K.get(x) for x in ("emosi", "dikirim_ke", "makhluk", "orisinal")) and len(K.get("pemicu_komentar") or []) >= 3, "")
+    cek("P8 gaya kertas & batik (terkunci s.d. 24 Jan 2027)", L.get("gaya_visual") == "kertas" and (f / "adegan.py").exists(), str(L.get("gaya_visual")))
+    sy = [b_.get("sub_y", 1236) for b_ in L["baris"]]; cek("P9 teks bawah di zona aman (tengah 1.150-1.440)", all(1150 <= y <= 1440 for y in sy), f"{min(sy)}-{max(sy)}")
+    cek("P10 ada hening sebelum kebenaran/kebohongan kembali", any(s["jenis"] == "jeda" and s.get("baris", 0) >= len(B) // 2 for s in L.get("sfx", [])), "")
+    cek("P11 kecepatan suara tidak dipaksa (<= 1,08)", max([L.get("cepat", 1)] + [b_.get("cepat", 1) for b_ in L["baris"]]) <= 1.08, "")
+    try:
+        j0 = re.sub(r"#\S+", "", json.loads((f / "unggah.json").read_text())["youtube"]["judul"]).strip(); hb = sum(c.isupper() for c in j0) / max(1, sum(c.isalpha() for c in j0))
+        cek("P12 judul <= 60 huruf, bukan huruf besar semua", len(j0) <= 60 and hb < .5, f"\"{j0}\" ({len(j0)})")
+    except Exception as e: T.append(("P12", str(e)[:60]))
+    r = f / "_kerja/rencana.json"
+    if r.exists():
+        R = json.loads(r.read_text()); t = sorted({0, R["dur"]} | {s["a"] for s in R["seg"]} | {s["a"] + v for s in R["seg"] for v in s.get("p", {}).values() if isinstance(v, (int, float)) and s["a"] + v < R["dur"]})
+        j = [round(b_ - a, 1) for a, b_ in zip(t, t[1:])]; cek("P13 kejadian baru yang terlihat tiap <= 6,5 dtk", max(j) <= 6.5, f"paling lama {max(j)} dtk; {len(R['seg'])} adegan")
+    z = f / "_kerja/_lapis.npz"
+    if z.exists() and r.exists():
+        import numpy as np
+        Z = np.load(z); sr = 44100 / 8; db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9); V, E = [], []
+        for c in R["cap"]:
+            a, b_ = int(max(0, c["a"] + .08) * sr), int((c["b"] - .2) * sr)
+            if b_ - a > 400: V.append((db(Z["vo"][a:b_, 1]), " ".join(c["kata"]))); E.append((db(Z["vo"][a:b_, 0]) - db(Z["fx"][a:b_, 0]), " ".join(c["kata"])))
+        cek("P14 semua ucapan terdengar di HP (selisih paling keras-paling pelan <= 8 dB)", max(V)[0] - min(V)[0] <= 8, f"paling pelan {min(V)[0]:.0f} dB \"{min(V)[1]}\"; paling keras {max(V)[0]:.0f} dB")
+        cek("P15 efek >= 8 dB di bawah suara tokoh", min(E)[0] >= 8, f"paling dekat {min(E)[0]:.0f} dB \"{min(E)[1]}\"")
+    v = f / "final.mp4"
+    if v.exists():
+        import numpy as np, cv2
+        c = cv2.VideoCapture(str(v)); N = int(c.get(7)); fps = c.get(5); D = N / fps
+        cek("P16 durasi 60-80 dtk", 60 <= D <= 80, f"{D:.1f} dtk, {total / D:.2f} kata/dtk"); X = []
+        for i in range(0, N, max(1, int(fps / 2))):
+            c.set(1, i); ok, im = c.read()
+            if ok: X.append(cv2.cvtColor(cv2.resize(im, (108, 192), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2LAB)[:, :, 0].astype(float).mean() / 2.55)
+        cek("P17 terang rata-rata >= 28, 3 detik pertama >= 30", np.mean(X) >= 28 and np.mean(X[:6]) >= 30, f"rata-rata {np.mean(X):.0f}, 3 dtk pertama {np.mean(X[:6]):.0f}, paling gelap {min(X):.0f} di {X.index(min(X)) / 2:.1f} dtk")
+        cek("P18 tidak ada bagian lebih gelap dari 14", min(X) >= 14, f"{min(X):.0f}")
+    else: T.append(("P16-P18", "menunggu final.mp4"))
+    gagal = [h for h in H if not h[1]]; print(f"CEK KERTAS — {f.name}: {'LULUS' if not gagal else 'TIDAK LULUS'} ({len(H) - len(gagal)}/{len(H)})")
+    for k, ok, b in H: print(f"  [{'OK' if ok else 'X '}] {k}" + (f" — {b}" if b else ""))
+    for k, b in T: print(f"  [..] {k}: {b}")
+    return not gagal
+
+if __name__ == "__main__": sys.exit(0 if periksa(sys.argv[1]) else 1)

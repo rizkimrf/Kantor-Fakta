@@ -152,7 +152,7 @@ def _t_kakek(): return _tangan('tk', '#9fb0ab', '#6f817d', '#b7a883', 1.0, .92, 
 @sprite(*_nm('tn'))
 def _t_nenek(): return _tangan('tn', KN, '#7d5440', '#d3ab8a', .74, .94)
 @sprite(*_nm('tr'))
-def _t_rara(): return _tangan('tr', KR, '#96684a', '#e2a898', .66, .92)
+def _t_rara(): return _tangan('tr', KR, '#96684a', '#e2a898', .66, .92, lengan=1760)
 @sprite(*_nm('tp'))
 def _t_pria(): return _tangan('tp', '#a87955', '#7d5440', '#d0a786', .82, 1.08)
 @sprite('lengan_n')
@@ -161,7 +161,7 @@ def _lengan_n():
 def lengan(im, cam, n, xy, s=1.0, rot=0.0, alpha=1.0): r = 34 * s; tempel(im, S['lengan_' + n], dx=xy[0] - r * math.sin(rot) - 540, dy=xy[1] + r * math.cos(rot) - 300, sx=s, rot=rot, cam=cam, alpha=alpha)
 def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True):
     """xy = letak pergelangan; rot 0 = jari ke atas; tekuk 0..1 = jari menekuk (bisa daftar 5 angka)"""
-    z, cx, cy, ox, oy = di(cam, (540, 1200), xy, s); c = (z, cx, cy, ox, oy); u = ukur or {'tk': 1.0, 'tn': .74, 'tr': .66, 'tp': .82}[n]; lb = {'tk': .92, 'tn': .94, 'tr': .92, 'tp': 1.08}[n]; tk = tekuk if hasattr(tekuk, '__len__') else [tekuk] * 5; P0 = (540, 1200)
+    z, cx, cy, ox, oy = di(cam, (540, 1200), xy, s); c = (z, cx, cy, ox, oy); u = ukur or {'tk': 1.0, 'tn': .74, 'tr': .66, 'tp': .82, 'tw': .98, 'to': .84, 'tka': .86}[n]; lb = {'tk': .92, 'tn': .94, 'tr': .92, 'tp': 1.08, 'tw': .90, 'to': 1.06, 'tka': 1.0}[n]; tk = tekuk if hasattr(tekuk, '__len__') else [tekuk] * 5; P0 = (540, 1200)
     def pas(sp, sudut, titik, sy=1.0):                            # putar anak di sekitar titiknya, lalu ikut putaran tangan (cermin = tangan kiri)
         q = (P0[0] + cermin * (titik[0] - P0[0]), titik[1]); ex, ey = _puter(P0, q, rot); tempel(im, sp, dx=ex + q[0] - titik[0], dy=ey, rot=rot + cermin * sudut, sx=cermin, sy=sy, p=titik, cam=c, alpha=alpha); return
     J = JARI + ((-104, 1100, -.95, 176, 31),); urut = [4] + [0, 3, 1, 2]
@@ -172,3 +172,5 @@ def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, 
         ln *= 1 - .28 * tk[i]; jx, jy = b0[0] + math.sin(a) * ln, b0[1] - math.cos(a) * ln; ym = y0 - pj * .52; q = (P0[0] + cermin * (jx - P0[0]), jy); ex, ey = _puter(P0, q, rot); a2 = a + (.55 if i == 4 else .12 + .5 * tk[i]) * (.5 if dx < 0 else -.5) + .04 * gerak * halus(t, 2.3 + .3 * i, i + 4)
         tempel(im, S[f'{n}_b{i}'], dx=ex + q[0] - b0[0], dy=ey + jy - ym, rot=rot + cermin * a2, sx=cermin, sy=1 - .45 * tk[i], p=(b0[0], ym), cam=c, alpha=alpha)
     if telapak and balik: pas(S[n + '_telapak'], 0, P0)
+# 24 Des 15.31 (Bos): TANGAN UTUH menggantikan tangan beruas di atas untuk semua pemakaian
+from tangan import tangan

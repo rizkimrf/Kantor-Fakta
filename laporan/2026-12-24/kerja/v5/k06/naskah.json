@@ -1,0 +1,198 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 5,
+ "judul": "Yang di kolong kasur minta dipotong kukunya",
+ "latar": "Rumah Nenek di Bandung, 1996: kamar tidur, dinding foto, lorong dengan satu pintu hijau, ruang makan",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 6,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Potong Kuku Malam Hari",
+  "tempat": "Rumah (fiktif) di Bandung, Jawa Barat",
+  "pantangan": "Pamali memotong kuku pada malam hari (dikenal di Jawa dan Sunda; dipercaya memperpendek usia / mendatangkan sial). Versi \"kukunya dikembalikan makhluk\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Popbela, \"Mitos Potong Kuku Malam Hari\" (menyebut kepercayaan Jawa dan Sunda) https://www.popbela.com/relationship/single/mitos-potong-kuku-malam-hari-00-925lr-w4bzwt",
+   "merdeka.com Jabar, \"Mitos Potong Kuku Malam Hari, Disebut Bisa Memperpendek Usia\" https://www.merdeka.com/jabar/read/8152963/mitos-potong-kuku-malam-hari-disebut-bisa-memperpendek-usia",
+   "GNFI, \"Mitos Larangan Potong Kuku saat Malam Hari\" https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-larangan-potong-kuku-saat-malam-hari-dari-mendatangkan-musibah-hingga-alasan-keselamatan"
+  ],
+  "sudut": "panggung",
+  "tokoh": {
+   "Rara": "cucu",
+   "Nenek": "nenek Rara, istri Kakek",
+   "Paman": "anak laki-laki Nenek; mengaku Kakek kabur",
+   "Kakek": "hilang setahun; hantu \"salah tempel\"",
+   "Kak Ratih": "narator, penyiar"
+  },
+  "gema": [
+   "Paling tikus, Bu.",
+   "Paling... tikus."
+  ],
+  "makhluk": "Kakek sebagai potongan kertas yang sobek dan ditempel miring; tangan pucat, kuku patah berisi serpihan cat hijau. Tanpa darah dan luka.",
+  "pemicu_komentar": [
+   "Pintunya harus dibuka atau dibiarkan",
+   "Siapa yang menggaruk di akhir",
+   "Kenapa Nenek tenang saja minum teh",
+   "Paman tahu dari awal",
+   "Pamali potong kuku versi daerah penonton"
+  ],
+  "detail_janggal": {
+   "detik": 64.5,
+   "deskripsi": "Saat sarapan kunci pintu hijau sudah di tangan Nenek, sebelum Ratih menyebutnya."
+  },
+  "detail_lain": [
+   {
+    "detik": 58.0,
+    "deskripsi": "Foto Kakek kembali tergantung, foto Paman jatuh."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek... yang di kolong kasur minta dipotong kukunya."
+  },
+  "latar_detik": 10.2,
+  "tanpa_latar": false,
+  "emosi": "sayang seorang istri yang menemukan suaminya terlambat, lalu dingin yang menakutkan",
+  "dikirim_ke": "saudara atau pasangan yang masih suka potong kuku malam-malam",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek",
+   "Paman",
+   "Kakek"
+  ],
+  "orisinal": "Cerita karangan tim. Pola yang dipelajari dari riset 16 akun (pamali yang dikenal, satu orang dewasa berbohong, kebohongan kembali di akhir); tidak ada 5 kata berurutan yang sama dengan 292 teks pesaing; ujung cerita berbeda dari \"Kuku Mertua\" (Nirmala Project).",
+  "kebohongan": "paling|tikus",
+  "anak_aman": true
+ },
+ "catatan": "Versi 5, 24 Des 2026: gaya kertas sobek & batik (DNA TERKUNCI 24 DES) hasil riset 16 akun; satu orang dewasa berbohong dan kebohongannya kembali di akhir.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.6
+   ],
+   "narasi": "Nek... yang di kolong kasur minta dipotong kukunya. Boleh nggak, kalau malam?",
+   "visual": "Paper-cut diorama, batik cloth: girl Rara holding a nail clipper beside Grandma on a bed; four pale fingers with broken nails and green paint flakes rest on the bed edge",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    5.6,
+    7.2
+   ],
+   "narasi": "Siapa yang di kolong?",
+   "visual": "Close on Grandma, eyes widening toward the bed edge",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    7.2,
+    10.2
+   ],
+   "narasi": "Nggak tahu. Kukunya patah semua.",
+   "visual": "Rara answers, camera drops to the broken nails",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    10.2,
+    21.5
+   ],
+   "narasi": "Bandung, sembilan enam. Di rumah itu cuma ada Nenek, Rara, dan Paman. Kakek sudah setahun hilang. Kata Paman... kabur.",
+   "visual": "Family photo wall: calendar Bandung 1996, photos of Grandma, Rara, Uncle, Grandpa; a hand takes Grandpa's photo down leaving a pale mark",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    21.5,
+    29.4
+   ],
+   "narasi": "Nenek menunduk. Di kolong, sebuah tangan pucat menunggu. Di sela kukunya... ada cat hijau.",
+   "visual": "View from under the bed: Grandma's head appears upside down behind a waiting pale hand; push in on green paint under the nails",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.4,
+    33.1
+   ],
+   "narasi": "Katanya capek garuk pintu. Nggak dibuka-buka.",
+   "visual": "Rara's head appears upside down too; the pale fingers make a scratching motion",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    33.1,
+    40.3
+   ],
+   "narasi": "Cuma satu pintu hijau di rumah itu. Kamar belakang. Dulu, tiap malam ada suara garukan dari sana.",
+   "visual": "Dark corridor, one green door with a padlock; the door trembles",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.3,
+    42.1
+   ],
+   "narasi": "Paling tikus, Bu.",
+   "visual": "Uncle slides in holding the key on his finger",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    42.1,
+    51.8
+   ],
+   "narasi": "Nenek mendobraknya. Di balik pintu, penuh bekas garukan. Di lantai... sandal Kakek. Kakek tidak pernah kabur.",
+   "visual": "Seen from inside the dark room: the door bursts open, Grandma in the light; the inside of the door is covered with scratches, tilt down to Grandpa's sandals, a pale hand reaches them",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    51.8,
+    56.2
+   ],
+   "narasi": "Sini, Pak... aku potongin. Kayak dulu.",
+   "visual": "Grandma in tears trims the pale hand's nails; Grandpa's torn-and-glued paper ghost fades in beside her",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    56.2,
+    63.6
+   ],
+   "narasi": "Paginya, Paman yang hilang. Kamar belakang terkunci lagi. Dan dari dalam... ada yang menggaruk.",
+   "visual": "Morning: Uncle's photo falls off the wall; the green door is padlocked again and trembles",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    63.6,
+    66.3
+   ],
+   "narasi": "Nek... itu suara apa?",
+   "visual": "Breakfast: Rara asks, Grandma drinks tea calmly, green door behind them",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    66.3,
+    69.0
+   ],
+   "narasi": "Paling... tikus.",
+   "visual": "Close on Grandma, a small smile, looking at the viewer",
+   "pembicara": "tamu_tua",
+   "twist": true
+  },
+  {
+   "dtk": [
+    69.0,
+    75.5
+   ],
+   "narasi": "Kuncinya di tangan Nenek. Menurutmu... harus dibuka?",
+   "visual": "The key in Grandma's hand; pull back: it was a paper stage on Ratih's radio desk; curtains close, pale fingers peek out",
+   "pembicara": "ratih"
+  }
+ ]
+}
