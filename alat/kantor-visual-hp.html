@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Kantor Radio Kentongan</title>
+<meta name="claude:search" content="Kantor virtual tim Radio Kentongan untuk ponsel, bernuansa malam biru: kantor 3D dengan tim, kalender konten dengan tombol salin judul dan caption, keputusan cerita, papan produksi, laporan, dan pesan. Semacam papan kerja dan kalender editorial.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
@@ -120,8 +121,8 @@ table.ab{width:100%;border-collapse:collapse;font-size:12px}table.ab th,table.ab
     <div id="tinjau"></div>
   </section>
 
-  <section data-tab="unggah" hidden>
-    <div id="manualBos"></div>
+  <section data-tab="kalender" hidden>
+    <div id="kalender"></div>
   </section>
 
   <section data-tab="produksi" hidden>
@@ -151,6 +152,7 @@ table.ab{width:100%;border-collapse:collapse;font-size:12px}table.ab th,table.ab
 <div class="lembar" id="lembar" hidden><div class="isi" id="lembarIsi"></div></div>
 <div class="toast" id="toast" hidden></div>
 
+<script src="kalender.js"></script>
 <script>
 /* ================== DATA & TIM ================== */
 const TIM = {
@@ -538,7 +540,8 @@ async function unduhBagian(id, nama){
     toast("Menggabungkan video…"); await dl.save({filename:nama, data:new Blob(isi, {type:"video/mp4"})}); }
   catch(e){ toast(e && e.code === "dismissed" ? "Unduhan dibatalkan." : "Gagal mengunduh, coba lagi."); }
 }
-function salinTeks(t){ try { navigator.clipboard.writeText(t).then(() => toast("Tersalin."), () => toast("Tekan lama untuk menyalin.")); } catch(_){ toast("Tekan lama untuk menyalin."); } }
+function salinCadangan(t){ const a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;top:0;opacity:0"; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand("copy"); } catch(_){} a.remove(); toast(ok ? "Tersalin." : "Tekan lama teksnya untuk menyalin."); }
+function salinTeks(t){ try { navigator.clipboard.writeText(t).then(() => toast("Tersalin."), () => salinCadangan(t)); } catch(_){ salinCadangan(t); } }
 function salinPaket(id, pl, kunci){ const t = ((PAKET[id] || {})[pl] || {})[kunci] || ""; if (!t){ toast("Teks belum tersedia."); return; }
   try { navigator.clipboard.writeText(t).then(() => toast("Tersalin."), () => toast("Tekan lama untuk menyalin.")); } catch(_){ toast("Tekan lama untuk menyalin."); } }
 const SUDAH = {};
@@ -554,8 +557,8 @@ function idDoc(folder){ return String(folder).replace(/[^A-Za-z0-9_-]/g, "-").sl
 const PILIHAN_TOLAK = [["naskah","Perbaiki naskah"],["visual","Ganti visual"],["suara","Suara ulang"],["rakit","Rakit ulang"],["thumbnail","Thumbnail baru"],["tunda","Tunda dulu"]];
 const DRAF = {};
 const PERDANA = Date.UTC(2026, 11, 10, 10, 30); // Kam 10 Des 2026 18.30 WITA
-const TABS = [["kantor","Kantor"],["keputusan","Keputusan"],["unggah","Upload"],["produksi","Produksi"],["laporan","Laporan"],["pesan","Pesan"]];
-let TAB = "kantor"; try { TAB = localStorage.getItem("tabRK") || "kantor"; } catch(_){}
+const TABS = [["kantor","Kantor"],["kalender","Kalender"],["keputusan","Keputusan"],["produksi","Produksi"],["laporan","Laporan"],["pesan","Pesan"]];
+let TAB = "kantor"; try { TAB = localStorage.getItem("tabRK") || "kantor"; } catch(_){} if (!TABS.some(t => t[0] === TAB)) TAB = "kalender";
 function gantiMenu(t){ TAB = t; try { localStorage.setItem("tabRK", t); } catch(_){}
   document.querySelectorAll("[data-tab]").forEach(el => el.hidden = el.dataset.tab !== t); renderNav(); if (t === "kantor") tata(); scrollTo({top:0}); }
 let BADGE = {};
@@ -570,9 +573,9 @@ function renderPanel(){
   document.getElementById("aPerdana").textContent = sisa > 0 ? (sisa > 86400000 ? Math.floor(sisa / 86400000) + " hari" : Math.ceil(sisa / 3600000) + " jam") : "ON AIR";
   document.getElementById("lPerdana").textContent = sisa > 0 ? "menuju tayang perdana" : "sudah tayang";
   document.getElementById("aTunggu").textContent = tunggu.length + ide.length;
-  document.getElementById("aManual").textContent = manual.filter(x => (x.manual || []).some(pl => !SUDAH[idDoc(x.folder) + "_" + pl])).length;
+  const siap = window.siapUnggah ? siapUnggah().length : 0; document.getElementById("aManual").textContent = siap;
   document.getElementById("aStok").textContent = DATA.stokHari ?? 0;
-  BADGE = {keputusan: tunggu.length + ide.length, unggah: manual.filter(x => (x.manual || []).some(pl => !SUDAH[idDoc(x.folder) + "_" + pl])).length}; renderNav();
+  BADGE = {keputusan: tunggu.length + ide.length, kalender: siap}; renderNav();
   const st = document.getElementById("status");
   if (db === false){ st.hidden = false; st.textContent = "Buka halaman ini dari akun Claude Bos supaya data kantor tampil."; }
   else if (DATA.ringkasan){ st.hidden = false; st.innerHTML = `<b>Ken:</b> ${esc(DATA.ringkasan)} <span class="meta">· ${relatif(DATA.diperbarui)}</span>`; }
@@ -583,8 +586,8 @@ function renderPanel(){
   // keputusan
   document.getElementById("tinjau").innerHTML = blokUsulan() + (tunggu.length ? `<h2 style="margin-top:14px">Video menunggu persetujuan</h2>` + tunggu.map(x => kartuTinjau(x)).join("") : "")
     + (!tunggu.length && !((USULAN && USULAN.daftar) || []).length ? `<div class="kosong">Tidak ada yang perlu diputuskan.</div>` : "");
-  // upload
-  document.getElementById("manualBos").innerHTML = manual.length ? manual.map(x => kartuManual(x)).join("") : `<div class="kosong">Belum ada video yang siap diunggah.</div>`;
+  // kalender (kalender.js)
+  if (window.renderKalender) renderKalender();
   // papan
   const pp = document.getElementById("papan");
   if (!v.length) pp.innerHTML = `<div class="kosong">Belum ada video di produksi.</div>`;
@@ -719,7 +722,9 @@ async function hubungkan(){
   db.doc("kantor/rapor").onSnapshot(s => { RAPOR = s.exists ? s.data() : null; renderRapor(); }, () => {});
   db.doc("kantor/usulan").onSnapshot(s => { USULAN = s.exists ? s.data() : null; renderPanel(); }, () => {});
   db.collection("keputusan_ide").onSnapshot(q => { KEP_IDE = {}; q.docs.forEach(x => KEP_IDE[x.id] = x.data()); renderPanel(); }, () => {});
-  db.collection("unggah_manual").onSnapshot(q => { q.docs.forEach(x => SUDAH[x.id] = true); renderPanel(); }, () => {});
+  db.collection("unggah_manual").onSnapshot(q => { for (const k in SUDAH) delete SUDAH[k]; q.docs.forEach(x => SUDAH[x.id] = true); renderPanel(); }, () => {});
+  db.doc("kantor/kalender").onSnapshot(s => { KAL = s.exists ? s.data() : null; renderPanel(); }, () => {});
+  db.collection("progres").onSnapshot(q => { PROGRES = {}; q.docs.forEach(x => PROGRES[x.id] = x.data()); renderPanel(); }, () => {});
   db.doc("kantor/laporan").onSnapshot(s => { LAP = s.exists ? s.data() : null; renderLaporan(); }, () => renderLaporan());
   db.collection("pesan").orderBy("waktu", "desc").limit(10).onSnapshot(q => { PESAN = q.docs.map(x => x.data()); renderPesan(); }, () => {});
 }

@@ -1,0 +1,20 @@
+"""Susun isi tab Kalender Kantor Visual (kantor/kalender) dari unggah.json tiap cerita -> _kv/kalender.json. Tulis dengan db_write_files (set, ifVersion terbaru).
+JADWAL di bawah = satu-satunya tempat mengubah tanggal, jam, tahap, dan catatan. `tahap` baru dianggap lebih baru daripada tanda Bos hanya bila `tahap_waktu` diperbarui."""
+import json, datetime
+from pathlib import Path
+R = Path(__file__).resolve().parents[1]; V5 = R / 'laporan/2026-12-24/kerja/v5'; N = R / 'laporan/2026-12-25/naskah'
+JADWAL = [  # id, folder antrean, tanggal, jam, judul, tahap, tahap_waktu, sumber teks, catatan
+ ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k06', ''),
+ ('cerita-7', '2026-12-23_k07-cermin-ditutup-kain', '2026-12-24', '21.30', 'Cerita 7 · Cermin Ditutup Kain', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k07', 'Belum ada tanda unggah di Kantor. Kalau sudah diunggah, tandai platformnya.'),
+ ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '19.30', 'Cerita 5 · Dipanggil Sekali', 'Render', '2026-12-24T16:41:00Z', V5 / 'k05', 'Video dan sampulnya ada di laptop: folder HASIL, Cerita 5 - Dipanggil Sekali.'),
+ ('cerita-8', 'cerita-8-asin', '2026-12-26', '19.30', 'Cerita 8 · Asin', 'Naskah', '2026-12-24T16:40:00Z', N / 'c08', 'Usulan tanggal. Naskahnya menunggu Bos di tab Keputusan.'),
+ ('cerita-9', 'cerita-9-kak-silau', '2026-12-27', '19.30', 'Cerita 9 · Kak, Silau', 'Naskah', '2026-12-24T16:40:00Z', N / 'c09', 'Usulan tanggal. Naskahnya menunggu Bos di tab Keputusan.'),
+ ('cerita-10', 'cerita-10-hitungan-kedua', '2026-12-31', '21.00', 'Cerita 10 · Hitungan Kedua', 'Naskah', '2026-12-24T16:40:00Z', N / 'c10', 'Khusus malam tahun baru. Naskahnya menunggu Bos di tab Keputusan.'),
+]
+D = []
+for id_, folder, tgl, jam, judul, tahap, waktu, src, cat in JADWAL:
+    u = json.loads((src / 'unggah.json').read_text()); y = u['youtube']; p = u.get('pendukung', {}); tt, ig = u['tiktok']['caption'], u['instagram']['caption']; assert ig == u['facebook']['caption'], f'{id_}: caption IG dan FB berbeda'
+    teks = [['Judul YouTube', y['judul']], ['Deskripsi YouTube', y['deskripsi']], ['Komentar tersemat', y['komentar_tersemat']]] + ([['Caption TikTok, Instagram & Facebook', tt]] if tt == ig else [['Caption TikTok', tt], ['Caption Instagram & Facebook', ig]])
+    dk = ([['Threads', p['threads']]] if p.get('threads') else []) + ([[f"Story (stiker: {p.get('stiker_pilihan', '-')})", p['story']]] if p.get('story') else []) + [[f"Balasan bila {q['bila']}", q['balas']] for q in p.get('balasan_siap', [])]
+    D.append(dict(id=id_, folder=folder, tanggal=tgl, jam=jam, judul=judul, tahap=tahap, tahap_waktu=waktu, catatan=cat, teks=teks, pendukung=dk))
+o = dict(diperbarui=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), catatan='Jam kantor: 09.47 produksi · 18.17 evaluasi · 19.30 waktunya unggah (WITA).', daftar=D); (R / '_kv/kalender.json').write_text(json.dumps(o, ensure_ascii=False)); print(len(D), 'cerita', len(json.dumps(o)), 'bita')

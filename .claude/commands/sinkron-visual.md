@@ -55,3 +55,9 @@ selalu dengan `url` di atas. Jika tool itu tidak tersedia di sesi ini, katakan k
 
 ## Aturan tab Keputusan (Bos 24 Des 2026, 23.40)
 `kantor/usulan.daftar` hanya berisi cerita project baru gaya kertas (K05 ke atas menurut nomor chat). Kartu lama (Pendengar Terakhir, K01–K06 lama, BT-01, BT-02) sudah diarsipkan di `laporan/2026-12-24/arsip-kartu-keputusan.json`: jangan ditampilkan, diusulkan, atau diproduksi lagi tanpa izin baru Bos. Cerita yang sudah diunggah dihapus dari daftar.
+
+## Tab Kalender (Bos 25 Des 2026, 00.45) — tempat Bos menyalin teks & menandai progres
+- Tab Upload diganti **Kalender**. Isinya dokumen `kantor/kalender`, disusun `python alat/buat_kalender.py` (ubah daftar `JADWAL` di berkas itu) → `_kv/kalender.json` → tulis dengan `db_write_files` (`set`, `ifVersion` terbaru). Teks diambil dari `unggah.json` tiap cerita, jangan diketik ulang.
+- Program tab: `alat/kantor-visual-kalender.js` (disajikan sebagai `kalender.js`), halaman: `alat/kantor-visual-hp.html`.
+- Tanda Bos: `progres/<id cerita>` = {tahap, waktu}; centang platform = `unggah_manual/<folder>_<platform>` (tetap diproses seperti langkah A.2). Tanda Bos menang kecuali `tahap_waktu` di kalender lebih baru; naikkan `tahap_waktu` hanya bila tahapnya benar-benar berubah sesudah itu.
+- Setiap cerita baru wajib masuk kalender begitu naskahnya ada (tahap Naskah). Hari kosong tampil sebagai "Belum ada cerita": isi sebelum harinya tiba.
