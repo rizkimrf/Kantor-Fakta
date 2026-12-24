@@ -240,6 +240,9 @@ def _cek_linimasa(f, L, cek):
 def main(folder):
     f = pathlib.Path(folder)
     n = json.loads((f / "naskah.json").read_text(encoding="utf-8"))
+    if (n.get("kasus") or {}).get("sudut") == "dialog":   # 24 Des siang (riset 489 Shorts): gaya RUMAH NENEK punya gerbang sendiri; aturan S1-S19 (siluet, satu narator) tidak berlaku
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import cek_rumah
+        return 0 if cek_rumah.periksa(f) else 1
     try:
         status = json.loads((f / "status.json").read_text(encoding="utf-8"))
     except Exception:

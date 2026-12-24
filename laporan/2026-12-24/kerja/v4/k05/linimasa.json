@@ -1,0 +1,267 @@
+{
+ "label": "101,3 • KASUS 05 • YOGYAKARTA",
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "rumah",
+ "hook_penuh": true,
+ "nama_tamu": {
+  "tamu_anak": "",
+  "tamu_tua": ""
+ },
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.6,
+ "maxrate": "2300k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 53,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "SUARA RARA|*DARI DAPUR*",
+  "adegan": "r5_akhir",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": 0
+  },
+  "terang": 1.0,
+  "saturasi": 1.05,
+  "kontras": 1.02,
+  "dingin": 0,
+  "vinyet": 0.1,
+  "bayang": 1300,
+  "y": 1240,
+  "ukuran": 120
+ },
+ "penutup": [
+  {
+   "adegan": "r5_akhir",
+   "durasi": 0,
+   "jeda": 0.7,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.5,
+   "sub_y": 265
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "r5_pesan",
+   "gerak": "diam",
+   "tegang": 0.15,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 8,
+     "adegan": "r5_bukan",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "senyum6": 99
+     }
+    }
+   ],
+   "jeda": 0.05,
+   "p": {
+    "lirik": "k:7"
+   },
+   "ancaman": "bayangan Rara di dinding tidak seperti Rara: rambut panjang terurai dan jari terlalu panjang di atas kepala Nenek"
+  },
+  {
+   "adegan": "r6_tanya",
+   "gerak": "diam",
+   "tegang": 0.1,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "r5_bukan",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "sub_y": 265,
+   "p": {
+    "senyum6": "k:3:.2"
+   }
+  },
+  {
+   "adegan": "r5_peluk",
+   "gerak": "diam",
+   "tegang": 0.3,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 7,
+     "adegan": "r5_lorong",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "p": {
+    "bangun": "k:6:.1"
+   },
+   "jeda": 0.45
+  },
+  {
+   "adegan": "r5_celah",
+   "gerak": "diam",
+   "tegang": 0.55,
+   "tr": 0,
+   "sub_y": 265,
+   "efek": "jauh",
+   "jeda": 0.95
+  },
+  {
+   "adegan": "r5_diam",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "sub_y": 265,
+   "p": {
+    "melek": "k:7:.2"
+   },
+   "jeda": 0.45
+  },
+  {
+   "adegan": "r5_celah",
+   "gerak": "diam",
+   "tegang": 0.65,
+   "tr": 0,
+   "sub_y": 265,
+   "p": {
+    "sudah": 1,
+    "lepas": "k:2:.1"
+   },
+   "efek": "jauh",
+   "jeda": 0.55
+  },
+  {
+   "adegan": "r5_celah",
+   "gerak": "diam",
+   "tegang": 0.3,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 5,
+     "adegan": "r5_subuh",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "buka5": "k:6:-.1"
+     }
+    }
+   ],
+   "p": {
+    "sudah": 1,
+    "lepas": -5
+   },
+   "jeda": 0.7
+  },
+  {
+   "adegan": "r5_subuh",
+   "gerak": "diam",
+   "tegang": 0.45,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 1,
+     "adegan": "r5_tepung",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "baris2": "k:10:-.1"
+     }
+    }
+   ],
+   "lanjut": true,
+   "jeda": 0.2
+  },
+  {
+   "adegan": "r5_tepung",
+   "gerak": "diam",
+   "tegang": 0.7,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 1,
+     "adegan": "r5_akhir",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "lanjut": true,
+   "jeda": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "kotakmusik",
+   "baris": 0,
+   "kata": "awal",
+   "geser": -0.05,
+   "sampai": {
+    "baris": 3,
+    "kata": 6,
+    "geser": 0.1
+   },
+   "g": 1.0
+  },
+  {
+   "jenis": "ketukan",
+   "baris": 4,
+   "kata": "awal",
+   "geser": -0.85,
+   "n": 2,
+   "serang": 14,
+   "g": 0.45
+  },
+  {
+   "jenis": "bisik",
+   "baris": 5,
+   "kata": 5,
+   "dur": 1.8,
+   "pan": 0.5
+  },
+  {
+   "jenis": "detak",
+   "baris": 5,
+   "kata": 3,
+   "n": 4,
+   "jarak": 0.8,
+   "serang": 0.03,
+   "g": 0.55
+  },
+  {
+   "jenis": "derit",
+   "baris": 7,
+   "kata": 6,
+   "g": 0.6
+  },
+  {
+   "jenis": "jeda",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -1.0,
+   "dur": 0.95,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 9,
+   "kata": 1,
+   "geser": -0.1,
+   "lihat": 0,
+   "g": 0.6
+  }
+ ]
+}

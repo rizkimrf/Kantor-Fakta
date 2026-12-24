@@ -1,0 +1,156 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 4,
+ "judul": "Suara Rara dari Dapur, Nenek Disuruh Diam",
+ "latar": "Rumah Nenek di Yogyakarta, malam sampai subuh: kamar, lorong, dapur",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 5,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Dipanggil dari Dapur",
+  "tempat": "Rumah (fiktif) di Yogyakarta",
+  "pantangan": "Pesan orang tua: jangan menjawab bila namamu dipanggil tengah malam, karena yang memanggil belum tentu manusia. Versi \"meniru suara anak supaya Ibu menjawab\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Threads @febyindrawan323: \"Jangan pernah menjawab kalau ada yang memanggil namamu saat terbangun tengah malam...\" (pesan nenek; cerita tutur, bukan catatan adat) https://www.threads.com/@febyindrawan323/post/Dak_UVjkuC3/",
+   "Lemah: hanya 1 sumber cerita tutur dan tidak khusus Yogyakarta; naskah tidak mengklaim ini adat Yogyakarta"
+  ],
+  "sudut": "dialog",
+  "tokoh": {
+   "Rara": "cucu, 8 tahun",
+   "Nenek": "pengasuh Rara",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "jangan dijawab",
+   "Nggak dijawab"
+  ],
+  "makhluk": "Tanpa nama; memakai wajah Rara. Yang janggal: bayangan berambut panjang, plester di pipi yang salah, mata tanpa kilau. Tidak ada kekerasan; nasib Rara tidak diperlihatkan.",
+  "pemicu_komentar": [
+   "Rara yang asli ada di mana",
+   "Bayangan di dinding yang tidak cocok",
+   "Plester di pipi yang berpindah sisi",
+   "Kasihan pada yang menangis di dapur"
+  ],
+  "detail_janggal": {
+   "detik": 0.3,
+   "deskripsi": "Di dinding: bayangan Rara berambut panjang dan berjari panjang; tidak disebut narasi."
+  },
+  "detail_lain": [
+   {
+    "detik": 21.0,
+    "deskripsi": "Saat 'seperti pesannya': mata Rara di pelukan Nenek terbuka; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek, nanti malam kalau Rara manggil dari dapur, jangan dijawab, ya."
+  },
+  "latar_detik": null,
+  "tanpa_latar": true,
+  "emosi": "percaya yang dikhianati: pesan yang dituruti Nenek justru jebakan",
+  "dikirim_ke": "teman menonton, untuk menebak sejak menit pertama mana yang palsu",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek"
+  ],
+  "orisinal": "Cerita karangan tim. Pola yang dipelajari dari riset 24 Des (ucapan anak yang ganjil, bukti malam itu, ucapan terakhir membalik arti) hanya pola; tokoh, benda, kejadian, dan kalimat milik sendiri.",
+  "anak_aman": true
+ },
+ "catatan": "Versi 4, 24 Des 2026 siang: gaya RUMAH NENEK (wajah jelas, kamar terang) dan dialog Rara-Nenek, hasil riset 489 Shorts. Bukti: laporan/2026-12-24/riset-lengkap.md.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.5
+   ],
+   "narasi": "Nek, nanti malam kalau Rara manggil dari dapur, jangan dijawab, ya.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara holds Grandma's arm on the bed and warns her; her shadow on the wall has long loose hair and long fingers",
+   "pembicara": "tamu_anak",
+   "teks_layar": "SUARA RARA DARI DAPUR"
+  },
+  {
+   "dtk": [
+    5.5,
+    6.8
+   ],
+   "narasi": "Lho, kenapa?",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma close-up, puzzled",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    6.8,
+    9.0
+   ],
+   "narasi": "Soalnya itu bukan Rara.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara close-up, a small smile appears",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    9.0,
+    15.2
+   ],
+   "narasi": "Malamnya, Rara tidur di pelukan Nenek. Lalu... ada yang memanggil dari dapur.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, seen from above: Grandma hugs sleeping Rara under a batik blanket; then the dark corridor and the kitchen door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.2,
+    17.8
+   ],
+   "narasi": "Nek... bukain pintunya. Gelap.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, small fingers reach out under the dark kitchen door",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    17.8,
+    22.2
+   ],
+   "narasi": "Suaranya persis Rara. Tapi Nenek diam... seperti pesannya.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma stays still, scared; in her arms Rara's eyes open and she smiles",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    22.2,
+    24.6
+   ],
+   "narasi": "Nek... ini Rara...",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the fingers slip back under the door",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    24.6,
+    29.1
+   ],
+   "narasi": "Menjelang subuh, suara itu hilang. Nenek membuka pintu dapur.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the gap is empty; at dawn Grandma opens the kitchen door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.1,
+    35.3
+   ],
+   "narasi": "Kosong. Di lantai ada tulisan, dari tepung. Yang di kamar... bukan Rara.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, empty kitchen; words written in flour, light uncovers the second line; a red hair tie lies beside them",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    35.3,
+    37.6
+   ],
+   "narasi": "Nenek pintar. Nggak dijawab.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, silence; Grandma freezes, Rara stands right behind her, smiling",
+   "pembicara": "tamu_anak",
+   "twist": true,
+   "jeda": true
+  }
+ ]
+}

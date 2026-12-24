@@ -1,0 +1,315 @@
+{
+ "label": "101,3 • KASUS 06 • BANDUNG",
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "rumah",
+ "hook_penuh": true,
+ "nama_tamu": {
+  "tamu_anak": "",
+  "tamu_tua": ""
+ },
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.6,
+ "maxrate": "2300k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 61,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "JARINYA|*BARU SEMBILAN*",
+  "adegan": "r6_potong",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": 0
+  },
+  "terang": 1.0,
+  "saturasi": 1.05,
+  "kontras": 1.02,
+  "dingin": 0,
+  "vinyet": 0.1,
+  "bayang": 1300,
+  "y": 1240,
+  "ukuran": 120
+ },
+ "penutup": [
+  {
+   "adegan": "r6_akhir",
+   "durasi": 0,
+   "jeda": 0.55,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.5,
+   "sub_y": 265
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "r6_potong",
+   "gerak": "diam",
+   "tegang": 0.15,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 6,
+     "adegan": "r6_bisik",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "lirik": "k:8:-.1"
+     }
+    }
+   ],
+   "jeda": 0.05,
+   "ancaman": "empat jari pucat berkuku merah muda memegang tepi ranjang dari bawah, tepat di samping Nenek"
+  },
+  {
+   "adegan": "r6_tanya",
+   "gerak": "diam",
+   "tegang": 0.1,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "r6_bisik",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 2,
+     "adegan": "r6_kolong",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "p": {
+    "lirik": 99
+   }
+  },
+  {
+   "adegan": "r6_tawa",
+   "gerak": "diam",
+   "tegang": 0.25,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 3,
+     "adegan": "r6_jatuh",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "jatuh": "k:6:.3",
+      "ambil": "k:8:.3"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "r6_raba",
+   "gerak": "diam",
+   "tegang": 0.4,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 7,
+     "adegan": "r6_raba",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "padam": -1,
+      "raba": -0.6,
+      "muncul": "k:8:.1",
+      "z": 1.7,
+      "cx": 760,
+      "cy": 960
+     }
+    }
+   ],
+   "p": {
+    "padam": "k:3:.1",
+    "raba": "k:5:-.1",
+    "muncul": 99
+   },
+   "jeda": 0.55
+  },
+  {
+   "adegan": "r6_temu",
+   "gerak": "diam",
+   "tegang": 0.5,
+   "tr": 0,
+   "sub_y": 265,
+   "jeda": 0.4
+  },
+  {
+   "adegan": "r6_wajah",
+   "gerak": "diam",
+   "tegang": 0.45,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 7,
+     "adegan": "r6_jari",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "mulai": 0,
+      "j1": "k:7",
+      "j2": "k:8",
+      "j3": "k:9"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "r6_jari",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 3,
+     "adegan": "r6_wajah",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "p": {
+    "mulai": 7,
+    "j1": "k:0",
+    "j2": "k:1",
+    "j3": "k:2"
+   },
+   "jeda": 0.12
+  },
+  {
+   "adegan": "r6_genggam",
+   "gerak": "diam",
+   "tegang": 0.7,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 1,
+     "adegan": "r6_pintu",
+     "gerak": "diam",
+     "tr": 0
+    },
+    {
+     "sub_y": 265,
+     "kata": 4,
+     "adegan": "r6_akhir",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "sisip": [
+    {
+     "adegan": "r6_genggam",
+     "durasi": 0.95,
+     "gerak": "diam",
+     "tr": 0,
+     "tegang": 0.6,
+     "sub_y": 265
+    }
+   ],
+   "lanjut": true,
+   "jeda": 0.12
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "kotakmusik",
+   "baris": 0,
+   "kata": "awal",
+   "geser": -0.05,
+   "sampai": {
+    "baris": 4,
+    "kata": 3,
+    "geser": 0.12
+   },
+   "g": 1.0
+  },
+  {
+   "jenis": "cetik",
+   "baris": 0,
+   "kata": "awal",
+   "geser": 0.0
+  },
+  {
+   "jenis": "cetik",
+   "baris": 0,
+   "kata": "awal",
+   "geser": 1.72,
+   "g": 0.8
+  },
+  {
+   "jenis": "tik",
+   "baris": 3,
+   "kata": 6,
+   "geser": 0.3
+  },
+  {
+   "jenis": "lampu",
+   "baris": 4,
+   "kata": 3,
+   "geser": 0.1,
+   "g": 0.8
+  },
+  {
+   "jenis": "bisik",
+   "baris": 4,
+   "kata": 7,
+   "dur": 1.6,
+   "pan": 0.6
+  },
+  {
+   "jenis": "detak",
+   "baris": 5,
+   "kata": 0,
+   "n": 4,
+   "jarak": 0.8,
+   "serang": 0.03,
+   "g": 0.5
+  },
+  {
+   "jenis": "detak",
+   "baris": 7,
+   "kata": 0,
+   "n": 4,
+   "jarak": 0.85,
+   "serang": 0.03,
+   "g": 0.6
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": "awal",
+   "geser": -1.1,
+   "dur": 1.05,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": 4,
+   "geser": -0.1,
+   "lihat": 0,
+   "g": 0.7
+  }
+ ]
+}

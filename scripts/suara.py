@@ -103,14 +103,42 @@ def ke_kata(al, geser, siapa, skala=1.0):
     return kata
 
 
+# 24 Des (gaya RUMAH NENEK): percakapan direkam sekali jalan lewat Text to Dialogue, supaya tokoh saling menanggapi (nada, jeda) dan tidak terdengar ditempel.
+# Bila layanan/model menolak, kembali ke cara lama (satu panggilan per tokoh). Matikan dengan SUARA_DIALOG=0.
+def dialog_sekali_jalan():
+    if os.environ.get("SUARA_DIALOG", "1") == "0" or len({s for s, _ in bagian}) < 2: return None
+    if any(KONF["tokoh"][s].get("efek") for s, _ in bagian) or sum(len(x) for _, x in bagian) > 1950: return None
+    baris_ = []
+    for s, x in bagian: baris_ += [(s, y) for y in x.split("\n") if y.strip()]
+    data = {"inputs": [{"text": y, "voice_id": voice_id(KONF["tokoh"][s])} for s, y in baris_], "model_id": model, "language_code": "id"}
+    for coba in (data, {k: v for k, v in data.items() if k != "language_code"}, {**{k: v for k, v in data.items() if k != "language_code"}, "model_id": "eleven_v3"}):
+        try: h = api("/v1/text-to-dialogue/with-timestamps", coba); break
+        except urllib.error.HTTPError as e: print("dialog ditolak:", coba["model_id"], e.code, e.read()[:300])
+        except urllib.error.URLError as e: print("dialog gagal:", e); return None
+    else: return None
+    seg = sorted(h.get("voice_segments") or [], key=lambda s: s.get("start_time_seconds", 0)); al = h.get("alignment") or h.get("normalized_alignment")
+    if not al or len(seg) < len(baris_): print("dialog tanpa cap waktu lengkap, pakai cara lama"); return None
+    f = Path(tempfile.mkdtemp()) / "dialog.mp3"; f.write_bytes(base64.b64decode(h["audio_base64"])); kk = []
+    for s in seg:
+        i, a_, b_ = s["dialogue_input_index"], s["character_start_index"], s["character_end_index"]
+        kk += ke_kata({q: al[q][a_:b_] for q in ("characters", "character_start_times_seconds", "character_end_times_seconds")}, 0.0, baris_[i][0])
+    harap = sum(len(re.sub(r"\[[^\]]*\]", " ", y).split()) for _, y in baris_)
+    if len(kk) != harap: print(f"jumlah kata dialog {len(kk)} != naskah {harap}, pakai cara lama"); return None
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-ar", "44100", "-ac", "1", "-b:a", "128k", str(keluar)], check=True)
+    print("suara: dialog sekali jalan,", coba["model_id"]); return kk
+
+
 tmp = Path(tempfile.mkdtemp()); daftar, kata, geser = [], [], 0.0
+_dlg = dialog_sekali_jalan()
+if _dlg: kata, bagian = _dlg, []
 for i, (siapa, isi) in enumerate(bagian):
     h = tts(siapa, isi)
     f = tmp / f"b{i:02d}.mp3"; f.write_bytes(base64.b64decode(h["audio_base64"]))
     skala = efek_telepon(f) if KONF["tokoh"][siapa].get("efek") == "telepon" else 1.0
     kata += ke_kata(h.get("alignment") or h.get("normalized_alignment"), geser, siapa, skala)
     daftar.append(f); geser += durasi(f) + 0.15
-if len(daftar) == 1:
+if _dlg: pass
+elif len(daftar) == 1:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(daftar[0]), "-ar", "44100", "-ac", "1", "-b:a", "128k", str(keluar)], check=True)
 else:
     jeda = tmp / "jeda.mp3"

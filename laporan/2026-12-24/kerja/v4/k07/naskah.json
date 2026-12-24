@@ -1,0 +1,138 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 4,
+ "judul": "Kakek Lagi Dandan di Balik Kain Cermin",
+ "latar": "Rumah Nenek di Medan, malam sesudah pemakaman Kakek: kamar dengan cermin besar yang ditutup kain",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 7,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Cermin Ditutup Kain",
+  "tempat": "Rumah (fiktif) di Medan, Sumatra Utara",
+  "pantangan": "Kebiasaan menutup cermin dengan kain saat ada yang meninggal di rumah (dikenal di masyarakat Melayu dan ditanyakan juga oleh warganet Indonesia). Versi \"pantulannya keluar\" = rekaan tim.",
+  "sumber_pantangan": [
+   "says.com, \"Amalan Tutup Cermin Ketika Orang Meninggal Dunia, Perlu Ke Dalam Islam?\" (Malaysia; menyebutnya amalan biasa masyarakat Melayu) https://says.com/my/seismik/amalan-tutup-cermin-ketika-orang-meninggal-dunia-perlu-ke-dalam-islam",
+   "Threads @uki_1801, \"Kenapa ya saat ada yg meninggal cermin2 di tutup kain?\" (cerita warganet, lemah) https://www.threads.com/@uki_1801/post/DEToRLhym4a",
+   "Tidak ditemukan sumber yang khusus Medan; naskah tidak mengklaim ini adat Medan/Batak/Melayu Deli"
+  ],
+  "sudut": "dialog",
+  "tokoh": {
+   "Rara": "cucu, 8 tahun",
+   "Nenek": "pengasuh Rara",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "Kakek lagi dandan",
+   "Nenek juga sudah rapi"
+  ],
+  "makhluk": "Kakek yang sudah meninggal, berpeci, tersenyum; hanya bayangan di kain lalu pantulan di cermin. Tidak ada kekerasan.",
+  "pemicu_komentar": [
+   "Siapa yang dijemput Kakek",
+   "Kebaya pengantin di pantulan",
+   "Kebiasaan menutup cermin saat ada yang meninggal",
+   "Sedih atau seram"
+  ],
+  "detail_janggal": {
+   "detik": 0.3,
+   "deskripsi": "Di balik kain: bayangan orang berpeci menyisir; narasi hanya menyebut 'lagi dandan'."
+  },
+  "detail_lain": [
+   {
+    "detik": 24.6,
+    "deskripsi": "Di pantulan: melati di konde Nenek padahal Nenek tidak memakainya; hanya kebaya yang disebut."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek, kain cerminnya jangan dibuka. Kakek lagi dandan."
+  },
+  "latar_detik": null,
+  "tanpa_latar": true,
+  "emosi": "rindu yang menakutkan: suami yang sudah tiada datang menjemput istrinya",
+  "dikirim_ke": "orang yang punya Nenek atau Kakek",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek"
+  ],
+  "orisinal": "Cerita karangan tim. Pola yang dipelajari dari riset 24 Des (ucapan anak yang ganjil, bukti malam itu, ucapan terakhir membalik arti) hanya pola; tokoh, benda, kejadian, dan kalimat milik sendiri."
+ },
+ "catatan": "Versi 4, 24 Des 2026 siang: gaya RUMAH NENEK (wajah jelas, kamar terang) dan dialog Rara-Nenek, hasil riset 489 Shorts. Bukti: laporan/2026-12-24/riset-lengkap.md.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.1
+   ],
+   "narasi": "Nek, kain cerminnya jangan dibuka. Kakek lagi dandan.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara points at a tall mirror covered with cloth; the lit shadow of a man in a peci combs behind the cloth",
+   "pembicara": "tamu_anak",
+   "teks_layar": "KAKEK LAGI DANDAN"
+  },
+  {
+   "dtk": [
+    4.1,
+    8.1
+   ],
+   "narasi": "Nenek terdiam. Kakek... baru dimakamkan tadi pagi.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma in mourning clothes, tears; Grandpa's framed photo with jasmine and candles",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.1,
+    11.1
+   ],
+   "narasi": "Kakek... mau ke mana, Nak?",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma close-up, trembling",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    11.1,
+    14.2
+   ],
+   "narasi": "Nggak tahu. Katanya mau jemput orang.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara shrugs",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    14.2,
+    20.4
+   ],
+   "narasi": "Malamnya, dari balik kain, ada suara sisir. Pelan... rapi. Persis kebiasaan Kakek.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, night: the shadow combs behind the cloth, Grandma listens; close on the comb",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    20.4,
+    24.0
+   ],
+   "narasi": "Nenek membuka kainnya sedikit. Kakek tidak ada.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma's hand pulls the cloth aside; the mirror shows an empty room",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.0,
+    28.8
+   ],
+   "narasi": "Di cermin cuma ada Nenek. Tapi... memakai kebaya pengantinnya.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the mirror shows Grandma in her wedding kebaya with jasmine in her hair",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    28.8,
+    32.0
+   ],
+   "narasi": "Tuh, kan. Nenek juga sudah rapi.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, silence; Rara smiles in the doorway; in the mirror Grandpa stands behind Grandma with a hand on her shoulder",
+   "pembicara": "tamu_anak",
+   "twist": true,
+   "jeda": true
+  }
+ ]
+}

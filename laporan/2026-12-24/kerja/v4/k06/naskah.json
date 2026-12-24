@@ -1,0 +1,147 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 4,
+ "judul": "Potong Kuku Malam Hari, Jarinya Baru Sembilan",
+ "latar": "Kamar Nenek di sebuah rumah di Bandung, malam: ranjang kayu, lampu meja, kolong kasur",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 6,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Potong Kuku Malam Hari",
+  "tempat": "Rumah (fiktif) di Bandung, Jawa Barat",
+  "pantangan": "Pamali memotong kuku pada malam hari (dikenal di Jawa dan Sunda; dipercaya memperpendek usia / mendatangkan sial). Versi \"kukunya dikembalikan makhluk\" = rekaan tim.",
+  "sumber_pantangan": [
+   "Popbela, \"Mitos Potong Kuku Malam Hari\" (menyebut kepercayaan Jawa dan Sunda) https://www.popbela.com/relationship/single/mitos-potong-kuku-malam-hari-00-925lr-w4bzwt",
+   "merdeka.com Jabar, \"Mitos Potong Kuku Malam Hari, Disebut Bisa Memperpendek Usia\" https://www.merdeka.com/jabar/read/8152963/mitos-potong-kuku-malam-hari-disebut-bisa-memperpendek-usia",
+   "GNFI, \"Mitos Larangan Potong Kuku saat Malam Hari\" https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-larangan-potong-kuku-saat-malam-hari-dari-mendatangkan-musibah-hingga-alasan-keselamatan"
+  ],
+  "sudut": "dialog",
+  "tokoh": {
+   "Rara": "cucu, 8 tahun",
+   "Nenek": "pengasuh Rara",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "lengkap",
+   "Lengkap"
+  ],
+  "makhluk": "Tanpa nama; tinggal di kolong kasur, jarinya tumbuh satu demi satu dari potongan kuku. Hanya tangan pucat dan puncak kepala yang terlihat. Tanpa luka, tanpa darah.",
+  "pemicu_komentar": [
+   "Tangan siapa yang dipegang Nenek",
+   "Kelingking yang belum ada di adegan kolong",
+   "Pamali potong kuku versi rumah penonton",
+   "Nama Rara"
+  ],
+  "detail_janggal": {
+   "detik": 7.1,
+   "deskripsi": "Di kolong kasur: kelingking tangan kanan makhluk belum ada; hanya disebut 'baru sembilan'."
+  },
+  "detail_lain": [
+   {
+    "detik": 14.7,
+    "deskripsi": "Dari atas: bantal Rara sudah kosong, tinggal karet rambut merah; tidak disebut narasi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek, jangan potong kuku Rara malam-malam. Nanti jarinya lengkap."
+  },
+  "latar_detik": null,
+  "tanpa_latar": true,
+  "emosi": "sayang yang berubah jadi ngeri: Nenek menenangkan cucunya, tapi yang dipegangnya bukan cucunya",
+  "dikirim_ke": "adik atau teman yang suka potong kuku malam, atau yang namanya Rara",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek"
+  ],
+  "orisinal": "Cerita karangan tim. Pola yang dipelajari dari riset 24 Des (ucapan anak yang ganjil, bukti malam itu, ucapan terakhir membalik arti) hanya pola; tokoh, benda, kejadian, dan kalimat milik sendiri."
+ },
+ "catatan": "Versi 4, 24 Des 2026 siang: gaya RUMAH NENEK (wajah jelas, kamar terang) dan dialog Rara-Nenek, hasil riset 489 Shorts. Bukti: laporan/2026-12-24/riset-lengkap.md.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.6
+   ],
+   "narasi": "Nek, jangan potong kuku Rara malam-malam. Nanti jarinya lengkap.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, night bedroom, Grandma trims Rara's pink nails under a warm lamp; four pale fingers with pink nails hold the bed edge; then Rara whispers, eyes sliding down",
+   "pembicara": "tamu_anak",
+   "teks_layar": "JARINYA BARU SEMBILAN"
+  },
+  {
+   "dtk": [
+    4.6,
+    5.9
+   ],
+   "narasi": "Jari siapa?",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma close-up, puzzled smile",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    5.9,
+    9.5
+   ],
+   "narasi": "Yang di kolong kasur. Kemarin baru sembilan.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Rara points down with her eyes; under the bed two pale hands rest on the floor, one little finger is missing",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    9.5,
+    14.3
+   ],
+   "narasi": "Nenek cuma tertawa. Satu potong kuku... jatuh ke kolong.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma laughs; a pink nail clipping falls, bounces, a pale hand pulls it into the dark",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.3,
+    19.3
+   ],
+   "narasi": "Tengah malam, listrik mati. Nenek meraba kasur, mencari tangan Rara.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, seen from above: the lamp dies, Grandma wakes; Rara's pillow is empty except for a red hair tie; two pale hands climb onto the mattress",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    19.3,
+    21.8
+   ],
+   "narasi": "Ketemu. Kecil... dan dingin.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, the old hand rests on a small cold hand",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    21.8,
+    27.8
+   ],
+   "narasi": "Sini, Nenek hitung jarinya, biar nggak takut. Satu... dua... tiga...",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, Grandma's tender face on the pillow; then she touches fingers one, two, three",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    27.8,
+    30.8
+   ],
+   "narasi": "delapan... sembilan... sepuluh. Lengkap.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, fingers eight, nine, ten; Grandma smiles: complete",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    30.8,
+    34.3
+   ],
+   "narasi": "Nek? Rara di sini. Lagi ambil lilin.",
+   "visual": "warm hand-drawn 2D cartoon, clear expressive faces, big eyes, warm lamp light or readable blue moonlight, small Indonesian family home, no blood, no gore, silence, the pale fingers close around her hand; the door opens, Rara stands there with a candle; candlelight shows a dark head on Rara's pillow",
+   "pembicara": "tamu_anak",
+   "twist": true,
+   "jeda": true
+  }
+ ]
+}

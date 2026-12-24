@@ -1,0 +1,229 @@
+{
+ "label": "101,3 • KASUS 07 • MEDAN",
+ "label_mulai": 12,
+ "gaya_sub": "dna",
+ "gaya_visual": "rumah",
+ "hook_penuh": true,
+ "nama_tamu": {
+  "tamu_anak": "",
+  "tamu_tua": ""
+ },
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.6,
+ "maxrate": "2300k",
+ "potong_tr": 0,
+ "potong_gerak": "diam",
+ "seed": 67,
+ "sampul": {
+  "gaya": "dna",
+  "teks": "KAKEK LAGI|*DANDAN*",
+  "adegan": "r7_kain",
+  "kamera": {
+   "z": 1.0,
+   "x": 0,
+   "y": 0
+  },
+  "terang": 1.0,
+  "saturasi": 1.05,
+  "kontras": 1.02,
+  "dingin": 0,
+  "vinyet": 0.1,
+  "bayang": 1300,
+  "y": 1240,
+  "ukuran": 130
+ },
+ "penutup": [
+  {
+   "adegan": "r7_akhir",
+   "durasi": 0,
+   "jeda": 1.1,
+   "gerak": "diam",
+   "tr": 0,
+   "tegang": 0.5,
+   "sub_y": 265
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "r7_kain",
+   "gerak": "diam",
+   "tegang": 0.15,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 5,
+     "adegan": "r7_sisir",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "lampu": 1
+     }
+    }
+   ],
+   "jeda": 0.05,
+   "ancaman": "di balik kain cermin ada bayangan orang berpeci sedang menyisir"
+  },
+  {
+   "adegan": "r7_diam",
+   "gerak": "diam",
+   "tegang": 0.3,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 2,
+     "adegan": "r7_foto",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ]
+  },
+  {
+   "adegan": "r7_diam",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "sub_y": 265,
+   "p": {
+    "gemetar": 1
+   },
+   "jeda": 0.45
+  },
+  {
+   "adegan": "r7_bahu",
+   "gerak": "diam",
+   "tegang": 0.2,
+   "tr": 0,
+   "sub_y": 265
+  },
+  {
+   "adegan": "r7_malam",
+   "gerak": "diam",
+   "tegang": 0.45,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 7,
+     "adegan": "r7_sisir",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.5
+  },
+  {
+   "adegan": "r7_buka",
+   "gerak": "diam",
+   "tegang": 0.55,
+   "tr": 0,
+   "sub_y": 265,
+   "p": {
+    "sibak": "k:1:-.1"
+   }
+  },
+  {
+   "adegan": "r7_pantul",
+   "gerak": "diam",
+   "tegang": 0.6,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 5,
+     "adegan": "r7_pantul",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "dekat": 1
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "r7_rapi",
+   "gerak": "diam",
+   "tegang": 0.35,
+   "tr": 0,
+   "sub_y": 265,
+   "potong": [
+    {
+     "sub_y": 265,
+     "kata": 2,
+     "adegan": "r7_akhir",
+     "gerak": "diam",
+     "tr": 0
+    }
+   ],
+   "jeda": 0.95
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "kotakmusik",
+   "baris": 0,
+   "kata": "awal",
+   "geser": -0.05,
+   "sampai": {
+    "baris": 1,
+    "kata": 2,
+    "geser": -0.1
+   },
+   "g": 1.0
+  },
+  {
+   "jenis": "sisir",
+   "baris": 0,
+   "kata": 5,
+   "n": 2,
+   "jarak": 0.9,
+   "g": 0.9
+  },
+  {
+   "jenis": "sisir",
+   "baris": 4,
+   "kata": 4,
+   "n": 5,
+   "jarak": 1.0,
+   "g": 1.1
+  },
+  {
+   "jenis": "detak",
+   "baris": 5,
+   "kata": 0,
+   "n": 4,
+   "jarak": 0.85,
+   "serang": 0.03,
+   "g": 0.5
+  },
+  {
+   "jenis": "derit",
+   "baris": 5,
+   "kata": 1,
+   "g": 0.4
+  },
+  {
+   "jenis": "jeda",
+   "baris": 7,
+   "kata": "awal",
+   "geser": -0.95,
+   "dur": 0.9,
+   "sisa": 0.1
+  },
+  {
+   "jenis": "kotakmusik",
+   "baris": 7,
+   "kata": 2,
+   "geser": -0.1,
+   "dur": 3.4,
+   "g": 0.9,
+   "pudar": 0.2
+  }
+ ]
+}

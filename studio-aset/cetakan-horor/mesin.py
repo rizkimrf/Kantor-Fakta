@@ -81,6 +81,12 @@ for b, L in zip(baris, LIN["baris"]):
     if L.get("efek") == "rekaman":   # suara diputar ulang dari laptop: sempit, desis pita, sedikit goyang
         seg = sg.lfilter(*sg.butter(2, [350 / (SR / 2), 3200 / (SR / 2)], "band"), seg) * 1.6
         seg = seg + np.random.default_rng(3).standard_normal(len(seg)) * .012
+    if L.get("efek") == "jauh":   # 24 Des (v4): suara dari balik pintu/ruang lain: tumpul, bergema pendek, tetap terbaca
+        seg = sg.lfilter(*sg.butter(2, [220 / (SR / 2), 1900 / (SR / 2)], "band"), seg) * 1.5
+        ek = seg.copy()
+        for d_, g_ in ((.061, .42), (.097, .33), (.149, .24), (.211, .16)):
+            n_ = int(d_ * SR); ek[n_:] += seg[:-n_] * g_
+        seg = ek * .8
     b["seg"] = regang(seg, f); b["f"] = f
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
     b["kw"] = [(x / f, y / f) for x, y in b["kw"]]
@@ -143,6 +149,7 @@ statis = np.zeros(NF); kilat = np.zeros(NF)
 EV = {"onair": LIN.get("onair", 0), "dering": [], "jamjalan": None, "jamgetar": None}
 for E in LIN.get("sfx", []):
     tt_ = jangkar(E); E["_t"] = tt_
+    if "sampai" in E: E["dur"] = max(.5, jangkar(E["sampai"]) - tt_)   # 24 Des: lapisan panjang (kotakmusik) berakhir di kata tertentu
     if E["jenis"] in ("statis", "dentum"):
         n = int(E.get("dur", .35 if E["jenis"] == "statis" else .5) * FPS); f0 = int(tt_ * FPS)
         env = np.hanning(max(8, n * 2))[: max(8, n * 2)]  # naik-turun halus (≥ 8 frame) — tidak terbaca sebagai glitch
@@ -244,6 +251,11 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
                     "kata": [b["kata"][x] for x in idx], "kunci": [n for n, x in enumerate(idx) if x in kunci],
                     "w": [round(a, 3)] * len(idx) if DNA_SUB else [round(b["mulai"] + b["kw"][x][0], 3) for x in idx]})
 for c, d in zip(CAP, CAP[1:]): c["b"] = min(c["b"], d["a"] - .02)
+if LIN.get("gaya_visual") == "rumah":   # 24 Des: warna teks membedakan siapa bicara, tanpa label nama
+    _ws = {"tamu_anak": "#FFE27A", "tamu_tua": "#FFCDB8", "tamu_pria": "#BFE3FF"}
+    for c in CAP:
+        for q, w_ in WARNA.items():
+            if c["warna"] == w_ and q in _ws: c["ws"] = _ws[q]
 
 # ---------- 5. audio: suara + suasana + SFX mencekam ----------
 sys.path.insert(0, str(R)); from scripts.suasana import Suasana
@@ -410,6 +422,31 @@ for E in LIN.get("sfx", []):
     elif j == "kilat": pass
     elif j == "sorot": pass
     elif j == "lagu": add(lagu_radio(E.get("dur", 4.0)), t0, .1 * g, pan=E.get("pan", -.3))
+    elif j == "cetik":   # 24 Des: gunting kuku menjepit (dua klik logam kecil)
+        for d0, f_, gg in ((0, 3200, 1.0), (.055, 2300, .6)):
+            n_ = int(.09 * SR); x_ = np.arange(n_) / SR
+            add(serang(bp(rng.standard_normal(n_), 1800, 8500) * np.exp(-x_ / .006) + np.sin(2 * np.pi * f_ * x_) * np.exp(-x_ / .011) * .5, 3), t0 + d0, .3 * g * gg, pan=E.get("pan", 0))
+    elif j == "tik":     # 24 Des: benda sangat kecil jatuh & memantul di lantai kayu
+        for d0, gg in ((0, 1.0), (.2, .5), (.31, .28)):
+            n_ = int(.12 * SR); x_ = np.arange(n_) / SR
+            add(serang(np.sin(2 * np.pi * 1150 * x_) * np.exp(-x_ / .012) + .6 * np.sin(2 * np.pi * 2480 * x_) * np.exp(-x_ / .007) + bp(rng.standard_normal(n_), 900, 5000) * np.exp(-x_ / .006) * .5, 3), t0 + d0, .3 * g * gg, pan=E.get("pan", -.1))
+    elif j == "sisir":   # 24 Des: sisir menyusuri rambut (gigi sisir rapat, pelan), n tarikan
+        for jj in range(E.get("n", 3)):
+            n_ = int(E.get("pjg", .75) * SR); x_ = np.arange(n_) / SR
+            s_ = bp(rng.standard_normal(n_), 1600, 7000) * (.45 + .55 * np.maximum(0, np.sin(2 * np.pi * (34 + 10 * x_) * x_))) * np.hanning(n_) ** .7
+            add(serang(s_, 40), t0 + jj * E.get("jarak", 1.0), .16 * g, pan=E.get("pan", .35))
+    elif j == "kotakmusik":   # 24 Des: kotak musik pelan & sumbang (melodi buatan sendiri, tangga nada minor), di bawah suara
+        d = E.get("dur", 20.0); n_ = int(d * SR); out = np.zeros(n_ + 3 * SR); nada = E.get("nada") or [0, None, 7, 3, None, 5, 2, None, 3, None, 0, -2, None, None, -5, None, 0, None, 8, 7, None, 3, 2, None, None, 0, None, None, -1, None, None, None]; lg = E.get("langkah", .47); r_ = np.random.default_rng(E.get("benih", 4))
+        for q in range(int(d / lg)):
+            v = nada[q % len(nada)]
+            if v is None: continue
+            f_ = 587.33 * 2 ** ((v + r_.normal(0, .06)) / 12); mm = int(2.4 * SR); x_ = np.arange(mm) / SR
+            s_ = (np.sin(2 * np.pi * f_ * x_) + .42 * np.sin(2 * np.pi * 2.01 * f_ * x_) * np.exp(-x_ / .3) + .2 * np.sin(2 * np.pi * 5.4 * f_ * x_) * np.exp(-x_ / .05)) * np.exp(-x_ / .75) * r_.uniform(.7, 1)
+            i0 = int((q * lg + r_.normal(0, .012) + .02) * SR); k_ = min(mm, len(out) - i0)
+            if i0 >= 0 and k_ > 0: out[i0:i0 + k_] += serang(s_, 4)[:k_]
+        for d_, g_ in ((.083, .35), (.127, .28), (.191, .2), (.277, .14)): k_ = int(d_ * SR); out[k_:] += out[:-k_] * g_
+        out = lp(out, 5200)[:n_]; fd = int(1.2 * SR); out[:fd] *= np.linspace(0, 1, fd); ff = int(E.get("pudar", .35) * SR); out[-ff:] *= np.linspace(1, 0, ff) ** 1.5
+        add(out, t0, .034 * g, pan=E.get("pan", -.15))
     elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=E.get("sisa", .3))
 
 # lapisan TEGANG (Bos 6 Des: mencekam sungguhan, bukan lembut) — drone rendah + cluster disonan + denyut, ikut kurva ketegangan

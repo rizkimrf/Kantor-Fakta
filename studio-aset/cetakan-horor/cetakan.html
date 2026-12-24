@@ -1278,8 +1278,9 @@ function render(t,mode){
  {const lm=D.label_mulai||0;$('label').style.opacity=lm>0?.85*cl((t-lm)/.4):''}   // DNA 13 Des: kode kasus baru muncul setelah detik lm
  const teg=nilai(D.teg,t)||0;
  const nr=D.gaya_visual=='noir'&&D.tegv, tv=nr?nilai(D.tegv,t)||0:teg;   // 24 Des: noir memakai kurva gambar (tidak jatuh di hening, wajah puncak tidak digelapkan)
- $('tint').style.opacity=cl((tv-.35)/.65)*(nr?.6:.95);
- $('gelap').style.opacity=D.gaya_visual=='noir'?Math.max(.4,tv*(nr?.7:.85)):teg*.8;
+ const rm_=D.gaya_visual=='rumah';   // 24 Des: gaya rumah = terang; tirai merah & gelap tipis saja
+ $('tint').style.opacity=cl((tv-.35)/.65)*(rm_?.16:nr?.6:.95);
+ $('gelap').style.opacity=rm_?.06+.16*tv:D.gaya_visual=='noir'?Math.max(.4,tv*(nr?.7:.85)):teg*.8;
  // statis: amplop halus dari mesin (0..1), pola digeser
  const st=nilai(D.statis,t)||0; $('statis').style.opacity=st*.28;
  if(st>0){sc.clearRect(0,0,270,480);const off=Math.floor((t*30*137)%480);sc.drawImage(noise,0,off,270,480,0,0,270,480)}
@@ -1288,7 +1289,7 @@ function render(t,mode){
  const w=$('capwrap');
  {let y=0;for(const g of D.seg)if(t>=g.a)y=g.sub_y||0;w.style.top=(1110+y)+'px'}   // 23 Des: sub_y per bidikan
  const idx=D.cap.findIndex(c=>t>=c.a&&t<c.b);
- if(idx!==capNow){capNow=idx;if(idx<0)w.innerHTML='';else{const c=D.cap[idx];w.innerHTML=`${c.nama?`<div class=nama style="background:${c.warna}">${c.nama}</div>`:''}<div class=kotak style="border-left-color:${c.warna}"><div class="teks ${c.gaya}">${c.kata.map((x,i)=>`<span class="${c.kunci.includes(i)?'k':''}">${x}</span>`).join(' ')}</div></div>`}}
+ if(idx!==capNow){capNow=idx;if(idx<0)w.innerHTML='';else{const c=D.cap[idx];w.innerHTML=`${c.nama?`<div class=nama style="background:${c.warna}">${c.nama}</div>`:''}<div class=kotak style="border-left-color:${c.warna}"><div class="teks ${c.gaya}"${c.ws?` style="color:${c.ws}"`:''}>${c.kata.map((x,i)=>`<span class="${c.kunci.includes(i)?'k':''}">${x}</span>`).join(' ')}</div></div>`}}
  if(idx>=0){const c=D.cap[idx];w.querySelectorAll('.teks span').forEach((s,k)=>s.style.opacity=cl((t-c.w[k]+.06)/.1));
    w.style.opacity=cl((c.b-t)/.15)*cl((t-c.a)/.12);}
 }

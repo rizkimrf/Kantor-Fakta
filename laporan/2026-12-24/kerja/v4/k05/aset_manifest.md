@@ -1,0 +1,2 @@
+# Manifes aset — K05 (versi 4, gaya RUMAH NENEK)
+Semua gambar: kode sendiri (`studio-aset/cetakan-horor/rumah.js`, adegan `r5_*`); tokoh Rara & Nenek rancangan sendiri. Semua efek bunyi, suasana: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos) — Ratih "Antari", Rara "Kak Ceria", Nenek "Bunaya". Huruf: Poppins/Lora/DejaVu (lisensi terbuka). Tanpa rekaman, foto, musik, atau gambar pihak lain.
