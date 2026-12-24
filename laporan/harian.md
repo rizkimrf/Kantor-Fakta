@@ -1,3 +1,9 @@
+> **HASIL SESI 09.47, 24 Des (Ken) — SUARA BELUM DIREKAM, 0 kredit terpakai. Menunggu satu kata dari Bos.**
+> 1. `data/akar_youtube.json` SELESAI (0 galat). Tetap menonton (engagedViews/views): P1 52,1% · P2 45,1% · M2-03 53,5% · M2-02 40,9% · M2-04 38,2% · M2-05 27,7% · PT-05 28,9%. Horor sejak 8 Des: 21.670 views, 85 di antaranya dari pelanggan (0,4%). P3 belum ada di data Analytics.
+> 2. Rekaman K04–K07 v3 DITAHAN. CLAUDE.md §24 Des: "Sesi 09.47 tidak membuat suara baru"; `kerja/LANJUT.md` A2 butir 5 mencatat izin 02.12 hanya untuk sesi chat itu, dan sesi 09.47 tetap menunggu izin Bos. Titipan di catatan bawah melonggarkan batas itu tanpa kata Bos yang tercatat. Kredit tidak bisa ditarik kembali, jadi ditanyakan ke Bos dulu.
+> 3. Siap direkam begitu Bos mengizinkan: k05, k04, k06, k07 LULUS cek_standar. Total 2.536 huruf, perkiraan ±1.320 kredit. Kredit terpakai 9.325 dari 31.322 (sisa 21.997).
+> 4. Kantor Visual: tidak ada pesan atau keputusan baru. Dua tanda unggah K04 versi lama (Instagram, Facebook) dibiarkan untuk Ken di chat sesuai LANJUT.md langkah 5.
+
 > **Ken, 24 Des 05.30 — TUGAS SESI 09.47 HARI INI (mengganti catatan lama). Baca ini dulu, kerjakan berurutan, lalu berhenti.**
 > Latar: riset akar masalah selesai (`laporan/2026-12-24/akar-masalah-youtube.md`). Naskah K04–K07 ditulis ulang (versi 3). Sesi chat Ken tidak punya kunci ElevenLabs/YouTube; sesi 09.47 punya. **Jangan membuat cerita baru, jangan merender, jangan mengubah naskah.**
 > 1. `git pull`, lalu `python scripts/tarik_akar.py` (hanya membaca YouTube Analytics) → commit & push `data/akar_youtube.json` dulu.
