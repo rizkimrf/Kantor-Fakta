@@ -1,4 +1,4 @@
-# Naskah kita dicocokkan dengan pemenang (24 Des, 08.05–08.40)
+# Naskah kita dicocokkan dengan pemenang (24 Des, 08.03–08.10)
 Sumber: vidIQ (20 kredit gratis hari ini, habis): satu pencarian video horor Indonesia yang meledak, akun < 50 ribu pengikut, ≥ 200 ribu views, 15–100 detik, sejak 20 Sep 2026; dua transkrip; satu daftar video akun. JustTranscribe: jatah 2 per 24 jam sudah terpakai kemarin (buka lagi 23.38).
 Batas: TikTok/Instagram, bukan YouTube; sampel kecil; angka "kelipatan" = views dibagi median akun menurut vidIQ. **Pola saja yang dipelajari; cerita dan kalimat mereka tidak dipakai.**
 

@@ -48,7 +48,7 @@ Selisih kelompok teratas dengan dua terbawah 18 poin (uji acak p = 0,0006). Kelo
 4. **Tamat 35–45 detik, puncak sebelum detik ±32.**
 5. **Kalimat terakhir menyambung ke kalimat pertama** (diputar ulang, artinya berubah), bukan nasihat pamali.
 
-## Dicocokkan dengan pemenang (24 Des 08.40; rincian `data/pemenang_24des.md`)
+## Dicocokkan dengan pemenang (24 Des 08.10; rincian `data/pemenang_24des.md`)
 - Dari 6 cerita horor Indonesia bernarasi yang meledak dari akun kecil, dua dengan kelipatan tertinggi (5.269x dan 22x) memakai keluarga di dalam rumah + hal mustahil = pola kalimat 1 kita. Pembuka larangan juga bisa menang (1,2 jt), tetapi hanya 5x dari biasanya. (TikTok, bukan YouTube.)
 - Dua naskah yang dibedah sama-sama memberi rasa aman palsu tepat sebelum belokan terakhir → ditambahkan ke K05 dan K07 sebelum direkam.
 - Komentar ±7 per 1.000 views muncul saat pilihan penonton menentukan kelanjutan cerita, bukan saat hanya ditanya (P1–P3: 4, 0, 0 komentar). Usulan ujian, belum diterapkan.
