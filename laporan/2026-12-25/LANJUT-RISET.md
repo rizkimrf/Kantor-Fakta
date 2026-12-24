@@ -8,10 +8,10 @@
 - [x] `naskah/SIAP-REKAM.md` ada; sesi 09.47 merekam.
 
 ## Berikutnya
-1. **08.59** (suara belum ada): hemat kuota. Kalau Bos menulis catatan soal papan cerita, kerjakan dulu. Lalu PANJANG-01: tabel klaim UVB-76 (≥ 2 sumber per klaim, READY/BELUM) di `laporan/2026-12-25/panjang-01/riset.md`. Pasang pengingat ±10.05 untuk langkah 2.
+1. **08.59** (suara belum ada): hemat kuota. Kalau Bos menulis catatan soal papan cerita, kerjakan dulu. Lalu PANJANG-01: tabel klaim UVB-76 (≥ 2 sumber per klaim, READY/BELUM) di `laporan/2026-12-25/panjang-01/riset.md`. Langkah 2 sudah punya jadwal sendiri: 13.10 (sesudah kuota mingguan kembali).
 2. **Sesudah suara masuk** (`git pull`, `c08/audio/narasi.mp3` ada), per cerita:
    a. `python scripts/ukur_akting.py laporan/2026-12-25/naskah/c08` → isi `"ayun"` di linimasa sesuai `saran_ayun` (Ratih paling sering perlu ±1,25; tokoh yang sudah ≥ 3,0 biarkan 1,0).
-   b. `python3 studio-aset/cetakan-horor/mesin.py <folder> --suara-ke /tmp/c8.wav && python scripts/ukur_suara.py /tmp/c8.wav`; baca baris "lapisan": efek ≤ ±18 per menit, latar −13 dB atau lebih pelan, selisih tokoh ≤ 3 dB (uji suara tiruan 04.55: 18,3 & 17,6 per menit, −13,2 & −14,2 dB; `cek_kertas.py` 16/16 dan 19/19).
+   b. `python3 studio-aset/cetakan-horor/mesin.py <folder> --suara-ke /tmp/c8.wav && python scripts/ukur_suara.py /tmp/c8.wav`; baca baris "lapisan": efek ≤ ±18 per menit, latar −13 dB atau lebih pelan, selisih tokoh ≤ 3 dB (uji suara tiruan 04.45: 18,3 & 17,6 per menit, −13,2 & −14,2 dB; `cek_kertas.py` 16/16 dan 19/19).
    c. Lembar kontak + lihat gambar per kalimat (aturan Bos 00.05: ekspresi, perubahan perasaan, logika ruang). Perhatikan: `awal` (mulut Buyut ikut gelas), `teguk` (air turun tepat di kata), `main_buyut` (kepala berputar lalu menerkam di jeda), `jangan` (bohlam padam ≤ 0,4 dtk).
    d. Render. Adegan dua cerita ini ringan (0,1–0,4 dtk per bingkai), jadi bisa dicoba di cloud (±10 menit) sebelum meminta laptop.
    e. `python3 scripts/cek_kertas.py`, `scripts/periksa_akhir.py`, sampul (`SAMPUL`/`sampul()` BELUM ditulis di kedua adegan), pratinjau ke Bos dulu ("nanti kirimkan dulu buat saya preview"), baru ke `antrean/` dan kartu Kantor.
