@@ -506,7 +506,7 @@ for E in LIN.get("sfx", []):
         for d0, gg in ((0, 1.0), (.17, .5), (.27, .3), (.34, .18)):
             n_ = int(.3 * SR); x_ = np.arange(n_) / SR; add(serang(np.sin(2 * np.pi * 210 * x_) * np.exp(-x_ / .03) + .7 * np.sin(2 * np.pi * 415 * x_) * np.exp(-x_ / .02) + bp(rng.standard_normal(n_), 250, 3200) * np.exp(-x_ / .018) * .9, 3), t0 + d0, .42 * g * gg, pan=E.get("pan", .2))
     elif j == "dobrak":     # 24 Des: hantaman bahu ke pintu kayu (terdengar juga di speaker HP: isi 150-600 Hz)
-        n_ = int(1.1 * SR); x_ = np.arange(n_) / SR; add(serang(np.sin(2 * np.pi * np.cumsum(95 - 45 * (1 - np.exp(-x_ / .06))) / SR) * np.exp(-x_ / .16) * 1.3 + bp(rng.standard_normal(n_), 140, 900) * np.exp(-x_ / .05) * 1.5 + bp(rng.standard_normal(n_), 900, 3800) * np.exp(-x_ / .012) * .7 + lp(rng.standard_normal(n_), 300) * np.exp(-x_ / .3) * .5, 3), t0, .62 * g)
+        n_ = int(1.1 * SR); x_ = np.arange(n_) / SR; add(serang(np.sin(2 * np.pi * np.cumsum(95 - 45 * (1 - np.exp(-x_ / .06))) / SR) * np.exp(-x_ / .16) * 1.3 + bp(rng.standard_normal(n_), 140, 900) * np.exp(-x_ / .05) * 1.5 + bp(rng.standard_normal(n_), 900, 3800) * np.exp(-x_ / .012) * .7 + lp(rng.standard_normal(n_), 300) * np.exp(-x_ / .3) * .5, 9), t0, .62 * g)
 
 # lapisan TEGANG (Bos 6 Des: mencekam sungguhan, bukan lembut) — drone rendah + cluster disonan + denyut, ikut kurva ketegangan
 teg_a = np.interp(tt, np.arange(NF) / FPS, teg)
@@ -610,7 +610,11 @@ if KERTAS:
     (tmp / "rencana.json").write_text(json.dumps(ren)); shutil.copy(tmp / "rencana.json", FOLDER / "_kerja/rencana.json")
     fr = tmp / "f"; g_ = [sys.executable, str(R / "studio-aset/kertas/gambar.py"), str(FOLDER), str(tmp / "rencana.json")]
     if CEK: subprocess.run([*g_, str(FOLDER / "_kerja"), "--cek", *map(str, CEK)], check=True); sys.exit()
-    subprocess.run([*g_, str(fr)], check=True); assert len(list(fr.glob("f*.jpg"))) == NF, "ada bingkai yang gagal dirender"
+    fr = Path("/tmp/bingkai_kertas") / f"{FOLDER.parent.name}_{FOLDER.name}"   # 24 Des: bingkai disimpan supaya perbaikan kecil cukup menggambar ulang detik yang berubah: --tambal 30.3-34.6,43.4-45.3 (panjang video harus sama)
+    if "--tambal" in sys.argv: subprocess.run([*g_, str(fr), "--rentang", sys.argv[sys.argv.index("--tambal") + 1]], check=True)
+    elif "--suara-baru" in sys.argv: pass                                   # hanya suara yang diganti
+    else: shutil.rmtree(fr, ignore_errors=True); subprocess.run([*g_, str(fr)], check=True)
+    assert len(list(fr.glob("f*.jpg"))) == NF, "ada bingkai yang gagal dirender / panjang video berubah"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(fr / "f%05d.jpg"), "-i", str(tmp / "mix.wav"), "-af", AF,
                     "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", LIN.get("maxrate", "3200k"), "-bufsize", str(2 * int(LIN.get("maxrate", "3200k").rstrip("k"))) + "k", "-r", str(FPS), "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(FOLDER / "final.mp4")], check=True)

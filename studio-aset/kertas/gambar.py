@@ -68,8 +68,9 @@ if __name__ == '__main__':
         for q in ts: cv2.imwrite(str(KELUAR / f'cek_{q:05.2f}.jpg'), bingkai(min(NF - 1, int(q * FPS))), [1, 88])
         sys.exit()
     awal = [bingkai(min(NF - 1, int((s['a'] + .4 * (s['b'] - s['a'])) * FPS))) for s in SEG]   # isi gudang sprite sebelum fork
+    daftar = [f for q in sys.argv[sys.argv.index('--rentang') + 1].split(',') for f in range(max(0, int(float(q.split('-')[0]) * FPS)), min(NF, int(float(q.split('-')[1]) * FPS) + 1))] if '--rentang' in sys.argv else range(NF)
     def kerja(k, n):
-        for f in range(k, NF, n):
+        for f in list(daftar)[k::n]:
             cv2.imwrite(str(KELUAR / f'f{f:05d}.jpg'), bingkai(f), [1, 93])
             if f % 300 == k: print(f'bingkai {f}/{NF}', flush=True)
     n = 2; ps = [mp.get_context('fork').Process(target=kerja, args=(k, n)) for k in range(n)]; [q.start() for q in ps]; [q.join() for q in ps]; assert all(q.exitcode == 0 for q in ps), 'render gagal'

@@ -52,12 +52,12 @@ def _dari_dalam(cam, u, p, M):
     return cahaya(im, u, [(*layar(cam, 560, 700), 640 * cam[0], 1.26 * lampu(u), HANGAT), (*layar(cam, 435, 1240), 380 * cam[0] ** .6, .30, FOTO)], biru=.56, jenuh=.60, terang=1.03)
 def wajah(u, T, p, M):
     """dari gelap kolong, wajah yang tadi ada di foto merayap mendekat sampai memenuhi layar"""
-    Tj = T - .42; lj = eio((u - Tj) / .15); e = min(1, u / Tj); q = e * e * (3 - 2 * e) * .55 + e * .45; cam = (1, 540, 960, 540, 960); im = np.zeros((H, W, 3), np.uint8); im[:] = (13, 11, 10); lt = 1500 + 90 * q; tempel(im, S['lantai'], dy=lt - LT, sx=1.0 + .5 * q, cam=cam); im[int(min(H - 1, lt)):] = (im[int(min(H - 1, lt)):] * .55).astype(np.uint8)
-    s = campur(.92, 2.02, q) * (1 + .86 * lj); y = campur(1240, 1335, q) + 400 * lj; g = p['garuk']; bk = .04 + .40 * eio((u - g - .35) / 1.6); rot = campur(-.52, -.10, eio(u / (T * .85))) + .025 * halus(u, 1.1)
+    Tj = T - .42; lj = eio((u - Tj) / .15); e = min(1, u / Tj); q = e * e * (3 - 2 * e) * .55 + e * .45; cam = (1, 540, 960, 540, 960); im = np.zeros((H, W, 3), np.uint8); im[:] = (18, 15, 14); lt = 1500 + 90 * q; tempel(im, S['lantai'], dy=lt - LT, sx=1.0 + .5 * q, cam=cam); im[int(min(H - 1, lt)):] = (im[int(min(H - 1, lt)):] * .55).astype(np.uint8)
+    s = campur(.92, 2.02, q) * (1 + .80 * lj + .30 * max(0, u - Tj)); y = campur(1240, 1335, q) + 400 * lj; g = p['garuk']; bk = .04 + .40 * eio((u - g - .35) / 1.6); rot = campur(-.52, -.10, eio(u / (T * .85))) + .025 * halus(u, 1.1)
     for sg, x0 in ((-1, 170), (1, 910)):                        # kedua tangannya menapak lantai, bergantian maju
         m = max(0, math.sin(u * 2.3 + (0 if sg < 0 else math.pi))); tangan(im, cam, 'tk', (x0 + sg * 30 * q, 1560 + 90 * q - 34 * m), .80 + .35 * q, math.pi + sg * .16, .95, [.15 + .25 * m] * 5, u, cermin=-sg)
-    r = np.clip((np.arange(H) - 1400 - 60 * q) / 190, 0, 1).astype(np.float32)[:, None, None]; im[:] = (im * r + np.float32([13, 11, 10]) * (1 - r)).astype(np.uint8); kakek_hantu(im, cam, (540 + 8 * halus(u, .6) + 9 * lj * math.sin(u * 74), y + 7 * lj * math.sin(u * 61)), s, u, rot * (1 - lj) + .05 * lj, bk, pin=(0, 3 + 3 * q))
-    return cahaya(im, u, [(campur(470, 540, lj), campur(y - 430 * s, 800, lj), campur(760, 1000, lj), campur(.62, 1.10, eio(u / 1.6)), FOTO), (760, 1750, 620, .30 * lampu(u, 3), HANGAT)], biru=.62, jenuh=.55, terang=1.04, vin=1.15)
+    r = np.clip((np.arange(H) - 1400 - 60 * q) / 190, 0, 1).astype(np.float32)[:, None, None]; im[:] = (im * r + np.float32([18, 15, 14]) * (1 - r)).astype(np.uint8); kakek_hantu(im, cam, (540 + 8 * halus(u, .6), y), s, u, rot * (1 - lj) + .05 * lj, bk, pin=(0, 3 + 3 * q))
+    return cahaya(im, u, [(campur(470, 540, lj), campur(y - 430 * s, 800, lj), campur(760, 1000, lj), campur(.98, 1.10, eio(u / 1.2)), FOTO), (760, 1750, 620, .30 * lampu(u, 3), HANGAT)], biru=.62, jenuh=.55, terang=1.04, vin=1.15)
 # 4. lorong: satu-satunya pintu hijau; Paman memegang kuncinya
 def _pintu_lorong(im, cam, gt, gembok=True, t=0):
     tempel(im, S['kusen'], cam=cam); j = 2.6 * math.sin(t * 19) * gt; tempel(im, S['pintu_hijau'], dx=j, rot=.0022 * math.sin(t * 17) * gt, cam=cam)
@@ -85,8 +85,8 @@ def lorong(u, T, p, M):
     return cahaya(im, u, [(*layar(cam, 540, 330), 660 * cam[0], 1.24 * lampu(u, 2), HANGAT), (*layar(cam, 540, 1050), 620, .42, HANGAT)], biru=.72, jenuh=.58)
 # 5. dari dalam kamar belakang: pintu didobrak, daunnya terayun ke dalam, lorong yang sama terlihat di belakang Nenek
 def dobrak(u, T, p, M):
-    b = p['dobrak']; e = u - b; g = max(0, 1 - abs(e + .45) / .12) * .6 + (math.exp(-7 * e) if e > 0 else 0); z, _ = bidik(u, T, (0, (1.04, 540, 945), (1.12, 546, 930))); cam = getar(getar(z, e + .47, 7), e, 16); im = lorong_dari_dalam(cam); v = eio(e / .22); w = eio((e - .55) / .6)
-    th = .035 * max(0, 1 - abs(e + .45) / .12) if e < 0 else 1.98 * keluar(e / .30) + .09 * math.exp(-4 * e) * math.sin(e * 15) * (e > .22)
+    b = p['dobrak']; e = u - b; g = max(0, 1 - abs(e + .45) / .12) * .6 + (math.exp(-7 * e) if e > 0 else 0); z, _ = bidik(u, T, (0, (1.04, 540, 945), (1.12, 546, 930))); cam = getar(getar(z, e + .47, 5), e, 9); im = lorong_dari_dalam(cam); v = eio(e / .40); w = eio((e - .55) / .6)
+    th = .035 * max(0, 1 - abs(e + .45) / .12) if e < 0 else 1.98 * (1 - (1 - min(1, e / .46)) ** 2)
     orang(im, cam, 'n', (552, 812 - 26 * math.exp(-5 * max(0, e))), .82, u, kiri=(campur(-132, -124, w), campur(212, 432, w)), kanan=(campur(132, 124, w), campur(212, 432, w)), siku=(0, 0) if w < .02 else (None, None), tkiri='buka', tkanan='buka', putar=(math.pi * .97 * (1 - w), -math.pi * .97 * (1 - w)), condong=.03 * (1 - w), kepala=dict(lirik=(-14 * math.sin(max(0, e - .6) * 2.6), 6), melotot=.55, melek=True))
     tempel(im, S['dinding_gelap'], cam=cam); daun_buka(im, cam, th); debu(im, cam, u, 22, 5, (230, 300, 640, 1300), 55, .75 * v); x, y = layar(cam, 552, 860)
     return cahaya(im, u, [(x, y, campur(760, 700, v) * cam[0], campur(.62, 1.30, v) * lampu(u), campur_w((.92, .90, .82), HANGAT, v))], biru=campur(.80, .50, v), jenuh=.56)

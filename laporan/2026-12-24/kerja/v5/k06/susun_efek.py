@@ -8,7 +8,7 @@ L['sfx']=[
  S('kotakmusik',0,'awal',.4,sampai={"baris":3,"kata":15,"geser":.3},g=.75,pudar=2.5),
  S('dawai',0,7,-.75,dur=2.3,naik=.45,g=1.1,benih=3), S('garuk',0,7,-.35,n=2,pjg=.5,jarak=.55,g=.55), S('napas',0,7,.15,g=.8,pan=.5), S('cetik',0,8,-.25,g=.6),
  S('detak',2,2,0,n=3,jarak=.7,serang=.03,g=.5), S('garuk',2,3,.35,n=2,pjg=.4,jarak=.5,g=.5),
- S('cungkil',3,18,-.90,dur=.32,g=1.25), S('cungkil',3,18,-.38,dur=.34,g=1.4), S('dawai',3,18,-1.5,dur=2.9,naik=.62,g=1.0,benih=5), S('dentum',3,18,.02,lihat=0,g=.40),
+ S('cungkil',3,18,-.90,dur=.32,g=1.25), S('cungkil',3,18,-.44,dur=.26,g=1.3), S('dawai',3,18,-1.5,dur=2.9,naik=.62,g=1.0,benih=5),
  S('bisik',4,3,0,dur=2.6,pan=.5,g=1.1), S('garuk',4,4,.2,n=3,pjg=.5,jarak=.62,g=.5), S('detak',4,8,0,n=4,jarak=.72,serang=.03,g=.5), S('dentum',4,12,0,lihat=0,g=.26),
  S('dawai',5,0,-.45,dur=4.3,naik=.90,g=1.9,benih=11,geser_nada=.12,terang=2600), S('napas',5,1,.1,g=1.3,pan=-.4), S('napas',5,4,-.2,g=1.6,pan=.45), S('garuk',5,2,0,n=2,pjg=.42,jarak=.6,g=.5), S('terkam',5,'akhir',.02,puncak=2.0,g=1.0),
  S('langkah',6,'awal',.25,n=3,jarak=.62,g=.8), S('garuk',6,13,0,n=4,pjg=.6,jarak=.72,g=1.1), S('dawai',6,11,0,dur=3.2,naik=.7,g=.8,benih=8),

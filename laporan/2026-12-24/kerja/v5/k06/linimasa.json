@@ -109,9 +109,9 @@
    "jenis": "cungkil",
    "baris": 3,
    "kata": 18,
-   "geser": -0.38,
-   "dur": 0.34,
-   "g": 1.4
+   "geser": -0.44,
+   "dur": 0.26,
+   "g": 1.3
   },
   {
    "jenis": "dawai",
@@ -122,14 +122,6 @@
    "naik": 0.62,
    "g": 1.0,
    "benih": 5
-  },
-  {
-   "jenis": "dentum",
-   "baris": 3,
-   "kata": 18,
-   "geser": 0.02,
-   "lihat": 0,
-   "g": 0.4
   },
   {
    "jenis": "bisik",
