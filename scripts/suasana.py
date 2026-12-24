@@ -177,11 +177,11 @@ class Suasana:
             seg = seg + wet
         self._taruh(self.vo, seg, t0, pan=POSISI.get(siapa, 0))
 
-    def campur(self):
+    def campur(self, mengalah=.5):
         """Latar mengalah saat tokoh bicara (-6 dB), efek tetap utuh. Hasil float32 stereo, puncak -1 dBFS."""
         rms_vo = np.sqrt(np.convolve((self.vo ** 2).mean(1), np.ones(4410) / 4410, "same"))
         ref = np.std(self.vo[np.abs(self.vo).max(1) > 1e-3]) if np.any(np.abs(self.vo) > 1e-3) else 1.0
-        duck = 1 - .5 * np.clip(rms_vo / (ref + 1e-12), 0, 1)
+        duck = 1 - mengalah * np.clip(rms_vo / (ref + 1e-12), 0, 1)
         ref = ref if ref > 0 else .1
         mix = self.vo + (self.latar * (self.redam * duck)[:, None] + self.fx) * ref
         return (mix / (np.max(np.abs(mix)) + 1e-9) * .89).astype(np.float32)

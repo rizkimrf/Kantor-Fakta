@@ -57,14 +57,21 @@ def _rara():
     K = Sprite(); K.datar(G(7, (612, 1012), (630, 1008, 656, 1008, 674, 1012)), kertas('#5a2b2a')); o['r_m0'] = K.jadi((642, 1010))
     K = Sprite(); K.lapis(E(642, 1012, 30, 24), kertas('#7a3a35'), by=3, bl=3, ba=.4, tepi=.2, dalam=0, kasar=.5); K.datar(E(642, 1013, 24, 18), kertas('#1c0a0c')); K.datar(poli((624, 998), (660, 998), (657, 1004), (627, 1004)), kertas('#e9e0cc'), kasar=.3); o['r_m1'] = K.jadi((642, 1000))
     K = Sprite(); K.datar(G(7, (604, 1002), (626, 1022, 660, 1022, 682, 1002)), kertas('#5a2b2a')); o['r_ms'] = K.jadi((642, 1010)); return o
-def rara(im, cam, xy=(642, 1080), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, alis=0, tutup=0.0, senyum=False, badan=True):
+@sprite('r_jatuh', 'r_poni_j')
+def _rara_gantung():
+    """kepala terbalik: rambut jatuh ke arah ubun-ubun (gravitasi), dahi terbuka"""
+    o = {}; K = Sprite(); K.lapis(P(('M', 452, 900), ('C', 424, 770, 432, 640, 456, 520), ('L', 486, 440), ('L', 512, 516), ('L', 548, 408), ('L', 586, 510), ('L', 640, 392), ('L', 690, 512), ('L', 730, 414), ('L', 766, 514), ('L', 802, 446), ('L', 830, 524), ('C', 854, 640, 860, 770, 832, 900), ('Z',)), kertas('#231a1d', .12, .12), by=-14, bl=16); o['r_jatuh'] = K.jadi((642, 1050))
+    K = Sprite(); K.lapis(P(('M', 452, 890), ('C', 446, 800, 476, 748, 524, 736), ('C', 590, 716, 694, 716, 760, 736), ('C', 808, 748, 838, 800, 832, 890), ('C', 862, 790, 866, 660, 834, 556), ('L', 806, 498), ('L', 776, 566), ('L', 738, 480), ('L', 696, 568), ('L', 644, 470), ('L', 592, 566), ('L', 552, 484), ('L', 512, 564), ('L', 482, 500), ('L', 452, 560), ('C', 418, 660, 422, 790, 452, 890), ('Z',)), kertas('#2b2024', .12, .14), by=-11, bl=11)
+    for a in ((642, 720, 640, 640, 644, 520), (560, 730, 548, 650, 554, 530), (726, 730, 738, 650, 736, 530), (480, 790, 462, 690, 476, 560), (804, 790, 822, 690, 806, 560)): K.datar(G(4, (a[0], a[1]), (a[2], a[3], a[2], a[3], a[4], a[5])), kertas('#4a3a40'))
+    K.lapis(banyak(P(('M', 806, 690), ('C', 850, 640, 900, 650, 884, 700), ('C', 876, 724, 840, 722, 806, 700), ('Z',)), P(('M', 806, 694), ('C', 780, 640, 730, 632, 740, 680), ('C', 746, 706, 780, 712, 806, 700), ('Z',)), E(808, 694, 17, 17)), kertas('#a3322f', .05), by=-6, bl=7); o['r_poni_j'] = K.jadi((642, 1080)); return o
+def rara(im, cam, xy=(642, 1080), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, alis=0, tutup=0.0, senyum=False, badan=True, gantung=False):
     c = di(cam, (642, 1080), xy, s); f = 1 + .007 * math.sin(t * 2.2 + 1)
     if badan: tempel(im, S['r_badan'], sx=1, sy=f, cam=c)
-    r = rot - .012 + .013 * halus(t, 1.3); dy = -(f - 1) * 330 - 5 * m; k = dict(rot=r, dy=dy, cam=c, p=(642, 1080)); tempel(im, S['r_rambut'], **{**k, 'rot': r * .8 + .006 * halus(t, 1.7, 5)}); tempel(im, S['r_wajah'], **k); b = max(kedip(t + .9, 0, 2.9), tutup)
+    r = rot - .012 + .013 * halus(t, 1.3); dy = -(f - 1) * 330 - 5 * m; k = dict(rot=r, dy=dy, cam=c, p=(642, 1080)); tempel(im, S['r_jatuh' if gantung else 'r_rambut'], **{**k, 'rot': (r + .02 * halus(t, 1.5, 5)) if gantung else r * .8 + .006 * halus(t, 1.7, 5)}); tempel(im, S['r_wajah'], **k); b = max(kedip(t + .9, 0, 2.9), tutup)
     for q, cx in (('r_pki', 566), ('r_pka', 718)): ox, oy = _puter((642, 1080), (cx, 874), r); tempel(im, S[q], dx=ox + max(-32, min(32, lirik[0])) + 2 * halus(t, .8, 7), dy=oy + dy + max(-30, min(32, lirik[1])), cam=c)
     if b > .02:
         for q, cx in (('r_kki', 566), ('r_kka', 718)): ox, oy = _puter((642, 1080), (cx, 812), r); tempel(im, S[q], rot=r, dx=ox, dy=oy + dy, sx=1, sy=b, cam=c)
-    tempel(im, S['r_alis'], **{**k, 'dy': dy - 8 * alis - 3 * m}); tempel(im, S['r_poni'], **k); ox, oy = _puter((642, 1080), (642, 1008), r)
+    tempel(im, S['r_alis'], **{**k, 'dy': dy - 8 * alis - 3 * m}); tempel(im, S['r_poni_j' if gantung else 'r_poni'], **k); ox, oy = _puter((642, 1080), (642, 1008), r)
     if m > .07: tempel(im, S['r_m1'], rot=r, dx=ox, dy=oy + dy, sx=.72 + .28 * m, sy=.25 + .95 * m, cam=c)
     else: tempel(im, S['r_ms' if senyum else 'r_m0'], rot=r, dx=ox, dy=oy + dy, cam=c)
 # ---------------------------------------------------------------- pria dewasa (poros dagu 540,1015)

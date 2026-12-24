@@ -76,12 +76,27 @@ def _jalur(S_, W_, L1, L2, siku, sisi=1):
     if siku is None:                                        # lengan manusia yang turun tampak lurus dari depan (siku menekuk ke belakang), tidak berkacak pinggang
         siku = max((1, -1), key=lambda k: sisi * (n[0] * k) + .75 * (n[1] * k)); hh = min(hh, 104 if W2[1] < 215 else 46)
     E_ = S_ + v / d * a + n * hh * siku; A_, B_ = S_ + (E_ - S_) * .58, E_ + (W2 - E_) * .42; u = np.linspace(0, 1, 13)[:, None]; bz = (1 - u) ** 2 * A_ + 2 * u * (1 - u) * E_ + u ** 2 * B_
-    q = np.vstack([np.linspace(S_, A_, 4)[:-1], bz, np.linspace(B_, W2, 5)[1:]]); return q, W2, min(1.75, (L1 + L2) / max(1.0, float(np.hypot(*np.diff(q, axis=0).T).sum())))
+    q = np.vstack([np.linspace(S_, A_, 4)[:-1], bz, np.linspace(B_, W2, 5)[1:]]); return q, W2, min(4.0 if siku == 0 else 1.75, (L1 + L2) / max(1.0, float(np.hypot(*np.diff(q, axis=0).T).sum())))   # siku 0 = lengan lurus ke arah penonton (memendek karena perspektif)
+@sprite('tk_n_lutut')
+def _lutut():
+    K = Sprite(); h = UK['n']['hip']; K.lapis(P(('M', X(-124), Y(h - 34)), ('L', X(124), Y(h - 34)), ('C', X(150), Y(h + 6), X(206), Y(h + 40), X(222), Y(h + 104)), ('C', X(230), Y(h + 150), X(196), Y(h + 168), X(120), Y(h + 170)), ('L', X(-120), Y(h + 170)), ('C', X(-196), Y(h + 168), X(-230), Y(h + 150), X(-222), Y(h + 104)), ('C', X(-206), Y(h + 40), X(-150), Y(h + 6), X(-124), Y(h - 34)), ('Z',)), pola(kawung(66), '#4b3224', '#a5845a'), by=14, bl=16)
+    K.datar(banyak(G(5, (X(-8), Y(h + 30)), (X(-4), Y(h + 100), X(2), Y(h + 130), X(0), Y(h + 166))), G(4, (X(-150), Y(h + 60)), (X(-190), Y(h + 90), X(-196), Y(h + 120), X(-180), Y(h + 150))), G(4, (X(150), Y(h + 60)), (X(190), Y(h + 90), X(196), Y(h + 120), X(180), Y(h + 150)))), kertas('#1a120d'), alpha=.5); return dict(tk_n_lutut=K.jadi((NX, NY + h)))
+def _duduk(n):
+    """kain saat duduk: pangkuan melebar & maju, betis menggantung di bawah lutut (bukan berdiri di depan dipan)"""
+    K = Sprite(); h = UK[n]['hip']; garis2 = lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]; tx = (lambda k: pola(kawung(66), *k)) if n == 'n' else (lambda k: pola(banyak(lurik(64, .30, 0), garis2), *k)); w1, w2 = {'n': (('#3f2a1e', '#8d7049'), ('#4b3224', '#a5845a')), 'kk': (('#36485a', '#202c35'), ('#40566a', '#26343f')), 'gk': (('#5f6b73', '#48535b'), ('#6f7d86', '#525f68'))}[n]
+    _sandal(K, (-50, 50), h + 398, UK[n]['kulit']); K.lapis(P(('M', X(-112), Y(h + 90)), ('L', X(112), Y(h + 90)), ('L', X(99), Y(h + 374)), ('C', X(40), Y(h + 386), X(-40), Y(h + 386), X(-99), Y(h + 374)), ('Z',)), tx(w1), by=10, bl=12)
+    K.lapis(P(('M', X(-126), Y(h - 34)), ('L', X(126), Y(h - 34)), ('C', X(156), Y(h + 6), X(178), Y(h + 58), X(170), Y(h + 108)), ('C', X(150), Y(h + 148), X(62), Y(h + 156), X(0), Y(h + 142)), ('C', X(-62), Y(h + 156), X(-150), Y(h + 148), X(-170), Y(h + 108)), ('C', X(-178), Y(h + 58), X(-156), Y(h + 6), X(-126), Y(h - 34)), ('Z',)), tx(w2), by=20, bl=20, ba=.8)
+    K.datar(banyak(G(4.5, (X(0), Y(h + 20)), (X(4), Y(h + 70), X(-3), Y(h + 110), X(0), Y(h + 142))), G(4, (X(30), Y(h + 160)), (X(36), Y(h + 260)), (X(28), Y(h + 374)))), kertas('#1a120d'), alpha=.5); return dict([(f'tk_{n}_duduk', K.jadi((NX, NY + h)))])
+for _n in ('n', 'kk', 'gk'):
+    def _g(n=_n): return _duduk(n)
+    _g.kunci, _g.sumber = f'tkd_{_n}', inspect.getsource(_duduk) + inspect.getsource(_sandal) + str(UK[_n]); sprite(f'tk_{_n}_duduk')(_g)
 KEPALA = dict(n=lambda *a, **k: nenek(*a, **k), r=lambda *a, **k: rara(*a, **k))
 def orang(im, cam, n, xy, s=.62, t=0, kiri=(-120, 420), kanan=(120, 420), siku=(None, None), tkiri='bulat', tkanan='bulat', depan=('kanan', 'kiri'), kaki='berdiri', condong=0.0, putar=(0, 0), kepala=None, alpha=1.0, balik=(1, 1), hantu=None, tanpa=(), ayun=0.0):
     """kiri/kanan = letak pergelangan relatif pangkal leher (satuan kepala); siku = arah lipat; depan = lengan yang digambar di depan badan; kaki: berdiri/duduk/None. Balikan: {'kiri': (x, y, rot), 'kanan': ..., 'kepala': (x, y)} di dunia."""
     U = UK[n]; hip = U['hip']; nf = 1 + .005 * math.sin(t * 1.9 + len(n)); th = condong + .008 * halus(t, .9, 2); c, sn = math.cos(th), math.sin(th); hx, hy = xy[0], xy[1] + hip * s; T = lambda x, y: (hx + s * (c * x - sn * (y - hip)), hy + s * (sn * x + c * (y - hip))); kw = dict(dx=hx - NX, dy=hy - (NY + hip), rot=th, sx=s, cam=cam, p=(NX, NY + hip), alpha=alpha); o = {}
-    if kaki: tempel(im, S[f'tk_{n}'], **{**kw, 'rot': th * .25 + ayun, 'sy': s * (1 if kaki == 'berdiri' else .74 if kaki == 'duduk' else kaki)})
+    if kaki == 'lutut': tempel(im, S['tk_n_lutut'], **{**kw, 'rot': th * .1})
+    elif kaki == 'duduk' and n in ('n', 'kk', 'gk'): tempel(im, S[f'tk_{n}_duduk'], **{**kw, 'rot': th * .1 + ayun})
+    elif kaki: tempel(im, S[f'tk_{n}'], **{**kw, 'rot': th * .25 + ayun, 'sy': s * (1 if kaki == 'berdiri' else .74 if kaki == 'duduk' else kaki)})
     def lg(sisi):
         k = 0 if sisi == 'kiri' else 1; sg_ = -1 if k == 0 else 1; tg = (kiri, kanan)[k]; g = (3 * halus(t, 1.3, 7 + k), 3 * halus(t, 1.1, 11 + k)); pt, w_, sk = _jalur((sg_ * U['bahu'][0], U['bahu'][1] - (nf - 1) * 300), (tg[0] + g[0], tg[1] + g[1]), *U['L'], siku[k], sg_); sp = lentur(S[f'tl_{n}'], pt + (NX, NY), skala=sk); tempel(im, sp, **kw); a = pt[-1] - pt[-3]; r = math.atan2(-a[0], a[1]) + putar[k]; wx, wy = T(*w_); jn = (tkiri, tkanan)[k]; o[sisi] = (wx, wy, th + r)
         if jn: tempel(im, S[f'tt_{n}_{jn}'], dx=wx - NX, dy=wy - NY, rot=th + r, sx=s * balik[k] * (-1 if k else 1), sy=s, cam=cam, alpha=alpha)

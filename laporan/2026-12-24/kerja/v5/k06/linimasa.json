@@ -33,11 +33,11 @@
    "jenis": "kotakmusik",
    "baris": 0,
    "kata": "awal",
-   "geser": -0.05,
+   "geser": 0.55,
    "sampai": {
     "baris": 3,
-    "kata": 17,
-    "geser": 0.3
+    "kata": 16,
+    "geser": 0.2
    },
    "g": 0.9
   },
@@ -46,16 +46,33 @@
    "baris": 0,
    "kata": "awal",
    "geser": 1.5,
+   "g": 0.8
+  },
+  {
+   "jenis": "garuk",
+   "baris": 0,
+   "kata": 6,
+   "geser": 0,
+   "n": 1,
+   "pjg": 0.5,
+   "g": 0.4
+  },
+  {
+   "jenis": "cetik",
+   "baris": 0,
+   "kata": 8,
+   "geser": -0.3,
    "g": 0.7
   },
   {
    "jenis": "detak",
    "baris": 2,
    "kata": 2,
+   "geser": 0,
    "n": 3,
    "jarak": 0.7,
    "serang": 0.03,
-   "g": 0.45
+   "g": 0.5
   },
   {
    "jenis": "sobek",
@@ -69,16 +86,26 @@
    "jenis": "jeda",
    "baris": 3,
    "kata": 18,
-   "geser": -0.42,
-   "dur": 0.4,
-   "sisa": 0.15
+   "geser": -0.78,
+   "dur": 0.74,
+   "sisa": 0.1
   },
   {
-   "jenis": "tik",
+   "jenis": "sobek",
    "baris": 3,
    "kata": 18,
-   "geser": 0.25,
-   "g": 0.6
+   "geser": -0.05,
+   "dur": 0.42,
+   "g": 1.7,
+   "pan": 0.1
+  },
+  {
+   "jenis": "dentum",
+   "baris": 3,
+   "kata": 18,
+   "geser": 0.02,
+   "lihat": 0,
+   "g": 0.34
   },
   {
    "jenis": "sobek",
@@ -86,12 +113,13 @@
    "kata": "awal",
    "geser": -0.42,
    "dur": 0.5,
-   "g": 0.55
+   "g": 0.5
   },
   {
    "jenis": "bisik",
    "baris": 4,
    "kata": 4,
+   "geser": 0,
    "dur": 2.2,
    "pan": 0.5,
    "g": 0.9
@@ -100,64 +128,115 @@
    "jenis": "detak",
    "baris": 4,
    "kata": 8,
+   "geser": 0,
    "n": 4,
    "jarak": 0.72,
    "serang": 0.03,
    "g": 0.55
   },
   {
+   "jenis": "jeda",
+   "baris": 4,
+   "kata": 11,
+   "geser": -0.55,
+   "dur": 0.5,
+   "sisa": 0.15
+  },
+  {
+   "jenis": "dentum",
+   "baris": 4,
+   "kata": 12,
+   "geser": 0,
+   "lihat": 0,
+   "g": 0.26
+  },
+  {
    "jenis": "garuk",
    "baris": 5,
    "kata": 2,
+   "geser": 0,
    "n": 2,
    "pjg": 0.42,
    "jarak": 0.6,
-   "g": 0.45
+   "g": 0.5
+  },
+  {
+   "jenis": "langkah",
+   "baris": 6,
+   "kata": "awal",
+   "geser": 0.25,
+   "n": 3,
+   "jarak": 0.62,
+   "g": 0.9
   },
   {
    "jenis": "garuk",
    "baris": 6,
    "kata": 13,
+   "geser": 0,
    "n": 3,
    "pjg": 0.6,
    "jarak": 0.75,
-   "g": 0.9
+   "g": 1.0
   },
   {
    "jenis": "kunci",
    "baris": 7,
    "kata": 0,
    "geser": -0.1,
-   "g": 0.4
+   "g": 0.5
   },
   {
    "jenis": "kunci",
    "baris": 7,
    "kata": "akhir",
    "geser": 0.12,
-   "g": 0.3
+   "g": 0.4
   },
   {
-   "jenis": "dentum",
+   "jenis": "dobrak",
    "baris": 8,
    "kata": 1,
-   "geser": -0.02,
-   "lihat": 0,
-   "g": 0.75
+   "geser": -0.47,
+   "g": 0.55
+  },
+  {
+   "jenis": "dobrak",
+   "baris": 8,
+   "kata": 1,
+   "geser": -0.03,
+   "g": 1.1
   },
   {
    "jenis": "derit",
    "baris": 8,
    "kata": 1,
-   "geser": 0.15,
-   "g": 0.9
+   "geser": 0.18,
+   "g": 1.0
+  },
+  {
+   "jenis": "garuk",
+   "baris": 8,
+   "kata": 7,
+   "geser": 0.1,
+   "n": 1,
+   "pjg": 0.8,
+   "g": 0.35
+  },
+  {
+   "jenis": "jeda",
+   "baris": 8,
+   "kata": 10,
+   "geser": -0.55,
+   "dur": 0.5,
+   "sisa": 0.15
   },
   {
    "jenis": "jeda",
    "baris": 8,
    "kata": 12,
-   "geser": -0.55,
-   "dur": 0.52,
+   "geser": -0.78,
+   "dur": 0.72,
    "sisa": 0.08
   },
   {
@@ -166,7 +245,7 @@
    "kata": "akhir",
    "geser": 0.05,
    "lihat": 0,
-   "g": 0.35
+   "g": 0.38
   },
   {
    "jenis": "sobek",
@@ -192,21 +271,22 @@
    "jenis": "cetik",
    "baris": 9,
    "kata": 3,
-   "g": 0.9
+   "geser": 0,
+   "g": 1.0
   },
   {
    "jenis": "tik",
    "baris": 9,
    "kata": 3,
    "geser": 0.55,
-   "g": 0.7
+   "g": 0.8
   },
   {
    "jenis": "cetik",
    "baris": 9,
    "kata": 3,
    "geser": 0.95,
-   "g": 0.8
+   "g": 0.9
   },
   {
    "jenis": "sobek",
@@ -217,24 +297,49 @@
    "g": 0.5
   },
   {
+   "jenis": "bingkai",
+   "baris": 10,
+   "kata": 3,
+   "geser": 0.62,
+   "g": 1.0
+  },
+  {
+   "jenis": "sobek",
+   "baris": 10,
+   "kata": 4,
+   "geser": -0.16,
+   "dur": 0.5,
+   "g": 0.4
+  },
+  {
    "jenis": "kunci",
    "baris": 10,
    "kata": 6,
-   "g": 0.5
+   "geser": 0,
+   "g": 0.6
   },
   {
    "jenis": "jeda",
    "baris": 10,
    "kata": 11,
-   "geser": -0.45,
-   "dur": 0.42,
+   "geser": -0.88,
+   "dur": 0.85,
    "sisa": 0.1
   },
   {
    "jenis": "garuk",
    "baris": 10,
+   "kata": 11,
+   "geser": -0.58,
+   "n": 1,
+   "pjg": 0.5,
+   "g": 0.9
+  },
+  {
+   "jenis": "garuk",
+   "baris": 10,
    "kata": 13,
-   "geser": -0.05,
+   "geser": 0.05,
    "n": 3,
    "pjg": 0.6,
    "jarak": 0.68,
@@ -252,24 +357,41 @@
    "jenis": "garuk",
    "baris": 11,
    "kata": 1,
+   "geser": 0,
    "n": 2,
    "pjg": 0.5,
    "jarak": 0.9,
    "g": 0.5
   },
   {
+   "jenis": "porselen",
+   "baris": 12,
+   "kata": 0,
+   "geser": -0.28,
+   "g": 1.0
+  },
+  {
    "jenis": "jeda",
    "baris": 12,
    "kata": 1,
-   "geser": -0.4,
-   "dur": 0.38,
+   "geser": -0.72,
+   "dur": 0.68,
    "sisa": 0.1
   },
   {
    "jenis": "kunci",
    "baris": 13,
    "kata": 0,
-   "g": 0.45
+   "geser": 0.45,
+   "g": 0.6
+  },
+  {
+   "jenis": "jeda",
+   "baris": 13,
+   "kata": 5,
+   "geser": -0.42,
+   "dur": 0.38,
+   "sisa": 0.2
   },
   {
    "jenis": "garuk",
@@ -278,37 +400,7 @@
    "geser": 0.75,
    "n": 1,
    "pjg": 0.7,
-   "g": 0.9
-  },
-  {
-   "jenis": "tik",
-   "baris": 10,
-   "kata": 3,
-   "geser": 0.42,
-   "g": 0.9
-  },
-  {
-   "jenis": "dentum",
-   "baris": 10,
-   "kata": 3,
-   "geser": 0.4,
-   "lihat": 0,
-   "g": 0.22
-  },
-  {
-   "jenis": "cetik",
-   "baris": 0,
-   "kata": "awal",
-   "geser": 2.4,
-   "g": 0.6
-  },
-  {
-   "jenis": "sobek",
-   "baris": 10,
-   "kata": 4,
-   "geser": -0.16,
-   "dur": 0.5,
-   "g": 0.4
+   "g": 1.0
   }
  ],
  "baris": [
@@ -323,16 +415,19 @@
     "boleh": "k:8"
    },
    "jeda": 0,
-   "sub_y": 1112,
+   "sub_y": 1190,
    "tr": 0,
-   "gerak": "diam"
+   "gerak": "diam",
+   "sub_y_ptg": {
+    "1": 1112
+   }
   },
   {
    "adegan": "kamar",
    "lanjut": true,
    "tegang": 0.15,
    "jeda": 0.18,
-   "sub_y": 1112,
+   "sub_y": 1236,
    "tr": 0,
    "gerak": "diam"
   },
@@ -341,7 +436,7 @@
    "lanjut": true,
    "tegang": 0.25,
    "jeda": 0.14,
-   "sub_y": 1112,
+   "sub_y": 1236,
    "tr": 0,
    "gerak": "diam"
   },
@@ -369,7 +464,14 @@
     15,
     17,
     18
-   ]
+   ],
+   "sub_y_ptg": {
+    "4": 1420,
+    "5": 1420
+   },
+   "jeda_kata": {
+    "18": 0.8
+   }
   },
   {
    "adegan": "kolong",
@@ -383,7 +485,7 @@
     "rara": "b:5:0",
     "garuk": "b:5:2"
    },
-   "sub_y": 1236,
+   "sub_y": 1400,
    "tr": 0,
    "gerak": "diam",
    "cepat": 1.05,
@@ -393,14 +495,17 @@
     7,
     10,
     13
-   ]
+   ],
+   "jeda_kata": {
+    "11": 0.6
+   }
   },
   {
    "adegan": "kolong",
    "lanjut": true,
    "tegang": 0.3,
    "jeda": 0.22,
-   "sub_y": 1236,
+   "sub_y": 1300,
    "tr": 0,
    "gerak": "diam"
   },
@@ -445,15 +550,25 @@
      "kata": 2,
      "adegan": "garukan",
      "p": {
-      "sandal": "k:9",
-      "kabur": "k:12"
+      "sandal": "k:10",
+      "kabur": "k:12",
+      "lantai": "k:8"
      }
     }
    ],
    "sub_y": 1236,
    "tr": 0,
    "gerak": "diam",
-   "cepat": 1.05
+   "cepat": 1.05,
+   "sub_y_ptg": {
+    "3": 1420,
+    "4": 1420,
+    "5": 1420
+   },
+   "jeda_kata": {
+    "10": 0.6,
+    "12": 0.8
+   }
   },
   {
    "adegan": "potong",
@@ -463,9 +578,13 @@
    "p": {
     "potong": "k:3"
    },
-   "sub_y": 1236,
+   "sub_y": 1400,
    "tr": 0,
-   "gerak": "diam"
+   "gerak": "diam",
+   "jeda_kata": {
+    "2": 0.45,
+    "4": 0.6
+   }
   },
   {
    "adegan": "fotopagi",
@@ -495,7 +614,13 @@
     7,
     10,
     13
-   ]
+   ],
+   "sub_y_ptg": {
+    "0": 1440
+   },
+   "jeda_kata": {
+    "11": 0.9
+   }
   },
   {
    "adegan": "makan",
@@ -515,16 +640,19 @@
    "lanjut": true,
    "tegang": 0.18,
    "jeda": 0.38,
-   "sub_y": 1236,
+   "sub_y": 1430,
    "tr": 0,
-   "gerak": "diam"
+   "gerak": "diam",
+   "jeda_kata": {
+    "1": 0.75
+   }
   },
   {
    "adegan": "kunci",
    "tegang": 0.3,
    "jeda": 0.42,
    "p": {},
-   "sub_y": 1236,
+   "sub_y": 1290,
    "tr": 0,
    "gerak": "diam",
    "potong": [
@@ -534,7 +662,25 @@
      "p": {},
      "sobek": 0.38
     }
-   ]
+   ],
+   "sub_y_ptg": {
+    "1": 1440,
+    "2": 1440
+   },
+   "jeda_kata": {
+    "4": 0.45,
+    "5": 0.45
+   }
   }
- ]
+ ],
+ "nada": {
+  "ratih": -1.2
+ },
+ "latar": {
+  "jangkrik": null,
+  "kodok": null,
+  "angin": -36,
+  "drone": null,
+  "derit": -34
+ }
 }

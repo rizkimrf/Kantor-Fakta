@@ -49,11 +49,11 @@ for k, b in enumerate(baris):
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(FOLDER / "audio/narasi.mp3"), "-ac", "1", "-ar", str(SR), str(tmp / "n.wav")], check=True)
 _, suara = wf.read(tmp / "n.wav"); suara = suara.astype(np.float64) / 32768
 
-def regang(seg, f):
-    """Percepat tanpa mengubah nada (rubberband). f > 1 = lebih cepat."""
-    if abs(f - 1) < .01: return seg
+def regang(seg, f, nada=0.0):
+    """Percepat tanpa mengubah nada (rubberband). f > 1 = lebih cepat. nada = geser setengah nada dengan warna suara (formant) dijaga (24 Des, gaya kertas: Ratih sedikit lebih rendah)."""
+    if abs(f - 1) < .01 and abs(nada) < .05: return seg
     wf.write(tmp / "a.wav", SR, (seg * 32767).astype(np.int16))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "a.wav"), "-af", f"rubberband=tempo={f}:transients=crisp:formant=preserved", str(tmp / "b.wav")], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "a.wav"), "-af", f"rubberband=tempo={f}:pitch={2 ** (nada / 12):.5f}:transients=crisp:formant=preserved:pitchq=quality", str(tmp / "b.wav")], check=True)
     _, y = wf.read(tmp / "b.wav"); return y.astype(np.float64) / 32768
 
 def ratakan(x, target=-20.0, kuat=.8, naik=17.0):
@@ -67,9 +67,14 @@ def rapatkan(b):
     """Jeda napas di dalam kalimat > MAXG dipendekkan (potong di tengah jeda, sambung silang 15 ms). Waktu kata ikut digeser."""
     xf = int(.015 * SR); a0 = int(b["cut0"] * SR); out = suara[a0:int(b["cut1"] * SR)].copy(); geser = 0.0; kw = []
     abs_kw = [(b["src0"] + x, b["src0"] + y) for x, y in b["kw"]]
-    hapus = []
-    for (m0, s0), (m1, s1) in zip(abs_kw, abs_kw[1:]):
-        g = m1 - s0
+    hapus = []; tambah = []; minta = {int(k_): v_ for k_, v_ in (b.get("jeda_kata") or {}).items()}   # 24 Des: {"18": .8} = hening 0,8 dtk SEBELUM kata ke-18 (jeda yang ditahan sebelum kata puncak)
+    for i_, ((m0, s0), (m1, s1)) in enumerate(zip(abs_kw, abs_kw[1:])):
+        g = m1 - s0; mau = minta.get(i_ + 1)
+        if mau is not None:
+            c = (s0 + m1) / 2
+            if g > mau: hapus.append((c - (g - mau) / 2, c + (g - mau) / 2))
+            elif g < mau: tambah.append((c, mau - g))
+            continue
         if g > MAXG: c = (s0 + m1) / 2; hapus.append((c - (g - MAXG) / 2, c + (g - MAXG) / 2))
     for x0, x1 in reversed(hapus):
         i0, i1 = int((x0 - b["cut0"]) * SR), int((x1 - b["cut0"]) * SR)
@@ -77,13 +82,16 @@ def rapatkan(b):
         tail = out[i1:]; head = out[:i0]
         cross = head[-xf:] * np.linspace(1, 0, xf) + tail[:xf] * np.linspace(0, 1, xf)
         out = np.concatenate([head[:-xf], cross, tail[xf:]])
+    for c, n_ in sorted(tambah, reverse=True):
+        c2 = c - sum(min(max(0, c - h0), h1 - h0) for h0, h1 in hapus); i0 = int((c2 - b["cut0"]) * SR); kr, kn = out[:i0].copy(), out[i0:].copy(); x2 = min(int(.03 * SR), len(kr) // 2, len(kn) // 2)
+        kr[-x2:] *= np.linspace(1, 0, x2); kn[:x2] *= np.linspace(0, 1, x2); out = np.concatenate([kr, np.zeros(int(n_ * SR)), kn])
     for x, y in abs_kw:
-        d = sum(min(max(0, x - h0), h1 - h0) for h0, h1 in hapus)
+        d = sum(min(max(0, x - h0), h1 - h0) for h0, h1 in hapus) - sum(n_ for c, n_ in tambah if x > c)
         kw.append((x - d - b["src0"], y - d - b["src0"]))
     b["kw"] = kw
     return out
 for b, L in zip(baris, LIN["baris"]):
-    f = L.get("cepat", CEPAT)
+    f = L.get("cepat", CEPAT); b["jeda_kata"] = L.get("jeda_kata")
     seg = rapatkan(b)
     if L.get("efek") == "rekaman":   # suara diputar ulang dari laptop: sempit, desis pita, sedikit goyang
         seg = sg.lfilter(*sg.butter(2, [350 / (SR / 2), 3200 / (SR / 2)], "band"), seg) * 1.6
@@ -94,9 +102,11 @@ for b, L in zip(baris, LIN["baris"]):
         for d_, g_ in ((.061, .42), (.097, .33), (.149, .24), (.211, .16)):
             n_ = int(d_ * SR); ek[n_:] += seg[:-n_] * g_
         seg = ek * .8
-    b["seg"] = regang(seg, f); b["f"] = f
+    b["seg"] = regang(seg, f, LIN.get("nada", {}).get(b["siapa"], 0) if KERTAS else 0); b["f"] = f
     if KERTAS: b["seg"] = ratakan(b["seg"], LIN.get("perata", -20.0) + L.get("keras", 0))
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
+    if KERTAS and b is baris[0]:                                # 24 Des: tidak ada hening di awal; potong sampai bunyi pertama (akun viral: suara mulai 0,00 dtk)
+        e_ = np.sqrt(np.convolve(b["seg"] ** 2, np.ones(int(.008 * SR)) / int(.008 * SR), "same") + 1e-12); i_ = int(max(0, np.argmax(e_ > 10 ** (-34 / 20)) - .012 * SR)); b["seg"] = b["seg"][i_:]; b["lead"] = max(0.0, b["lead"] - i_ / SR)
     b["kw"] = [(x / f, y / f) for x, y in b["kw"]]
     b["dur"] = len(b["seg"]) / SR
 
@@ -113,7 +123,7 @@ def isi_p(b):
             q = v.split(":"); return round(b["mulai"] + b["kw"][int(q[1])][0] + (float(q[2]) if len(q) > 2 else 0) - s["a"], 3)
         return v
     if "p" in s: s["p"] = {k: ubah(v) for k, v in s["p"].items()}
-t = LIN.get("mulai", .05)
+t = LIN.get("mulai", 0.0 if KERTAS else .05)
 for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     for S in L.get("sisip", []):                                  # gambar benda tanpa suara sebelum baris
         ganti(t, S); S["_t"] = t; t += S["durasi"]
@@ -263,7 +273,7 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
         a = b["mulai"] + b["kw"][idx[0]][0] - .08
         akhir = b["mulai"] + b["kw"][idx[-1]][1] + .25
         if j + 1 < len(potong): akhir = min(akhir, b["mulai"] + b["kw"][potong[j + 1][0]][0] - .1)
-        CAP.append({"a": round(a, 3), "b": round(akhir, 3), "siapa": b["siapa"], **({"y": L["sub_y"]} if KERTAS and L.get("sub_y") else {}), "nama": NAMA[b["siapa"]], "warna": WARNA[b["siapa"]], "gaya": gaya,
+        CAP.append({"a": round(a, 3), "b": round(akhir, 3), "siapa": b["siapa"], **({"y": L.get("sub_y_ptg", {}).get(str(j), L["sub_y"])} if KERTAS and L.get("sub_y") else {}), "nama": NAMA[b["siapa"]], "warna": WARNA[b["siapa"]], "gaya": gaya,
                     "kata": [b["kata"][x] for x in idx], "kunci": [n for n, x in enumerate(idx) if x in kunci],
                     "w": [round(a, 3)] * len(idx) if DNA_SUB else [round(b["mulai"] + b["kw"][x][0], 3) for x in idx]})
 for c, d in zip(CAP, CAP[1:]): c["b"] = min(c["b"], d["a"] - .02)
@@ -471,6 +481,15 @@ for E in LIN.get("sfx", []):
         out = lp(out, 5200)[:n_]; fd = int(1.2 * SR); out[:fd] *= np.linspace(0, 1, fd); ff = int(E.get("pudar", .35) * SR); out[-ff:] *= np.linspace(1, 0, ff) ** 1.5
         add(out, t0, .034 * g, pan=E.get("pan", -.15))
     elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=E.get("sisa", .3))
+    elif j == "langkah": sua.langkah(t0, n=E.get("n", 3), jarak=E.get("jarak", .55), g=.5 * g, pan=E.get("pan", -.3))
+    elif j == "porselen":   # 24 Des: cangkir menyentuh tatakan/meja (dua denting kecil)
+        for d0, f_, gg in ((0, 2350, 1.0), (.07, 3120, .55), (.19, 2350, .25)):
+            n_ = int(.35 * SR); x_ = np.arange(n_) / SR; add(serang((np.sin(2 * np.pi * f_ * x_) + .5 * np.sin(2 * np.pi * f_ * 1.83 * x_) + .25 * np.sin(2 * np.pi * f_ * 2.7 * x_)) * np.exp(-x_ / .045) + bp(rng.standard_normal(n_), 700, 4000) * np.exp(-x_ / .006) * .5, 2), t0 + d0, .16 * g * gg, pan=E.get("pan", -.25))
+    elif j == "bingkai":    # 24 Des: bingkai foto jatuh: kayu membentur lantai lalu bergoyang
+        for d0, gg in ((0, 1.0), (.17, .5), (.27, .3), (.34, .18)):
+            n_ = int(.3 * SR); x_ = np.arange(n_) / SR; add(serang(np.sin(2 * np.pi * 210 * x_) * np.exp(-x_ / .03) + .7 * np.sin(2 * np.pi * 415 * x_) * np.exp(-x_ / .02) + bp(rng.standard_normal(n_), 250, 3200) * np.exp(-x_ / .018) * .9, 3), t0 + d0, .42 * g * gg, pan=E.get("pan", .2))
+    elif j == "dobrak":     # 24 Des: hantaman bahu ke pintu kayu (terdengar juga di speaker HP: isi 150-600 Hz)
+        n_ = int(1.1 * SR); x_ = np.arange(n_) / SR; add(serang(np.sin(2 * np.pi * np.cumsum(95 - 45 * (1 - np.exp(-x_ / .06))) / SR) * np.exp(-x_ / .16) * 1.3 + bp(rng.standard_normal(n_), 140, 900) * np.exp(-x_ / .05) * 1.5 + bp(rng.standard_normal(n_), 900, 3800) * np.exp(-x_ / .012) * .7 + lp(rng.standard_normal(n_), 300) * np.exp(-x_ / .3) * .5, 3), t0, .62 * g)
 
 # lapisan TEGANG (Bos 6 Des: mencekam sungguhan, bukan lembut) — drone rendah + cluster disonan + denyut, ikut kurva ketegangan
 teg_a = np.interp(tt, np.arange(NF) / FPS, teg)
@@ -486,18 +505,30 @@ for b in baris:
     sua.suara(seg, b["t0"], b["siapa"])
     if b["siapa"] == "penelepon": sua.penelepon(b["t0"] - .12, b["t1"] + .08)
 ref = np.std(sua.vo[np.abs(sua.vo).max(1) > 1e-3])
-fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-11 / 20)    # ≈ -11 dB di bawah suara saat tegang penuh
+fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** ((-19 if KERTAS else -11) / 20)    # ≈ -11 dB di bawah suara saat tegang penuh
 if KERTAS:   # 24 Des: efek & dengung selalu di bawah suara tokoh (pita 300-6000 Hz, selisih minimal 9 dB saat ada yang bicara); di sela kata efek utuh
     from scipy.ndimage import uniform_filter1d as uf, minimum_filter1d as mf, gaussian_filter1d as gf
     _e = lambda x: np.sqrt(uf(bp(x.mean(1), 300, 6000) ** 2, int(.05 * SR)) + 1e-12)[::64]
     ev, ef = _e(sua.vo), _e(fx); ada = ev > .10 * np.percentile(ev[ev > 1e-4], 90); gd = np.where(ada, np.minimum(1, ev * 10 ** (-LIN.get("jarak_efek", 9) / 20) / ef), 1.0); gd = gf(mf(gd, int(.09 * SR / 64)), .035 * SR / 64); fx *= np.interp(np.arange(N), np.arange(len(gd)) * 64, gd)[:, None]
+    _b = lambda x: np.sqrt(uf(x.mean(1) ** 2, int(.03 * SR)) + 1e-12)[::64]; lv = _b(fx); bt = np.full(len(lv), ref * 10 ** (LIN.get("batas_efek", -6) / 20))   # efek di sela kata juga tidak boleh mengalahkan suara tokoh; hanya hantaman pintu yang boleh lebih keras
+    for E in LIN.get("sfx", []):
+        if E["jenis"] in ("dobrak", "ketukan") or E.get("puncak"): bt[int(max(0, E["_t"] - .03) * SR / 64):int((E["_t"] + .5) * SR / 64)] = ref * 10 ** (E.get("puncak", 2) / 20)
+    gc = gf(mf(np.minimum(1, bt / lv), max(1, int(.03 * SR / 64))), .008 * SR / 64); fx *= np.interp(np.arange(N), np.arange(len(gc)) * 64, gc)[:, None]
 if KERTAS and (FOLDER / "_kerja").exists(): np.savez_compressed(FOLDER / "_kerja/_lapis.npz", vo=np.stack([bp(sua.vo.mean(1), 300, 2600), sua.vo.mean(1)], 1)[::8].astype(np.float32), fx=np.stack([bp(fx.mean(1), 300, 2600), fx.mean(1)], 1)[::8].astype(np.float32))   # untuk mengukur jarak suara tokoh dan efek
 sua.vo += fx                                                              # efek kejadian (level mutlak, seperti cetakan pembuka)
 # latar suasana naik saat tegang (Bos 6 Des: 8–12 dB di bawah suara, bukan 16–25)
-sua.latar *= (1 + 1.6 * teg_a)[:, None]
+if KERTAS and LIN.get("dengung", -13) is not None:   # 24 Des (hasil ukur suara akun viral): ganti desis jangkrik dengan dengung rendah yang tidak putus
+    def _dg(sd):
+        r_ = np.random.default_rng(sd); q = sum(w_ * np.sin(2 * np.pi * f_ * tt + r_.uniform(0, 6.28)) * (.72 + .28 * np.sin(2 * np.pi * r_.uniform(.05, .13) * tt + r_.uniform(0, 6.28))) for f_, w_ in ((34.3, .85), (36.1, .35), (68.9, 1.0), (71.2, .4), (103.1, .42), (138.0, .15), (172.4, .10), (207.1, .06))); nz_ = bp(r_.standard_normal(N), 45, 170); return q / rms1(q) + nz_ / rms1(nz_) * .32
+    dg = np.stack([_dg(3), _dg(4)], 1); dg = dg / rms1(dg) * (1 + .35 * teg_a)[:, None]
+    sua.latar *= (1 + .5 * teg_a)[:, None]; sua.latar += dg * 10 ** (LIN.get("dengung", -13) / 20); DUCK = LIN.get("mengalah", .29)
+else: sua.latar *= (1 + 1.6 * teg_a)[:, None]; DUCK = .5
 if "reda" in EV:   # M2-09: hujan & latar mereda sesudah puncak
     r0, rd, rk = EV["reda"]; sua.latar *= (1 - (1 - rk) * np.clip((tt - r0) / rd, 0, 1))[:, None]
-mix = sua.campur()
+if KERTAS and LIN.get("hentak", 1):   # hentakan tepat di detik 0 bersama kata pertama (tidak ikut diredam): dentum pendek + ketukan kayu 150-500 Hz supaya terdengar di speaker HP
+    n_ = int(1.6 * SR); x_ = np.arange(n_) / SR; h_ = np.sin(2 * np.pi * np.cumsum(88 - 44 * (1 - np.exp(-x_ / .09))) / SR) * np.exp(-x_ / .30) * 1.25 + bp(rng.standard_normal(n_), 150, 520) * np.exp(-x_ / .045) * 1.5 + bp(rng.standard_normal(n_), 900, 4200) * np.exp(-x_ / .010) * .55 + lp(rng.standard_normal(n_), 260) * np.exp(-x_ / .45) * .35
+    h_ = serang(h_, 1.5); sua.vo[:n_] += np.stack([h_, h_], 1) * ref / rms1(h_[:int(.1 * SR)]) * 10 ** (LIN.get("hentak_db", 5) / 20)
+mix = sua.campur(DUCK)
 wf.write(tmp / "mix.wav", SR, (mix[:int(DUR * SR)] * 32767).astype(np.int16))
 KOMP = "acompressor=threshold=-20dB:ratio=3:attack=10:release=200"
 def _lufs(af):
@@ -511,6 +542,8 @@ for _ in range(5):
     if abs(_I + 14) < .15: break
     _g += -14 - _I
 print(f"loudness campuran {_I:.2f} LUFS (gain {_g:+.2f} dB)")
+if "--suara-ke" in sys.argv:   # 24 Des: tulis campuran suara jadi (sudah diatur kerasnya) ke berkas wav untuk diukur/didengar tanpa merender gambar
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "mix.wav"), "-af", AF, "-ar", "44100", sys.argv[sys.argv.index("--suara-ke") + 1]], check=True); json.dump([[round(b["mulai"] + x, 3), round(b["mulai"] + y, 3), b["siapa"]] for b in baris for x, y in b["kw"]], open(sys.argv[sys.argv.index("--suara-ke") + 1] + ".json", "w")); sys.exit()
 if "--audio-saja" in sys.argv:
     lama = FOLDER / "final.mp4"; baru = tmp / "final.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(lama), "-i", str(tmp / "mix.wav"), "-map", "0:v", "-map", "1:a", "-af", AF,

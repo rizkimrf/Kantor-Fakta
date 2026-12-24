@@ -91,7 +91,9 @@ def rupa(n, sudut, tekuk, urut, lengkung, telapak=True, balik=False, seed=0, muk
     q = np.clip(A - cv2.warpAffine(A, np.float32([[1, 0, -1.8], [0, 1, 2.6]]), (LW, LH)), 0, 1); C += (q * .30)[..., None] * np.array([.75, .9, 1.0], np.float32); F = np.dstack([C * A[..., None], A]); F = cv2.remap(F, _LX + _nx * .8, _LY + _ny * .8, cv2.INTER_LINEAR)
     kc = cv2.resize(F[:, :, 3], (LW // 4, LH // 4), interpolation=cv2.INTER_AREA); b = cv2.resize(cv2.GaussianBlur(cv2.warpAffine(kc, np.float32([[1, 0, -1.6], [0, 1, 2.4]]), (LW // 4, LH // 4)), (0, 0), 2.6), (LW, LH)) * .55; F[:, :, 3] = F[:, :, 3] + b * (1 - F[:, :, 3]); F[:, :, :3] /= 1.6
     return dict(im=(np.clip(F, 0, 1) * 255 + .5).astype(np.uint8), x=X0, y=Y0, p=(540, 1200))
-def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True, muka=False):
+def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True, muka=False, potong=None):
     """xy = letak pergelangan; rot 0 = jari ke atas; tekuk 0..1 (atau daftar 5: telunjuk, tengah, manis, kelingking, ibu jari)"""
     tk = [max(0.0, min(1.0, q)) for q in (tekuk if hasattr(tekuk, '__len__') else [tekuk] * 5)]; J = JR + (JP,); sd = [J[i][2] * (sebar if i < 4 else .55 + .45 * sebar) + .022 * gerak * halus(t, 1.6 + .2 * i, i) for i in range(5)]; lk = [(.10 if i == 0 else .04 if i == 1 else -.05 if i == 2 else -.13 if i == 3 else .50) + (.16, .06, -.06, -.16, .30)[i] * tk[i] + .03 * gerak * halus(t, 2.0 + .3 * i, i + 3) for i in range(5)]
-    urut = [i for i in (4, 3, 0, 2, 1) if i in jari]; sp = rupa(n, sd, tk, urut, lk, telapak, balik, muka=muka); z, cx, cy, ox, oy = cam; tempel(im, sp, dx=xy[0] - 540, dy=xy[1] - 1200, rot=rot, sx=cermin * s, sy=s, cam=cam, alpha=alpha)
+    urut = [i for i in (4, 3, 0, 2, 1) if i in jari]; sp = rupa(n, sd, tk, urut, lk, telapak, balik, muka=muka); z, cx, cy, ox, oy = cam
+    if potong: sp = dict(im=sp['im'][:max(1, potong - sp['y'])], x=sp['x'], y=sp['y'], p=sp['p'])   # hanya telapak & jari (disambung ke lengan tokoh)
+    tempel(im, sp, dx=xy[0] - 540, dy=xy[1] - 1200, rot=rot, sx=cermin * s, sy=s, cam=cam, alpha=alpha)
