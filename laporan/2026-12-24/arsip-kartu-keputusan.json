@@ -1,0 +1,497 @@
+{
+ "diarsip": "2026-12-24 23.45 WITA",
+ "alasan": "Bos 24 Des 23.40: tab Keputusan hanya menampilkan project baru (gaya kertas)",
+ "dokumen": {
+  "catatan": "Bos 7 Des: Pendengar Terakhir cukup 18 bagian = Musim 1 (9) + Musim 2 (9), cerita tamat di II 9/9. Upload SETIAP HARI tanpa tanggal kosong: Sel 8 PT-01 · Rab 9 PT-02 & PT-03 · Kam 10 PT-04 & PT-05 · Jum 11 PT-06 & PT-07 · Sab 12 PT-08 & PT-09 (finale Musim 1) · Min 13 II 1–2 · Sen 14 II 3–4 · Sel 15 II 5–6 · Rab 16 II 7–8 · Kam 17 II 9/9 (finale, malam Jumat) · Jum 18 BELUM TERJAWAB #01 (menunggu Bos). PT-01–05: label layar x/12 → x/9 (render gambar ulang, tanpa kredit). Mulai Sab 19 Des: Telepon Masuk / Belum Terjawab / cerita baru — menunggu arahan Bos. Bos 9 Des: 2 konten per hari, sekaligus produksi. · Ken 14 Des (laporan Senin): usulan minggu depan K02 Sandekala, K03 Sapu kamar tujuh, BT-02 Flores — menunggu tombol Bos. Telepon Masuk belum ada kiriman asli berizin; Pendengar Terakhir tamat. · Ken 18 Des (produksi mingguan): K01 (pilot 13 Des) Rab 23–Kam 24, BT-02 Jum 25, K02 Sab 26–Min 27, K03 Sen 28–Sel 29 (slot 19.30); BT-01 slot 2 Sab 19 21.00. Slot 2 Min 20–Sel 29 masih kosong → usulan baru K04 & K05 menunggu tombol Bos. · Ken 21 Des (laporan Senin): stok serial M2-06–09 habis Sen 21–Sel 22; P1 tayang 20 Des (dibaca Sel 22 malam), P2 Rab 23, P3 Kam 24 — satu pilot per malam. Bila ≥ 1 lolos: BT-02 Jum 25, K02 Sab 26, K04 Min 27, K05 Sen 28, BT-01 Sel 29, semuanya 1 video tamat. Usulan baru K06 (Medan, cermin) menunggu tombol Bos. Tidak ada Pendengar Terakhir/serial baru (Bos 19 Des); Telepon Masuk: belum ada kiriman asli berizin. · Ken 23 Des: tayang 24–27 Des terisi K04, K05, K06 (kuku), K07 (cermin). Sisa usulan disetujui 6: BT-02, K02, K04 (muka lawang), K05 (sampah), K03, BT-01; tanggal tayang lamanya bergeser mulai 28 Des. K03 (menyapu) mirip P3, sebaiknya terakhir. Tidak perlu kartu baru hari ini (batas < 4).",
+  "daftar": [
+   {
+    "alasan": "Pembuka dunia & misteri utama Musim 1. Pola terbukti: tokoh tetap + cerita bersambung (Lorong Sebelas, Shorts 1–4,5 jt views); tayang perdana malam Jumat.",
+    "catatan_bos": "Bos 6 Des: tanpa bingkai hitam, tanpa glitch/patah-patah, subtitle jelas & beda warna per tokoh, tiap benda disebut = close-up benda itu, SFX momen tegang benar-benar mencekam (serasi dengan suara & ekspresi tokoh). Rincian: kentongan-inti STANDAR MUTU VIDEO.",
+    "catatan_ken": "Naskah contoh ada di blueprint. Easter egg ditanam: jam 01.13 dan gantungan kentongan di radio saku Upik (tidak disebut di teks publik). · 9+9 (Bos 7 Des): Render ulang gambar saja (label layar 'x/12' → 'x/9'), tanpa kredit ElevenLabs; Bos setujui ulang file baru.",
+    "folder": "2026-12-10_pt-01-penelepon-0113",
+    "format": "Shorts 50–58 dtk · Pendengar Terakhir · Ratih, Dodi, Nek Ijah, Upik, Penelepon",
+    "garis_besar": [
+     "Frame 0: jam studio macet di 01.13, lampu ON AIR menyala",
+     "Ratih membuka siaran: 'Masih ada yang belum tidur?'",
+     "Telepon masuk; penelepon menyebut nama Ratih padahal Ratih belum memperkenalkan diri",
+     "Dodi: nomornya tidak tercatat di log",
+     "Di luar: Nek Ijah menatap studio dengan lentera; radio saku Upik menyala sendiri",
+     "Penutup (cliffhanger): 'Laila... titip salam.'"
+    ],
+    "id": "PT-01",
+    "judul": "Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/9",
+    "produksi": "Selesai Min 6 Des — disetujui Bos; judul 1/9 (video tidak berubah)",
+    "status": "diproduksi",
+    "tayang": "Sel 8 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Menjawab 1 pertanyaan (siapa yang menelepon? tidak tercatat) dan membuka pertanyaan baru (suara Upik).",
+    "catatan_bos": "Bos 6 Des: tanpa bingkai hitam, tanpa glitch/patah-patah, subtitle jelas & beda warna per tokoh, tiap benda disebut = close-up benda itu, SFX momen tegang benar-benar mencekam (serasi dengan suara & ekspresi tokoh). Rincian: kentongan-inti STANDAR MUTU VIDEO.",
+    "catatan_ken": "9+9 (Bos 7 Des): Render ulang gambar saja (label layar 'x/12' → 'x/9'), tanpa kredit ElevenLabs; Bos setujui ulang file baru.",
+    "folder": "2026-12-11_pt-02-log-kosong",
+    "format": "Shorts 50–58 dtk · Pendengar Terakhir",
+    "garis_besar": [
+     "Dodi memutar ulang rekaman telepon tadi malam",
+     "Buku log kosong, tidak ada nomor masuk",
+     "Di rekaman terdengar suara anak kecil memanggil 'Kak...'",
+     "Ratih menoleh: Upik sedang tidur pulas di bangku warung",
+     "Penutup: halaman buku log yang sobek"
+    ],
+    "id": "PT-02",
+    "judul": "Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/9",
+    "produksi": "Selesai Min 6 Des (perintah Bos) — disetujui Bos untuk tayang",
+    "status": "diproduksi",
+    "tayang": "Rab 9 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Memperkenalkan Nek Ijah & lapisan sejarah gedung; momen hangat Nek Ijah–Upik sebelum teror naik.",
+    "catatan_bos": "Bos 6 Des: tanpa bingkai hitam, tanpa glitch/patah-patah, subtitle jelas & beda warna per tokoh, tiap benda disebut = close-up benda itu, SFX momen tegang benar-benar mencekam (serasi dengan suara & ekspresi tokoh). Rincian: kentongan-inti STANDAR MUTU VIDEO.",
+    "catatan_ken": "9+9 (Bos 7 Des): Render ulang gambar saja (label layar 'x/12' → 'x/9'), tanpa kredit ElevenLabs; Bos setujui ulang file baru.",
+    "folder": "2026-12-12_pt-03-surat-tak-terkirim",
+    "format": "Shorts 50–58 dtk · Pendengar Terakhir",
+    "garis_besar": [
+     "Nek Ijah bercerita: gedung radio dulu kantor pos",
+     "Ada surat-surat yang tidak pernah terkirim di gudang belakang",
+     "Upik menemukan satu amplop beralamat ke Radio Kentongan",
+     "Penutup: tanggal di amplop itu besok"
+    ],
+    "id": "PT-03",
+    "judul": "Surat yang Tidak Pernah Terkirim | Pendengar Terakhir 3/9",
+    "produksi": "Selesai Min 6 Des (perintah Bos) — menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Rab 9 Des 19.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Bayar pertanyaan Bagian 3 (isi amplop) & naikkan taruhan: nama Upik ada di daftar.",
+    "catatan_ken": "Tanam E05; bayar pertanyaan Bagian 3. Garis waktu (catatan QC Dimas): Malam 1 = Bagian 1; Malam 2 = Bagian 2 & 3 (sobekan & surat di malam yang sama); mulai Bagian 4 = Malam 3. Pakai 'tadi' untuk kejadian malam yang sama, 'semalam' hanya untuk malam sebelumnya. · 9+9 (Bos 7 Des): Render ulang gambar saja (label layar 'x/12' → 'x/9'), tanpa kredit ElevenLabs; Bos setujui ulang file baru.",
+    "format": "Shorts ±65 dtk · Pendengar Terakhir · cetakan horor (studio-aset/cetakan-horor)",
+    "garis_besar": [
+     "Malam 3: amplop bercap pos 10 DES dibuka lewat tengah malam (tanggalnya sudah 'hari ini')",
+     "Isinya daftar lagu siaran malam ini — persis urutan yang baru Dodi susun",
+     "Momen hangat: Nek Ijah protes lagu dangdut favoritnya tidak masuk daftar",
+     "Upik menyenandungkan lagu yang belum diputar (tanam E05)",
+     "Penutup: baris terakhir daftar '01.13 — Upik'"
+    ],
+    "id": "PT-04",
+    "judul": "Daftar Lagu Malam Ini | Pendengar Terakhir 4/9",
+    "produksi": "Selesai Sen 7 Des (render ulang atas izin Bos) — QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Kam 10 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Teror naik: Upik hilang, radio sakunya bicara.",
+    "catatan_ken": "Tanam E06; bayar E05. Upik takut, tidak terluka. · 9+9 (Bos 7 Des): Render ulang gambar saja (label layar 'x/12' → 'x/9'), tanpa kredit ElevenLabs; Bos setujui ulang file baru.",
+    "format": "Shorts ±65 dtk · Pendengar Terakhir · cetakan horor (studio-aset/cetakan-horor)",
+    "garis_besar": [
+     "Jam 01.10: Nek Ijah panik, bangku warung kosong, sarung masih hangat",
+     "Ratih menyiarkan pencarian di udara (siaran berjalan)",
+     "Radio saku Upik di bangku menyala sendiri; di bawah musik ada bisikan (tanam E06)",
+     "Upik menyenandungkan lagu tadi lewat radio (bayar E05)",
+     "Penutup: 'Kak, aku di bawah.'"
+    ],
+    "id": "PT-05",
+    "judul": "Upik Tidak Ada di Warung | Pendengar Terakhir 5/9",
+    "produksi": "Selesai Sen 7 Des — QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Kam 10 Des 19.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Bayar E04 (lentera 1979) & buka rahasia Nek Ijah.",
+    "catatan_ken": "Tanam E07; bayar E04. Foto = gambar buatan sendiri.",
+    "format": "Shorts ±65 dtk · Pendengar Terakhir · cetakan horor (studio-aset/cetakan-horor)",
+    "garis_besar": [
+     "Pintu ruang bawah tanah di bawah karpet studio",
+     "Upik tertidur memeluk radio, selamat (lega + momen hangat)",
+     "Di dinding: foto peresmian kantor pos, tahun di lentera = tahun di foto (bayar E04)",
+     "Nama di belakang foto terpotong (tanam E07)",
+     "Penutup: wajah Nek Ijah di foto itu persis sama"
+    ],
+    "id": "PT-06",
+    "judul": "Foto Peresmian di Ruang Bawah | Pendengar Terakhir 6/9",
+    "produksi": "Selesai Sel 8 Des — QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Jum 11 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Musim 1 dipadatkan jadi 9 bagian (Bos 7 Des): pamali jam + halaman log digabung, langsung ke nama Laila.",
+    "catatan_ken": "Tanam E09, E10; bayar E01, E03. E08 (kalender) dihapus karena pemadatan.",
+    "format": "Shorts ±65–75 dtk · Pendengar Terakhir · cetakan horor (studio-aset/cetakan-horor)",
+    "garis_besar": [
+     "Nek Ijah: pamali — jangan angkat panggilan dari jam yang macet",
+     "Jam dinding bergerak satu menit untuk pertama kali (bayar E01)",
+     "Dodi menemukan halaman log yang hilang terselip di balik pemancar (bayar E03): 7 tahun lalu, 01.13, penelepon: Laila",
+     "Saat bersembunyi di bawah meja, Upik melihat goresan angka di bawah kursi penyiar (tanam E10)",
+     "Rekaman lama diputar; di latar ada suara yang mirip Nek Ijah (tanam E09)",
+     "Penutup: suara Laila di rekaman: 'Jangan biarkan dia jadi penyiar.'"
+    ],
+    "id": "PT-07",
+    "judul": "Halaman Log yang Hilang | Pendengar Terakhir 7/9",
+    "produksi": "Selesai Rab 9 Des — QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Jum 11 Des 19.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Gabungan Kursi Penyiar + Tujuh Tahun Sekali: pola terbuka, taruhan naik sebelum finale.",
+    "catatan_ken": "Bayar E07, E10.",
+    "format": "Shorts ±65–75 dtk · Pendengar Terakhir · cetakan horor (studio-aset/cetakan-horor)",
+    "garis_besar": [
+     "Ratih: 'dia' itu siapa? Dodi: semua penyiar radio ini duduk di kursi yang sama",
+     "Goresan di kursi ternyata deretan tahun, berjarak tujuh tahun (bayar E10)",
+     "Nama di belakang foto peresmian terbaca lengkap: penyiar pertama (bayar E07)",
+     "Momen hangat: Nek Ijah menyuruh Ratih makan dulu",
+     "Dodi menghitung di laptop: 'Tahun ini… tepat tujuh tahun.'",
+     "Penutup: telepon berdering, Penelepon: 'Kamu sudah duduk di kursiku.'"
+    ],
+    "id": "PT-08",
+    "judul": "Tujuh Tahun Sekali | Pendengar Terakhir 8/9",
+    "produksi": "Selesai Rab 9 Des — QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Sab 12 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Finale Musim 1: puncak teror + separuh rahasia terungkap, benih Musim 2.",
+    "catatan_ken": "Bayar E02, E06, E09.",
+    "folder": "2026-12-12_pt-09-laila-di-telepon",
+    "format": "Shorts ±75–85 dtk · Pendengar Terakhir · finale Musim 1",
+    "garis_besar": [
+     "01.13: semua telepon di studio berdering bersamaan, termasuk yang kabelnya dicabut",
+     "Bisikan di bawah musik terdengar jelas: nama-nama penyiar lama (bayar E06)",
+     "Ratih mengangkat: Laila menjawab, suaranya tujuh tahun tidak berubah",
+     "Separuh rahasia: Penelepon 01.13 'menjaga' radio, bukan memangsa; Nek Ijah tahu sejak dulu (bayar E09). Momen haru, tanpa kekerasan",
+     "Penutup: di foto lama, gantungan kentongan yang sama dengan milik Upik (bayar E02)"
+    ],
+    "id": "PT-09",
+    "judul": "Laila di Ujung Telepon | Pendengar Terakhir 9/9",
+    "produksi": "Selesai Kam 10 Des — rubrik 10/10, QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Min 13 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Membuka Musim 2 dari benih finale (gantungan kentongan di foto lama) tanpa jeda tayang; tokoh & dunia tetap.",
+    "catatan_ken": "Buku besar easter egg Musim 2 dibuat Putri (benih: gantungan kentongan). Jangan menyinggung easter egg abadi video pembuka (gelas/kursi kelima).",
+    "folder": "2026-12-13_m2-01-siaran-belum-disiarkan",
+    "format": "Shorts ±65–80 dtk · Pendengar Terakhir II · cetakan horor",
+    "garis_besar": [
+     "Malam pertama setelah Laila: studio sepi, jam 01.13 berjalan normal untuk pertama kali",
+     "Momen hangat: Nek Ijah membawa wedang jahe, Ratih tersenyum",
+     "Radio saku Upik memutar suara Ratih — kalimat yang belum Ratih ucapkan",
+     "Ratih mengucapkan kalimat itu persis tiga detik kemudian",
+     "Penutup: dari radio: '...dan malam ini studio kedatangan tamu.' Pintu diketuk tiga kali"
+    ],
+    "id": "M2-01",
+    "judul": "Siaran yang Belum Disiarkan | Pendengar Terakhir II 1/9",
+    "produksi": "Selesai Kam 10 Des — rubrik 10/10, QC PASS (1 revisi), menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Min 13 Des 19.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Menjawab 'siapa tamunya' dan membuka tokoh tamu Musim 2.",
+    "catatan_ken": "Tamu tidak menyeramkan secara fisik; teror lewat benda. Tahun 1979 menyambung lentera Nek Ijah (E04).",
+    "folder": "2026-12-14_m2-02-tamu-jam-satu",
+    "format": "Shorts ±65–80 dtk · Pendengar Terakhir II · cetakan horor",
+    "garis_besar": [
+     "Pak tua tukang servis radio berdiri di bawah hujan, membawa radio saku kuning yang sama dengan milik Upik",
+     "Dodi skeptis: 'Cek dulu, baru percaya' — nomor seri kedua radio sama persis",
+     "Upik membandingkan dua radio; momen lucu: Upik protes radionya lebih bagus",
+     "Pak tua: dulu ia pegawai kantor pos ini",
+     "Penutup: 'Radio ini saya titipkan tahun tujuh sembilan.'"
+    ],
+    "id": "M2-02",
+    "judul": "Tamu Jam Satu | Pendengar Terakhir II 2/9",
+    "produksi": "Selesai Kam 10 Des malam (perintah Bos di chat) — rubrik 10/10, QC PASS (1 revisi), menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Sen 14 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Teror naik setahap (benda di dalam studio); unsur modern: Dodi melacak nomor seri di laptop & marketplace fiktif.",
+    "catatan_ken": "Kursi kelima dari video pembuka TIDAK boleh disinggung/dijawab (easter egg abadi). Bayar 1 pertanyaan lama lewat buku besar Musim 2.",
+    "folder": "2026-12-14_m2-03-nomor-seri-sama",
+    "format": "Shorts ±65–80 dtk · Pendengar Terakhir II · cetakan horor",
+    "garis_besar": [
+     "Dodi mencari nomor seri di toko daring fiktif: hanya satu iklan, diunggah 7 tahun lalu oleh akun bernama Laila",
+     "Ratih diam; momen sedih",
+     "Nek Ijah menolak melihat radio si tamu: pamali",
+     "Pak tua menghilang; kursi tamunya masih hangat, secangkir teh belum diminum",
+     "Penutup: kedua radio menyala bersamaan, memutar siaran besok"
+    ],
+    "id": "M2-03",
+    "judul": "Nomor Seri yang Sama | Pendengar Terakhir II 3/9",
+    "produksi": "Selesai Kam 10 Des malam (perintah Bos di chat) — rubrik 10/10, QC PASS (1 revisi), menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Sen 14 Des 19.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Menetapkan aturan dunia Musim 2: radio saku menangkap siaran besok.",
+    "catatan_ken": "Tiap bagian tetap tanam ≥ 1 & bayar ≥ 1 easter egg (dicatat setelah buku besar Musim 2 dibuat).",
+    "folder": "2026-12-14_m2-04-siaran-besok",
+    "format": "Shorts ±65–80 dtk · Pendengar Terakhir II · cetakan horor",
+    "garis_besar": [
+     "Ratih mendengarkan siaran 'besok' dari radio: ada telepon masuk dari pendengar di Banjarmasin",
+     "Dodi mencatat jam & nama penelepon di buku log baru",
+     "Malam berikutnya telepon itu benar masuk, jam yang sama",
+     "Momen hangat: Upik tertidur di bahu Nek Ijah",
+     "Penutup: siaran besok berhenti di tengah kalimat Ratih sendiri"
+    ],
+    "id": "M2-04",
+    "judul": "Siaran Besok | Pendengar Terakhir II 4/9",
+    "produksi": "Selesai Jum 11 Des — rubrik 10/10, QC PASS, menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Sen 14 Des 19.30 · unggah manual Bos"
+   },
+   {
+    "alasan": "Musim 2 = 9 bagian, klimaks di 8/9 dan cerita tamat di 9/9 (Bos 7 Des: total 18 bagian).",
+    "catatan_ken": "Easter egg dicatat di buku besar Musim 2 (tanam ≥1, bayar ≥1). Tanpa darah/kekerasan; Upik takut tapi selamat.",
+    "folder": "2026-12-15_m2-05-gantungan-kentongan",
+    "format": "Shorts ±65–80 dtk · Pendengar Terakhir II · cetakan horor",
+    "garis_besar": [
+     "Upik membandingkan gantungan kentongannya dengan foto lama: sama persis",
+     "Pak tua kembali: gantungan itu milik penyiar pertama, penjaga stasiun",
+     "Aturan dunia: tiap tujuh tahun radio 'memilih' penyiar baru",
+     "Momen hangat: Nek Ijah merajut tali baru untuk gantungan Upik",
+     "Penutup: dari radio 'besok': suara Upik membuka siaran — 'Masih ada yang belum tidur?'"
+    ],
+    "id": "M2-05",
+    "judul": "Gantungan Kentongan | Pendengar Terakhir II 5/9",
+    "produksi": "Selesai Jum 11 Des (dimajukan, 2 per sesi) — rubrik 10/10, QC PASS (1 revisi), menunggu Setujui video",
+    "status": "diproduksi",
+    "tayang": "Sel 15 Des 18.30 · unggah manual Bos"
+   },
+   {
+    "catatan_ken": "= PILOT P1, diproduksi 19 Des (antrean/2026-12-19_p1-jangan-bersiul), 1 video tamat.",
+    "format": "Shorts 70–90 dtk · Satu Malam, Satu Kasus · KASUS 01 · 2 bagian · Ratih narator, tamu Udin & Nenek",
+    "garis_besar": [
+     "Warung lanting Sungai Martapura: Salma (17) menjaga warung, adiknya Udin bersiul",
+     "Siulan dibalas dari seberang sungai; aturan Nenek: matikan pelita, jangan bersiul sampai subuh",
+     "Twist bagian 1: yang dipeluk Salma bukan Udin",
+     "Bagian 2: rekap-sebagai-hook, penutup kasus"
+    ],
+    "id": "K01",
+    "judul": "Jangan Bersiul",
+    "produksi": "Jum 18 Des 15.00 (produksi mingguan)",
+    "status": "disetujui",
+    "tayang": "Rab 23 & Kam 24 Des 19.30 WITA · unggah manual Bos"
+   },
+   {
+    "alasan": "Kasus nyata Indonesia, jam radio (±01.00–02.00 WIB), tanpa korban & tanpa tuduhan; BMKG, PVMBG, LAPAN menyingkirkan gempa, Anak Krakatau, dan langit — sumbernya tidak pernah dipastikan. 4 sumber (detik, Tempo, CNN Indonesia, iNews) + Kompas.",
+    "catatan_ken": "Riset: laporan/2026-12-07/usulan-bt01-dentuman.md. Dugaan 'aktivitas manusia' hanya disebut sebagai dugaan satu peneliti. Suara dentuman dibuat ulang, tanpa rekaman warganet.",
+    "catatan_ken_21des": "Laporan Senin 21 Des: dijadikan 1 video tamat 60–90 dtk (Bos 19 Des), Ratih satu-satunya suara, tanpa tokoh radio. Produksi hanya bila P1/P2/P3 lolos Gerbang Pasar 48 jam.",
+    "format": "Shorts 60–80 dtk · Belum Terjawab · Dodi menelusuri, Ratih bertanya · 1 video tamat (format 19 Des)",
+    "garis_besar": [
+     "Sabtu dini hari 11 April 2020: Jakarta, Bogor, Depok terbangun oleh dentuman berulang",
+     "Dodi membuka catatan: BMKG — sensor tidak mencatat gempa",
+     "PVMBG — Anak Krakatau memang erupsi malam itu, tapi bukan sumbernya",
+     "LAPAN — tidak ada meteor atau fenomena langit",
+     "Penutup Ratih: 'Sampai sekarang, belum ada yang tahu bunyi itu datang dari mana.'"
+    ],
+    "id": "BT-01",
+    "judul": "Dentuman Jam Dua Pagi | BELUM TERJAWAB #01",
+    "produksi": "Jum 18 Des 15.00 (produksi mingguan)",
+    "status": "disetujui",
+    "tayang": "Sel 29 Des 19.30 WITA · unggah manual Bos (bila ≥ 1 pilot lolos Gerbang Pasar)"
+   },
+   {
+    "alasan": "Pantangan nyata bersumber (MerahPutih 2022, jurnal Diroyah UIN SGD 2026, detikJatim 2024); tokoh ojol = orang biasa; uji pola judul PT-05 'orang + tempat + bahaya' (E10).",
+    "catatan_ken": "Bos menekan Setuju di Kantor Visual 14 Des 11.54 WITA; diterapkan sesi 18.17.",
+    "catatan_ken_21des": "Laporan Senin 21 Des: dijadikan 1 video tamat 60–90 dtk (Bos 19 Des), Ratih satu-satunya suara, tanpa tokoh radio. Produksi hanya bila P1/P2/P3 lolos Gerbang Pasar 48 jam.",
+    "disetujui_pada": "2026-12-14T03:54Z",
+    "diusulkan": "2026-12-14 (laporan Senin)",
+    "format": "Shorts 70–90 dtk · Satu Malam, Satu Kasus · KASUS 02 · 1 video tamat (format 19 Des) · Ratih narator, tamu Ceu Onah",
+    "garis_besar": [
+     "Lebak, Banten: Dedi (24), ojol, masih di jalan kebun karet saat sandekala",
+     "Pantangan Sunda: jangan masih di luar rumah saat senja sampai Maghrib",
+     "Aturan kedua: jangan matikan mesin sampai azan selesai (azan hanya penanda waktu)",
+     "Bagian 2 dibuka rekap-sebagai-hook; twist orisinal (bukan penumpang gaib klise)"
+    ],
+    "id": "K02",
+    "judul": "Ojol ini masih di jalan kebun karet saat sandekala",
+    "produksi": "Jum 18 Des 15.00 (produksi mingguan)",
+    "status": "disetujui",
+    "tayang": "Sab 26 Des 19.30 WITA · unggah manual Bos (bila ≥ 1 pilot lolos Gerbang Pasar)"
+   },
+   {
+    "alasan": "Pamali rumah sehari-hari yang dikenal luas (detikJateng 2025, GNFI 2024); latar kos dekat dengan penonton muda; judul gaya pantangan sebagai lawan E10.",
+    "catatan_ken": "Bos menekan Setuju di Kantor Visual 14 Des 11.54 WITA; diterapkan sesi 18.17.",
+    "disetujui_pada": "2026-12-14T03:54Z",
+    "diusulkan": "2026-12-14 (laporan Senin)",
+    "format": "Shorts 70–90 dtk · Satu Malam, Satu Kasus · KASUS 03 · 2 bagian · Ratih narator, tamu Bu Kos",
+    "garis_besar": [
+     "Kos dekat kampus, Kota Malang: Wulan (21) menyapu kamar lewat jam sepuluh malam",
+     "Pamali Jawa: jangan menyapu malam hari",
+     "Aturan kedua dari Bu Kos: debu jangan dibuang lewat pintu depan",
+     "Detail janggal + twist di bagian 2"
+    ],
+    "id": "K03",
+    "judul": "Jangan menyapu kamar nomor tujuh setelah jam sepuluh",
+    "produksi": "Jum 18 Des 15.00 (produksi mingguan)",
+    "status": "disetujui",
+    "tayang": "Sen 28 & Sel 29 Des 19.30 WITA · unggah manual Bos"
+   },
+   {
+    "alasan": "Misteri nyata Indonesia yang belum terjawab, 5 sumber (Aeon 2020, Sapiens/Forth, HISTORY.com, Scientific American, Al Jazeera 2024); tanpa korban, tanpa tuduhan. Riset READY.",
+    "catatan_ken": "Bos menekan Setuju di Kantor Visual 14 Des 11.54 WITA; diterapkan sesi 18.17.",
+    "catatan_ken_21des": "Laporan Senin 21 Des: dijadikan 1 video tamat 60–90 dtk (Bos 19 Des), Ratih satu-satunya suara, tanpa tokoh radio. Produksi hanya bila P1/P2/P3 lolos Gerbang Pasar 48 jam.",
+    "disetujui_pada": "2026-12-14T03:54Z",
+    "diusulkan": "2026-12-14 (laporan Senin)",
+    "format": "Shorts 70–90 dtk · Belum Terjawab (DNA) · Ratih narator · 1 video tamat (format 19 Des)",
+    "garis_besar": [
+     "Kampung Nage & Lio, Flores: cerita turun-temurun tentang orang kecil berbulu di hutan (ebu gogo)",
+     "2003–2004: tulang Homo floresiensis ditemukan di gua Liang Bua",
+     "Peneliti (Gregory Forth) mencatat cerita warga; umur fosil ±100.000–60.000 tahun",
+     "Penutup: belum ada bukti yang menghubungkan, belum ada yang bisa menutupnya"
+    ],
+    "id": "BT-02",
+    "judul": "Orang Flores menceritakannya. Lalu tulangnya ditemukan",
+    "produksi": "Jum 18 Des 15.00 (produksi mingguan)",
+    "status": "disetujui",
+    "tayang": "Jum 25 Des 19.30 WITA · unggah manual Bos (bila ≥ 1 pilot lolos Gerbang Pasar)"
+   },
+   {
+    "alasan": "Pamali Banjar yang nyata & dikenal ('pamali duduk di muka lawang'; IDN Times; jurnal Enggang UPR); memenuhi ±1 dari 3 kasus Kalsel; benda sehari-hari (pintu, kelambu, lampu teras).",
+    "catatan_ken": "Disetujui Bos lewat tombol Kantor Visual 18 Des 19.29 WITA; antre setelah pilot P1–P3 lolos Gerbang Pasar.",
+    "catatan_ken_21des": "Laporan Senin 21 Des: dijadikan 1 video tamat 60–90 dtk (Bos 19 Des), Ratih satu-satunya suara, tanpa tokoh radio. Produksi hanya bila P1/P2/P3 lolos Gerbang Pasar 48 jam.",
+    "diusulkan": "2026-12-18 (produksi mingguan)",
+    "format": "Shorts 70–90 dtk · Satu Malam, Satu Kasus · KASUS 04 · 1 video tamat (format 19 Des) · Ratih narator, tamu Acil (TAMU TUA)",
+    "garis_besar": [
+     "Kampung pinggir Sungai Martapura/Banjarmasin: Aluh (19) duduk di ambang pintu menunggu kabar HP setelah Magrib",
+     "Pamali Banjar: jangan duduk di muka lawang setelah Magrib",
+     "Aturan kedua dari Acil: kalau ada yang minta lewat, jangan bergeser dan jangan menoleh",
+     "Twist orisinal di bagian 2 (tanpa darah, tanpa olok-olok agama)"
+    ],
+    "id": "K04",
+    "judul": "Gadis ini duduk di muka lawang setelah Magrib",
+    "status": "disetujui",
+    "tayang": "Min 27 Des 19.30 WITA · unggah manual Bos (bila ≥ 1 pilot lolos Gerbang Pasar)"
+   },
+   {
+    "alasan": "Mitos buang sampah malam hari dikenal luas di Jawa (bola.com; detikJateng 2025 tentang rezeki keluar lewat pintu); latar perumahan padat & ronda dekat dengan penonton muda; unsur modern (grup WA warga fiktif).",
+    "catatan_ken": "Disetujui Bos lewat tombol Kantor Visual 18 Des 19.29 WITA; antre setelah pilot P1–P3 lolos Gerbang Pasar.",
+    "catatan_ken_21des": "Laporan Senin 21 Des: dijadikan 1 video tamat 60–90 dtk (Bos 19 Des), Ratih satu-satunya suara, tanpa tokoh radio. Produksi hanya bila P1/P2/P3 lolos Gerbang Pasar 48 jam.",
+    "diusulkan": "2026-12-18 (produksi mingguan)",
+    "format": "Shorts 70–90 dtk · Satu Malam, Satu Kasus · KASUS 05 · 1 video tamat (format 19 Des) · Ratih narator, tamu Pak RT (TAMU PRIA)",
+    "garis_besar": [
+     "Perumahan padat di Kota Semarang: Bima (23), pekerja shift, membuang kantong sampah ke bak depan gang lewat jam sepuluh malam",
+     "Mitos: buang sampah malam membuang rezeki & mengundang yang 'ikut pulang'",
+     "Aturan kedua dari Pak RT: jangan menengok ke bak sampah setelah tutupnya dijatuhkan",
+     "Detail janggal di grup warga fiktif; twist di bagian 2"
+    ],
+    "id": "K05",
+    "judul": "Jangan membuang sampah setelah Isya, kata Pak RT",
+    "status": "disetujui",
+    "tayang": "Sen 28 Des 19.30 WITA · unggah manual Bos (bila ≥ 1 pilot lolos Gerbang Pasar)"
+   },
+   {
+    "alasan": "Kebiasaan menutup cermin saat ada yang meninggal dikenal luas di Nusantara/Melayu; benda sehari-hari (cermin, kain, lemari) mudah dipahami; ancaman bisa terlihat di bingkai 0 (kain tersingkap). Daerah baru (Sumatra Utara) untuk rotasi.",
+    "catatan_ken": "Sumber baru 1 (says.com 16 Jul 2024: amalan menutup cermin ketika orang meninggal) → Laras wajib menambah ≥ 1 sumber Indonesia sebelum naskah. Cerita orisinal, tanpa olok-olok agama, tanpa jenazah grafis. · 22 Des: sama dengan K07 \"Cermin Ditutup Kain\" di chat Bos 21 Des; diproduksi 23 Des.",
+    "disetujui_pada": "2026-12-21T06:33:30Z",
+    "diusulkan": "2026-12-21 (laporan Senin, Rudi + Laras)",
+    "folder": "2026-12-23_k07-cermin-ditutup-kain",
+    "format": "Shorts 60–90 dtk · Satu Kasus tamat (format 19 Des) · Ratih narator · KASUS · MEDAN",
+    "garis_besar": [
+     "Rumah duka di Medan, malam ketiga setelah Nenek meninggal: semua cermin ditutup kain",
+     "Aturan keluarga: jangan buka kain cermin sampai hari ketujuh",
+     "Cucu (20) melihat cermin lemari kamar Nenek terbuka sedikit — ada yang bergerak di dalamnya",
+     "Twist sekali tonton: di cermin, Nenek berdiri di belakangnya; ancaman belum selesai + 1 pertanyaan dilema di caption"
+    ],
+    "id": "K06",
+    "judul": "Semua cermin di rumah Nenek ditutup kain. Satu terbuka.",
+    "produksi": "2026-12-23",
+    "status": "diproduksi",
+    "tayang": "2026-12-27"
+   },
+   {
+    "catatan_ken": "Nomor chat Bos 21 Des; berbeda dari kartu lama bernomor sama.",
+    "disetujui_pada": "2026-12-21 (chat Bos 18.2x)",
+    "folder": "2026-12-22_k04-jemuran-sampai-malam",
+    "format": "Shorts 60–90 dtk · 1 kasus tamat · Ratih · BANJARMASIN",
+    "garis_besar": [
+     "Daster di jemuran dipakai kuyang"
+    ],
+    "id": "CHAT-K04",
+    "judul": "Jemuran Sampai Malam",
+    "produksi": "2026-12-22",
+    "status": "diproduksi",
+    "tayang": "2026-12-24"
+   },
+   {
+    "catatan_ken": "Nomor chat Bos 21 Des; berbeda dari kartu lama bernomor sama.",
+    "disetujui_pada": "2026-12-21 (chat Bos 18.2x)",
+    "folder": "2026-12-22_k05-dipanggil-sekali",
+    "format": "Shorts 60–90 dtk · 1 kasus tamat · Ratih · YOGYAKARTA",
+    "garis_besar": [
+     "Suara Ibu memanggil dari dapur padahal Ibu tidur di sebelah"
+    ],
+    "id": "CHAT-K05",
+    "judul": "Dipanggil Sekali, Jangan Jawab",
+    "produksi": "2026-12-22",
+    "status": "diproduksi",
+    "tayang": "2026-12-25"
+   },
+   {
+    "catatan_ken": "Nomor chat Bos 21 Des; berbeda dari kartu lama bernomor sama.",
+    "disetujui_pada": "2026-12-21 (chat Bos 18.2x)",
+    "folder": "2026-12-23_k06-potong-kuku-malam",
+    "format": "Shorts 60–90 dtk · 1 kasus tamat · Ratih · BANDUNG",
+    "garis_besar": [
+     "Potongan kuku yang dibuang di kolong kasur dikembalikan satu per satu"
+    ],
+    "id": "CHAT-K06",
+    "judul": "Potong Kuku Malam Hari",
+    "produksi": "2026-12-23",
+    "status": "diproduksi",
+    "tayang": "2026-12-26"
+   },
+   {
+    "alasan": "Benda yang ada di hampir semua rumah; puncaknya satu kata yang gampang ditiru orang di komentar; bentuk puncak belum pernah dipakai.",
+    "catatan_ken": "Disetujui Bos lewat tombol Kantor Visual 24 Des 12.32 WITA. Suara belum direkam: izin kredit ElevenLabs 24 Des hanya untuk K06, K05, K07. Menunggu izin kredit Bos (±500 kredit per cerita). Gambar memakai gaya kertas & batik yang dikunci.",
+    "disetujui_pada": "2026-12-24T04:32:16Z",
+    "diusulkan": "2026-12-24",
+    "format": "Shorts 45–60 dtk · 1 cerita tamat · standar 24 Des (kejadian dulu)",
+    "garis_besar": [
+     "Detik 0: jam dua malam, galon di dapur berbunyi sendiri. Airnya turun, padahal tidak ada yang menekan kerannya",
+     "Makin parah: habis semalam, lalu gelasnya basah di lantai, lalu ada bekas mulut di kerannya",
+     "Aku menabur garam ke dalam galon supaya tahu siapa yang minum",
+     "Puncak tanpa wajah: dari kolong meja ada yang berbisik satu kata. \"Asin.\""
+    ],
+    "id": "K08",
+    "judul": "Asin",
+    "status": "disetujui",
+    "tayang": "Sen 28 Des 19.30 WITA"
+   },
+   {
+    "alasan": "Semua orang pernah memotret di kamar gelap; mudah dikirim ke teman; bentuk puncak suara kecil di gelap, belum pernah dipakai.",
+    "catatan_ken": "Disetujui Bos lewat tombol Kantor Visual 24 Des 12.32 WITA. Suara belum direkam: izin kredit ElevenLabs 24 Des hanya untuk K06, K05, K07. Menunggu izin kredit Bos (±500 kredit per cerita). Gambar memakai gaya kertas & batik yang dikunci.",
+    "disetujui_pada": "2026-12-24T04:32:18Z",
+    "diusulkan": "2026-12-24",
+    "format": "Shorts 45–60 dtk · 1 cerita tamat · standar 24 Des (kejadian dulu)",
+    "garis_besar": [
+     "Detik 0: lampu kilat HP menyala di kamar gelap. Di pojok, ada tangan yang menutup mata",
+     "Foto pertama di pojok, foto kedua lebih dekat, foto ketiga di samping kasur",
+     "Aku berhenti memotret. Kamar gelap lagi",
+     "Puncak tanpa wajah: dari sebelah bantal, suara kecil. \"Kak... silau.\""
+    ],
+    "id": "K09",
+    "judul": "Kak, Silau",
+    "status": "disetujui",
+    "tayang": "Sel 29 Des 19.30 WITA"
+   },
+   {
+    "alasan": "Satu-satunya malam saat hampir semua orang masih bangun tengah malam; angka yang dihitung mudah dilanjutkan orang di komentar; bentuk puncak bunyi yang berhenti, belum pernah dipakai.",
+    "catatan_ken": "Disetujui Bos lewat tombol Kantor Visual 24 Des 12.32 WITA. Suara belum direkam: izin kredit ElevenLabs 24 Des hanya untuk K06, K05, K07. Menunggu izin kredit Bos (±500 kredit per cerita). Gambar memakai gaya kertas & batik yang dikunci.",
+    "disetujui_pada": "2026-12-24T04:32:19Z",
+    "diusulkan": "2026-12-24",
+    "format": "Shorts 45–60 dtk · 1 cerita tamat · standar 24 Des (kejadian dulu)",
+    "garis_besar": [
+     "Detik 0: kampung menghitung mundur dari luar jendela. Tiga, dua, satu. Kembang api meledak, lalu sepi",
+     "Dari lorong kos yang kosong, ada satu suara yang masih menghitung. \"Sepuluh.\" \"Sembilan.\" Makin dekat",
+     "Ia bukan menghitung waktu. Ia menghitung langkah",
+     "Puncak tanpa wajah: hitungannya berhenti di \"satu\", tepat di depan pintu"
+    ],
+    "id": "K10",
+    "judul": "Hitungan Kedua (khusus malam Tahun Baru)",
+    "status": "disetujui",
+    "tayang": "Kam 31 Des 21.00 WITA"
+   }
+  ],
+  "diperbarui": "2026-12-24T12:09:50Z"
+ }
+}

@@ -52,3 +52,6 @@ selalu dengan `url` di atas. Jika tool itu tidak tersedia di sesi ini, katakan k
    `video_asset_id` di `status.json`. Bila belum (mis. sesi kehabisan waktu), unggah sekarang; bila `final.mp4` tidak ada,
    render ulang (`python scripts/render_html.py antrean/<folder>`). Jangan pernah memberi tahu Bos "siap ditonton" untuk video tanpa `video_url`.
 3. Jangan pernah menulis isi `.env`, kunci API, atau token ke halaman ini.
+
+## Aturan tab Keputusan (Bos 24 Des 2026, 23.40)
+`kantor/usulan.daftar` hanya berisi cerita project baru gaya kertas (K05 ke atas menurut nomor chat). Kartu lama (Pendengar Terakhir, K01–K06 lama, BT-01, BT-02) sudah diarsipkan di `laporan/2026-12-24/arsip-kartu-keputusan.json`: jangan ditampilkan, diusulkan, atau diproduksi lagi tanpa izin baru Bos. Cerita yang sudah diunggah dihapus dari daftar.
