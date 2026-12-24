@@ -2323,7 +2323,7 @@
     const x = ctx(el), lt = t - s.a; ambil(x, 1.13 + .05 * lt, 600, 1000, () => { kamar7(x, t); cermin(x, t, { isi: () => pantul(x, t, .84, { buka: .95 }) }); tiaBelakang(x, 250, 1800, 1.22, t, { kiri: 0, lambai: 1 }); }); selesaiNoir(x, t, .66, 600, 950);
   });
   adegan('k07b_pantul', (el, t, s) => {              // dekat pantulan: tetap diam; tangan Tia melambai di depan, lengannya masuk dari tepi kiri (dulu lengan bajunya mengambang)
-    const x = ctx(el), lt = t - s.a; ambil(x, 2.05 + .16 * lt, 612, 905, () => { kamar7(x, t); cermin(x, t, { isi: () => pantul(x, t, .84, { buka: 1 }) }); }); x.save(); x.filter = 'blur(5px)'; x.translate(118 - 262 * 2.25, 1740 + 158 * 2.25); x.scale(2.25, 2.25); lenganLambai(x, 1, t, 1, .2); x.restore(); selesaiNoir(x, t, .76, 640, 900);
+    const x = ctx(el), lt = t - s.a; ambil(x, 2.05 + .16 * lt, 612, 905, () => { kamar7(x, t); cermin(x, t, { isi: () => pantul(x, t, .84, { buka: 1 }) }); }); x.save(); x.filter = 'blur(5px)'; x.translate(118 - 262 * 2.25, 1740 + 158 * 2.25); x.scale(2.25, 2.25); lenganLambai(x, 1, t * .72, 1, .2); x.restore(); selesaiNoir(x, t, .76, 640, 900);
   });
   adegan('k07b_sampul', (el, t, s) => {              // khusus sampul: tangan melambai di kiri, wajah pantulan tidak tertutup
     const x = ctx(el); ambil(x, 2.1, 640, 905, () => { kamar7(x, t); cermin(x, t, { isi: () => pantul(x, t, .84, { buka: 1.1, gelap: .35 }) }); }); x.save(); x.translate(150 - 262 * 2.1, 1500 + 158 * 2.1); x.scale(2.1, 2.1); lenganLambai(x, 1, .4267, 1); x.restore(); selesaiNoir(x, t, .8, 600, 900);
