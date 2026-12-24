@@ -104,28 +104,38 @@ def ke_kata(al, geser, siapa, skala=1.0):
 
 
 # 24 Des (gaya RUMAH NENEK): percakapan direkam sekali jalan lewat Text to Dialogue, supaya tokoh saling menanggapi (nada, jeda) dan tidak terdengar ditempel.
-# Bila layanan/model menolak, kembali ke cara lama (satu panggilan per tokoh). Matikan dengan SUARA_DIALOG=0.
+# Hanya dicoba dengan model yang sama (biaya per huruf sama). Bila layanan menolak (0 kredit), kembali ke cara lama: satu panggilan per tokoh. Matikan: SUARA_DIALOG=0.
+# Begitu audio diterima TIDAK pernah direkam ulang: kata yang tak cocok dengan cap waktu diisi dari tetangganya, jadi kredit tidak terpakai dua kali.
 def dialog_sekali_jalan():
     if os.environ.get("SUARA_DIALOG", "1") == "0" or len({s for s, _ in bagian}) < 2: return None
     if any(KONF["tokoh"][s].get("efek") for s, _ in bagian) or sum(len(x) for _, x in bagian) > 1950: return None
-    baris_ = []
-    for s, x in bagian: baris_ += [(s, y) for y in x.split("\n") if y.strip()]
+    baris_ = [(s, y.strip()) for s, x in bagian for y in x.split("\n") if y.strip()]
     data = {"inputs": [{"text": y, "voice_id": voice_id(KONF["tokoh"][s])} for s, y in baris_], "model_id": model, "language_code": "id"}
-    for coba in (data, {k: v for k, v in data.items() if k != "language_code"}, {**{k: v for k, v in data.items() if k != "language_code"}, "model_id": "eleven_v3"}):
+    h = None
+    for coba in (data, {k: v for k, v in data.items() if k != "language_code"}):
         try: h = api("/v1/text-to-dialogue/with-timestamps", coba); break
-        except urllib.error.HTTPError as e: print("dialog ditolak:", coba["model_id"], e.code, e.read()[:300])
+        except urllib.error.HTTPError as e:
+            print("dialog ditolak:", e.code, e.read()[:300])
+            if e.code not in (400, 422): return None
         except urllib.error.URLError as e: print("dialog gagal:", e); return None
-    else: return None
-    seg = sorted(h.get("voice_segments") or [], key=lambda s: s.get("start_time_seconds", 0)); al = h.get("alignment") or h.get("normalized_alignment")
-    if not al or len(seg) < len(baris_): print("dialog tanpa cap waktu lengkap, pakai cara lama"); return None
-    f = Path(tempfile.mkdtemp()) / "dialog.mp3"; f.write_bytes(base64.b64decode(h["audio_base64"])); kk = []
-    for s in seg:
-        i, a_, b_ = s["dialogue_input_index"], s["character_start_index"], s["character_end_index"]
-        kk += ke_kata({q: al[q][a_:b_] for q in ("characters", "character_start_times_seconds", "character_end_times_seconds")}, 0.0, baris_[i][0])
-    harap = sum(len(re.sub(r"\[[^\]]*\]", " ", y).split()) for _, y in baris_)
-    if len(kk) != harap: print(f"jumlah kata dialog {len(kk)} != naskah {harap}, pakai cara lama"); return None
+    if not h or not h.get("audio_base64"): return None
+    (folder / "audio" / "dialog_mentah.json").write_text(json.dumps({k: v for k, v in h.items() if k != "audio_base64"}, ensure_ascii=False), encoding="utf-8")
+    f = Path(tempfile.mkdtemp()) / "dialog.mp3"; f.write_bytes(base64.b64decode(h["audio_base64"]))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-ar", "44100", "-ac", "1", "-b:a", "128k", str(keluar)], check=True)
-    print("suara: dialog sekali jalan,", coba["model_id"]); return kk
+    dengar = ke_kata(h.get("alignment") or h.get("normalized_alignment"), 0.0, "?")
+    harap = [(k, s) for s, y in baris_ for k in re.sub(r"\[[^\]]*\]", " ", y).split()]
+    pol = lambda k: re.sub(r"\W", "", k).lower()
+    import difflib
+    hasil = [None] * len(harap)
+    for a, b, n in difflib.SequenceMatcher(None, [pol(k) for k, _ in harap], [pol(d["kata"]) for d in dengar], autojunk=False).get_matching_blocks():
+        for q in range(n): hasil[a + q] = {**dengar[b + q], "kata": harap[a + q][0], "pembicara": harap[a + q][1]}
+    kosong = [q for q, d in enumerate(hasil) if d is None]
+    for q in kosong:   # isi dari tetangga
+        ki = next((hasil[r]["selesai"] for r in range(q - 1, -1, -1) if hasil[r]), 0.0)
+        ka_i = next((r for r in range(q + 1, len(hasil)) if hasil[r]), None); ka = hasil[ka_i]["mulai"] if ka_i is not None else ki + .35 * (len(hasil) - q)
+        lebar = max(.05, (ka - ki) / ((ka_i if ka_i is not None else len(hasil)) - q)); hasil[q] = {"kata": harap[q][0], "mulai": round(ki, 3), "selesai": round(ki + lebar, 3), "pembicara": harap[q][1]}
+    print(f"suara: dialog sekali jalan ({coba['model_id']}), {len(hasil)} kata, {len(kosong)} diisi dari tetangga")
+    return hasil
 
 
 tmp = Path(tempfile.mkdtemp()); daftar, kata, geser = [], [], 0.0
