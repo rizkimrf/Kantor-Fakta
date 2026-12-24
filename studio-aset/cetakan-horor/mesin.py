@@ -20,6 +20,7 @@ FPS, SR = 30, 44100
 KONF = json.loads((R / "data/suara_tokoh.json").read_text())
 ALIAS = sorted(KONF["alias"].items(), key=lambda x: -len(x[0]))
 LIN = json.loads((FOLDER / "linimasa.json").read_text())
+KERTAS = LIN.get("gaya_visual") == "kertas"   # 24 Des (gaya D dikunci): bingkai digambar studio-aset/kertas/gambar.py + <folder>/adegan.py
 tmp = Path(tempfile.mkdtemp())
 
 # ---------- 1. baris naskah -> potongan suara ----------
@@ -120,12 +121,18 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
     t = b["t1"]
 t_akhir_suara = t
 for S in LIN.get("penutup", []):
-    t += S.get("jeda", 0); ganti(t, S); S["_t"] = t; t += S["durasi"]
+    t += S.get("jeda", 0); S["_t"] = t; t += S["durasi"]
+    if not S.get("lanjut"): ganti(S["_t"], S)
 DUR = t
 NF = int(round(DUR * FPS)); DUR = NF / FPS
 for i_, s in enumerate(seg_adegan): s["b"] = seg_adegan[i_ + 1]["a"] if i_ + 1 < len(seg_adegan) else DUR + 1
 print(f"durasi {DUR:.2f} dtk · {sum(len(b['kata']) for b in baris)} kata · tempo {sum(len(b['kata']) for b in baris) / DUR:.2f} kata/dtk")
 
+if KERTAS:   # penanda lintas baris "b:<baris>:<kata>[:geser]" -> detik sejak adegan mulai
+    for s in seg_adegan:
+        for k_, v_ in list(s.get("p", {}).items()):
+            if isinstance(v_, str) and v_.startswith("b:"):
+                q = v_.split(":"); s["p"][k_] = round(baris[int(q[1])]["mulai"] + baris[int(q[1])]["kw"][int(q[2])][0] + (float(q[3]) if len(q) > 3 else 0) - s["a"], 3)
 def jangkar(J):
     """{"baris":k, "kata":i | "awal" | "akhir", "geser":dt} atau {"penutup":i} atau {"sisip":[k,i]}"""
     if "penutup" in J: return LIN["penutup"][J["penutup"]]["_t"] + J.get("geser", 0)
@@ -247,7 +254,7 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
         a = b["mulai"] + b["kw"][idx[0]][0] - .08
         akhir = b["mulai"] + b["kw"][idx[-1]][1] + .25
         if j + 1 < len(potong): akhir = min(akhir, b["mulai"] + b["kw"][potong[j + 1][0]][0] - .1)
-        CAP.append({"a": round(a, 3), "b": round(akhir, 3), "nama": NAMA[b["siapa"]], "warna": WARNA[b["siapa"]], "gaya": gaya,
+        CAP.append({"a": round(a, 3), "b": round(akhir, 3), "siapa": b["siapa"], **({"y": L["sub_y"]} if KERTAS and L.get("sub_y") else {}), "nama": NAMA[b["siapa"]], "warna": WARNA[b["siapa"]], "gaya": gaya,
                     "kata": [b["kata"][x] for x in idx], "kunci": [n for n, x in enumerate(idx) if x in kunci],
                     "w": [round(a, 3)] * len(idx) if DNA_SUB else [round(b["mulai"] + b["kw"][x][0], 3) for x in idx]})
 for c, d in zip(CAP, CAP[1:]): c["b"] = min(c["b"], d["a"] - .02)
@@ -521,6 +528,16 @@ json.dump({"durasi": DUR, "baris": [{"siapa": b["siapa"], "t0": round(b["t0"], 2
           open(FOLDER / "_kerja/linimasa_hasil.json", "w"), ensure_ascii=False, indent=1)
 if "--hitung-saja" in sys.argv:   # 14 Des: hanya hitung waktu bidikan (_kerja/linimasa_hasil.json) untuk scripts/pecah_bidikan.py
     print("hitung-saja: _kerja/linimasa_hasil.json ditulis"); sys.exit(0)
+if KERTAS:
+    ren = {"nf": NF, "dur": DUR, "seg": [{**s, "b": min(s["b"], DUR)} for s in seg_adegan], "cap": CAP, "mulut": mulut, "label": LIN.get("label", ""), "label_mulai": LIN.get("label_mulai", 12), "label_akhir": LIN.get("label_akhir", DUR - 4.2)}
+    (tmp / "rencana.json").write_text(json.dumps(ren)); shutil.copy(tmp / "rencana.json", FOLDER / "_kerja/rencana.json")
+    fr = tmp / "f"; g_ = [sys.executable, str(R / "studio-aset/kertas/gambar.py"), str(FOLDER), str(tmp / "rencana.json")]
+    if CEK: subprocess.run([*g_, str(FOLDER / "_kerja"), "--cek", *map(str, CEK)], check=True); sys.exit()
+    subprocess.run([*g_, str(fr)], check=True); assert len(list(fr.glob("f*.jpg"))) == NF, "ada bingkai yang gagal dirender"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(fr / "f%05d.jpg"), "-i", str(tmp / "mix.wav"), "-af", AF,
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", LIN.get("maxrate", "3200k"), "-bufsize", "6400k", "-r", str(FPS), "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(FOLDER / "final.mp4")], check=True)
+    shutil.rmtree(tmp, ignore_errors=True); print("selesai:", FOLDER / "final.mp4"); sys.exit()
 from playwright.sync_api import sync_playwright
 def _exe():
     """Chromium terpasang di lingkungan cloud (/opt/pw-browsers); di PC Bos pakai bawaan Playwright."""

@@ -70,13 +70,25 @@ def _dalam():
     K = Sprite(); K.lapis(kotak(-9, -9, W + 18, H + 18), kertas('#2a2622', .08, .06), ba=0, tepi=0, dalam=0); K.lapis(kotak(120, -60, 840, 2060), kertas('#1a1310', .07), by=0, ba=0, tepi=0); K.lapis(kotak(160, -60, 760, 2060), kertas(HJ, .08, .12), by=14, bl=18, dalam=.15)
     for x in (350, 540, 730): K.datar(G(5, (x, -60), (x, 2000)), kertas('#294d3c'), alpha=.85)
     r = np.random.default_rng(12); L1, L2 = [], []
-    for _ in range(46):                                         # tiap garukan = 4-5 jari sejajar, turun, tidak rata
+    for _ in range(58):                                         # tiap garukan = 4-5 jari sejajar, turun, tidak rata
         x, y, a, pj, nj = r.uniform(190, 800), r.uniform(60, 1560), r.normal(.0, .22), r.uniform(120, 330), r.integers(4, 6)
-        for j in range(nj): xx = x + j * r.uniform(20, 27); q = pj * r.uniform(.7, 1.1); (L1 if r.random() < .75 else L2).append(G(r.uniform(4, 8.5), (xx, y + r.uniform(-14, 14)), (xx + a * q * .4, y + q * .4, xx + a * q * .7 + r.uniform(-9, 9), y + q * .7, xx + a * q, y + q)))
-    bts = topeng(kotak(168, -60, 744, 2060), 1); K.lapis(banyak(*L1), kertas('#a98960', .1, .1), by=-3, bl=2, ba=.6, tepi=.25, dalam=0, kasar=1.6, potong=bts); K.lapis(banyak(*L2), kertas('#c9b088', .1, .1), by=-3, bl=2, ba=.6, tepi=.25, dalam=0, kasar=1.6, potong=bts); o = dict(bg_dalam=opak(K))
+        for j in range(nj): xx = x + j * r.uniform(20, 27); q = pj * r.uniform(.7, 1.1); (L1 if r.random() < .75 else L2).append(G(r.uniform(2.6, 5.6), (xx, y + r.uniform(-14, 14)), (xx + a * q * .4, y + q * .4, xx + a * q * .7 + r.uniform(-9, 9), y + q * .7, xx + a * q, y + q)))
+    bts = topeng(kotak(168, -60, 744, 2060), 1); geser = lambda c: c.translate(-3.2, -2.4)
+    for L, w_ in ((L1, '#a78c66'), (L2, '#bfa67f')):           # alur ukiran: bayangan gelap di kiri atas, kayu terang di dalam
+        K.datar((lambda c, L=L: (c.save(), geser(c), [q(c) for q in L], c.restore())), kertas('#1c3529', .08), kasar=1.6); K.datar(banyak(*L), kertas(w_, .12, .1), kasar=1.6)
+    o = dict(bg_dalam=opak(K))
     K = Sprite(); K.lapis(kotak(-60, 60, 1200, 1900), kertas('#3a2b20', .08, .1), by=0, ba=0, tepi=0, dalam=0)
     for i in range(9): y = 60 + i * 120 + i * i * 9; K.lapis(poli((-80, y), (1160, y - 10), (1160, y + 118 + i * 18), (-80, y + 128 + i * 18)), kertas(KAYU[i % 4], .08, .17), by=6, bl=6, ba=.5, tepi=.12, dalam=.12)
     o['lantai_dalam'] = K.jadi((540, 60)); return o
+@sprite('dinding_gelap', 'daun', 'luar_pintu')
+def _dobrak():
+    o = {}; K = Sprite(); K.lapis(lambda c: (c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD), c.rectangle(-60, -60, W + 120, H + 120), c.rectangle(262, 330, 556, 1190), c.fill()), kertas('#1b1815', .08, .08), by=0, ba=0, tepi=.15, dalam=0); K.lapis(lambda c: (c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD), c.rectangle(226, 296, 628, 1240), c.rectangle(262, 330, 556, 1190), c.fill()), kertas('#241812', .08, .1), by=12, bl=14, ba=.6, tepi=.3, dalam=0); o['dinding_gelap'] = K.jadi((540, 960))
+    K = Sprite(); K.lapis(kotak(262, 330, 556, 1190), kertas(HJ, .08, .12), by=6, bl=8, dalam=.2); [K.datar(G(5, (x, 336), (x, 1514)), kertas('#294d3c'), alpha=.85) for x in (400, 540, 680)]; r = np.random.default_rng(4); L = []
+    for _ in range(26):
+        x, y, a = r.uniform(290, 700), r.uniform(380, 1250), r.normal(0, .2)
+        for j in range(4): pj = r.uniform(90, 230); L.append(G(r.uniform(3, 5.5), (x + j * 23, y), (x + j * 23 + a * pj, y + pj)))
+    K.datar(banyak(*L), kertas('#a78c66', .1), kasar=1.5); o['daun'] = K.jadi((262, 960))
+    K = Sprite(); K.lapis(kotak(240, 300, 610, 1240), kertas('#6b7564', .07, .06), ba=0, tepi=0, dalam=.1); [K.datar(G(4, (x, 300), (x, 1540)), kertas('#4d5649'), alpha=.8) for x in (330, 420, 510, 600, 690, 780)]; o['luar_pintu'] = K.jadi((540, 960)); return o
 # ---------------- dinding foto keluarga
 def _foto(daftar, w=300, h=372, skala=.44, dagu=(540, 1090)):
     K = Sprite(); x0, y0 = 540 - w / 2, 960 - h / 2; K.lapis(kotak(x0 - 34, y0 - 34, w + 68, h + 68), kertas('#4b2f1f', .07, .14), by=12, bl=14); K.lapis(kotak(x0 - 12, y0 - 12, w + 24, h + 24), kertas('#d8cdb2', .05), by=3, bl=4, ba=.5); K.datar(kotak(x0, y0, w, h), kertas('#8c7a5c', .06), kasar=1); ms = topeng(kotak(x0, y0, w, h), 1)
@@ -121,10 +133,20 @@ def _radio():
     K = Sprite(); K.lapis(kotak(764, 1236, 296, 238, 22), kertas('#7b5230', .08, .14), by=14, bl=16); K.lapis(kotak(782, 1254, 150, 200, 10), kertas('#c8b084', .06, .05), by=3, bl=4, ba=.5)
     for i in range(8): K.datar(G(4, (792, 1274 + i * 23), (922, 1274 + i * 23)), kertas('#6e4b2c'), alpha=.85)
     K.lapis(E(994, 1306, 40, 40), kertas('#efdca0', .04), by=4, bl=5, ba=.5, tepi=.5); K.datar(G(5, (994, 1306), (1016, 1282)), kertas('#8a2f2a')); K.lapis(E(972, 1414, 20, 20), kertas('#2b2019'), by=4, bl=4); K.lapis(E(1022, 1414, 20, 20), kertas('#2b2019'), by=4, bl=4); o['radio'] = K.jadi((912, 1474)); return o
-def panggung_radio(isi, u, buka=1.0, tutup=0.0, t=0, gantung=None):
-    """isi = bingkai cerita (H,W,3) yang sudah jadi; u 0..1 = kamera mundur dari panggung penuh layar ke meja radio; tutup = tirai menutup"""
-    x, y, w, h = PANG; z = math.exp(campur(math.log(W / w), 0, eio(u))); cx, cy = campur(x + w / 2, 540, eio(u)), campur(y + h / 2, 960, eio(u)); cam = (z, cx, cy, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['bg_radio'], cam=cam)
-    b = dict(im=np.dstack([isi, np.full((H, W), 255, np.uint8)]), x=0, y=0, p=(0, 0)); tempel(im, b, cam=(z * w / W, W / 2 - (x + w / 2 - cx) * W / w, H / 2 - (y + h / 2 - cy) * W / w, 540, 960))
-    if tutup > 0:
-        for q in ('tirai_ki', 'tirai_ka'): tempel(im, S[q], sx=.12 + .90 * eio(tutup), sy=1, cam=cam)
-    tempel(im, S['panggung'], cam=cam); tempel(im, S['mik'], rot=.004 * halus(t, 1.1), cam=cam); tempel(im, S['radio'], cam=cam); return im, cam
+def panggung_radio(isi, u, t=0, tutup=0.0, intip=0.0, redup=.92):
+    """isi = bingkai cerita yang SUDAH jadi (H,W,3 uint8). u 0..1 = kamera mundur dari panggung sepenuh layar ke meja radio; tutup = tirai; intip = jari pucat di celah tirai"""
+    x, y, w, h = PANG; e = eio(u); z = math.exp(campur(math.log(W / w), 0, e)); cx, cy = campur(x + w / 2, 540, e), campur(y + h / 2, 960, e); cam = (z, cx, cy, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['bg_radio'], cam=cam); tk = 'tk'
+    def depan(d):
+        tr = lambda q: tempel(d, S[q], sx=.10 + .93 * eio(tutup), sy=1, cam=cam) if tutup > 0 else None
+        tr('tirai_ka')
+        if intip > 0: tangan(d, cam, tk, (x + w * .5 - 176 + 30 * eio(intip), y + h * .56), .80, 1.45, 1.0, [.30, .25, .25, .30, 0], t, cermin=-1, jari=(0, 1, 2, 3), alpha=min(1, intip * 3), telapak=False)
+        tr('tirai_ki'); tempel(d, S['panggung'], cam=cam); tempel(d, S['mik'], rot=.004 * halus(t, 1.1), cam=cam); tempel(d, S['radio'], cam=cam)
+    depan(im); lx, ly = layar(cam, 540, 830); ax, ay = layar(cam, 852, 210); rx, ry = layar(cam, 994, 1306); g = cahaya(im, t, [(lx, ly, 620 * z, 1.05 * lampu(t), HANGAT), (ax, ay, 260 * z, .55, (.35, .5, 1.2)), (rx, ry, 170 * z, .5 * lampu(t, 3), HANGAT)], biru=.85, jenuh=.62)
+    M = np.float32([[z * w / W, 0, 540 + (x - cx) * z], [0, z * h / H, 960 + (y - cy) * z]]); q = cv2.warpAffine(isi, M, (W, H), flags=cv2.INTER_AREA if z * w / W < .7 else cv2.INTER_LINEAR); v = cv2.warpAffine(np.full((H, W, 3), 255, np.uint8), M, (W, H)); hitam = im * 0; tempel_hitam(v, depan)
+    q = cv2.convertScaleAbs(q, alpha=campur(1, redup, e)); return cv2.add(cv2.multiply(g, 255 - v, scale=1 / 255), cv2.multiply(q, v, scale=1 / 255))
+def tempel_hitam(v, gambar):                                    # benda di depan panggung melubangi topeng
+    global tempel; asli = tempel; import pemeran
+    def hitam(dst, sp, **k): s2 = sp.setdefault('_k', dict(im=np.dstack([np.zeros_like(sp['im'][:, :, :3]), sp['im'][:, :, 3]]), x=sp['x'], y=sp['y'], p=sp['p'])); asli(dst, s2, **k)
+    tempel = pemeran.tempel = hitam
+    try: gambar(v)
+    finally: tempel = pemeran.tempel = asli

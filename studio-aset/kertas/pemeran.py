@@ -60,7 +60,7 @@ def _rara():
 def rara(im, cam, xy=(642, 1080), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, alis=0, tutup=0.0, senyum=False, badan=True):
     c = di(cam, (642, 1080), xy, s); f = 1 + .007 * math.sin(t * 2.2 + 1)
     if badan: tempel(im, S['r_badan'], sx=1, sy=f, cam=c)
-    r = rot - .012 + .013 * halus(t, 1.3); dy = -(f - 1) * 330 - 5 * m; k = dict(rot=r, dy=dy, cam=c, p=(642, 1080)); tempel(im, S['r_rambut'], **{**k, 'rot': r * .8 + .006 * halus(t, 1.7, 5)}); tempel(im, S['r_wajah'], **k); b = max(kedip(t, 0, 2.9), tutup)
+    r = rot - .012 + .013 * halus(t, 1.3); dy = -(f - 1) * 330 - 5 * m; k = dict(rot=r, dy=dy, cam=c, p=(642, 1080)); tempel(im, S['r_rambut'], **{**k, 'rot': r * .8 + .006 * halus(t, 1.7, 5)}); tempel(im, S['r_wajah'], **k); b = max(kedip(t + .9, 0, 2.9), tutup)
     for q, cx in (('r_pki', 566), ('r_pka', 718)): ox, oy = _puter((642, 1080), (cx, 874), r); tempel(im, S[q], dx=ox + max(-32, min(32, lirik[0])) + 2 * halus(t, .8, 7), dy=oy + dy + max(-30, min(32, lirik[1])), cam=c)
     if b > .02:
         for q, cx in (('r_kki', 566), ('r_kka', 718)): ox, oy = _puter((642, 1080), (cx, 812), r); tempel(im, S[q], rot=r, dx=ox, dy=oy + dy, sx=1, sy=b, cam=c)
@@ -155,16 +155,16 @@ def _t_nenek(): return _tangan('tn', KN, '#7d5440', '#d3ab8a', .74, .94)
 def _t_rara(): return _tangan('tr', KR, '#96684a', '#e2a898', .66, .92)
 @sprite(*_nm('tp'))
 def _t_pria(): return _tangan('tp', '#a87955', '#7d5440', '#d0a786', .82, 1.08)
-def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False):
+def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True):
     """xy = letak pergelangan; rot 0 = jari ke atas; tekuk 0..1 = jari menekuk (bisa daftar 5 angka)"""
     z, cx, cy, ox, oy = di(cam, (540, 1200), xy, s); c = (z, cx, cy, ox, oy); u = ukur or {'tk': 1.0, 'tn': .74, 'tr': .66, 'tp': .82}[n]; lb = {'tk': .92, 'tn': .94, 'tr': .92, 'tp': 1.08}[n]; tk = tekuk if hasattr(tekuk, '__len__') else [tekuk] * 5; P0 = (540, 1200)
     def pas(sp, sudut, titik, sy=1.0):                            # putar anak di sekitar titiknya, lalu ikut putaran tangan (cermin = tangan kiri)
         q = (P0[0] + cermin * (titik[0] - P0[0]), titik[1]); ex, ey = _puter(P0, q, rot); tempel(im, sp, dx=ex + q[0] - titik[0], dy=ey, rot=rot + cermin * sudut, sx=cermin, sy=sy, p=titik, cam=c, alpha=alpha); return
     J = JARI + ((-104, 1100, -.95, 176, 31),); urut = [4] + [0, 3, 1, 2]
-    if not balik: pas(S[n + '_telapak'], 0, P0)
+    if telapak and not balik: pas(S[n + '_telapak'], 0, P0)
     for i in urut:
         if i not in jari: continue
         dx, y0, sd, pj, _ = J[i]; a = sd * sebar + .03 * gerak * halus(t, 1.9 + .2 * i, i) - (0 if i == 4 else tk[i] * .12 * (1 if dx > 0 else -1)); b0 = (540 + dx * lb, y0 + 10); pj *= u; ln = pj * .52 + 10; pas(S[f'{n}_a{i}'], a, b0, 1 - .28 * tk[i])
         ln *= 1 - .28 * tk[i]; jx, jy = b0[0] + math.sin(a) * ln, b0[1] - math.cos(a) * ln; ym = y0 - pj * .52; q = (P0[0] + cermin * (jx - P0[0]), jy); ex, ey = _puter(P0, q, rot); a2 = a + (.55 if i == 4 else .12 + .5 * tk[i]) * (.5 if dx < 0 else -.5) + .04 * gerak * halus(t, 2.3 + .3 * i, i + 4)
         tempel(im, S[f'{n}_b{i}'], dx=ex + q[0] - b0[0], dy=ey + jy - ym, rot=rot + cermin * a2, sx=cermin, sy=1 - .45 * tk[i], p=(b0[0], ym), cam=c, alpha=alpha)
-    if balik: pas(S[n + '_telapak'], 0, P0)
+    if telapak and balik: pas(S[n + '_telapak'], 0, P0)

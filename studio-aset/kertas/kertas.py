@@ -150,8 +150,11 @@ def pegas(u, f=3.2, d=5.0): return 0 if u <= 0 else 1 - math.exp(-d * u) * math.
 def halus(t, f, seed=0): return math.sin(t * f + seed * 1.7) * .6 + math.sin(t * f * .53 + seed * 2.9) * .4
 def kedip(t, seed=0, p=3.7, d=.22): u = (t + seed * 1.3) % p; return math.sin(min(1, u / d) * math.pi) ** 2 if u < d else 0.0
 campur = lambda a, b, u: a + (b - a) * u
-def kamera(*kunci):
-    """kamera berkunci: (t, z, x, y) ... -> fungsi(t) halus, plus napas tangan sangat pelan"""
+def jaga(cam, batas=(0, 0, W, H)):
+    """geser kamera supaya tepi dunia tidak pernah kelihatan (tanpa pinggiran hitam)"""
+    z, x, y, ox, oy = cam; z = max(z, W / (batas[2] - batas[0] - 16)); a, b = W / 2 / z + 8, H / 2 / z + 8; return (z, min(max(x, batas[0] + a), batas[2] - a), min(max(y, batas[1] + b), batas[3] - b), ox, oy)
+def kamera(*kunci, batas=(0, 0, W, H)):
+    """kamera berkunci: (t, z, x, y) ... -> fungsi(t) halus, plus napas tangan sangat pelan, selalu di dalam batas dunia"""
     def f(t):
         k = kunci
         if t <= k[0][0]: q = k[0][1:]
@@ -159,7 +162,7 @@ def kamera(*kunci):
         else:
             for a, b in zip(k, k[1:]):
                 if a[0] <= t <= b[0]: u = eio((t - a[0]) / max(1e-6, b[0] - a[0])); q = [math.exp(campur(math.log(a[1]), math.log(b[1]), u)), campur(a[2], b[2], u), campur(a[3], b[3], u)]; break
-        z, x, y = q; return (z * (1 + .0025 * halus(t, 1.0)), x + 2.2 * halus(t, .7, 3), y + 2.2 * halus(t, .8, 5), W / 2, H / 2)
+        z, x, y = q; return jaga((z * (1 + .0025 * halus(t, 1.0)), x + 2.2 * halus(t, .7, 3), y + 2.2 * halus(t, .8, 5), W / 2, H / 2), batas)
     return f
 # ---- cahaya & warna akhir ----
 VIN = np.clip(1.12 - .42 * (((XX - 540) / 760) ** 2 + ((YY - 900) / 1250) ** 2), .35, 1.05).astype(np.float32)
