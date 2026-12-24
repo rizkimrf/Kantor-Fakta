@@ -15,3 +15,4 @@
 - Chat belum tersambung ke laptop. Bagian Windows (`MULAI.bat`) belum pernah dijalankan; bagian Ubuntu lulus di lingkungan bersih (Python 3.12, gambar identik).
 - Hati-hati: `/tmp/kertas_cache` bisa menyimpan sprite dari kode lama (kunci hanya memuat isi fungsi pembuat, bukan fungsi bantu). Kosongkan sebelum render akhir.
 - Brand kit gaya kertas: `aset/brand-kertas/`, dibuat `alat/buat_brand_kertas.py`. Menunggu pendapat Bos; kit lama `aset/brand-rk/` belum dihapus.
+- **HASIL UJI LAPTOP 24 Des 23.05: LOLOS.** K07 di laptop Bos: 14/14 gambar sama, 1080x1920 60 fps, suara ada, 9 menit 17 detik (7 pekerja, pakai baterai; cloud 22 menit). `MULAI.bat` jalan di Windows 11 setelah WSL diperbaiki. Ubuntu-24.04 sudah terpasang, mesin di `/opt/radio-kentongan`. Tahap 2 (katalog adegan + program laptop + 16:9) menunggu persetujuan Bos; sebaiknya setelah kuota reset Jum 25 Des 13.00.
