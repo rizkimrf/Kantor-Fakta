@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 aw,out,*pil=sys.argv[1:]
-js=Path('studio-aset/cetakan-horor/noir.js').read_text()
+js=''.join(Path('studio-aset/cetakan-horor/'+f).read_text()+'\n' for f in ('noir.js','rumah.js') if Path('studio-aset/cetakan-horor/'+f).exists())
 nama=[n for n in re.findall(r"adegan\('([^']+)'",js) if n.startswith(aw)]
 dft=[(n,l,{}) for n in nama for l in (1.3,)]
 if pil: dft=[(q[0],float(q[1]) if len(q)>1 else 1.3,{a.split('=')[0]:float(a.split('=')[1]) for a in (q[2].split(',') if len(q)>2 else [])}) for q in (p.split('@') for p in pil)]   # adegan@detik@param=nilai,param=nilai
