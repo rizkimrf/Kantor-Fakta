@@ -8,3 +8,10 @@
 - **Malam ini:** K06 20.30, K07 21.30 (kartu lengkap di Kantor Visual, `kantor/status` versi 183; berkas mutu penuh dikirim di chat). Serial siaran II 6/9–9/9 DIHAPUS dari Kantor (Bos 20.08).
 - **Ruang aset Kantor Visual 92% penuh** (990 MB dari 1.074 MB; sisa ±4 video). Sebelum mengunggah lebih banyak: minta izin Bos menghapus aset video lama yang sudah tayang / versi yang diganti (penghapusan permanen, wajib izin). Yang jelas tidak dipakai: ab08bdd3, 91372eda, ffc67443, b19120b4 (K06 versi antara), 7999dd02, f196eea7, 1c4bf790, 574f9813 (K06/K07 siluet).
 - Evaluasi 25 Des malam: nilai K04 di 48 jam; 26 Des malam: K06 & K07 di 48 jam. Bandingkan bocornya penonton di detik 10–21 (K06) dengan K07 (perkenalan baru di 16,5).
+
+## Rencana laptop (chat Bos 21.15–22.05)
+- Tujuan Bos: hemat token. Claude hanya cerita, naskah, daftar adegan; laptop (Ryzen 7 7735HS, 16 GB, tanpa NVIDIA) mengerjakan suara, gambar, render Short & long. Gaya tetap mesin kertas, BUKAN Blender/Remotion.
+- Tahap: (1) uji K07 di laptop dengan `alat/laptop/` (zip dikirim di chat), (2) kalau lolos: katalog adegan + program laptop + 16:9. Produksi tetap di cloud sampai uji lolos. Tahap 2 belum disetujui Bos.
+- Chat belum tersambung ke laptop. Bagian Windows (`MULAI.bat`) belum pernah dijalankan; bagian Ubuntu lulus di lingkungan bersih (Python 3.12, gambar identik).
+- Hati-hati: `/tmp/kertas_cache` bisa menyimpan sprite dari kode lama (kunci hanya memuat isi fungsi pembuat, bukan fungsi bantu). Kosongkan sebelum render akhir.
+- Brand kit gaya kertas: `aset/brand-kertas/`, dibuat `alat/buat_brand_kertas.py`. Menunggu pendapat Bos; kit lama `aset/brand-rk/` belum dihapus.
