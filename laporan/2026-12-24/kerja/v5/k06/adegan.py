@@ -3,8 +3,8 @@ from panggung import *
 BB = (0, 0, W, 2300)
 NEN, RAR = (372, 752), (664, 826)
 def jepit(im, cam, xy, s, rot, buka): [tempel(im, S[k], dx=xy[0] - 420, dy=xy[1] - 970, sx=s, rot=rot + r * buka, cam=cam) for k, r in (('g_bawah', .12), ('g_atas', -.12))]
-def tangan_kolong(im, cam, u, x=606, y=1384, s=.44, rot=math.pi + .08, garuk=0.0, tk=None):
-    k = tk or [.10 + (.22 + .4 * garuk) * max(0, math.sin(u * (2.3 + 5 * garuk) - i * .65)) ** 3 for i in range(4)] + [.1]; tangan(im, cam, 'tk', (x + 3 * halus(u, .7), y + 4 * halus(u, .6, 3)), s, rot + .02 * halus(u, .5), .95, k, u)
+def tangan_kolong(im, cam, u, x=606, y=1384, s=.44, rot=math.pi + .08, garuk=0.0, tk=None, potong=None):
+    k = tk or [.10 + (.22 + .4 * garuk) * max(0, math.sin(u * (2.3 + 5 * garuk) - i * .65)) ** 3 for i in range(4)] + [.1]; tangan(im, cam, 'tk', (x + 3 * halus(u, .7), y + 4 * halus(u, .6, 3)), s, rot + .02 * halus(u, .5), .95, k, u, potong=potong)
 # 1. dua orang duduk di dipan; tangan dari kolong menunggu sejak bingkai pertama
 def kamar(u, T, p, M):
     a, b, c, k0, k1 = (p[q] for q in ('nenek', 'rara', 'patah', 'kuku', 'boleh'))
@@ -108,6 +108,6 @@ def radio(u, T, p, M):
     cam = kamera((0, 1.10, 540, 950), (T, 1.0, 540, 960))(u); isi = _pagi(_makan_isi(u + 3, dict(nenek=-9, tikus=-9), M, cam=cam), u, cam); KAM.clear(); return panggung_radio(isi, (u - .25) / 1.35, u, tutup=max(0, (u - T + 1.80) / .8), intip=max(0, (u - T + 1.02) / .4))
 ADEGAN = dict(kamar=kamar, foto=foto, kolong=kolong, lorong=lorong, dobrak=dobrak, garukan=garukan, potong=potong, fotopagi=fotopagi, lorongpagi=lorongpagi, makan=makan, kunci=kunci, radio=radio)
 def sampul():
-    cam = jaga((1.42, 540, 1050, 540, 960), BB); im = kamar_dipan(cam); tangan_kolong(im, cam, .9, x=560, y=1230, s=.62, tk=[.05, 0, .05, .1, .1]); redam_kolong(im, cam); tempel(im, S['dipan'], cam=cam); orang(im, cam, 'n', NEN, .62, .9, kiri=(-146, 332), kanan=(30, 178), kaki='duduk', kepala=dict(lirik=(14, 20), melotot=.6, melek=True)); h = orang(im, cam, 'r', RAR, .60, .9, kiri=(-150, 214), kanan=(104, 196), kaki=.92, kepala=dict(lirik=(-10, 26), m=.35, alis=1.0)); jepit(im, cam, (h['kanan'][0] - 14, h['kanan'][1] + 16), .34, -2.5, 1)
-    return cahaya(im, .9, [(*layar(cam, 905, 610), 1200, 1.42, HANGAT), (*layar(cam, 560, 1380), 460, .70, DINGIN)], biru=.86, jenuh=.72, terang=1.10, vin=.8)
-SAMPUL = dict(teks=('DIA MINTA', 'DIPOTONG KUKU'), y=1236)
+    cam = jaga((1.42, 545, 1105, 540, 960), BB); im = kamar_dipan(cam); tangan_kolong(im, cam, .9, x=566, y=1372, s=.60, tk=[.05, 0, .05, .1, .1], potong=1590); redam_kolong(im, cam, 1240, 1384); tempel(im, S['dipan'], cam=cam); orang(im, cam, 'n', (366, 752), .62, .9, kiri=(-118, 372), kanan=(34, 184), kaki='duduk', kepala=dict(lirik=(14, 22), melotot=.6, melek=True)); h = orang(im, cam, 'r', (672, 826), .60, .9, kiri=(-104, 268), kanan=(70, 188), kaki=.92, kepala=dict(lirik=(-10, 28), m=.4, alis=1.1)); jepit(im, cam, (h['kanan'][0] - 14, h['kanan'][1] + 16), .34, -2.5, 1)
+    return cahaya(im, .9, [(*layar(cam, 905, 610), 1200, 1.42, HANGAT), (*layar(cam, 580, 1470), 480, .80, DINGIN)], biru=.86, jenuh=.72, terang=1.10, vin=.8)
+SAMPUL = dict(teks=('DIA MINTA', 'DIPOTONG KUKU'), y=1096)

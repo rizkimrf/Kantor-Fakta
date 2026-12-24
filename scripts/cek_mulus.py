@@ -65,6 +65,7 @@ for g in grup:
 # frame "tersendat": di tengah gerakan, satu frame hampir tidak berubah lalu gerak lanjut (frame dobel / animasi patah)
 for k in range(2, len(d) - 2):
     kiri, kanan = max(d[k - 2], d[k - 1]), max(d[k + 1], d[k + 2])
+    if max(d[k + 1:k + 5]) > 8 or max(d[max(0, k - 4):k]) > 8: continue        # 24 Des: tepat sebelum/sesudah peralihan adegan (sobekan kertas) gerak memang mereda, bukan tersendat
     if min(kiri, kanan) > 1.2 and d[k] < 0.35 * min(kiri, kanan):
         masalah.append(f"gerak tersendat (frame dobel) di {k / fps:.2f} dtk")
 # gerak berbalik arah tiba-tiba (mis. membesar lalu mengecil = efek pantul) terdeteksi sebagai dua lonjakan beruntun

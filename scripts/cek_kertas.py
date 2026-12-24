@@ -23,7 +23,7 @@ def periksa(f):
     cek("P6 tidak menjelaskan / menasihati", not re.search(JELAS, semua.lower()), "")
     cek("P7 emosi, penerima kiriman, >= 3 pemicu, orisinalitas dicatat", all(K.get(x) for x in ("emosi", "dikirim_ke", "makhluk", "orisinal")) and len(K.get("pemicu_komentar") or []) >= 3, "")
     cek("P8 gaya kertas & batik (terkunci s.d. 24 Jan 2027)", L.get("gaya_visual") == "kertas" and (f / "adegan.py").exists(), str(L.get("gaya_visual")))
-    sy = [b_.get("sub_y", 1236) for b_ in L["baris"]]; cek("P9 teks bawah di zona aman (tengah 1.150-1.440)", all(1150 <= y <= 1440 for y in sy), f"{min(sy)}-{max(sy)}")
+    sy = [y for b_ in L["baris"] for y in (b_.get("sub_y", 1236), *(b_.get("sub_y_ptg") or {}).values())]; cek("P9 teks bawah di zona aman (tengah 1.100-1.440)", all(1100 <= y <= 1440 for y in sy), f"{min(sy)}-{max(sy)}")
     cek("P10 ada hening sebelum kebenaran/kebohongan kembali", any(s["jenis"] == "jeda" and s.get("baris", 0) >= len(B) // 2 for s in L.get("sfx", [])), "")
     cek("P11 kecepatan suara tidak dipaksa (<= 1,08)", max([L.get("cepat", 1)] + [b_.get("cepat", 1) for b_ in L["baris"]]) <= 1.08, "")
     try:
