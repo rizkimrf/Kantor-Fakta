@@ -19,7 +19,7 @@ L["k05"] = {**umum(5, "YOGYAKARTA", "IBU TIDUR|*DI SEBELAHKU*", 53, {"adegan": "
   B("k05_bayu", "dorong", .4, [P(6, "k05b_dinding", sub_y=260)], sub_y=200),
   B("k05_tutup", "dorong", .5, [P(3, "k05b_mata", sub_y=260)], sub_y=200),
   B("k05_kursi", "diam", .6, p={"mulai": .02}, potong=[P(1, "k05b_langkah", p={"lompat": .9}), P(3, "k05b_kaki", sub_y=265)]),
-  B("k05b_kaki", "diam", .7, [P(1, "k05d_lega", "dorong", sub_y=200), P(3, "k05b_kaki", p={"tiba": 3, "cengkeram": .45}, sub_y=265)], lanjut=True, sub_y=265),
+  B("k05b_kaki", "diam", .7, [P(1, "k05d_lega", "dorong", sub_y=200), P(3, "k05b_kaki", p={"tiba": 3, "cengkeram": .45}, sub_y=265)], lanjut=True, sub_y=265, jeda=.6),
   B("k05_pintu", "dorong", .7, [P(3, "k05_sendiri", "tajam", sub_y=200), P(7, "k05b_dengar", sub_y=265)]),
   B("k05b_menjawab", "diam", .8, p={"bicara": "k:5", "lama": .9}, sub_y=265),
   B("k05b_sepi", "dorong", .85, sub_y=200),
