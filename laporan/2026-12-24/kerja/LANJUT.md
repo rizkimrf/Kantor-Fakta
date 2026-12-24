@@ -16,3 +16,10 @@
 - Hati-hati: `/tmp/kertas_cache` bisa menyimpan sprite dari kode lama (kunci hanya memuat isi fungsi pembuat, bukan fungsi bantu). Kosongkan sebelum render akhir.
 - Brand kit gaya kertas: `aset/brand-kertas/`, dibuat `alat/buat_brand_kertas.py`. Menunggu pendapat Bos; kit lama `aset/brand-rk/` belum dihapus.
 - **HASIL UJI LAPTOP 24 Des 23.05: LOLOS.** K07 di laptop Bos: 14/14 gambar sama, 1080x1920 60 fps, suara ada, 9 menit 17 detik (7 pekerja, pakai baterai; cloud 22 menit). `MULAI.bat` jalan di Windows 11 setelah WSL diperbaiki. Ubuntu-24.04 sudah terpasang, mesin di `/opt/radio-kentongan`. Tahap 2 (katalog adegan + program laptop + 16:9) menunggu persetujuan Bos; sebaiknya setelah kuota reset Jum 25 Des 13.00.
+
+## Alur laptop yang diminta Bos (24 Des 23.18) — SUDAH DIBUAT & DIUJI di cloud
+- `D:\Radio Kentongan\` = ANTREAN.bat, ARSIP.bat, CERITA, HASIL, ARSIP, MESIN. Program: `alat/laptop/antrean/`. Pemasangan pertama: `python alat/laptop/bungkus_cerita.py "Radio Kentongan.zip" --lengkap ...`; cerita baru: tanpa `--lengkap` (zip berisi folder CERITA saja).
+- Tiap cerita membawa mesinnya sendiri (`bahan.tgz`) + suara jadi; laptop tidak perlu kunci ElevenLabs dan tidak perlu internet. Cerita baru: suara dibuat sesi cloud yang punya kunci, lalu dibungkus.
+- Alur Bos: ganti CERITA -> ANTREAN.bat (bisa dilanjutkan setelah mati) -> tonton -> unggah ke Google Drive -> ARSIP.bat -> hapus HASIL -> ganti CERITA.
+- Bos menyebut arsip untuk "kompilasi" video long. Keputusan 14 Des: video panjang memakai cerita BERBEDA dari Shorts. Belum ditanyakan mana yang berlaku.
+- Folder Google Drive Bos: 1SBvKS7NYZ8zgZ5jEyXQ7ZIach0vWq_9z, belum bisa dibuka dari sambungan Drive ini (24 Des 23.30).

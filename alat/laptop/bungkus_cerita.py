@@ -1,0 +1,27 @@
+"""Bungkus cerita untuk laptop Bos.
+python alat/laptop/bungkus_cerita.py <keluaran.zip> [--lengkap] "K06 Potong Kuku Malam=laporan/.../k06" ...
+Tiap cerita membawa salinan mesinnya sendiri (bahan.tgz), jadi arsip lama tetap bisa dirender ulang. --lengkap = sertakan ANTREAN.bat, ARSIP.bat, MESIN (pemasangan pertama)."""
+import sys, json, hashlib, re, shutil, tarfile, tempfile, zipfile
+from pathlib import Path
+R = Path(__file__).resolve().parents[2]; S = Path(__file__).resolve().parent / 'antrean'; luar = Path(sys.argv[1]).resolve(); LENGKAP = '--lengkap' in sys.argv; daftar = [q.split('=', 1) for q in sys.argv[2:] if '=' in q]
+MESIN = [R / 'data/suara_tokoh.json', R / 'scripts/suasana.py', R / 'studio-aset/tokoh-kentongan.js', R / 'studio-aset/tokoh-kentongan-alt.js', *sorted((R / 'aset/font').glob('*')), *sorted((R / 'studio-aset/kertas').glob('*.py')), *[R / 'studio-aset/cetakan-horor' / n for n in ('mesin.py', 'cetakan.html', 'noir.js', 'rumah.js')]]
+def polos(t): t.uid = t.gid = 0; t.uname = t.gname = ''; t.mtime = 0; return t
+with tempfile.TemporaryDirectory() as t:
+    A = Path(t) / 'Radio Kentongan' if LENGKAP else Path(t); C = A / 'CERITA'; C.mkdir(parents=True)
+    if LENGKAP: shutil.copytree(S, A, dirs_exist_ok=True, ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan')); [(A / n).mkdir(exist_ok=True) for n in ('HASIL', 'ARSIP')]
+    for judul, f in daftar:
+        assert re.fullmatch(r'[A-Za-z0-9 ._-]+', judul), 'judul folder hanya huruf, angka, spasi, titik, garis'; F = (R / f).resolve(); D = C / judul; D.mkdir()
+        ren = json.loads((F / '_kerja/rencana.json').read_text()); berkas = [F / n for n in ('adegan.py', 'linimasa.json', 'naskah.json', 'naskah_suara.txt', 'status.json', 'unggah.json', 'audio/narasi.mp3', 'audio/waktu_kata.json') if (F / n).exists()]
+        assert (F / 'audio/narasi.mp3').exists(), f'{judul}: suara belum ada'
+        with tarfile.open(D / 'bahan.tgz', 'w:gz') as z: [z.add(p, 'kantor/' + str(p.relative_to(R)), filter=polos) for p in MESIN]; [z.add(p, 'cerita/' + str(p.relative_to(F)), filter=polos) for p in berkas]
+        json.dump(dict(judul=judul, sidik=hashlib.sha256((D / 'bahan.tgz').read_bytes()).hexdigest(), durasi=ren['dur'], fps=ren['fps'], bingkai=ren['nf'], ukuran=[1080, 1920]), open(D / 'keterangan.json', 'w'), indent=1)
+        u = json.loads((F / 'unggah.json').read_text()) if (F / 'unggah.json').exists() else {}; cap = ''
+        for nm in ('youtube', 'tiktok', 'instagram', 'facebook'):
+            q = u.get(nm)
+            if isinstance(q, dict): cap += f'== {nm.upper()} ==\r\n' + '\r\n'.join(str(q[k]).replace('\n', '\r\n') for k in ('judul', 'deskripsi', 'caption', 'teks') if q.get(k)) + '\r\n\r\n'
+            elif q: cap += f'== {nm.upper()} ==\r\n' + str(q).replace('\n', '\r\n') + '\r\n\r\n'
+        (D / 'caption.txt').write_text(cap, encoding='utf-8', newline='')
+    luar.unlink(missing_ok=True)
+    with zipfile.ZipFile(luar, 'w', zipfile.ZIP_DEFLATED) as z:
+        for p in sorted(Path(t).rglob('*')): z.write(p, p.relative_to(t))
+print(luar, luar.stat().st_size)

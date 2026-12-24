@@ -8,7 +8,7 @@ Pemakaian: python studio-aset/cetakan-horor/mesin.py antrean/<folder> [--cek 3.0
 Standar Bos 6 Des: tanpa bingkai hitam (kamera lebih besar dari layar), tanpa glitch/patah (goyang frekuensi rendah,
 transisi 0,3 dtk ber-easing, statis halus), subtitle per tokoh berwarna, close-up benda saat disebut, SFX tegang benar-benar mencekam.
 """
-import base64, json, re, subprocess, sys, tempfile, shutil
+import base64, json, os, re, subprocess, sys, tempfile, shutil
 from pathlib import Path
 import numpy as np, scipy.signal as sg, scipy.io.wavfile as wf
 
@@ -606,14 +606,17 @@ json.dump({"durasi": DUR, "baris": [{"siapa": b["siapa"], "t0": round(b["t0"], 2
 if "--hitung-saja" in sys.argv:   # 14 Des: hanya hitung waktu bidikan (_kerja/linimasa_hasil.json) untuk scripts/pecah_bidikan.py
     print("hitung-saja: _kerja/linimasa_hasil.json ditulis"); sys.exit(0)
 if KERTAS:
+    if os.environ.get("KERTAS_UJI"): NF = min(NF, int(os.environ["KERTAS_UJI"]))   # hanya untuk menguji alur antrean dengan cepat
     ren = {"nf": NF, "fps": FPS, "dur": DUR, "seg": [{**s, "b": min(s["b"], DUR)} for s in seg_adegan], "cap": CAP, "mulut": mulut, "label": LIN.get("label", ""), "label_mulai": LIN.get("label_mulai", 12), "label_akhir": LIN.get("label_akhir", DUR - 4.2)}
     (tmp / "rencana.json").write_text(json.dumps(ren)); shutil.copy(tmp / "rencana.json", FOLDER / "_kerja/rencana.json")
     fr = tmp / "f"; g_ = [sys.executable, str(R / "studio-aset/kertas/gambar.py"), str(FOLDER), str(tmp / "rencana.json")]
     if CEK: subprocess.run([*g_, str(FOLDER / "_kerja"), "--cek", *map(str, CEK)], check=True); sys.exit()
-    fr = Path("/tmp/bingkai_kertas") / f"{FOLDER.parent.name}_{FOLDER.name}"   # 24 Des: bingkai disimpan supaya perbaikan kecil cukup menggambar ulang detik yang berubah: --tambal 30.3-34.6,43.4-45.3 (panjang video harus sama)
+    fr = Path(os.environ.get("KERTAS_BINGKAI", "/tmp/bingkai_kertas")) / f"{FOLDER.parent.name}_{FOLDER.name}"   # 24 Des: bingkai disimpan supaya perbaikan kecil cukup menggambar ulang detik yang berubah: --tambal 30.3-34.6,43.4-45.3 (panjang video harus sama)
     if "--tambal" in sys.argv: subprocess.run([*g_, str(fr), "--rentang", sys.argv[sys.argv.index("--tambal") + 1]], check=True)
     elif "--suara-baru" in sys.argv: pass                                   # hanya suara yang diganti
-    else: shutil.rmtree(fr, ignore_errors=True); subprocess.run([*g_, str(fr)], check=True)
+    else:
+        if os.environ.get("KERTAS_LANJUT") != "1": shutil.rmtree(fr, ignore_errors=True)   # laptop: render yang terputus dilanjutkan (alat/laptop)
+        subprocess.run([*g_, str(fr)], check=True)
     assert len(list(fr.glob("f*.jpg"))) == NF, "ada bingkai yang gagal dirender / panjang video berubah"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(fr / "f%05d.jpg"), "-i", str(tmp / "mix.wav"), "-af", AF,
                     "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", LIN.get("maxrate", "3200k"), "-bufsize", str(2 * int(LIN.get("maxrate", "3200k").rstrip("k"))) + "k", "-r", str(FPS), "-pix_fmt", "yuv420p",

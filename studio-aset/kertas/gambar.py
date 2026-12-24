@@ -69,8 +69,14 @@ if __name__ == '__main__':
         sys.exit()
     awal = [bingkai(min(NF - 1, int((s['a'] + .4 * (s['b'] - s['a'])) * FPS))) for s in SEG]   # isi gudang sprite sebelum fork
     daftar = [f for q in sys.argv[sys.argv.index('--rentang') + 1].split(',') for f in range(max(0, int(float(q.split('-')[0]) * FPS)), min(NF, int(float(q.split('-')[1]) * FPS) + 1))] if '--rentang' in sys.argv else range(NF)
+    LANJUT = os.environ.get('KERTAS_LANJUT') == '1'                  # lanjutkan render yang terputus: bingkai yang sudah utuh dilewati
+    def utuh(p):
+        try:
+            with open(p, 'rb') as q: q.seek(-2, 2); return q.read() == b'\xff\xd9'
+        except OSError: return False
     def kerja(k, n):
         for j, f in enumerate(list(daftar)[k::n]):
-            cv2.imwrite(str(KELUAR / f'f{f:05d}.jpg'), bingkai(f), [1, 93])
+            tuj = KELUAR / f'f{f:05d}.jpg'
+            if not (LANJUT and utuh(tuj)): sm = KELUAR / f'_{f:05d}.jpg'; cv2.imwrite(str(sm), bingkai(f), [1, 93]); os.replace(sm, tuj)   # ditulis utuh dulu, supaya aman kalau laptop mati
             if k == 0 and j % max(1, 200 // n) == 0: print(f'bingkai {f}/{NF}', flush=True)   # satu pekerja melapor kira-kira tiap 200 bingkai
     n = max(1, int(os.environ.get('KERTAS_PEKERJA', 2))); ps = [mp.get_context('fork').Process(target=kerja, args=(k, n)) for k in range(n)]; [q.start() for q in ps]; [q.join() for q in ps]; assert all(q.exitcode == 0 for q in ps), 'render gagal'

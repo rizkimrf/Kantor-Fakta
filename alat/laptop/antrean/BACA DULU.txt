@@ -1,0 +1,16 @@
+RADIO KENTONGAN - PRODUKSI DI LAPTOP
+
+ISI FOLDER
+CERITA   cerita yang akan dibuat (dari zip Ken)
+HASIL    video dan sampul yang sudah jadi, satu folder per judul
+ARSIP    simpanan semua cerita, termasuk bahan untuk video long
+MESIN    program. Jangan diubah atau dihapus.
+
+SETIAP ADA CERITA BARU
+1. Hapus folder CERITA yang lama, lalu ekstrak zip cerita baru ke D:\Radio Kentongan.
+2. Colokkan charger, klik ANTREAN.bat. Semua cerita dibuat satu per satu.
+3. Kalau laptop mati atau jendela tertutup, klik ANTREAN.bat lagi. Yang sudah jadi dilewati, yang terputus dilanjutkan.
+4. Tonton videonya, lalu unggah isi folder HASIL ke Google Drive.
+5. Klik ARSIP.bat. Hapus isi HASIL hanya untuk judul yang tertulis BOLEH DIHAPUS.
+
+Tidak perlu internet saat membuat video. Tidak memakai token Claude.
