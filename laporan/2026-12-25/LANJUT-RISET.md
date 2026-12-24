@@ -1,7 +1,12 @@
-# Riset Bos 25 Des — SELESAI 02.45 WITA
-Perintah Bos: 01.32 perbaiki Cerita 8 & 9 · 01.49 riset luas + luar negeri · 02.07 kasus viral + strategi video panjang · 02.08 peta niche. Pesan otomatis 05.15: **semua sudah dilaporkan, cukup tutup dengan satu kalimat.** Pesan 10.30: `git pull`; bila `naskah/c08/audio/narasi.mp3` sudah ada (direkam sesi 09.47 sesudah izin Bos), mulai `adegan.py` Cerita 8, lalu Cerita 9. Bila belum ada, cukup satu kalimat.
-- Laporan 116 akun: `riset-akun-selalu-ramai.md` · Peta niche: `data/peta_niche.csv` · Dokumen Bos: https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx
-- Diterapkan: naskah Cerita 8, 9, 10 (`naskah/`), skill `kentongan-inti` §UJI CERITA 8–10, `panduan/standar-video-panjang.md` §0, `data/kata_kembali.json`, teks unggah Cerita 5, 6, 7, kartu Kantor, Kalender
-- Bingkai pembuka: `naskah/c08/bingkai_awal.py`, `naskah/c09/bingkai_awal.py`
-- Menunggu Bos: izin rekam Cerita 8 & 9 (±630 kredit); kartu PANJANG-01, PANJANG-02, CERITA-10, CERITA-11; gaya gambar video panjang
-- Berikutnya sesudah suara ada: `adegan.py` + `linimasa.json` Cerita 8 dan 9, cek gambar per kalimat, `periksa_akhir.py`, bungkus untuk laptop
+# Riset lanjutan Bos 25 Des — BERJALAN (dibaca kalau sesi terputus karena limit)
+Selesai 02.45: riset 116 akun, peta niche, video panjang, kasus viral (dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx).
+**Perintah baru Bos 02.39:** (1) gaya gambar video panjang = hasil evaluasi terbaru (panggung kertas) "biar senada dan ciri khas" → DIPUTUSKAN. (2) "untuk riset coba kamu pelajari lebih detail lagi, jangan sampai miss atau setengah setengah": cek ulang **gaya naskah**, **efek suara & akting suara karakter**, **pola viralnya**, **sisi emosional & kedekatan ke penonton**.
+Izin rekam Cerita 8 & 9 BELUM dijawab: jangan direkam.
+## Urutan kerja (centang kalau selesai)
+- [ ] A. Gaya naskah: ukur korpus transkrip (24 malam ini + 24 Des) terhadap views di kanal yang sama
+- [ ] B. Suara: ukur ±14 video (audio lewat Firecrawl, 5 kredit per video, hanya untuk diukur, tidak disimpan di repo) lawan Cerita 5, 6, 7: nada, tempo, jeda, bisik, jumlah suara, efek, latar, hening
+- [ ] C. Pola viral: bagian yang paling sering diputar ulang (heatmap YouTube), letak puncak & belokan
+- [ ] D. Emosi & kedekatan: baca komentar video yang ramai, kelompokkan (cerita sendiri, sayang tokoh, menebak, takut, sedih)
+- [ ] E. Terapkan ke Cerita 8, 9, 10 (naskah + arahan suara + daftar efek), mesin suara, skill `kentongan-inti`, standar video panjang, dokumen Bos
+- [ ] F. Lapor singkat ke Bos, tanya lagi izin rekam (±630 kredit)
+Chrome Bos tidak tersambung sejak 02.39.
