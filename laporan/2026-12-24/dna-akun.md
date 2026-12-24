@@ -43,3 +43,15 @@ Tanda tangan kita: **kertas sobek + batik**, wajah dekat, hantu "salah tempel", 
 
 ## 6. Batas data
 Penyebab tidak bisa dibuktikan dari luar (tidak ada uji acak). Pembuat Nirmala sudah punya akun lain 50 rb pelanggan, jadi video pertamanya tidak mulai dari nol seperti kita. Kurva penonton akun lain tidak terbuka. Di akun terbaik pun satu video bisa 18 rb dan berikutnya 1,3 jt.
+
+## 7. Kenapa pratinjau K06 pertama tidak seram (Bos 16.25) dan apa yang diganti
+Pengelompokan saya sendiri dari sampul/bingkai, contoh kecil:
+| Yang terlihat | Lewat 20 rb views |
+|---|---|
+| Hantu "hampir normal tapi salah", dekat ke kamera | 8 dari 15 |
+| Hantu seram penuh | 2 dari 14 |
+| Hanya tangan / siluet | 1 dari 11 |
+| Hantu tidak terlihat | 11 dari 36 |
+Pratinjau pertama K06 (16.22) masuk baris ketiga: hanya tangan. Versi berikutnya: wajah Kakek terlihat sejak detik 0, enam kali muncul, sekali menerkam layar.
+**Tanda pengenal hantu kita: hitam-putih seperti foto lama di dunia yang berwarna**, dengan satu cacat yang ada sebabnya di cerita (K06: mata fotonya dicungkil Paman dengan kunci pintu hijau). Ini juga menjauhkan kita dari hantu biru Nirmala (§5).
+Suara nyendat berasal dari "jeda" yang mematikan latar dan dari bunyi panjang yang dibuka-tutup tiap kata; gerak patah dari sapuan kamera sampai 100 px per bingkai. Keduanya dibuang (lihat `kentongan-inti` §DNA TERKUNCI).

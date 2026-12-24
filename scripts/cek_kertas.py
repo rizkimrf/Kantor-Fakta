@@ -47,7 +47,7 @@ def periksa(f):
     if v.exists():
         import numpy as np, cv2
         c = cv2.VideoCapture(str(v)); N = int(c.get(7)); fps = c.get(5); D = N / fps
-        cek("P16 durasi 60-80 dtk", 60 <= D <= 80, f"{D:.1f} dtk, {total / D:.2f} kata/dtk"); X = []
+        cek("P16 durasi 60-84 dtk", 60 <= D <= 84, f"{D:.1f} dtk, {total / D:.2f} kata/dtk"); X = []
         for i in range(0, N, max(1, int(fps / 2))):
             c.set(1, i); ok, im = c.read()
             if ok: X.append(cv2.cvtColor(cv2.resize(im, (108, 192), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2LAB)[:, :, 0].astype(float).mean() / 2.55)

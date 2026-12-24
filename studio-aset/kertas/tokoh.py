@@ -6,7 +6,7 @@ import inspect
 import tangan as _TG
 NX, NY = 540, 300
 # ukuran: pinggul, bahu(x,y), panjang lengan atas/bawah, tinggi kaki
-UK = dict(n=dict(hip=430, bahu=(104, 66), L=(196, 188), kulit=KN), r=dict(hip=330, bahu=(84, 60), L=(142, 136), kulit=KR), pm=dict(hip=446, bahu=(112, 68), L=(204, 196), kulit='#a87955'), om=dict(hip=446, bahu=(112, 68), L=(204, 196), kulit='#a2714f'), bp=dict(hip=446, bahu=(112, 68), L=(204, 196), kulit='#b08262'), kk=dict(hip=440, bahu=(108, 68), L=(200, 194), kulit='#a57a5e'), gk=dict(hip=440, bahu=(108, 68), L=(200, 200), kulit='#9aa8a3'))
+UK = dict(n=dict(hip=430, bahu=(104, 66), L=(196, 188), kulit=KN), r=dict(hip=330, bahu=(84, 60), L=(142, 136), kulit=KR), pm=dict(hip=446, bahu=(112, 68), L=(204, 196), kulit='#a87955'), om=dict(hip=446, bahu=(112, 68), L=(204, 196), kulit='#a2714f'), bp=dict(hip=446, bahu=(112, 68), L=(204, 196), kulit='#b08262'), kk=dict(hip=440, bahu=(108, 68), L=(200, 194), kulit='#a57a5e'), gk=dict(hip=440, bahu=(108, 68), L=(200, 200), kulit='#b3aa96'))
 X = lambda v: NX + v
 Y = lambda v: NY + v
 def _leher(K, kulit, v=58): K.lapis(P(('M', X(-46), Y(-60)), ('L', X(46), Y(-60)), ('L', X(50), Y(24)), ('L', X(0), Y(v)), ('L', X(-50), Y(24)), ('Z',)), kertas(kulit), by=0, ba=0, tepi=0, dalam=.1)
@@ -26,16 +26,16 @@ def _badan(n):
         K.lapis(P(('M', X(-104), Y(208)), ('C', X(-40), Y(222), X(40), Y(222), X(104), Y(208)), ('L', X(107), Y(238)), ('C', X(40), Y(252), X(-40), Y(252), X(-107), Y(238)), ('Z',)), kertas('#8a5a2a'), by=3, bl=4, ba=.5)
         for a in (-96, -32, 36, 98): K.datar(G(4, (X(a * .72), Y(250)), (X(a), Y(380)), (X(a * 1.2), Y(452))), kertas('#5f4118'), alpha=.4)
     else:
-        tx, kr = {'pm': (pola(lurik(30, .4), '#5a4c40', '#352c27'), '#6b5c4e'), 'om': (pola(parang(56), '#2f2f35', '#5e574e'), '#3f3d40'), 'bp': (pola(kawung(52), '#33434a', '#54666a'), '#3d4e55'), 'kk': (pola(lurik(38, .3), '#7a6f5c', '#55493c'), '#8a7e6c'), 'gk': (pola(lurik(38, .3), '#7d8480', '#5c6462'), '#8d9490')}[n]; b = 138 if n != 'kk' and n != 'gk' else 128
+        tx, kr = {'pm': (pola(lurik(30, .4), '#5a4c40', '#352c27'), '#6b5c4e'), 'om': (pola(parang(56), '#2f2f35', '#5e574e'), '#3f3d40'), 'bp': (pola(kawung(52), '#33434a', '#54666a'), '#3d4e55'), 'kk': (pola(lurik(38, .3), '#7a6f5c', '#55493c'), '#8a7e6c'), 'gk': (pola(lurik(38, .3), '#8b8374', '#645d51'), '#9c9484')}[n]; b = 138 if n != 'kk' and n != 'gk' else 128
         K.lapis(P(('M', X(-b), Y(78)), ('C', X(-b + 6), Y(30), X(-90), Y(16), X(-52), Y(12)), ('L', X(52), Y(12)), ('C', X(90), Y(16), X(b - 6), Y(30), X(b), Y(78)), ('C', X(b - 6), Y(220), X(b - 6), Y(340), X(b), Y(480)), ('C', X(70), Y(492), X(-70), Y(492), X(-b), Y(480)), ('C', X(-b + 6), Y(340), X(-b + 6), Y(220), X(-b), Y(78)), ('Z',)), tx, by=14, bl=16); _leher(K, _redup(UK[n]['kulit'], .82), 78)
-        K.datar(G(4, (X(0), Y(90)), (X(0), Y(486))), kertas('#1d1713'), alpha=.55); K.lapis(banyak(*[E(X(0), Y(y), 6.5, 6.5) for y in (150, 230, 310, 390)]), kertas('#b9ab8c' if n != 'gk' else '#a9b0aa'), by=3, bl=3)
+        K.datar(G(4, (X(0), Y(90)), (X(0), Y(486))), kertas('#1d1713'), alpha=.55); K.lapis(banyak(*[E(X(0), Y(y), 6.5, 6.5) for y in (150, 230, 310, 390)]), kertas('#b9ab8c' if n != 'gk' else '#bfb7a4'), by=3, bl=3)
         for s in (-1, 1): K.lapis(P(('M', X(s * 50), Y(2)), ('L', X(0), Y(82)), ('L', X(s * 34), Y(122)), ('L', X(s * 92), Y(30)), ('Z',)), kertas(kr, .06), by=5, bl=6)
     return dict([(f'tb_{n}', K.jadi((NX, NY + UK[n]['hip'])))])
 def _bawah(n):
     """kain/celana + kaki, berdiri; duduk = dipipihkan saat ditempel (poros pinggul)"""
     K = Sprite(); h = UK[n]['hip']
     if n in ('n', 'kk', 'gk'):
-        _sandal(K, (-50, 50), h + 498, UK[n]['kulit']); tx = {'n': pola(kawung(66), '#4b3224', '#a5845a'), 'kk': pola(banyak(lurik(64, .30, 0), lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]), '#40566a', '#26343f'), 'gk': pola(banyak(lurik(64, .30, 0), lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]), '#6f7d86', '#525f68')}[n]
+        _sandal(K, (-50, 50), h + 498, UK[n]['kulit']); tx = {'n': pola(kawung(66), '#4b3224', '#a5845a'), 'kk': pola(banyak(lurik(64, .30, 0), lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]), '#40566a', '#26343f'), 'gk': pola(banyak(lurik(64, .30, 0), lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]), '#857e70', '#615b50')}[n]
         K.lapis(P(('M', X(-122), Y(h - 30)), ('L', X(122), Y(h - 30)), ('C', X(134), Y(h + 180), X(118), Y(h + 360), X(106), Y(h + 476)), ('C', X(40), Y(h + 488), X(-40), Y(h + 488), X(-106), Y(h + 476)), ('C', X(-118), Y(h + 360), X(-134), Y(h + 180), X(-122), Y(h - 30)), ('Z',)), tx, by=12, bl=14); K.datar(G(4, (X(34), Y(h + 20)), (X(46), Y(h + 250)), (X(30), Y(h + 478))), kertas('#1a120d'), alpha=.45)
     elif n == 'r':
         for s in (-1, 1): K.lapis(P(('M', X(s * 48 - 27), Y(h + 60)), ('L', X(s * 48 + 27), Y(h + 60)), ('L', X(s * 46 + 23), Y(h + 330)), ('L', X(s * 46 - 23), Y(h + 330)), ('Z',)), kertas('#b17f5c'), by=8, bl=9)
@@ -47,10 +47,10 @@ def _bawah(n):
 def _lengan(n, naik=None):
     """lengan lurus (sumbu x=540, mulai y=300) yang nanti dilengkungkan oleh lentur()"""
     K = Sprite(); L = sum(UK[n]['L']); k = UK[n]['kulit']; a, b = {'r': (31, 21)}.get(n, (38, 25)); lg = naik * L if naik else {'n': .96, 'r': .36, 'pm': .66, 'om': .95, 'bp': .60, 'kk': .72, 'gk': .72}[n] * L
-    tx = {'n': lambda: pola(parang(58), '#5c2430', '#93594a'), 'r': lambda: pola(kawung(58), '#b98a3a', '#8a6428'), 'pm': lambda: pola(lurik(30, .4), '#5a4c40', '#352c27'), 'om': lambda: pola(parang(56), '#2f2f35', '#5e574e'), 'bp': lambda: pola(kawung(52), '#33434a', '#54666a'), 'kk': lambda: pola(lurik(38, .3), '#7a6f5c', '#55493c'), 'gk': lambda: pola(lurik(38, .3), '#7d8480', '#5c6462')}[n]()
+    tx = {'n': lambda: pola(parang(58), '#5c2430', '#93594a'), 'r': lambda: pola(kawung(58), '#b98a3a', '#8a6428'), 'pm': lambda: pola(lurik(30, .4), '#5a4c40', '#352c27'), 'om': lambda: pola(parang(56), '#2f2f35', '#5e574e'), 'bp': lambda: pola(kawung(52), '#33434a', '#54666a'), 'kk': lambda: pola(lurik(38, .3), '#7a6f5c', '#55493c'), 'gk': lambda: pola(lurik(38, .3), '#8b8374', '#645d51')}[n]()
     K.lapis(P(('M', X(-b - 5), Y(lg - 40)), ('L', X(b + 5), Y(lg - 40)), ('C', X(b + 3), Y(L * .8), X(b), Y(L * .9), X(b - 2), Y(L + 16)), ('L', X(-b + 2), Y(L + 16)), ('C', X(-b), Y(L * .9), X(-b - 3), Y(L * .8), X(-b - 5), Y(lg - 40)), ('Z',)), kertas(k, .06, .03), by=9, bl=10, dalam=.28)
     q = a - (a - b - 5) * min(1, lg / L); K.lapis(P(('M', X(-a), Y(6)), ('C', X(-a), Y(-26), X(a), Y(-26), X(a), Y(6)), ('L', X(q + 3), Y(lg)), ('C', X(q * .4), Y(lg + 7), X(-q * .4), Y(lg + 7), X(-q - 3), Y(lg)), ('Z',)), tx, by=9, bl=10, dalam=.28)
-    if n != 'r': K.lapis(P(('M', X(-q - 5), Y(lg - 13)), ('L', X(q + 5), Y(lg - 13)), ('L', X(q + 4), Y(lg + 5)), ('L', X(-q - 4), Y(lg + 5)), ('Z',)), kertas({'n': '#c9ab74', 'pm': '#6b5c4e', 'om': '#3f3d40', 'bp': '#3d4e55', 'kk': '#8a7e6c', 'gk': '#8d9490'}[n]), by=3, bl=4, ba=.5)
+    if n != 'r': K.lapis(P(('M', X(-q - 5), Y(lg - 13)), ('L', X(q + 5), Y(lg - 13)), ('L', X(q + 4), Y(lg + 5)), ('L', X(-q - 4), Y(lg + 5)), ('Z',)), kertas({'n': '#c9ab74', 'pm': '#6b5c4e', 'om': '#3f3d40', 'bp': '#3d4e55', 'kk': '#8a7e6c', 'gk': '#9c9484'}[n]), by=3, bl=4, ba=.5)
     return dict([(f'tl_{n}' + ('_naik' if naik else ''), K.jadi((NX, NY)))])   # naik = lengan baju melorot saat tangan diangkat
 def _tgn(n):
     """tangan kecil sederhana, pergelangan di (540,300), jari ke bawah (arah lengan): bulat = menggenggam santai, buka = telapak terbuka, pegang = menjepit benda"""
@@ -85,7 +85,7 @@ def _lutut():
     K.datar(banyak(G(5, (X(-8), Y(h + 30)), (X(-4), Y(h + 100), X(2), Y(h + 130), X(0), Y(h + 166))), G(4, (X(-150), Y(h + 60)), (X(-190), Y(h + 90), X(-196), Y(h + 120), X(-180), Y(h + 150))), G(4, (X(150), Y(h + 60)), (X(190), Y(h + 90), X(196), Y(h + 120), X(180), Y(h + 150)))), kertas('#1a120d'), alpha=.5); return dict(tk_n_lutut=K.jadi((NX, NY + h)))
 def _duduk(n):
     """kain saat duduk: pangkuan melebar & maju, betis menggantung di bawah lutut (bukan berdiri di depan dipan)"""
-    K = Sprite(); h = UK[n]['hip']; garis2 = lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]; tx = (lambda k: pola(kawung(66), *k)) if n == 'n' else (lambda k: pola(banyak(lurik(64, .30, 0), garis2), *k)); w1, w2 = {'n': (('#3f2a1e', '#8d7049'), ('#4b3224', '#a5845a')), 'kk': (('#36485a', '#202c35'), ('#40566a', '#26343f')), 'gk': (('#5f6b73', '#48535b'), ('#6f7d86', '#525f68'))}[n]
+    K = Sprite(); h = UK[n]['hip']; garis2 = lambda c: [(c.set_line_width(20), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 64)]; tx = (lambda k: pola(kawung(66), *k)) if n == 'n' else (lambda k: pola(banyak(lurik(64, .30, 0), garis2), *k)); w1, w2 = {'n': (('#3f2a1e', '#8d7049'), ('#4b3224', '#a5845a')), 'kk': (('#36485a', '#202c35'), ('#40566a', '#26343f')), 'gk': (('#736c60', '#565045'), ('#857e70', '#615b50'))}[n]
     _sandal(K, (-50, 50), h + 398, UK[n]['kulit']); K.lapis(P(('M', X(-112), Y(h + 90)), ('L', X(112), Y(h + 90)), ('L', X(99), Y(h + 374)), ('C', X(40), Y(h + 386), X(-40), Y(h + 386), X(-99), Y(h + 374)), ('Z',)), tx(w1), by=10, bl=12)
     K.lapis(P(('M', X(-126), Y(h - 34)), ('L', X(126), Y(h - 34)), ('C', X(156), Y(h + 6), X(178), Y(h + 58), X(170), Y(h + 108)), ('C', X(150), Y(h + 148), X(62), Y(h + 156), X(0), Y(h + 142)), ('C', X(-62), Y(h + 156), X(-150), Y(h + 148), X(-170), Y(h + 108)), ('C', X(-178), Y(h + 58), X(-156), Y(h + 6), X(-126), Y(h - 34)), ('Z',)), tx(w2), by=20, bl=20, ba=.8)
     K.datar(banyak(G(4.5, (X(0), Y(h + 20)), (X(4), Y(h + 70), X(-3), Y(h + 110), X(0), Y(h + 142))), G(4, (X(30), Y(h + 160)), (X(36), Y(h + 260)), (X(28), Y(h + 374)))), kertas('#1a120d'), alpha=.5); return dict([(f'tk_{n}_duduk', K.jadi((NX, NY + h)))])

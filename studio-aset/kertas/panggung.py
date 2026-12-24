@@ -20,12 +20,13 @@ def lantai(im, cam, y=LT):
     tempel(im, S['lantai'], dy=y - LT, cam=cam); yb = int(layar(cam, 0, y + 500)[1])
     if 8 < yb < H: im[yb:] = im[yb - 8:yb - 3].mean((0, 1)).astype(np.uint8)
 _ptr = {}
-def potret(n):
+def potret(n, lirik=None):
     """foto keluarga dengan tokoh proporsi baru (poros paku 540,714 seperti foto_*)"""
-    if n not in _ptr:
+    kc = (n, lirik)
+    if kc not in _ptr:
         w, h = 300, 372; x0, y0 = 390, 774; K = Sprite(); K.lapis(kotak(x0 - 34, y0 - 34, w + 68, h + 68), kertas('#4b2f1f', .07, .14), by=12, bl=14); K.lapis(kotak(x0 - 12, y0 - 12, w + 24, h + 24), kertas('#d8cdb2', .05), by=3, bl=4, ba=.5); K.datar(kotak(x0, y0, w, h), kertas('#8c7a5c', .06), kasar=1); sp = K.jadi((540, 714)); g = np.zeros((H, W, 3), np.uint8); g[:] = tuple(int(q) for q in warna('#a08d6c') / 1.6 * 255); q = dict(n=(540, 1026, .54), r=(540, 1036, .53), pm=(540, 1028, .55), kk=(540, 1026, .55), om=(540, 1028, .55), bp=(540, 1028, .55))[n]
-        orang(g, C0, n, q[:2], q[2], .4, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(senyum=True) if n in ('r',) else None); c = rona('#d9bf94', .20, .95)(g.astype(np.float32)); im = sp['im']; ax, ay = x0 - sp['x'], y0 - sp['y']; im[ay:ay + h, ax:ax + w, :3] = np.clip(c[y0:y0 + h, x0:x0 + w], 0, 255).astype(np.uint8); _ptr[n] = sp
-    return _ptr[n]
+        orang(g, C0, n, q[:2], q[2], .4, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(lirik=lirik) if lirik else dict(senyum=True) if n in ('r',) else None); c = rona('#d9bf94', .20, .95)(g.astype(np.float32)); im = sp['im']; ax, ay = x0 - sp['x'], y0 - sp['y']; im[ay:ay + h, ax:ax + w, :3] = np.clip(c[y0:y0 + h, x0:x0 + w], 0, 255).astype(np.uint8); _ptr[kc] = sp
+    return _ptr[kc]
 def telapak(im, cam, n, xy, s, rot, tekuk=.3, t=0, lengan_=None, sebar=.8, cermin=-1, gerak=1.0):
     """telapak tangan terbuka (sisi dalam) untuk memberi/memegang benda"""
     TG.tangan(im, cam, n, xy, s, rot, sebar, tekuk, t, cermin=cermin, gerak=gerak, muka=True)
@@ -88,16 +89,16 @@ def _mata_cungkil():
 def _garis_mulut(x): d = np.abs(x - 540); return np.where(d < 126, 912 + 58 * (1 - (d / 126) ** 2), 912 - (d - 126) * .55)
 @sprite('gh_atas', 'gh_rahang', 'gh_rongga')
 def _wajah_salah():
-    K = Sprite(); kul = '#a3b2ad'
-    for s in (-1, 1): K.lapis(E(540 + s * 172, 806, 30, 50, s * .12), kertas('#77857f'), by=7, bl=8)
+    K = Sprite(); kul = '#bbb29e'
+    for s in (-1, 1): K.lapis(E(540 + s * 172, 806, 30, 50, s * .12), kertas('#8a8171'), by=7, bl=8)
     K.lapis(P(('M', 374, 760), ('C', 364, 604, 440, 538, 540, 538), ('C', 640, 538, 716, 604, 706, 760), ('C', 702, 880, 668, 1000, 540, 1022), ('C', 412, 1000, 378, 880, 374, 760), ('Z',)), kertas(kul, .05, .015), by=14, bl=18, dalam=.55); mk = np.minimum(1, K.A)
-    g = lambda x, y, a, b: np.exp(-(((XX - x) / a) ** 2 + ((YY - y) / b) ** 2)).astype(np.float32); gel = np.clip(g(462, 778, 98, 84) * .92 + g(618, 778, 98, 84) * .92 + g(412, 900, 50, 96) * .62 + g(668, 900, 50, 96) * .62 + g(540, 1012, 130, 30) * .34 + g(540, 560, 190, 60) * .18, 0, .93); K._atas(np.float32([.17, .15, .12]), gel * mk)
-    for y, l in ((622, 140), (650, 168), (680, 140)): K.datar(G(4.5, (540 - l / 2, y + 6), (540 - l / 4, y - 7, 540 + l / 4, y - 7, 540 + l / 2, y + 6)), kertas('#5d6a66'), alpha=.8)
-    K.lapis(P(('M', 530, 772), ('C', 518, 836, 500, 858, 512, 878), ('C', 528, 890, 554, 890, 568, 876), ('C', 578, 856, 560, 836, 550, 772), ('Z',)), kertas('#86948f'), by=6, bl=7, ba=.6, dalam=.2)
+    g = lambda x, y, a, b: np.exp(-(((XX - x) / a) ** 2 + ((YY - y) / b) ** 2)).astype(np.float32); gel = np.clip(g(462, 778, 98, 84) * .92 + g(618, 778, 98, 84) * .92 + g(412, 900, 50, 96) * .62 + g(668, 900, 50, 96) * .62 + g(540, 1012, 130, 30) * .34 + g(540, 560, 190, 60) * .18, 0, .93); K._atas(np.float32([.11, .13, .15]), gel * mk)
+    for y, l in ((622, 140), (650, 168), (680, 140)): K.datar(G(4.5, (540 - l / 2, y + 6), (540 - l / 4, y - 7, 540 + l / 4, y - 7, 540 + l / 2, y + 6)), kertas('#675f53'), alpha=.8)
+    K.lapis(P(('M', 530, 772), ('C', 518, 836, 500, 858, 512, 878), ('C', 528, 890, 554, 890, 568, 876), ('C', 578, 856, 560, 836, 550, 772), ('Z',)), kertas('#9b9180'), by=6, bl=7, ba=.6, dalam=.2)
     for s in (-1, 1):
-        V = lambda v: 540 + s * v; K.lapis(P(('M', V(160), 856), ('C', V(202), 800, V(200), 690, V(150), 612), ('L', V(158), 664), ('L', V(142), 648), ('C', V(150), 700, V(142), 740, V(146), 800), ('L', V(154), 790), ('Z',)), kertas('#bfc5be', .07, .03), by=8, bl=9); K.datar(G(4, (V(58), 872), (V(98), 890, V(118), 900, V(134), 902)), kertas('#5d6a66'), alpha=.75)
-        K.lapis(P(('M', V(4), 888), ('C', V(40), 876, V(92), 888, V(116), 924), ('C', V(84), 918, V(40), 922, V(4), 908), ('Z',)), kertas('#c9cec6', .07, .03), by=5, bl=6, ba=.55)
-    for x0 in (-34, -4, 30): K.datar(G(3, (540 + x0, 548), (548 + x0, 520, 566 + x0, 508, 590 + x0, 506)), kertas('#c6cac4'), alpha=.85)
+        V = lambda v: 540 + s * v; K.lapis(P(('M', V(160), 856), ('C', V(202), 800, V(200), 690, V(150), 612), ('L', V(158), 664), ('L', V(142), 648), ('C', V(150), 700, V(142), 740, V(146), 800), ('L', V(154), 790), ('Z',)), kertas('#d6cfbe', .07, .03), by=8, bl=9); K.datar(G(4, (V(58), 872), (V(98), 890, V(118), 900, V(134), 902)), kertas('#675f53'), alpha=.75)
+        K.lapis(P(('M', V(4), 888), ('C', V(40), 876, V(92), 888, V(116), 924), ('C', V(84), 918, V(40), 922, V(4), 908), ('Z',)), kertas('#ddd6c5', .07, .03), by=5, bl=6, ba=.55)
+    for x0 in (-34, -4, 30): K.datar(G(3, (540 + x0, 548), (548 + x0, 520, 566 + x0, 508, 590 + x0, 506)), kertas('#d6cfbf'), alpha=.85)
     q = K.jadi((540, 1015)); yy, xx = np.mgrid[0:q['im'].shape[0], 0:q['im'].shape[1]]; r = np.random.default_rng(5); gx = np.arange(W); geri = np.interp(gx, np.arange(0, W + 9, 9), r.uniform(-3.4, 3.4, W // 9 + 2)[:len(np.arange(0, W + 9, 9))]); ys = _garis_mulut(gx.astype(float)) + geri; at = np.clip(ys[(xx + q['x']).clip(0, W - 1)] - (yy + q['y']) + .5, 0, 1).astype(np.float32); im = q['im'].astype(np.float32); rim = np.clip(1 - np.abs(ys[(xx + q['x']).clip(0, W - 1)] - (yy + q['y']) + 2) / 5, 0, 1) * (np.abs(xx + q['x'] - 540) < 132); put = np.float32([196, 214, 220]) / 1.6 * .72; a_ = im[:, :, 3:] / 255
     im2 = im.copy(); im2[:, :, :3] = im[:, :, :3] * (1 - rim[..., None] * .7) + put * rim[..., None] * .7 * a_; o = {}
     for nm, m in (('gh_atas', at), ('gh_rahang', 1 - at)): o[nm] = dict(im=np.clip(im2 * m[..., None], 0, 255).astype(np.uint8), x=q['x'], y=q['y'], p=q['p'])
@@ -119,6 +120,16 @@ def mata_di_foto(im, cam, xy, u1=1.0, u2=1.0, s=1.0):
     c = di(cam, (540, 1015), (xy[0], xy[1] + (1025 - 960) * s), .55 * s)
     for q, u in (('mata_ka', u1), ('mata_ki', u2)):
         if u > 0: tempel(im, S[q], sx=.35 + .65 * u, cam=c, alpha=min(1, 3 * u))
+def lubang_intip(im, cam, u, datang, siapa='kakek', arah=1, t=0):
+    """pintu hijau dari dekat; dari balik lubang kayunya sebuah mata kosong bergeser datang (datang = detik mulai). cam = (z, cx, cy) di koordinat 'pintu_dekat', lubang di (457, 723)"""
+    z, cx, cy = cam[:3]; k = 2.106; cb = (z * k, 408 + (cx - 262) / k, 518 + (cy - 253) / k, 540, 960); im[:] = kosong('bg_lorong', cb); tempel(im, S['kusen'], cam=cb); tempel(im, S['pintu_dekat'], cam=cam); tempel(im, S['lubang_dekat'], dx=457 - 540, dy=723 - 960, sx=.371, cam=cam)
+    e = keluar((u - datang) / .55)
+    if e <= 0: return
+    X, Y = layar(cam, 457, 723); rx, ry = .371 * 120 * z, .371 * 145 * z; b = im.copy(); b[:] = (9, 8, 8); s = .62; gx = arah * 96 * (1 - e) + 2.2 * halus(t, .9); pin = (5 * math.sin(max(0, u - datang - .7) * 5.2) * (u - datang < 1.25), 0)
+    if siapa == 'kakek': kakek_hantu(b, cam, (457 + 78 * s + gx, 723 + 245 * s), s, t, .02, .0, pin=pin)
+    else:
+        q = (457 + 78 * s + gx, 723 + 245 * s); pria(b, cam, siapa, q, s, t, badan=False); tempel(b, S['mata_ki'], cam=di(cam, (540, 1015), q, s)); tempel(b, S['titik'], dx=462 - 540 + pin[0], dy=2, cam=di(cam, (540, 1015), q, s), alpha=.9)
+    m = np.zeros((H, W), np.uint8); cv2.ellipse(m, (int(X * 16), int(Y * 16)), (int(rx * .96 * 16), int(ry * .96 * 16)), 0, 0, 360, 255, -1, cv2.LINE_AA, 4); m = cv2.GaussianBlur(m, (0, 0), 1.2 * z ** .5); al = cv2.cvtColor(m, cv2.COLOR_GRAY2BGR); im[:] = cv2.add(cv2.multiply(b, al, scale=1 / 255), cv2.multiply(im, 255 - al, scale=1 / 255))
 def jari_bawah_pintu(im, cam, x, y, t, garuk=0.0, u=1.0, s=1.0, n='jt'):
     """empat jari keluar dari celah bawah pintu & menggaruk lantai"""
     for i in (3, 0, 2, 1): e = keluar((u - .12 * i) / .6); g = .5 + .5 * math.sin(t * 6.2 - i * .75); tempel(im, S[f'{n}{i}'], dx=x + (i - 1.5) * 37 * s - 520, dy=y - (1 - e) * 170 * s + 24 * s * g * garuk - 960, rot=math.pi / 2 + .05 * (i - 1.5) + .03 * halus(t, 1.3, i), sx=s, cam=cam)

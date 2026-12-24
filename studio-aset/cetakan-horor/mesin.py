@@ -491,6 +491,9 @@ for E in LIN.get("sfx", []):
         for f_ in (E.get("nada") or (110.0, 116.5, 155.6, 164.8, 220.0, 233.1, 311.1, 329.6)):
             fs = f_ * (1 + E.get("geser_nada", .045) * (x_ / d) ** 2 + .0035 * np.sin(2 * np.pi * r_.uniform(4.2, 6.1) * x_ + r_.uniform(0, 6))); ph = 2 * np.pi * np.cumsum(fs) / SR + r_.uniform(0, 6); s_ += sum(np.sin(k_ * ph) / k_ ** 1.25 for k_ in range(1, 7)) * (1 + .22 * np.sin(2 * np.pi * r_.uniform(7, 11) * x_ + r_.uniform(0, 6)))
         s_ = lp(s_, E.get("terang", 2100)); s_ = s_ / rms1(s_) + bp(rng.standard_normal(n_), 900, 2600) * .10; L_ = np.concatenate([s_ * am, np.zeros(int(1.1 * SR))]); ir = [np.concatenate([[1.0], .055 * r_.standard_normal(int(1.1 * SR)) * np.exp(-np.arange(int(1.1 * SR)) / SR / .34)]) for _ in (0, 1)]; add_lapis(np.stack([lp(sg.fftconvolve(L_, q_)[:len(L_)], 3200) for q_ in ir], 1), t0, .044 * g)   # + gema ruang supaya tidak terdengar seperti dengung mesin
+    elif j == "terkam":     # 24 Des: wajah hantu menerkam ke layar: gugus dawai digesek pendek + dentum rendah + desir (tanpa teriakan), dipakai di jeda tanpa ucapan
+        n_ = int(1.5 * SR); x_ = np.arange(n_) / SR; r_ = np.random.default_rng(E.get("benih", 3)); s_ = sum(sum(np.sin(2 * np.pi * f_ * k_ * (x_ + .0009 * np.sin(2 * np.pi * r_.uniform(5, 8) * x_)) + r_.uniform(0, 6)) / k_ ** 1.1 for k_ in range(1, 7)) for f_ in (233.1, 246.9, 329.6, 349.2, 466.2, 493.9, 659.3, 698.5)); s_ = lp(s_, 3600); s_ = s_ / rms1(s_) * np.exp(-x_ / .26)
+        s_ += np.sin(2 * np.pi * np.cumsum(92 - 46 * (1 - np.exp(-x_ / .08))) / SR) * np.exp(-x_ / .24) * 2.0 + bp(rng.standard_normal(n_), 260, 2400) * np.exp(-x_ / .07) * 1.6; ir_ = r_.standard_normal(int(.9 * SR)) * np.exp(-np.arange(int(.9 * SR)) / SR / .25) * .02; s_ = s_ + lp(sg.fftconvolve(s_, ir_)[:n_], 2600); s_[-int(.2 * SR):] *= np.linspace(1, 0, int(.2 * SR)); add(serang(s_, 3), t0, .16 * g)
     elif j == "napas":      # napas berat dekat telinga: tarik lalu embus
         for q_, (d0, d_, f1, f2, gg) in enumerate(((0, .75, 700, 2600, .8), (.95, 1.15, 320, 1500, 1.0))): n_ = int(d_ * SR); add_lapis(serang(bp(rng.standard_normal(n_), f1, f2) * np.hanning(n_) ** 1.3, 40), t0 + d0, .10 * g * gg, pan=E.get("pan", .55))
     elif j == "cungkil":    # ujung kunci mencungkil foto: gesekan kertas pendek berulang + ketukan kecil di bingkai
@@ -609,7 +612,7 @@ if KERTAS:
     if CEK: subprocess.run([*g_, str(FOLDER / "_kerja"), "--cek", *map(str, CEK)], check=True); sys.exit()
     subprocess.run([*g_, str(fr)], check=True); assert len(list(fr.glob("f*.jpg"))) == NF, "ada bingkai yang gagal dirender"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(fr / "f%05d.jpg"), "-i", str(tmp / "mix.wav"), "-af", AF,
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", LIN.get("maxrate", "3200k"), "-bufsize", "6400k", "-r", str(FPS), "-pix_fmt", "yuv420p",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", LIN.get("maxrate", "3200k"), "-bufsize", str(2 * int(LIN.get("maxrate", "3200k").rstrip("k"))) + "k", "-r", str(FPS), "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(FOLDER / "final.mp4")], check=True)
     shutil.rmtree(tmp, ignore_errors=True); print("selesai:", FOLDER / "final.mp4"); sys.exit()
 from playwright.sync_api import sync_playwright

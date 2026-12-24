@@ -12,7 +12,7 @@
  "cepat": 1.0,
  "jeda": 0.3,
  "jeda_napas_maks": 0.42,
- "maxrate": "3200k",
+ "maxrate": "8000k",
  "seed": 61,
  "sampul": {
   "gaya": "kertas",
@@ -207,12 +207,12 @@
    "g": 0.5
   },
   {
-   "jenis": "dentum",
+   "jenis": "terkam",
    "baris": 5,
    "kata": "akhir",
-   "geser": 0.1,
-   "lihat": 0,
-   "g": 0.42
+   "geser": 0.02,
+   "puncak": 2.0,
+   "g": 1.0
   },
   {
    "jenis": "langkah",
@@ -242,6 +242,32 @@
    "naik": 0.7,
    "g": 0.8,
    "benih": 8
+  },
+  {
+   "jenis": "dawai",
+   "baris": 6,
+   "kata": 7,
+   "geser": 0.1,
+   "dur": 2.0,
+   "naik": 0.55,
+   "g": 1.35,
+   "benih": 31
+  },
+  {
+   "jenis": "napas",
+   "baris": 6,
+   "kata": 8,
+   "geser": -0.05,
+   "g": 1.1,
+   "pan": 0.4
+  },
+  {
+   "jenis": "dentum",
+   "baris": 6,
+   "kata": 7,
+   "geser": 0.42,
+   "lihat": 0,
+   "g": 0.36
   },
   {
    "jenis": "kunci",
@@ -397,6 +423,24 @@
    "kata": 6,
    "geser": 0,
    "g": 0.6
+  },
+  {
+   "jenis": "dawai",
+   "baris": 10,
+   "kata": 8,
+   "geser": 0,
+   "dur": 1.9,
+   "naik": 0.5,
+   "g": 1.3,
+   "benih": 37
+  },
+  {
+   "jenis": "napas",
+   "baris": 10,
+   "kata": 9,
+   "geser": 0,
+   "g": 1.0,
+   "pan": -0.4
   },
   {
    "jenis": "garuk",
@@ -606,10 +650,11 @@
   {
    "adegan": "lorong",
    "tegang": 0.35,
-   "jeda": 0.22,
+   "jeda": 0.62,
    "p": {
     "garuk": "k:14",
-    "paman": "b:7:0"
+    "paman": "b:7:0",
+    "kamar": "k:7"
    },
    "sub_y": 1400,
    "tr": 0,
@@ -693,7 +738,8 @@
      "adegan": "lorongpagi",
      "p": {
       "kunci": "k:6",
-      "garuk": "k:13:-.1"
+      "garuk": "k:13:-.1",
+      "dalam": "k:8"
      }
     }
    ],

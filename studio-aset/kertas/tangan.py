@@ -7,7 +7,7 @@ JR = ((-60, 1010, -.13, 226, 23), (-20, 994, -.035, 252, 24), (21, 999, .055, 23
 JP = (-58, 1118, -.72, 176, 25)
 GAYA = {}                                                       # nama -> pengaturan rupa
 def daftar(n, kulit, gelap, kuku, jari=1.0, lebar=1.0, patah=False, cat=None, keriput=0.0, lengan=1.0): GAYA[n] = dict(kulit=kulit, gelap=gelap, kuku=kuku, jari=jari, lebar=lebar, patah=patah, cat=cat, keriput=keriput, lengan=lengan)
-daftar('tk', '#9aaba7', '#4f605e', '#c3b592', 1.16, .92, True, '#2f8a5c', .55, .86)
+daftar('tk', '#b3aa96', '#5e564a', '#c3b592', 1.16, .92, True, '#2f8a5c', .55, .86)
 daftar('tw', '#93a099', '#4f5b57', '#d8d2bd', 1.08, .92, keriput=1.0, lengan=.88)
 daftar('tn', '#a8785a', '#6d4836', '#d3ab8a', .92, .98, keriput=.8, lengan=.95); daftar('tr', '#cb9870', '#8a5f45', '#e2a898', .86, .92, lengan=.86)
 daftar('tp', '#a87955', '#6b4833', '#d0a786', 1.0, 1.06); daftar('to', '#a2714f', '#66442f', '#cfa484', 1.0, 1.05); daftar('tka', '#a57a5e', '#63442f', '#d0ab8c', .98, 1.02, keriput=.8)
