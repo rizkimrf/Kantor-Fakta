@@ -1,163 +1,194 @@
 {
  "format_resep": "satu-kasus",
- "versi": 1,
- "judul": "Jangan buka kain cermin saat ada yang meninggal di Medan",
- "latar": "Rumah keluarga di Kota Medan, malam setelah pemakaman Nenek: kamar Nenek dengan cermin besar tertutup kain putih",
+ "versi": 5,
+ "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
+ "latar": "Ruang tengah rumah Nenek di Medan, 1997: cermin berdiri yang ditutup kain, foto berpita hitam, lilin, kalender",
+ "pembuka": "kejadian",
  "kasus": {
   "nomor": 7,
   "bagian": 1,
   "total_bagian": 1,
   "judul": "Cermin Ditutup Kain",
   "tempat": "Rumah (fiktif) di Medan, Sumatra Utara",
-  "pantangan": "Kebiasaan menutup cermin dengan kain saat ada yang meninggal di rumah (dikenal di masyarakat Melayu dan ditanyakan juga oleh warganet Indonesia). Versi \"pantulannya keluar\" = rekaan tim.",
   "sumber_pantangan": [
    "says.com, \"Amalan Tutup Cermin Ketika Orang Meninggal Dunia, Perlu Ke Dalam Islam?\" (Malaysia; menyebutnya amalan biasa masyarakat Melayu) https://says.com/my/seismik/amalan-tutup-cermin-ketika-orang-meninggal-dunia-perlu-ke-dalam-islam",
    "Threads @uki_1801, \"Kenapa ya saat ada yg meninggal cermin2 di tutup kain?\" (cerita warganet, lemah) https://www.threads.com/@uki_1801/post/DEToRLhym4a",
    "Tidak ditemukan sumber yang khusus Medan; naskah tidak mengklaim ini adat Medan/Batak/Melayu Deli"
   ],
-  "makhluk": "Pantulan Tia sendiri: baju & rambut sama, tetapi tidak ikut bergerak, tersenyum saat Tia menangis, lalu keluar dari cermin.",
+  "pantangan": "Kebiasaan menutup cermin dengan kain saat ada yang meninggal di rumah. Tidak diklaim sebagai adat Medan, Batak, atau Melayu Deli.",
+  "sudut": "panggung",
+  "tokoh": {
+   "Rara": "cucu",
+   "Nenek": "nenek Rara, istri Kakek",
+   "Om Toni": "anak laki-laki Nenek; menyembunyikan jam Kakek",
+   "Kakek": "baru dimakamkan; ada di balik kain cermin",
+   "Kak Ratih": "narator, penyiar"
+  },
+  "gema": [
+   "Kakek lagi dandan.",
+   "Lagi nemenin Kakek dandan."
+  ],
+  "gema_dari": "awal",
+  "kebohongan": "dandan",
+  "kebohongan_orang_dewasa": "Hilang, Bu. Sumpah.",
+  "makhluk": "Kakek hitam-putih seperti fotonya, mata terpejam seperti waktu dimakamkan; mata dan senyumnya digambar dengan lipstik karena ia sedang dandan. Tanpa darah dan luka.",
   "pemicu_komentar": [
-   "Kebiasaan menutup cermin di daerah penonton",
-   "Kapan pantulan itu keluar",
-   "Kenapa pantulannya tersenyum",
-   "Dilema: menoleh atau lari",
-   "Salah Tia atau salah kakaknya"
+   "Di rumah penonton cerminnya ditutup atau tidak kalau ada yang meninggal",
+   "Om Toni masih hidup atau tidak",
+   "Siapa yang menggambar senyum di bantal Rara",
+   "Kenapa Rara tidak takut",
+   "Jam itu harusnya disimpan atau dibuang"
   ],
   "detail_janggal": {
-   "detik": 36.8,
-   "deskripsi": "Saat cermin ditutup lagi: di bawah tepi kain, ujung jari pucat mencengkeram bingkai bawah cermin dari dalam, sekejap; tidak disebut narasi."
+   "detik": 54.0,
+   "deskripsi": "Paginya dua wajah menekan kain dari dalam, padahal malam sebelumnya hanya satu."
   },
-  "dilema": "Kalau kamu Tia... kamu menoleh, atau lari tanpa melihat?"
+  "detail_lain": [
+   {
+    "detik": 27.0,
+    "deskripsi": "Saat Om Toni bersumpah, kelopak bergambar di belakangnya terangkat dan menatap jam di tangannya."
+   },
+   {
+    "detik": 7.9,
+    "deskripsi": "Di foto, mata Kakek terpejam tepat saat disebut dimakamkan."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek, kain cerminnya jangan dibuka. Kakek lagi dandan."
+  },
+  "latar_detik": 16.5,
+  "tanpa_latar": false,
+  "emosi": "rindu cucu pada kakeknya yang dibalas terlalu dekat, lalu dingin untuk orang yang berbohong",
+  "dikirim_ke": "saudara yang di rumahnya masih menutup cermin kalau ada yang meninggal",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek",
+   "Om Toni",
+   "Kakek"
+  ],
+  "orisinal": "Cerita karangan tim; tidak ada 5 kata berurutan yang sama dengan 292 teks pembanding. Riasan mata di kelopak dan senyum lipstik = rancangan tim, ada sebabnya di cerita.",
+  "anak_aman": true
  },
- "catatan": "Usulan K07 disetujui Bos (chat 21 Des): cerita orisinal, rumah & tokoh fiktif; tanpa darah; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "catatan": "Versi 5, 24 Des 2026: gaya kertas sobek & batik; satu ruang, tokoh badan utuh, hantu hitam-putih yang sedang dandan.",
  "adegan": [
   {
    "dtk": [
     0,
-    5.9
+    4.6
    ],
-   "narasi": "Jangan buka kain cermin saat ada yang meninggal... nanti ada yang keluar.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a tall mirror covered with a white cloth in a dark bedroom; the shape of a head and two hands presses the cloth from inside",
-   "pembicara": "ratih",
-   "teks_layar": "CERMIN DITUTUP KAIN"
+   "narasi": "Nek, kain cerminnya jangan dibuka. Kakek lagi dandan.",
+   "visual": "Paper-cut diorama, batik: Rara whispers with a finger to her lips; in the gap of a half-drawn songket-like cloth over a standing mirror, a black-and-white Grandpa with eyes drawn on closed lids paints a lipstick smile on himself",
+   "pembicara": "tamu_anak"
   },
   {
    "dtk": [
-    5.9,
-    11.6
+    4.6,
+    8.8
    ],
-   "narasi": "Malam ini, Nenek baru dimakamkan. Semua cermin di rumah ditutup kain putih.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, warm dim bedroom, empty neat bed; a hallway wall with covered mirrors",
+   "narasi": "Kakek... baru dimakamkan tadi sore.",
+   "visual": "Framed photo of Grandpa with a black ribbon and a candle; the flame bends and his eyes close in the photo",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    11.6,
-    17.2
+    9.0,
+    12.1
    ],
-   "narasi": "Tia dilarang mendekat. Tapi ia penasaran... ia tarik kain itu.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, girl from behind in front of the covered mirror; the cloth slides down",
+   "narasi": "Dandan... mau ke mana, Nak?",
+   "visual": "Grandma asks, trembling; behind her the figure in the mirror stops and turns",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    12.1,
+    16.5
+   ],
+   "narasi": "Nggak tahu. Kakek nyari jam tangannya. Nggak ketemu.",
+   "visual": "A wrinkled black-and-white hand with a pale watch mark searches out of the mirror, then the painted face",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    16.5,
+    24.9
+   ],
+   "narasi": "Medan, sembilan tujuh. Pesan Kakek, jam itu untuk Rara. Tapi waktu dicari, sudah tidak ada.",
+   "visual": "Calendar Medan 1997; living Grandpa hands his watch to Rara; an empty watch box",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    17.2,
-    23.8
+    24.9,
+    27.4
    ],
-   "narasi": "Di cermin, cuma ada dirinya sendiri. Tia melambaikan tangan... pantulannya diam saja.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the girl from behind and her reflection; she waves, the reflection keeps its arms down",
+   "narasi": "Hilang, Bu. Sumpah.",
+   "visual": "Uncle Toni raises his hand to swear; his sleeve slides down and shows the watch; the painted eyelids behind him open",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    27.5,
+    36.2
+   ],
+   "narasi": "Tengah malam, Om Toni berdiri di depan cermin. Kata orang tua, kalau ada yang meninggal, kain cermin jangan dibuka.",
+   "visual": "Night: Uncle Toni beside the covered mirror; from inside the mirror his shadow on the cloth and a silhouette waiting",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    23.8,
-    27.7
+    36.3,
+    42.2
    ],
-   "narasi": "Tia mundur satu langkah. Pantulannya tidak ikut mundur.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, she steps back; the reflection stays the same size",
+   "narasi": "Om Toni membukanya sedikit. Ia cuma mau lihat... jam itu bagus tidak di tangannya.",
+   "visual": "From inside the mirror: Toni opens the cloth and admires the watch",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    27.7,
-    31.5
+    42.4,
+    47.5
    ],
-   "narasi": "Ia malah maju... sampai wajahnya menempel di kaca.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the reflection comes closer inside the mirror, palms and face against the glass, breath fog",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    31.5,
-    35.8
-   ],
-   "narasi": "Lalu ia tersenyum. Padahal Tia... sedang menangis.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close: the shadowed face in the mirror slowly smiles; cut: the real girl in profile, a tear",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    35.8,
-    38.5
-   ],
-   "narasi": "Cepat-cepat, Tia menutup cermin itu lagi.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the cloth thrown over the mirror. ODD DETAIL: pale fingertips hook over the bottom frame below the cloth (never mentioned)",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    38.5,
-    43.7
-   ],
-   "narasi": "Sunyi. Tapi kainnya bergerak... seperti ada yang bernapas di baliknya.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close on the white cloth moving in and out over a mouth-shaped hollow",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    43.7,
-    47.3
-   ],
-   "narasi": "Tia memberanikan diri, lalu membuka kainnya sedikit.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a hand lifts the edge of the cloth, a dark strip of glass",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    47.3,
-    52.9
-   ],
-   "narasi": "Cerminnya kosong. Kamarnya ada... tapi Tia tidak ada di sana.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the mirror shows the empty room; the girl stands before it with no reflection",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    52.9,
-    57.6
-   ],
-   "narasi": "Pantulannya sudah keluar. Ia berdiri... tepat di belakang Tia.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, sudden pale smiling face with long hair, about 1.3 s; then the girl from the front in shadow, the same girl shape standing right behind her",
-   "pembicara": "ratih",
-   "jeda": true
-  },
-  {
-   "dtk": [
-    57.6,
-    64.1
-   ],
-   "narasi": "Kain itu bukan supaya kita tidak melihat. Kain itu... supaya mereka tidak keluar.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the white cloth on the floor before the empty mirror; then the double behind the girl raises its hand",
+   "narasi": "Di cermin, tangan yang memakai jam itu... keriput.",
+   "visual": "In the mirror the hand wearing the watch is wrinkled; the painted lids lift; the face lunges",
    "pembicara": "ratih",
    "twist": true
   },
   {
    "dtk": [
-    64.1,
-    70.1
+    48.7,
+    54.3
    ],
-   "narasi": "Kalau kamu Tia... kamu menoleh, atau lari tanpa melihat?",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the girl's profile, a hand near her shoulder; the open door; then a bamboo kentongan, small \"101,3\"",
+   "narasi": "Paginya, jam itu ada di bantal Rara. Kain cermin sudah tertutup rapi.",
+   "visual": "Morning: the watch on Rara's pillow beside a lipstick smile; the cloth is neat, two faces press from inside",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    54.6,
+    57.2
+   ],
+   "narasi": "Rara... lihat Om Toni?",
+   "visual": "Grandma, Rara wearing the watch, the mirror between them",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    57.4,
+    60.5
+   ],
+   "narasi": "Ada, Nek. Lagi nemenin Kakek dandan.",
+   "visual": "In the gap: Toni, now black-and-white, while Grandpa paints a smile on his face",
+   "pembicara": "tamu_anak",
+   "twist": true
+  },
+  {
+   "dtk": [
+    60.8,
+    65.9
+   ],
+   "narasi": "Di rumahmu, kalau ada yang meninggal... cerminnya ditutup juga?",
+   "visual": "The scene turns out to be a paper theatre on Ratih's radio desk; the curtain closes; an eye opens in the gap",
    "pembicara": "ratih"
   }
  ]

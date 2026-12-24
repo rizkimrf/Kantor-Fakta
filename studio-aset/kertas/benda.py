@@ -4,6 +4,10 @@ KAYU = ['#4a3222', '#553a28', '#432d1f', '#4f3625']
 def _papan_dinding(K, warna_, x0=-20, n=8, lebar=140, y0=-40, y1=1960, by=8):
     for i in range(n): x = x0 + i * lebar; K.lapis(poli((x, y0), (x + lebar - 4, y0), (x + lebar - 6, y1), (x + 2, y1)), kertas(warna_[i % len(warna_)], .07, .09), by=by, bl=9, ba=.55, tepi=.16, dalam=.18)
 # ---------------- kamar Rara: ranjang, jendela, lampu
+@sprite('jendela_pagi')
+def _jendela_pagi():
+    """kaca jendela kamar yang terang (ditempel di atas bg_kamar untuk adegan pagi)"""
+    K = Sprite(); K.lapis(poli((126, 222), (392, 214), (398, 608), (122, 614)), kertas('#d5dccb', .05), by=0, ba=0, tepi=0, dalam=.18); K.lapis(banyak(G(16, (150, 612), (170, 520), (205, 440)), G(12, (190, 612), (240, 520), (300, 470)), G(10, (140, 612), (135, 560), (128, 500))), kertas('#8d9c86'), by=2, bl=6, ba=.3); K.lapis(banyak(G(20, (258, 214), (260, 612)), G(20, (122, 410), (396, 406))), kertas('#5b3a2a', .06, .12), by=8, bl=8); return dict(jendela_pagi=K.jadi((540, 960)))
 @sprite('bg_kamar')
 def _kamar():
     K = Sprite(); K.lapis(kotak(-9, -9, W + 18, H + 18), kertas('#25403f', .07, .05), ba=0, tepi=0, dalam=0); _papan_dinding(K, ['#2e4b4a', '#2a4545', '#32504e', '#284140'], y1=1300)
@@ -157,6 +161,15 @@ def _jari_tirai():
         for q in (.30, .64): xs = x0 + 160 + L * q; K.datar(banyak(*[G(1.8, (xs + d, y - b * .6 + lk * q), (xs + d + 3, y - 3 + lk * q, xs + d + 3, y + 3 + lk * q, xs + d, y + b * .6 + lk * q)) for d in (-5, 1, 7)]), kertas('#5e564a'), alpha=.6)
         K.lapis(poli((xe - 32, y - b * .54 + lk), (xe - 7, y - b * .52 + lk), (xe + 7, y - b * .18 + lk), (xe - 2, y + 1 + lk), (xe + 10, y + b * .24 + lk), (xe - 5, y + b * .54 + lk), (xe - 32, y + b * .52 + lk)), kertas('#c9bb98', .05), by=2, bl=2, ba=.4, tepi=.3); K.datar(poli((xe - 32, y - b * .46 + lk), (xe - 23, y - b * .48 + lk), (xe - 20, y + b * .34 + lk), (xe - 31, y + b * .45 + lk)), kertas('#2f8a5c'), alpha=.9); o[f'jt{i}'] = K.jadi((x0 + 160, y))
     return o
+@sprite('jw0', 'jw1', 'jw2', 'jw3')
+def _jari_tirai_utuh():
+    """empat jari pucat berkuku utuh tanpa cat hijau yang menyibak tirai dari celahnya"""
+    o = {}
+    for i, (L, b, lk) in enumerate(((112, 15.5, 5), (138, 16.5, 3), (128, 16, -2), (94, 14, -6))):
+        K = Sprite(); x0, y = 360, 960; xe = x0 + 160 + L; K.lapis(P(('M', x0, y - b), ('C', x0 + 90, y - b - 2, xe - 70, y - b - 2 + lk * .3, xe - 22, y - b * .82 + lk), ('C', xe + 4, y - b * .6 + lk, xe + 4, y + b * .75 + lk, xe - 22, y + b * .86 + lk), ('C', xe - 70, y + b + 2 + lk * .3, x0 + 90, y + b + 2, x0, y + b), ('Z',)), kertas('#b7ae9a', .07, .05), by=9, bl=9, ba=.8, dalam=.3, tepi=.5)
+        for q in (.30, .64): xs = x0 + 160 + L * q; K.datar(banyak(*[G(1.8, (xs + d, y - b * .6 + lk * q), (xs + d + 3, y - 3 + lk * q, xs + d + 3, y + 3 + lk * q, xs + d, y + b * .6 + lk * q)) for d in (-5, 1, 7)]), kertas('#5e564a'), alpha=.6)
+        K.lapis(poli((xe - 32, y - b * .54 + lk), (xe - 8, y - b * .52 + lk), (xe + 5, y - b * .26 + lk), (xe + 8, y + lk), (xe + 5, y + b * .28 + lk), (xe - 8, y + b * .54 + lk), (xe - 32, y + b * .52 + lk)), kertas('#c9bb98', .05), by=2, bl=2, ba=.4, tepi=.3); o[f'jw{i}'] = K.jadi((x0 + 160, y))
+    return o
 def panggung_radio(isi, u, t=0, tutup=0.0, intip=0.0, redup=.92, tk='tk', wajah=None):
     """isi = bingkai cerita yang SUDAH jadi (H,W,3 uint8). u 0..1 = kamera mundur dari panggung sepenuh layar ke meja radio; tutup = tirai; intip = jari pucat di celah tirai"""
     x, y, w, h = PANG; e = eio(u); z = math.exp(campur(math.log(W / w), 0, e)) * (1 + .013 * max(0, u - .55)); cx, cy = campur(x + w / 2, 540, e), campur(y + h / 2, 960, e); cam = (z, cx, cy, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['bg_radio'], cam=cam)
@@ -167,7 +180,7 @@ def panggung_radio(isi, u, t=0, tutup=0.0, intip=0.0, redup=.92, tk='tk', wajah=
         if wajah and isi_ and lb > 1: wajah(d, cam, x + w * .5 + lb * .35, y + h * .47, lb / 62)   # sepasang mata bolong mengintip dari celah tirai
         tr('tirai_ka', .23 * (eio((intip - .75) / .9) if wajah and intip > 0 else 0))
         if intip > 0:                                          # jari muncul satu per satu dari celah, tertutup tirai kiri
-            for i in (3, 2, 1, 0): e_ = keluar((intip - (.0, .10, .22, .36)[i]) / .7); tempel(d, S[f'jt{i}'], dx=x + w * .5 - 8 - 520 - (1 - e_) * (JT[i][0] + 40) + (eio((intip - .75) / .9) * 30 if wajah else 0), dy=y + h * .47 + i * 35 - 960, rot=.03 * (i - 1.5) + .02 * halus(t, 2.2, i), cam=cam)
+            for i in (3, 2, 1, 0): e_ = keluar((intip - (.0, .10, .22, .36)[i]) / .7); tempel(d, S[f'{"jw" if tk == "tw" else "jt"}{i}'], dx=x + w * .5 - 8 - 520 - (1 - e_) * (JT[i][0] + 40) + (eio((intip - .75) / .9) * 30 if wajah else 0), dy=y + h * .47 + i * 35 - 960, rot=.03 * (i - 1.5) + .02 * halus(t, 2.2, i), cam=cam)
         tr('tirai_ki', .115 * ce); tempel(d, S['panggung'], cam=cam); tempel(d, S['mik'], rot=.004 * halus(t, 1.1), cam=cam); tempel(d, S['radio'], cam=cam)
     depan(im, True); lx, ly = layar(cam, 540, 830); ax, ay = layar(cam, 852, 210); rx, ry = layar(cam, 994, 1306); g = cahaya(im, t, [(lx, ly, 620 * z, 1.05 * lampu(t), HANGAT), (ax, ay, 260 * z, .55, (.35, .5, 1.2)), (rx, ry, 170 * z, .5 * lampu(t, 3), HANGAT)], biru=.85, jenuh=.62)
     M = np.float32([[z * w / W, 0, 540 + (x - cx) * z], [0, z * h / H, 960 + (y - cy) * z]]); q = cv2.warpAffine(isi, M, (W, H), flags=cv2.INTER_AREA if z * w / W < .7 else cv2.INTER_LINEAR); v = cv2.warpAffine(np.full((H, W, 3), 255, np.uint8), M, (W, H)); hitam = im * 0; tempel_hitam(v, depan)

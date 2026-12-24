@@ -1,12 +1,12 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "id_usulan": "K07",
-  "judul": "Jangan buka kain cermin saat ada yang meninggal di Medan",
+  "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
   "rencana_tayang": "2026-12-27 19:30 WITA",
   "catatan_bos": "",
-  "masalah": "Versi siluet lama JANGAN diunggah. Diganti versi kertas (laporan/2026-12-24/kerja/v5); Bos menyetujui ulang.",
+  "masalah": null,
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
@@ -52,8 +52,17 @@
       "waktu": "2026-12-24T10:26:21Z",
       "siapa": "Ken",
       "teks": "disetujui → produksi: persetujuan versi lama tidak berlaku (Keputusan Bos 24 Des). Disamakan dengan Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-24T19:18+08:00",
+      "siapa": "Kiki",
+      "teks": "v6 gaya kertas (naskah v5, rekaman 24 Des): Kakek hitam-putih sedang menggambar senyumnya di balik kain cermin sejak detik 0; tangan keriput & menerkam di detik 45-48; Om Toni ikut didandani di akhir; 60 fps; cek_kertas 18/18, cek_mulus & cek_monetisasi lulus. Pratinjau dikirim ke Bos 19.13."
     }
   ],
   "video_asset_id": "1c4bf79069eabcd0f7d3e2ee68af4ae1",
-  "thumb_asset_id": "574f98134c7d8d1591baf5dcadc9331a"
+  "thumb_asset_id": "574f98134c7d8d1591baf5dcadc9331a",
+  "sha256": {
+    "master.mp4": "f0860066faab67b2b01e719a375468577ffcd8a77622e575fe29fd6580b1b94d",
+    "final.mp4": "285db938b2fd85edc9524d6eb3a8f4777b60d6f920dbb57ac48cd4ee1a4d02cd"
+  }
 }

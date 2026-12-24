@@ -151,7 +151,8 @@
    ],
    "narasi": "Di cermin, tangan yang memakai jam itu... keriput.",
    "visual": "In the mirror the hand wearing the watch is wrinkled; the painted lids lift; the face lunges",
-   "pembicara": "ratih"
+   "pembicara": "ratih",
+   "twist": true
   },
   {
    "dtk": [
@@ -178,7 +179,8 @@
    ],
    "narasi": "Ada, Nek. Lagi nemenin Kakek dandan.",
    "visual": "In the gap: Toni, now black-and-white, while Grandpa paints a smile on his face",
-   "pembicara": "tamu_anak"
+   "pembicara": "tamu_anak",
+   "twist": true
   },
   {
    "dtk": [
