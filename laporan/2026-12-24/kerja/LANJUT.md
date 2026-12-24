@@ -30,3 +30,5 @@
 - Laptop: tidak lulus = video tidak masuk HASIL (disimpan di MESIN/gagal). Cerita lama tanpa tanda `periksa` dilewati.
 - Bos 00.05: logika gambar & emosi akting dicek per kalimat (aturan di skill `kentongan-inti` §DNA TERKUNCI).
 - K08 Asin, K09 Kak Silau, K10 Hitungan Kedua: kerangka lama tidak sesuai DNA, naskah ditulis ulang oleh Ken; suara menunggu izin kredit Bos.
+- **00.38: Cerita 5 LULUS dan dikirim** (`Radio Kentongan.zip`, sidik 3c1e07d04d88). Uji di lingkungan mirip laptop: 30/30 gambar contoh digambar ulang dengan gudang kosong = COCOK, semua gerbang LULUS; uji sengaja menukar satu gambar = ditolak dengan benar. Menunggu Bos menjalankan ANTREAN.bat di Windows (pertama kali).
+- Naskah Cerita 8, 9, 10: `laporan/2026-12-25/naskah/` (ringkasan di BACA.md), kartu di Kantor berstatus `menunggu`. JANGAN merekam suara sebelum Bos menulis izin kredit di chat (±1.200 kredit, sekali rekam). Setelah izin: sesi yang punya kunci merekam memakai `scripts/suara.py`, menyimpan narasi + waktu kata di folder naskah itu, lalu push; Ken yang membuat adegannya.
