@@ -541,7 +541,7 @@ for E in LIN.get("sfx", []):
         for q_ in range(int(E.get("dur", 2.0) / (.135 * lb))):
             v_ = nd[q_ % len(nd)]
             if v_ is None: continue
-            m_ = int(.105 * lb * SR); x_ = np.arange(m_) / SR; i_ = int(q_ * .135 * lb * SR); s_[i_:i_ + m_] += np.sign(np.sin(2 * np.pi * 392 * 2 ** ((v_ + E.get("geser", 0)) / 12) * x_ * (1 + (lb > 1) * .012 * np.sin(2 * np.pi * 5.3 * x_)))) * np.exp(-x_ / (.09 * lb)) * .5
+            m_ = int(.105 * lb * SR); x_ = np.arange(m_) / SR; i_ = int(q_ * .135 * lb * SR); s_[i_:i_ + m_] += np.sign(np.sin(2 * np.pi * 392 * 2 ** ((v_ - E.get("turun", 0)) / 12) * x_ * (1 + (lb > 1) * .012 * np.sin(2 * np.pi * 5.3 * x_)))) * np.exp(-x_ / (.09 * lb)) * .5
         s_ = sg.lfilter(*sg.butter(2, [320 / (SR / 2), 3000 / (SR / 2)], "band"), s_)[:n_]; s_[-int(.08 * SR):] *= np.linspace(1, 0, int(.08 * SR)); add_lapis(serang(s_, 6), t0, .060 * g, pan=E.get("pan", .3))
     elif j == "tetes":      # Cerita 9: tetes air jatuh jauh di dalam sumur, bergema
         for jj in range(E.get("n", 1)):
@@ -549,7 +549,7 @@ for E in LIN.get("sfx", []):
             for d_, g_ in ((.083, .5), (.139, .4), (.211, .32), (.307, .22), (.433, .15), (.601, .09)): k_ = int(d_ * SR); ek[k_:] += s_[:-k_] * g_
             add(serang(lp(ek, 3000), 4), t0 + jj * E.get("jarak", 1.4), .22 * g, pan=E.get("pan", -.2))
     elif j == "saklar":     # sakelar rumah lama: cetek ganda berbadan
-        for d0, gg in ((0, 1.0), (.034, .7)): n_ = int(.12 * SR); x_ = np.arange(n_) / SR; add(serang(bp(rng.standard_normal(n_), 1300, 6200) * np.exp(-x_ / .005) + np.sin(2 * np.pi * 340 * x_) * np.exp(-x_ / .016) * .8 + np.sin(2 * np.pi * 2150 * x_) * np.exp(-x_ / .008) * .4, 2), t0 + d0, .34 * g * gg, pan=E.get("pan", .15))
+        for d0, gg in [(q_ * E.get("jarak", .3) + a_, b_) for q_ in range(E.get("n", 1)) for a_, b_ in ((0, 1.0), (.034, .7))]: n_ = int(.12 * SR); x_ = np.arange(n_) / SR; add(serang(bp(rng.standard_normal(n_), 1300, 6200) * np.exp(-x_ / .005) + np.sin(2 * np.pi * 340 * x_) * np.exp(-x_ / .016) * .8 + np.sin(2 * np.pi * 2150 * x_) * np.exp(-x_ / .008) * .4, 2), t0 + d0, .34 * g * gg, pan=E.get("pan", .15))
     elif j == "bohlam":     # bohlam menyala: denting kawat pijar + dengung 100 Hz yang berkedip
         d_ = E.get("dur", 1.2); n_ = int(d_ * SR); x_ = np.arange(n_) / SR; kd = (np.interp(x_, np.arange(0, d_ + .06, .06), rng.uniform(.25, 1, len(np.arange(0, d_ + .06, .06))))) * np.minimum(1, (d_ - x_) / .25); s_ = (bp(np.sign(np.sin(2 * np.pi * 100 * x_)), 280, 2400) * 1.5 + np.sin(2 * np.pi * 200 * x_) * .35) * kd + np.sin(2 * np.pi * 3450 * x_) * np.exp(-x_ / .05) * .5 + np.sin(2 * np.pi * 5230 * x_) * np.exp(-x_ / .03) * .3
         add_lapis(serang(lp(s_, 5200), 8), t0, .055 * g, pan=E.get("pan", 0))

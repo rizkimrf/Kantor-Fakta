@@ -22,7 +22,7 @@ def tabur(u, T, p, M):
     b = p['biar']; cam, n = bidik(u, T, (0, (1.02, 540, 1180), (1.12, 540, 1200)), (b - .10, (1.34, 520, 900), (1.46, 520, 890)), batas=(0, 0, W, 2200)); im = kamar(cam, .66)
     if n == 0:
         rara(im, cam, (880, 1530), .74, u, lirik=(-24, 4), alis=1.0, rot=-.10, badan=False); meja_kamar(im, cam); gelas(im, cam, (GX + 30, GY + 40), 1.14, .86, u); j = .05 * math.sin(u * 17); garam(im, cam, GX + 20, 1046, 1210, u, .10, 1.8, n=170, lebar=30)
-        tempel(im, S['stoples'], dx=236 - 540, dy=1640 - 1110, sx=.92, cam=cam); tempel(im, S['sendok'], dx=742 - 540, dy=760 - 720, sx=.86, rot=.62 + j, cam=cam); lengan(im, cam, 'n', (800, 610), 1.05, 3.72); tangan(im, cam, 'tn', (800, 628), .90, 3.86 + j * .6, .2, [.86, .92, .96, .98, .70], u, potong=1300)
+        tempel(im, S['stoples'], dx=214 - 540, dy=1840 - 1110, sx=1.0, cam=cam); tempel(im, S['sendok'], dx=742 - 540, dy=760 - 720, sx=.86, rot=.62 + j, cam=cam); lengan(im, cam, 'n', (800, 610), 1.05, 3.72); tangan(im, cam, 'tn', (800, 628), .90, 3.86 + j * .6, .2, [.86, .92, .96, .98, .70], u, potong=1300)
         L = [(*layar(cam, 800, 700), 900, 1.10, HANGAT), (*layar(cam, 540, 1250), 420, .40, HANGAT)]
     else:
         v = keluar((u - b) / .45); X, Y, s = 470, 1000, 1.02; wx, wy = campur(640, 556, v), campur(1330, 1062, v)
@@ -89,5 +89,8 @@ def kaku(u, T, p, M):
     return cahaya(im, u, [(*layar(cam, 540, 840), 760, .98 * lampu(u, 2), HANGAT), (*layar(cam, 900, 500), 520, .30, DINGIN)], biru=.72, jenuh=.62, terang=1.06)
 # 14. Ratih di meja radio; gelas di sampingnya tinggal setengah
 def radio(u, T, p, M):
-    isi = main_buyut(max(.1, p.get('_t', 2.2)) - .4, 9, dict(menang=.2), M); KAM.clear(); im = panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8)); return im
+    isi = main_buyut(max(.1, p.get('_t', 2.2)) - .4, 9, dict(menang=.2), M); KAM.clear(); im = panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8)); e = eio((u / 1.2 - .45) / .5)
+    if e > .02:                                                 # gelas di samping mikrofon: airnya turun sendiri selagi Ratih bertanya
+        q = im.copy(); c = (1, 540, 960, 540, 960); gelas(q, c, (404, 1788), .50, .80 - .46 * eio((u - 1.6) / max(1.2, T - 3.4)), u); im = cv2.addWeighted(q, e, im, 1 - e, 0)
+    return im
 ADEGAN = dict(awal=awal, pagi=pagi, tabur=tabur, teguk=teguk, asin=asin, kaget=kaget, pegang=pegang, minta=minta, main_danu=main_danu, sampai_pagi=sampai_pagi, tidak_asin=tidak_asin, kaku=kaku, minta_danu=minta_danu, main_buyut=main_buyut, radio=radio)

@@ -57,7 +57,7 @@ def nyalain(u, T, p, M):
 # 8. cuma satu yang gelap
 def satu_gelap(u, T, p, M):
     k = p['kakek']; cam, n = bidik(u, T, (0, (1.02, 540, 980), (1.12, 560, 985)), (k - .10, (2.0, 664, 1030), (2.7, 664, 1020)), batas=BR); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .72).astype(np.uint8); q = [(eio((u - w) / .12) if n == 0 else 1) * (i != 2) for i, w in enumerate((.10, .38, 9, .66, .92))]
-    rumah(im, cam, u, q); o = cahaya(im, u, [(*layar(cam, x, y), 260 * cam[0], .62 * a, HANGAT) for (x, y), a in zip(JD, q)] + [(300, 300, 800, .42, DINGIN)], biru=.92, jenuh=.66, terang=1.08)
+    rumah(im, cam, u, q); o = cahaya(im, u, [(*layar(cam, x, y), 260 * cam[0], .62 * a, HANGAT) for (x, y), a in zip(JD, q)] + [(300, 300, 800, .60, DINGIN), (560, 1150, 700, .42, DINGIN)], biru=1.10, jenuh=.66, terang=1.10)
     for (x, y), a in zip(JD, q): o = silau(o, *layar(cam, x, y), 130 * cam[0], .22 * a) if a > .02 else o
     v = eio((u - k - .55) / .5) if n else 0                      # di jendela yang gelap itu, bohlam kecil menyala sendiri
     return silau(o, *layar(cam, 646, 1062), 24 * cam[0], .9 * v * (1 + .1 * halus(u, 13))) if v > .02 else o
