@@ -42,7 +42,7 @@ while i < len(db):
 _ww = baca(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(v)]).decode().strip().split(",")
 LEBAR = len(_ww) == 2 and int(_ww[0]) > int(_ww[1])
 _gw, _gh = (160, 90) if LEBAR else (90, 160)
-f = np.frombuffer(baca(["ffmpeg", "-v", "error", "-i", str(v), "-vf", f"scale={_gw}:{_gh},format=gray", "-f", "rawvideo", "-"]), np.uint8).reshape(-1, _gh, _gw)
+f = np.frombuffer(baca(["ffmpeg", "-v", "error", "-i", str(v), "-vf", f"fps=30,scale={_gw}:{_gh},format=gray", "-f", "rawvideo", "-"]), np.uint8).reshape(-1, _gh, _gw)
 d = np.concatenate([np.abs(np.diff(f[i:i + 2001].astype(np.int16), axis=0)).mean(axis=(1, 2)) for i in range(0, max(1, len(f) - 1), 2000)]) if len(f) > 1 else np.zeros(0); fps = 30
 # 29 Nov (Bos: video panjang tidak boleh nyendat/glitch): frame hilang & audio-video tidak sinkron
 _dv = float(baca(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration", "-of", "csv=p=0", str(v)]).decode().strip() or 0)
@@ -77,7 +77,8 @@ for k in range(3, len(d) - 3):
 _pr = baca(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate,avg_frame_rate,nb_frames", "-of", "default=nw=1", str(v)]).decode()
 _kv = dict(x.split("=", 1) for x in _pr.split() if "=" in x)
 _rf = lambda s: (lambda a, b: float(a) / float(b) if float(b) else 0)(*s.split("/")) if "/" in s else float(s or 0)
-if abs(_rf(_kv.get("r_frame_rate", "30/1")) - 30) > 0.5 or abs(_rf(_kv.get("avg_frame_rate", "30/1")) - 30) > 0.5:
+_ft = 60 if abs(_rf(_kv.get("r_frame_rate", "30/1")) - 60) < 1 else 30      # 24 Des: gaya kertas 60 bingkai per detik juga sah
+if abs(_rf(_kv.get("r_frame_rate", "30/1")) - _ft) > 0.5 or abs(_rf(_kv.get("avg_frame_rate", "30/1")) - _ft) > 0.5:
     masalah.append(f"kecepatan frame tidak tetap 30 fps (r={_kv.get('r_frame_rate')}, rata-rata={_kv.get('avg_frame_rate')}) - render ulang dengan --fps 30")
 # a2) batas tepi: pinggiran hitam/bingkai menurunkan distribusi Reels Facebook ("Batas tepi video", data Meta 29 Nov)
 import re as _re
