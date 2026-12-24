@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "versi": 3,
- "judul": "Kuku yang tadi kubuang, jatuh lagi di bantalku",
+ "judul": "Kuku yang tadi kamu buang, jatuh lagi di bantalmu",
  "latar": "Kamar tidur kecil di Kota Bandung, malam: kasur, bantal, kolong kasur, langit-langit gelap",
  "kasus": {
   "nomor": 6,
@@ -23,78 +23,78 @@
    "Rambut yang turun di belakangnya"
   ],
   "detail_janggal": {
-   "detik": 21.3,
+   "detik": 22.3,
    "deskripsi": "Saat menghitung jari: rambut hitam sangat panjang turun pelan dari langit-langit di belakangnya; tidak disebut narasi."
   },
   "detail_lain": [
    {
-    "detik": 12.1,
+    "detik": 13.1,
     "deskripsi": "Saat \"seperti ada yang menyusun\": bayangan jari panjang di atas deretan kuku; tidak disebut narasi."
    }
   ],
   "kejadian_pertama": {
    "detik": 0.0,
-   "apa": "Kuku yang tadi kubuang... jatuh di bantalku."
+   "apa": "Kuku yang tadi kamu buang... jatuh di bantalmu."
   },
   "latar_detik": null,
   "emosi": "geli lalu ngeri pada kebiasaan sendiri",
   "dikirim_ke": "orang rumah yang suka potong kuku malam",
   "tanpa_latar": true,
-  "sudut": "aku",
+  "sudut": "kamu",
   "nama_tokoh": []
  },
- "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): orang pertama, kalimat 1 = benda biasa + hal mustahil tanpa nama, 35-45 dtk, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
+ "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): Ratih menceritakan malam penonton sendiri (\"kamu\"), kalimat 1 = hal sehari-hari + hal mustahil tanpa nama, 35-45 dtk, tanpa perkenalan, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
  "adegan": [
   {
    "dtk": [
     0,
-    4.2
+    4.7
    ],
-   "narasi": "Kuku yang tadi kubuang... jatuh di bantalku.",
+   "narasi": "Kuku yang tadi kamu buang... jatuh di bantalmu.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a nail clipping falls slowly from above onto the pillow beside a sleeping face; tips of long hair at the top edge (never mentioned)",
    "pembicara": "ratih",
    "teks_layar": "KUKUNYA BALIK LAGI"
   },
   {
    "dtk": [
-    4.2,
-    7.7
+    4.7,
+    8.7
    ],
-   "narasi": "Kubuang lagi. Balik lagi... jadi dua.",
+   "narasi": "Kamu buang lagi. Balik lagi... jadi dua.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she throws it under the bed; a second one lands",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    7.7,
-    15.2
+    8.7,
+    16.2
    ],
-   "narasi": "Kubuang ke luar jendela. Balik lagi... jadi lima. Berjajar rapi, seperti ada yang menyusun.",
+   "narasi": "Dibuang ke luar jendela. Balik lagi... jadi lima. Berjajar rapi, seperti ada yang menyusun.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she throws them out of the window; five lie in a neat row; the shadow of long fingers moves the last one (never mentioned)",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    15.2,
-    19.1
+    16.2,
+    20.1
    ],
-   "narasi": "Aku pura-pura tidur. Tik... tik... tik.",
+   "narasi": "Kamu pura-pura tidur. Tik... tik... tik.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she pretends to sleep; three more land on the pillow",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    19.1,
-    22.2
+    20.1,
+    23.7
    ],
-   "narasi": "Kuhitung. Sepuluh. Pas... sepuluh jariku.",
+   "narasi": "Kamu hitung. Sepuluh. Pas... sepuluh jarimu.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, ten clippings in two rows; she counts on her fingers, long hair comes down behind her (never mentioned)",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    22.2,
-    26.3
+    23.7,
+    27.7
    ],
    "narasi": "Lalu jatuh satu lagi. Panjang... dan hitam.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, an eleventh one falls: long and black",
@@ -102,26 +102,26 @@
   },
   {
    "dtk": [
-    26.3,
-    30.0
+    27.7,
+    32.9
    ],
-   "narasi": "Itu bukan kukuku. Kuintip kolong kasur. Kosong.",
+   "narasi": "Itu bukan kukumu. Kamu cari pemiliknya di kolong kasur. Kosong.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, her profile; she looks under the bed; nothing",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    30.0,
-    35.1
+    32.9,
+    38.0
    ],
-   "narasi": "Lalu aku sadar. Dari tadi kukunya jatuh... dari atas.",
+   "narasi": "Lalu kamu sadar. Dari tadi kukunya jatuh... dari atas.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, her eyes go up; long hair hangs in front of her",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    35.1,
-    36.9
+    38.0,
+    39.8
    ],
    "narasi": "Kukumu sudah kukembalikan.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then an upside-down pale human face right above",
@@ -131,8 +131,8 @@
   },
   {
    "dtk": [
-    36.9,
-    38.5
+    39.8,
+    41.4
    ],
    "narasi": "Sekarang... jarimu.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the figure hangs from the ceiling over her; a long pale hand opens in front of her",

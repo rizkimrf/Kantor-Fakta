@@ -1,7 +1,7 @@
 {
  "label": "101,3 • KASUS 04 • BANJARMASIN",
  "judul_awal": {
-  "teks": "DASTERKU|*MASIH HANGAT*",
+  "teks": "DASTER IBU|*MASIH HANGAT*",
   "sampai": 3,
   "y": 205
  },
@@ -18,7 +18,7 @@
  "seed": 41,
  "sampul": {
   "gaya": "dna",
-  "teks": "DASTERKU|*MASIH HANGAT*",
+  "teks": "DASTER IBU|*MASIH HANGAT*",
   "adegan": "k04c_hujan",
   "kamera": {
    "z": 1.12,
@@ -60,6 +60,9 @@
    "tr": 0,
    "jeda": 0.05,
    "sub_y": 120,
+   "p": {
+    "tangan": "k:8:-.15"
+   },
    "ancaman": "daster di jemuran mengembang seperti ada isinya, uap hangat keluar dari kerahnya di tengah hujan malam"
   },
   {
@@ -111,7 +114,7 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
      "adegan": "k04c_tidur",
      "gerak": "diam",
      "tr": 0,
@@ -133,8 +136,8 @@
    "potong": [
     {
      "kata": 1,
-     "adegan": "k04_menoleh",
-     "gerak": "diam",
+     "adegan": "k04c_gendong",
+     "gerak": "dorong",
      "tr": 0,
      "sub_y": 265
     }
@@ -146,33 +149,26 @@
    "sub_y": 265
   },
   {
-   "adegan": "k04c_kepala",
-   "gerak": "dorong",
+   "adegan": "k04_naik",
+   "gerak": "diam",
    "tegang": 0.7,
    "tr": 0,
    "potong": [
     {
      "kata": 4,
-     "adegan": "k04_naik",
-     "gerak": "diam",
-     "tr": 0,
-     "sub_y": 265
-    },
-    {
-     "kata": 7,
      "adegan": "k04_kaki",
      "gerak": "diam",
      "tr": 0
     },
     {
-     "kata": 10,
-     "adegan": "k04c_gendong",
+     "kata": 7,
+     "adegan": "k04c_kepala",
      "gerak": "dorong",
-     "tr": 0,
-     "sub_y": 265
+     "tr": 0
     }
    ],
-   "jeda": 0.7
+   "jeda": 0.7,
+   "sub_y": 265
   },
   {
    "adegan": "k04c_angkat",
@@ -181,15 +177,18 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 7,
+     "kata": 8,
      "adegan": "k04c_hujan",
      "gerak": "dorong",
      "tr": 0,
+     "p": {
+      "tangan": 99
+     },
      "sub_y": 120
     }
    ],
    "p": {
-    "tarik": "k:3"
+    "tarik": "k:4"
    },
    "jeda": 0.6
   }

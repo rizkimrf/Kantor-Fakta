@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "versi": 3,
- "judul": "Ibu memanggil dari dapur, padahal Ibu tidur di sebelahku",
+ "judul": "Ibu memanggilmu dari dapur, padahal Ibu tidur di sebelahmu",
  "latar": "Rumah kecil di kampung Kota Yogyakarta: kamar tidur, lorong, dapur gelap, jam dua malam",
  "kasus": {
   "nomor": 5,
@@ -23,7 +23,7 @@
    "Pernah dipanggil suara orang rumah"
   ],
   "detail_janggal": {
-   "detik": 31.6,
+   "detik": 32.1,
    "deskripsi": "Saat \"Aku menutup mulut yang salah\": Ibu di belakang anak itu membuka mata sebentar; tidak disebut narasi."
   },
   "detail_lain": [
@@ -34,26 +34,26 @@
   ],
   "kejadian_pertama": {
    "detik": 0.0,
-   "apa": "Ibu memanggilku dari dapur. Padahal Ibu... tidur di sebelahku."
+   "apa": "Ibu memanggilmu dari dapur. Padahal Ibu... tidur di sebelahmu."
   },
   "latar_detik": null,
   "emosi": "rindu dan takut pada suara Ibu sendiri",
   "dikirim_ke": "kakak, adik, atau teman sekamar",
   "tanpa_latar": true,
-  "sudut": "aku",
+  "sudut": "kamu",
   "nama_tokoh": []
  },
- "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): orang pertama, kalimat 1 = benda biasa + hal mustahil tanpa nama, 35-45 dtk, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
+ "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): Ratih menceritakan malam penonton sendiri (\"kamu\"), kalimat 1 = hal sehari-hari + hal mustahil tanpa nama, 35-45 dtk, tanpa perkenalan, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
  "adegan": [
   {
    "dtk": [
     0,
     5.1
    ],
-   "narasi": "Ibu memanggilku dari dapur. Padahal Ibu... tidur di sebelahku.",
+   "narasi": "Ibu memanggilmu dari dapur. Padahal Ibu... tidur di sebelahmu.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, dark kitchen doorway, a figure like Mother whose neck bends too far; Mother asleep right beside the child",
    "pembicara": "ratih",
-   "teks_layar": "IBU TIDUR DI SEBELAHKU"
+   "teks_layar": "IBU TIDUR DI SEBELAHMU"
   },
   {
    "dtk": [
@@ -69,7 +69,7 @@
     11.2,
     15.2
    ],
-   "narasi": "Aku menutup mulutku. Lalu... ada langkah kaki.",
+   "narasi": "Kamu menutup mulutmu. Lalu... ada langkah kaki.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child covers their own mouth; one wide eye in the dark",
    "pembicara": "ratih"
   },
@@ -85,25 +85,25 @@
   {
    "dtk": [
     18.6,
-    21.7
+    22.2
    ],
-   "narasi": "Berhenti. Kukira... dia sudah pergi.",
+   "narasi": "Berhenti. Kamu kira... dia sudah pergi.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the feet stop; the child lets the hand sink, thinking it left; the feet are still under the door, toes curling (never mentioned)",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    21.7,
-    26.6
+    22.2,
+    27.0
    ],
-   "narasi": "Dia memanggil lagi. Kali ini... pakai suaraku. Bu...",
+   "narasi": "Dia memanggil lagi. Kali ini... pakai suaramu. Bu...",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the door handle moves; the child hears their own voice; sleeping Mother's face",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    26.6,
-    30.6
+    27.0,
+    31.1
    ],
    "narasi": "Dan Ibu, setengah tidur, menjawab... Iya, Nak?",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, Mother's lips move, half asleep",
@@ -111,17 +111,17 @@
   },
   {
    "dtk": [
-    30.6,
-    33.4
+    31.1,
+    33.9
    ],
-   "narasi": "Aku menutup mulut yang salah.",
+   "narasi": "Kamu menutup mulut yang salah.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child still covers their own mouth; behind them Mother's eyes open for a moment (never mentioned)",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    33.4,
-    35.0
+    33.9,
+    35.5
    ],
    "narasi": "Pintunya... terbuka.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then the door opens on a body taller than the frame; the head comes down",
@@ -130,29 +130,29 @@
   },
   {
    "dtk": [
-    35.0,
-    37.8
+    35.5,
+    38.8
    ],
-   "narasi": "Sejak malam itu, sebelahku kosong.",
+   "narasi": "Sejak malam itu, tempat Ibu kosong.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the bed: Mother's pillow is dented and empty",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    37.8,
-    42.9
+    38.8,
+    43.8
    ],
-   "narasi": "Tapi tiap malam... Ibu memanggilku dari dapur. Cuma sekali.",
+   "narasi": "Tapi tiap malam... Ibu memanggilmu dari dapur. Cuma sekali.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child listens; the figure stands in the kitchen doorway again",
    "pembicara": "ratih",
    "twist": true
   },
   {
    "dtk": [
-    42.9,
-    45.9
+    43.8,
+    46.9
    ],
-   "narasi": "Malam ini... aku mau menjawab.",
+   "narasi": "Malam ini... kamu mau menjawab.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the hand leaves the mouth; the mouth begins to open",
    "pembicara": "ratih"
   }

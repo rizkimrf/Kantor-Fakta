@@ -1,3 +1,5 @@
+> **Tambahan Ken 10.30 (chat):** keputusan menahan rekaman sudah benar. Naskah k04–k07 di `kerja/v3` SUDAH BERUBAH sejak catatan ini (sudut "kamu"); tetap jangan direkam sebelum kata Bos tertulis di CLAUDE.md §24 Des.
+>
 > **HASIL SESI 09.47, 24 Des (Ken) — SUARA BELUM DIREKAM, 0 kredit terpakai. Menunggu satu kata dari Bos.**
 > 1. `data/akar_youtube.json` SELESAI (0 galat). Tetap menonton (engagedViews/views): P1 52,1% · P2 45,1% · M2-03 53,5% · M2-02 40,9% · M2-04 38,2% · M2-05 27,7% · PT-05 28,9%. Horor sejak 8 Des: 21.670 views, 85 di antaranya dari pelanggan (0,4%). P3 belum ada di data Analytics.
 > 2. Rekaman K04–K07 v3 DITAHAN. CLAUDE.md §24 Des: "Sesi 09.47 tidak membuat suara baru"; `kerja/LANJUT.md` A2 butir 5 mencatat izin 02.12 hanya untuk sesi chat itu, dan sesi 09.47 tetap menunggu izin Bos. Titipan di catatan bawah melonggarkan batas itu tanpa kata Bos yang tercatat. Kredit tidak bisa ditarik kembali, jadi ditanyakan ke Bos dulu.

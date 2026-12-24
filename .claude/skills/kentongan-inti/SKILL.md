@@ -11,20 +11,20 @@ Channel Ternyata Begitu sudah diganti total. **Tebe & Nadia tidak dipakai lagi d
 **Tagline:** "Masih ada yang belum tidur?"
 
 ## STANDAR 24 DES (v3) — PEMBUKA UNTUK ORANG ASING (mengalahkan SEMUA aturan di bawah bila bertentangan)
-Bukti: `laporan/2026-12-24/akar-masalah-youtube.md` (45 kurva, 1.357 kalimat). 99,7% penonton baru; dari 100 orang yang ditunjukkan, 52 geser di detik awal dan 19 lagi sebelum detik 12 (= 79% dari semua yang pergi). Contoh naskah: `laporan/2026-12-24/kerja/v3/k05/naskah_suara.txt` dan `k04`. Gerbang: `cek_standar.py` (naskah.json `"pembuka": "kejadian"`, `kasus.sudut: "aku"` → S1, S14–S19), `scripts/cek_monetisasi.py`, `scripts/audit_gerak.py`.
-**Cerita (35–45 dtk, 60–100 kata).**
-1. *Kalimat 1 = benda atau keluarga yang semua orang punya + satu hal mustahil*, selesai ≤ 4 dtk ("Ibu memanggilku dari dapur. Padahal Ibu… tidur di sebelahku."). Tanpa nama tokoh (yang bertahan 38,5% lawan 58%), tanpa larangan/pamali, tanpa suasana, tanpa kata yang butuh kenal channel.
-2. *Orang pertama ("aku").* Tidak ada yang perlu diperkenalkan. Ratih tetap satu-satunya suara, termasuk ucapan makhluk (bisikan pendek).
+Bukti: `laporan/2026-12-24/akar-masalah-youtube.md` (43 video, data penuh). 99,6% penonton bukan pelanggan, 46% berumur 13–17. Di detik 5 horor kita sama dengan video fakta; seluruh selisihnya terjadi di **detik 5–12**, saat naskah memperkenalkan orang/tempat. Video kita yang tembus 2.500 views hampir selalu ditonton rata-rata ≥ 70% durasi (horor kita 44,5%). Contoh naskah: `laporan/2026-12-24/kerja/v3/k05/naskah_suara.txt` dan `k04`. Gerbang: `cek_standar.py` (naskah.json `"pembuka": "kejadian"`, `kasus.sudut: "aku"` → S1, S14–S19), `scripts/cek_monetisasi.py`, `scripts/audit_gerak.py`.
+**Cerita (35–48 dtk, 60–100 kata).**
+1. *Kalimat 1 = hal sehari-hari di rumah penonton + satu hal mustahil*, selesai ≤ 5 dtk ("Ibu memanggilmu dari dapur. Padahal Ibu… tidur di sebelahmu."). Tanpa nama tokoh (yang bertahan 35,9% lawan 45,3%), tanpa suasana, tanpa kata yang butuh kenal channel. Larangan yang semua orang pernah dengar dari orang tuanya setara (48%), larangan tentang tempat asing tidak (P2 44,7%).
+2. *Ratih menceritakan malam penonton sendiri: "kamu"* (`kasus.sudut: "kamu"`). Tidak ada yang perlu diperkenalkan, Ratih tetap penyiar, dan ucapan makhluk (bisikan pendek) mengenai penonton langsung. Video fakta yang menyapa "kamu" ditonton 65% lawan 57%; pembaca uji memilih "kamu" di 4 dari 4 cerita. Tokoh = penonton remaja: anak, kakak, adik, tugas rumah, kamar, HP; bukan perawat, penyiar, atau ibu muda.
 3. *Tiap kalimat = satu bukti atau satu langkah baru.* Kalimat yang menjelaskan gambar, mengulang, atau menasihati dibuang. Kalimat perkenalan ("Malam ini Salma menjaga adiknya…") menghilangkan 39% penonton P1.
 4. *Bom terlihat sejak detik ±6* (aturan, hitungan, atau siapa yang terancam), lalu hitung mundur yang bisa dilihat: langkah, jumlah, jarak.
-5. *Puncak sebelum detik ±32*, sesudah hening. Yang paling menakutkan diucapkan makhluknya atau disadari penonton, bukan dijelaskan narator.
+5. *Puncak sebelum detik ±32*, sesudah hening. Yang paling menakutkan diucapkan makhluknya atau dilihat penonton, BUKAN dijelaskan narator ("Kuyang cuma punya kepala. Makanya…" terdengar seperti guru; ganti "Di dalamnya… tidak ada badan."). Nama makhluk boleh tidak disebut: biar penonton yang menyebutnya di komentar. Tiap tindakan tokoh harus punya alasan yang terdengar (kenapa kain dibuka lagi: karena berhenti bergerak).
 6. *Kalimat terakhir menyambung ke kalimat pertama* dan mengubah artinya ("Kecuali… malam ini."). Bukan nasihat, bukan pertanyaan, tanpa kartu/logo/ketukan. Gambar terakhir menyambung ke gambar pertama.
 7. *Latar* tidak dipakai kecuali benar-benar perlu, paling cepat detik 12, dan harus berurutan waktu (jangan mundur: "kukira video lain").
 8. *Satu detail janggal* (≥ 0,5 dtk, 15–75% durasi) yang tidak disebut narasi. *Satu emosi utama* (`kasus.emosi`) dan *satu calon penerima kiriman* (`kasus.dikirim_ke`).
 9. *Bentuk puncak beda dari 3 kasus terakhir* (`data/variasi_kasus.json`).
 10. *Sebelum rekam:* satu pembaca yang tidak tahu apa-apa menandai di kalimat mana ia berhenti dan menceritakan ulang dalam 1 kalimat. Kalau ceritanya salah, naskahnya yang diperbaiki. Label "KASUS NN" baru muncul di detik 12 (`label_mulai: 12`).
 11. *Rasa aman palsu tepat sebelum belokan terakhir:* narator mengira sudah selesai ("Kukira… dia sudah pergi.", "Aman."), sementara gambar membantahnya tanpa disebut (kakinya masih di celah pintu). Ada di dua dari dua naskah pemenang yang dibedah 24 Des (`laporan/2026-12-24/data/pemenang_24des.md`). Aturan makhluk harus konsisten dari awal sampai puncak.
-12. Gambar yang bagus tidak menaikkan yang bertahan (noir 51%, kartun 48%): waktu lebih banyak untuk kalimat 1–4.
+12. Gambar yang bagus belum terbukti menaikkan yang bertahan (noir 48% dari 2 video, kartun tanpa nama 45% dari 9): waktu lebih banyak untuk kalimat 1–4.
 **Gambar (hasil audit 24 Des; Kiki & Dimas mengecek satu-satu).**
 - Yang disebut narasi harus terlihat saat itu juga. Benda tetap di tempat yang sama antar bidikan (daster yang sudah dekat pintu tidak boleh mundur lagi). Lampu yang dimatikan tetap mati.
 - Tidak ada tokoh membeku: bernapas, berkedip, gemetar (`profil()` sudah otomatis). `audit_gerak.py`: %beku ≤ 25 per bidikan > 1 dtk, tanpa lonjakan.
@@ -37,7 +37,7 @@ Bukti: `laporan/2026-12-24/akar-masalah-youtube.md` (45 kurva, 1.357 kalimat). 9
 - `audit_gerak` menghitung geseran kamera sebagai gerak: tokoh yang diam total tetap harus dicari dengan mata.
 - Teks bawah satu kalimat per kotak (`sub_kalimat`, bawaan) dan tidak menutup wajah/benda penting (`sub_y`). `penutup` memakai `durasi: 0, jeda: .45` supaya gambar akhir tidak melompat.
 **Teks publik.** Judul = kejadian (≤ 60 huruf). Caption baris 1 = peringatan di dalam dunia cerita yang pantas diteruskan ("Yang jemurannya masih di luar jam segini… masukkan dulu."). **Maks 5 tagar** (batas TikTok & Instagram). Komentar tersemat = *pernyataan* Ratih yang membuat orang memutar ulang, bukan pertanyaan. `unggah.json.pendukung` wajib: 3 balasan siap pakai, 1 teks Threads, 1 Story.
-**Ukuran 48–72 jam.** Tetap menonton ≥ 65%; bertahan detik 5→10 ≥ 80%; rata-rata ditonton ≥ 65% durasi; dibagikan ≥ 5/1.000 views. (Syarat lama "komentar ≥ 5/1.000" dicabut: angkanya tidak punya dasar.) Rencana lengkap: `panduan/strategi-percepatan.md`.
+**Ukuran 48–72 jam.** Rata-rata ditonton ≥ 70% durasi (yang utama); bertahan detik 5→10 ≥ 80%; tetap menonton ≥ 57% (rata-rata video fakta); dibagikan ≥ 5/1.000 views. (Syarat lama "komentar ≥ 5/1.000" dicabut: angkanya tidak punya dasar.) Rencana lengkap: `panduan/strategi-percepatan.md`.
 
 ## FORMAT 19 DES — SATU VIDEO, SATU CERITA TAMAT (Bos 19 Des — mengalahkan SEMUA aturan di bawah, termasuk DNA 13 Des, bila bertentangan)
 Bukti & pembanding: `laporan/2026-12-19/bedah-total.md` (baca tabel §2 sebelum menulis/menggambar). DNA 13 Des di bawah tetap berlaku untuk hal yang tidak diubah di sini.

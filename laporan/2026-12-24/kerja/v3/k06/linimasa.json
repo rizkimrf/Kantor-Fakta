@@ -55,7 +55,7 @@
    "tr": 0,
    "jeda": 0.05,
    "p": {
-    "jatuh": "k:4:.2"
+    "jatuh": "k:5:.2"
    },
    "sub_y": 265,
    "ancaman": "potongan kuku jatuh pelan dari atas ke bantal di samping wajah yang tidur; di tepi atas ada ujung rambut panjang"
@@ -67,12 +67,12 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
      "adegan": "k06c_dua",
      "gerak": "diam",
      "tr": 0,
      "p": {
-      "jatuh": "k:5:.05"
+      "jatuh": "k:6:.05"
      }
     }
    ]
@@ -128,7 +128,7 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
      "adegan": "k06b_hitung",
      "gerak": "diam",
      "tr": 0,
@@ -165,7 +165,7 @@
      "tr": 0
     },
     {
-     "kata": 6,
+     "kata": 9,
      "adegan": "k06_kosong",
      "gerak": "diam",
      "tr": 0
@@ -234,7 +234,7 @@
   {
    "jenis": "jarum",
    "baris": 0,
-   "kata": 4,
+   "kata": 5,
    "geser": 0.2,
    "dur": 1,
    "g": 0.9
@@ -242,7 +242,7 @@
   {
    "jenis": "jarum",
    "baris": 1,
-   "kata": 5,
+   "kata": 6,
    "geser": 0.05,
    "dur": 1,
    "g": 0.8

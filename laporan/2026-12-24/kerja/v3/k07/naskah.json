@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "versi": 3,
- "judul": "Aku melambai ke cermin, pantulanku diam saja",
+ "judul": "Kamu melambai ke cermin, pantulanmu diam saja",
  "latar": "Rumah keluarga di Kota Medan, malam setelah pemakaman Nenek: kamar Nenek dengan cermin besar tertutup kain putih",
  "kasus": {
   "nomor": 7,
@@ -17,117 +17,117 @@
   ],
   "makhluk": "Pantulan diri sendiri yang keluar dari cermin dan bertukar tempat; wajah manusia, senyum terlalu lebar. Tanpa luka.",
   "pemicu_komentar": [
-   "Yang melambai di awal: dia atau aku",
+   "Yang melambai di awal: dia atau kamu",
    "Kebiasaan menutup cermin saat ada yang meninggal",
    "Salahnya di lupa atau di membuka",
    "Ujung jari di bingkai bawah cermin"
   ],
   "detail_janggal": {
-   "detik": 17.4,
+   "detik": 17.9,
    "deskripsi": "Saat cermin ditutup: ujung jari pucat mencengkeram bingkai bawah cermin; tidak disebut narasi."
   },
   "detail_lain": [
    {
-    "detik": 12.4,
+    "detik": 13.2,
     "deskripsi": "Saat \"Semua cermin harus ditutup kain\": salah satu kain bergerak seperti didorong dari dalam; tidak disebut narasi."
    }
   ],
   "kejadian_pertama": {
    "detik": 0.0,
-   "apa": "Aku melambaikan tangan ke cermin. Pantulanku... diam saja."
+   "apa": "Kamu melambaikan tangan ke cermin. Pantulanmu... diam saja."
   },
   "latar_detik": null,
   "emosi": "penasaran yang ingin diperdebatkan (yang asli yang mana)",
   "dikirim_ke": "teman menonton, untuk menebak bareng",
   "tanpa_latar": true,
-  "sudut": "aku",
+  "sudut": "kamu",
   "nama_tokoh": []
  },
- "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): orang pertama, kalimat 1 = benda biasa + hal mustahil tanpa nama, 35-45 dtk, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
+ "catatan": "Versi 3, 24 Des 2026 (Bos 02.09-02.12: riset akar masalah dulu, naskah diperkuat, suara baru diizinkan): Ratih menceritakan malam penonton sendiri (\"kamu\"), kalimat 1 = hal sehari-hari + hal mustahil tanpa nama, 35-45 dtk, tanpa perkenalan, kalimat terakhir menyambung ke kalimat pertama. Bukti: laporan/2026-12-24/akar-masalah-youtube.md.",
  "adegan": [
   {
    "dtk": [
     0,
     4.7
    ],
-   "narasi": "Aku melambaikan tangan ke cermin. Pantulanku... diam saja.",
+   "narasi": "Kamu melambaikan tangan ke cermin. Pantulanmu... diam saja.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a hand waves at an old mirror; the reflection stands still and looks out",
    "pembicara": "ratih",
-   "teks_layar": "PANTULANKU DIAM SAJA"
+   "teks_layar": "PANTULANMU DIAM SAJA"
   },
   {
    "dtk": [
     4.7,
     7.4
    ],
-   "narasi": "Aku mundur. Dia malah maju.",
+   "narasi": "Kamu mundur. Dia malah maju.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she steps back; the reflection walks forward",
    "pembicara": "ratih"
   },
   {
    "dtk": [
     7.4,
-    10.0
+    12.0
    ],
-   "narasi": "Aku menangis. Dia... tersenyum.",
-   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she cries; the reflection smiles too wide",
+   "narasi": "Nenek baru meninggal, kamu masih menangis. Dia... tersenyum.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a portrait with a black ribbon; she cries; the reflection smiles too wide",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    10.0,
-    16.5
+    12.0,
+    17.0
    ],
-   "narasi": "Nenek baru meninggal. Semua cermin harus ditutup kain. Yang ini... aku lupa.",
-   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, a portrait with a black ribbon; mirrors under white cloth, one cloth moves (never mentioned); the uncovered one: palms on the glass",
+   "narasi": "Semua cermin harus ditutup kain. Yang ini... kamu lupa.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, mirrors under white cloth, one cloth moves (never mentioned); the uncovered one: palms on the glass",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    16.5,
-    22.1
+    17.0,
+    23.1
    ],
-   "narasi": "Cepat-cepat kututup. Aman. Lalu kainnya bergerak... seperti ada yang bernapas.",
-   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she throws the cloth over it; pale fingertips hold the lower frame (never mentioned); the cloth breathes",
+   "narasi": "Cepat-cepat kamu tutup. Kainnya bergerak, seperti ada yang bernapas... lalu berhenti.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, she throws the cloth over it; pale fingertips hold the lower frame (never mentioned); the cloth breathes, then stops",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    22.1,
-    25.7
+    23.1,
+    27.1
    ],
-   "narasi": "Kubuka sedikit. Cerminnya kosong. Pantulanku... hilang.",
+   "narasi": "Kamu buka sedikit. Cerminnya kosong. Pantulanmu... hilang.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, her hand lifts the cloth; the mirror shows the room but not her",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    25.7,
-    28.3
+    27.1,
+    29.7
    ],
-   "narasi": "Dia... sudah di belakangku.",
+   "narasi": "Dia... sudah di belakangmu.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then her own pale face, smiling, outside the mirror, behind her",
    "pembicara": "ratih",
    "jeda": true
   },
   {
    "dtk": [
-    28.3,
+    29.7,
     33.3
    ],
-   "narasi": "Kain itu supaya dia tidak keluar. Dan aku... membukanya.",
+   "narasi": "Tangannya di bahumu. Dingin... seperti kaca.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, fingers on her shoulder; the cloth on the floor",
-   "pembicara": "ratih",
-   "twist": true
+   "pembicara": "ratih"
   },
   {
    "dtk": [
     33.3,
     38.3
    ],
-   "narasi": "Sekarang dia yang melambaikan tangan. Aku... di dalam cermin.",
+   "narasi": "Sekarang dia yang melambaikan tangan. Kamu... di dalam cermin.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the one outside waves; the real girl bangs on the glass from inside",
-   "pembicara": "ratih"
+   "pembicara": "ratih",
+   "twist": true
   }
  ],
  "pembuka": "kejadian"

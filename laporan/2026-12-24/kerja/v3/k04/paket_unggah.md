@@ -1,12 +1,12 @@
-# Paket unggah MANUAL Bos — Hujan dari sore, tapi dasterku di jemuran masih hangat (K04, versi 3)
-Rudi, 24 Des 2026. Shorts 9:16, 43 detik. Isi sama dengan `unggah.json`.
+# Paket unggah MANUAL Bos — Kamu lupa angkat jemuran, tapi daster Ibu masih hangat (K04, versi 3)
+Rudi, 24 Des 2026. Shorts 9:16, 44 detik. Isi sama dengan `unggah.json`.
 **Usulan tayang:** 2026-12-24 20:00 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Kasus" · Sampul: thumbnail.png.
 
 ## YouTube Shorts
-Judul: Hujan dari sore, tapi dasterku di jemuran masih hangat
+Judul: Kamu lupa angkat jemuran, tapi daster Ibu masih hangat
 Deskripsi:
 ```
-Hujan dari sore, tapi dasterku di jemuran hangat, seperti baru dipakai orang.
+Kamu lupa angkat jemuran. Hujan dari sore, tapi daster Ibu hangat, seperti baru dipakai orang.
 Yang jemurannya masih di luar jam segini... masukkan dulu.
 Kasus 04 · Banjarmasin, Kalimantan Selatan.
 Cerita fiksi. Semua tokoh dan kejadian rekaan.
@@ -29,13 +29,13 @@ Lokasi (TikTok & Instagram): Banjarmasin
 1. 30 menit pertama, balas komentar sebagai Ratih:
 - Penonton jemurannya masih di luar: "Raba dulu kainnya. — Ratih"
 - Penonton melihat bayangan di dinding: "Kamu lihat juga? Kak Ratih kira cuma Kak Ratih. — Ratih"
-- Penonton bertanya nasib bayinya: "Bayinya tidur nyenyak. Justru itu yang bikin Kak Ratih tidak tidur. — Ratih"
+- Penonton bertanya nasib adiknya: "Adikmu tidur nyenyak. Justru itu yang bikin Kak Ratih tidak tidur. — Ratih"
 2. Story Instagram & Facebook: bagikan Reels-nya, tulis "Jemuran di rumahmu sudah masuk semua?", stiker pilihan Sudah · Belum.
 3. Threads (teks saja):
 ```
 Hujan dari sore.
 
-Dasterku di jemuran kering. Hangat.
+Daster Ibu di jemuran kering. Hangat.
 
 Di lengannya ada bekas bedak bayi.
 

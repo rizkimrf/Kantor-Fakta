@@ -1,7 +1,7 @@
 {
  "label": "101,3 • KASUS 05 • YOGYAKARTA",
  "judul_awal": {
-  "teks": "IBU TIDUR|*DI SEBELAHKU*",
+  "teks": "IBU TIDUR|*DI SEBELAHMU*",
   "sampai": 3,
   "y": 205
  },
@@ -18,7 +18,7 @@
  "seed": 53,
  "sampul": {
   "gaya": "dna",
-  "teks": "IBU TIDUR|*DI SEBELAHKU*",
+  "teks": "IBU TIDUR|*DI SEBELAHMU*",
   "adegan": "k05b_tekuk",
   "kamera": {
    "z": 1.1,
@@ -147,7 +147,7 @@
      "sub_y": 200
     },
     {
-     "kata": 3,
+     "kata": 4,
      "adegan": "k05b_kaki",
      "gerak": "diam",
      "tr": 0,

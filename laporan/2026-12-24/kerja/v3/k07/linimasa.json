@@ -1,7 +1,7 @@
 {
  "label": "101,3 • KASUS 07 • MEDAN",
  "judul_awal": {
-  "teks": "PANTULANKU|*DIAM SAJA*",
+  "teks": "PANTULANMU|*DIAM SAJA*",
   "sampai": 3,
   "y": 205
  },
@@ -18,7 +18,7 @@
  "seed": 67,
  "sampul": {
   "gaya": "dna",
-  "teks": "PANTULANKU|*DIAM SAJA*",
+  "teks": "PANTULANMU|*DIAM SAJA*",
   "adegan": "k07b_sampul",
   "kamera": {
    "z": 1.0,
@@ -80,13 +80,19 @@
    ]
   },
   {
-   "adegan": "k07_nangis",
-   "gerak": "dorong",
+   "adegan": "k07_kamar",
+   "gerak": "geser",
    "tegang": 0.5,
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
+     "adegan": "k07_nangis",
+     "gerak": "dorong",
+     "tr": 0
+    },
+    {
+     "kata": 6,
      "adegan": "k07b_senyum",
      "gerak": "diam",
      "tr": 0,
@@ -95,19 +101,13 @@
    ]
   },
   {
-   "adegan": "k07_kamar",
+   "adegan": "k07_tutupan",
    "gerak": "geser",
    "tegang": 0.4,
    "tr": 0,
    "potong": [
     {
-     "kata": 3,
-     "adegan": "k07_tutupan",
-     "gerak": "diam",
-     "tr": 0
-    },
-    {
-     "kata": 8,
+     "kata": 5,
      "adegan": "k07b_kaca",
      "gerak": "tajam",
      "tr": 0,
@@ -126,10 +126,14 @@
      "adegan": "k07_kain",
      "gerak": "dorong",
      "tr": 0,
+     "p": {
+      "henti": "k:10:-.1"
+     },
      "sub_y": 200
     }
    ],
-   "sub_y": 200
+   "sub_y": 200,
+   "jeda": 0.7
   },
   {
    "adegan": "k07_sibak",
@@ -138,13 +142,13 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
      "adegan": "k07_kosong",
      "gerak": "diam",
      "tr": 0
     },
     {
-     "kata": 4,
+     "kata": 5,
      "adegan": "k07_kosong2",
      "gerak": "diam",
      "tr": 0
@@ -175,7 +179,7 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 6,
+     "kata": 3,
      "adegan": "k07_lantai",
      "gerak": "diam",
      "tr": 0
@@ -213,7 +217,7 @@
   {
    "jenis": "bisik",
    "baris": 4,
-   "kata": 6,
+   "kata": 5,
    "dur": 1.8,
    "pan": -0.5
   },
@@ -244,14 +248,14 @@
   {
    "jenis": "bisik",
    "baris": 7,
-   "kata": 3,
+   "kata": 0,
    "dur": 1.6,
    "pan": 0.6
   },
   {
    "jenis": "sapu",
    "baris": 7,
-   "kata": 8,
+   "kata": 3,
    "n": 1,
    "pjg": 0.6,
    "g": 0.7

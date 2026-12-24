@@ -76,10 +76,11 @@ def gerbang_kasus(f, n, adegan, narasi_semua, ks, w, total, kpd, tsuara, durasi_
         awal12 = " ".join(w[:int(LATAR_MIN_DTK * kpd)]).lower(); la = re.findall(LATAR_AWAL, awal12)
         cek(f"S14 latar (siapa, di mana, kenapa) paling cepat detik {LATAR_MIN_DTK}", not la and ((ld is None and K.get("tanpa_latar") is True) or (ld is not None and float(ld) >= LATAR_MIN_DTK)), f"latar_detik {ld}{' (tanpa_latar)' if K.get('tanpa_latar') else ''}; kata latar di awal: {la[:3] or '-'}")
         cek("S15 kalimat terakhir pernyataan yang bisa dikutip, bukan pertanyaan", ks and not ks[-1].strip().endswith("?"), f"\"{ks[-1] if ks else ''}\"")
-        if K.get("sudut") == "aku":   # orang asing harus paham kalimat 1: benda/keluarga + hal mustahil, tanpa nama tokoh
+        if K.get("sudut") in ("aku", "kamu"):   # orang asing harus paham kalimat 1: benda/keluarga + hal mustahil, tanpa nama tokoh
             tiga = " ".join(ks[:4]); nama = [x for i, x in enumerate(re.findall(r"(?<![.?!…] )(?<!^)\b[A-Z][a-z]+", tiga)) if x.lower() not in KELUARGA]
-            cek("S17 4 kalimat pertama tanpa nama tokoh (data: kalimat bernama 38,5% bertahan vs 58,0%)", not nama and not K.get("nama_tokoh"), f"nama: {nama or '-'}")
-            cek("S18 sudut \"aku\" + hal mustahil di 2 kalimat pertama", re.search(r"\b(aku|\w+ku)\b", " ".join(ks[:2]).lower()), f"\"{' '.join(ks[:2])}\"")
+            cek("S17 4 kalimat pertama tanpa nama tokoh (43 video: horor bernama 35,9% bertahan, tanpa nama 45,3%)", not nama and not K.get("nama_tokoh"), f"nama: {nama or '-'}")
+            pola = r"\b(kamu|\w+mu)\b" if K["sudut"] == "kamu" else r"\b(aku|\w+ku)\b"
+            cek(f"S18 sudut \"{K['sudut']}\" + hal mustahil di 2 kalimat pertama", re.search(pola, " ".join(ks[:2]).lower()), f"\"{' '.join(ks[:2])}\"")
             cek(f"S19 durasi <= {AKU_DURASI} dtk", (durasi_nyata or total / 1.75) <= AKU_DURASI, f"{durasi_nyata or total / 1.75:.1f} dtk")
         cek("S16 emosi utama & calon penerima kiriman dicatat (kasus.emosi, kasus.dikirim_ke)", K.get("emosi") and K.get("dikirim_ke"), f"{K.get('emosi')} -> {K.get('dikirim_ke')}")
     else:
@@ -261,7 +262,7 @@ def main(folder):
     total = len(w)
 
     kpd = KATA_PER_DTK.get(fmt, 2.2)
-    aku = (n.get("kasus") or {}).get("sudut") == "aku"
+    aku = (n.get("kasus") or {}).get("sudut") in ("aku", "kamu")
     if fmt in FORMAT:
         lo, hi = FORMAT[fmt]["kata"]
         if aku: lo, hi = AKU_KATA   # 24 Des (riset akar masalah): 35-45 dtk, puncak sebelum detik 32

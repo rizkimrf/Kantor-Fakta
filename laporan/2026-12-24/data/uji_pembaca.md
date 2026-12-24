@@ -19,3 +19,13 @@ Rata-rata kalimat 1: lama 6,75 → baru 7,75. Rata-rata akhir: lama 6,25 → bar
 | K06 | 7 · 8 · 9 · 8 · 9 · **9** | habis | ya, "nyambung mulus ke awal" | "JARIMU?? aku tidur ngepal malam ini." |
 | K07 | 8 · 8 · 8 · 7 · 7 · 7 | habis | tidak | "Cermin kamarku langsung kututupin handuk." |
 Sesudah putaran 2: K04 kalimat 2 dipendekkan; K07 kalimat 8 ("kata mutiara, memotong tegang") diganti sebab-akibat "Kain itu supaya dia tidak keluar. Dan aku… membukanya."
+
+## Putaran 3 (24 Des 10.15): "aku" lawan "kamu", satu pembaca AI (remaja 16 tahun), label X/Y diacak, tidak diberi tahu mana yang baru
+| Cerita | "aku": kalimat 1 · baris 3 · akhir | "kamu": kalimat 1 · baris 3 · akhir | Pilihan |
+|---|---|---|---|
+| K05 | 8 · 7 · 7 | **9 · 8 · 8** | kamu ("terasa menimpaku") |
+| K04 | 6 · 6 · 6 | **7 · 8 · 7** | kamu ("daster dan bayi sendiri terasa cerita ibu-ibu") |
+| K06 | 7 · 7 · 8 | **8 · 8 · 8** | kamu ("otomatis melihat jariku") |
+| K07 | 6 · 5 · 6 | **7 · 6 · 7** | kamu, tipis; cerita paling biasa |
+Yang diganti sesudahnya: K04 "Kuyang cuma punya kepala. Makanya…" (terdengar seperti guru, malah lucu) → "Dia memakai daster Ibu. Tapi di dalamnya… tidak ada badan."; K05 "sebelahmu kosong" → "tempat Ibu kosong", "ingin" → "mau"; K06 alasan mencari di kolong; K07 latar digabung dengan tangis ("Nenek baru meninggal, kamu masih menangis. Dia… tersenyum."), kain dibuka karena berhenti bergerak, kalimat penjelas diganti "Tangannya di bahumu. Dingin… seperti kaca."
+Batas: satu pembaca AI, teks tanpa suara dan gambar.

@@ -1,0 +1,11 @@
+FAKTA: "kamu/-mu" di 12 kata pertama 16 video 57.9 | tanpa 10 video 54.8 | selisih 3.2 p=0.090
+  rata-rata ditonton: kamu 65.3 | tanpa 56.7 | selisih 8.6 p=0.070
+HOROR A benda+mustahil tanpa nama | 6 video | rata-rata 46.9 | rentang 43.4 - 53.6
+HOROR D larangan | 2 video | rata-rata 48.3 | rentang 44.7 - 52.0
+HOROR B suasana/waktu dulu | 3 video | rata-rata 40.1 | rentang 38.4 - 41.2
+HOROR C memakai nama tokoh | 6 video | rata-rata 35.9 | rentang 27.5 - 43.9
+A lawan C: selisih 10.9 p=0.005
+A lawan B: selisih 6.8 p=0.012
+tanpa nama (A+B+D) lawan nama (C): selisih 9.4 p=0.003
+fakta 56.7 horor 42.0
+regresi tetap ~ horor + kamu + tren/10 hari: [('dasar', np.float64(56.9), '±', np.float64(4.4)), ('horor', np.float64(-6.6), '±', np.float64(8.9)), ('kamu', np.float64(3.6), '±', np.float64(4.3)), ('tren', np.float64(-3.0), '±', np.float64(3.8))]
