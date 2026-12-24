@@ -1,0 +1,11 @@
+[
+{"nama":"A_tanahliat","seed":101,"langkah":6,"cfg":2.4,"ukuran":[704,1216],
+ "prompt":"stop-motion clay animation still, stylized little girl with oversized round head, wide white eyes with tiny pinprick pupils, dark circles under eyes, tiny straight mouth, short black hair, mustard pajamas, clay grandmother with white bun behind her, dim teal bedroom, single amber lamp, uncanny, handmade miniature set",
+ "negatif":"realistic human, photo of a person, cute, happy, bright daylight, anime, text, watermark, blurry, blood, extra limbs"},
+{"nama":"B_porselen","seed":102,"langkah":6,"cfg":2.4,"ukuran":[704,1216],
+ "prompt":"stylized 3D animated horror short film still, eerie doll-like little girl with smooth pale round face, large blank eyes with tiny pupils, tiny mouth, short black hair, mustard pajamas, thin old grandmother in maroon dress standing behind her in shadow, foggy dim bedroom, muted desaturated colors, single amber lamp, uncanny minimal design",
+ "negatif":"realistic human, photo of a person, cute, happy, bright daylight, anime, text, watermark, blurry, blood, extra limbs"},
+{"nama":"C_tinta","seed":103,"langkah":6,"cfg":2.4,"ukuran":[704,1216],
+ "prompt":"dark gothic storybook illustration, scratchy ink crosshatching and watercolor wash, little girl with large pale head and big hollow tired eyes, thin neck, short black hair, mustard pajamas, hunched old grandmother with white bun beside her on a wooden bed, night bedroom, muted teal and sepia, single amber lamp, eerie, stylized",
+ "negatif":"realistic human, photo, cute, happy, bright daylight, anime, 3d render, text, watermark, blurry, blood, extra limbs"}
+]

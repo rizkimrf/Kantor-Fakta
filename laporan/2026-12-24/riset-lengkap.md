@@ -31,3 +31,17 @@ Diminta Bos 12.30 ("riset lagi secara menyeluruh"). Menggantikan kesimpulan `aka
 
 ## Keputusan yang diminta ke Bos
 Tampilan baru (wajah terlihat, kamar terang hangat; mengubah pilihan "siluet noir" 19 Des) · Ratih tetap narator + suara Rara (cucu) & Nenek (suara lama yang sudah ada) · ±1.000 kredit ElevenLabs untuk K04–K07.
+
+## Tambahan 13.24 — gaya gambar mana yang terbukti (perintah Bos 13.23)
+96 video horor Indonesia dari sampel yang sama: 33 yang lewat 20.000 views (maks 3 per kanal) dan 63 yang mentok 900–1.700 (acak, maks 2 per kanal). Gaya dinilai dari gambarnya (`data/youtube/gaya.py`).
+
+| Gaya | Lewat 20 rb | ≥ 100 rb | Tertinggi |
+|---|---|---|---|
+| Boneka ganjil (wajah jelas, bertekstur, mata/raut "salah", warna redup) | 8 dari 10 | 8 | 2.302.693 |
+| Kartun 3D sederhana | 10 dari 18 | 3 | 1.301.085 |
+| Ilustrasi/lukisan/anime dewasa | 3 dari 11 | 0 | 40.952 |
+| Kartun polos 2D | 4 dari 37 | 0 | 28.540 |
+| Siluet | 0 dari 9 | 0 | 1.495 |
+| Orang nyata/AI foto/film (bukan animasi) | 8 dari 9 | 2 | 732.094 |
+
+Boneka ganjil vs kartun polos: p 0,0001 (uji Fisher). Batasan: penilaian satu orang (Ken), 31 video teratas sempat terlihat bersama angka views-nya sebelum dinilai, jumlah kecil, dan 8 boneka ganjil yang tembus berasal dari 4 kanal. Koreksi: "wajah kartun jelas 39/109" di temuan 2 menggabungkan gaya yang sangat berbeda; yang mengangkat angkanya adalah boneka ganjil dan 3D, bukan kartun polos.
