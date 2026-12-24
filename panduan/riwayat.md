@@ -94,3 +94,4 @@
 - 2026-12-22 (produksi, menunggu Bos) | K05 "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta" (KASUS 05) | suara meniru orang rumah; latar kamar tidur, lorong, dapur; twist: meniru anak supaya Ibu menjawab
 - 2026-12-23 (produksi, menunggu Bos) | K06 "Jangan potong kuku malam hari di Bandung" (KASUS 06) | potongan kuku dikembalikan satu per satu; latar kamar tidur, kolong kasur, langit-langit; twist: gantian makhluk minta kukunya dipotong
 - 2026-12-23 (produksi, menunggu Bos) | K07 "Jangan buka kain cermin saat ada yang meninggal di Medan" (KASUS 07) | cermin tertutup kain; latar kamar Nenek; twist: kain itu supaya mereka tidak keluar, pantulan berdiri di belakang Tia
+- 2026-12-23 ±18.41 WITA | K04 "Jangan jemur baju sampai malam di Banjarmasin" (KASUS 04) | Bos unggah manual Instagram & Facebook, YouTube -RkKRsra_2E (dicocokkan 24 Des); TikTok belum → tayang

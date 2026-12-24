@@ -1,12 +1,12 @@
 {
-  "tahap": "disetujui",
+  "tahap": "produksi",
   "id_usulan": "K07",
   "judul": "Jangan buka kain cermin saat ada yang meninggal di Medan",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
   "rencana_tayang": "2026-12-27 19:30 WITA",
   "catatan_bos": "",
-  "masalah": null,
+  "masalah": "Versi siluet lama JANGAN diunggah. Diganti versi kertas (laporan/2026-12-24/kerja/v5); Bos menyetujui ulang.",
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
@@ -47,6 +47,11 @@
       "waktu": "2026-12-23T14:28:45+08:00",
       "siapa": "Bos",
       "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des sesi 18.17."
+    },
+    {
+      "waktu": "2026-12-24T10:26:21Z",
+      "siapa": "Ken",
+      "teks": "disetujui → produksi: persetujuan versi lama tidak berlaku (Keputusan Bos 24 Des). Disamakan dengan Kantor Visual."
     }
   ],
   "video_asset_id": "1c4bf79069eabcd0f7d3e2ee68af4ae1",

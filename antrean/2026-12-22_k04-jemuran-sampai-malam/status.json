@@ -10,8 +10,10 @@
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "id": "manual",
-      "waktu": "2026-12-24T12:32:31+08:00"
+      "id": "-RkKRsra_2E",
+      "waktu": "2026-12-24T12:32:31+08:00",
+      "url": "https://youtube.com/shorts/-RkKRsra_2E",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "catatan": "unggah manual"
@@ -58,5 +60,15 @@
     }
   ],
   "video_asset_id": "c2f61bc84759b01d1c0340e886255289",
-  "thumb_asset_id": "af13aee71c63e0f82a5563fe36aa3903"
+  "thumb_asset_id": "af13aee71c63e0f82a5563fe36aa3903",
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-24T10:23+00:00",
+      "video_id": "-RkKRsra_2E",
+      "umur_jam": 23.5,
+      "views": 1358,
+      "likes": 15,
+      "komentar": 0
+    }
+  }
 }

@@ -1,12 +1,12 @@
 {
-  "tahap": "disetujui",
+  "tahap": "produksi",
   "id_usulan": "K05",
   "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
   "rencana_tayang": "2026-12-25 19:30 WITA",
   "catatan_bos": "",
-  "masalah": null,
+  "masalah": "Versi siluet lama JANGAN diunggah. Diganti versi kertas (laporan/2026-12-24/kerja/v5); Bos menyetujui ulang.",
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
@@ -47,6 +47,11 @@
       "waktu": "2026-12-22T19:12:40+08:00",
       "siapa": "Bos",
       "teks": "Setujui (tombol Kantor Visual); diterapkan Ken 23 Des 09.56."
+    },
+    {
+      "waktu": "2026-12-24T10:26:21Z",
+      "siapa": "Ken",
+      "teks": "disetujui → produksi: persetujuan versi lama tidak berlaku (Keputusan Bos 24 Des). Disamakan dengan Kantor Visual."
     }
   ],
   "video_asset_id": "dbcd97e242af7e85732162b6382ff6f9",

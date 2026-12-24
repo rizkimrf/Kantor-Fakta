@@ -24,6 +24,37 @@
 > 4. K08–K10 belum boleh memakai ElevenLabs. Kartu usulan baru tidak perlu hari ini.
 > Sesi 18.17: K05 dan K04 versi 3 direncanakan tayang 19.00 dan 20.00 bila Bos menyetujui; siapkan kartu "Siap diunggah manual". Ukuran 72 jam ada di `akar-masalah-youtube.md` bagian akhir.
 
+# Evaluasi harian — Kam 24 Des 2026, 18.40 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` & `tarik_akar.py` (10.23 UTC; Analytics telat ±2 hari) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P2**) · Supermetrics: Reels publik (`data/ig_publik.csv`) & rata-rata tonton TikTok.
+**Kantor Visual:** K08 Asin, K09 Kak Silau, K10 Hitungan Kedua disetujui Bos (12.32 WITA). Suaranya BELUM boleh direkam: izin kredit 24 Des hanya untuk K06, K05, K07. K05–K07 di `antrean/` dikembalikan ke `produksi` (persetujuan versi siluet tidak berlaku).
+**Malam ini (unggah manual Bos):** II 6/9 lalu II 7/9 (aset sama dengan yang dicek 23 Des, tanpa QC ulang). K06 versi kertas: pratinjau kedua di chat 17.28, menunggu Bos.
+
+## Kasus tamat — Gerbang Pasar
+| Umur | Kasus | YT views | YT tetap menonton* | YT % ditonton | YT komentar/1.000 | YT subs/1.000 | IG views / komentar | IG rata-rata ditonton | TikTok views / komentar / rata tonton |
+|---|---|---|---|---|---|---|---|---|---|
+| ±95 jam | P1 Jangan Bersiul | 1.436 (+7) | 52,1% | 46,8% | 1,4 (2) | 3,5 (5) | 2.419 / 0 | UNKNOWN | 166 / 2 / 23,2 dtk (32%) |
+| ±72 jam | P2 Bel Kamar 7 | 1.287 (+11) | 45,1% | 51,0% | 0 | 0,8 (1) | 1.841 / 0 | UNKNOWN | 425 / 0 / 10,6 dtk (15%) |
+| ±48 jam (47,0 j) | P3 Menyapu | 1.397 (+12) | UNKNOWN | UNKNOWN | 0 | UNKNOWN | 1.869 / 0 | UNKNOWN | 280 / 0 / 12,1 dtk (17%) |
+| ±24 jam (23,5 j) | **K04 Jemuran** | 1.358 | UNKNOWN | UNKNOWN | 0 | UNKNOWN | **6.891 / 5** | UNKNOWN | belum diunggah |
+
+*engagedViews ÷ views dari Analytics; belum dicocokkan dengan angka "tetap menonton" di Studio.
+- **P3: GAGAL** (0 komentar dari 3.546 views gabungan). **P1 & P2: tetap GAGAL**, kini juga di tetap menonton (syarat ≥ 65%).
+- **K04: belum dinilai** (dibaca Jum 25 malam). Sementara 0,6 komentar/1.000. Views Instagram-nya 2,8× P1 dan tertinggi dari 14 Reels 11–23 Des; YouTube-nya biasa.
+- Yang belum diketahui: kenapa K04 naik di Instagram (n=1; isi komentar dan rata-rata tonton tidak terbaca). K04 memakai gaya siluet lama, pertanyaan penutup lama, dan kalimat kedua tentang benda yang mengancam. Gaya kertas tetap dikunci; K04 = angka pembanding.
+
+## ATURAN DIKUNCI (bukti 2 kasus)
+**Kalimat perkenalan "Malam ini [nama] … di [kota]" di detik 6–9 mengusir penonton:** P1 −9,1 poin dan P2 −7,4 poin di detik 8. P2 juga −9,3 di detik 6, tepat sebelum kalimat itu. Sisa detik 10: 64% dan 65%. Jadi detik 0–12 hanya kejadian aneh; orang & tempat sesudahnya (sudah tertulis di §STANDAR 24 DES).
+
+## Serial lama & akun
+- YT: II 5/9 1.189, 37,8% | II 4/9 1.343, 38,2% | II 3/9 1.299, 37,0% | II 2/9 1.216, 44,2%. II 6/9 & 7/9 belum terlihat di YouTube, TikTok, maupun Instagram.
+- Subscriber YouTube **110 (+6)**, TikTok 791 (+0), Facebook 60 (+8), Instagram 22 (+0).
+- Komentar pantangan daerah: UNKNOWN (isi 5 komentar Instagram K04 tidak terbaca).
+
+## Untuk produksi berikutnya
+1. K06, K05, K07: cek tidak ada perkenalan orang/tempat sebelum detik 12.
+2. Kalimat kedua = benda sehari-hari yang sama, sudah berubah (pola K04; dugaan, belum terbukti).
+3. Jum 25 malam: nilai K04 di 48 jam, baca kurva P3/K04 bila sudah masuk.
+
 # Evaluasi harian — Rab 23 Des 2026, 18.35 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` (snapshot 10.22 UTC; % ditonton & subscriber per video telat ±2 hari) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P1**; P2 belum ada) · Supermetrics: TikTok rata-rata tonton (TIKBA, cache 10.23 UTC), views & komentar Reels publik (IGPD2 → `data/ig_publik.csv`).
 **Persetujuan Bos diterapkan:** K06 & K07 (Kantor Visual, 14.28 WITA) → `disetujui`. SHA256 aset Kantor Visual K04, K05, K06, K07, II 6/9–9/9 = qc.md (8/8 cocok) → tanpa QC ulang.

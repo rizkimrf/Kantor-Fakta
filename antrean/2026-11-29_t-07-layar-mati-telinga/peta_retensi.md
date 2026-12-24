@@ -1,5 +1,5 @@
 # Peta retensi — Layar HP, kok mati sendiri pas nelpon? kenapa ya?
-YouTube `S_UJc6HDEHE` · durasi 0:54 · penonton organik · data s.d. 2026-12-20 (dibuat `scripts/peta_retensi.py`)
+YouTube `S_UJc6HDEHE` · durasi 0:54 · penonton organik · data s.d. 2026-12-24 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
