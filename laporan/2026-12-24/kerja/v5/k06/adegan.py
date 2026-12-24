@@ -13,7 +13,7 @@ def _kolong_depan(im, cam, u, garuk=0.0, dekat=0.0, x=590, senyum=0.0):
     b = im.copy(); kakek_hantu(b, cam, (800 - 10 * dekat, 1408), .53 + .02 * dekat, u, -.12 + .22 * dekat, .03 + .30 * senyum, pin=(-9, 6), nyala=.95); g = campur(.80, 1.0, dekat); im[:] = cv2.addWeighted(b, g, im, 1 - g, 0)   # wajahnya: dagu di lantai, menatap penonton
 def kamar(u, T, p, M):
     a, b, c, k0, k1 = (p[q] for q in ('nenek', 'rara', 'patah', 'kuku', 'boleh'))
-    cam, n = bidik(u, T, (0, (1.06, 540, 1168), (1.13, 552, 1190)), (k0 + .10, (2.10, 700, 1432), (2.55, 716, 1400)), (k1 - .12, (1.92, 652, 792), (2.06, 652, 776)), (a - .10, (1.88, 392, 736), (2.02, 394, 716)), (b - .10, (1.36, 548, 906), (1.42, 556, 898)), (c - .10, (2.75, 604, 1500), (3.10, 604, 1516)), batas=BB)
+    cam, n = bidik(u, T, (0, (1.06, 540, 1168), (1.13, 552, 1190)), (k0 + .10, (2.10, 700, 1478), (2.50, 714, 1462)), (k1 - .12, (1.92, 652, 792), (2.06, 652, 776)), (a - .10, (1.88, 392, 736), (2.02, 394, 716)), (b - .10, (1.36, 548, 906), (1.42, 556, 898)), (c - .10, (2.75, 604, 1500), (3.10, 604, 1516)), batas=BB)
     im = kamar_dipan(cam); dk = eio((u - k0) / .9) * (n in (1, 5)); _kolong_depan(im, cam, u, garuk=(.35 if n == 0 else .9) * (n in (0, 1, 5)), dekat=dk, senyum=eio((u - k0 - .5) / 1.0) * (n == 1)); tempel(im, S['dipan'], cam=cam)
     kg = eio((u - a) / .45); nen = dict(lirik=(18 * eio((u - .5) / .6) * (1 - eio((u - a - .9) / .5)), 2 + 14 * eio((u - a - .9) / .5)), m=M.m('tamu_tua'), melotot=.62 * kg); orang(im, cam, 'n', (NEN[0] + 4 * kg, NEN[1] - 6 * kg * (1 - eio((u - a - .4) / .7))), .62, u, kiri=(-118, 372), kanan=(campur(104, 30, eio((u - a) / .7)), campur(376, 184, eio((u - a) / .7))), kaki='duduk', condong=.03 * eio((u - .4) / .8) - .05 * kg, kepala=nen)
     l1, l2, l3 = eio((u - .3) / .6) * (n == 0), 1.0 * (n == 2) * eio((u - k1 + .1) / .5), 1.0 * (n == 2) * eio((u - k1 - .9) / .5); ang = eio((u - b) / .55) * (1 - eio((u - c + .2) / .5))
@@ -31,7 +31,7 @@ def foto(u, T, p, M):
         e1, e2 = eio((u - k + .86) / .14), eio((u - k + .34) / .14); mata_di_foto(im, cam, FT['kk'], e1, e2); v = eio((u - k + 1.75) / .75); pl = eio((u - k - .15) / .6)
         gx = lambda t0: 15 * math.sin((u - t0) * 26) * math.exp(-((u - t0 - .10) / .16) ** 2); tx = campur(campur(campur(860, 690, v), 604, eio((u - k + .62) / .24)), 740, pl) + gx(k - .90) + gx(k - .38); ty = campur(campur(campur(960, 560, v), 556, eio((u - k + .62) / .24)), 860, pl) + .8 * gx(k - .90) + .8 * gx(k - .38); X, Y = 1010, 730
         h = orang(im, cam, 'pm', (X, Y), 1.0, u, kiri=(tx - X + 26, ty - Y + 58), kanan=(134, 446), depan=(), tanpa=('kiri',), kaki=None, condong=-.02, kepala=dict(lirik=(-24 + 30 * eio((u - k - .30) / .4), -6 + 8 * eio((u - k - .3) / .4)), sipit=.55, alis=-.6, tutup=0))
-        tempel(im, S['kunci'], dx=tx - 540 + 4, dy=ty + 4 - 1032, sx=.42, rot=2.42 + .5 * pl, p=(540, 1032), cam=cam); orang_lengan(im, cam, 'pm', (X, Y), 1.0, u, 'kiri', (tx - X + 76, ty - Y + 66))
+        tempel(im, S['kunci'], dx=tx - 540 + 4, dy=ty + 4 - 1032, sx=.58, rot=2.42 + .5 * pl, p=(540, 1032), cam=cam); orang_lengan(im, cam, 'pm', (X, Y), 1.0, u, 'kiri', (tx - X + 76, ty - Y + 66))
     return cahaya(im, u, [(*layar(cam, 560, 760), 900 * cam[0] ** .5, .98 * lampu(u), HANGAT)], biru=.90, jenuh=.54)
 # 3. Nenek menunduk (dari dalam kolong) -> tangan merayap -> kukunya -> WAJAHNYA keluar dari gelap
 def kolong(u, T, p, M):
@@ -63,7 +63,7 @@ def _pintu_lorong(im, cam, gt, gembok=True, t=0):
     tempel(im, S['kusen'], cam=cam); j = 2.6 * math.sin(t * 19) * gt; tempel(im, S['pintu_hijau'], dx=j, rot=.0022 * math.sin(t * 17) * gt, cam=cam)
     tempel(im, S['engsel'], dx=655 - 540 + j * .5, dy=850 - 880, sx=.36, cam=cam)
     if gembok: tempel(im, S['gembok'], dx=655 - 540 + j, dy=850 - 880, sx=.33, rot=.10 * math.sin(t * 15) * gt + .02 * halus(t, 1.3), cam=cam)
-def _daun_lorong(im, cam, gt, t, naik=0): j = 2.6 * math.sin(t * 19) * gt; tempel(im, S['pintu_hijau'], dx=j, dy=-naik, rot=.0022 * math.sin(t * 17) * gt, cam=cam); tempel(im, S['engsel'], dx=655 - 540 + j * .5, dy=850 - 880, sx=.36, cam=cam)
+def _daun_lorong(im, cam, gt, t, naik=0): j = 2.6 * math.sin(t * 19) * gt; tempel(im, S['pintu_hijau'], dx=j, dy=-naik, rot=.0022 * math.sin(t * 17) * gt, cam=cam); tempel(im, S['engsel'], dx=655 - 540 + j * .5, dy=850 - 880, sx=.36, cam=cam); tempel(im, S['gembok'], dx=655 - 540 + j, dy=850 - 880, sx=.33, rot=.10 * math.sin(t * 15) * gt + .02 * halus(t, 1.3), cam=cam)   # gembok selalu ada selama pintu terkunci (temuan Dimas 24 Des)
 def _celah(im, cam, u, y=1196):                                # celah gelap di bawah pintu
     a, b = layar(cam, 404, y - 20), layar(cam, 676, y + 6); im[max(0, int(a[1])):max(0, min(H, int(b[1]))), max(0, int(a[0])):min(W, int(b[0]))] = (7, 6, 6)
 def bawah_pintu(u, L_, M, garuk, cahaya_, n='jt', biru=.72):

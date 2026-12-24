@@ -1,13 +1,13 @@
 {
-  "tahap": "produksi",
+  "tahap": "review",
   "id_usulan": "K06",
-  "judul": "Jangan potong kuku malam hari di Bandung",
+  "judul": "Yang di kolong kasur minta dipotong kukunya",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
-  "rencana_tayang": "2026-12-26 19:30 WITA",
+  "rencana_tayang": "2026-12-24 19:00 WITA",
   "catatan_bos": "",
-  "masalah": "Versi siluet lama JANGAN diunggah. Diganti versi kertas (laporan/2026-12-24/kerja/v5); Bos menyetujui ulang.",
-  "suara_sampel": "A",
+  "masalah": null,
+  "suara_sampel": null,
   "terbit": {
     "youtube": {
       "catatan": "unggah manual"
@@ -52,8 +52,22 @@
       "waktu": "2026-12-24T10:26:21Z",
       "siapa": "Ken",
       "teks": "disetujui → produksi: persetujuan versi lama tidak berlaku (Keputusan Bos 24 Des). Disamakan dengan Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-24T17:27+08:00",
+      "siapa": "Kiki",
+      "teks": "v5 gaya kertas (naskah v5, rekaman 24 Des): wajah Kakek hitam-putih sejak detik 0, menerkam di detik 34, mata di lubang pintu hijau; 60 fps; cek_kertas 18/18, cek_mulus lulus."
+    },
+    {
+      "waktu": "2026-12-24T17:28+08:00",
+      "siapa": "Bos",
+      "teks": "Lewat chat sesudah menonton pratinjau: \"sudah sesuai, sekarang masuk produksi untuk 2 konten malam ini\". Video ini boleh masuk daftar unggah sesudah QC Dimas PASS."
     }
   ],
   "video_asset_id": "7999dd02783db2747d62b8a329b53850",
-  "thumb_asset_id": "f196eea7323ff6918c759744b157fec5"
+  "thumb_asset_id": "f196eea7323ff6918c759744b157fec5",
+  "sha256": {
+    "master.mp4": "89fc0ed8900be587c63aba0aeb48c66d3e59615a4d1877a7333e55c80106cead",
+    "final.mp4": "a4c38b63882cd08f97fcdf5b887227ed9ba3e3b93658e52d141e36bbeb8f23b7"
+  }
 }

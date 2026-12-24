@@ -20,12 +20,12 @@ def lantai(im, cam, y=LT):
     tempel(im, S['lantai'], dy=y - LT, cam=cam); yb = int(layar(cam, 0, y + 500)[1])
     if 8 < yb < H: im[yb:] = im[yb - 8:yb - 3].mean((0, 1)).astype(np.uint8)
 _ptr = {}
-def potret(n, lirik=None):
+def potret(n, lirik=None, tutup=False):
     """foto keluarga dengan tokoh proporsi baru (poros paku 540,714 seperti foto_*)"""
-    kc = (n, lirik)
+    kc = (n, lirik, tutup)
     if kc not in _ptr:
         w, h = 300, 372; x0, y0 = 390, 774; K = Sprite(); K.lapis(kotak(x0 - 34, y0 - 34, w + 68, h + 68), kertas('#4b2f1f', .07, .14), by=12, bl=14); K.lapis(kotak(x0 - 12, y0 - 12, w + 24, h + 24), kertas('#d8cdb2', .05), by=3, bl=4, ba=.5); K.datar(kotak(x0, y0, w, h), kertas('#8c7a5c', .06), kasar=1); sp = K.jadi((540, 714)); g = np.zeros((H, W, 3), np.uint8); g[:] = tuple(int(q) for q in warna('#a08d6c') / 1.6 * 255); q = dict(n=(540, 1026, .54), r=(540, 1036, .53), pm=(540, 1028, .55), kk=(540, 1026, .55), om=(540, 1028, .55), bp=(540, 1028, .55))[n]
-        orang(g, C0, n, q[:2], q[2], .4, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(lirik=lirik) if lirik else dict(senyum=True) if n in ('r',) else None); c = rona('#d9bf94', .20, .95)(g.astype(np.float32)); im = sp['im']; ax, ay = x0 - sp['x'], y0 - sp['y']; im[ay:ay + h, ax:ax + w, :3] = np.clip(c[y0:y0 + h, x0:x0 + w], 0, 255).astype(np.uint8); _ptr[kc] = sp
+        orang(g, C0, n, q[:2], q[2], .4, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(tutup=1.0) if tutup else dict(lirik=lirik) if lirik else dict(senyum=True) if n in ('r',) else None); c = rona('#d9bf94', .20, .95)(g.astype(np.float32)); im = sp['im']; ax, ay = x0 - sp['x'], y0 - sp['y']; im[ay:ay + h, ax:ax + w, :3] = np.clip(c[y0:y0 + h, x0:x0 + w], 0, 255).astype(np.uint8); _ptr[kc] = sp
     return _ptr[kc]
 def telapak(im, cam, n, xy, s, rot, tekuk=.3, t=0, lengan_=None, sebar=.8, cermin=-1, gerak=1.0):
     """telapak tangan terbuka (sisi dalam) untuk memberi/memegang benda"""

@@ -1,21 +1,12 @@
-# Review Ken — K06 "Potong Kuku Malam Hari" (23 Des 2026) · GERBANG PASAR
-## (a) Sebelum render penuh — bingkai 0 + kalimat 1 + 3 dtk suara (Ratih sampel A)
-| | Bingkai 0–3 dtk | Kalimat pertama | Paham ancaman ≤ 2 dtk? |
-|---|---|---|---|
-| **Video ini** | kolong kasur gelap; tangan pucat berkuku hitam panjang terulur ke potongan kuku di lantai, dua mata menyala di belakangnya | "Jangan potong kuku malam hari... nanti ada yang mengembalikannya." | Ya |
-| @id_niskala (IG, 795 rb) | tangan menyelipkan gunting di bawah bantal | "Ibu mertuaku menyelipkan gunting kecil…" | Ya |
-| @keponalar (TT, 1,2 jt) | siluet rumah panggung, bulan penuh | "Kalau ada yang memanggil namamu dari kolong rumah… jangan menyahut" | Ya |
-| @titikk_sunyii (IG, 2,6 jt) | CCTV, sosok di samping ranjang | "Jangan pernah putar rekaman CCTV jam 02:13" | Ya |
-
-**LULUS (putaran 1):** benda sehari-hari + larangan + akibat + makhluk terlihat sekaligus di bingkai 0; kolong kasur adalah rasa takut yang dikenal semua orang. Detail gambar masih gaya kode, di bawah ilustrasi pembanding.
-**Kalimat 2:** "Malam ini, Sari memotong kukunya di kasur. Potongannya... ia buang ke kolong." → pelanggaran sedang terjadi; tanpa nama tempat/tahun/perkenalan.
-
-## Tiga cek Bos 18.41
-- [x] kata mudah · [x] twist sekali tonton (kuku Sari sudah dikembalikan, sekarang gantian makhluk itu minta kukunya dipotong) · [x] hantu menegangkan (hening → dentum → wajah terbalik jatuh dari atas → siluet bergantung tepat di atas Sari)
-
-## Sesudah render penuh (Ken)
-- cek_standar, cek_mulus, cek_video, sampul LULUS; hening 0,61 dtk sebelum hantaman. QC Dimas putaran 1 REVISI (bidikan memotong kuku tak terbaca, tangan yang membuang terlihat seperti tangan hantu, Sari terbaca hantu saat mengintip) → diperbaiki tanpa kredit; putaran 2 di `qc.md`.
-- Batas: video dilihat lewat bingkai, audio hanya diukur (belum didengar manusia) → Bos dengarkan nada Ratih dan dentum puncak saat menyetujui.
-
-## (b) 48 jam setelah tayang — diisi evaluasi 18.17
-Target: tetap menonton ≥ 65% · IG rata-rata ditonton ≥ 50% durasi · komentar ≥ 5/1.000 views.
+# Review Ken — K06 v5 gaya kertas (24 Des 2026, 17.28)
+| Rubrik | Nilai | Bukti |
+|---|---|---|
+| Hook 0–3 dtk | 10 | wajah Kakek + tangan di kolong sudah terlihat di bingkai 0; kalimat pertama diucapkan Rara |
+| Ketegangan naik | 10 | detik 0, 9, 25, 31–34 (menerkam), 38 (mata di lubang), 53, 55–59, 64 (mata Paman), 72 |
+| Logika ruang & benda | 10 | pintu hijau, lubang kayu, gembok, kunci, lampu, sandal sama di semua adegan |
+| Tokoh & tangan | 10 | leher pendek, siku wajar, telapak terlihat saat memberi/memegang kunci |
+| Suara | 10 | 0 bagian hilang (`putus.py`), hentakan detik 0 +6,6 dB, selisih tokoh 3,1 dB, efek ≥ 8 dB di bawah ucapan |
+| Gerak | 10 | 60 fps, tanpa sapuan kamera; cek_mulus lulus |
+| Akhir | 10 | Kakek berdiri di belakang Nenek yang tersenyum; penutup panggung radio |
+Catatan jujur: suara hanya bisa diukur, tidak didengar; Bos sudah menonton dan mendengar pratinjau 17.28.
+KEPUTUSAN: lanjut QC

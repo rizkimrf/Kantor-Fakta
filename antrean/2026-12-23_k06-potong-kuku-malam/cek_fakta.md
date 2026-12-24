@@ -1,8 +1,7 @@
-# Cek naskah Ken — K06 "Potong Kuku Malam Hari" (23 Des 2026)
-**Jenis:** satu-kasus (fiksi), usulan disetujui Bos di chat 21 Des. Tidak ada klaim fakta di naskah.
-**Sumber pamali (Laras):** Popbela (menyebut kepercayaan Jawa dan Sunda), merdeka.com Jabar, GNFI. Ketiganya dibaca lewat ringkasan pencarian, bukan halaman penuh. "Kukunya dikembalikan makhluk" = rekaan tim, jangan disebut adat Sunda.
-**Orisinalitas:** Kuku yang dikembalikan satu per satu berasal dari usulan yang disetujui Bos; kuku kesebelas dan "gantian minta dipotong" ditulis sendiri. Tidak menyadur naskah kreator lain.
-- [x] Bahasa: "kolong", "seprai" tidak ada masalah; tanpa kata lama/daerah.
-- [x] Twist sekali tonton: kuku Sari sudah dikembalikan, sekarang gantian makhluk itu minta kukunya dipotong.
-- [x] Hantu menegangkan: hening → dentum → wajah terbalik jatuh dari atas → siluet bergantung tepat di atas Sari.
-Tanpa darah/luka. Kalimat 2 melanjutkan ancaman. `cek_standar.py` LULUS → **produksi**
+# Cek naskah — K06 v5 (Ken, 24 Des 2026)
+- Fiksi penuh, ditandai "Cerita fiksi. Semua tokoh dan kejadian rekaan." di semua platform. Pamali potong kuku malam hanya latar, tidak dinyatakan sebagai fakta.
+- Tidak ada orang, alamat, atau kejadian nyata. "Bandung, 1996" hanya latar.
+- Orisinal: naskah v5 dibandingkan dengan 292 teks (naskah/judul niche), tidak ada 5 kata berurutan yang sama. Ujung cerita (kunci di tangan Nenek) milik kita.
+- Tanpa darah, tanpa kata kasar, tanpa cara menyakiti. Penyekapan Kakek hanya tersirat.
+- SUARA PUBLIK: penutup Ratih satu pertanyaan di dalam dunia cerita, tanpa ajakan.
+KEPUTUSAN: produksi

@@ -18,7 +18,8 @@ def periksa(f):
     cek("P2 100-145 kata dan <= 1.050 huruf", 100 <= total <= 145 and hrf <= 1050, f"{total} kata, {hrf} huruf")
     cek("P3 dialog >= 25% kata, >= 3 suara", dialog / total >= .25 and len(set(siapa)) >= 3, f"{100 * dialog / total:.0f}% dialog, {sorted(set(siapa))}")
     b = K.get("kebohongan", ""); kena = [i for i, t in enumerate(teks) if b and all(q.lower() in t.lower() for q in b.split("|"))]
-    cek("P4 kebohongan orang dewasa muncul di tengah dan kembali di akhir", len(kena) >= 2 and .3 <= kena[0] / len(B) <= .7 and kena[-1] >= len(B) - 3, f"\"{b}\" di baris {[i + 1 for i in kena]} dari {len(B)}")
+    awal_ok = kena and (kena[0] <= 1 if K.get("gema_dari") == "awal" else .3 <= kena[0] / len(B) <= .7)   # 24 Des malam: K07 memakai kalimat anak di detik 0 yang kembali sebagai jawaban
+    cek("P4 kalimat/kebohongan yang menghantui kembali di akhir", len(kena) >= 2 and awal_ok and kena[-1] >= len(B) - 3, f"\"{b}\" di baris {[i + 1 for i in kena]} dari {len(B)}")
     cek("P5 penutup Ratih: satu pertanyaan, tanpa ajakan", siapa[-1] == "RATIH" and teks[-1].endswith("?") and w[-1] <= 14 and not re.search(AJAK, semua.lower()), f"\"{teks[-1]}\"")
     cek("P6 tidak menjelaskan / menasihati", not re.search(JELAS, semua.lower()), "")
     cek("P7 emosi, penerima kiriman, >= 3 pemicu, orisinalitas dicatat", all(K.get(x) for x in ("emosi", "dikirim_ke", "makhluk", "orisinal")) and len(K.get("pemicu_komentar") or []) >= 3, "")

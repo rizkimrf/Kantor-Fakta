@@ -1,0 +1,193 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 5,
+ "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
+ "latar": "Ruang tengah rumah Nenek di Medan, 1997: cermin berdiri yang ditutup kain, foto berpita hitam, lilin, kalender",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 7,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Cermin Ditutup Kain",
+  "tempat": "Rumah (fiktif) di Medan, Sumatra Utara",
+  "sumber_pantangan": [
+   "says.com, \"Amalan Tutup Cermin Ketika Orang Meninggal Dunia, Perlu Ke Dalam Islam?\" (Malaysia; menyebutnya amalan biasa masyarakat Melayu) https://says.com/my/seismik/amalan-tutup-cermin-ketika-orang-meninggal-dunia-perlu-ke-dalam-islam",
+   "Threads @uki_1801, \"Kenapa ya saat ada yg meninggal cermin2 di tutup kain?\" (cerita warganet, lemah) https://www.threads.com/@uki_1801/post/DEToRLhym4a",
+   "Tidak ditemukan sumber yang khusus Medan; naskah tidak mengklaim ini adat Medan/Batak/Melayu Deli"
+  ],
+  "pantangan": "Kebiasaan menutup cermin dengan kain saat ada yang meninggal di rumah. Tidak diklaim sebagai adat Medan, Batak, atau Melayu Deli.",
+  "sudut": "panggung",
+  "tokoh": {
+   "Rara": "cucu",
+   "Nenek": "nenek Rara, istri Kakek",
+   "Om Toni": "anak laki-laki Nenek; menyembunyikan jam Kakek",
+   "Kakek": "baru dimakamkan; ada di balik kain cermin",
+   "Kak Ratih": "narator, penyiar"
+  },
+  "gema": [
+   "Kakek lagi dandan.",
+   "Lagi nemenin Kakek dandan."
+  ],
+  "gema_dari": "awal",
+  "kebohongan": "dandan",
+  "kebohongan_orang_dewasa": "Hilang, Bu. Sumpah.",
+  "makhluk": "Kakek hitam-putih seperti fotonya, mata terpejam seperti waktu dimakamkan; mata dan senyumnya digambar dengan lipstik karena ia sedang dandan. Tanpa darah dan luka.",
+  "pemicu_komentar": [
+   "Di rumah penonton cerminnya ditutup atau tidak kalau ada yang meninggal",
+   "Om Toni masih hidup atau tidak",
+   "Siapa yang menggambar senyum di bantal Rara",
+   "Kenapa Rara tidak takut",
+   "Jam itu harusnya disimpan atau dibuang"
+  ],
+  "detail_janggal": {
+   "detik": 54.0,
+   "deskripsi": "Paginya dua wajah menekan kain dari dalam, padahal malam sebelumnya hanya satu."
+  },
+  "detail_lain": [
+   {
+    "detik": 27.0,
+    "deskripsi": "Saat Om Toni bersumpah, kelopak bergambar di belakangnya terangkat dan menatap jam di tangannya."
+   },
+   {
+    "detik": 7.9,
+    "deskripsi": "Di foto, mata Kakek terpejam tepat saat disebut dimakamkan."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek, kain cerminnya jangan dibuka. Kakek lagi dandan."
+  },
+  "latar_detik": 16.5,
+  "tanpa_latar": false,
+  "emosi": "rindu cucu pada kakeknya yang dibalas terlalu dekat, lalu dingin untuk orang yang berbohong",
+  "dikirim_ke": "saudara yang di rumahnya masih menutup cermin kalau ada yang meninggal",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek",
+   "Om Toni",
+   "Kakek"
+  ],
+  "orisinal": "Cerita karangan tim; tidak ada 5 kata berurutan yang sama dengan 292 teks pembanding. Riasan mata di kelopak dan senyum lipstik = rancangan tim, ada sebabnya di cerita.",
+  "anak_aman": true
+ },
+ "catatan": "Versi 5, 24 Des 2026: gaya kertas sobek & batik; satu ruang, tokoh badan utuh, hantu hitam-putih yang sedang dandan.",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.6
+   ],
+   "narasi": "Nek, kain cerminnya jangan dibuka. Kakek lagi dandan.",
+   "visual": "Paper-cut diorama, batik: Rara whispers with a finger to her lips; in the gap of a half-drawn songket-like cloth over a standing mirror, a black-and-white Grandpa with eyes drawn on closed lids paints a lipstick smile on himself",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.6,
+    8.8
+   ],
+   "narasi": "Kakek... baru dimakamkan tadi sore.",
+   "visual": "Framed photo of Grandpa with a black ribbon and a candle; the flame bends and his eyes close in the photo",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.0,
+    12.1
+   ],
+   "narasi": "Dandan... mau ke mana, Nak?",
+   "visual": "Grandma asks, trembling; behind her the figure in the mirror stops and turns",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    12.1,
+    16.5
+   ],
+   "narasi": "Nggak tahu. Kakek nyari jam tangannya. Nggak ketemu.",
+   "visual": "A wrinkled black-and-white hand with a pale watch mark searches out of the mirror, then the painted face",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    16.5,
+    24.9
+   ],
+   "narasi": "Medan, sembilan tujuh. Pesan Kakek, jam itu untuk Rara. Tapi waktu dicari, sudah tidak ada.",
+   "visual": "Calendar Medan 1997; living Grandpa hands his watch to Rara; an empty watch box",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.9,
+    27.4
+   ],
+   "narasi": "Hilang, Bu. Sumpah.",
+   "visual": "Uncle Toni raises his hand to swear; his sleeve slides down and shows the watch; the painted eyelids behind him open",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    27.5,
+    36.2
+   ],
+   "narasi": "Tengah malam, Om Toni berdiri di depan cermin. Kata orang tua, kalau ada yang meninggal, kain cermin jangan dibuka.",
+   "visual": "Night: Uncle Toni beside the covered mirror; from inside the mirror his shadow on the cloth and a silhouette waiting",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    36.3,
+    42.2
+   ],
+   "narasi": "Om Toni membukanya sedikit. Ia cuma mau lihat... jam itu bagus tidak di tangannya.",
+   "visual": "From inside the mirror: Toni opens the cloth and admires the watch",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    42.4,
+    47.5
+   ],
+   "narasi": "Di cermin, tangan yang memakai jam itu... keriput.",
+   "visual": "In the mirror the hand wearing the watch is wrinkled; the painted lids lift; the face lunges",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    48.7,
+    54.3
+   ],
+   "narasi": "Paginya, jam itu ada di bantal Rara. Kain cermin sudah tertutup rapi.",
+   "visual": "Morning: the watch on Rara's pillow beside a lipstick smile; the cloth is neat, two faces press from inside",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    54.6,
+    57.2
+   ],
+   "narasi": "Rara... lihat Om Toni?",
+   "visual": "Grandma, Rara wearing the watch, the mirror between them",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    57.4,
+    60.5
+   ],
+   "narasi": "Ada, Nek. Lagi nemenin Kakek dandan.",
+   "visual": "In the gap: Toni, now black-and-white, while Grandpa paints a smile on his face",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    60.8,
+    65.9
+   ],
+   "narasi": "Di rumahmu, kalau ada yang meninggal... cerminnya ditutup juga?",
+   "visual": "The scene turns out to be a paper theatre on Ratih's radio desk; the curtain closes; an eye opens in the gap",
+   "pembicara": "ratih"
+  }
+ ]
+}

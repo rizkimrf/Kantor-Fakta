@@ -1,8 +1,9 @@
 {
  "format_resep": "satu-kasus",
- "versi": 1,
- "judul": "Jangan potong kuku malam hari di Bandung",
- "latar": "Kamar tidur kecil di Kota Bandung, malam: kasur, bantal, kolong kasur, langit-langit gelap",
+ "versi": 5,
+ "judul": "Yang di kolong kasur minta dipotong kukunya",
+ "latar": "Rumah Nenek di Bandung, 1996: kamar tidur, dinding foto, lorong dengan satu pintu hijau, ruang makan",
+ "pembuka": "kejadian",
  "kasus": {
   "nomor": 6,
   "bagian": 1,
@@ -15,140 +16,182 @@
    "merdeka.com Jabar, \"Mitos Potong Kuku Malam Hari, Disebut Bisa Memperpendek Usia\" https://www.merdeka.com/jabar/read/8152963/mitos-potong-kuku-malam-hari-disebut-bisa-memperpendek-usia",
    "GNFI, \"Mitos Larangan Potong Kuku saat Malam Hari\" https://www.goodnewsfromindonesia.id/indonesiana/legenda/mitos-larangan-potong-kuku-saat-malam-hari-dari-mendatangkan-musibah-hingga-alasan-keselamatan"
   ],
-  "makhluk": "Tanpa nama; rambut sangat panjang, lengan & jari terlalu panjang, kuku hitam panjang; mula-mula di kolong kasur, lalu menggantung di langit-langit.",
+  "sudut": "panggung",
+  "tokoh": {
+   "Rara": "cucu",
+   "Nenek": "nenek Rara, istri Kakek",
+   "Paman": "anak laki-laki Nenek; mengaku Kakek kabur",
+   "Kakek": "hilang setahun; hantu \"salah tempel\"",
+   "Kak Ratih": "narator, penyiar"
+  },
+  "gema": [
+   "Paling tikus, Bu.",
+   "Paling... tikus."
+  ],
+  "makhluk": "Kakek sebagai potongan kertas yang sobek dan ditempel miring; tangan pucat, kuku patah berisi serpihan cat hijau. Tanpa darah dan luka.",
   "pemicu_komentar": [
-   "Pamali potong kuku versi daerah penonton",
-   "Kenapa kukunya dikembalikan",
-   "Kuku kesebelas milik siapa",
-   "Dilema: potong kukunya atau lari",
-   "Kapan makhluk itu pindah dari kolong ke atas"
+   "Pintunya harus dibuka atau dibiarkan",
+   "Siapa yang menggaruk di akhir",
+   "Kenapa Nenek tenang saja minum teh",
+   "Paman tahu dari awal",
+   "Pamali potong kuku versi daerah penonton"
   ],
   "detail_janggal": {
-   "detik": 33.5,
-   "deskripsi": "Saat Sari menghitung kuku: di bidikan lebar kamar, helai rambut hitam sangat panjang menjuntai dari langit-langit di atas kasur; tidak disebut narasi."
+   "detik": 64.5,
+   "deskripsi": "Saat sarapan kunci pintu hijau sudah di tangan Nenek, sebelum Ratih menyebutnya."
   },
-  "dilema": "Kalau kamu Sari... kamu potong kukunya, atau lari ke pintu?"
+  "detail_lain": [
+   {
+    "detik": 58.0,
+    "deskripsi": "Foto Kakek kembali tergantung, foto Paman jatuh."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek... yang di kolong kasur minta dipotong kukunya."
+  },
+  "latar_detik": 10.2,
+  "tanpa_latar": false,
+  "emosi": "sayang seorang istri yang menemukan suaminya terlambat, lalu dingin yang menakutkan",
+  "dikirim_ke": "saudara atau pasangan yang masih suka potong kuku malam-malam",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek",
+   "Paman",
+   "Kakek"
+  ],
+  "orisinal": "Cerita karangan tim. Pola yang dipelajari dari riset 16 akun (pamali yang dikenal, satu orang dewasa berbohong, kebohongan kembali di akhir); tidak ada 5 kata berurutan yang sama dengan 292 teks pesaing; ujung cerita berbeda dari \"Kuku Mertua\" (Nirmala Project).",
+  "kebohongan": "paling|tikus",
+  "anak_aman": true
  },
- "catatan": "Usulan K06 disetujui Bos (chat 21 Des): cerita orisinal, rumah & tokoh fiktif; tanpa darah; bahasa sehari-hari; twist satu kalimat + gambar yang sama.",
+ "catatan": "Versi 5, 24 Des 2026: gaya kertas sobek & batik (DNA TERKUNCI 24 DES) hasil riset 16 akun; satu orang dewasa berbohong dan kebohongannya kembali di akhir.",
  "adegan": [
   {
    "dtk": [
     0,
-    5.4
+    5.6
    ],
-   "narasi": "Jangan potong kuku malam hari... nanti ada yang mengembalikannya.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, low angle at the floor: the dark gap under a bed, a long pale arm with long black nails reaches out toward the camera over a few nail clippings, two pale eyes behind it",
-   "pembicara": "ratih",
-   "teks_layar": "POTONG KUKU MALAM HARI"
+   "narasi": "Nek... yang di kolong kasur minta dipotong kukunya. Boleh nggak, kalau malam?",
+   "visual": "Paper-cut diorama, batik cloth: girl Rara holding a nail clipper beside Grandma on a bed; four pale fingers with broken nails and green paint flakes rest on the bed edge",
+   "pembicara": "tamu_anak"
   },
   {
    "dtk": [
-    5.4,
-    12.0
+    5.6,
+    7.2
    ],
-   "narasi": "Malam ini, Sari memotong kukunya di kasur. Potongannya... ia buang ke kolong.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, warm lamp, close hands and nail clipper; then clippings fall past the bed edge into the dark gap",
+   "narasi": "Siapa yang di kolong?",
+   "visual": "Close on Grandma, eyes widening toward the bed edge",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    7.2,
+    10.2
+   ],
+   "narasi": "Nggak tahu. Kukunya patah semua.",
+   "visual": "Rara answers, camera drops to the broken nails",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    10.2,
+    21.5
+   ],
+   "narasi": "Bandung, sembilan enam. Di rumah itu cuma ada Nenek, Rara, dan Paman. Kakek sudah setahun hilang. Kata Paman... kabur.",
+   "visual": "Family photo wall: calendar Bandung 1996, photos of Grandma, Rara, Uncle, Grandpa; a hand takes Grandpa's photo down leaving a pale mark",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    12.0,
-    17.5
+    21.5,
+    29.4
    ],
-   "narasi": "Lampu ia matikan. Baru mau tidur... ada yang jatuh di bantalnya.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the lamp goes out; the girl asleep in profile on the pillow, a small clipping lands beside her face",
+   "narasi": "Nenek menunduk. Di kolong, sebuah tangan pucat menunggu. Di sela kukunya... ada cat hijau.",
+   "visual": "View from under the bed: Grandma's head appears upside down behind a waiting pale hand; push in on green paint under the nails",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    17.5,
-    22.6
+    29.4,
+    33.1
    ],
-   "narasi": "Satu potong kuku. Kukunya sendiri... yang tadi ia buang.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, close on the pillow: one nail clipping; then the girl frozen, eyes open",
+   "narasi": "Katanya capek garuk pintu. Nggak dibuka-buka.",
+   "visual": "Rara's head appears upside down too; the pale fingers make a scratching motion",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    33.1,
+    40.3
+   ],
+   "narasi": "Cuma satu pintu hijau di rumah itu. Kamar belakang. Dulu, tiap malam ada suara garukan dari sana.",
+   "visual": "Dark corridor, one green door with a padlock; the door trembles",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    22.6,
-    28.0
+    40.3,
+    42.1
    ],
-   "narasi": "Sari membuangnya lagi. Tidak lama... dua potong kembali, lalu tiga.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, her hand throws it under the bed; back on the pillow two, then three clippings",
-   "pembicara": "ratih"
+   "narasi": "Paling tikus, Bu.",
+   "visual": "Uncle slides in holding the key on his finger",
+   "pembicara": "tamu_pria"
   },
   {
    "dtk": [
-    28.0,
-    32.5
+    42.1,
+    51.8
    ],
-   "narasi": "Semuanya berjajar rapi di samping tangannya. Seperti ada yang menyusun.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, top view on the sheet: her hand, beside it clippings in a neat row",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    32.5,
-    38.0
-   ],
-   "narasi": "Sari menghitung. Sepuluh jari, sepuluh kuku. Semuanya sudah kembali.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, wide room, the girl sitting on the bed. ODD DETAIL: very long black hair hangs from the ceiling above the bed (never mentioned); then ten clippings in a row",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    38.0,
-    42.8
-   ],
-   "narasi": "Lalu jatuh satu lagi. Yang kesebelas... panjang, dan hitam.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a long curved black nail drops onto the sheet beside the row",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    42.8,
-    47.5
-   ],
-   "narasi": "Itu bukan kuku Sari. Pelan-pelan, ia mengintip ke kolong kasur.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, girl in profile; then she bends down over the bed edge toward the dark gap",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    47.5,
-    51.3
-   ],
-   "narasi": "Kolongnya kosong. Tidak ada siapa-siapa.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the gap under the bed: empty floor, dust",
-   "pembicara": "ratih"
-  },
-  {
-   "dtk": [
-    51.3,
-    54.7
-   ],
-   "narasi": "Karena yang punya kuku itu... ada di atasnya.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, 0.7 s silence, then a pale upside-down face with hanging hair drops into frame from above, about 1.3 s; then wide: a dark shape clings to the ceiling right above the girl",
-   "pembicara": "ratih",
-   "jeda": true
-  },
-  {
-   "dtk": [
-    54.7,
-    61.1
-   ],
-   "narasi": "Ia sudah mengembalikan kuku Sari. Sekarang gantian... ia minta kuku panjangnya dipotong.",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, a long pale hand with long black nails comes down from above and opens, palm down, in front of the girl; then a finger points to the nail clipper",
+   "narasi": "Nenek mendobraknya. Di balik pintu, penuh bekas garukan. Di lantai... sandal Kakek. Kakek tidak pernah kabur.",
+   "visual": "Seen from inside the dark room: the door bursts open, Grandma in the light; the inside of the door is covered with scratches, tilt down to Grandpa's sandals, a pale hand reaches them",
    "pembicara": "ratih",
    "twist": true
   },
   {
    "dtk": [
-    61.1,
-    67.0
+    51.8,
+    56.2
    ],
-   "narasi": "Kalau kamu Sari... kamu potong kukunya, atau lari ke pintu?",
-   "visual": "silhouette noir, black and teal night, one warm light that turns cold when the ghost comes, drifting haze, film grain, heavy vignette, no cartoon faces, everyday places only, the nail clipper on the sheet under the long nails; the bedroom door; then a bamboo kentongan, small \"101,3\"",
+   "narasi": "Sini, Pak... aku potongin. Kayak dulu.",
+   "visual": "Grandma in tears trims the pale hand's nails; Grandpa's torn-and-glued paper ghost fades in beside her",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    56.2,
+    63.6
+   ],
+   "narasi": "Paginya, Paman yang hilang. Kamar belakang terkunci lagi. Dan dari dalam... ada yang menggaruk.",
+   "visual": "Morning: Uncle's photo falls off the wall; the green door is padlocked again and trembles",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    63.6,
+    66.3
+   ],
+   "narasi": "Nek... itu suara apa?",
+   "visual": "Breakfast: Rara asks, Grandma drinks tea calmly, green door behind them",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    66.3,
+    69.0
+   ],
+   "narasi": "Paling... tikus.",
+   "visual": "Close on Grandma, a small smile, looking at the viewer",
+   "pembicara": "tamu_tua",
+   "twist": true
+  },
+  {
+   "dtk": [
+    69.0,
+    75.5
+   ],
+   "narasi": "Kuncinya di tangan Nenek. Menurutmu... harus dibuka?",
+   "visual": "The key in Grandma's hand; pull back: it was a paper stage on Ratih's radio desk; curtains close, pale fingers peek out",
    "pembicara": "ratih"
   }
  ]

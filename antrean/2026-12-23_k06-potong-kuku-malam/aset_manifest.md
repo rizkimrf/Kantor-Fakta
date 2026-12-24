@@ -1,2 +1,2 @@
-# Manifes aset — K06
-Semua gambar: kode sendiri (`studio-aset/cetakan-horor/noir.js`, adegan `k06_*`). Semua efek bunyi & suasana: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4, tokoh Ratih (akun Bos). Huruf: Poppins/Lora/DejaVu (lisensi terbuka). Tanpa rekaman, foto, musik, atau gambar pihak lain.
+# Manifes aset — K06 (versi 5, gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, `adegan.py`); tokoh Rara, Nenek, Paman, Kakek rancangan sendiri; motif batik (parang, kawung, lurik, megamendung) digambar ulang dari bentuk dasar, bukan salinan kain siapa pun. Semua efek bunyi, kotak musik, dan suasana: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 24 Des 2026, 418 kredit. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.
