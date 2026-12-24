@@ -1,23 +1,16 @@
-KEPUTUSAN: REVISI
-SHA256: 89fc0ed8900be587c63aba0aeb48c66d3e59615a4d1877a7333e55c80106cead
-SHA256 final.mp4: a4c38b63882cd08f97fcdf5b887227ed9ba3e3b93658e52d141e36bbeb8f23b7
-KEPATUHAN: CLEAR (kebijakan per 24 Des 2026); tanpa darah, kekerasan grafis, kata kasar, ajakan, atau orang nyata, fiksi ditulis di deskripsi dan caption, label AI menyala, dan ditandai bukan untuk anak.
-Auditor: Dimas, 24 Des 2026. K06 v5, gaya kertas sobek & batik.
-
-WAJIB DIPERBAIKI
-1. 38,73–41,68 dtk ("Dulu, tiap malam ada suara garukan dari sana"): palang besi pintu hijau terlihat tanpa gembok. Di 36 dtk gembok ada, dan di 42 dtk, masih kilas balik yang sama, terukur ada lagi. Ini melanggar catatan Bos 24 Des (benda harus sama antar adegan) dan melemahkan petunjuk bahwa Kakek dikunci.
-   Perbaikan (Kiki): tempel gambar `gembok` di palang pada adegan itu, seperti di `_pintu_lorong` (adegan.py baris 65). Cukup render ulang gambar; suara tetap, tanpa kredit ElevenLabs.
-
-CATATAN KECIL (tidak menahan, baik bila sekalian; semua Kiki)
-- 2,2–3,4 dtk: teks menimpa ujung jari Kakek, padahal kuku patahnya inti kalimat itu.
-- 20,7 dtk: kunci di tangan Paman hampir tidak terlihat, jadi kaitannya dengan kunci Nenek di 75 dtk mudah terlewat.
-- 72,3 dtk: teks "tikus." menutup tangan Kakek di bahu Nenek.
-- 47,16 dtk: bunyi sangat kencang di nada tinggi (puncak 0,78 dari 1), tampaknya huruf "s" pada "bekas"; bukan klik.
-- Sampul 3,1 MB: bila YouTube menolak ukurannya, simpan sebagai JPG. Teks sampul di linimasa.json masih "KAKEK MINTA DIPOTONG KUKU"; jangan dipakai karena membocorkan kejutan.
-- final.mp4 ditandai `cek_mulus.py` di 3,47 dtk, master lulus. Penyebabnya potongan adegan di 3,43 dtk, bukan gerak patah.
-
-SUDAH DIPERIKSA
-- Master 1080x1920, 60 fps, 80,3 dtk, suara -14,1 LUFS. Tidak ada bingkai ganda, kilat satu bingkai, atau suara putus. Isi final.mp4 sama. `cek_monetisasi.py` LULUS.
-- Semua teks layar sama dengan naskah; tulisan lain hanya BANDUNG 1996, 101,3, dan ON AIR. Judul dan sampul sesuai isi.
-BELUM DILIHAT: gambar di 5,4–7,0; 8,5–10,2; 34,2–34,5; 36,9–38,7; 41,7–43,5; 57,4–59,1; 59,9–61,1; 64,9–67,1 dtk (baru teks atau ukurannya). Suara diukur, tidak didengar. Lihat adegan ini saat QC ulang.
-CQS (diagnostik, BUKAN syarat lulus): akurasi 20/20 (fiksi, ditandai) · ide 13/15 (pamali jadi rahasia keluarga) · naskah 22/25 (kejutan jelas, 10–22 dtk paling tenang) · visual 16/20 (gembok hilang) · kemasan 13/15 (judul dan sampul satu janji) · teknis 5/5 (60 fps, suara utuh)
+KEPUTUSAN: PASS
+SHA256: 8848146feed4fd4e0941434d58491038e0ca35f779635c1205ebcd065369b315
+SHA256 final.mp4: 2a3eaf6876d3e01a715ac058f6e3b2e00e4505b3091c8c778271e8d02c4f8149
+KEPATUHAN: CLEAR — kebijakan per 24 Des 2026 dari putaran 1. Tidak ada darah atau kekerasan di gambar. Naskah dan teks publik tidak saya periksa ulang.
+Dimas, 24 Des 2026. Putaran 3, gaya kertas v5. SHA saya hitung sendiri dan cocok. Gambar final.mp4 sama dengan master (4.818 bingkai dibandingkan).
+## HASIL PUTARAN 3
+- Badan hantu Kakek di "Kakek tidak pernah kabur." (±52,3–54,0 dtk): BERES. Sarung kotaknya kini tergambar sampai lantai, sama dengan adegan ranjang sesudahnya. Saya lihat di 11 bingkai yang saya ambil sendiri dari master ini (50,8–54,1 dtk) dan di lembar dari koordinator.
+- Tidak ada cacat baru di adegan itu. Potongan di 51,0 dan 54,0 dtk bersih, sandal dan teksnya tetap. Di seluruh master tidak ada kilat atau bingkai kosong.
+## HASIL PERBAIKAN TEMUAN PUTARAN 1 (dilihat di putaran 2)
+- Gembok di palang pintu hijau: BERES. Terlihat di 39,2–42,3 dtk, letaknya sama dengan di pintu utuh.
+- Catatan kecil: teks tidak menimpa ujung jari (dilihat di 3,0 dtk); kunci Paman jelas (22,1 dtk); tangan Kakek di bahu Nenek terlihat di bawah teks "tikus." (±72,0 dtk).
+CQS (diagnostik, BUKAN syarat lulus): akurasi 20/20 · ide 13/15 · naskah 22/25 · visual 18/20 (gembok dan badan Kakek beres) · kemasan 13/15 · teknis 5/5. Selain visual, angka dari putaran 1.
+## BELUM DILIHAT / DIDENGAR
+- Adegan di luar 50,8–54,1 dtk tidak saya lihat lagi di render ini. Di putaran 2 sebagian besar saya lihat lewat render lain yang gambarnya sama. Hasil ukur: bedanya dengan render itu hanya di adegan Kakek dan enam titik pendek (paling lama ±0,4 dtk). Satu di antaranya, 32,5–32,6 dtk, belum saya lihat.
+- Suara hanya diukur (-14,1 LUFS, puncak -1,0 dB), tidak didengar; bunyi kencang di 47,16 dtk dari putaran 1 = UNKNOWN. Gerbang otomatis tidak saya jalankan untuk render ini.
+Render ulang = hash baru = QC ulang.

@@ -98,7 +98,7 @@ def garukan(u, T, p, M):
     if n == 1: v = eio((u - sd + .75) / .9); orang_lengan(im, cam, 'n', (760, 1560 + 20 * (1 - v)), .92, u, 'kiri', (campur(-150, -292, v), campur(300, 545, v)))
     if n == 2:
         gh = eio((u - t2 - .75) / 1.5); 
-        if gh > .01: tubuh_hantu(im, cam, (318, 1432 - 18 * gh), .72, u, kepala=dict(rot=.16 * gh, buka=.02 + .16 * eio((u - t2 - 1.7) / 1.2), pin=(6, 8)), alpha=.92 * gh, kiri=(-120, 430), kanan=(128, 430), kaki=None, condong=.03)
+        if gh > .01: tubuh_hantu(im, cam, (318, 1402 - 14 * gh), .72, u, kepala=dict(rot=.16 * gh, buka=.02 + .16 * eio((u - t2 - 1.7) / 1.2), pin=(6, 8)), alpha=.92 * gh, kiri=(-120, 430), kanan=(128, 430), condong=.03)
         h = orang(im, cam, 'n', (650, 1608), .84, u, kiri=(-46, 252), kanan=(52, 282), kaki='lutut', condong=-.03, depan=('kanan', 'kiri'), kepala=dict(lirik=(0, 12), rot=.05, tutup=.25 * eio((u - kb) / .6), air=u - kb + .3 if u > kb - .3 else None)); tempel(im, ka, dx=h['kiri'][0] + 26 - 672, dy=h['kiri'][1] - 6 - 930, sx=.50, rot=.34, cam=cam); [tempel(im, S['tt_n_bulat'], dx=h[s_][0] - NX, dy=h[s_][1] - NY, rot=h[s_][2], sx=.84 * (-1 if s_ == 'kanan' else 1), sy=.84, cam=cam) for s_ in ('kanan', 'kiri')]
     debu(im, cam, u, 12, 8, (150, cam[2] - 700, 760, 1400), 20, .5); lx, ly = layar(cam, cam[1] + (50 * halus(u, 1.1) if n == 0 else 60 if n == 2 else 0), cam[2] + (30 * halus(u, 1.3, 2) if n == 0 else -20)); S_ = [(lx, ly, 560 * cam[0] ** .5, 1.36 * lampu(u, 5), HANGAT)]
     if n == 2: S_.append((*layar(cam, 318, 1230), 300 * cam[0], .75 * eio((u - t2 - .75) / 1.5), FOTO))

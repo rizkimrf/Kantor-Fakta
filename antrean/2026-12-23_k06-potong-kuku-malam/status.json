@@ -1,10 +1,10 @@
 {
-  "tahap": "review",
+  "tahap": "disetujui",
   "id_usulan": "K06",
   "judul": "Yang di kolong kasur minta dipotong kukunya",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
-  "rencana_tayang": "2026-12-24 19:00 WITA",
+  "rencana_tayang": "2026-12-24 20:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "suara_sampel": null,
@@ -62,12 +62,32 @@
       "waktu": "2026-12-24T17:28+08:00",
       "siapa": "Bos",
       "teks": "Lewat chat sesudah menonton pratinjau: \"sudah sesuai, sekarang masuk produksi untuk 2 konten malam ini\". Video ini boleh masuk daftar unggah sesudah QC Dimas PASS."
+    },
+    {
+      "waktu": "2026-12-24T20:02+08:00",
+      "siapa": "Kiki",
+      "teks": "Perbaikan QC putaran 2: sarung & kaki Kakek utuh di belakang Nenek (52-54 dtk); gembok selalu terlihat; sampul hitam-putih sama dengan videonya. Suara & urutan sama dengan pratinjau yang disetujui Bos."
+    },
+    {
+      "waktu": "2026-12-24T18:51+08:00",
+      "siapa": "Bos",
+      "teks": "Chat, sesudah pratinjau kedua K06: \"sudah sesuai, sekarang masuk produksi untuk 2 konten malam ini\"."
+    },
+    {
+      "waktu": "2026-12-24T20:05+08:00",
+      "siapa": "Dimas",
+      "teks": "QC putaran 3 PASS (master 8848146f…): gembok & kaki Kakek beres."
+    },
+    {
+      "waktu": "2026-12-24T20:07+08:00",
+      "siapa": "Ken",
+      "teks": "→ disetujui atas persetujuan Bos di chat 18.51 dan 20.04 (\"ingin saya publish malam ini\"). Berkas unggah dikirim di chat; kartu ada di Kantor Visual."
     }
   ],
-  "video_asset_id": "7999dd02783db2747d62b8a329b53850",
-  "thumb_asset_id": "f196eea7323ff6918c759744b157fec5",
+  "video_asset_id": "4b281e3453eee4bae83c62a293d87024",
+  "thumb_asset_id": "93a853f4ed0044a94eef6399feccab8b",
   "sha256": {
-    "master.mp4": "89fc0ed8900be587c63aba0aeb48c66d3e59615a4d1877a7333e55c80106cead",
-    "final.mp4": "a4c38b63882cd08f97fcdf5b887227ed9ba3e3b93658e52d141e36bbeb8f23b7"
+    "master.mp4": "8848146feed4fd4e0941434d58491038e0ca35f779635c1205ebcd065369b315",
+    "final.mp4": "2a3eaf6876d3e01a715ac058f6e3b2e00e4505b3091c8c778271e8d02c4f8149"
   }
 }

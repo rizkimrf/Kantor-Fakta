@@ -1,10 +1,10 @@
 {
-  "tahap": "review",
+  "tahap": "menunggu_persetujuan",
   "id_usulan": "K07",
   "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
-  "rencana_tayang": "2026-12-27 19:30 WITA",
+  "rencana_tayang": "2026-12-24 21:30 WITA",
   "catatan_bos": "",
   "masalah": null,
   "suara_sampel": "A",
@@ -57,12 +57,27 @@
       "waktu": "2026-12-24T19:18+08:00",
       "siapa": "Kiki",
       "teks": "v6 gaya kertas (naskah v5, rekaman 24 Des): Kakek hitam-putih sedang menggambar senyumnya di balik kain cermin sejak detik 0; tangan keriput & menerkam di detik 45-48; Om Toni ikut didandani di akhir; 60 fps; cek_kertas 18/18, cek_mulus & cek_monetisasi lulus. Pratinjau dikirim ke Bos 19.13."
+    },
+    {
+      "waktu": "2026-12-24T19:40+08:00",
+      "siapa": "Kiki",
+      "teks": "Perbaikan QC putaran 1: kaki & bayangan Om Toni utuh, tangannya menarik kain, lengan Kakek mendatar, jendela pagi terang, jari tirai tanpa cat hijau. Suara sama."
+    },
+    {
+      "waktu": "2026-12-24T19:50+08:00",
+      "siapa": "Dimas",
+      "teks": "QC putaran 2 PASS (master 0f7b5a75…)."
+    },
+    {
+      "waktu": "2026-12-24T20:07+08:00",
+      "siapa": "Ken",
+      "teks": "→ menunggu_persetujuan. Pratinjau 19.42 & berkas unggah dikirim di chat; kartu ada di Kantor Visual."
     }
   ],
-  "video_asset_id": "1c4bf79069eabcd0f7d3e2ee68af4ae1",
-  "thumb_asset_id": "574f98134c7d8d1591baf5dcadc9331a",
+  "video_asset_id": "129affc04dfada54b2885957a17f3c5c",
+  "thumb_asset_id": "534378e2605b5451facdb2cec1689f07",
   "sha256": {
-    "master.mp4": "f0860066faab67b2b01e719a375468577ffcd8a77622e575fe29fd6580b1b94d",
-    "final.mp4": "285db938b2fd85edc9524d6eb3a8f4777b60d6f920dbb57ac48cd4ee1a4d02cd"
+    "master.mp4": "0f7b5a7528b410c062f9868cc73c610a10c8af446d6b0b373a87a3db34edc05c",
+    "final.mp4": "e131022d535f033640794ac0d3276aaa2d76baa8fc216ff6a534b4234928f3b4"
   }
 }

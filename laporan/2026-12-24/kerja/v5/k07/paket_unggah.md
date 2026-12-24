@@ -1,6 +1,6 @@
 # Paket unggah MANUAL Bos — Kain cerminnya jangan dibuka, Kakek lagi dandan (K07)
 Rudi, 24 Des 2026. Shorts 9:16. Isi sama dengan `unggah.json`.
-**Usulan tayang:** 24 Des 2026, 20.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Rara & Nenek". Sampul: thumbnail.png.
+**Usulan tayang:** 24 Des 2026, 21.30 WITA · **Label konten AI: NYALA** · **Tidak dibuat untuk anak-anak** · playlist "Rara & Nenek". Sampul: thumbnail.jpg.
 
 ## YouTube Shorts
 Judul: Kain cerminnya jangan dibuka, Kakek lagi dandan #horor
