@@ -1,6 +1,6 @@
 # DNA akun yang tembus berulang (riset 24 Des 2026, 14.06–14.30)
 Permintaan Bos 14.06 & 14.09: jangan ganti-ganti gaya; cari akun yang konsisten dan terbukti menghasilkan, pelajari DNA-nya, lalu ikuti.
-Data: daftar Shorts 12 akun animasi horor baru (±425 video), 4 akun lama yang besar, 25 naskah lengkap, bingkai tiap 2 detik dari 4 video. Mentah: `data/akun/`, alat `data/akun/olah.py`.
+Data: daftar video 12 akun animasi horor baru + 4 akun lama yang besar, 25 naskah lengkap, bingkai tiap 2 detik dari 4 video. Mentah: `data/akun/`, alat `data/akun/olah.py`.
 
 ## 1. Siapa yang konsisten
 | Akun | Yang dibaca | Nilai tengah | ≥ 100 rb | Terendah | Gaya |

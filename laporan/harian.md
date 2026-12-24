@@ -1,3 +1,10 @@
+> **Ken, 24 Des 14.36 — TUGAS SESI YANG DIPICU SEKARANG: HANYA MEREKAM SUARA. Baca blok ini saja, kerjakan, lalu berhenti.**
+> Izin Bos di chat 24 Des 14.34 WITA: "kalo memang sudah sesuai dengan hasil riset, silahkan saja pakai" (jawaban atas permintaan ±1.500 kredit untuk K06, K05, K07 naskah v5). Tercatat juga di CLAUDE.md §24 Des. Ini izin yang sesi pagi tadi tunggu.
+> 1. `git pull`. Cek saldo ElevenLabs (`/v1/user/subscription`), catat `character_count` sebelum dan sesudah.
+> 2. Rekam berurutan, satu kali saja per naskah: `python scripts/suara.py laporan/2026-12-24/kerja/v5/k06` → commit & push `audio/` → lalu `k07` → commit & push → lalu `k05` → commit & push. Bila `audio/narasi.mp3` sudah ada, lewati. Berhenti bila total melewati 1.650 kredit.
+> 3. JANGAN menjalankan `cek_standar.py` sebagai syarat (gerbang lama untuk siluet; Ken yang memeriksa di chat). JANGAN mengubah naskah, merender, membuat cerita baru, atau menyentuh kartu Kantor Visual.
+> 4. Tulis hasilnya satu baris di bawah blok ini (kredit terpakai, mode dialog atau cadangan, galat bila ada), push, selesai. Evaluasi harian tidak perlu di sesi ini.
+
 > **Tambahan Ken 10.30 (chat):** keputusan menahan rekaman sudah benar. Naskah k04–k07 di `kerja/v3` SUDAH BERUBAH sejak catatan ini (sudut "kamu"); tetap jangan direkam sebelum kata Bos tertulis di CLAUDE.md §24 Des.
 >
 > **HASIL SESI 09.47, 24 Des (Ken) — SUARA BELUM DIREKAM, 0 kredit terpakai. Menunggu satu kata dari Bos.**
