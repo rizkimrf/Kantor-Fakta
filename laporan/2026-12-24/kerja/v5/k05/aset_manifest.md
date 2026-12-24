@@ -1,0 +1,2 @@
+# Manifes aset — Cerita 5 "Dipanggil Sekali" (versi 5, gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, `adegan.py`); tokoh Rara, Nenek, Bapak, Ibu rancangan sendiri; motif batik kawung & parang digambar dari bentuk dasar, bukan salinan kain siapa pun. Semua efek bunyi, hujan, guntur, kotak musik, dawai: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 24 Des 2026, urutan baris disusun ulang tanpa rekaman baru. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.

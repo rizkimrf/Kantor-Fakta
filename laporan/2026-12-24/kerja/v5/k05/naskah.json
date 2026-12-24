@@ -1,0 +1,204 @@
+{
+ "format_resep": "satu-kasus",
+ "versi": 5,
+ "judul": "Kalau dipanggil cuma sekali, jangan dijawab",
+ "latar": "Ruang depan rumah Nenek di Yogyakarta, 1994: jendela bergorden, foto Ibu, jam pukul satu, kalender; di luar: pagar papan, halaman, gudang",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 5,
+  "bagian": 1,
+  "total_bagian": 1,
+  "judul": "Dipanggil Sekali",
+  "tempat": "Rumah (fiktif) di Yogyakarta",
+  "sumber_pantangan": [
+   "Threads @febyindrawan323: \"Jangan pernah menjawab kalau ada yang memanggil namamu saat terbangun tengah malam...\" (pesan nenek; cerita tutur, bukan catatan adat) https://www.threads.com/@febyindrawan323/post/Dak_UVjkuC3/",
+   "Lemah: hanya 1 sumber cerita tutur dan tidak khusus Yogyakarta; naskah tidak mengklaim ini adat Yogyakarta"
+  ],
+  "pantangan": "Kalau namamu dipanggil cuma sekali di malam hari, jangan dijawab. Tidak diklaim sebagai adat Yogyakarta.",
+  "sudut": "panggung",
+  "tokoh": {
+   "Rara": "anak yang dipanggil",
+   "Nenek": "nenek Rara",
+   "Bapak": "ayah Rara; bilang cuma angin",
+   "Ibu": "pulang setahun lalu saat hujan, tidak dibukakan",
+   "Kak Ratih": "narator, penyiar"
+  },
+  "gema": [
+   "Itu cuma angin.",
+   "Cuma... angin."
+  ],
+  "kebohongan": "cuma|angin",
+  "kebohongan_orang_dewasa": "Itu cuma angin.",
+  "makhluk": "Ibu hitam-putih seperti fotonya di koper: foto itu basah kena hujan, tintanya luntur, jadi dari matanya mengalir tinta. Ia cuma bisa berdiri di balik pagar sampai ada yang menjawab. Tanpa darah dan luka.",
+  "pemicu_komentar": [
+   "Bapak menjawab atau tidak",
+   "Kenapa Bapak tidak membukakan pagar",
+   "Salah siapa: Rara yang menjawab atau Bapak",
+   "Kapan Ibu mulai ada di dalam rumah",
+   "Pernah dengar namanya dipanggil sekali"
+  ],
+  "detail_janggal": {
+   "detik": 39.5,
+   "deskripsi": "Tidak ada orang di halaman, tapi di genangan ada wajah terbalik yang berjalan ke gudang."
+  },
+  "detail_lain": [
+   {
+    "detik": 20.0,
+    "deskripsi": "Begitu Rara menjawab, pagarnya kosong; sesudah itu Ibu tidak pernah ada di pagar lagi."
+   },
+   {
+    "detik": 62.0,
+    "deskripsi": "Foto Ibu yang dibalik Bapak sudah menghadap depan lagi."
+   }
+  ],
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "Nek... ada yang manggil Rara. Di luar pagar."
+  },
+  "latar_detik": 20.6,
+  "tanpa_latar": false,
+  "emosi": "rindu anak pada ibunya, lalu marah dan kasihan karena ibunya pernah pulang dan tidak dibukakan",
+  "dikirim_ke": "saudara yang pernah merasa namanya dipanggil malam-malam",
+  "nama_tokoh": [
+   "Rara",
+   "Nenek",
+   "Bapak",
+   "Ibu"
+  ],
+  "orisinal": "Cerita karangan tim; tidak ada 5 kata berurutan yang sama dengan teks pembanding. Hantu foto luntur dan aturan pagar = rancangan tim, ada sebabnya di cerita.",
+  "anak_aman": true
+ },
+ "catatan": "Versi 5, 24-25 Des 2026: gaya kertas sobek & batik; suara direkam sekali 24 Des, urutan barisnya disusun ulang sesuai DNA (kejadian dulu, tempat sesudah detik 20).",
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3.8
+   ],
+   "narasi": "Nek... ada yang manggil Rara. Di luar pagar.",
+   "visual": "Paper-cut diorama, batik: Rara whispers to Grandma; through the rainy window, behind the fence, a black-and-white woman like an old photograph calls once",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    3.8,
+    8.7
+   ],
+   "narasi": "Kalau cuma sekali, jangan dijawab. Itu bukan orang.",
+   "visual": "Grandma raises a trembling finger; the woman's face close-up, ink starts to run from her eyes, her head tilts and she smiles",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    8.7,
+    11.9
+   ],
+   "narasi": "Tapi... itu suara Ibu.",
+   "visual": "Rara holds her own hands; between her and the window the woman calls again",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    11.9,
+    18.2
+   ],
+   "narasi": "Malam itu hujan. Suaranya datang lagi. Kali ini... sambil menangis.",
+   "visual": "Night rain, the fence and Merapi; the woman grips the boards; close-up, the ink of her face runs like tears",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    18.2,
+    20.6
+   ],
+   "narasi": "Iya, Bu!",
+   "visual": "Rara shouts the answer; the fence is suddenly empty; the black-and-white face lunges and fills the screen",
+   "pembicara": "tamu_anak",
+   "twist": true
+  },
+  {
+   "dtk": [
+    20.6,
+    32.6
+   ],
+   "narasi": "Yogyakarta, sembilan empat. Kata Bapak, Ibu pergi. Tidak mau pulang lagi. Tapi tiap jam satu malam, nama Rara dipanggil. Cuma sekali.",
+   "visual": "Calendar Yogya 1994; Father's hand turns Mother's photo to face the wall; the clock at one; Rara alone while the woman calls from the fence",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.6,
+    35.4
+   ],
+   "narasi": "Itu cuma angin. Tidur.",
+   "visual": "Father pulls the curtain; before it closes the white face is right behind the glass",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    35.4,
+    41.7
+   ],
+   "narasi": "Pagar terbuka sendiri. Tidak ada orang. Cuma jejak kaki basah... menuju gudang.",
+   "visual": "The gate swings open by itself; nobody; wet footprints appear one by one; in the puddle an upside-down face walks along; the woman stands in the shed door",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    41.7,
+    48.6
+   ],
+   "narasi": "Di gudang, ada koper Ibu. Masih basah. Di atasnya, kado ulang tahun Rara.",
+   "visual": "In the shed: Mother's wet suitcase, her photo with running ink, a gift tagged RARA; behind it the woman's face appears",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    48.6,
+    52.1
+   ],
+   "narasi": "Jadi... dia sudah pulang?",
+   "visual": "Grandma turns to Father; he looks away",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    52.1,
+    61.3
+   ],
+   "narasi": "Setahun lalu. Jam satu malam. Ibu memanggil dari luar pagar. Bapak mendengar. Tapi Bapak... tidak membukakan.",
+   "visual": "A year ago, in colour: living Mother drenched at the gate holding the gift; Father hears, sees her, closes the curtain and turns off the lamp",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    61.3,
+    70.1
+   ],
+   "narasi": "Sejak koper itu ketemu, nama Rara tidak dipanggil lagi. Tadi malam, yang dipanggil... nama Bapak. Cuma sekali.",
+   "visual": "Morning, Rara hugs the gift, the gate is empty; last night, the woman stands right outside the window and smiles at Father",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    70.1,
+    72.6
+   ],
+   "narasi": "Cuma... angin.",
+   "visual": "Father trembles; the woman is inside, her hand on his shoulder",
+   "pembicara": "tamu_pria",
+   "twist": true
+  },
+  {
+   "dtk": [
+    72.6,
+    77.9
+   ],
+   "narasi": "Kalau kamu jadi Bapak... kamu jawab?",
+   "visual": "The scene turns out to be a paper theatre on Ratih's radio desk; the curtain closes; an eye and pale fingers appear in the gap",
+   "pembicara": "ratih"
+  }
+ ]
+}

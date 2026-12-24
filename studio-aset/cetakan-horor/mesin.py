@@ -109,6 +109,9 @@ for b, L in zip(baris, LIN["baris"]):
     if KERTAS and b is baris[0]:                                # 24 Des: tidak ada hening di awal; potong sampai bunyi pertama (akun viral: suara mulai 0,00 dtk)
         e_ = np.sqrt(np.convolve(b["seg"] ** 2, np.ones(int(.008 * SR)) / int(.008 * SR), "same") + 1e-12); i_ = int(max(0, np.argmax(e_ > 10 ** (-34 / 20)) - .012 * SR)); b["seg"] = b["seg"][i_:]; b["lead"] = max(0.0, b["lead"] - i_ / SR)
     b["kw"] = [(x / f, y / f) for x, y in b["kw"]]
+    for r_, db_ in (L.get("keras_kata") or {}).items():         # 25 Des: {"6-8": 6} = kata 6-8 dinaikkan 6 dB (bisikan yang tenggelam di speaker HP)
+        k0, k1 = (int(q) for q in r_.split("-")); t_ = np.arange(len(b["seg"])) / SR; m0, m1 = b["lead"] + b["kw"][k0][0] - .10, b["lead"] + b["kw"][k1][1] + .12
+        b["seg"] = b["seg"] * 10 ** (db_ * np.clip((t_ - m0) / .09, 0, 1) * np.clip((m1 - t_) / .12, 0, 1) / 20)
     b["dur"] = len(b["seg"]) / SR
 
 # ---------- 2. linimasa ----------

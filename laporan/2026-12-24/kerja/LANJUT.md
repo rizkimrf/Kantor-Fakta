@@ -1,7 +1,7 @@
 # LANJUT — keadaan 24 Des 2026, 20.10 WITA (Ken)
 - **K06 Potong Kuku (Bandung 1996)**: versi yang disetujui Bos (chat 18.51) = `laporan/2026-12-24/kerja/v5/k06` → `antrean/2026-12-23_k06-potong-kuku-malam`. Usul urutan baru = `v5/k06b` (wajah menerkam detik 22, perkenalan sesudahnya); hanya dipakai bila Bos memilihnya.
 - **K07 Cermin Ditutup Kain (Medan 1997)**: `v5/k07` → `antrean/2026-12-23_k07-cermin-ditutup-kain`; QC Dimas PASS (master 0f7b5a75…); disetujui Bos lewat chat 20.06; siap diunggah 21.30.
-- **K05 Dipanggil Sekali (Yogyakarta 1994)**: suara sudah direkam (`v5/k05/audio`), gambar gaya kertas BELUM dikerjakan. Berikutnya.
+- **Cerita 5 Dipanggil Sekali (Yogyakarta 1994)**: SEDANG DIKERJAKAN Ken di chat (25 Des 00.05), gambar kertas selesai (`v5/k05/adegan.py`, `studio-aset/kertas/pagar.py`), suara disusun ulang tanpa rekaman baru, dirender di LAPTOP Bos. Sesi 09.47 JANGAN membuatnya lagi. Versi siluet di `antrean/2026-12-22_k05-dipanggil-sekali` tidak boleh diunggah.
 - K08–K10: suara belum boleh direkam (izin kredit belum ada).
 - Mesin: `studio-aset/cetakan-horor/mesin.py <folder>`; `--cek t…` lihat bingkai, `--tambal a-b,c-d` gambar ulang detik tertentu (bingkai lama di /tmp/bingkai_kertas, hilang bila komputer berganti → render penuh ±12 menit), `--suara-ke file.wav` ukur suara. Pindah ke antrean: `scripts/pasang_antrean.py`.
 - Hantu: K06 `kakek_hantu` (mata dicungkil), K07 `studio-aset/kertas/rias.py` (mata & senyum digambar). K05 harus punya cacat lain yang ada sebabnya di cerita.
@@ -23,3 +23,10 @@
 - Alur Bos: ganti CERITA -> ANTREAN.bat (bisa dilanjutkan setelah mati) -> tonton -> unggah ke Google Drive -> ARSIP.bat -> hapus HASIL -> ganti CERITA.
 - Bos menyebut arsip untuk "kompilasi" video long. Keputusan 14 Des: video panjang memakai cerita BERBEDA dari Shorts. Belum ditanyakan mana yang berlaku.
 - Folder Google Drive Bos: 1SBvKS7NYZ8zgZ5jEyXQ7ZIach0vWq_9z, belum bisa dibuka dari sambungan Drive ini (24 Des 23.30).
+
+## 25 Des 2026, 00.10 — produksi pindah ke laptop (chat Bos 23.46–00.05)
+- Nama folder/berkas/kartu: **"Cerita N - Judul"** (bukan K0N; titik dua tidak boleh di Windows). K07 selesai, dilewati.
+- Gambar, suara, dan pemeriksaan di laptop WAJIB sama dengan di sini: `scripts/periksa_akhir.py` dipakai di dua tempat. Urutan sebelum membungkus: render final dengan `KERTAS_CACHE` kosong → `python scripts/periksa_akhir.py <folder> --bingkai <folder bingkai> --sampul <sampul.jpg> --buat-acuan` → LULUS → `alat/laptop/bungkus_cerita.py`. Tanpa itu pembungkus menolak.
+- Laptop: tidak lulus = video tidak masuk HASIL (disimpan di MESIN/gagal). Cerita lama tanpa tanda `periksa` dilewati.
+- Bos 00.05: logika gambar & emosi akting dicek per kalimat (aturan di skill `kentongan-inti` §DNA TERKUNCI).
+- K08 Asin, K09 Kak Silau, K10 Hitungan Kedua: kerangka lama tidak sesuai DNA, naskah ditulis ulang oleh Ken; suara menunggu izin kredit Bos.

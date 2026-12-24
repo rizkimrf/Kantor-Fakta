@@ -24,6 +24,12 @@ def _nenek():
     for k, cx in (('n_kki', 262), ('n_kka', 412)): K = Sprite(); K.lapis(P(('M', cx - 43, 672), ('L', cx + 43, 672), ('L', cx + 41, 706), ('C', cx + 20, 716, cx - 20, 716, cx - 41, 706), ('Z',)), kertas('#9d6e52', .06), by=5, bl=5, ba=.5); o[k] = K.jadi((cx, 672))
     K = Sprite(); K.lapis(P(('M', 270, 762), ('C', 256, 796, 254, 812, 270, 816), ('C', 286, 812, 284, 796, 270, 762), ('Z',)), kertas('#cfe2e6', .03), by=3, bl=4, ba=.35, tepi=.7, dalam=0, kasar=.3); o['n_air'] = K.jadi((270, 762)); return o
 def _puter(p, q, rot): c, s = math.cos(rot), math.sin(rot); return p[0] + c * (q[0] - p[0]) - s * (q[1] - p[1]) - q[0], p[1] + s * (q[0] - p[0]) + c * (q[1] - p[1]) - q[1]
+def air_mata(im, c, air, dagu, mata, r, dy):
+    """tetes air mata turun pelan dari dua mata; air = detik sejak mulai menangis (None = tidak)"""
+    if air is None: return
+    for (cx, cy), w in zip(mata, (0, .9)):
+        u = (air - w) / 1.9
+        if u > 0: v = u % 1.7; ox, oy = _puter(dagu, (cx, cy), r); e = eio(v); tempel(im, S['n_air'], dx=ox + cx - 270 + (dagu[0] - cx) * .20 * e, dy=oy + dy + cy - 768 + 92 * e, sx=.72, alpha=min(1, 4 * v) * (1 - eio((v - .85) / .45)), cam=c)
 def nenek(im, cam, xy=(334, 930), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, tutup=0.0, melek=False, melotot=0.0, senyum=False, badan=True, air=None):
     c = di(cam, (334, 930), xy, s); nf = 1 + .006 * math.sin(t * 1.9)
     if badan: tempel(im, S['n_badan'], sx=1, sy=nf, cam=c)
@@ -64,7 +70,7 @@ def _rara_gantung():
     K = Sprite(); K.lapis(P(('M', 452, 890), ('C', 446, 800, 476, 748, 524, 736), ('C', 590, 716, 694, 716, 760, 736), ('C', 808, 748, 838, 800, 832, 890), ('C', 862, 790, 866, 660, 834, 556), ('L', 806, 498), ('L', 776, 566), ('L', 738, 480), ('L', 696, 568), ('L', 644, 470), ('L', 592, 566), ('L', 552, 484), ('L', 512, 564), ('L', 482, 500), ('L', 452, 560), ('C', 418, 660, 422, 790, 452, 890), ('Z',)), kertas('#2b2024', .12, .14), by=-11, bl=11)
     for a in ((642, 720, 640, 640, 644, 520), (560, 730, 548, 650, 554, 530), (726, 730, 738, 650, 736, 530), (480, 790, 462, 690, 476, 560), (804, 790, 822, 690, 806, 560)): K.datar(G(4, (a[0], a[1]), (a[2], a[3], a[2], a[3], a[4], a[5])), kertas('#4a3a40'))
     K.lapis(banyak(P(('M', 806, 690), ('C', 850, 640, 900, 650, 884, 700), ('C', 876, 724, 840, 722, 806, 700), ('Z',)), P(('M', 806, 694), ('C', 780, 640, 730, 632, 740, 680), ('C', 746, 706, 780, 712, 806, 700), ('Z',)), E(808, 694, 17, 17)), kertas('#a3322f', .05), by=-6, bl=7); o['r_poni_j'] = K.jadi((642, 1080)); return o
-def rara(im, cam, xy=(642, 1080), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, alis=0, tutup=0.0, senyum=False, badan=True, gantung=False):
+def rara(im, cam, xy=(642, 1080), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, alis=0, tutup=0.0, senyum=False, badan=True, gantung=False, air=None):
     c = di(cam, (642, 1080), xy, s); f = 1 + .007 * math.sin(t * 2.2 + 1)
     if badan: tempel(im, S['r_badan'], sx=1, sy=f, cam=c)
     r = rot - .012 + .013 * halus(t, 1.3); dy = -(f - 1) * 330 - 5 * m; k = dict(rot=r, dy=dy, cam=c, p=(642, 1080)); tempel(im, S['r_jatuh' if gantung else 'r_rambut'], **{**k, 'rot': (r + .02 * halus(t, 1.5, 5)) if gantung else r * .8 + .006 * halus(t, 1.7, 5)}); tempel(im, S['r_wajah'], **k); b = max(kedip(t + .9, 0, 2.9), tutup)
@@ -74,6 +80,7 @@ def rara(im, cam, xy=(642, 1080), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, alis=0, 
     tempel(im, S['r_alis'], **{**k, 'dy': dy - 8 * alis - 3 * m}); tempel(im, S['r_poni_j' if gantung else 'r_poni'], **k); ox, oy = _puter((642, 1080), (642, 1008), r)
     if m > .07: tempel(im, S['r_m1'], rot=r, dx=ox, dy=oy + dy, sx=.72 + .28 * m, sy=.25 + .95 * m, cam=c)
     else: tempel(im, S['r_ms' if senyum else 'r_m0'], rot=r, dx=ox, dy=oy + dy, cam=c)
+    air_mata(im, c, air, (642, 1080), ((566, 930), (718, 930)), r, dy)
 # ---------------------------------------------------------------- pria dewasa (poros dagu 540,1015)
 def _pria(n, kulit, gelap, baju, kerah, rambut, kumis, tua=False):
     o = {}; K = Sprite(); K.lapis(P(('M', 96, 1600), ('C', 104, 1270, 214, 1146, 420, 1094), ('L', 660, 1094), ('C', 866, 1146, 976, 1270, 984, 1600), ('Z',)), baju, by=18, bl=22); K.lapis(poli((466, 960), (614, 960), (628, 1112), (540, 1184), (452, 1112)), kertas(gelap), by=8, bl=10)
@@ -114,7 +121,7 @@ def _bapak(): return _pria('bp', '#b08262', '#8a5f47', pola(kawung(58), '#33434a
 def _om(): return _pria('om', '#a2714f', '#7f543b', pola(parang(66), '#2a2a2e', '#565049'), kertas('#38373a'), 'klimis', '')
 @sprite(*['kk_' + q for q in ('badan', 'kepala', 'pki', 'pka', 'kki', 'kka', 'alis', 'm0', 'm1')])
 def _kakek(): return _pria('kk', '#a57a5e', '#84604a', pola(lurik(46, .3), '#6b6252', '#4b4438'), kertas('#7d7362'), 'putih', 'putih', True)
-def pria(im, cam, n, xy=(540, 1015), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.55, alis=0, tutup=0.0, badan=True):
+def pria(im, cam, n, xy=(540, 1015), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.55, alis=0, tutup=0.0, badan=True, mulut=None, air=None):
     c = di(cam, (540, 1015), xy, s); f = 1 + .006 * math.sin(t * 2.0 + 2)
     if badan: tempel(im, S[n + '_badan'], sx=1, sy=f, cam=c)
     r = rot + .011 * halus(t, 1.2, 4); dy = -(f - 1) * 400 - 4 * m; k = dict(rot=r, dy=dy, cam=c, p=(540, 1015)); tempel(im, S[n + '_kepala'], **k); b = max(kedip(t, 2, 3.4), tutup)
@@ -122,7 +129,8 @@ def pria(im, cam, n, xy=(540, 1015), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit
     for q, cx in (('_kki', 462), ('_kka', 618)): ox, oy = _puter((540, 1015), (cx, 728), r); tempel(im, S[n + q], rot=r, dx=ox, dy=oy + dy, sx=1, sy=min(1.85, sipit + 1.7 * b), cam=c)
     tempel(im, S[n + '_alis'], **{**k, 'dy': dy - 9 * alis}); ox, oy = _puter((540, 1015), (540, 956), r)
     if m > .07: tempel(im, S[n + '_m1'], rot=r, dx=ox, dy=oy + dy, sx=.75 + .28 * m, sy=.3 + .95 * m, cam=c)
-    else: tempel(im, S[n + '_m0'], rot=r, dx=ox, dy=oy + dy, cam=c)
+    else: tempel(im, S[mulut or n + '_m0'], rot=r, dx=ox, dy=oy + dy, cam=c)
+    air_mata(im, c, air, (540, 1015), ((462, 808), (618, 808)), r, dy)
 # ---------------------------------------------------------------- Kakek sebagai hantu "salah tempel" (poros dagu 540,1015)
 @sprite('gk_badan', 'gk_kiri', 'gk_kanan')
 def _hantu_kakek():

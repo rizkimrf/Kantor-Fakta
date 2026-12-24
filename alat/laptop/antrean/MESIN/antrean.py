@@ -38,6 +38,12 @@ def jalankan(perintah, env, log, bingkai=None, nf=0):
             tahap = s
     if p.returncode: raise RuntimeError('mesin berhenti:\n      ' + '\n      '.join(Path(log).read_text(errors='replace').strip().splitlines()[-6:]))
     if bingkai: d = time.time() - tr; tulis_riwayat(f'Video selesai dirakit dalam {lama(d)}'); catat('laju', rakit=round(d / nf, 5))
+def mutu(w, c, b, env, k):
+    """pemeriksaan yang sama persis dengan di Claude Code: scripts/periksa_akhir.py ikut di dalam bahan cerita. Tidak lulus = tidak masuk HASIL."""
+    print('   Memeriksa mutu, sama dengan di Claude (1-3 menit) ...'); p = subprocess.run([sys.executable, str(w / 'kantor/scripts/periksa_akhir.py'), str(c), '--bingkai', str(b), '--sampul', str(w / 'sampul.jpg')], env=env, capture_output=True, text=True)
+    [tulis_riwayat(t) for t in p.stdout.strip().splitlines()]
+    if p.returncode:
+        [tulis_riwayat(t) for t in p.stderr.strip().splitlines()[-3:]]; g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tidak lulus pemeriksaan, jadi videonya tidak dimasukkan ke HASIL.')
 def kerjakan(d, k):
     judul, sd = k['judul'], k['sidik']; w = KERJA / sd[:12]; mulai = time.time(); log = MESIN / 'log.txt'
     if shutil.disk_usage(KERJA).free < 5e9: raise RuntimeError('ruang kosong di drive C kurang dari 5 GB')
@@ -52,6 +58,7 @@ def kerjakan(d, k):
     nf = min(k['bingkai'], int(os.environ.get('KERTAS_UJI', 10 ** 9)))
     if not (w / 'video.ok').exists(): tulis_riwayat(f'{judul} - mulai {kini()} - {n} pekerja'); jalankan([py, str(mesin / 'cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k); (w / 'video.ok').touch()
     print('   Membuat sampul ...'); jalankan([py, str(mesin / 'kertas/gambar.py'), str(c), str(c / '_kerja/rencana.json'), str(w), '--sampul', str(w / 'sampul.jpg')], env, log)
+    if not os.environ.get('KERTAS_UJI'): mutu(w, c, b, env, k)
     h = HASIL / judul; h.mkdir(exist_ok=True); salin(c / 'final.mp4', h / f'{judul}.mp4'); salin(w / 'sampul.jpg', h / f'{judul} sampul.jpg')
     salin(d / 'bahan.tgz', BAHAN / f'{sd[:12]}.tgz'); tulis(BAHAN / f'{sd[:12]}.json', dict(k, caption=(d / 'caption.txt').read_text(encoding='utf-8') if (d / 'caption.txt').exists() else ''))
     catat(sd, judul=judul, status='selesai', waktu=kini(), video=sidik(h / f'{judul}.mp4'), sampul=sidik(h / f'{judul} sampul.jpg')); shutil.rmtree(w, ignore_errors=True)
@@ -59,9 +66,10 @@ def kerjakan(d, k):
 daftar = []
 for d in sorted(p for p in CERITA.iterdir() if p.is_dir()):
     k = baca(d / 'keterangan.json')
-    if k and (d / 'bahan.tgz').exists(): daftar.append((d, k))
+    if k and not k.get('periksa'): print(f'DILEWATI  {d.name}: cerita lama, sudah selesai.')
+    elif k and (d / 'bahan.tgz').exists(): daftar.append((d, k))
     else: print(f'DILEWATI  {d.name}: berkas ceritanya tidak lengkap.')
-if not daftar: print('Belum ada cerita di folder CERITA.'); sys.exit(0)
+if not daftar: print('Belum ada cerita baru di folder CERITA.'); sys.exit(0)
 print(f'Ada {len(daftar)} cerita di antrean.\n'); ars = terarsip(); gagal, jadi = [], 0
 for i, (d, k) in enumerate(daftar, 1):
     print(f'[{i}/{len(daftar)}] {k["judul"]}'); h = HASIL / k['judul']; c = baca(CATATAN, {}).get(k['sidik'], {})
