@@ -69,13 +69,15 @@ def debu(im, cam, t, n=14, seed=1, area=(60, 200, 960, 1400), v=26, alpha=.5):
 def _dalam():
     K = Sprite(); K.lapis(kotak(-9, -9, W + 18, H + 18), kertas('#2a2622', .08, .06), ba=0, tepi=0, dalam=0); K.lapis(kotak(120, -60, 840, 2060), kertas('#1a1310', .07), by=0, ba=0, tepi=0); K.lapis(kotak(160, -60, 760, 2060), kertas(HJ, .08, .12), by=14, bl=18, dalam=.15)
     for x in (350, 540, 730): K.datar(G(5, (x, -60), (x, 2000)), kertas('#294d3c'), alpha=.85)
-    r = np.random.default_rng(12); L1, L2 = [], []
-    for _ in range(58):                                         # tiap garukan = 4-5 jari sejajar, turun, tidak rata
-        x, y, a, pj, nj = r.uniform(190, 800), r.uniform(60, 1560), r.normal(.0, .22), r.uniform(120, 330), r.integers(4, 6)
-        for j in range(nj): xx = x + j * r.uniform(20, 27); q = pj * r.uniform(.7, 1.1); (L1 if r.random() < .75 else L2).append(G(r.uniform(2.6, 5.6), (xx, y + r.uniform(-14, 14)), (xx + a * q * .4, y + q * .4, xx + a * q * .7 + r.uniform(-9, 9), y + q * .7, xx + a * q, y + q)))
-    bts = topeng(kotak(168, -60, 744, 2060), 1); geser = lambda c: c.translate(-3.2, -2.4)
-    for L, w_ in ((L1, '#a78c66'), (L2, '#bfa67f')):           # alur ukiran: bayangan gelap di kiri atas, kayu terang di dalam
-        K.datar((lambda c, L=L: (c.save(), geser(c), [q(c) for q in L], c.restore())), kertas('#1c3529', .08), kasar=1.6); K.datar(banyak(*L), kertas(w_, .12, .1), kasar=1.6)
+    r = np.random.default_rng(12); luka, inti, serat = [], [], []
+    def gores(x, y, pj, a, w):                                  # satu bekas kuku: lancip di kedua ujung, cat hijau terkelupas sampai kayu, alur gelap di tengah
+        n = 9; ts = np.linspace(0, 1, n); j = r.uniform(-1.2, 1.2, n).cumsum() * 1.3; cxs, cys = x + a * pj * ts + j, y + pj * ts; hw = w * np.sin(np.pi * np.clip(ts * .92 + .04, 0, 1)) ** .7 * r.uniform(.8, 1.2, n)
+        luka.append(poli(*[(cxs[i] - hw[i], cys[i]) for i in range(n)], *[(cxs[i] + hw[i], cys[i]) for i in range(n - 1, -1, -1)])); q = hw * .34; g = -hw * .30
+        inti.append(poli(*[(cxs[i] + g[i] - q[i], cys[i]) for i in range(1, n - 1)], *[(cxs[i] + g[i] + q[i], cys[i]) for i in range(n - 2, 0, -1)]))
+    for _ in range(46):                                         # tiap garukan = 4 jari sejajar, turun, tidak rata
+        x, y, a, pj, w = r.uniform(190, 800), r.uniform(40, 1560), r.normal(.0, .20), r.uniform(130, 340), r.uniform(4.2, 8.5)
+        for j in range(4): gores(x + j * r.uniform(23, 31), y + (0, -26, -20, 14)[j] + r.uniform(-12, 12), pj * (.82, 1.06, 1.0, .74)[j] * r.uniform(.85, 1.1), a + r.normal(0, .025), w * r.uniform(.7, 1.15))
+    K.datar(banyak(*luka), kertas('#9c8360', .16, .14), kasar=2.2); K.datar(banyak(*inti), kertas('#2c1c12', .1), kasar=1.4, alpha=.88)
     o = dict(bg_dalam=opak(K))
     K = Sprite(); K.lapis(kotak(-60, 60, 1200, 1900), kertas('#3a2b20', .08, .1), by=0, ba=0, tepi=0, dalam=0)
     for i in range(9): y = 60 + i * 120 + i * i * 9; K.lapis(poli((-80, y), (1160, y - 10), (1160, y + 118 + i * 18), (-80, y + 128 + i * 18)), kertas(KAYU[i % 4], .08, .17), by=6, bl=6, ba=.5, tepi=.12, dalam=.12)
@@ -137,10 +139,11 @@ def panggung_radio(isi, u, t=0, tutup=0.0, intip=0.0, redup=.92):
     """isi = bingkai cerita yang SUDAH jadi (H,W,3 uint8). u 0..1 = kamera mundur dari panggung sepenuh layar ke meja radio; tutup = tirai; intip = jari pucat di celah tirai"""
     x, y, w, h = PANG; e = eio(u); z = math.exp(campur(math.log(W / w), 0, e)); cx, cy = campur(x + w / 2, 540, e), campur(y + h / 2, 960, e); cam = (z, cx, cy, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['bg_radio'], cam=cam); tk = 'tk'
     def depan(d):
-        tr = lambda q: tempel(d, S[q], sx=.10 + .93 * eio(tutup), sy=1, cam=cam) if tutup > 0 else None
+        tr = lambda q, k=0: tempel(d, S[q], sx=.10 + .93 * eio(tutup) - k, sy=1, cam=cam) if tutup > 0 else None; ce = eio(intip) if intip > 0 else 0
+        if ce > 0: (xa, ya), (xb, yb) = layar(cam, x + w * .5 - 46, y), layar(cam, x + w * .5 + 14, y + h); d[int(ya):int(yb), int(xa):int(xb)] = (9, 7, 6)
         tr('tirai_ka')
-        if intip > 0: tangan(d, cam, tk, (x + w * .5 - 176 + 30 * eio(intip), y + h * .56), .80, 1.45, 1.0, [.30, .25, .25, .30, 0], t, cermin=-1, jari=(0, 1, 2, 3), alpha=min(1, intip * 3), telapak=False)
-        tr('tirai_ki'); tempel(d, S['panggung'], cam=cam); tempel(d, S['mik'], rot=.004 * halus(t, 1.1), cam=cam); tempel(d, S['radio'], cam=cam)
+        if intip > 0: tangan(d, cam, tk, (x + w * .5 - 262 + 40 * eio(intip), y + h * .56), .80, 1.45, 1.0, [.30, .25, .25, .30, 0], t, cermin=-1, jari=(0, 1, 2, 3), alpha=min(1, intip * 3), telapak=False)
+        tr('tirai_ki', .115 * ce); tempel(d, S['panggung'], cam=cam); tempel(d, S['mik'], rot=.004 * halus(t, 1.1), cam=cam); tempel(d, S['radio'], cam=cam)
     depan(im); lx, ly = layar(cam, 540, 830); ax, ay = layar(cam, 852, 210); rx, ry = layar(cam, 994, 1306); g = cahaya(im, t, [(lx, ly, 620 * z, 1.05 * lampu(t), HANGAT), (ax, ay, 260 * z, .55, (.35, .5, 1.2)), (rx, ry, 170 * z, .5 * lampu(t, 3), HANGAT)], biru=.85, jenuh=.62)
     M = np.float32([[z * w / W, 0, 540 + (x - cx) * z], [0, z * h / H, 960 + (y - cy) * z]]); q = cv2.warpAffine(isi, M, (W, H), flags=cv2.INTER_AREA if z * w / W < .7 else cv2.INTER_LINEAR); v = cv2.warpAffine(np.full((H, W, 3), 255, np.uint8), M, (W, H)); hitam = im * 0; tempel_hitam(v, depan)
     q = cv2.convertScaleAbs(q, alpha=campur(1, redup, e)); return cv2.add(cv2.multiply(g, 255 - v, scale=1 / 255), cv2.multiply(q, v, scale=1 / 255))

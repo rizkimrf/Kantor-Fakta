@@ -24,10 +24,10 @@ def _nenek():
     for k, cx in (('n_kki', 262), ('n_kka', 412)): K = Sprite(); K.lapis(P(('M', cx - 43, 672), ('L', cx + 43, 672), ('L', cx + 41, 706), ('C', cx + 20, 716, cx - 20, 716, cx - 41, 706), ('Z',)), kertas('#9d6e52', .06), by=5, bl=5, ba=.5); o[k] = K.jadi((cx, 672))
     K = Sprite(); K.lapis(P(('M', 270, 762), ('C', 256, 796, 254, 812, 270, 816), ('C', 286, 812, 284, 796, 270, 762), ('Z',)), kertas('#cfe2e6', .03), by=3, bl=4, ba=.35, tepi=.7, dalam=0, kasar=.3); o['n_air'] = K.jadi((270, 762)); return o
 def _puter(p, q, rot): c, s = math.cos(rot), math.sin(rot); return p[0] + c * (q[0] - p[0]) - s * (q[1] - p[1]) - q[0], p[1] + s * (q[0] - p[0]) + c * (q[1] - p[1]) - q[1]
-def nenek(im, cam, xy=(334, 930), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, tutup=0.0, melotot=0.0, senyum=False, badan=True, air=None):
+def nenek(im, cam, xy=(334, 930), s=1.0, t=0, lirik=(0, 0), m=0, rot=0, tutup=0.0, melek=False, melotot=0.0, senyum=False, badan=True, air=None):
     c = di(cam, (334, 930), xy, s); nf = 1 + .006 * math.sin(t * 1.9)
     if badan: tempel(im, S['n_badan'], sx=1, sy=nf, cam=c)
-    r = rot + .011 * halus(t, 1.1, 3); dy = -(nf - 1) * 330 - 3 * m; k = dict(rot=r, dy=dy, cam=c, p=(334, 930)); tempel(im, S['n_kepala'], **k); b = kedip(t, 1, 3.1)
+    r = rot + .011 * halus(t, 1.1, 3); dy = -(nf - 1) * 330 - 3 * m; k = dict(rot=r, dy=dy, cam=c, p=(334, 930)); tempel(im, S['n_kepala'], **k); b = (0 if melek else kedip(t, 1, 3.1))
     for q, cx in (('n_pki', 262), ('n_pka', 412)): ox, oy = _puter((334, 930), (cx, 716), r); tempel(im, S[q], dx=ox + max(-22, min(22, lirik[0])), dy=oy + dy + max(-18, min(20, lirik[1])), sx=1 - .28 * melotot, cam=c)
     for q, cx in (('n_kki', 262), ('n_kka', 412)): ox, oy = _puter((334, 930), (cx, 672), r); tempel(im, S[q], rot=r, dx=ox, dy=oy + dy, sx=1, sy=max(.12, 1.0 - .75 * melotot + 1.02 * max(b, tutup)), cam=c)
     ox, oy = _puter((334, 930), (336, 862), r)
@@ -129,8 +129,8 @@ def hantu_kakek(im, cam, xy=(540, 1015), s=1.0, t=0, lirik=((-6, 8), (10, -4)), 
         tempel(im, S[q], dx=dx, dy=dy, rot=rr, p=(540, 1015), cam=c, alpha=alpha); ox, oy = _puter((540, 1015), (cx, 772), rr); tempel(im, S['kk_pki' if cx < 540 else 'kk_pka'], dx=ox + dx + lk[0], dy=oy + dy + lk[1], cam=c, alpha=alpha)
 # ---------------------------------------------------------------- tangan: telapak + 5 jari beruas dua (poros pergelangan 540,1200, jari ke atas)
 JARI = ((-78, 1012, -.30, 196, 29), (-34, 978, -.10, 250, 31), (14, 972, .06, 262, 31), (60, 992, .22, 232, 29))   # x dari 540, y pangkal, sudut, panjang, lebar
-def _tangan(n, kulit, gelap, kuku, ukur=1.0, lebar=1.0, patah=False, cat=None):
-    o = {}; K = Sprite(); K.lapis(P(('M', 540 - 62 * lebar, 1420), ('L', 540 - 60 * lebar, 1190), ('C', 540 - 124 * lebar, 1120, 540 - 122 * lebar, 1010, 540 - 96 * lebar, 986), ('C', 520, 946, 580, 946, 540 + 88 * lebar, 976), ('C', 540 + 118 * lebar, 1040, 540 + 108 * lebar, 1130, 540 + 58 * lebar, 1190), ('L', 540 + 60 * lebar, 1420), ('Z',)), kertas(kulit, .07, .03), by=10, bl=12, dalam=.3)
+def _tangan(n, kulit, gelap, kuku, ukur=1.0, lebar=1.0, patah=False, cat=None, lengan=1420):
+    o = {}; K = Sprite(); K.lapis(P(('M', 540 - 62 * lebar, lengan), ('L', 540 - 60 * lebar, 1190), ('C', 540 - 124 * lebar, 1120, 540 - 122 * lebar, 1010, 540 - 96 * lebar, 986), ('C', 520, 946, 580, 946, 540 + 88 * lebar, 976), ('C', 540 + 118 * lebar, 1040, 540 + 108 * lebar, 1130, 540 + 58 * lebar, 1190), ('L', 540 + 60 * lebar, lengan), ('Z',)), kertas(kulit, .07, .03), by=10, bl=12, dalam=.3)
     for x0, x1 in ((-46, -34), (4, 8), (50, 40)): K.datar(G(4, (540 + x0, 1010), (540 + x1, 1080)), kertas(gelap), alpha=.55)
     o[n + '_telapak'] = K.jadi((540, 1200)); r = np.random.default_rng(3)
     for i, (dx, y0, _, pj, lb) in enumerate(JARI + ((-104, 1100, -.95, 176, 31),)):
@@ -148,13 +148,17 @@ def _tangan(n, kulit, gelap, kuku, ukur=1.0, lebar=1.0, patah=False, cat=None):
     return o
 def _nm(n): return [n + '_telapak'] + [f'{n}_{a}{i}' for a in 'ab' for i in range(5)]
 @sprite(*_nm('tk'))
-def _t_kakek(): return _tangan('tk', '#9fb0ab', '#6f817d', '#b7a883', 1.0, .92, True, '#2f8a5c')
+def _t_kakek(): return _tangan('tk', '#9fb0ab', '#6f817d', '#b7a883', 1.0, .92, True, '#2f8a5c', 1860)
 @sprite(*_nm('tn'))
 def _t_nenek(): return _tangan('tn', KN, '#7d5440', '#d3ab8a', .74, .94)
 @sprite(*_nm('tr'))
 def _t_rara(): return _tangan('tr', KR, '#96684a', '#e2a898', .66, .92)
 @sprite(*_nm('tp'))
 def _t_pria(): return _tangan('tp', '#a87955', '#7d5440', '#d0a786', .82, 1.08)
+@sprite('lengan_n')
+def _lengan_n():
+    K = Sprite(); K.lapis(P(('M', 470, 316), ('C', 452, 470, 424, 590, 416, 690), ('C', 412, 800, 668, 806, 664, 690), ('C', 654, 590, 628, 470, 610, 316), ('Z',)), pola(parang(76), '#5c2430', '#93594a'), by=14, bl=18, dalam=.2); K.lapis(poli((456, 282), (622, 278), (627, 330), (452, 335)), kertas('#c9b48a', .06, .05), by=6, bl=7); return dict(lengan_n=K.jadi((540, 300)))
+def lengan(im, cam, n, xy, s=1.0, rot=0.0, alpha=1.0): r = 34 * s; tempel(im, S['lengan_' + n], dx=xy[0] - r * math.sin(rot) - 540, dy=xy[1] + r * math.cos(rot) - 300, sx=s, rot=rot, cam=cam, alpha=alpha)
 def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True):
     """xy = letak pergelangan; rot 0 = jari ke atas; tekuk 0..1 = jari menekuk (bisa daftar 5 angka)"""
     z, cx, cy, ox, oy = di(cam, (540, 1200), xy, s); c = (z, cx, cy, ox, oy); u = ukur or {'tk': 1.0, 'tn': .74, 'tr': .66, 'tp': .82}[n]; lb = {'tk': .92, 'tn': .94, 'tr': .92, 'tp': 1.08}[n]; tk = tekuk if hasattr(tekuk, '__len__') else [tekuk] * 5; P0 = (540, 1200)

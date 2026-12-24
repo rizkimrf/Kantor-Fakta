@@ -56,6 +56,12 @@ def regang(seg, f):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "a.wav"), "-af", f"rubberband=tempo={f}:transients=crisp:formant=preserved", str(tmp / "b.wav")], check=True)
     _, y = wf.read(tmp / "b.wav"); return y.astype(np.float64) / 32768
 
+def ratakan(x, target=-20.0, kuat=.8, naik=17.0):
+    """24 Des (K06 v5): bisikan ElevenLabs bisa 20 dB di bawah kalimat biasa -> hilang di speaker HP. Ratakan keras-lembut per frasa (warna bisik tetap), jeda tidak ikut dinaikkan."""
+    from scipy.ndimage import uniform_filter1d as uf, gaussian_filter1d as gf
+    m = sg.lfilter(*sg.butter(2, 150 / (SR / 2), "high"), x); cepat = np.sqrt(uf(m ** 2, int(.05 * SR)) + 1e-12); lambat = np.sqrt(uf(m ** 2, int(.45 * SR)) / np.maximum(uf((cepat > 10 ** (-52 / 20)).astype(float), int(.45 * SR)), .15) + 1e-12)
+    ada = 20 * np.log10(cepat) > -50; g = np.clip((target - 20 * np.log10(lambat)) * kuat, -6, naik); i = np.arange(len(x)); g = np.interp(i, i[ada], g[ada]) if ada.any() else g * 0
+    return x * 10 ** (gf(g, .06 * SR) / 20)
 CEPAT = LIN.get("cepat", 1.0); MAXG = LIN.get("jeda_napas_maks", .18)
 def rapatkan(b):
     """Jeda napas di dalam kalimat > MAXG dipendekkan (potong di tengah jeda, sambung silang 15 ms). Waktu kata ikut digeser."""
@@ -89,6 +95,7 @@ for b, L in zip(baris, LIN["baris"]):
             n_ = int(d_ * SR); ek[n_:] += seg[:-n_] * g_
         seg = ek * .8
     b["seg"] = regang(seg, f); b["f"] = f
+    if KERTAS: b["seg"] = ratakan(b["seg"], LIN.get("perata", -20.0) + L.get("keras", 0))
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
     b["kw"] = [(x / f, y / f) for x, y in b["kw"]]
     b["dur"] = len(b["seg"]) / SR
@@ -96,7 +103,7 @@ for b, L in zip(baris, LIN["baris"]):
 # ---------- 2. linimasa ----------
 seg_adegan = []      # (t, adegan, eks, gerak, tr)
 def ganti(t, A):
-    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat")), "sub_y": A.get("sub_y", 0), **({"p": dict(A["p"])} if A.get("p") else {})})
+    seg_adegan.append({"a": t, "n": A["adegan"], "eks": A.get("eks", {}), "gerak": A.get("gerak", "dorong"), "tr": A.get("tr", .3), "hangat": bool(A.get("hangat")), "sub_y": A.get("sub_y", 0), **({"sobek": A["sobek"]} if A.get("sobek") else {}), **({"p": dict(A["p"])} if A.get("p") else {})})
 def isi_p(b):
     """24 Des (naskah v3): "p" di baris/potong = parameter adegan. "k:5" = saat kata ke-5 baris ini diucapkan, "k:5:-.2" = 0,2 dtk sebelumnya (detik dihitung dari awal bidikan)."""
     s = seg_adegan[-1]
@@ -249,6 +256,8 @@ for k, (b, L) in enumerate(zip(baris, LIN["baris"])):
         if potong and len(cur) < 3 and len(" ".join(b["kata"][x] for x in potong[-1] + cur)) <= MAXH: potong[-1] += cur
         else: potong.append(cur)
     if DNA_SUB and LIN.get("sub_kalimat", True): potong = potong_kalimat(b["kata"], MAXH + 1) if k > 0 else potong_kalimat(b["kata"], 46)
+    if L.get("sub_akhir"): _u = [-1, *L["sub_akhir"]]; potong = [list(range(x + 1, y + 1)) for x, y in zip(_u, _u[1:])]; assert _u[-1] == len(b["kata"]) - 1   # potongan teks ditulis tangan (nomor kata terakhir tiap kotak)
+    if KERTAS and k == 0 and len(potong) > 1 and len(potong[0]) <= 2: potong[:2] = [potong[0] + potong[1]]   # hook utuh sejak bingkai 0 ("Nek... yang di kolong ...")
     kunci = set() if DNA_SUB else set(L.get("kunci", []))
     for j, idx in enumerate(potong):
         a = b["mulai"] + b["kw"][idx[0]][0] - .08
@@ -385,6 +394,13 @@ for E in LIN.get("sfx", []):
             n_ = int(dd * SR); x_ = np.arange(n_) / SR
             out[int(d0 * SR):int(d0 * SR) + n_] += serang(bp(rng.standard_normal(n_), 1800, 6500) * (.6 + .4 * np.sin(2 * np.pi * 23 * x_)) * np.hanning(n_), 30)
         add(out, t0, .25 * g, pan=.2)
+    elif j == "garuk":   # 24 Des (K06 v5): kuku menggaruk kayu dari balik pintu: n sapuan, tiap sapuan beberapa kuku yang tersendat, tumpul
+        for jj in range(E.get("n", 3)):
+            n_ = int(E.get("pjg", .55) * SR); x_ = np.arange(n_) / SR; s_ = np.zeros(n_)
+            for kk in range(4):
+                d_ = int(kk * .028 * SR); m_ = n_ - d_; f_ = 380 + 170 * kk; lk = np.interp(np.arange(m_), np.arange(0, m_ + 520, 520), rng.uniform(.1, 1, m_ // 520 + 2)[:len(np.arange(0, m_ + 520, 520))]) ** 1.6
+                s_[d_:] += (bp(rng.standard_normal(m_), f_, f_ * 4.2) * lk) * np.hanning(m_) ** .7
+            add(serang(lp(s_, 2700), 35), t0 + jj * E.get("jarak", .72), .34 * g, pan=E.get("pan", .1))
     elif j == "garis":   # M2-04: pena menggaris bawah dua kali (gesekan pendek di kertas)
         for d0 in (0, .55):
             n_ = int(.38 * SR); add(serang(bp(rng.standard_normal(n_), 2500, 8000) * np.hanning(n_), 25), t0 + d0, .12 * g, pan=-.2)
@@ -471,6 +487,11 @@ for b in baris:
     if b["siapa"] == "penelepon": sua.penelepon(b["t0"] - .12, b["t1"] + .08)
 ref = np.std(sua.vo[np.abs(sua.vo).max(1) > 1e-3])
 fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-11 / 20)    # ≈ -11 dB di bawah suara saat tegang penuh
+if KERTAS:   # 24 Des: efek & dengung selalu di bawah suara tokoh (pita 300-6000 Hz, selisih minimal 9 dB saat ada yang bicara); di sela kata efek utuh
+    from scipy.ndimage import uniform_filter1d as uf, minimum_filter1d as mf, gaussian_filter1d as gf
+    _e = lambda x: np.sqrt(uf(bp(x.mean(1), 300, 6000) ** 2, int(.05 * SR)) + 1e-12)[::64]
+    ev, ef = _e(sua.vo), _e(fx); ada = ev > .10 * np.percentile(ev[ev > 1e-4], 90); gd = np.where(ada, np.minimum(1, ev * 10 ** (-LIN.get("jarak_efek", 9) / 20) / ef), 1.0); gd = gf(mf(gd, int(.09 * SR / 64)), .035 * SR / 64); fx *= np.interp(np.arange(N), np.arange(len(gd)) * 64, gd)[:, None]
+if KERTAS and (FOLDER / "_kerja").exists(): np.savez_compressed(FOLDER / "_kerja/_lapis.npz", vo=np.stack([bp(sua.vo.mean(1), 300, 2600), sua.vo.mean(1)], 1)[::8].astype(np.float32), fx=np.stack([bp(fx.mean(1), 300, 2600), fx.mean(1)], 1)[::8].astype(np.float32))   # untuk mengukur jarak suara tokoh dan efek
 sua.vo += fx                                                              # efek kejadian (level mutlak, seperti cetakan pembuka)
 # latar suasana naik saat tegang (Bos 6 Des: 8–12 dB di bawah suara, bukan 16–25)
 sua.latar *= (1 + 1.6 * teg_a)[:, None]

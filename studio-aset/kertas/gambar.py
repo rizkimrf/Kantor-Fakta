@@ -35,8 +35,19 @@ def _label():                                                   # secarik kertas
     if 'L' not in _ck:
         F = huruf('Poppins-Bold.ttf', 30); tx = REN['label']; w = int(F.getlength(tx)) + 56; K = Sprite(); K.lapis(poli((70, 236), (70 + w, 230), (74 + w, 288), (66, 292)), kertas('#e2d6b8', .06, .04), by=6, bl=7, ba=.55, tepi=.5, dalam=.1); K.datar(tulis(tx, 70 + w / 2, 261, 30, putar=.4), kertas('#3a2a22'), kasar=.3); s = K.jadi((70, 260)); s['im'][:, :, :3] = np.minimum(255, s['im'][:, :, :3].astype(np.float32) * 1.35).astype(np.uint8); s['im'][:, :, :3] = np.minimum(s['im'][:, :, :3], s['im'][:, :, 3:]); _ck['L'] = s
     return _ck['L']
+def _adegan(s, t, f): return AD.ADEGAN[s['n']](t - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f))
+def _tepi(k):                                                   # garis sobekan tetap per peralihan (tinggi 2400, simpangan mendatar)
+    if ('s', k) not in _ck:
+        r = np.random.default_rng(90 + k); n = 2600; q = sum(a * np.interp(np.arange(n), np.arange(0, n + st, st), r.uniform(-1, 1, n // st + 2)[:len(np.arange(0, n + st, st))]) for a, st in ((46, 330), (17, 74), (6, 19), (2.2, 5))); q2 = q + 13 + 7 * np.interp(np.arange(n), np.arange(0, n + 27, 27), r.uniform(-1, 1, n // 27 + 2)[:len(np.arange(0, n + 27, 27))]); _ck[('s', k)] = (q, q2)
+    return _ck[('s', k)]
+def sobek(lama, baru, u, k):
+    """lembar lama ditarik ke kiri, tepi kanannya tersobek; lembar baru sudah menunggu di bawahnya"""
+    e = u * u * (3 - 2 * u); q, q2 = _tepi(k); ys = np.arange(H); miring = (ys - H / 2) * .16 * (1 if k % 2 else -1); x = (W + 190) * (1 - e) - 95 - 90 * e + miring; xs = np.arange(W)[None, :]
+    a = np.clip((x + q[:H])[:, None] - xs + .5, 0, 1).astype(np.float32); b = np.clip((x + q2[:H])[:, None] - xs + .5, 0, 1).astype(np.float32); sh = np.clip(1 - (xs - (x + q2[:H])[:, None]) / 90, 0, 1).astype(np.float32) ** 2 * .62
+    M = np.float32([[1, 0, -150 * e], [0, 1, 0]]); lm = cv2.warpAffine(lama, M, (W, H), borderMode=cv2.BORDER_REPLICATE); o = baru.astype(np.float32) * (1 - sh * (1 - b))[..., None]; ker = np.float32([148, 176, 190]); o = o * (1 - b[..., None]) + ker * b[..., None]; o = o * (1 - a[..., None]) + lm.astype(np.float32) * a[..., None]; return np.clip(o, 0, 255).astype(np.uint8)
 def bingkai(f, polos=False):
-    t = f / FPS; s = next((q for q in reversed(SEG) if t >= q['a'] - 1e-6), SEG[0]); im = AD.ADEGAN[s['n']](t - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f))
+    t = f / FPS; i = next((i for i in range(len(SEG) - 1, -1, -1) if t >= SEG[i]['a'] - 1e-6), 0); s = SEG[i]; im = _adegan(s, t, f)
+    if i and s.get('sobek') and t - s['a'] < s['sobek']: im = sobek(_adegan(SEG[i - 1], t, f), im, (t - s['a'] + 1 / FPS) / (s['sobek'] + 1 / FPS), i)
     if polos: return im
     lm = REN.get('label_mulai', 12); la = eio((t - lm) / .5) * (1 - eio((t - REN.get('label_akhir', REN['dur'] - 4.2)) / .4))
     if REN.get('label') and la > .01: tempel(im, _label(), dx=-60 * (1 - la), alpha=la)
