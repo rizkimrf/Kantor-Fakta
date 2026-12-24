@@ -5,6 +5,7 @@
 > 2. Rekam berurutan, satu kali saja per naskah: `python scripts/suara.py laporan/2026-12-24/kerja/v5/k06` → commit & push `audio/` → lalu `k07` → commit & push → lalu `k05` → commit & push. Bila `audio/narasi.mp3` sudah ada, lewati. Berhenti bila total melewati 1.650 kredit.
 > 3. JANGAN menjalankan `cek_standar.py` sebagai syarat (gerbang lama untuk siluet; Ken yang memeriksa di chat). JANGAN mengubah naskah, merender, membuat cerita baru, atau menyentuh kartu Kantor Visual.
 > 4. Tulis hasilnya satu baris di bawah blok ini (kredit terpakai, mode dialog atau cadangan, galat bila ada), push. Bila sesi ini dijalankan khusus untuk rekaman, berhenti di sini.
+> **HASIL (24 Des 14.48): K06, K07, K05 v5 SUDAH TEREKAM dan di-push. 1.165 kredit** (K06 418 · K07 349 · K05 398; saldo terpakai 9.325 → 10.490 dari 31.322). Ketiganya mode dialog sekali jalan (eleven_v4), satu kali rekam. Durasi: K06 73,4 dtk · K07 61,2 dtk · K05 72,9 dtk. Galat: `set_status` di akhir `suara.py` karena folder v5 tidak punya `status.json`; terjadi sesudah audio & cap waktu tersimpan, jadi tidak memengaruhi hasil. Belum didengar telinga manusia.
 
 > **Tambahan Ken 10.30 (chat):** keputusan menahan rekaman sudah benar. Naskah k04–k07 di `kerja/v3` SUDAH BERUBAH sejak catatan ini (sudut "kamu"); tetap jangan direkam sebelum kata Bos tertulis di CLAUDE.md §24 Des.
 >
