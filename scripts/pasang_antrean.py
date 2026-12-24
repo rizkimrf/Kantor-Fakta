@@ -13,8 +13,8 @@ for n in ("adegan.py", "susun_efek.py", "aset_manifest.md", "cek_fakta.md", "rev
 for n in ("narasi.mp3", "waktu_kata.json"): shutil.copy(A / "audio" / n, B / "audio" / n)
 shutil.copy(A / "final.mp4", B / "master.mp4")
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(B / "master.mp4")], capture_output=True, text=True).stdout)
-kb = int(17.2 * 8 * 1024 * 1024 / 1000 / dur - 128)                 # ukuran akhir +-17 MB
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(B / "master.mp4"), "-c:v", "libx264", "-preset", "fast", "-b:v", f"{kb}k", "-maxrate", f"{int(kb * 1.5)}k", "-bufsize", f"{kb * 3}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(B / "final.mp4")], check=True)
+kb = int(17.2 * 8 * 1024 * 1024 / 1000 / dur - 196)                 # ukuran akhir +-17 MB
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(B / "master.mp4"), "-c:v", "libx264", "-preset", "fast", "-b:v", f"{kb}k", "-maxrate", f"{int(kb * 1.5)}k", "-bufsize", f"{kb * 3}k", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(B / "final.mp4")], check=True)
 sha = {n: hashlib.sha256((B / n).read_bytes()).hexdigest() for n in ("master.mp4", "final.mp4")}
 p = B / "status.json"; S = json.loads(p.read_text()); S.update(tahap="review", masalah=None, catatan_bos="", sha256=sha); S["judul"] = json.loads((B / "naskah.json").read_text())["judul"]
 w = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%dT%H:%M+08:00")

@@ -1,12 +1,12 @@
 {
-  "tahap": "disetujui",
+  "tahap": "ditunda",
   "id_usulan": "M2-08",
   "judul": "Radio studio membacakan nama penyiar yang hilang",
   "format_resep": "pendengar-terakhir",
   "playlist": "pendengar-terakhir",
   "rencana_tayang": "2026-12-21 19:30 WITA",
   "catatan_bos": "",
-  "masalah": null,
+  "masalah": "Dihapus dari Kantor atas perintah Bos 24 Des 20.08 (chat). Jangan diusulkan, dijadwalkan, atau diunggah lagi.",
   "terbit": {
     "youtube": {
       "catatan": "unggah manual"
@@ -96,6 +96,11 @@
       "oleh": "Bos",
       "waktu": "2026-12-14T19:05+08:00",
       "catatan": "Bos di chat: 'sudah saya setujui semua' (versi visual DNA 14 Des, SHA = qc.md)."
+    },
+    {
+      "waktu": "2026-12-24T20:08+08:00",
+      "siapa": "Bos",
+      "teks": "Chat: \"yang video siaran hapuskan aja dari kantor\" → kartu dihapus dari Kantor Visual."
     }
   ],
   "versi_lama": {
