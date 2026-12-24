@@ -1,6 +1,7 @@
 """K07 v8 — Cermin Ditutup Kain (Medan 1997), tokoh badan utuh di SATU ruang; Kakek yang lagi dandan: hitam-putih, terpejam, mata & senyumnya digambar lipstik.
 (u detik sejak adegan mulai, T lama adegan, p penanda waktu, M konteks) -> bingkai jadi. Semua letak di koordinat dunia yang sama (cam)."""
 from rias import *
+RAPAT[0] = False                                                # videonya sudah jadi sebelum celah rambut Rara ditutup; sampulnya memakai yang rapat
 BR = (0, 0, W, H)
 RC = lambda cam: di(cam, (540, 1532), (600, 1640), .74)         # koordinat cermin -> dunia
 dr = lambda x, y: (600 + (x - 540) * .74, 1640 + (y - 1532) * .74)
@@ -124,8 +125,8 @@ def radio(u, T, p, M):
     if z > 0: KAM.clear()
     return panggung_radio(isi, z, u, tutup=max(0, tp), intip=max(0, (u - T + 1.25) / .5), tk='tw', wajah=lambda d, c, x, y, e: kakek_rias(d, c, (x + 66, y + 96), .74, u, -.05, 0, eio((u - T + .55) / .25), pin=(-4, 2))) if z > 0 else isi
 ADEGAN = dict(cermin_awal=cermin_awal, fotoduka=fotoduka, nenek_tanya=nenek_tanya, nyari=nyari, pesan=pesan, kotak=adegan_kotak, toni=toni, malam=malam, buka=buka, pantulan=pantulan, bantal=bantal, rapi=rapi, akhir=akhir, radio=radio)
-def sampul():
-    cam = jaga((1.62, 610, 1046, 540, 960), BR); im = dinding(cam, .9); xy = (505, 1190, .92); cermin_dunia(im, cam, .9, di_celah(cam, .9, rot=-.05, xy=xy, lukis=(1, .9), tgn=(-1, 1.0)), 380, .48)
-    h = orang(im, cam, 'r', (880, 1220), .74, .9, kiri=(-20, 24), kanan=(96, 322), tkiri=None, depan=('kiri', 'kanan'), condong=-.04, kepala=dict(lirik=(-26, -4), m=.0, alis=1.0, rot=-.04)); wx, wy = h['kiri'][:2]; tangan(im, cam, 'tr', (wx, wy + 6), .205, .30, .35, [.02, .96, .98, .98, .92], .9, potong=1240)
+def sampul():                                                   # 25 Des (Bos 01.05): wajah & tulisan di dalam petak 3:4 Instagram (y 240-1680)
+    cam = jaga((1.47, 699, 985, 540, 1000), BR); im = dinding(cam, .9, kal=False, foto=False); xy = (576, 1196, .82); cermin_dunia(im, cam, .9, di_celah(cam, .9, rot=-.04, xy=xy, lukis=(1, .9), tgn=(-1, 1.0)), 470, .26)
+    h = orang(im, cam, 'r', (902, 1262), .72, .9, kiri=(-20, 24), kanan=(96, 322), tkiri=None, depan=('kiri', 'kanan'), condong=-.04, kepala=dict(lirik=(-26, -4), m=.0, alis=1.0, rot=-.04, rapat=True)); wx, wy = h['kiri'][:2]; tangan(im, cam, 'tr', (wx, wy + 6), .205, .30, .35, [.02, .96, .98, .98, .92], .9, potong=1240)
     return cahaya(im, .9, [(*layar(cam, 720, 760), 900, 1.30, HANGAT), (*layar(cam, 505, 1000), 420, .92, FOTO)], biru=.80, jenuh=.74, terang=1.10, vin=.8)
-SAMPUL = dict(teks=('KAKEK LAGI', 'DANDAN'), y=1440)
+SAMPUL = dict(teks=('KAKEK LAGI', 'DANDAN'), y=478)

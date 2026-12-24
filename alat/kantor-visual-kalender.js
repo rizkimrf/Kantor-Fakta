@@ -36,7 +36,7 @@ function bukaKal(k, judul, isi){ return `<details class="kbuka" ${BUKA_KAL[k] ? 
 function kartuKal(x){
   const id = idDoc(x.id), th = tahapKal(x), i = LANGKAH.indexOf(th), n = sudahKal(x), f = esc(x.folder || x.id);
   const teks = (x.teks || []).map((t, j) => blokSalin(id + "-t" + j, t[0], t[1])).join(""), dukung = (x.pendukung || []).map((t, j) => blokSalin(id + "-p" + j, t[0], t[1])).join("");
-  const unduh = x.video_url ? `<div class="baris"><button onclick="unduhVideo('${esc(x.video_url)}','${f}.mp4')">Unduh video</button>${x.thumb_url ? `<button onclick="unduhVideo('${esc(x.thumb_url)}','${f}-sampul.png')">Unduh sampul</button>` : ""}</div>` : "";
+  const unduh = x.video_url || x.thumb_url ? `<div class="baris">${x.video_url ? `<button onclick="unduhVideo('${esc(x.video_url)}','${f}.mp4')">Unduh video</button>` : ""}${x.thumb_url ? `<button onclick="unduhVideo('${esc(x.thumb_url)}','${f}-sampul.png')">Unduh sampul</button>` : ""}</div>` : "";
   return `<div class="kartu"><div class="katas">${x.jam ? `<span class="kjam">${esc(x.jam)} WITA</span>` : ""}<span class="vjudul">${esc(x.judul)}</span></div>
     <div class="kst"><span class="pill ${th === "Tayang" ? "hijau" : i >= 2 ? "kuning" : ""}">${esc(th)}</span><span class="meta">${n}/4 platform</span></div>
     <div class="klangkah" role="group" aria-label="Progres ${esc(x.judul)}">${LANGKAH.map((t, j) => `<button class="${j < i ? "klewat" : ""}" aria-pressed="${j === i}" onclick="langkahKal('${id}','${t}')">${t}</button>`).join("")}</div>

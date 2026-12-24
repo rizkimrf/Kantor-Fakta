@@ -1,6 +1,6 @@
 """Perender bingkai gaya kertas. Dipanggil mesin.py (gaya_visual "kertas") sesudah waktu, suara, dan teks bawah dihitung.
 python gambar.py <folder video> <rencana.json> <folder keluaran bingkai> [--cek 1.2 5 ...] [--sampul berkas.png]"""
-import os, sys, json, importlib.util, multiprocessing as mp
+import os, re, sys, json, importlib.util, multiprocessing as mp
 from pathlib import Path
 from kertas import *
 FOLDER, REN, KELUAR = Path(sys.argv[1]), json.loads(Path(sys.argv[2]).read_text()), Path(sys.argv[3])
@@ -45,6 +45,11 @@ def sobek(lama, baru, u, k):
     e = u * u * (3 - 2 * u); q, q2 = _tepi(k); ys = np.arange(H); miring = (ys - H / 2) * .16 * (1 if k % 2 else -1); x = (W + 190) * (1 - e) - 95 - 90 * e + miring; xs = np.arange(W)[None, :]
     a = np.clip((x + q[:H])[:, None] - xs + .5, 0, 1).astype(np.float32); b = np.clip((x + q2[:H])[:, None] - xs + .5, 0, 1).astype(np.float32); sh = np.clip(1 - (xs - (x + q2[:H])[:, None]) / 90, 0, 1).astype(np.float32) ** 2 * .62
     M = np.float32([[1, 0, -150 * e], [0, 1, 0]]); lm = cv2.warpAffine(lama, M, (W, H), borderMode=cv2.BORDER_REPLICATE); o = baru.astype(np.float32) * (1 - sh * (1 - b))[..., None]; ker = np.float32([148, 176, 190]); o = o * (1 - b[..., None]) + ker * b[..., None]; o = o * (1 - a[..., None]) + lm.astype(np.float32) * a[..., None]; return np.clip(o, 0, 255).astype(np.uint8)
+def kotak_layar(sp, M):                                        # kotak bagian yang kelihatan (bukan bayangannya) di layar
+    ys, xs = np.where(sp['im'][:, :, 3] > 150); q = (M @ np.array([[xs.min(), xs.max(), xs.min(), xs.max()], [ys.min(), ys.min(), ys.max(), ys.max()], [1, 1, 1, 1]]))[:2]; return [int(round(v)) for v in (*q.min(1), *q.max(1))]
+KEPALA_ = re.compile(r'(_kepala|_wajah|_rambut)$|^(gh_atas|gh_rahang|gk_kiri|gk_kanan)$')
+def letak_wajah(rek):
+    nama = {id(v): k for k, v in S.items()}; return [[nama[id(sp)], *kotak_layar(sp, M)] for sp, M, a in rek if a > .3 and KEPALA_.search(nama.get(id(sp), ''))]
 def bingkai(f, polos=False):
     t = f / FPS; i = next((i for i in range(len(SEG) - 1, -1, -1) if t >= SEG[i]['a'] - 1e-6), 0); s = SEG[i]; im = _adegan(s, t, f)
     if i and s.get('sobek') and t - s['a'] < s['sobek']: im = sobek(_adegan(SEG[i - 1], t, f), im, (t - s['a'] + 1 / FPS) / (s['sobek'] + 1 / FPS), i)
@@ -58,11 +63,12 @@ def bingkai(f, polos=False):
 if __name__ == '__main__':
     KELUAR.mkdir(parents=True, exist_ok=True)
     if '--sampul' in sys.argv:                                 # sampul: gambar khusus + potongan kertas bertulisan (seperti huruf ditempel)
-        im = AD.sampul(); K = AD.SAMPUL; y = K.get('y', 1420); r = np.random.default_rng(4)
+        import kertas as _kt
+        _kt.REKAM = []; im = AD.sampul(); wajah = letak_wajah(_kt.REKAM); _kt.REKAM = []; K = AD.SAMPUL; y = K.get('y', 1420); r = np.random.default_rng(4)
         for i, tx in enumerate(K['teks']):
-            uk = K.get('ukuran', 118); F = huruf('Poppins-Bold.ttf', uk); w = F.getlength(tx) + 84; uk = int(uk * min(1, 960 / w)); F = huruf('Poppins-Bold.ttf', uk); w = F.getlength(tx) + 84; h = uk * 1.28; cy = y + i * (h + 6); x0 = W / 2 - w / 2 + (-14, 16)[i % 2]; g = (-1.6, 1.3)[i % 2]
+            uk = K.get('ukuran', 118); F = huruf('Poppins-Bold.ttf', uk); w = F.getlength(tx) + 84; uk = int(uk * min(1, K.get('lebar', 960) / w)); F = huruf('Poppins-Bold.ttf', uk); w = F.getlength(tx) + 84; h = uk * 1.28; cy = y + i * (h + 6); x0 = W / 2 - w / 2 + (-14, 16)[i % 2]; g = (-1.6, 1.3)[i % 2]
             S_ = Sprite(); S_.lapis(poli((x0 + r.uniform(-8, 6), cy - h / 2 + r.uniform(-5, 5)), (x0 + w + r.uniform(-6, 8), cy - h / 2 + r.uniform(-5, 5)), (x0 + w + r.uniform(-8, 8), cy + h / 2 + r.uniform(-5, 5)), (x0 + r.uniform(-8, 8), cy + h / 2 + r.uniform(-5, 5))), kertas('#efe3c4' if i % 2 == 0 else '#b4322b', .06, .05), by=10, bl=12, ba=.6, tepi=.6, dalam=.08); S_.datar(tulis(tx, x0 + w / 2, cy + uk * .02, uk), kertas('#2a1b14' if i % 2 == 0 else '#fbefd2'), kasar=.3); sp = S_.jadi((W // 2, int(cy))); q_ = sp['im'].astype(np.float32); q_[:, :, :3] *= 1.32; q_[:, :, :3] = np.minimum(q_[:, :, :3], q_[:, :, 3:]); sp['im'] = q_.astype(np.uint8); tempel(im, sp, rot=math.radians(g))
-        cv2.imwrite(sys.argv[sys.argv.index('--sampul') + 1], im); sys.exit()
+        tuj = Path(sys.argv[sys.argv.index('--sampul') + 1]); cv2.imwrite(str(tuj), im, [1, 95]); tuj.with_suffix('.letak.json').write_text(json.dumps(dict(teks=[[tx, *kotak_layar(sp, M)] for tx, (sp, M, _) in zip(K['teks'], _kt.REKAM)], wajah=wajah), ensure_ascii=False)); sys.exit()
     if '--cek' in sys.argv:
         ts = [float(x) for x in sys.argv[sys.argv.index('--cek') + 1:] if not x.startswith('--')]
         for q in ts: cv2.imwrite(str(KELUAR / f'cek_{q:05.2f}.jpg'), bingkai(min(NF - 1, int(q * FPS))), [1, 88])

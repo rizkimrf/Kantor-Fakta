@@ -4,17 +4,18 @@ import json, datetime
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; V5 = R / 'laporan/2026-12-24/kerja/v5'; N = R / 'laporan/2026-12-25/naskah'
 JADWAL = [  # id, folder antrean, tanggal, jam, judul, tahap, tahap_waktu, sumber teks, catatan
- ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k06', ''),
- ('cerita-7', '2026-12-23_k07-cermin-ditutup-kain', '2026-12-24', '21.30', 'Cerita 7 · Cermin Ditutup Kain', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k07', 'Belum ada tanda unggah di Kantor. Kalau sudah diunggah, tandai platformnya.'),
- ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '19.30', 'Cerita 5 · Dipanggil Sekali', 'Siap upload', '2026-12-24T16:51:57Z', V5 / 'k05', 'Lulus semua pemeriksaan di laptop. Tonton dan dengarkan dulu. Video dan sampulnya di folder HASIL, Cerita 5 - Dipanggil Sekali.'),
+ ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k06', 'Sampul baru yang tidak terpotong ada di kartu ini.'),
+ ('cerita-7', '2026-12-23_k07-cermin-ditutup-kain', '2026-12-25', '19.30', 'Cerita 7 · Cermin Ditutup Kain', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k07', 'Dipindah ke malam ini: jam 01.06 belum terlihat di YouTube, TikTok, dan Instagram. Pakai sampul baru di kartu ini.'),
+ ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '21.00', 'Cerita 5 · Dipanggil Sekali', 'Siap upload', '2026-12-24T16:51:57Z', V5 / 'k05', 'Lulus semua pemeriksaan di laptop. Tonton dan dengarkan dulu. Videonya di laptop, folder HASIL. Pakai sampul baru di kartu ini.'),
  ('cerita-8', 'cerita-8-asin', '2026-12-26', '19.30', 'Cerita 8 · Asin', 'Naskah', '2026-12-24T16:40:00Z', N / 'c08', 'Usulan tanggal. Naskahnya menunggu Bos di tab Keputusan.'),
  ('cerita-9', 'cerita-9-kak-silau', '2026-12-27', '19.30', 'Cerita 9 · Kak, Silau', 'Naskah', '2026-12-24T16:40:00Z', N / 'c09', 'Usulan tanggal. Naskahnya menunggu Bos di tab Keputusan.'),
  ('cerita-10', 'cerita-10-hitungan-kedua', '2026-12-31', '21.00', 'Cerita 10 · Hitungan Kedua', 'Naskah', '2026-12-24T16:40:00Z', N / 'c10', 'Khusus malam tahun baru. Naskahnya menunggu Bos di tab Keputusan.'),
 ]
 D = []
+SAMPUL = {'cerita-5': '/_blob/c8f6ea5073c0f068a4326bec7e8b1126', 'cerita-6': '/_blob/42ab80531d3625c3a355046a9cdf946b', 'cerita-7': '/_blob/07109e68cb33636d86ef040a20926509'}   # aset Kantor Visual; sampul 25 Des yang utuh di petak 3:4
 for id_, folder, tgl, jam, judul, tahap, waktu, src, cat in JADWAL:
     u = json.loads((src / 'unggah.json').read_text()); y = u['youtube']; p = u.get('pendukung', {}); tt, ig = u['tiktok']['caption'], u['instagram']['caption']; assert ig == u['facebook']['caption'], f'{id_}: caption IG dan FB berbeda'
     teks = [['Judul YouTube', y['judul']], ['Deskripsi YouTube', y['deskripsi']], ['Komentar tersemat', y['komentar_tersemat']]] + ([['Caption TikTok, Instagram & Facebook', tt]] if tt == ig else [['Caption TikTok', tt], ['Caption Instagram & Facebook', ig]])
     dk = ([['Threads', p['threads']]] if p.get('threads') else []) + ([[f"Story (stiker: {p.get('stiker_pilihan', '-')})", p['story']]] if p.get('story') else []) + [[f"Balasan bila {q['bila']}", q['balas']] for q in p.get('balasan_siap', [])]
-    D.append(dict(id=id_, folder=folder, tanggal=tgl, jam=jam, judul=judul, tahap=tahap, tahap_waktu=waktu, catatan=cat, teks=teks, pendukung=dk))
+    D.append(dict(id=id_, folder=folder, tanggal=tgl, jam=jam, judul=judul, tahap=tahap, tahap_waktu=waktu, catatan=cat, teks=teks, pendukung=dk, **({'thumb_url': SAMPUL[id_]} if id_ in SAMPUL else {})))
 o = dict(diperbarui=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), catatan='Jam kantor: 09.47 produksi · 18.17 evaluasi · 19.30 waktunya unggah (WITA).', daftar=D); (R / '_kv/kalender.json').write_text(json.dumps(o, ensure_ascii=False)); print(len(D), 'cerita', len(json.dumps(o)), 'bita')

@@ -103,11 +103,13 @@ class Sprite:                                                   # kanvas tembus 
     def jadi(s, pivot=(0, 0)):
         ys, xs = np.where(s.A > .004); y0, y1, x0, x1 = max(0, ys.min() - 3), min(H, ys.max() + 4), max(0, xs.min() - 3), min(W, xs.max() + 4)
         im = np.dstack([np.clip(s.C[y0:y1, x0:x1], 0, 1.6) / 1.6, s.A[y0:y1, x0:x1]]).astype(np.float32); return dict(im=(im * 255 + .5).astype(np.uint8), x=int(x0), y=int(y0), p=pivot)
+REKAM = None                                                    # diisi daftar oleh gambar.py --sampul: (sprite, matriks, alfa) tiap potongan, untuk memeriksa tidak ada wajah/tulisan terpotong
 def tempel(dst, sp, dx=0, dy=0, rot=0, sx=1, sy=None, cam=(1, W / 2, H / 2, W / 2, H / 2), alpha=1.0, p=None):
     """tempel sprite ke dst (uint8, skala 1/1,6) dengan putaran/skala di sekitar poros p + kamera (z, pusat dunia x,y, pusat layar x,y)"""
     if alpha <= .003: return
     sy = sx if sy is None else sy; px, py = p or sp['p']; z, cx, cy, ox, oy = cam; c, s_ = math.cos(rot), math.sin(rot)
     A = np.array([[c * sx, -s_ * sy, px + dx - (c * sx * px - s_ * sy * py)], [s_ * sx, c * sy, py + dy - (s_ * sx * px + c * sy * py)], [0, 0, 1]]); K = np.array([[z, 0, ox - z * cx], [0, z, oy - z * cy], [0, 0, 1]]); T = np.array([[1, 0, sp['x']], [0, 1, sp['y']], [0, 0, 1]]); M = K @ A @ T
+    if REKAM is not None: REKAM.append((sp, M, alpha))
     h, w = sp['im'].shape[:2]; q = (M @ np.array([[0, w, 0, w], [0, 0, h, h], [1, 1, 1, 1]]))[:2]; x0, y0 = np.floor(q.min(1)).astype(int) - 1; x1, y1 = np.ceil(q.max(1)).astype(int) + 2; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(dst.shape[1], x1), min(dst.shape[0], y1)
     if x1 <= x0 or y1 <= y0: return
     k = z * max(abs(sx), abs(sy)); src = sp['im']; M2 = np.array([[1, 0, -x0], [0, 1, -y0], [0, 0, 1]]) @ M

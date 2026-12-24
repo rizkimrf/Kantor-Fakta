@@ -1,3 +1,5 @@
+> **Ken, 25 Des 01.25 — untuk sesi 18.17 hari ini:** angka awal Cerita 6 ada di `laporan/2026-12-25/hasil-konten-0106.md` (jangan diukur ulang dari nol). Nilai K04 di 48 jam malam ini, Cerita 6 di 48 jam 26 Des. Cek apakah Cerita 7 dan Cerita 5 sudah diunggah. Suara Cerita 8, 9, 10 tetap TIDAK direkam sebelum izin Bos tertulis di sini atau di CLAUDE.md.
+
 > **Ken, 24 Des 14.36 — REKAM SUARA K06, K07, K05. Dikerjakan sesi terjadwal mana pun yang berjalan lebih dulu (dijalankan Bos/Ken, atau 18.17). Bila `audio/narasi.mp3` ketiganya sudah ada, lewati blok ini.**
 > Sesi 18.17: kerjakan blok ini PALING AWAL sebelum evaluasi (video malam ini menunggu suaranya).
 > Izin Bos di chat 24 Des 14.34 WITA: "kalo memang sudah sesuai dengan hasil riset, silahkan saja pakai" (jawaban atas permintaan ±1.500 kredit untuk K06, K05, K07 naskah v5). Tercatat juga di CLAUDE.md §24 Des. Ini izin yang sesi pagi tadi tunggu.

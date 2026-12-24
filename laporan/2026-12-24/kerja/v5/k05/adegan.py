@@ -3,6 +3,7 @@ Denah: ruang depan; jendela di tengah, foto Ibu di kiri, jam di atas, kalender d
 Aturan makhluk: Ibu hanya bisa berdiri di BALIK pagar. Sesudah Rara menjawab, pagarnya terbuka dan ia tidak pernah di pagar lagi: gudang -> jendela -> tepat di belakang Bapak.
 Hitam-putih = foto yang luntur kena hujan; sebabnya terlihat di koper (fotonya basah, tintanya mengalir)."""
 from pagar import *
+RAPAT[0] = False                                                # videonya sudah jadi sebelum celah rambut Rara ditutup; sampulnya memakai yang rapat
 NEN, RAR, BPK = (206, 1010, .74), (872, 1210, .70), (300, 985, .80)
 IBU = (562, 884, .60)
 def ld(cam, u, **k): return lambda q: halaman(q, cam, u, **k)                                   # yang tampak di luar jendela
@@ -109,7 +110,8 @@ def radio(u, T, p, M):
     if z > 0: KAM.clear()
     def wajah(d, c, x, y, e): ibu(d, c, 'gi', (x + 60, y + 96), .74, u, belakang=True); ibu(d, c, 'gi', (x + 60, y + 96), .74, u, lirik=(-6, 4), luntur=1.0, sipit=.25, senyum=True)
     return panggung_radio(isi, z, u, tutup=max(0, tp), intip=max(0, (u - T + 1.25) / .5), tk='tw', wajah=wajah) if z > 0 else isi
-def sampul():
-    u = .9; cam = jaga((1.72, 638, 880, 540, 960), BR); im = ruang_depan(cam, u, ld(cam, u, x=520, y=900, s=.80, kepala=dict(lirik=(18, 8), luntur=1.0, m=.55, sipit=.3)), kal=False, hj=1.2); rara_(im, cam, u, (850, 1190, .74), kr=(-40, 120), kn=(40, 126), depan=('kiri', 'kanan'), co=-.03, lirik=(-24, -6), alis=1.0, rot=-.05); return cahaya(im, u, [(*layar(cam, 760, 1150), 900, 1.30, HANGAT), (*layar(cam, 520, 740), 460, .95, FOTO)], biru=.80, jenuh=.74, terang=1.10, vin=.8)
-SAMPUL = dict(teks=('SUARA IBU', 'DARI LUAR PAGAR'), y=1500)
+def sampul():                                                   # 25 Des (Bos 01.05): wajah & tulisan di dalam petak 3:4 Instagram (y 240-1680), tulisan di atas, wajah di bawahnya
+    u = .9; cam = jaga((1.52, 610, 800, 540, 1108), BR); im = ruang_depan(cam, u, ld(cam, u, x=528, y=905, s=.84, kepala=dict(lirik=(17, 9), luntur=1.0, m=.55, sipit=.28)), kal=False, foto=None, jam_=False, hj=1.2); rara_(im, cam, u, (790, 1090, .74), kr=(-40, 120), kn=(40, 126), depan=('kiri', 'kanan'), co=-.03, lirik=(-24, -10), alis=1.0, rot=-.05, air=1.2, rapat=True)
+    return cahaya(im, u, [(*layar(cam, 760, 1080), 900, 1.30, HANGAT), (*layar(cam, 528, 720), 470, .95, FOTO)], biru=.80, jenuh=.74, terang=1.10, vin=.7)
+SAMPUL = dict(teks=('SUARA IBU', 'DARI LUAR PAGAR'), y=478, lebar=920)
 ADEGAN = dict(panggil=panggil, larang=larang, suara=suara, hujan_lagi=hujan_lagi, jawab=jawab, yogya=yogya, angin=angin, jejak=jejak, gudang=gudang, pulang=pulang, setahun=setahun, semalam=semalam, cuma_angin=cuma_angin, radio=radio)
