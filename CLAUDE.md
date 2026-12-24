@@ -71,6 +71,8 @@ Karakter tim: `panduan/tim.md`. Sebut nama mereka di laporan.
 
 ## Keputusan Bos 24 Des 2026 (chat 00.08–00.37) — mengalahkan aturan lama yang bertentangan
 - **TANPA kredit ElevenLabs sampai Bos bilang lanjut.** "Perbaiki konten yang sudah ada dulu." Sesi 09.47 tidak membuat suara baru; cerita baru (*Asin*, *Kak, Silau*) menunggu perintah Bos.
+- **Gaya dikunci (Bos 24 Des 13.55, 14.06, 14.09):** gambar kertas sobek & batik (gaya D), pemeran Rara & Nenek, cerita tamat dengan satu orang dewasa yang bersalah, Ratih menutup di radio. Dikunci sampai 24 Jan 2027: "saya tidak ingin kita terus berubah-ubah gayanya". Aturan: skill `kentongan-inti` §DNA TERKUNCI 24 DES, bukti `laporan/2026-12-24/dna-akun.md`.
+- **Sesi terjadwal (09.47 & 18.17) TIDAK membuat video baru bergaya siluet noir, kartun, atau RUMAH NENEK.** K05, K06, K07 diganti versi kertas (`laporan/2026-12-24/kerja/v5`); suaranya direkam hanya sesudah Bos mengizinkan di chat. Tanpa izin: 09.47 hanya merapikan dan melapor.
 - **K04–K07 versi 2** (suara asli disusun ulang, gambar baru) menggantikan versi lama; persetujuan lama tidak berlaku, Bos menyetujui ulang. K04 versi lama sudah ditandai Bos terunggah di Instagram & Facebook (23 Des 18.41): jangan mengunggah cerita yang sama dua kali di sana.
 - **Standar cerita & gambar:** skill `kentongan-inti` §STANDAR 24 DES (kejadian aneh di detik 0, latar paling cepat detik 12, tanpa pertanyaan di akhir, hasil audit gambar).
 - **Monetisasi:** tiap konten wajib LULUS `scripts/cek_monetisasi.py` sebelum `menunggu_persetujuan`; aturan per platform di `panduan/kebijakan-monetisasi.md`.

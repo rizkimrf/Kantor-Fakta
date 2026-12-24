@@ -1,6 +1,6 @@
 ---
 name: kentongan-inti
-description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. DNA 13 Des (format satu-kasus) di bagian paling atas mengalahkan aturan lain yang bertentangan. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
+description: Inti channel RADIO KENTONGAN 101,3 FM (horor & misteri, mulai 5 Des 2026) — identitas, 5 tokoh, suara, gaya siaran untuk teks publik, aturan naskah horor, tiga playlist, easter egg, garis merah. DNA TERKUNCI 24 DES (panggung kertas & batik) di bagian paling atas mengalahkan aturan lain yang bertentangan. Baca sekali di awal setiap tugas konten sebelum skill peran. Menggantikan kentongan-inti.
 ---
 
 # Radio Kentongan — 1 halaman yang wajib diingat semua orang
@@ -9,6 +9,23 @@ Channel Ternyata Begitu sudah diganti total. **Tebe & Nadia tidak dipakai lagi d
 
 **Dunia:** radio komunitas kecil 101,3 FM di gedung bekas kantor pos, ujung pasar sebuah kota kecil. Siaran 23.00–02.00. Jam studio selalu macet di **01.13**. Semua cerita **berlatar Indonesia** (Bos 5 Des).
 **Tagline:** "Masih ada yang belum tidur?"
+
+## DNA TERKUNCI 24 DES — PANGGUNG KERTAS (Bos 24 Des 13.55, 14.06, 14.09 — mengalahkan SEMUA aturan di bawah bila bertentangan)
+Bukti: `laporan/2026-12-24/dna-akun.md` (16 akun, 25 naskah). Bos: "saya tidak ingin kita terus berubah-ubah gayanya". **Gambar, pemeran, suara, dan bentuk cerita dikunci sampai 24 Jan 2027**; hanya Bos yang boleh membukanya. Yang boleh diperbaiki tiap minggu: cerita, kalimat pertama, judul.
+**Gambar — kertas sobek & batik ("gaya D").** Potongan kertas berserat dengan tepi sobek, bayangan antar lapisan, baju & taplak bermotif batik; tiap kota memakai kainnya sendiri (sasirangan, batik Malangan, ulos, parang). Ukuran layar: terang 30–38, kontras 16–20, warna 34–42 (kusam, bukan cerah). Wajah tokoh yang bicara ≥ 45% lebar layar. Mesin `laporan/2026-12-24/kerja/alat/gaya/` (tanpa biaya). DILARANG: siluet noir, kartun anak, RUMAH NENEK, sendi boneka berpaku, mata hantu bolong hitam (ciri akun lain).
+**Hantu — "salah tempel", tingkat sedang.** Orang yang dikenal, kertasnya sobek dan ditempel miring, mata tidak searah, senyum terlalu lebar; terlihat jelas, tanpa darah/taring. Satu hantu per video.
+**Pemeran tetap.** Rara & Nenek seperti pemain panggung: tiap video cerita & kota baru, wajah sama. Paling banyak satu orang baru per video (paman, bapak, om), punya rambut & motif sendiri, dikenalkan dengan dipanggil.
+**Cerita (60–80 dtk, 110–140 kata, ≤ 1.050 huruf, tamat di video itu juga).**
+1. Kalimat 1, selesai ≤ 5 dtk, diucapkan tokoh: pamali yang semua orang kenal + satu hal mustahil. Tanpa salam, tanpa nama kanal.
+2. Detik 5–12: satu keanehan lagi. Kota + tahun 90-an 2–4 kata, paling cepat detik ±10, menempel pada masalahnya.
+3. *Satu orang dewasa berbohong* dengan kalimat pendek dan suaranya sendiri ("Paling tikus, Bu."). Kesalahannya dekat dengan rumah penonton: pelit, serakah, mengabaikan orang tua, berkhianat. Hantu = akibatnya.
+4. Tiap ±8 dtk kejadian baru yang terlihat. Kebenaran terbuka di 60–75% durasi; di situ emosi keluarganya, bukan kaget-kagetan.
+5. Kalimat akhir cerita = *kebohongan itu kembali* atau kalimat 1 yang berubah arti.
+6. Penutup ≤ 4 dtk: Ratih di meja radio, satu pertanyaan yang membawa takutnya ke rumah penonton. Bukan ajakan komen/suka/bagikan.
+**Suara.** Ratih pelan ±100–110 kata/menit, rendah, tanpa nada ceria; tokoh berbicara sendiri. Hening ±0,6 dtk sebelum kebohongan kembali.
+**Gerak.** Kamera menyambung antar adegan (benda yang sama diikuti), adegan berganti tiap 5–9 dtk, tokoh selalu bernapas/berkedip/menggerakkan tangan; tidak ada gambar diam dengan suara.
+**Tidak menyalin.** Sebelum rekam, naskah dicek terhadap `data/akun` (tidak ada 5 kata berurutan yang sama) dan ujung cerita tidak sama dengan video pesaing.
+Contoh: `laporan/2026-12-24/kerja/v5/{k06,k05,k07}/naskah_suara.txt`. Nilai 72 jam: rata-rata ditonton 70%, detik 5→10 80%, tetap menonton 57%. Dua dari tiga video lewat 5.000 = lanjut; kalau tidak, yang diganti CERITANYA, bukan gambarnya.
 
 ## STANDAR 24 DES (v3) — PEMBUKA UNTUK ORANG ASING (mengalahkan SEMUA aturan di bawah bila bertentangan)
 Bukti: `laporan/2026-12-24/akar-masalah-youtube.md` (43 video, data penuh). 99,6% penonton bukan pelanggan, 46% berumur 13–17. Di detik 5 horor kita sama dengan video fakta; seluruh selisihnya terjadi di **detik 5–12**, saat naskah memperkenalkan orang/tempat. Video kita yang tembus 2.500 views hampir selalu ditonton rata-rata ≥ 70% durasi (horor kita 44,5%). Contoh naskah: `laporan/2026-12-24/kerja/v3/k05/naskah_suara.txt` dan `k04`. Gerbang: `cek_standar.py` (naskah.json `"pembuka": "kejadian"`, `kasus.sudut: "aku"` → S1, S14–S19), `scripts/cek_monetisasi.py`, `scripts/audit_gerak.py`.
