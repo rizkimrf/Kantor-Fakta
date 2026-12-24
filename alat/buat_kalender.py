@@ -6,7 +6,7 @@ R = Path(__file__).resolve().parents[1]; V5 = R / 'laporan/2026-12-24/kerja/v5';
 JADWAL = [  # id, folder antrean, tanggal, jam, judul, tahap, tahap_waktu, sumber teks, catatan
  ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k06', ''),
  ('cerita-7', '2026-12-23_k07-cermin-ditutup-kain', '2026-12-24', '21.30', 'Cerita 7 · Cermin Ditutup Kain', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k07', 'Belum ada tanda unggah di Kantor. Kalau sudah diunggah, tandai platformnya.'),
- ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '19.30', 'Cerita 5 · Dipanggil Sekali', 'Render', '2026-12-24T16:41:00Z', V5 / 'k05', 'Video dan sampulnya ada di laptop: folder HASIL, Cerita 5 - Dipanggil Sekali.'),
+ ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '19.30', 'Cerita 5 · Dipanggil Sekali', 'Siap upload', '2026-12-24T16:51:57Z', V5 / 'k05', 'Lulus semua pemeriksaan di laptop. Tonton dan dengarkan dulu. Video dan sampulnya di folder HASIL, Cerita 5 - Dipanggil Sekali.'),
  ('cerita-8', 'cerita-8-asin', '2026-12-26', '19.30', 'Cerita 8 · Asin', 'Naskah', '2026-12-24T16:40:00Z', N / 'c08', 'Usulan tanggal. Naskahnya menunggu Bos di tab Keputusan.'),
  ('cerita-9', 'cerita-9-kak-silau', '2026-12-27', '19.30', 'Cerita 9 · Kak, Silau', 'Naskah', '2026-12-24T16:40:00Z', N / 'c09', 'Usulan tanggal. Naskahnya menunggu Bos di tab Keputusan.'),
  ('cerita-10', 'cerita-10-hitungan-kedua', '2026-12-31', '21.00', 'Cerita 10 · Hitungan Kedua', 'Naskah', '2026-12-24T16:40:00Z', N / 'c10', 'Khusus malam tahun baru. Naskahnya menunggu Bos di tab Keputusan.'),

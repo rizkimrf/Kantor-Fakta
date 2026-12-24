@@ -32,7 +32,7 @@ def jalankan(perintah, env, log, bingkai=None, nf=0):
             if s == 'siap' and tahap != s: print('   Menyiapkan suara dan ruangan (beberapa menit, layar diam itu wajar) ...')
             if s != 'siap' and tahap in ('', 'siap'): mulai = ta = t; na = n; print(f'   Menggambar {nf} gambar' + (f', {n0} sudah ada dari sebelumnya:' if n0 else ':'))
             if s != 'siap' and n > na and (t - ta >= JEDA or n >= nf):
-                laju = (t - ta) / (n - na); rata = (t - mulai) / max(1, n - n0); sisa = (nf - n) * (rata if n - n0 > 60 else laju) + nf * rakit
+                rata = (t - mulai) / max(1, n - n0); laju = (t - ta) / (n - na) if n - na >= 10 else rata; sisa = (nf - n) * (rata if n - n0 > 60 else laju) + nf * rakit
                 print(f'   {n:0{len(str(nf))}d}/{nf} - {laju:.2f} detik per gambar - selesai dalam {lama(sisa)}'.replace('.', ',')); na, ta = n, t
             if s == 'rakit' and tahap != s: tulis_riwayat(f'Semua gambar selesai dalam {lama(t - mulai)}'); print('   Merakit video ...'); ta = t; tr = t
             tahap = s
