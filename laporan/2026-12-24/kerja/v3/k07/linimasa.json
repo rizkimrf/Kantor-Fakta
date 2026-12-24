@@ -122,7 +122,7 @@
    "tr": 0,
    "potong": [
     {
-     "kata": 2,
+     "kata": 3,
      "adegan": "k07_kain",
      "gerak": "dorong",
      "tr": 0,
@@ -213,7 +213,7 @@
   {
    "jenis": "bisik",
    "baris": 4,
-   "kata": 5,
+   "kata": 6,
    "dur": 1.8,
    "pan": -0.5
   },

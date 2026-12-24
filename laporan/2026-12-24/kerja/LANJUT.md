@@ -20,6 +20,7 @@
   3. Pasang ke `antrean/` (status `menunggu_persetujuan`, versi 3), satu agen `qc` (±30 alat), Kantor Visual, commit.
   4. **Malam ini: K05 19.00 dan K04 20.00** (K04 hanya YouTube & TikTok). K06 25 Des, K07 26 Des.
 - **05.55:** dokumen untuk Bos (akar masalah + 4 naskah baru): https://claude.ai/artifact/TtpqELXQVefT6DtR2SwgQZ (container d9ca03c1-6ce8-4d53-bdc4-be9ad5a389f2, node 6316cc83-4f6a). Pengingat terjadwal: 08.03 (cek naskah pemenang sebelum rekam), 10.06 (render), 15.05 (cadangan). Web dipakai 18 dari 20 panggilan.
+- **08.45:** naskah dicocokkan dengan pemenang (`data/pemenang_24des.md`). Diubah sebelum rekam: K05 baris 2 ("Nanti dia masuk") & baris 5 ("Berhenti. Kukira… dia sudah pergi.", adegan baru `k05d_lega` + `k05b_kaki` param `tiba`,`cengkeram`), K07 baris 5 ("Aman."). lini3, paket3 --pra, cek_standar, cek_monetisasi: LULUS semua. `pratinjau_noir.py` kini menerima param: `adegan@detik@kunci=nilai,…`. Kredit vidIQ hari ini habis; web 18/20. K04 & K06 tidak berubah.
 - **Kunci API:** sesi chat ini TIDAK punya kunci ElevenLabs/YouTube; hanya sesi 09.47/18.17 yang punya. Rekaman suara K04–K07 v3 (izin Bos 24 Des 02.12, maks 2.000 kredit) + tarik data YouTube dititipkan ke sesi 09.47 lewat `laporan/harian.md`.
 
 ## A. Dugaan yang harus dibuktikan atau digugurkan dengan data (tulis tabel: dugaan · bukti · putusan)

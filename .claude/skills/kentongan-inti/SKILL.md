@@ -23,7 +23,8 @@ Bukti: `laporan/2026-12-24/akar-masalah-youtube.md` (45 kurva, 1.357 kalimat). 9
 8. *Satu detail janggal* (≥ 0,5 dtk, 15–75% durasi) yang tidak disebut narasi. *Satu emosi utama* (`kasus.emosi`) dan *satu calon penerima kiriman* (`kasus.dikirim_ke`).
 9. *Bentuk puncak beda dari 3 kasus terakhir* (`data/variasi_kasus.json`).
 10. *Sebelum rekam:* satu pembaca yang tidak tahu apa-apa menandai di kalimat mana ia berhenti dan menceritakan ulang dalam 1 kalimat. Kalau ceritanya salah, naskahnya yang diperbaiki. Label "KASUS NN" baru muncul di detik 12 (`label_mulai: 12`).
-11. Gambar yang bagus tidak menaikkan yang bertahan (noir 51%, kartun 48%): waktu lebih banyak untuk kalimat 1–4.
+11. *Rasa aman palsu tepat sebelum belokan terakhir:* narator mengira sudah selesai ("Kukira… dia sudah pergi.", "Aman."), sementara gambar membantahnya tanpa disebut (kakinya masih di celah pintu). Ada di dua dari dua naskah pemenang yang dibedah 24 Des (`laporan/2026-12-24/data/pemenang_24des.md`). Aturan makhluk harus konsisten dari awal sampai puncak.
+12. Gambar yang bagus tidak menaikkan yang bertahan (noir 51%, kartun 48%): waktu lebih banyak untuk kalimat 1–4.
 **Gambar (hasil audit 24 Des; Kiki & Dimas mengecek satu-satu).**
 - Yang disebut narasi harus terlihat saat itu juga. Benda tetap di tempat yang sama antar bidikan (daster yang sudah dekat pintu tidak boleh mundur lagi). Lampu yang dimatikan tetap mati.
 - Tidak ada tokoh membeku: bernapas, berkedip, gemetar (`profil()` sudah otomatis). `audit_gerak.py`: %beku ≤ 25 per bidikan > 1 dtk, tanpa lonjakan.

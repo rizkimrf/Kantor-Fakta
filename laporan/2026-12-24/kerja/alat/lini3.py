@@ -19,7 +19,7 @@ L["k05"] = {**umum(5, "YOGYAKARTA", "IBU TIDUR|*DI SEBELAHKU*", 53, {"adegan": "
   B("k05_bayu", "dorong", .4, [P(6, "k05b_dinding", sub_y=260)], sub_y=200),
   B("k05_tutup", "dorong", .5, [P(3, "k05b_mata", sub_y=260)], sub_y=200),
   B("k05_kursi", "diam", .6, p={"mulai": .02}, potong=[P(1, "k05b_langkah", p={"lompat": .9}), P(3, "k05b_kaki", sub_y=265)]),
-  B("k05b_kaki", "diam", .7, lanjut=True, sub_y=265),
+  B("k05b_kaki", "diam", .7, [P(1, "k05d_lega", "dorong", sub_y=200), P(3, "k05b_kaki", p={"tiba": 3, "cengkeram": .45}, sub_y=265)], lanjut=True, sub_y=265),
   B("k05_pintu", "dorong", .7, [P(3, "k05_sendiri", "tajam", sub_y=200), P(7, "k05b_dengar", sub_y=265)]),
   B("k05b_menjawab", "diam", .8, p={"bicara": "k:5", "lama": .9}, sub_y=265),
   B("k05b_sepi", "dorong", .85, sub_y=200),
@@ -63,12 +63,12 @@ L["k07"] = {**umum(7, "MEDAN", "PANTULANKU|*DIAM SAJA*", 67, {"adegan": "k07b_sa
   B("k07b_mundur", "tajam", .45, [P(2, "k07b_maju")]),
   B("k07_nangis", "dorong", .5, [P(2, "k07b_senyum", sub_y=265)]),
   B("k07_kamar", "geser", .4, [P(3, "k07_tutupan"), P(8, "k07b_kaca", "tajam", sub_y=200)]),
-  B("k07_tutup", "diam", .6, [P(2, "k07_kain", "dorong", sub_y=200)], sub_y=200),
+  B("k07_tutup", "diam", .6, [P(3, "k07_kain", "dorong", sub_y=200)], sub_y=200),
   B("k07_sibak", "diam", .75, [P(2, "k07_kosong"), P(4, "k07_kosong2")]),
   B("k07b_wajah", "diam", 1.0, [P(2, "k07b_belakang", sub_y=265)], jeda=.95, sub_y=265),
   B("k07b_jari", "dorong", .8, [P(6, "k07_lantai")], jeda=.5, sub_y=265),
   B("k07b_tukar", "dorong", .5, jeda=.5, sub_y=200)],
- "sfx": [{"jenis": "detak", "baris": 1, "kata": 2, "n": 3, "jarak": .5, "serang": .03}, {"jenis": "sapu", "baris": 4, "kata": 1, "n": 1, "pjg": .7, "g": 1.2}, {"jenis": "bisik", "baris": 4, "kata": 5, "dur": 1.8, "pan": -.5}, {"jenis": "sapu", "baris": 5, "kata": 0, "n": 1, "pjg": .8, "g": .9},
+ "sfx": [{"jenis": "detak", "baris": 1, "kata": 2, "n": 3, "jarak": .5, "serang": .03}, {"jenis": "sapu", "baris": 4, "kata": 1, "n": 1, "pjg": .7, "g": 1.2}, {"jenis": "bisik", "baris": 4, "kata": 6, "dur": 1.8, "pan": -.5}, {"jenis": "sapu", "baris": 5, "kata": 0, "n": 1, "pjg": .8, "g": .9},
          *puncak(6, .85), {"jenis": "bisik", "baris": 7, "kata": 3, "dur": 1.6, "pan": .6}, {"jenis": "sapu", "baris": 7, "kata": 8, "n": 1, "pjg": .6, "g": .7}]}
 if __name__ == "__main__":
     import re

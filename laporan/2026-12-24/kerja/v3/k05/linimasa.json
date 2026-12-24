@@ -138,6 +138,26 @@
    "gerak": "diam",
    "tegang": 0.7,
    "tr": 0,
+   "potong": [
+    {
+     "kata": 1,
+     "adegan": "k05d_lega",
+     "gerak": "dorong",
+     "tr": 0,
+     "sub_y": 200
+    },
+    {
+     "kata": 3,
+     "adegan": "k05b_kaki",
+     "gerak": "diam",
+     "tr": 0,
+     "p": {
+      "tiba": 3,
+      "cengkeram": 0.45
+     },
+     "sub_y": 265
+    }
+   ],
    "lanjut": true,
    "sub_y": 265
   },

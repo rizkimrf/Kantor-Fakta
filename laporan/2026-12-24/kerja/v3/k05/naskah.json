@@ -23,13 +23,13 @@
    "Pernah dipanggil suara orang rumah"
   ],
   "detail_janggal": {
-   "detik": 29.4,
+   "detik": 31.6,
    "deskripsi": "Saat \"Aku menutup mulut yang salah\": Ibu di belakang anak itu membuka mata sebentar; tidak disebut narasi."
   },
   "detail_lain": [
    {
     "detik": 7.7,
-    "deskripsi": "Saat \"jangan dijawab. Nanti dia datang\": tangan pucat merayap di dinding; tidak disebut narasi."
+    "deskripsi": "Saat \"jangan dijawab. Nanti dia masuk\": tangan pucat merayap di dinding; tidak disebut narasi."
    }
   ],
   "kejadian_pertama": {
@@ -60,7 +60,7 @@
     5.1,
     11.2
    ],
-   "narasi": "Kata Nenek, kalau dipanggil cuma sekali... jangan dijawab. Nanti dia datang.",
+   "narasi": "Kata Nenek, kalau dipanggil cuma sekali... jangan dijawab. Nanti dia masuk.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child listens; a pale hand crawls on the wall (never mentioned)",
    "pembicara": "ratih"
   },
@@ -85,16 +85,16 @@
   {
    "dtk": [
     18.6,
-    19.4
+    21.7
    ],
-   "narasi": "Berhenti.",
-   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the feet stand still",
+   "narasi": "Berhenti. Kukira... dia sudah pergi.",
+   "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the feet stop; the child lets the hand sink, thinking it left; the feet are still under the door, toes curling (never mentioned)",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    19.4,
-    24.3
+    21.7,
+    26.6
    ],
    "narasi": "Dia memanggil lagi. Kali ini... pakai suaraku. Bu...",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the door handle moves; the child hears their own voice; sleeping Mother's face",
@@ -102,8 +102,8 @@
   },
   {
    "dtk": [
-    24.3,
-    28.4
+    26.6,
+    30.6
    ],
    "narasi": "Dan Ibu, setengah tidur, menjawab... Iya, Nak?",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, Mother's lips move, half asleep",
@@ -111,8 +111,8 @@
   },
   {
    "dtk": [
-    28.4,
-    31.2
+    30.6,
+    33.4
    ],
    "narasi": "Aku menutup mulut yang salah.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child still covers their own mouth; behind them Mother's eyes open for a moment (never mentioned)",
@@ -120,8 +120,8 @@
   },
   {
    "dtk": [
-    31.2,
-    32.8
+    33.4,
+    35.0
    ],
    "narasi": "Pintunya... terbuka.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, silence, then the door opens on a body taller than the frame; the head comes down",
@@ -130,8 +130,8 @@
   },
   {
    "dtk": [
-    32.8,
-    35.6
+    35.0,
+    37.8
    ],
    "narasi": "Sejak malam itu, sebelahku kosong.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the bed: Mother's pillow is dented and empty",
@@ -139,8 +139,8 @@
   },
   {
    "dtk": [
-    35.6,
-    40.6
+    37.8,
+    42.9
    ],
    "narasi": "Tapi tiap malam... Ibu memanggilku dari dapur. Cuma sekali.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the child listens; the figure stands in the kitchen doorway again",
@@ -149,8 +149,8 @@
   },
   {
    "dtk": [
-    40.6,
-    43.7
+    42.9,
+    45.9
    ],
    "narasi": "Malam ini... aku mau menjawab.",
    "visual": "silhouette noir, teal night, one human-like pale face at the climax only, drifting haze, film grain, no blood, no cartoon faces, everyday home objects, the hand leaves the mouth; the mouth begins to open",
