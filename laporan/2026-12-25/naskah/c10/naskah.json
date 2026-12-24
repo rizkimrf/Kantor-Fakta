@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "pendek",
- "versi": 1,
+ "versi": 4,
  "judul": "Tahun baru sudah lewat, kok di luar masih ada yang ngitung?",
  "latar": "Rumah di gang Jakarta, malam tahun baru 1997 (hanya di label kertas): ruang tamu, jendela, pagar; terminal malam, bangku kayu",
  "pembuka": "kejadian",
@@ -25,8 +25,8 @@
    "Kak Ratih": "narator"
   },
   "gema": [
-   "Nanti saya jemput.",
-   "Nanti... Ibu jemput."
+   "Ibu hitung sampai sepuluh, ya. Nanti saya jemput.",
+   "Nanti Ibu jemput."
   ],
   "kebohongan": "nanti|jemput",
   "kata_kembali": "Nanti",

@@ -10,6 +10,6 @@ Tidak mengubah naskah, tidak merender, tidak menyentuh kartu Kantor. `audio/nara
 
 | | Huruf dikirim (dengan tag) | Perkiraan kredit |
 |---|---|---|
-| Cerita 8 Sebentar | 646 | ±325 |
-| Cerita 9 Boros | 633 | ±320 |
+| Cerita 8 Sebentar | 662 | ±330 |
+| Cerita 9 Boros | 629 | ±315 |
 Cerita 10 JANGAN direkam (29–30 Des). Cerita 11 & video panjang: belum ada izin kredit.

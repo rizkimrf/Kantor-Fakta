@@ -103,6 +103,11 @@ for b, L in zip(baris, LIN["baris"]):
         for d_, g_ in ((.061, .42), (.097, .33), (.149, .24), (.211, .16)):
             n_ = int(d_ * SR); ek[n_:] += seg[:-n_] * g_
         seg = ek * .8
+    b["ekor"] = 0.0
+    if L.get("efek") == "sumur":   # 25 Des (Cerita 9): suara anak dari dalam sumur: tetap jelas, gemanya membentur dinding bulat lalu habis; ekornya boleh menindih kalimat berikutnya
+        b["ekor"] = .7; seg = np.concatenate([seg, np.zeros(int(.7 * SR))]); bs = sg.lfilter(*sg.butter(2, [260 / (SR / 2), 2600 / (SR / 2)], "band"), seg); ek = seg.copy()
+        for d_, g_ in ((.071, .34), (.118, .30), (.187, .24), (.262, .19), (.349, .14), (.468, .09), (.611, .05)): n_ = int(d_ * SR); ek[n_:] += bs[:-n_] * g_ * L.get("gema", 1.0)
+        seg = ek * .9
     b["seg"] = regang(seg, f, LIN.get("nada", {}).get(b["siapa"], 0) if KERTAS else 0); b["f"] = f
     if KERTAS: b["seg"] = ratakan(b["seg"], LIN.get("perata", -20.0) + L.get("keras", 0))
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
@@ -112,7 +117,7 @@ for b, L in zip(baris, LIN["baris"]):
     for r_, db_ in (L.get("keras_kata") or {}).items():         # 25 Des: {"6-8": 6} = kata 6-8 dinaikkan 6 dB (bisikan yang tenggelam di speaker HP)
         k0, k1 = (int(q) for q in r_.split("-")); t_ = np.arange(len(b["seg"])) / SR; m0, m1 = b["lead"] + b["kw"][k0][0] - .10, b["lead"] + b["kw"][k1][1] + .12
         b["seg"] = b["seg"] * 10 ** (db_ * np.clip((t_ - m0) / .09, 0, 1) * np.clip((m1 - t_) / .12, 0, 1) / 20)
-    b["dur"] = len(b["seg"]) / SR
+    b["dur"] = len(b["seg"]) / SR - b["ekor"] / f
 
 # ---------- 2. linimasa ----------
 seg_adegan = []      # (t, adegan, eks, gerak, tr)
@@ -501,6 +506,35 @@ for E in LIN.get("sfx", []):
         for q_, (d0, d_, f1, f2, gg) in enumerate(((0, .75, 700, 2600, .8), (.95, 1.15, 320, 1500, 1.0))): n_ = int(d_ * SR); add_lapis(serang(bp(rng.standard_normal(n_), f1, f2) * np.hanning(n_) ** 1.3, 40), t0 + d0, .10 * g * gg, pan=E.get("pan", .55))
     elif j == "cungkil":    # ujung kunci mencungkil foto: gesekan kertas pendek berulang + ketukan kecil di bingkai
         for d0 in np.arange(0, E.get("dur", .30), .062): n_ = int(.055 * SR); x_ = np.arange(n_) / SR; add(serang(bp(rng.standard_normal(n_), 900, 5200) * np.hanning(n_) + np.sin(2 * np.pi * 330 * x_) * np.exp(-x_ / .012) * .5, 3), t0 + d0 + rng.uniform(-.008, .008), .55 * g * rng.uniform(.7, 1), pan=.1)
+    elif j == "teguk":      # 25 Des (Cerita 8): satu tegukan: tenggorokan menutup (nada turun) lalu gelembung naik; "n" tegukan
+        for jj in range(E.get("n", 1)):
+            n_ = int(.34 * SR); x_ = np.arange(n_) / SR; y_ = np.maximum(0, x_ - .085); s_ = np.sin(2 * np.pi * np.cumsum(270 + 620 * np.exp(-x_ / .026)) / SR) * np.exp(-x_ / .045) + (x_ > .085) * np.sin(2 * np.pi * np.cumsum((x_ > .085) * (360 + 7200 * y_)) / SR) * np.exp(-y_ / .036) * 1.25 + bp(rng.standard_normal(n_), 500, 2600) * np.exp(-((x_ - .02) / .02) ** 2) * .28
+            add(serang(lp(s_, 2900), 5), t0 + jj * E.get("jarak", 1.0), .40 * g, pan=E.get("pan", 0))
+    elif j == "tabur":      # garam ditabur ke air: butiran halus yang padat di tengah
+        d_ = E.get("dur", .8); n_ = int((d_ + .1) * SR); s_ = np.zeros(n_)
+        for tb in np.clip(rng.normal(d_ * .45, d_ * .22, int(150 * d_)), 0, d_): m_ = int(.02 * SR); i_ = int(tb * SR); x_ = np.arange(m_) / SR; s_[i_:i_ + m_] += np.sin(2 * np.pi * rng.uniform(2600, 6800) * x_ + rng.uniform(0, 6)) * np.exp(-x_ / rng.uniform(.0008, .0028)) * rng.uniform(.3, 1)
+        add(serang(s_, 4), t0, .30 * g, pan=E.get("pan", .1))
+    elif j == "tuang":      # air dituang ke gelas: gelembung yang nadanya naik selagi gelas penuh
+        d_ = E.get("dur", 1.3); n_ = int((d_ + .2) * SR); s_ = np.zeros(n_)
+        for tb in np.sort(rng.uniform(0, d_, int(95 * d_))): m_ = int(.07 * SR); i_ = int(tb * SR); x_ = np.arange(m_) / SR; f_ = (430 + 900 * tb / d_) * rng.uniform(.75, 1.5); k_ = min(m_, n_ - i_); s_[i_:i_ + k_] += (np.sin(2 * np.pi * f_ * (1 + 1.6 * x_) * x_) * np.exp(-x_ / .013) * rng.uniform(.3, 1))[:k_]
+        s_ += bp(rng.standard_normal(n_), 900, 5200) * .07; add(serang(s_ * np.minimum(1, (d_ + .2 - np.arange(n_) / SR) / .2), 20), t0, .17 * g, pan=E.get("pan", 0))
+    elif j == "gim":        # Cerita 8: bunyi gim lama dari TV tabung (nada persegi, melodi karangan sendiri), "lambat" > 1 = dimainkan hantunya
+        lb = E.get("lambat", 1.0); n_ = int(E.get("dur", 2.0) * SR); s_ = np.zeros(n_ + SR); nd = E.get("nada") or (0, 4, 7, 4, 9, 7, 12, None)
+        for q_ in range(int(E.get("dur", 2.0) / (.135 * lb))):
+            v_ = nd[q_ % len(nd)]
+            if v_ is None: continue
+            m_ = int(.105 * lb * SR); x_ = np.arange(m_) / SR; i_ = int(q_ * .135 * lb * SR); s_[i_:i_ + m_] += np.sign(np.sin(2 * np.pi * 392 * 2 ** ((v_ + E.get("geser", 0)) / 12) * x_ * (1 + (lb > 1) * .012 * np.sin(2 * np.pi * 5.3 * x_)))) * np.exp(-x_ / (.09 * lb)) * .5
+        s_ = sg.lfilter(*sg.butter(2, [320 / (SR / 2), 3000 / (SR / 2)], "band"), s_)[:n_]; s_[-int(.08 * SR):] *= np.linspace(1, 0, int(.08 * SR)); add_lapis(serang(s_, 6), t0, .060 * g, pan=E.get("pan", .3))
+    elif j == "tetes":      # Cerita 9: tetes air jatuh jauh di dalam sumur, bergema
+        for jj in range(E.get("n", 1)):
+            n_ = int(1.3 * SR); x_ = np.arange(n_) / SR; s_ = np.sin(2 * np.pi * np.cumsum(760 + 900 * np.exp(-((x_ - .03) / .018) ** 2)) / SR) * np.exp(-x_ / .030); ek = s_.copy()
+            for d_, g_ in ((.083, .5), (.139, .4), (.211, .32), (.307, .22), (.433, .15), (.601, .09)): k_ = int(d_ * SR); ek[k_:] += s_[:-k_] * g_
+            add(serang(lp(ek, 3000), 4), t0 + jj * E.get("jarak", 1.4), .22 * g, pan=E.get("pan", -.2))
+    elif j == "saklar":     # sakelar rumah lama: cetek ganda berbadan
+        for d0, gg in ((0, 1.0), (.034, .7)): n_ = int(.12 * SR); x_ = np.arange(n_) / SR; add(serang(bp(rng.standard_normal(n_), 1300, 6200) * np.exp(-x_ / .005) + np.sin(2 * np.pi * 340 * x_) * np.exp(-x_ / .016) * .8 + np.sin(2 * np.pi * 2150 * x_) * np.exp(-x_ / .008) * .4, 2), t0 + d0, .34 * g * gg, pan=E.get("pan", .15))
+    elif j == "bohlam":     # bohlam menyala: denting kawat pijar + dengung 100 Hz yang berkedip
+        d_ = E.get("dur", 1.2); n_ = int(d_ * SR); x_ = np.arange(n_) / SR; kd = (np.interp(x_, np.arange(0, d_ + .06, .06), rng.uniform(.25, 1, len(np.arange(0, d_ + .06, .06))))) * np.minimum(1, (d_ - x_) / .25); s_ = (bp(np.sign(np.sin(2 * np.pi * 100 * x_)), 280, 2400) * 1.5 + np.sin(2 * np.pi * 200 * x_) * .35) * kd + np.sin(2 * np.pi * 3450 * x_) * np.exp(-x_ / .05) * .5 + np.sin(2 * np.pi * 5230 * x_) * np.exp(-x_ / .03) * .3
+        add_lapis(serang(lp(s_, 5200), 8), t0, .055 * g, pan=E.get("pan", 0))
     elif j == "langkah": sua.langkah(t0, n=E.get("n", 3), jarak=E.get("jarak", .55), g=.5 * g, pan=E.get("pan", -.3))
     elif j == "porselen":   # 24 Des: cangkir menyentuh tatakan/meja (dua denting kecil)
         for d0, f_, gg in ((0, 2350, 1.0), (.07, 3120, .55), (.19, 2350, .25)):
