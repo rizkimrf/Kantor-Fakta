@@ -18,34 +18,26 @@ def tulis_riwayat(t):                                           # tampil di jend
     try:
         with open(RIWAYAT, 'a', encoding='utf-8', newline='') as f: f.write(t + '\r\n')
     except OSError: pass
-def adegan(ren, nf):                                            # [(bingkai awal, bingkai akhir)] tiap adegan
-    fps = ren['fps']; aw = [next((f for f in range(max(0, int(s['a'] * fps) - 1), nf) if f / fps >= s['a'] - 1e-6), nf) for s in ren['seg']]
-    return [(x, y) for x, y in zip(aw, aw[1:] + [nf]) if y > x]
-def jalankan(perintah, env, log, bingkai=None, nf=0, rencana=None):
-    ada = lambda: {int(p.name[1:6]) for p in bingkai.glob('f*.jpg')}
-    n0 = len(ada()) if bingkai else 0; t1 = t2 = time.time(); tahap = ''; ad = None; i = 0
+JEDA = 5                                                         # detik antara dua baris riwayat
+def jalankan(perintah, env, log, bingkai=None, nf=0):
+    """Baris riwayat (permintaan Bos 24 Des): 0350/4818 - 0,12 detik per gambar - selesai dalam 9 menit 40 detik (perkiraan sampai ceritanya jadi)."""
+    hitung = lambda: sum(1 for _ in bingkai.glob('f*.jpg'))
+    n0 = na = hitung() if bingkai else 0; mulai = ta = time.time(); tahap = ''; rakit = baca(CATATAN, {}).get('laju', {}).get('rakit', .02)
     with open(log, 'a') as f:
         p = subprocess.Popen(perintah, env=env, stdout=f, stderr=f); hidup = True
         while hidup:
             hidup = p.poll() is None; time.sleep(.5 if hidup else 0)
             if not bingkai or p.returncode: continue
-            q = ada(); n = len(q); s = tahap if not hidup else 'siap' if n <= n0 and n < nf else 'gambar' if n < nf else 'rakit'
-            if ad is None and n > n0 or ad is None and n >= nf: ad = adegan(baca(rencana), nf); lewat = sum(all(k in q for k in range(x, y)) for x, y in ad) if n0 else 0
+            n = hitung(); t = time.time(); s = tahap if not hidup else 'siap' if n <= n0 and n < nf else 'gambar' if n < nf else 'rakit'
             if s == 'siap' and tahap != s: print('   Menyiapkan suara dan ruangan (beberapa menit, layar diam itu wajar) ...')
-            if s != 'siap' and tahap in ('', 'siap'):
-                t1 = t2 = time.time(); print(f'   Menggambar {len(ad)} adegan, {nf} gambar:')
-            while ad and i < len(ad) and all(k in q for k in range(*ad[i])):
-                x, y = ad[i]; i += 1; kini_ = time.time(); d = max(1, round((y - x) / k_fps)); t = f'{i:02d}/{len(ad):02d} - {d} detik - '
-                if n0 and i <= lewat: t += 'sudah ada dari sebelumnya'
-                else:
-                    t += f'selesai dalam {lama(kini_ - t2)}'; t2 = kini_
-                    if i < len(ad) and n - n0 > 60: t += f'  ({n * 100 // nf}%, kira-kira {max(1, round((nf - n) * (kini_ - t1) / (n - n0) / 60))} menit lagi)'
-                tulis_riwayat(t)
-            if s == 'rakit' and tahap != s: tulis_riwayat(f'Semua gambar selesai dalam {lama(time.time() - t1)}'); print('   Merakit video ...'); t2 = time.time()
+            if s != 'siap' and tahap in ('', 'siap'): mulai = ta = t; na = n; print(f'   Menggambar {nf} gambar' + (f', {n0} sudah ada dari sebelumnya:' if n0 else ':'))
+            if s != 'siap' and n > na and (t - ta >= JEDA or n >= nf):
+                laju = (t - ta) / (n - na); rata = (t - mulai) / max(1, n - n0); sisa = (nf - n) * (rata if n - n0 > 60 else laju) + nf * rakit
+                print(f'   {n:0{len(str(nf))}d}/{nf} - {laju:.2f} detik per gambar - selesai dalam {lama(sisa)}'.replace('.', ',')); na, ta = n, t
+            if s == 'rakit' and tahap != s: tulis_riwayat(f'Semua gambar selesai dalam {lama(t - mulai)}'); print('   Merakit video ...'); ta = t; tr = t
             tahap = s
     if p.returncode: raise RuntimeError('mesin berhenti:\n      ' + '\n      '.join(Path(log).read_text(errors='replace').strip().splitlines()[-6:]))
-    if bingkai: tulis_riwayat(f'Video selesai dirakit dalam {lama(time.time() - t2)}')
-k_fps = 60
+    if bingkai: d = time.time() - tr; tulis_riwayat(f'Video selesai dirakit dalam {lama(d)}'); catat('laju', rakit=round(d / nf, 5))
 def kerjakan(d, k):
     judul, sd = k['judul'], k['sidik']; w = KERJA / sd[:12]; mulai = time.time(); log = MESIN / 'log.txt'
     if shutil.disk_usage(KERJA).free < 5e9: raise RuntimeError('ruang kosong di drive C kurang dari 5 GB')
@@ -58,7 +50,7 @@ def kerjakan(d, k):
     n = pekerja(); env = dict(os.environ, KERTAS_LANJUT='1', KERTAS_PEKERJA=str(n), KERTAS_CACHE=str(w / 'gudang'), KERTAS_BINGKAI=str(w / 'bingkai')); (w / 'gudang').mkdir(exist_ok=True); py, mesin = sys.executable, w / 'kantor/studio-aset'; c = w / 'cerita'; b = w / 'bingkai' / f'{w.name}_cerita'; b.mkdir(parents=True, exist_ok=True)
     log.write_text(f'{judul} {kini()} {n} pekerja\n')
     nf = min(k['bingkai'], int(os.environ.get('KERTAS_UJI', 10 ** 9)))
-    if not (w / 'video.ok').exists(): globals().update(k_fps=k['fps']); tulis_riwayat(f'{judul} - mulai {kini()} - {n} pekerja'); jalankan([py, str(mesin / 'cetakan-horor/mesin.py'), str(c)], env, log, b, nf, c / '_kerja/rencana.json'); periksa(c / 'final.mp4', k); (w / 'video.ok').touch()
+    if not (w / 'video.ok').exists(): tulis_riwayat(f'{judul} - mulai {kini()} - {n} pekerja'); jalankan([py, str(mesin / 'cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k); (w / 'video.ok').touch()
     print('   Membuat sampul ...'); jalankan([py, str(mesin / 'kertas/gambar.py'), str(c), str(c / '_kerja/rencana.json'), str(w), '--sampul', str(w / 'sampul.jpg')], env, log)
     h = HASIL / judul; h.mkdir(exist_ok=True); salin(c / 'final.mp4', h / f'{judul}.mp4'); salin(w / 'sampul.jpg', h / f'{judul} sampul.jpg')
     salin(d / 'bahan.tgz', BAHAN / f'{sd[:12]}.tgz'); tulis(BAHAN / f'{sd[:12]}.json', dict(k, caption=(d / 'caption.txt').read_text(encoding='utf-8') if (d / 'caption.txt').exists() else ''))
