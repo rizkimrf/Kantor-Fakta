@@ -47,8 +47,15 @@ Bukti: `laporan/2026-12-25/riset-akun-selalu-ramai.md` (116 akun, 15 negara) dan
 4. **Hantunya tidak jahat: ia korban kata itu.** Penonton sayang dulu, baru takut.
 5. **Penutup Ratih = pertanyaan yang bisa dijawab satu kata** ("lampunya nyala, atau mati?"). Komentar tersemat = jawaban Ratih sendiri, bukan perintah.
 6. Judul = kalimat 1 versi "aku" (≤ 60 huruf). Naskah.json `"bentuk": "pendek"`; gerbang `scripts/cek_kertas.py` 12 butir sebelum rekam.
+**Dipertajam 25 Des 04.xx (Bos 02.39; bukti `laporan/2026-12-25/riset-naskah-suara-emosi.md`):**
+7. **Satu manusia jelas salah lewat kelakuan sehari-hari yang TERLIHAT** (Mas Danu main gim), dan korbannya memohon dengan suaranya sendiri, bukan diceritakan Ratih. Komentar yang paling disukai di niche menilai manusianya; tidak ada yang memuji seramnya.
+8. **Yang kembali = kalimatnya utuh, dengan susunan gambar yang sama persis** ("Sebentar, Buyut, dikit lagi menang." → Buyut di tempat duduk yang sama: "Sebentar, Nak. Dikit lagi menang."). Hantunya mengucapkannya dengan sopan.
+9. **Kalimat mengalir, bahasa sehari-hari:** "nggak, dikit, kok, kan, ya" juga di mulut Ratih; rata-rata ≥ 4,3 kata per kalimat; titik-titik "..." paling banyak 4 per cerita (titik-titik membuat ujung kalimat naik seperti belum selesai).
+10. **Akting suara:** tag `[whispers]` hanya untuk hantu, paling banyak 2 per cerita; yang lain `[softly]`, `[low voice]`, `[sad]`, `[curious]`: lembut tetapi bersuara. Sesudah rekam jalankan `python scripts/ukur_akting.py <folder>` lalu isi `"ayun"` di linimasa (Ratih ±1,25). Patokan naik-turun nada 2,5–3,5.
+11. **Efek 10–15 per menit, hanya yang berarti bagi cerita**; `"dengung": -15`. Hantaman paling banyak 2, ±2 dB di atas suara; hening sebelum hantaman mengecilkan latar, tidak memutusnya.
+12. **Uji utuh sebelum rekam (0 kredit):** `python alat/suara_tiruan.py <folder>` membuat suara tiruan + lembar kontak seluruh video. `linimasa.json` dan `adegan.py` ditulis dan diuji di sini dulu; sesudah suara asli ada tinggal dijalankan.
 **Tidak terbukti menentukan (jangan dikejar lagi):** jam unggah, tagar, panjang judul, durasi, jumlah unggahan per hari, terang/kontras gambar, wajah besar di detik 0.
-**Nilai di 48 jam:** tetap menonton ≥ 60% (Cerita 6: 50,2%), rata-rata ditonton ≥ 75%, minimal 5 komentar. Dua dari tiga lolos = bentuk ini diusulkan ke Bos jadi bentuk tetap; kalau tidak, kembali ke 60–80 dtk.
+**Nilai di 48 jam:** tetap menonton ≥ 60% (Cerita 6: 50,2%), rata-rata ditonton ≥ 75%. Komentar & suka tidak dipakai menilai di bawah 10 rb views (di niche ini 54% video 2–10 rb views komentarnya 0; suka wajar ±1,2%). Dua dari tiga lolos = bentuk ini diusulkan ke Bos jadi bentuk tetap; kalau tidak, kembali ke 60–80 dtk.
 **Jangan mirip:** Frekuensi Remang ("siaran untuk yang belum tidur") dan Kentong Malam (kentongan) sudah lebih dulu jalan. Sapaan & sampul kita tidak memakai kalimat mereka.
 
 ## STANDAR 24 DES (v3) — PEMBUKA UNTUK ORANG ASING (mengalahkan SEMUA aturan di bawah bila bertentangan)

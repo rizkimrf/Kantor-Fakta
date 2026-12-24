@@ -3,8 +3,11 @@ Berlaku untuk semua video panjang 16:9. DNA 13 Des (kentongan-inti §DNA) tetap 
 Mesin: `scripts/siapkan_paket_panjang.py` (cloud) → `scripts/pratinjau_paket.py` (QC cloud) → `blender/render-panjang.bat` (laptop Bos).
 
 ## 0. PERBAIKAN 25 DES (riset 107 kanal baru, 1.900 video; dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx) — mengalahkan butir di bawah bila bertentangan
-- **Gaya gambar: menunggu keputusan Bos.** Usul: panggung kertas yang sama dengan Shorts (gaya terkunci 24 Des), menggantikan lukisan gelap + Blender. Jangan memulai gambar sebelum Bos memilih.
+- **Gaya gambar: DIPUTUSKAN Bos 25 Des 02.39 = panggung kertas & batik yang sama dengan Shorts** ("biar senada dan ciri khas"), menggantikan lukisan gelap + Blender. §3 di bawah dibaca dengan gaya ini.
 - **Pembuka 0:00–1:30:** kejadian mustahil diceritakan "aku" (≤ 20 dtk) → tiga kebiasaan kecil yang membuat penonton sayang pada orangnya. Tanpa logo, salam, bab, atau minta subscribe. (Kanal yang gagal membuka dengan ajakan subscribe atau menjelaskan ritual.)
+- **Peta lonjakan (grafik putar ulang 12 video, `laporan/2026-12-25/riset-naskah-suara-emosi.md` §C):** kejadian besar di ±15 · 30 · 45 · 60 · 75 · 90% durasi, satu per hitungan. Isi tiap lonjakan: orang/benda yang sudah dikenal ternyata bukan. Yang pertama paling lambat di sepertiga, yang terbesar di 60–75%.
+- **Keras suara:** hantaman paling tinggi ±2–4 dB di atas suara tokoh; banyak orang menonton sambil makan atau mau tidur, dan komentar mengeluh kalau dikagetkan suara, bukan cerita.
+- **Satu benda rumah diulang ≥ 12 kali** sepanjang cerita (rantang, cermin, centong di video yang ramai); jangan benda upacara.
 - **Hitungan** diperkenalkan di 1:30–3:00 (lima orang, empat puluh malam, tujuh nama) dan berjalan sampai menit 9; tiap 60–90 dtk satu bukti baru, tiap penjelasan masuk akal gugur satu per satu.
 - **Kebenaran ±65–75%:** pelakunya orang dekat, kesalahannya satu kata sehari-hari (`data/kata_kembali.json`). Sesudahnya satu kebaikan kecil, lalu kata itu kembali. Penutup = pertanyaan satu kata, penonton menebak pelakunya.
 - **Durasi 12–20 menit.** Di kanal yang sama, 1,6× lebih panjang dari biasanya = 2,3× views; lebih pendek = 0,4–0,65× (hubungan, belum tentu sebab). Sesudah 6 cerita panjang: gabungan ±1 jam (bukan kumpulan Shorts).
