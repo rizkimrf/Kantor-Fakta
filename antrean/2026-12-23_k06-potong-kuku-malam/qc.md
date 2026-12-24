@@ -1,8 +1,10 @@
-KEPUTUSAN: PASS
+KEPUTUSAN: REVISI
 SHA256: 8848146feed4fd4e0941434d58491038e0ca35f779635c1205ebcd065369b315
 SHA256 final.mp4: 2a3eaf6876d3e01a715ac058f6e3b2e00e4505b3091c8c778271e8d02c4f8149
 KEPATUHAN: CLEAR — kebijakan per 24 Des 2026 dari putaran 1. Tidak ada darah atau kekerasan di gambar. Naskah dan teks publik tidak saya periksa ulang.
 Dimas, 24 Des 2026. Putaran 3, gaya kertas v5. SHA saya hitung sendiri dan cocok. Gambar final.mp4 sama dengan master (4.818 bingkai dibandingkan).
+## TEMUAN WAJIB (Kiki)
+1. File unggah final.mp4: puncaknya +2,8 dB, di atas batas 0 dB. Yang lewat 97 sampel: total 2,2 ms, paling lama 2,2 ms berturut-turut, terbanyak di sekitar 0,0 dtk. Bisa terdengar pecah. Master aman (-1,0 dB). Perbaikan: ekspor ulang suara final dari master dengan puncak paling tinggi -1 dB; gambar tidak perlu dirender.
 ## HASIL PUTARAN 3
 - Badan hantu Kakek di "Kakek tidak pernah kabur." (±52,3–54,0 dtk): BERES. Sarung kotaknya kini tergambar sampai lantai, sama dengan adegan ranjang sesudahnya. Saya lihat di 11 bingkai yang saya ambil sendiri dari master ini (50,8–54,1 dtk) dan di lembar dari koordinator.
 - Tidak ada cacat baru di adegan itu. Potongan di 51,0 dan 54,0 dtk bersih, sandal dan teksnya tetap. Di seluruh master tidak ada kilat atau bingkai kosong.
@@ -12,5 +14,5 @@ Dimas, 24 Des 2026. Putaran 3, gaya kertas v5. SHA saya hitung sendiri dan cocok
 CQS (diagnostik, BUKAN syarat lulus): akurasi 20/20 · ide 13/15 · naskah 22/25 · visual 18/20 (gembok dan badan Kakek beres) · kemasan 13/15 · teknis 5/5. Selain visual, angka dari putaran 1.
 ## BELUM DILIHAT / DIDENGAR
 - Adegan di luar 50,8–54,1 dtk tidak saya lihat lagi di render ini. Di putaran 2 sebagian besar saya lihat lewat render lain yang gambarnya sama. Hasil ukur: bedanya dengan render itu hanya di adegan Kakek dan enam titik pendek (paling lama ±0,4 dtk). Satu di antaranya, 32,5–32,6 dtk, belum saya lihat.
-- Suara hanya diukur (-14,1 LUFS, puncak -1,0 dB), tidak didengar; bunyi kencang di 47,16 dtk dari putaran 1 = UNKNOWN. Gerbang otomatis tidak saya jalankan untuk render ini.
+- Suara hanya diukur, tidak didengar. Bunyi kencang di 47,16 dtk dari putaran 1 = UNKNOWN. Gerbang otomatis tidak saya jalankan untuk render ini.
 Render ulang = hash baru = QC ulang.
