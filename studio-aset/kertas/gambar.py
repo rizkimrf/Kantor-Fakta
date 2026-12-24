@@ -5,12 +5,12 @@ from pathlib import Path
 from kertas import *
 FOLDER, REN, KELUAR = Path(sys.argv[1]), json.loads(Path(sys.argv[2]).read_text()), Path(sys.argv[3])
 _s = importlib.util.spec_from_file_location('adegan', FOLDER / 'adegan.py'); AD = importlib.util.module_from_spec(_s); _s.loader.exec_module(AD)
-FPS, NF, SEG, CAP, MULUT = 30, REN['nf'], REN['seg'], REN['cap'], REN['mulut']
+FPS, NF, SEG, CAP, MULUT = REN.get('fps', 30), REN['nf'], REN['seg'], REN['cap'], REN['mulut']
 class Konteks:
     def __init__(s, f): s.f = f; s.t = f / FPS
     def m(s, siapa):                                            # bukaan mulut tokoh, dihaluskan 3 bingkai
         a = 0
-        for d, w in ((-1, .25), (0, .5), (1, .25)):
+        for d, w in ((-FPS // 30, .25), (0, .5), (FPS // 30, .25)):
             q = MULUT[min(NF - 1, max(0, s.f + d))]; a += w * (min(1, max(0, (q.get('a', 0) - .16) * 1.25)) if q['s'] == siapa else 0)
         return a
 WS = {'tamu_anak': '#FFE9A8', 'tamu_tua': '#FFD6C2', 'tamu_pria': '#CFE6F2', 'ratih': '#FFF6E2'}

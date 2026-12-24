@@ -104,3 +104,17 @@ def cermin(im, cam, t=0, ox=0, oy=0, isi=None, kain=0.0, sx=1.0, ayun=1.0, tonjo
 def siluet(gambar):
     """topeng 0..1 dari apa pun yang digambar gambar(im)"""
     a, b = np.zeros((H, W, 3), np.uint8), np.full((H, W, 3), 255, np.uint8); gambar(a); gambar(b); return 1 - np.clip(b.astype(np.float32) - a, 0, 255).mean(2) / 255
+
+# ---------------------------------------------------------------- hantu Kakek TANPA sobekan (cerita yang tidak punya foto sobek) & meja kayu
+@sprite('gk_utuh')
+def _gk_utuh(): c0 = (1, 540, 960, 540, 960); return dict(gk_utuh=gabung([(S['kk_kepala'], dict(cam=c0)), (S['kk_alis'], dict(cam=c0, dy=-6)), (S['kk_m0'], dict(cam=c0))], (540, 1015), rona('#b9c6c2', .16, 1.02)))
+def hantu_utuh(im, cam, xy, s=1.0, t=0, lirik=((-8, 8), (8, 0)), rot=0.0, alpha=1.0):
+    """wajah Kakek pucat, utuh, mata tidak searah"""
+    c = di(cam, (540, 1015), xy, s); r = rot + .025 * halus(t, .7); tempel(im, S['gk_utuh'], rot=r, p=(540, 1015), cam=c, alpha=alpha)
+    for cx, lk in ((462, lirik[0]), (618, lirik[1])): a, b = math.cos(r), math.sin(r); ox, oy = 540 + a * (cx - 540) - b * (772 - 1015) - cx, 1015 + b * (cx - 540) + a * (772 - 1015) - 772; tempel(im, S['kk_pki' if cx < 540 else 'kk_pka'], dx=ox + lk[0], dy=oy + lk[1], cam=c, alpha=alpha)
+@sprite('meja_kayu')
+def _meja_kayu():
+    """permukaan meja kayu dari dekat; tepi jauh di y=700"""
+    K = Sprite(); K.lapis(kotak(-60, 700, 1200, 1300), kertas('#4a3020', .08, .14), by=-10, bl=16, tepi=.3, dalam=.1)
+    for i in range(6): y = 706 + i * 104 + i * i * 10; K.lapis(poli((-70, y), (1150, y - 6), (1150, y + 100 + i * 20), (-70, y + 106 + i * 20)), kertas(('#6a4630', '#5f3e2a', '#704b34')[i % 3], .08, .18), by=4, bl=5, ba=.4, tepi=.12, dalam=.1)
+    return dict(meja_kayu=K.jadi((540, 700)))

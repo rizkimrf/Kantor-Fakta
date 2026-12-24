@@ -21,6 +21,7 @@ KONF = json.loads((R / "data/suara_tokoh.json").read_text())
 ALIAS = sorted(KONF["alias"].items(), key=lambda x: -len(x[0]))
 LIN = json.loads((FOLDER / "linimasa.json").read_text())
 KERTAS = LIN.get("gaya_visual") == "kertas"   # 24 Des (gaya D dikunci): bingkai digambar studio-aset/kertas/gambar.py + <folder>/adegan.py
+FPS = int(LIN.get("fps", 30)) if KERTAS else 30   # 24 Des 16.25 (Bos: animasi patah-patah): gaya kertas boleh 60 bingkai per detik
 tmp = Path(tempfile.mkdtemp())
 
 # ---------- 1. baris naskah -> potongan suara ----------
@@ -292,13 +293,17 @@ def bp(x, lo, hi): b_, a_ = sg.butter(2, [lo / (SR / 2), hi / (SR / 2)], "band")
 def lp(x, f): b_, a_ = sg.butter(2, f / (SR / 2)); return sg.lfilter(b_, a_, x)
 def serang(x, ms=25):  # attack halus supaya cek_mulus tidak membaca "audio terpotong kasar"
     n = min(len(x), int(ms / 1000 * SR)); x = x.copy(); x[:n] *= np.linspace(0, 1, n) if x.ndim == 1 else np.linspace(0, 1, n)[:, None]; return x
-fx = np.zeros((N, 2))
+fx = np.zeros((N, 2)); lapis_ = np.zeros((N, 2))   # lapis_ = bunyi panjang (kotak musik, dawai, napas): dikecilkan tetap, tidak dibuka-tutup per kata
 def add(x, t0, g=1.0, pan=0.0):
     i0 = int(t0 * SR); n = min(len(x), N - i0)
     if n <= 0 or i0 < 0: return
     x = x[:n] * g
     if x.ndim == 1: x = np.stack([x * np.sqrt((1 - pan) / 2) * 1.414, x * np.sqrt((1 + pan) / 2) * 1.414], 1)
     fx[i0:i0 + n] += x
+def add_lapis(x, t0, g=1.0, pan=0.0):
+    global fx, lapis_
+    if not KERTAS: return add(x, t0, g, pan)
+    s_, fx = fx, lapis_; add(x, t0, g, pan); lapis_, fx = fx, s_
 def klik(g=1.0, f=2500):
     n = int(.08 * SR); x = np.arange(n) / SR
     return serang((bp(rng.standard_normal(n), 300, f) * np.exp(-x / .012) + np.sin(2 * np.pi * 180 * x) * np.exp(-x / .02)) * g, 8)
@@ -445,7 +450,7 @@ for E in LIN.get("sfx", []):
             n_ = int(E.get("pjg", .42) * SR); x_ = np.arange(n_) / SR
             s_ = bp(rng.standard_normal(n_), 1200, 6500) * np.hanning(n_) ** .8 * (1 + .3 * np.sin(2 * np.pi * 31 * x_))
             add(serang(s_, 40), t0 + jj * E.get("jarak", .75), .09 * g, pan=E.get("pan", .15) * (1 if jj % 2 else -1))
-    elif j == "bisik": add(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
+    elif j == "bisik": add_lapis(bisik_latar(E.get("dur", 2.0)), t0, .05 * g, pan=E.get("pan", .6))
     elif j == "kabel": add(pintu_kabel(), t0, .5 * g, pan=.2)
     elif j == "derit": sua.derit(t0, .35 * g)
     elif j == "kunci": add(klik(1.0, 6000), t0, .6 * g); add(klik(.7, 5000), t0 + .09, .5 * g)
@@ -479,8 +484,17 @@ for E in LIN.get("sfx", []):
             if i0 >= 0 and k_ > 0: out[i0:i0 + k_] += serang(s_, 4)[:k_]
         for d_, g_ in ((.083, .35), (.127, .28), (.191, .2), (.277, .14)): k_ = int(d_ * SR); out[k_:] += out[:-k_] * g_
         out = lp(out, 5200)[:n_]; fd = int(1.2 * SR); out[:fd] *= np.linspace(0, 1, fd); ff = int(E.get("pudar", .35) * SR); out[-ff:] *= np.linspace(1, 0, ff) ** 1.5
-        add(out, t0, .034 * g, pan=E.get("pan", -.15))
-    elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=E.get("sisa", .3))
+        add_lapis(out, t0, .034 * g, pan=E.get("pan", -.15))
+    elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=max(E.get("sisa", .3), 0 if E.get("penuh") else .62) if KERTAS else E.get("sisa", .3))   # gaya kertas: latar hanya mengecil, tidak pernah putus
+    elif j == "dawai":      # 24 Des 16.25: gugus dawai sumbang (dibuat sendiri): naik pelan lalu lenyap pelan; dipakai saat wajah hantu terlihat
+        d = E.get("dur", 3.0); n_ = int(d * SR); x_ = np.arange(n_) / SR; nk = E.get("naik", .7) * d; am = np.minimum(1, x_ / nk) ** 1.6 * np.minimum(1, (d - x_) / max(.05, d - nk)) ** .8; r_ = np.random.default_rng(E.get("benih", 7)); s_ = np.zeros(n_)
+        for f_ in (E.get("nada") or (110.0, 116.5, 155.6, 164.8, 220.0, 233.1, 311.1, 329.6)):
+            fs = f_ * (1 + E.get("geser_nada", .045) * (x_ / d) ** 2 + .0035 * np.sin(2 * np.pi * r_.uniform(4.2, 6.1) * x_ + r_.uniform(0, 6))); ph = 2 * np.pi * np.cumsum(fs) / SR + r_.uniform(0, 6); s_ += sum(np.sin(k_ * ph) / k_ ** 1.25 for k_ in range(1, 7)) * (1 + .22 * np.sin(2 * np.pi * r_.uniform(7, 11) * x_ + r_.uniform(0, 6)))
+        s_ = lp(s_, E.get("terang", 2100)); s_ = s_ / rms1(s_) + bp(rng.standard_normal(n_), 900, 2600) * .10; L_ = np.concatenate([s_ * am, np.zeros(int(1.1 * SR))]); ir = [np.concatenate([[1.0], .055 * r_.standard_normal(int(1.1 * SR)) * np.exp(-np.arange(int(1.1 * SR)) / SR / .34)]) for _ in (0, 1)]; add_lapis(np.stack([lp(sg.fftconvolve(L_, q_)[:len(L_)], 3200) for q_ in ir], 1), t0, .044 * g)   # + gema ruang supaya tidak terdengar seperti dengung mesin
+    elif j == "napas":      # napas berat dekat telinga: tarik lalu embus
+        for q_, (d0, d_, f1, f2, gg) in enumerate(((0, .75, 700, 2600, .8), (.95, 1.15, 320, 1500, 1.0))): n_ = int(d_ * SR); add_lapis(serang(bp(rng.standard_normal(n_), f1, f2) * np.hanning(n_) ** 1.3, 40), t0 + d0, .10 * g * gg, pan=E.get("pan", .55))
+    elif j == "cungkil":    # ujung kunci mencungkil foto: gesekan kertas pendek berulang + ketukan kecil di bingkai
+        for d0 in np.arange(0, E.get("dur", .30), .062): n_ = int(.055 * SR); x_ = np.arange(n_) / SR; add(serang(bp(rng.standard_normal(n_), 900, 5200) * np.hanning(n_) + np.sin(2 * np.pi * 330 * x_) * np.exp(-x_ / .012) * .5, 3), t0 + d0 + rng.uniform(-.008, .008), .55 * g * rng.uniform(.7, 1), pan=.1)
     elif j == "langkah": sua.langkah(t0, n=E.get("n", 3), jarak=E.get("jarak", .55), g=.5 * g, pan=E.get("pan", -.3))
     elif j == "porselen":   # 24 Des: cangkir menyentuh tatakan/meja (dua denting kecil)
         for d0, f_, gg in ((0, 2350, 1.0), (.07, 3120, .55), (.19, 2350, .25)):
@@ -505,7 +519,8 @@ for b in baris:
     sua.suara(seg, b["t0"], b["siapa"])
     if b["siapa"] == "penelepon": sua.penelepon(b["t0"] - .12, b["t1"] + .08)
 ref = np.std(sua.vo[np.abs(sua.vo).max(1) > 1e-3])
-fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** ((-19 if KERTAS else -11) / 20)    # ≈ -11 dB di bawah suara saat tegang penuh
+if KERTAS: lapis_ += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-19 / 20)
+else: fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-11 / 20)    # ≈ -11 dB di bawah suara saat tegang penuh
 if KERTAS:   # 24 Des: efek & dengung selalu di bawah suara tokoh (pita 300-6000 Hz, selisih minimal 9 dB saat ada yang bicara); di sela kata efek utuh
     from scipy.ndimage import uniform_filter1d as uf, minimum_filter1d as mf, gaussian_filter1d as gf
     _e = lambda x: np.sqrt(uf(bp(x.mean(1), 300, 6000) ** 2, int(.05 * SR)) + 1e-12)[::64]
@@ -514,6 +529,11 @@ if KERTAS:   # 24 Des: efek & dengung selalu di bawah suara tokoh (pita 300-6000
     for E in LIN.get("sfx", []):
         if E["jenis"] in ("dobrak", "ketukan") or E.get("puncak"): bt[int(max(0, E["_t"] - .03) * SR / 64):int((E["_t"] + .5) * SR / 64)] = ref * 10 ** (E.get("puncak", 2) / 20)
     gc = gf(mf(np.minimum(1, bt / lv), max(1, int(.03 * SR / 64))), .008 * SR / 64); fx *= np.interp(np.arange(N), np.arange(len(gc)) * 64, gc)[:, None]
+if KERTAS:   # lapisan panjang: batas tetap di bawah suara + mengalah sangat pelan (0,35 dtk turun, 1,2 dtk naik), jadi tidak terdengar buka-tutup
+    _v = np.sqrt(uf(sua.vo.mean(1) ** 2, int(.08 * SR)) + 1e-12)[::256] / ref; _g = np.ones(len(_v)); k1, k2 = 1 - np.exp(-256 / SR / .35), 1 - np.exp(-256 / SR / 1.2)
+    for i_ in range(1, len(_v)): m_ = .62 if _v[i_] > .22 else 1.0; _g[i_] = _g[i_ - 1] + (m_ - _g[i_ - 1]) * (k1 if m_ < _g[i_ - 1] else k2)
+    lp_ = np.sqrt(uf(lapis_.mean(1) ** 2, int(.25 * SR)) + 1e-12)[::256]; _g *= np.minimum(1, ref * 10 ** (LIN.get("batas_lapis", -9) / 20) / np.maximum(lp_, 1e-9)); lapis_ *= np.interp(np.arange(N), np.arange(len(_g)) * 256, gf(_g, .12 * SR / 256))[:, None]
+    fx = fx + lapis_
 if KERTAS and (FOLDER / "_kerja").exists(): np.savez_compressed(FOLDER / "_kerja/_lapis.npz", vo=np.stack([bp(sua.vo.mean(1), 300, 2600), sua.vo.mean(1)], 1)[::8].astype(np.float32), fx=np.stack([bp(fx.mean(1), 300, 2600), fx.mean(1)], 1)[::8].astype(np.float32))   # untuk mengukur jarak suara tokoh dan efek
 sua.vo += fx                                                              # efek kejadian (level mutlak, seperti cetakan pembuka)
 # latar suasana naik saat tegang (Bos 6 Des: 8–12 dB di bawah suara, bukan 16–25)
@@ -583,7 +603,7 @@ json.dump({"durasi": DUR, "baris": [{"siapa": b["siapa"], "t0": round(b["t0"], 2
 if "--hitung-saja" in sys.argv:   # 14 Des: hanya hitung waktu bidikan (_kerja/linimasa_hasil.json) untuk scripts/pecah_bidikan.py
     print("hitung-saja: _kerja/linimasa_hasil.json ditulis"); sys.exit(0)
 if KERTAS:
-    ren = {"nf": NF, "dur": DUR, "seg": [{**s, "b": min(s["b"], DUR)} for s in seg_adegan], "cap": CAP, "mulut": mulut, "label": LIN.get("label", ""), "label_mulai": LIN.get("label_mulai", 12), "label_akhir": LIN.get("label_akhir", DUR - 4.2)}
+    ren = {"nf": NF, "fps": FPS, "dur": DUR, "seg": [{**s, "b": min(s["b"], DUR)} for s in seg_adegan], "cap": CAP, "mulut": mulut, "label": LIN.get("label", ""), "label_mulai": LIN.get("label_mulai", 12), "label_akhir": LIN.get("label_akhir", DUR - 4.2)}
     (tmp / "rencana.json").write_text(json.dumps(ren)); shutil.copy(tmp / "rencana.json", FOLDER / "_kerja/rencana.json")
     fr = tmp / "f"; g_ = [sys.executable, str(R / "studio-aset/kertas/gambar.py"), str(FOLDER), str(tmp / "rencana.json")]
     if CEK: subprocess.run([*g_, str(FOLDER / "_kerja"), "--cek", *map(str, CEK)], check=True); sys.exit()
