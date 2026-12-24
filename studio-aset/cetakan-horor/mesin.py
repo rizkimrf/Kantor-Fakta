@@ -147,7 +147,7 @@ def isi_p(b):
     def ubah(v):
         if isinstance(v, list): return [ubah(q) for q in v]
         if isinstance(v, str) and v.startswith("k:"):
-            q = v.split(":"); return round(b["mulai"] + b["kw"][int(q[1])][0] + (float(q[2]) if len(q) > 2 else 0) - s["a"], 3)
+            q = v.split(":"); w = b["kw"][-1][1] if q[1] == "akhir" else b["kw"][int(q[1])][0]; return round(b["mulai"] + w + (float(q[2]) if len(q) > 2 else 0) - s["a"], 3)   # "k:akhir" = selesai kata terakhir
         return v
     if "p" in s: s["p"] = {k: ubah(v) for k, v in s["p"].items()}
 t = LIN.get("mulai", 0.0 if KERTAS else .05)
@@ -593,6 +593,7 @@ if KERTAS:   # lapisan panjang: batas tetap di bawah suara + mengalah sangat pel
     lp_ = np.sqrt(uf(lapis_.mean(1) ** 2, int(.25 * SR)) + 1e-12)[::256]; _g *= np.minimum(1, ref * 10 ** (LIN.get("batas_lapis", -9) / 20) / np.maximum(lp_, 1e-9)); lapis_ *= np.interp(np.arange(N), np.arange(len(_g)) * 256, gf(_g, .12 * SR / 256))[:, None]
     fx = fx + lapis_
 if KERTAS and (FOLDER / "_kerja").exists(): np.savez_compressed(FOLDER / "_kerja/_lapis.npz", vo=np.stack([bp(sua.vo.mean(1), 300, 2600), sua.vo.mean(1)], 1)[::8].astype(np.float32), fx=np.stack([bp(fx.mean(1), 300, 2600), fx.mean(1)], 1)[::8].astype(np.float32))   # untuk mengukur jarak suara tokoh dan efek
+_vo = sua.vo.copy() if "--suara-ke" in sys.argv else None                  # suara tokoh saja, untuk scripts/ukur_suara.py
 sua.vo += fx                                                              # efek kejadian (level mutlak, seperti cetakan pembuka)
 # latar suasana naik saat tegang (Bos 6 Des: 8–12 dB di bawah suara, bukan 16–25)
 if KERTAS and LIN.get("dengung", -13) is not None:   # 24 Des (hasil ukur suara akun viral): ganti desis jangkrik dengan dengung rendah yang tidak putus
@@ -621,7 +622,7 @@ for _ in range(5):
     _g += -14 - _I
 print(f"loudness campuran {_I:.2f} LUFS (gain {_g:+.2f} dB)")
 if "--suara-ke" in sys.argv:   # 24 Des: tulis campuran suara jadi (sudah diatur kerasnya) ke berkas wav untuk diukur/didengar tanpa merender gambar
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "mix.wav"), "-af", AF, "-ar", "44100", sys.argv[sys.argv.index("--suara-ke") + 1]], check=True); json.dump([[round(b["mulai"] + x, 3), round(b["mulai"] + y, 3), b["siapa"]] for b in baris for x, y in b["kw"]], open(sys.argv[sys.argv.index("--suara-ke") + 1] + ".json", "w")); sys.exit()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp / "mix.wav"), "-af", AF, "-ar", "44100", sys.argv[sys.argv.index("--suara-ke") + 1]], check=True); np.savez_compressed(sys.argv[sys.argv.index("--suara-ke") + 1] + ".lapis.npz", suara=(_vo[:int(DUR * SR)].mean(1) * sua.skala).astype(np.float32), semua=mix[:int(DUR * SR)].mean(1).astype(np.float32)); json.dump([[round(b["mulai"] + x, 3), round(b["mulai"] + y, 3), b["siapa"]] for b in baris for x, y in b["kw"]], open(sys.argv[sys.argv.index("--suara-ke") + 1] + ".json", "w")); sys.exit()
 if "--audio-saja" in sys.argv:
     lama = FOLDER / "final.mp4"; baru = tmp / "final.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(lama), "-i", str(tmp / "mix.wav"), "-map", "0:v", "-map", "1:a", "-af", AF,

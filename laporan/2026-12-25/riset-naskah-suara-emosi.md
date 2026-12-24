@@ -32,6 +32,8 @@ Hubungan dengan views di 27 naskah itu lemah–sedang (bertanya +0,41; makin pan
 - Dua video panjang yang sepi (107 dan 333 views) suaranya juga hidup. Jadi suara bukan pembeda ramai/sepi; suara kita hanya berada DI LUAR kebiasaan niche, dan itu yang dibetulkan.
 - **Hantaman keras tidak wajib.** Kentong Malam memakai hening total 1 dtk lalu hantaman +8–9 dB: puncaknya paling diputar ulang, tetapi komentar yang disukai justru mengeluh ("kaget karena suara", "lagi makan dikagetin"). Lampu Teplok dan Frekuensi Remang punya puncak putar ulang setinggi itu tanpa hantaman yang menonjol di atas suara tokoh.
 
+**Setelan Cerita 8 & 9 sesudah diukur (25 Des 04.55, suara tiruan, dari lapisan mesin sendiri; `scripts/ukur_suara.py` baris "lapisan"):** efek 18,3 & 17,6 per menit (dengan cara ukur yang sama Cerita 6 & 7: 34,2 & 31,7; Cerita 5: 12,3), latar di sela ucapan −13,2 & −14,2 dB (Cerita 5–7: −11,1 · −9,9 · −9,0). Setelan pertama saya ternyata masih 25 & 24 per menit dan −9…−10 dB, jadi dengung, lapisan tegang, dan batas efek diturunkan. Bunyi saklar dipindah ke sesudah "dimatikan." karena di bawah kata ia hilang (−12,5 → −6,9 dB).
+
 ## C. Pola viral: bagian yang diputar ulang
 Grafiknya datar, lalu melonjak tepat di kejadian (cocok dengan daftar menit kejutan yang ditulis penonton).
 | Video | Panjang | Lonjakan di |

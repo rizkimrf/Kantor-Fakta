@@ -57,11 +57,15 @@ def _bohlam():
         for dx, l in ((-9, 44), (9, 38)): K.lapis(G(10, (x + dx * .4, y - 6 * arah), (x + dx, y + 14 * arah)), kertas('#8f2f28' if dx < 0 else '#38505e', .06), by=3, bl=4, ba=.5, tepi=.3); K.datar(banyak(*[G(3.4, (x + dx, y + 14 * arah), (x + dx + q * .4, y + (14 + l * .5) * arah, x + dx + q * .8, y + (14 + l * .8) * arah, x + dx + q, y + (14 + l) * arah)) for q in (-13, -5, 3, 11)]), kertas('#e0944a', .05), kasar=.4)
     K = Sprite(); K.lapis(G(17, (540, 1340), (536, 1420, 580, 1440, 588, 1492), (594, 1540, 566, 1560, 560, 1596)), kertas('#171413', .1), by=8, bl=8, ba=.7, tepi=.45); putus(K, 560, 1602); o['bh_kabel'] = K.jadi((540, 1344))
     K = Sprite(); K.lapis(G(17, (540, 200), (546, 260, 534, 320, 540, 392)), kertas('#171413', .1), by=8, bl=8, ba=.7, tepi=.45); putus(K, 540, 398); o['kabel_atas'] = K.jadi((540, 200)); return o
-def bohlam_putus(im, cam, xy, s=1.0, t=0, kabel=True, rot=0):
-    """xy = soket; kaca di atas"""
+_MATI = {}
+def bohlam_putus(im, cam, xy, s=1.0, t=0, kabel=True, rot=0, nyala=1.0):
+    """xy = soket; kaca di atas; nyala 0 = padam (kaca kelabu gelap)"""
     c = di(cam, (540, 1300), xy, s)
     if kabel: tempel(im, S['bh_kabel'], rot=.035 * halus(t, 1.6, 3), cam=c)
-    tempel(im, S['bh_kaca'], rot=rot, cam=c); tempel(im, S['bh_soket'], rot=rot, cam=c)
+    if nyala < .99:
+        if not _MATI: _MATI.update({k: v for k, v in S['bh_kaca'].items() if k != '_h'}); _MATI['im'] = (_MATI['im'] * np.float32([.36, .30, .27, 1])).astype(np.uint8)
+        tempel(im, _MATI, rot=rot, cam=c)
+    tempel(im, S['bh_kaca'], rot=rot, cam=c, alpha=nyala); tempel(im, S['bh_soket'], rot=rot, cam=c)
 def tetes(im, cam, t, daftar, s=1.0):
     """air menetes dari rambut/dagu: daftar (x, y, mulai, jatuh px)"""
     for x, y, w, j in daftar:

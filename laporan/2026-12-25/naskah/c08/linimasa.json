@@ -18,8 +18,8 @@
  "maxrate": "8000k",
  "fps": 60,
  "mengalah": 0.12,
- "dengung": -15,
- "batas_lapis": -11.5,
+ "dengung": -20,
+ "batas_lapis": -15.5,
  "latar": {
   "jangkrik": null,
   "kodok": null,
@@ -240,7 +240,7 @@
   {
    "adegan": "main_buyut",
    "tegang": 0.6,
-   "jeda": 0.62,
+   "jeda": 0.72,
    "p": {
     "menang": "k:4"
    },
@@ -275,7 +275,7 @@
    "geser": 0.15,
    "dur": 2.4,
    "naik": 0.7,
-   "g": 1.1,
+   "g": 0.6,
    "benih": 81
   },
   {
@@ -283,21 +283,21 @@
    "baris": 0,
    "kata": 2,
    "geser": 0,
-   "g": 0.9
+   "g": 0.85
   },
   {
    "jenis": "teguk",
    "baris": 0,
    "kata": 5,
    "geser": 0.3,
-   "g": 1.0
+   "g": 0.7
   },
   {
    "jenis": "porselen",
    "baris": 0,
    "kata": 6,
    "geser": -0.05,
-   "g": 0.8
+   "g": 0.4
   },
   {
    "jenis": "tabur",
@@ -305,7 +305,7 @@
    "kata": 3,
    "geser": 0.1,
    "dur": 1.1,
-   "g": 1.0
+   "g": 0.9
   },
   {
    "jenis": "jarum",
@@ -313,21 +313,21 @@
    "kata": 0,
    "geser": 0,
    "dur": 2,
-   "g": 0.7
+   "g": 0.25
   },
   {
    "jenis": "teguk",
    "baris": 2,
    "kata": 3,
    "geser": 0.4,
-   "g": 1.2
+   "g": 1.0
   },
   {
    "jenis": "teguk",
    "baris": 2,
    "kata": 5,
    "geser": 0.4,
-   "g": 1.4
+   "g": 1.15
   },
   {
    "jenis": "dawai",
@@ -336,7 +336,7 @@
    "geser": 0,
    "dur": 2.6,
    "naik": 0.85,
-   "g": 1.4,
+   "g": 0.8,
    "benih": 83,
    "geser_nada": 0.1
   },
@@ -353,7 +353,7 @@
    "baris": 3,
    "kata": "awal",
    "geser": -0.75,
-   "g": 1.1,
+   "g": 0.5,
    "pan": 0.4
   },
   {
@@ -375,7 +375,7 @@
     "kata": 0,
     "geser": 0.3
    },
-   "g": 0.7,
+   "g": 0.45,
    "pudar": 1.0
   },
   {
@@ -388,7 +388,7 @@
     "kata": 2,
     "geser": 0
    },
-   "g": 0.9
+   "g": 0.8
   },
   {
    "jenis": "jarum",
@@ -396,7 +396,7 @@
    "kata": 1,
    "geser": 0,
    "dur": 2,
-   "g": 0.7
+   "g": 0.25
   },
   {
    "jenis": "tuang",
@@ -404,7 +404,7 @@
    "kata": "awal",
    "geser": -0.55,
    "dur": 0.9,
-   "g": 0.8
+   "g": 0.6
   },
   {
    "jenis": "kotakmusik",
@@ -416,7 +416,7 @@
     "kata": 0,
     "geser": 0
    },
-   "g": 0.7,
+   "g": 0.45,
    "pudar": 1.0
   },
   {
@@ -424,7 +424,7 @@
    "baris": 9,
    "kata": "akhir",
    "geser": 0.12,
-   "g": 0.8
+   "g": 0.7
   },
   {
    "jenis": "detak",
@@ -434,7 +434,7 @@
    "n": 4,
    "jarak": 0.72,
    "serang": 0.03,
-   "g": 0.5
+   "g": 0.3
   },
   {
    "jenis": "dawai",
@@ -443,7 +443,7 @@
    "geser": -0.2,
    "dur": 2.6,
    "naik": 0.8,
-   "g": 1.2,
+   "g": 0.6,
    "benih": 87
   },
   {
@@ -456,9 +456,17 @@
     "kata": "awal",
     "geser": -0.45
    },
-   "g": 1.0,
+   "g": 0.85,
    "lambat": 1.6,
    "turun": 5
+  },
+  {
+   "jenis": "jeda",
+   "baris": 12,
+   "kata": "awal",
+   "geser": -0.55,
+   "dur": 0.5,
+   "sisa": 0.25
   },
   {
    "jenis": "dawai",
@@ -467,7 +475,7 @@
    "geser": 0,
    "dur": 2.3,
    "naik": 0.88,
-   "g": 1.6,
+   "g": 0.9,
    "benih": 89,
    "geser_nada": 0.12,
    "terang": 2600
@@ -477,7 +485,7 @@
    "baris": 12,
    "kata": "akhir",
    "geser": 0.25,
-   "g": 0.7
+   "g": 0.3
   },
   {
    "jenis": "terkam",
@@ -494,7 +502,8 @@
    "kata": "akhir",
    "geser": 0.9,
    "lihat": 0,
-   "g": 0.34
+   "g": 0.16
   }
- ]
+ ],
+ "batas_efek": -8.5
 }

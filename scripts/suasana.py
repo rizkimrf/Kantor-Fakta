@@ -184,6 +184,7 @@ class Suasana:
         duck = 1 - mengalah * np.clip(rms_vo / (ref + 1e-12), 0, 1)
         ref = ref if ref > 0 else .1
         mix = self.vo + (self.latar * (self.redam * duck)[:, None] + self.fx) * ref
+        self.skala = .89 / (np.max(np.abs(mix)) + 1e-9)   # dipakai mesin.py --suara-ke untuk memisah suara tokoh dan latar
         return (mix / (np.max(np.abs(mix)) + 1e-9) * .89).astype(np.float32)
 
 
