@@ -1,6 +1,6 @@
 """Perender bingkai gaya kertas. Dipanggil mesin.py (gaya_visual "kertas") sesudah waktu, suara, dan teks bawah dihitung.
 python gambar.py <folder video> <rencana.json> <folder keluaran bingkai> [--cek 1.2 5 ...] [--sampul berkas.png]"""
-import sys, json, importlib.util, multiprocessing as mp
+import os, sys, json, importlib.util, multiprocessing as mp
 from pathlib import Path
 from kertas import *
 FOLDER, REN, KELUAR = Path(sys.argv[1]), json.loads(Path(sys.argv[2]).read_text()), Path(sys.argv[3])
@@ -73,4 +73,4 @@ if __name__ == '__main__':
         for f in list(daftar)[k::n]:
             cv2.imwrite(str(KELUAR / f'f{f:05d}.jpg'), bingkai(f), [1, 93])
             if f % 300 == k: print(f'bingkai {f}/{NF}', flush=True)
-    n = 2; ps = [mp.get_context('fork').Process(target=kerja, args=(k, n)) for k in range(n)]; [q.start() for q in ps]; [q.join() for q in ps]; assert all(q.exitcode == 0 for q in ps), 'render gagal'
+    n = max(1, int(os.environ.get('KERTAS_PEKERJA', 2))); ps = [mp.get_context('fork').Process(target=kerja, args=(k, n)) for k in range(n)]; [q.start() for q in ps]; [q.join() for q in ps]; assert all(q.exitcode == 0 for q in ps), 'render gagal'

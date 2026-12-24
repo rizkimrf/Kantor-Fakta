@@ -1,0 +1,19 @@
+UJI MESIN RADIO KENTONGAN DI LAPTOP
+
+Tujuannya membuat ulang video K07 di laptop, lalu dibandingkan dengan yang asli.
+Tidak memakai token Claude, tidak memakai kredit ElevenLabs, dan tidak butuh kunci apa pun.
+
+LANGKAH
+1. Klik kanan zip, pilih Extract All.
+2. Colokkan charger dan pastikan ada internet.
+3. Klik dua kali MULAI.bat.
+4. Kalau Ubuntu belum ada, Windows minta izin (pilih Yes). Setelah selesai, restart laptop, lalu klik MULAI.bat lagi.
+5. Tunggu sampai muncul tulisan SELESAI.
+
+HASIL
+Folder HASIL berisi "K07 dari laptop.mp4" dan "laporan.txt" (sama atau berbeda, dan berapa menit).
+
+CATATAN
+- Kalau Windows menampilkan peringatan berkas tidak dikenal, itu karena berkas ini buatan sendiri.
+- Untuk menghapus semuanya: buka PowerShell, ketik  wsl --unregister Ubuntu-24.04
+  Perintah itu menghapus seluruh isi Ubuntu 24.04 di laptop, jadi jangan dipakai kalau Ubuntu itu juga dipakai untuk hal lain.
