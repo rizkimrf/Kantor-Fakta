@@ -22,7 +22,7 @@ JEDA = 5                                                         # detik antara 
 def jalankan(perintah, env, log, bingkai=None, nf=0):
     """Baris riwayat (permintaan Bos 24 Des): 0350/4818 - 0,12 detik per gambar - selesai dalam 9 menit 40 detik (perkiraan sampai ceritanya jadi)."""
     hitung = lambda: sum(1 for _ in bingkai.glob('f*.jpg'))
-    n0 = na = hitung() if bingkai else 0; mulai = ta = time.time(); tahap = ''; rakit = baca(CATATAN, {}).get('laju', {}).get('rakit', .02)
+    n0 = na = hitung() if bingkai else 0; mulai = ta = time.time(); tahap = ''; lj = baca(CATATAN, {}).get('laju', {}); rakit = lj.get('rakit', .02) + lj.get('periksa', .02)   # perkiraan ikut menghitung perakitan dan pemeriksaan
     with open(log, 'a') as f:
         p = subprocess.Popen(perintah, env=env, stdout=f, stderr=f); hidup = True
         while hidup:
@@ -40,8 +40,8 @@ def jalankan(perintah, env, log, bingkai=None, nf=0):
     if bingkai: d = time.time() - tr; tulis_riwayat(f'Video selesai dirakit dalam {lama(d)}'); catat('laju', rakit=round(d / nf, 5))
 def mutu(w, c, b, env, k):
     """pemeriksaan yang sama persis dengan di Claude Code: scripts/periksa_akhir.py ikut di dalam bahan cerita. Tidak lulus = tidak masuk HASIL."""
-    print('   Memeriksa mutu, sama dengan di Claude (1-3 menit) ...'); p = subprocess.run([sys.executable, str(w / 'kantor/scripts/periksa_akhir.py'), str(c), '--bingkai', str(b), '--sampul', str(w / 'sampul.jpg')], env=env, capture_output=True, text=True)
-    [tulis_riwayat(t) for t in p.stdout.strip().splitlines()]
+    print('   Memeriksa mutu, sama dengan di Claude (1-3 menit) ...'); t0 = time.time(); p = subprocess.run([sys.executable, str(w / 'kantor/scripts/periksa_akhir.py'), str(c), '--bingkai', str(b), '--sampul', str(w / 'sampul.jpg')], env=env, capture_output=True, text=True)
+    [tulis_riwayat(t) for t in p.stdout.strip().splitlines()]; catat('laju', periksa=round((time.time() - t0) / k['bingkai'], 5))
     if p.returncode:
         [tulis_riwayat(t) for t in p.stderr.strip().splitlines()[-3:]]; g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tidak lulus pemeriksaan, jadi videonya tidak dimasukkan ke HASIL.')
 def kerjakan(d, k):

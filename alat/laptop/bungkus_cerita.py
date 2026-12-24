@@ -20,7 +20,7 @@ with tempfile.TemporaryDirectory() as t:
         u = json.loads((F / 'unggah.json').read_text()) if (F / 'unggah.json').exists() else {}; cap = ''
         for nm in ('youtube', 'tiktok', 'instagram', 'facebook'):
             q = u.get(nm)
-            if isinstance(q, dict): cap += f'== {nm.upper()} ==\r\n' + '\r\n'.join(str(q[k]).replace('\n', '\r\n') for k in ('judul', 'deskripsi', 'caption', 'teks') if q.get(k)) + '\r\n\r\n'
+            if isinstance(q, dict): cap += f'== {nm.upper()} ==\r\n' + '\r\n'.join(l + str(q[k]).replace('\n', '\r\n') for k, l in (('judul', 'JUDUL\r\n'), ('deskripsi', '\r\nDESKRIPSI\r\n'), ('caption', ''), ('teks', ''), ('komentar_tersemat', '\r\nKOMENTAR TERSEMAT\r\n')) if q.get(k)) + '\r\n\r\n'
             elif q: cap += f'== {nm.upper()} ==\r\n' + str(q).replace('\n', '\r\n') + '\r\n\r\n'
         (D / 'caption.txt').write_text(cap, encoding='utf-8', newline='')
     luar.unlink(missing_ok=True)
