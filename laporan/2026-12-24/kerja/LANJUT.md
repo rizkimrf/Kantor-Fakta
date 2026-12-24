@@ -1,3 +1,9 @@
+# LANJUT (24 Des 14.30) — baca ini dulu
+**Keputusan:** gaya D (kertas sobek & batik) dikunci sampai 24 Jan 2027; DNA cerita mengikuti Nirmala Project + Jam 3 Pagi Horror. Bukti `laporan/2026-12-24/dna-akun.md`, aturan skill `kentongan-inti` §DNA TERKUNCI 24 DES.
+**Naskah v5** (`kerja/v5/{k06,k05,k07}/naskah_suara.txt`) = 2.903 huruf ≈ 1.500 kredit. v4 (RUMAH NENEK) tidak dipakai; K06 v4 ujungnya mirip video Nirmala "Kuku Mertua".
+**Menunggu Bos:** izin ±1.500 kredit ElevenLabs. Sesudah "ya": catat kata Bos + jam di CLAUDE.md §24 Des & atas `laporan/harian.md`, commit, `fire_trigger` 09.47 "rekam saja k06, k05, k07 dari laporan/2026-12-24/kerja/v5", tunggu ±20–30 mnt, `git pull`.
+**Kerja gambar (tanpa kredit), urut:** 1) `k.py` warna lebih kusam (terang 30–38, kontras 16–20, warna 34–42), wajah ≥ 45% lebar. 2) adegan K06: kamar+kolong, tangan pucat (cat hijau), Paman, pintu hijau+garukan, sandal, kunci, panggung radio Ratih (penutup, dipakai semua video). 3) mesin.py menerima latar bingkai dari Python (gaya_visual "kertas"). 4) `cek_rumah.py` → gerbang kertas (hapus R9 rumah, dialog ≥ 25%, durasi 60–80, ≤ 1.050 huruf). 5) paket4/pasang4 → v5. 6) render, qc terbatas, Kantor Visual.
+
 # PERINTAH BOS 24 Des 02.09 (dikerjakan mulai 05.00, SEBELUM langkah render di bawah)
 "riset ulang lagi secara detail dan mendalam semua aspek, langkah langkah apa kekurangan kita sehingga konten kita masih stuck di 1.2-1.3 [ribu] views saja di youtube, temukan sampai akar masalahnya baru perbaiki konten kita yang belum terupload"
 **Urutan: (A) akar masalah → (B) tulis putusan → (C) baru perbaiki K04–K07 dan konten lama yang belum terunggah (M2-06 dst.) → (D) render, QC, Kantor Visual.** ElevenLabs hanya sesuai A2 butir 5. Jangan mengulang isi `laporan/2026-12-23/evaluasi-penonton-pergi.md`; mulai dari yang BELUM diuji.

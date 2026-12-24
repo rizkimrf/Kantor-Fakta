@@ -11,7 +11,8 @@ Data: daftar Shorts 12 akun animasi horor baru (±425 video), 4 akun lama yang b
 | Tebar Cerita, Takut_Malam, Imah & Ijul, AlFatih, POV Bowo, Animasi POV | 16–48 | 14–49 rb | 16–32% | – | bermacam-macam |
 | Kelir Malam (194 rb pelanggan, wayang siluet) | 48 terbaru | 17,5 rb | 0 | 10 rb | siluet; hidup dari video panjang, Shorts tertinggi 87 rb |
 
-Akun lama yang besar (video panjang): **Rizky Riplay** 14,8 jt pelanggan, 30 video terakhir semuanya ≥ 1,1 jt (nilai tengah 3,8 jt); **Warganet Life** 6,94 jt, 30/30 ≥ 439 rb; Bocah Animasi 3,19 jt, 30/30 ≥ 446 rb. Ketiganya memakai gambar & pemeran yang sama di semua 30 video, dan separuh lebih ceritanya drama keluarga/rumah tangga/kerja, bukan hantu saja.
+Akun lama yang besar (video panjang): **Rizky Riplay** 14,8 jt pelanggan, 30 video terakhir (3 bulan) semuanya ≥ 1,1 jt, nilai tengah 3,8 jt; **Warganet Life** 6,94 jt, 30/30 ≥ 439 rb; Bocah Animasi 3,19 jt, 30/30 ≥ 446 rb (sekarang drama sekolah, bukan horor). Dari sampul 10 video per akun: gambar dan pemerannya sama (Bocah Animasi 9 dari 10).
+Di Rizky Riplay, 18 cerita tentang kelakuan orang (keluarga, rumah tangga, kerja) nilai tengahnya 4,7 jt dan 12 cerita hantu 3,1 jt; ketujuh video ≥ 5 jt semuanya jenis pertama (dikelompokkan dari judul oleh saya).
 Kebalikannya: **Horor Lucu** 1,67 jt pelanggan (Shorts lama 4,3–44 jt) berhenti ±4 tahun lalu kembali dengan gaya lain: 8 video terakhir hanya 658–4.500.
 
 ## 2. Menghasilkan uang?
@@ -21,7 +22,7 @@ Status monetisasi akun lain tidak bisa dilihat dari luar. Yang bisa dihitung: sy
 - Resmi YouTube: tiap video dinilai sendiri; mencoba format baru tidak dengan sendirinya membingungkan algoritma (support.google.com/youtube/answer/16559651).
 - Jam 3 Pagi: 48 video pertama nilai tengah 3.200, gayanya SUDAH tanah liat. Gaya sama, ceritanya diganti (dari "kamar hotel/CCTV/badut" ke suami, ibu, mertua, tetangga) → ratusan ribu. Judul tentang keluarga/tetangga 11 dari 48 di awal, 26 dari 48 di daftar terpopuler. Lalu gayanya diganti ke gambar garis: 16 video sesudahnya nilai tengah 197 rb, 32 sebelumnya 124 rb. Jadi gaya bukan tombolnya, dan ganti gaya tidak menjatuhkan akun.
 - Takut_Malam (fakta/hoaks → horor 3D, video ke-10 = 1,2 jt), POV Bowo (kartun → sudut pandang orang pertama di video ke-10), Tebar Cerita (kartun siang → horor malam di video ke-6 = 255 rb): tembus SESUDAH ganti. Bias: hanya akun yang akhirnya berhasil yang saya baca.
-- Yang rugi kalau terus berganti adalah PENONTON: tidak ada wajah yang bisa mereka kenali. Tiga akun paling konsisten + tiga akun besar semuanya satu gaya sesudah menemukan bentuknya.
+- Yang rugi kalau terus berganti adalah PENONTON: tidak ada wajah yang bisa mereka kenali. Nirmala dan Kok Sepi? tidak pernah ganti; Jam 3 Pagi baru ganti sesudah ±250 video; akun besar memakai pemeran yang sama di semua contoh yang saya lihat.
 
 ## 4. DNA ceritanya (17 naskah Nirmala + 8 Jam 3 Pagi)
 1. **Kalimat pertama = pamali yang semua orang pernah dengar** (12 dari 13 video Nirmala ≥ 430 rb): "Jangan menunjuk kuburan…". Tidak ada salam, tidak ada nama akun (1 dari 13 menyebut).
