@@ -4,7 +4,7 @@ import json, datetime
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; V5 = R / 'laporan/2026-12-24/kerja/v5'; N = R / 'laporan/2026-12-25/naskah'
 JADWAL = [  # id, folder antrean, tanggal, jam, judul, tahap, tahap_waktu, sumber teks, catatan
- ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k06', 'Sudah tayang. Komentar tersemat belum terpasang di YouTube (0 komentar): salin dari kartu ini, lalu sematkan. Sampul baru juga ada di sini.'),
+ ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Tayang', '2026-12-24T19:45:09Z', V5 / 'k06', 'Sudah tayang. Komentar tersemat belum terpasang di YouTube (0 komentar): salin dari kartu ini, lalu sematkan. Sampul baru juga ada di sini.'),
  ('cerita-7', '2026-12-23_k07-cermin-ditutup-kain', '2026-12-25', '19.30', 'Cerita 7 · Cermin Ditutup Kain', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k07', 'Judul dan komentar tersemat BARU (25 Des, hasil riset). Pakai sampul baru di kartu ini.'),
  ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '21.00', 'Cerita 5 · Dipanggil Sekali', 'Siap upload', '2026-12-24T16:51:57Z', V5 / 'k05', 'Judul dan komentar tersemat BARU (25 Des, hasil riset). Videonya di laptop, folder HASIL. Pakai sampul baru di kartu ini.'),
  ('cerita-8', 'cerita-8-sebentar', '2026-12-26', '19.30', 'Cerita 8 · Sebentar', 'Naskah', '2026-12-24T16:40:00Z', N / 'c08', 'Naskah ditulis ulang dari hasil riset (dulu berjudul Asin). Menunggu izin rekam suara.'),
