@@ -1,16 +1,22 @@
-# Pekerjaan lanjutan Bos 25 Des — dikerjakan di jadwal 03.35, lalu 08.59 (Bos 02.56 mengganti 05.15 dan 10.30)
-Selesai 02.45: riset 116 akun, peta niche, video panjang, kasus viral (dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx).
+# Lanjutan 25 Des — untuk Ken di chat (jadwal 08.59 WITA dan sesudahnya)
+## Selesai di jadwal 03.35 (03.35–04.40)
+- [x] Kantor Visual seamless (Bos 02.43): sudah tampil di halaman yang sama, teruji.
+- [x] Riset naskah, suara & akting, pola viral, emosi (Bos 02.39): `riset-naskah-suara-emosi.md`; dokumen Bos bagian "Naskah, suara, dan emosi".
+- [x] Gaya video panjang diputuskan = panggung kertas: standar, dokumen, kartu PANJANG-01/02.
+- [x] Naskah Cerita 8, 9, 10 versi 4; kartu Kantor disamakan (usulan v52); gerbang 12/12, orisinal bersih.
+- [x] Cerita 8 & 9: SEMUA adegan (`c08/adegan.py`, `c09/adegan.py`), `linimasa.json`, efek baru di mesin, diuji utuh dengan suara tiruan. Papan cerita dikirim ke Bos (`/home/claude/kiriman/papan-cerita-8.jpg`, `-9.jpg`).
+- [x] `naskah/SIAP-REKAM.md` ada; sesi 09.47 merekam.
 
-## 1. Kantor Visual dibuat seamless seperti kantor akun Bos yang satunya (Bos 02.43)
-- "ini tampilan kantor akun saya satunya, coba buat jadi simless seperti ini". Rekaman layar: `/home/claude/kiriman/rujukan/kantor-akun-satunya.mp4` (salinan dari unggahan Bos; tidak dimasukkan ke repo).
-- Langkah: ambil bingkai tiap ±1 detik, catat susunan, navigasi, perpindahan, warna, gerak → terapkan ke Kantor (artifact 12437b80-71f0-4521-b8b7-3909ace02b93, halaman di `_kv/terbit/`). Semua fungsi & data tetap: persetujuan, Kalender, tombol Salin, centang platform, kartu usulan, pesan. Uji tampilan HP dulu, lalu perbarui halaman dan kabari Bos.
+## Berikutnya
+1. **08.59** (suara belum ada): hemat kuota. Kalau Bos menulis catatan soal papan cerita, kerjakan dulu. Lalu PANJANG-01: tabel klaim UVB-76 (≥ 2 sumber per klaim, READY/BELUM) di `laporan/2026-12-25/panjang-01/riset.md`. Pasang pengingat ±10.05 untuk langkah 2.
+2. **Sesudah suara masuk** (`git pull`, `c08/audio/narasi.mp3` ada), per cerita:
+   a. `python scripts/ukur_akting.py laporan/2026-12-25/naskah/c08` → isi `"ayun"` di linimasa sesuai `saran_ayun` (Ratih paling sering perlu ±1,25; tokoh yang sudah ≥ 3,0 biarkan 1,0).
+   b. `python3 studio-aset/cetakan-horor/mesin.py <folder> --suara-ke /tmp/c8.wav && python scripts/ukur_suara.py /tmp/c8.wav`; efek 10–15 per menit, latar −14 dB atau lebih pelan, selisih tokoh ≤ 3 dB.
+   c. Lembar kontak + lihat gambar per kalimat (aturan Bos 00.05: ekspresi, perubahan perasaan, logika ruang). Perhatikan: `awal` (mulut Buyut ikut gelas), `teguk` (air turun tepat di kata), `main_buyut` (kepala berputar lalu menerkam di jeda), `jangan` (bohlam padam ≤ 0,4 dtk).
+   d. Render. Adegan dua cerita ini ringan (0,1–0,4 dtk per bingkai), jadi bisa dicoba di cloud (±10 menit) sebelum meminta laptop.
+   e. `python3 scripts/cek_kertas.py`, `scripts/periksa_akhir.py`, sampul (`SAMPUL`/`sampul()` BELUM ditulis di kedua adegan), pratinjau ke Bos dulu ("nanti kirimkan dulu buat saya preview"), baru ke `antrean/` dan kartu Kantor.
+3. PANJANG-02 dan Cerita 11: naskah lengkap (izin kredit suara ditanyakan lagi).
 
-## 2. Riset lebih dalam (Bos 02.39)
-- Gaya gambar video panjang DIPUTUSKAN = panggung kertas ("gaya visual menggunakan hasil evaluasi terbaru biar senada dan ciri khas"). Perbarui: `panduan/standar-video-panjang.md` §0, dokumen (bagian Biaya dan batasnya), kartu PANJANG-01/02.
-- "pelajari lebih detail lagi, jangan sampai miss atau setengah setengah": cek ulang **gaya naskah**, **efek suara & akting suara karakter**, **pola viral**, **sisi emosional & kedekatan ke penonton**.
-- [ ] A. Gaya naskah: korpus `/tmp/ev/riset/tr_malam.json` (24 video + views) + `/tmp/ev/akun/*naskah*` + `laporan/2026-12-24/data/youtube/`
-- [ ] B. Suara: `/tmp/ev/riset/audio/*.mp3` (dan 5 berkas lama di `/tmp/ev/suara/`), lawan Cerita 5, 6, 7. Ukur nada, tempo, jeda, bisik, jumlah suara, efek, latar, hening. Alat: parselmouth, onnxruntime sudah ada. Audio hanya untuk diukur, tidak masuk repo.
-- [ ] C. Pola viral: `/tmp/ev/riset/*.heat.json` = grafik "paling sering diputar ulang" YouTube (100 titik). Ambil lagi lewat Firecrawl `youtube/read` formats rawHtml, SATU video per panggilan (1 kredit); digabung lebih dari satu = gagal karena terlalu besar. Belum: AAe05qFB9cs, 4M8uB3rEykw, 6PRmswh_zm4, nTJ0n7Mz__8, uqg0o3rTjnA, JSj0mh4HE1Q, hF6a4pa-u10, ZCxtD0mHWUA, 9FXTagDqhgA, JXFpPk1WCY8. Alat baca: `/tmp/ev/riset/ambil.py`.
-- [ ] D. Emosi & kedekatan: komentar video ramai (Firecrawl `youtube-com/videos/video_comments` 5 kredit per halaman, atau lewat Chrome Bos kalau tersambung), dikelompokkan tanpa menyimpan nama.
-- [ ] E. Terapkan ke Cerita 8, 9, 10 (naskah + arahan suara + daftar efek), mesin suara, skill `kentongan-inti`, standar video panjang, dokumen Bos.
-- [ ] F. Lapor singkat, tanya lagi izin rekam Cerita 8 & 9 (±630 kredit). Izin BELUM ada: jangan direkam.
+## Menunggu kata Bos
+- Kucing "Oyen" sebagai kebiasaan lucu tetap (pemeran terkunci, jadi harus izin).
+- Memendekkan Cerita 5 (78 dtk) sebagai uji · hapus permanen aset Kantor lama · bagikan folder Drive ke rizkifahrurrazi98@gmail.com · pendapat soal brand kit.

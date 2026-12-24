@@ -42,7 +42,7 @@ Grafiknya datar, lalu melonjak tepat di kejadian (cocok dengan daftar menit keju
 | Lampu Teplok (743 rb) | 14 mnt | 40 · 83% |
 | Kelir Malam, dua video (430 & 487 rb) | 18 & 20 mnt | 32 · 63% dan 34 · 51 · 89% |
 | Lorong Sebelas naik Lawu (3,1 jt) | 24 mnt | 41% = matahari terbenam di atas awan, bukan kejutan |
-- Kejutan pertama di sekitar sepertiga, yang terbesar di dua pertiga ke belakang. **Hitungan** (orang, malam, bambu) membuat enam lonjakan yang jaraknya teratur: pola terbaik untuk video panjang kita.
+- Lonjakan besar pertama hampir selalu di 30–40% video, dan di 5 dari 8 video horor itulah yang paling sering diputar; yang berikutnya di 60–90%. **Hitungan** (orang, malam, bambu) membuat enam lonjakan yang jaraknya teratur: pola terbaik untuk video panjang kita.
 - Isi lonjakannya hampir selalu sama: **orang atau benda yang sudah kita kenal ternyata bukan** (Bude yang dikunci di dalam, cermin yang memantulkan orang lain, rakaat yang dihitung).
 - Shorts: yang diputar ulang hanya 0–3 detik pertama. Bingkai pertama harus sudah berisi kejadian.
 - **Suka dan komentar mengikuti views, bukan sebaliknya.** Niche ini: suka 1,2% dari views di 2–10 rb, 0,7% di jutaan; komentar 0 pada 54% video 2–10 rb. Kita: suka tengahnya 0,9% (Jangan Bersiul 2,0%). Jadi like & komentar kita wajar; yang kurang adalah views-nya.
