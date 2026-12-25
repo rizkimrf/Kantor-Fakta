@@ -1,0 +1,54 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Pohon itu minta tolong tiap malam, padahal nggak ada orang",
+ "latar": "Gang kampung (fiktif) di Surabaya (Surabaya, 1996)",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 26 Des.",
+  "judul": "Bukan Urusan Kita",
+  "tempat": "Gang kampung (fiktif) di Surabaya",
+  "kota_label": "Surabaya, 1996",
+  "tokoh": {
+   "Rara": "anak",
+   "Bapak": "menyuruh jalan terus",
+   "Kakek es lilin": "hantu; jatuh ke selokan, tidak ada yang menolong",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "Jalan terus. Bukan urusan kita."
+  ],
+  "kebohongan": "bukan urusan|jalan terus",
+  "kata_kembali": "Bukan urusan kita",
+  "menerkam": "Dingin",
+  "jawaban_satu_kata": [
+   "berhenti",
+   "jalan",
+   "lari"
+  ],
+  "makhluk": "Kakek es lilin hitam-putih, daun nangka basah menempel di wajahnya karena tiga hari di selokan. Tanpa luka.",
+  "pemicu_komentar": [
+   "Kamu berhenti atau jalan terus",
+   "Bapak salah atau wajar takut",
+   "Pernah dengar suara minta tolong malam-malam",
+   "Kenapa tidak ada yang mengecek"
+  ],
+  "emosi": "curiga, lalu kasihan dan bersalah, lalu merinding",
+  "dikirim_ke": "teman yang pernah pura-pura tidak dengar",
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "wajah hitam-putih berdaun di bawah pohon nangka, mulutnya minta tolong"
+  },
+  "nomor": 11,
+  "anak_aman": true,
+  "gema_dari": "awal"
+ }
+}

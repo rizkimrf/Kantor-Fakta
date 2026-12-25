@@ -1,0 +1,56 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Tangga di rumahku nambah satu tiap malam, kok bisa?",
+ "latar": "Rumah bertingkat kayu (fiktif) di Solo (Solo, 1995)",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 26 Des.",
+  "judul": "Besok Aja",
+  "tempat": "Rumah bertingkat kayu (fiktif) di Solo",
+  "kota_label": "Solo, 1995",
+  "tokoh": {
+   "Rara": "anak",
+   "Bapak": "menunda membetulkan tangga",
+   "Mbah Sum": "hantu; pembantu lama yang jatuh dari tangga itu",
+   "Kak Ratih": "narator"
+  },
+  "gema": [
+   "Besok aja, Mbah. Paku saya habis.",
+   "Besok aja, Pak. Paku saya habis."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "besok aja|paku",
+  "kata_kembali": "Besok aja",
+  "menerkam": "Aduh",
+  "jawaban_satu_kata": [
+   "tangga",
+   "pintu",
+   "lampu",
+   "genteng"
+  ],
+  "makhluk": "Mbah Sum hitam-putih terbaring rata menjadi anak tangga ketiga belas; serat kayu menjalar di kulitnya. Tanpa luka.",
+  "pemicu_komentar": [
+   "Apa yang masih ditunda di rumahmu",
+   "Berapa anak tangga di rumahmu",
+   "Bapak ditolong atau tidak",
+   "Rara melompati Mbah"
+  ],
+  "emosi": "penasaran, lalu kasihan, lalu merinding",
+  "dikirim_ke": "bapak atau kakak yang suka menunda",
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "anak tangga paling atas membuka mata"
+  },
+  "nomor": 12,
+  "anak_aman": true
+ }
+}

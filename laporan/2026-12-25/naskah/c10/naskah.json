@@ -53,6 +53,152 @@
   "kebiasaan_tokoh": {
    "Rara": "menyuruh hantu masuk karena dingin"
   },
-  "orisinal": "Cerita karangan tim. cek_orisinal bersih (5 kata) terhadap 4.290 teks dan (4 kata) terhadap 24 transkrip pembanding 25 Des."
- }
+  "orisinal": "Cerita karangan tim. cek_orisinal bersih (5 kata) terhadap 4.290 teks dan (4 kata) terhadap 24 transkrip pembanding 25 Des.",
+  "gambar_per_baris": [
+   "wajah Nenek hitam-putih penuh coretan hitungan di gang, tahun baru sudah lewat, bibirnya masih ngitung; lalu Rara di jendela bertanya ke Bapak",
+   "Nenek berdiri jauh di bawah lampu gang, lalu mendekat",
+   "Rara melambai senang, Bapak di sampingnya ketakutan",
+   "Nenek di tengah gang; lalu tangannya di atas pagar",
+   "wajah Nenek tepat di jendela, lalu memenuhi layar",
+   "Bapak menutup gorden, matanya melirik ke jendela",
+   "terminal: Nenek duduk di bangku, Bapak berjalan pergi",
+   "tangan Bapak di bahu Nenek; di kata \"nanti\" matanya lari",
+   "Nenek menghitung sendirian, lampu terminal padam satu per satu",
+   "Rara di jendela mengulurkan tangan ke Nenek, dilihat dari luar",
+   "kasur Bapak kosong, coretan hitungan di dinding; di bangku terminal Bapak duduk",
+   "Bapak hitam-putih bercoret hitungan, menghitung sambil menangis",
+   "Nenek berdiri di tempat Bapak dulu, tangannya di bahu Bapak (susunan sama dengan baris 8)",
+   "jendela radio Ratih, Nenek masih di ujung gang"
+  ],
+  "anak_aman": true
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.1
+   ],
+   "narasi": "Pak, tahun barunya kan sudah lewat. Kok di luar masih ada yang ngitung?",
+   "visual": "wajah Nenek hitam-putih penuh coretan hitungan di gang, tahun baru sudah lewat, bibirnya masih ngitung; lalu Rara di jendela bertanya ke Bapak",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    5.1,
+    8.4
+   ],
+   "narasi": "Sepuluh... sembilan...",
+   "visual": "Nenek berdiri jauh di bawah lampu gang, lalu mendekat",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    8.4,
+    10.2
+   ],
+   "narasi": "Itu suara Nenek!",
+   "visual": "Rara melambai senang, Bapak di sampingnya ketakutan",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    10.2,
+    15.7
+   ],
+   "narasi": "Delapan, di ujung gang. Tujuh, di depan pagar.",
+   "visual": "Nenek di tengah gang; lalu tangannya di atas pagar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.7,
+    17.4
+   ],
+   "narasi": "Enam.",
+   "visual": "wajah Nenek tepat di jendela, lalu memenuhi layar",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    17.4,
+    20.9
+   ],
+   "narasi": "Tidur, Ra. Nenek kan sudah ada yang jaga.",
+   "visual": "Bapak menutup gorden, matanya melirik ke jendela",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    20.9,
+    24.9
+   ],
+   "narasi": "Setahun lalu, Bapak meninggalkan Nenek di terminal.",
+   "visual": "terminal: Nenek duduk di bangku, Bapak berjalan pergi",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.9,
+    28.2
+   ],
+   "narasi": "Ibu hitung sampai sepuluh, ya. Nanti saya jemput.",
+   "visual": "tangan Bapak di bahu Nenek; di kata \"nanti\" matanya lari",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    28.2,
+    32.9
+   ],
+   "narasi": "Nenek mengulang lagi dari sepuluh, sampai terminalnya tutup.",
+   "visual": "Nenek menghitung sendirian, lampu terminal padam satu per satu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.9,
+    36.5
+   ],
+   "narasi": "Nek, masuk yuk. Di luar dingin.",
+   "visual": "Rara di jendela mengulurkan tangan ke Nenek, dilihat dari luar",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    36.5,
+    42.4
+   ],
+   "narasi": "Paginya, kamar Bapak kosong. Di bangku terminal, ada yang duduk.",
+   "visual": "kasur Bapak kosong, coretan hitungan di dinding; di bangku terminal Bapak duduk",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    42.4,
+    46.0
+   ],
+   "narasi": "Sepuluh... sembilan...",
+   "visual": "Bapak hitam-putih bercoret hitungan, menghitung sambil menangis",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    46.0,
+    48.5
+   ],
+   "narasi": "Nanti Ibu jemput.",
+   "visual": "Nenek berdiri di tempat Bapak dulu, tangannya di bahu Bapak (susunan sama dengan baris 8)",
+   "pembicara": "tamu_tua",
+   "twist": true
+  },
+  {
+   "dtk": [
+    48.5,
+    52.9
+   ],
+   "narasi": "Siapa yang masih kamu janjikan \"nanti\"?",
+   "visual": "jendela radio Ratih, Nenek masih di ujung gang",
+   "pembicara": "ratih"
+  }
+ ]
 }
