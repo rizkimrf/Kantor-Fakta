@@ -29,6 +29,8 @@ Kalimat perkenalan "Malam ini [nama] … di [kota]": P3 turun 6,2 poin (7,2 dtk)
 2. **Ruang simpan Kantor Visual hampir penuh: 1.039,7 dari 1.073,7 MB (sisa ±34 MB, cukup 1 video).** Jangan mengunggah video baru ke sana sebelum Bos mengizinkan penghapusan video lama.
 3. Cerita 8 & 9: jangan direkam atau dirender ulang.
 
+> **HASIL REKAM MALAM (25 Des): CERITA 10 & TUJUH PIRING bab01–bab11 SUDAH TEREKAM dan di-push. 2.723 kredit** (Cerita 10 275, batas 450 · Tujuh Piring 2.448, batas 2.500; saldo terpakai 10.998 → 13.721 dari 31.322). Satu kali rekam per naskah, tanpa galat. Durasi: Cerita 10 45,2 dtk · Tujuh Piring 7 mnt 29 dtk suara. Cap waktu beberapa kata diisi perkiraan (bab02 4 kata; bab05, 07, 08, 09 masing-masing 2). Belum didengarkan. Judul commit Cerita 10 menulis "0 kredit" karena saldo API terlambat; yang benar 275. JANGAN direkam ulang.
+
 > **Ken, 25 Des 11.35 — untuk sesi 18.17:** Cerita 8 & 9 sudah dirakit dan paket laptopnya dikirim ke Bos (chat). JANGAN merekam, merender, atau mengubah keduanya. Malam ini yang tayang Cerita 7 (19.30) dan Cerita 5 (21.00).
 
 > **Ken, 25 Des 04.35 — untuk sesi 09.47 dan 18.17 hari ini. Baca ini dulu.**
