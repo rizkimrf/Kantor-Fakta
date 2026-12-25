@@ -12,4 +12,4 @@ Tidak mengubah naskah, tidak merender, tidak menyentuh kartu Kantor. `audio/nara
 |---|---|---|
 | Cerita 8 Sebentar | 662 | ±330 |
 | Cerita 9 Boros | 629 | ±315 |
-Cerita 10 JANGAN direkam (29–30 Des). Cerita 11 & video panjang: belum ada izin kredit.
+Cerita 10 & Tujuh Piring: direkam malam 25 Des, lihat `laporan/2026-12-25/panjang-warung/SIAP-REKAM.md`. Cerita 11: belum ada izin kredit.

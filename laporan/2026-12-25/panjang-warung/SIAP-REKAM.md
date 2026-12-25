@@ -1,5 +1,7 @@
 # SIAP REKAM: Tujuh Piring, video panjang 1 (Ken, 25 Des 14.57 WITA)
-Izin Bos (chat 25 Des 14.44): "pastikan dulu semua sudah aman dan sesuai DNA viral baru kita rekam suara nya", jawaban atas permintaan sekali rekam, maksimal 2.500 kredit ElevenLabs. Pemeriksaannya di bawah, lulus. Tayang 26 Des 19.00 WITA.
+Izin Bos (chat 25 Des 14.44): "pastikan dulu semua sudah aman dan sesuai DNA viral baru kita rekam suara nya", jawaban atas permintaan sekali rekam, maksimal 2.500 kredit ElevenLabs. Pemeriksaannya di bawah, lulus. Izin jalan malam ini ditegaskan Bos (chat 25 Des 23.36). 
+
+**URUTAN MALAM INI:** (A) Cerita 10 lebih dulu: `python scripts/suara.py laporan/2026-12-25/naskah/c10`, satu kali, maksimal 450 kredit, langsung commit & push (izin: kartu CERITA-10 25 Des 02.41, dimajukan Bos di chat 25 Des 23.36; catatan 'jangan direkam sebelum 29 Des' tidak berlaku lagi). (B) lalu Tujuh Piring bab01-bab11 di bawah, batas 2.500 kredit dihitung terpisah dari Cerita 10.
 
 Perintah, berurutan bab01 sampai bab11, SATU KALI per bab. Berhenti bila pemakaian total melewati 2.500 kredit:
 1. `git pull`; catat saldo awal (`/v1/user/subscription`).
