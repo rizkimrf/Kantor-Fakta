@@ -22,11 +22,12 @@ def keras(x, d): n = int(d * 44100); k = len(x) // n; return 20 * np.log10(np.sq
 def putus(x):
     """suara yang tiba-tiba hilang: > 22 dB di bawah rata-rata selama >= 80 ms, di luar setengah detik terakhir"""
     r = keras(x, .02); m = float(np.median(r)); i = 0; o = []
+    h = F / '_kerja/linimasa_hasil.json'; hening = [q["t"] for q in json.loads(h.read_text()).get("sfx", []) if q.get("jenis") == "jeda"] if h.exists() else []   # hening yang memang ditulis di naskah ("hening total dua detik")
     while i < len(r):
         if r[i] < m - 22:
             j = i
             while j < len(r) and r[j] < m - 18: j += 1
-            if j - i >= 4 and i * .02 < len(x) / 44100 - .5: o.append(f'{i * .02:.1f}')
+            if j - i >= 4 and i * .02 < len(x) / 44100 - .5 and not any(t - .3 <= i * .02 and j * .02 <= t + 2.6 for t in hening): o.append(f'{i * .02:.1f}')
             i = j
         i += 1
     return o

@@ -14,6 +14,7 @@ import subprocess, sys
 from pathlib import Path
 import numpy as np
 
+import json
 folder = Path(sys.argv[1]); v = Path(sys.argv[2]) if len(sys.argv) > 2 else folder / "final.mp4";  # arg ke-2 opsional: file video lain (mis. visual/uji.mp4)
 kerja = folder / "_kerja"; kerja.mkdir(exist_ok=True)
 masalah = []
@@ -25,10 +26,13 @@ def baca(cmd):
 a = np.frombuffer(baca(["ffmpeg", "-v", "error", "-i", str(v), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"]), np.int16).astype(float) / 32768
 h = 80; e = np.sqrt(np.add.reduceat(a[: len(a) // h * h] ** 2, np.arange(0, len(a) // h * h, h)) / h); db = 20 * np.log10(e + 1e-7)
 D = len(a) / 16000
+_lh = folder / "_kerja/linimasa_hasil.json"; _lh = json.loads(_lh.read_text()) if _lh.exists() else {}; UCAP = [(b["t0"], b["t1"]) for b in _lh.get("baris", [])]; BEL = [(q["t"], q["t"] + 2.5) for q in _lh.get("sfx", []) if q.get("jenis") == "belbecak"]
 for i in range(1, len(db)):
     if (db[i - 1] > -30 and db[i] < db[i - 1] - 25) or (db[i] > -30 and db[i - 1] < db[i] - 25):
         t = i * h / 16000
-        if 0.5 < t < D - 2: masalah.append(f"audio terpotong kasar di {t:.2f} dtk")
+        # 26 Des (uji video panjang): huruf letup (p, t, k) sesudah mulut menutup dan pukulan bel memang naik mendadak. Itu bukan potongan KALAU turunnya sebelum itu pelan; suara yang benar-benar terputus turunnya juga mendadak.
+        wajar = db[i] > db[i - 1] and (any(x <= t <= y for x, y in BEL) or any(x - .1 <= t <= y + .1 for x, y in UCAP) and not any(db[k] < db[k - 1] - 18 for k in range(max(1, i - 60), i)))
+        if 0.5 < t < D - 2 and not wajar: masalah.append(f"audio terpotong kasar di {t:.2f} dtk")
 i = 0
 while i < len(db):
     if db[i] < -50:
@@ -128,7 +132,7 @@ _fmt = _n.get("format_resep") or _s.get("format_resep")
 _seri = _s.get("seri") or _n.get("seri")
 if _fmt == "kamu-yang-bikin": _maks = 120
 elif _fmt == "katanya-ternyata": _maks = 75
-elif _fmt == "satu-kasus": _maks = 90  # DNA 13 Des: bagian 70-90 dtk
+elif _fmt == "satu-kasus": _maks = 800 if LEBAR else 90  # DNA 13 Des: bagian 70-90 dtk
 elif _fmt in ("pendengar-terakhir", "telepon-masuk", "belum-terjawab"): _maks = 120  # horor Radio Kentongan (Bos 5 Des): 70–120 dtk, sama dengan cek_standar D1
 else: _maks = 90 if _seri in ("cara-kerja", "A") else 60  # video format lama (sebelum 28 Nov)
 if (_s.get("format") or _n.get("format")) != "panjang" and D > _maks + 2:

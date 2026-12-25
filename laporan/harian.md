@@ -654,3 +654,8 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 - Aturan Bos 26 Des 00.50 mengalahkan teks tugas terjadwal: JANGAN render penuh di cloud (lihat CLAUDE.md blok teratas dan `kentongan-inti` §RENDER HANYA DI LAPTOP BOS). JANGAN merekam cerita lain tanpa izin Bos per rekaman. Gaya siluet noir di teks tugas sudah tidak berlaku; gaya terkunci adalah panggung kertas.
 - Pembagian kerja: sesi 09.47 mengerjakan pra-konten Cerita 11 lalu Cerita 12. Ken di chat Bos mengerjakan Tujuh Piring (`laporan/2026-12-25/panjang-warung/`); sesi 09.47 tidak menyentuhnya. Pakai tanda `dikerjakan` di `status.json`.
 - `CLAUDE.md` sudah diringkas ke aturan 26 Des; versi lama di `panduan/arsip/CLAUDE-sd-2026-12-26.md`.
+
+## Tujuh Piring (Ken, 26 Des, 05.40)
+- Pra-konten selesai, Dimas PASS (sidik 514994177812), paket "Tujuh Piring.zip" dikirim ke Bos. Render penuh di laptop; perlu ruang kosong ±19 GB di drive C.
+- Uji di sini: program laptop menggambar 600 gambar pertama sampai selesai, dan semua pemeriksa dijalankan pada video tiruan 8:50. Itu menemukan tiga hal yang akan menolak videonya di akhir (batas 90 detik, hening yang disengaja, huruf letup); sudah diperbaiki.
+- Sudah berlaku untuk semua cerita: `scripts/cek_gerak.py` (benda dan siku melompat, tanpa menggambar) dan gerbang terang/DNA/monetisasi di akhir `pra_konten.py`. Jalankan keduanya sebelum Dimas.
