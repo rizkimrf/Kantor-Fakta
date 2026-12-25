@@ -22,3 +22,10 @@ if AN:
     d = [(b - a) / fps for a, b in zip(semua, semua[1:] + [nf])]; (T / 'd.txt').write_text(''.join(f"file '{T}/b/f{f:05d}.jpg'\nduration {q:.5f}\n" for f, q in zip(semua, d)) + f"file '{T}/b/f{semua[-1]:05d}.jpg'\n")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(T / 'd.txt'), '-i', str(T / 'suara.wav'), '-vf', 'scale=1280:-2,fps=24' if LEBAR else 'scale=540:-2,fps=24', '-c:v', 'libx264', '-preset', 'fast', '-crf', '27', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', AN], check=True)
 print(f'{len(semua)} gambar dari {nf} · contoh {len(acuan)} · lembar {T}/lembar_*.jpg · suara {k / 10:.1f} dtk')
+# gerbang sebelum paket boleh dibungkus (26 Des): yang bisa diketahui tanpa video jadi. Pemeriksaan tiap bingkai tetap di laptop (cek_bingkai, periksa_akhir).
+terang = [float(cv2.cvtColor(cv2.resize(cv2.imread(str(T / f'b/f{f:05d}.jpg')), (192, 108) if LEBAR else (108, 192), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2LAB)[:, :, 0].mean()) / 2.55 for f in semua]; awal = [q for q, f in zip(terang, semua) if f < 3 * fps]
+H = [('terang: rata-rata >= 28, 3 detik pertama >= 30, tergelap >= 14', np.mean(terang) >= 28 and np.mean(awal) >= 30 and min(terang) >= 14, f'{np.mean(terang):.0f}, {np.mean(awal):.0f}, {min(terang):.0f} di detik {semua[int(np.argmin(terang))] / fps:.1f}')]
+for n_, s_ in (('DNA dan gaya kertas', 'cek_kertas.py'), ('aturan monetisasi', 'cek_monetisasi.py')):
+    r_ = subprocess.run([py, str(R_ / 'scripts' / s_), str(F)], capture_output=True, text=True); H.append((n_, r_.returncode == 0, ' | '.join(t.strip() for t in r_.stdout.splitlines() if '[X ' in t or 'GAGAL ' in t) or r_.stderr[-200:]))
+for a_, ok, b_ in H: print(f"{'LULUS' if ok else 'TIDAK LULUS'}: {a_} — {b_}")
+(F / '_kerja/periksa.json').write_text(json.dumps(dict(lulus=bool(all(q[1] for q in H)), pra=True))); sys.exit(0 if all(q[1] for q in H) else 1)

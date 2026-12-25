@@ -4,6 +4,6 @@
 - Harga beras naik di tahun 1998: latar umum krisis moneter, tanpa angka dan tanpa menyalahkan siapa pun.
 - Musim: 2003 kemarau (tiga bulan tanpa hujan), hujan hanya di 1998. Bangku basah jadi aneh karena itu.
 - Hitungan: tujuh, enam, lima, empat, tiga, lalu dua piring disiapkan Nenek, sisa satu. Cocok dengan gambar.
-- Aman untuk iklan: tanpa darah dan luka terbuka; kematian Bapak hanya "nggak bangun lagi", gambarnya dari belakang. Anaknya selamat dan kering.
+- Aman untuk iklan: tanpa darah dan luka terbuka; kematian Bapak hanya "nggak bangun lagi", gambarnya duduk di bangku seperti tertidur. Anaknya selamat dan kering.
 - Orang miskin digambarkan dengan hormat; yang salah satu kalimat, bukan orangnya.
 - Orisinal: lihat cek_orisinal di review.md.
