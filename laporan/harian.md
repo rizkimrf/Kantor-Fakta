@@ -648,3 +648,8 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 - Bos 00.50: render penuh hanya di laptop. Pra-konten lewat `scripts/pra_konten.py`; laptop memeriksa semua gambar dan bingkai lewat `scripts/cek_bingkai.py` dan CEK.bat.
 - Pemeriksa baru menemukan siku Kakek berbalik di Cerita 9 detik 5,38. Diperbaiki, Dimas PASS, paket perbaikan diuji di tiruan laptop: 26 gambar digambar ulang, 7 menit 22 detik, semua lulus.
 - Cerita 11 dan 12: naskah selesai, rekaman menunggu izin Bos.
+
+## 26 Des 2026 02.55 — WAJIB dibaca sesi 09.47
+- Suara Cerita 11 dan 12 sudah direkam (520 kredit). Jangan direkam lagi.
+- Aturan Bos 26 Des 00.50 mengalahkan teks tugas terjadwal: JANGAN render penuh di cloud (lihat CLAUDE.md blok teratas dan `kentongan-inti` §RENDER HANYA DI LAPTOP BOS). JANGAN merekam cerita lain tanpa izin Bos per rekaman. Gaya siluet noir di teks tugas sudah tidak berlaku; gaya terkunci adalah panggung kertas.
+- Pra-konten Cerita 11 dan 12 dikerjakan Ken di chat Bos. Sesi 09.47 tidak mengerjakannya supaya tidak bentrok.
