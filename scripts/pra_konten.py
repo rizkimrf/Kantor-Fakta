@@ -1,0 +1,24 @@
+"""PRA-KONTEN tanpa render penuh (Bos 26 Des 00.50: "tidak usah produksi render di sini juga, cukup menyiapkan pra kontennya saja, proses produksi ada di laptop saya").
+python scripts/pra_konten.py <folder cerita> [--animatik keluar.mp4]
+Hanya menggambar ±2 gambar per detik, bukan 60: contoh untuk dicocokkan laptop (acuan/), lembar untuk Dimas, sampul, campuran suara, dan animatik (gambar diam + suara asli) untuk Bos. Render penuh dan pemeriksaan tiap bingkai terjadi di laptop."""
+import json, os, shutil, subprocess, sys
+from pathlib import Path
+import cv2, numpy as np
+R_ = Path(__file__).resolve().parents[1]; F = Path(sys.argv[1]).resolve(); AN = sys.argv[sys.argv.index('--animatik') + 1] if '--animatik' in sys.argv else None
+T = Path('/tmp/pra') / f'{F.parent.parent.name}_{F.name}'; shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True); env = dict(os.environ, KERTAS_CACHE=str(T / 'gudang')); (T / 'gudang').mkdir()   # gudang kosong: sama dengan laptop yang baru pertama menggambar
+py, mesin, gambar = sys.executable, str(R_ / 'studio-aset/cetakan-horor/mesin.py'), str(R_ / 'studio-aset/kertas/gambar.py')
+def jalan(*a): subprocess.run([py, *map(str, a)], check=True, env=env, stdout=subprocess.DEVNULL)
+jalan(mesin, F, '--cek', 0); [p.unlink() for p in (F / '_kerja').glob('cek_*.jpg')]; jalan(mesin, F, '--suara-ke', T / 'suara.wav', '--audio-saja')
+R = json.loads((F / '_kerja/rencana.json').read_text()); nf, fps = R['nf'], R['fps']; j = lambda f: min(nf - 1, max(0, int(f)))
+acuan = sorted({0, nf - 1, *(j((s['a'] + q * (s['b'] - s['a'])) * fps) for s in R['seg'] for q in (.1, .3, .5, .7, .9))}); semua = sorted(set(acuan) | set(range(0, nf, fps // 2)))
+jalan(gambar, F, F / '_kerja/rencana.json', T / 'b', '--rentang', ','.join(f'{(f + .5) / fps:.5f}-{(f + .5) / fps:.5f}' for f in semua)); jalan(gambar, F, F / '_kerja/rencana.json', T / 'b', '--sampul', F / 'thumbnail.png')
+kecil = lambda p: cv2.resize(cv2.imread(str(p)), (540, 960), interpolation=cv2.INTER_AREA); O = [cv2.IMWRITE_JPEG_QUALITY, 92, cv2.IMWRITE_JPEG_SAMPLING_FACTOR, cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444]
+A = F / 'acuan'; A.mkdir(exist_ok=True); [p.unlink() for p in A.glob('*')]; [cv2.imwrite(str(A / f'f{f:05d}.jpg'), kecil(T / f'b/f{f:05d}.jpg'), O) for f in acuan]; cv2.imwrite(str(A / 'sampul.jpg'), kecil(F / 'thumbnail.png'), O)
+x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(T / 'suara.wav'), '-ac', '1', '-ar', '44100', '-f', 's16le', '-'], capture_output=True, check=True).stdout, np.int16).astype(np.float32) / 32768; n = 4410; k = len(x) // n
+(A / 'suara.json').write_text(json.dumps([round(float(q), 1) for q in 20 * np.log10(np.sqrt((x[:k * n].reshape(k, n) ** 2).mean(1)) + 1e-4)])); (F / 'final.mp4').unlink(missing_ok=True)
+L = [cv2.resize(cv2.imread(str(T / f'b/f{f:05d}.jpg')), (360, 640), interpolation=cv2.INTER_AREA) for f in semua]; [cv2.putText(i, f'{f / fps:.1f}', (8, 28), 0, .8, (90, 255, 255), 2) for i, f in zip(L, semua)]; L += [L[0] * 0] * (-len(L) % 6)
+for z in range(0, len(L), 18): cv2.imwrite(str(T / f'lembar_{z // 18 + 1:02d}.jpg'), np.vstack([np.hstack(L[i:i + 6]) for i in range(z, min(z + 18, len(L)), 6)]), [1, 86])
+if AN:
+    d = [(b - a) / fps for a, b in zip(semua, semua[1:] + [nf])]; (T / 'd.txt').write_text(''.join(f"file '{T}/b/f{f:05d}.jpg'\nduration {q:.5f}\n" for f, q in zip(semua, d)) + f"file '{T}/b/f{semua[-1]:05d}.jpg'\n")
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(T / 'd.txt'), '-i', str(T / 'suara.wav'), '-vf', 'scale=540:-2,fps=24', '-c:v', 'libx264', '-preset', 'fast', '-crf', '27', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', AN], check=True)
+print(f'{len(semua)} gambar dari {nf} · contoh {len(acuan)} · lembar {T}/lembar_*.jpg · suara {k / 10:.1f} dtk')

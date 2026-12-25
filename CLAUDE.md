@@ -8,6 +8,13 @@ Aturan lama channel fakta (Tebe, Nadia, resep "Kamu yang bikin"/"Katanya vs Tern
 **Visi:** channel horor & misteri animasi Indonesia yang membuat penonton merasa ikut menjadi pendengar sebuah radio malam — cerita dari penonton, misteri nyata yang belum terjawab, dan cerita bersambung buatan sendiri.
 **Inti wajib:** skill `.claude/skills/kentongan-inti` (tokoh, suara, tiga playlist, SUARA PUBLIK, aturan naskah horor, visual, garis merah). Blueprint: https://claude.ai/artifact/EmbxXWNoj1bmZWqYaq1whD
 
+
+## Keputusan Bos 26 Des 2026 00.50 (chat) — RENDER HANYA DI LAPTOP (mengalahkan aturan lama yang bertentangan)
+- Di sini hanya **pra-konten**: riset, naskah, suara (izin kredit tetap ditanyakan per rekaman), adegan, linimasa, sampul, teks unggah. **Tidak ada render penuh di Claude**, Shorts maupun video panjang.
+- Alur: `adegan.py` + `linimasa.json` → `python scripts/pra_konten.py <folder> --animatik x.mp4` (±2 gambar per detik, ±2 menit) → lihat semua lembar → Dimas memeriksa lembar & bingkai contoh → `alat/laptop/bungkus_cerita.py` → kirim zip + animatik.
+- Laptop memeriksa sendiri semua gambar & bingkai video (`scripts/cek_bingkai.py` di dalam ANTREAN.bat; CEK.bat untuk mengulang kapan saja), menggambar ulang yang rusak satu kali, dan menolak video yang tetap salah.
+- Gerakan melompat (lengan berbalik, badan jatuh) baru terlihat di laptop ("LIHAT DULU" + `... periksa.jpg`): Ken mengirim paket perbaikan, laptop hanya menggambar ulang detik yang salah.
+
 ## ⚠ Keputusan Bos 19 Des 2026 (chat) — SATU VIDEO, SATU CERITA TAMAT (mengalahkan SEMUA aturan lain di file ini & skill yang bertentangan)
 Dasar: `laporan/2026-12-19/bedah-total.md` (tetap menonton 42,4%, 99,7% penonton baru, bocor detik 5–6 di kalimat pengantar, 0 komentar IG; 17 outlier horor Indonesia sebagai pembanding). Rincian kerja: skill `kentongan-inti` §FORMAT 19 DES.
 - **Tidak ada serial bersambung baru.** Tiap Shorts = 1 cerita tamat 60–90 dtk yang dipahami orang yang baru pertama kali melihat akun; penutup = twist/ancaman yang belum selesai. Part 2 hanya bila video itu lulus Gerbang Pasar 48 jam + ada komentar minta lanjut (maks 3 bagian, dibuka "SEBELUMNYA…" ≤ 2 dtk). Fanbase dibangun dari FORMAT (label "KASUS NN · DAERAH", daerah bergilir, narator sama, 3 ketukan kentongan), bukan alur.

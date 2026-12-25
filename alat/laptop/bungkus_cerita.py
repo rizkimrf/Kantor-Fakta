@@ -8,15 +8,16 @@ import sys, gzip, json, hashlib, re, shutil, tarfile, tempfile, zipfile
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; S = Path(__file__).resolve().parent / 'antrean'; luar = Path(sys.argv[1]).resolve(); LENGKAP, PROGRAM = '--lengkap' in sys.argv, '--mesin' in sys.argv; daftar = [q.split('=', 1) for q in sys.argv[2:] if '=' in q]
 MESIN = [R / 'data/suara_tokoh.json', R / 'scripts/suasana.py', R / 'studio-aset/tokoh-kentongan.js', R / 'studio-aset/tokoh-kentongan-alt.js', *sorted((R / 'aset/font').glob('*')), *sorted((R / 'studio-aset/kertas').glob('*.py')), *[R / 'studio-aset/cetakan-horor' / n for n in ('mesin.py', 'cetakan.html', 'noir.js', 'rumah.js')],
-         *[R / 'scripts' / n for n in ('periksa_akhir.py', 'cek_kertas.py', 'cek_mulus.py', 'cek_monetisasi.py')], R / 'data/variasi_kasus.json']
+         *[R / 'scripts' / n for n in ('periksa_akhir.py', 'cek_kertas.py', 'cek_mulus.py', 'cek_monetisasi.py', 'cek_bingkai.py')], R / 'data/variasi_kasus.json']
 RIW = Path(__file__).resolve().parent / 'riwayat_bungkus.json'; riw = json.loads(RIW.read_text()) if RIW.exists() else {}   # judul -> [{sidik bahan, sidik video}] yang pernah dikirim ke laptop
-def sidik_video(F): return hashlib.sha256(b''.join(p.read_bytes() for p in (*sorted((F / 'acuan').glob('f*.jpg')), F / 'acuan/suara.json'))).hexdigest()   # contoh gambar dan suara sama = videonya sama, cukup sampulnya yang dibuat ulang di laptop
+def sidik_video(F): return hashlib.sha256(b''.join(p.read_bytes() for p in (*sorted((F / 'acuan').glob('f*.jpg')), F / 'acuan/suara.json', F / 'linimasa.json')) + (F / 'adegan.py').read_text().split('def sampul')[0].encode()).hexdigest()   # 26 Des (temuan Dimas): kode adegan ikut dihitung; dulu perbaikan di antara dua contoh gambar tidak mengubah sidik.   # contoh gambar dan suara sama = videonya sama, cukup sampulnya yang dibuat ulang di laptop
 if '--sidik' in sys.argv: print(sidik_video((R / sys.argv[sys.argv.index('--sidik') + 1]).resolve())[:12]); sys.exit()
 def polos(t): t.uid = t.gid = 0; t.uname = t.gname = ''; t.mtime = 0; return t
 with tempfile.TemporaryDirectory() as t:
     A = Path(t) / 'Radio Kentongan' if LENGKAP else Path(t); C = A / 'CERITA'; C.mkdir(parents=True)
     if LENGKAP: shutil.copytree(S, A, dirs_exist_ok=True, ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan')); [(A / n).mkdir(exist_ok=True) for n in ('HASIL', 'ARSIP')]
-    if PROGRAM and not LENGKAP: shutil.copytree(S / 'MESIN', A / 'MESIN', ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan', 'histori')); shutil.copy(S / 'BACA DULU.txt', A / 'BACA DULU.txt')
+    if PROGRAM and not LENGKAP: shutil.copytree(S / 'MESIN', A / 'MESIN', ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan', 'histori')); [shutil.copy(S / n, A / n) for n in ('BACA DULU.txt', 'CEK.bat')]
+    if PROGRAM or LENGKAP: shutil.copy(R / 'scripts/cek_bingkai.py', A / 'MESIN/cek_bingkai.py')
     for judul, f in daftar:
         assert re.fullmatch(r'[A-Za-z0-9 ._-]+', judul), 'judul folder hanya huruf, angka, spasi, titik, garis'; F = (R / f).resolve(); D = C / judul; D.mkdir()
         ren = json.loads((F / '_kerja/rencana.json').read_text()); berkas = [F / n for n in ('adegan.py', 'linimasa.json', 'naskah.json', 'naskah_suara.txt', 'status.json', 'unggah.json', 'aset_manifest.md', 'audio/narasi.mp3', 'audio/waktu_kata.json') if (F / n).exists()] + sorted((F / 'audio/ayun').glob('*.npz')) + sorted((F / 'acuan').glob('*'))

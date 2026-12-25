@@ -46,11 +46,23 @@ def mutu(w, c, b, env, k, sampul_saja=False):
         [tulis_riwayat(t) for t in p.stderr.strip().splitlines()[-3:]]
         if sampul_saja: shutil.rmtree(w, ignore_errors=True); raise RuntimeError('sampul baru tidak lulus pemeriksaan, jadi sampul lama tidak diganti.')
         g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tidak lulus pemeriksaan, jadi videonya tidak dimasukkan ke HASIL.')
+def periksa_bingkai(w, c, b, env, k, log, nf):
+    """Bos 26 Des 00.50: laptop memeriksa sendiri SEMUA gambar dan SEMUA bingkai video (hilang, rusak, kosong, nyasar, membeku, tersendat). Yang salah digambar atau dirakit ulang sendiri satu kali; kalau tetap salah, videonya tidak masuk HASIL."""
+    skrip = w / 'kantor/scripts/cek_bingkai.py'; skrip = skrip if skrip.exists() else MESIN / 'cek_bingkai.py'   # cerita lama belum membawa pemeriksanya
+    if not skrip.exists() or os.environ.get('KERTAS_UJI'): return
+    for coba in (1, 2):
+        print(f'   Memeriksa {nf} gambar dan video satu per satu ...'); p = subprocess.run([sys.executable, str(skrip), str(c), '--bingkai', str(b), '--lembar', str(w / 'periksa.jpg')], env=env, capture_output=True, text=True); [tulis_riwayat(t) for t in p.stdout.strip().splitlines()]
+        if p.returncode == 0: return
+        q = baca(c / '_kerja/bingkai.json', {}); r = q.get('rusak', [])
+        if coba == 2 or not q: break
+        [(b / f'f{f:05d}.jpg').unlink(missing_ok=True) for f in r]; (c / '_kerja/bingkai.json').unlink(missing_ok=True); tulis_riwayat(f'Diperbaiki sendiri: {len(r)} gambar digambar ulang, video dirakit ulang'); jalankan([sys.executable, str(w / 'kantor/studio-aset/cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k)
+    if p.stderr.strip() and not p.stdout.strip(): [tulis_riwayat(t) for t in p.stderr.strip().splitlines()[-3:]]
+    g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); (w / 'periksa.jpg').exists() and salin(w / 'periksa.jpg', g / f'{k["judul"]} periksa.jpg'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tetap salah sesudah diperbaiki sendiri, jadi videonya tidak dimasukkan ke HASIL. Foto layar ini lalu kirim ke Ken.')
 def video_jadi(k):
     """cerita yang hanya berganti sampul: sidik bahan lamanya kalau videonya masih ada di HASIL dan sama persis dengan yang dulu lulus"""
     c, v = baca(CATATAN, {}), HASIL / k['judul'] / f'{k["judul"]}.mp4'; return next((s for s in k.get('video_sama', []) if v.exists() and c.get(s, {}).get('status') == 'selesai' and c[s].get('video') == sidik(v)), None)
 HISTORI, SIMPAN = MESIN / 'histori', 6                            # gambar per bingkai dari cerita yang sudah jadi: 1 berkas (±1,3 GB) per cerita, 6 terbaru
-def simpan_histori(sd, k, b):
+def simpan_histori(sd, k, b, c):
     """Bos 25 Des 12.17: "frame by frame nya ada di laptop, jadi kalau ada yang salah tinggal render yang salah". Gagal menyimpan tidak menggagalkan ceritanya."""
     try:
         HISTORI.mkdir(exist_ok=True); perlu = sum(p.stat().st_size for p in b.glob('f*.jpg')); lama_ = sorted(HISTORI.glob('*.tar'), key=lambda p: p.stat().st_mtime)
@@ -58,7 +70,7 @@ def simpan_histori(sd, k, b):
         while lama_ and (len(lama_) >= SIMPAN or shutil.disk_usage(AKAR).free < perlu + 6e9): lama_.pop(0).unlink()
         if shutil.disk_usage(AKAR).free < perlu + 3e9: tulis_riwayat('Histori gambar tidak disimpan: ruang kosong di drive ini kurang.'); return
         print('   Menyimpan histori gambar ...'); t = HISTORI / f'{sd[:12]}.sebagian'
-        with tarfile.open(t, 'w', bufsize=1 << 20) as z: [z.add(p, p.name) for p in sorted(b.glob('f*.jpg'))]
+        with tarfile.open(t, 'w', bufsize=1 << 20) as z: [z.add(p, p.name) for p in sorted(b.glob('f*.jpg'))]; z.add(c / '_kerja/rencana.json', 'rencana.json')
         os.replace(t, HISTORI / f'{sd[:12]}.tar'); catat(sd, histori=k['bingkai'])
         for q in (k.get('perbaikan') or {}).get('dari', []): (HISTORI / f'{q[:12]}.tar').unlink(missing_ok=True)   # versi lamanya sudah diganti yang baru
     except OSError as e: tulis_riwayat(f'Histori gambar tidak tersimpan ({e}). Ceritanya tetap jadi.')
@@ -72,7 +84,7 @@ def pasang_histori(k, w, b):
         if t.exists():
             print('   Mengambil histori gambar ...')
             try:
-                with tarfile.open(t) as z: z.extractall(b, filter='data')
+                with tarfile.open(t) as z: z.extractall(b, filter='data'); (b / 'rencana.json').unlink(missing_ok=True)
             except (OSError, tarfile.TarError): pass
         if utuh(): break
         shutil.rmtree(b); b.mkdir()
@@ -93,11 +105,12 @@ def kerjakan(d, k):
     nf = min(k['bingkai'], int(os.environ.get('KERTAS_UJI', 10 ** 9))); lama_ = video_jadi(k)
     if lama_: tulis_riwayat(f'{judul} - sampul baru {kini()}'); print('   Videonya sudah jadi dan tidak berubah. Hanya sampulnya yang dibuat ulang (kurang dari 2 menit).'); (c / '_kerja').mkdir(exist_ok=True); tulis(c / '_kerja/rencana.json', dict(fps=k['fps'], nf=1, seg=[], cap=[], mulut=[]))
     elif not (w / 'video.ok').exists(): tulis_riwayat(f'{judul} - mulai {kini()} - {n} pekerja'); pasang_histori(k, w, b); jalankan([py, str(mesin / 'cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k); (w / 'video.ok').touch()
+    lama_ or periksa_bingkai(w, c, b, env, k, log, nf)
     print('   Membuat sampul ...'); jalankan([py, str(mesin / 'kertas/gambar.py'), str(c), str(c / '_kerja/rencana.json'), str(w), '--sampul', str(w / 'sampul.jpg')], env, log)
     if lama_ or not os.environ.get('KERTAS_UJI'): mutu(w, c, b, env, k, bool(lama_))
-    h = HASIL / judul; h.mkdir(exist_ok=True); lama_ or salin(c / 'final.mp4', h / f'{judul}.mp4'); salin(w / 'sampul.jpg', h / f'{judul} sampul.jpg')
+    h = HASIL / judul; h.mkdir(exist_ok=True); lama_ or salin(c / 'final.mp4', h / f'{judul}.mp4'); salin(w / 'sampul.jpg', h / f'{judul} sampul.jpg'); (w / 'periksa.jpg').exists() and salin(w / 'periksa.jpg', h / f'{judul} periksa.jpg')
     salin(d / 'bahan.tgz', BAHAN / f'{sd[:12]}.tgz'); tulis(BAHAN / f'{sd[:12]}.json', dict(k, caption=(d / 'caption.txt').read_text(encoding='utf-8') if (d / 'caption.txt').exists() else ''))
-    catat(sd, judul=judul, status='selesai', waktu=kini(), video=sidik(h / f'{judul}.mp4'), sampul=sidik(h / f'{judul} sampul.jpg')); lama_ or os.environ.get('KERTAS_UJI') or simpan_histori(sd, k, b); shutil.rmtree(w, ignore_errors=True)
+    catat(sd, judul=judul, status='selesai', waktu=kini(), video=sidik(h / f'{judul}.mp4'), sampul=sidik(h / f'{judul} sampul.jpg')); lama_ or os.environ.get('KERTAS_UJI') or simpan_histori(sd, k, b, c); shutil.rmtree(w, ignore_errors=True)
     if lama_: catat(lama_, status='sampul diganti'); [(BAHAN / f'{lama_[:12]}{e}').unlink(missing_ok=True) for e in ('.tgz', '.json')]
     tulis_riwayat(f'SELESAI: {judul} dalam {lama(time.time() - mulai)}'); tulis_riwayat('')
 daftar = []

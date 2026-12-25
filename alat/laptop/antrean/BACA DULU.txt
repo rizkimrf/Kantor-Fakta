@@ -13,6 +13,15 @@ SETIAP ADA CERITA BARU
 4. Tonton videonya, lalu unggah isi folder HASIL ke Google Drive.
 5. Klik ARSIP.bat. Hapus isi HASIL hanya untuk judul yang tertulis BOLEH DIHAPUS.
 
+PEMERIKSAAN MANDIRI DI LAPTOP
+ANTREAN.bat memeriksa semua gambar dan semua bingkai video satu per satu:
+gambar hilang, rusak, kosong, nyasar, membeku, video tersendat, suara tidak sepanjang gambar.
+Yang salah digambar atau dirakit ulang sendiri. Kalau tetap salah, videonya tidak masuk HASIL.
+LIHAT DULU  ada gerakan yang mungkin melompat. Buka "... periksa.jpg" di folder HASIL:
+            tiga gambar berurutan bertulisan merah. Tangan membuka atau mata berkedip itu wajar.
+            Badan atau lengan yang pindah tempat: foto lalu kirim ke Ken.
+CEK.bat     memeriksa ulang semua video di HASIL kapan saja, tanpa membuat ulang.
+
 PEMERIKSAAN OTOMATIS (sama dengan di Claude)
 COCOK        gambar, suara, dan sampul sama dengan contoh dari Claude
 LULUS        suara tidak terputus, gerak halus, sesuai DNA, aman monetisasi

@@ -28,3 +28,7 @@ Lima perbaikan putaran 1 BERES (putaran 2). cek_kertas dan cek_monetisasi LULUS 
 
 ## Tidak bisa saya periksa
 Suara dan kecocokan bibir dengan telinga; rasa gerak 60 fps yang sebenarnya; tombol aplikasi di HP asli; keputusan iklan platform. Hak aset hanya menurut manifes.
+
+
+---
+Catatan Ken, 26 Des 01.35 (bukan putusan Dimas): rumus sidik diperbaiki sesuai temuan Dimas, sekarang kode adegan ikut dihitung. Sidik rumus baru: 65f93197b285. Videonya tidak berubah: SHA256 adegan.py tetap fb1b462da3a7fbf5, sama dengan yang ia luluskan.
