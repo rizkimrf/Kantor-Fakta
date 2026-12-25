@@ -1,4 +1,5 @@
 # Evaluasi harian — Jum 25 Des 2026, 18.30 WITA (Rudi; diperiksa Ken)
+**Rekaman 26 Des dini hari:** suara Cerita 11 & 12 SELESAI (520 kredit, batas 700; saldo terpakai 14.241/31.322), ada di `laporan/2026-12-26/naskah/c11/audio` & `c12/audio`. Jangan direkam lagi.
 Sumber: `statistik_youtube.py` (10.22 UTC) · `tarik_akar.py` (Analytics telat ±2 hari: K04 & K06 belum masuk) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P3**) · Supermetrics (TikTok, Reels publik).
 **Malam ini (unggah manual Bos):** Cerita 7 Cermin 19.30, lalu Cerita 5 Dipanggil Sekali 21.00. Saat dicek 18.22–18.26 keduanya belum tayang (jamnya memang belum tiba). Cerita 7: berkas di Kantor = yang dilulusi Dimas (SHA `986ab2c4`), tanpa QC ulang. Cerita 5: berkasnya hanya di laptop Bos; review Ken dan pemeriksaan otomatis LULUS, tetapi **catatan QC Dimas dan persetujuan versi kertas tidak ada di repo**, jadi tahapnya tetap `produksi`.
 
