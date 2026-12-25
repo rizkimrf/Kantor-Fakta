@@ -1,3 +1,5 @@
+**SELESAI 25 Des 23.51 WITA. JANGAN DIREKAM LAGI.** Cerita 10 = 275 kredit, Tujuh Piring 11 bab = 2.448 kredit, suara mentah 7:29.
+
 # SIAP REKAM: Tujuh Piring, video panjang 1 (Ken, 25 Des 14.57 WITA)
 Izin Bos (chat 25 Des 14.44): "pastikan dulu semua sudah aman dan sesuai DNA viral baru kita rekam suara nya", jawaban atas permintaan sekali rekam, maksimal 2.500 kredit ElevenLabs. Pemeriksaannya di bawah, lulus. Izin jalan malam ini ditegaskan Bos (chat 25 Des 23.36). 
 
