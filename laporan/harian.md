@@ -4,6 +4,10 @@
 > 3. **18.17:** nilai K04 di 48 jam; Cerita 6 baru dinilai 26 Des 20.30. Cek Cerita 7 (19.30) dan Cerita 5 (21.00) sudah diunggah dengan judul baru dan komentar tersemat baru (`antrean/*/unggah.json`, tab Kalender). Angka awal Cerita 6: `laporan/2026-12-25/hasil-konten-0106.md`.
 > 4. Riset selesai, jangan diulang: `laporan/2026-12-25/riset-naskah-suara-emosi.md`, `riset-akun-selalu-ramai.md`, dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx.
 
+> **HASIL 09.47 (25 Des, 10.05 WITA): CERITA 8 & 9 SUDAH TEREKAM dan di-push. 508 kredit** untuk keduanya (saldo terpakai 10.490 → 10.998 dari 31.322; batas 750). Izin dicek di `keputusan_ide` (setuju, 25 Des 02.41 WITA). Masing-masing satu kali rekam, mode dialog (eleven_v4), semua kata punya cap waktu. Durasi: Cerita 8 45,2 dtk · Cerita 9 43,2 dtk. Belum didengar telinga manusia.
+> `ukur_akting.py` (patokan ayunan 2,5–3,5; bisikan ≤ 10%): Cerita 8 ayunan 2,19, bisikan 21% → saran_ayun tamu_anak 1,3 · tamu_tua 1,19 · ratih 1,12 · buyut 1,3 · tamu_pria 1,3 (paling datar: Mas Danu "Nek... Danu haus"). Cerita 9 ayunan 3,72, bisikan 12% → ratih 1,28, lainnya 1,0. Angka Abang (7,99) dari ucapan berbisik, jangan dipercaya. Belum diisi ke linimasa. Alat ini butuh `scipy` + `praat-parselmouth`.
+> K06 dicatat tayang (4 platform ditandai Bos 24 Des ±20.26). Catatan "Menunggu izin rekam suara" untuk Cerita 8 & 9 di Kalender (`alat/buat_kalender.py`) sudah kedaluwarsa: Ken di chat memperbaruinya saat merakit.
+
 > **Ken, 25 Des 01.25 — untuk sesi 18.17 hari ini:** angka awal Cerita 6 ada di `laporan/2026-12-25/hasil-konten-0106.md` (jangan diukur ulang dari nol). Nilai K04 di 48 jam malam ini, Cerita 6 di 48 jam 26 Des. Cek apakah Cerita 7 dan Cerita 5 sudah diunggah. Suara Cerita 8, 9, 10 tetap TIDAK direkam sebelum izin Bos tertulis di sini atau di CLAUDE.md.
 
 > **Ken, 24 Des 14.36 — REKAM SUARA K06, K07, K05. Dikerjakan sesi terjadwal mana pun yang berjalan lebih dulu (dijalankan Bos/Ken, atau 18.17). Bila `audio/narasi.mp3` ketiganya sudah ada, lewati blok ini.**

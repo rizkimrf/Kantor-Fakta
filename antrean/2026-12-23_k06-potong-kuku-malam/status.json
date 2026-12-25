@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "K06",
   "judul": "Yang di kolong kasur minta dipotong kukunya",
   "format_resep": "satu-kasus",
@@ -10,16 +10,24 @@
   "suara_sampel": null,
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-24T12:26:27.058Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-24T12:28:44.916Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-24T12:26:24.318Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "catatan": "unggah manual",
+      "id": "manual",
+      "waktu": "2026-12-24T12:26:25.104Z"
     }
   },
   "riwayat": [
@@ -82,6 +90,13 @@
       "waktu": "2026-12-24T20:07+08:00",
       "siapa": "Ken",
       "teks": "→ disetujui atas persetujuan Bos di chat 18.51 dan 20.04 (\"ingin saya publish malam ini\"). Berkas unggah dikirim di chat; kartu ada di Kantor Visual."
+    },
+    {
+      "dari": "disetujui",
+      "ke": "tayang",
+      "waktu": "2026-12-25T10:05+08:00",
+      "siapa": "Ken",
+      "teks": "Bos menandai sudah unggah manual di YouTube, TikTok, Instagram, Facebook (Kantor Visual, 24 Des ±20.26 WITA)."
     }
   ],
   "video_asset_id": "55ebefdb1041a529692d8b83c5b247ee",
