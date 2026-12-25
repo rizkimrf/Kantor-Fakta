@@ -6,6 +6,7 @@ from kertas import *
 FOLDER, REN, KELUAR = Path(sys.argv[1]), json.loads(Path(sys.argv[2]).read_text()), Path(sys.argv[3])
 _s = importlib.util.spec_from_file_location('adegan', FOLDER / 'adegan.py'); AD = importlib.util.module_from_spec(_s); _s.loader.exec_module(AD)
 FPS, NF, SEG, CAP, MULUT = REN.get('fps', 30), REN['nf'], REN['seg'], REN['cap'], REN['mulut']
+W, H = REN.get('ukuran', [W, H]); LEBAR = W > H                 # 26 Des: video panjang 16:9 ("ukuran": [1920, 1080] di linimasa); sprite tetap memakai kanvas tegaknya sendiri
 class Konteks:
     def __init__(s, f): s.f = f; s.t = f / FPS
     def m(s, siapa):                                            # bukaan mulut tokoh, dihaluskan 3 bingkai
@@ -13,14 +14,14 @@ class Konteks:
         for d, w in ((-FPS // 30, .25), (0, .5), (FPS // 30, .25)):
             q = MULUT[min(NF - 1, max(0, s.f + d))]; a += w * (min(1, max(0, (q.get('a', 0) - .16) * 1.25)) if q['s'] == siapa else 0)
         return a
-WS = {'tamu_anak': '#FFE9A8', 'tamu_tua': '#FFD6C2', 'tamu_pria': '#CFE6F2', 'kakek': '#CFE6F2', 'buyut': '#E6E6E6', 'abang': '#E6E6E6', 'ratih': '#FFF6E2'}
+WS = {'tamu_anak': '#FFE9A8', 'tamu_tua': '#FFD6C2', 'tamu_pria': '#CFE6F2', 'kakek': '#CFE6F2', 'buyut': '#E6E6E6', 'abang': '#E6E6E6', 'ratih': '#FFF6E2', 'bapak': '#D6E8F0', 'becak': '#F3DDB3'}
 _ck = {}
 def _teks(c):                                                   # kotak teks bawah: huruf tebal krem, garis tepi gelap, tanpa latar
     k = c['a']
     if k not in _ck:
         u = 58; F = huruf('Poppins-Bold.ttf', u); kata = c['kata']; brs, cur = [], ''
         for w in kata:
-            if cur and F.getlength(cur + ' ' + w) > 716: brs.append(cur); cur = w
+            if cur and F.getlength(cur + ' ' + w) > (1320 if LEBAR else 716): brs.append(cur); cur = w
             else: cur = (cur + ' ' + w).strip()
         brs.append(cur)
         if len(brs) == 2:                                       # seimbangkan dua baris
@@ -31,11 +32,12 @@ def _teks(c):                                                   # kotak teks baw
         for i, b in enumerate(brs): d.text((W / 2, 20 + 37 + 74 * i), b, font=F, fill=WS.get(c['siapa'], WS['ratih']), anchor='mm', stroke_width=6, stroke_fill='#17100D')
         a = np.asarray(im, np.float32); al = a[:, :, 3:] / 255; dasar = sh[..., None] / 255; tot = al + dasar * (1 - al); warna_ = a[:, :, 2::-1] * al + np.array([13, 16, 23], np.float32) * dasar * (1 - al); _ck[k] = (warna_, tot, h)
     return _ck[k]
-def _label():                                                   # secarik kertas kecil: frekuensi, kota, tahun
-    if 'L' not in _ck:
-        F = huruf('Poppins-Bold.ttf', 30); tx = REN['label']; w = int(F.getlength(tx)) + 56; K = Sprite(); K.lapis(poli((70, 236), (70 + w, 230), (74 + w, 288), (66, 292)), kertas('#e2d6b8', .06, .04), by=6, bl=7, ba=.55, tepi=.5, dalam=.1); K.datar(tulis(tx, 70 + w / 2, 261, 30, putar=.4), kertas('#3a2a22'), kasar=.3); s = K.jadi((70, 260)); s['im'][:, :, :3] = np.minimum(255, s['im'][:, :, :3].astype(np.float32) * 1.35).astype(np.uint8); s['im'][:, :, :3] = np.minimum(s['im'][:, :, :3], s['im'][:, :, 3:]); _ck['L'] = s
-    return _ck['L']
-def _adegan(s, t, f): KAM.clear(); im = AD.ADEGAN[s['n']](t - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f)); return kabur(im, t - s['a'])
+def _label(tx=None):                                            # secarik kertas kecil: frekuensi, kota, tahun
+    k_ = ('L', tx)
+    if k_ not in _ck:
+        F = huruf('Poppins-Bold.ttf', 30); tx = tx or REN['label']; w = int(F.getlength(tx)) + 56; K = Sprite(); K.lapis(poli((70, 236), (70 + w, 230), (74 + w, 288), (66, 292)), kertas('#e2d6b8', .06, .04), by=6, bl=7, ba=.55, tepi=.5, dalam=.1); K.datar(tulis(tx, 70 + w / 2, 261, 30, putar=.4), kertas('#3a2a22'), kasar=.3); s = K.jadi((70, 260)); s['im'][:, :, :3] = np.minimum(255, s['im'][:, :, :3].astype(np.float32) * 1.35).astype(np.uint8); s['im'][:, :, :3] = np.minimum(s['im'][:, :, :3], s['im'][:, :, 3:]); _ck[k_] = s
+    return _ck[k_]
+def _adegan(s, t, f): KAM.clear(); im = AD.ADEGAN[s['n']](t - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f)); return im if LEBAR else kabur(im, t - s['a'])
 def _tepi(k):                                                   # garis sobekan tetap per peralihan (tinggi 2400, simpangan mendatar)
     if ('s', k) not in _ck:
         r = np.random.default_rng(90 + k); n = 2600; q = sum(a * np.interp(np.arange(n), np.arange(0, n + st, st), r.uniform(-1, 1, n // st + 2)[:len(np.arange(0, n + st, st))]) for a, st in ((46, 330), (17, 74), (6, 19), (2.2, 5))); q2 = q + 13 + 7 * np.interp(np.arange(n), np.arange(0, n + 27, 27), r.uniform(-1, 1, n // 27 + 2)[:len(np.arange(0, n + 27, 27))]); _ck[('s', k)] = (q, q2)
@@ -56,9 +58,12 @@ def bingkai(f, polos=False):
     if polos: return im
     lm = REN.get('label_mulai', 12); la = eio((t - lm) / .5) * (1 - eio((t - REN.get('label_akhir', REN['dur'] - 4.2)) / .4))
     if REN.get('label') and la > .01: tempel(im, _label(), dx=-60 * (1 - la), alpha=la)
+    for tx, a_, b_ in REN.get('labels', []):
+        la = eio((t - a_) / .5) * (1 - eio((t - b_) / .4))
+        if la > .01: tempel(im, _label(tx), dx=30 - 60 * (1 - la), dy=-150, sx=1.25, alpha=la)
     for c in CAP:
         if c['a'] <= t < c['b']:
-            w, a, h = _teks(c); al = min(1, (t - c['a']) / .10) if c['a'] >= 0 else 1; y = int(c.get('y', 1236) - h / 2); r = im[y:y + h].astype(np.float32); im[y:y + h] = np.clip(r * (1 - a * al) + w * al, 0, 255).astype(np.uint8); break
+            w, a, h = _teks(c); al = min(1, (t - c['a']) / .10) if c['a'] >= 0 else 1; y = int(c.get('y', 972 if LEBAR else 1236) - h / 2); r = im[y:y + h].astype(np.float32); im[y:y + h] = np.clip(r * (1 - a * al) + w * al, 0, 255).astype(np.uint8); break
     return im
 if __name__ == '__main__':
     KELUAR.mkdir(parents=True, exist_ok=True)

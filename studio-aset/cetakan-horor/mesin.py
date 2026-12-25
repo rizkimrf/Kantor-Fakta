@@ -246,9 +246,9 @@ for b in baris:
 
 # ---------- 4. subtitle per tokoh ----------
 WARNA = {"ratih": "#E8913A", "dodi": "#8FC4E8", "nek": "#9FD27E", "upik": "#FF6B7A", "penelepon": "#D7263D", "narator": "#EDE6D6",
-         "tamu_anak": "#F2C14E", "tamu_tua": "#C9B6E4", "tamu_pria": "#7FD1C7", "kakek": "#7FD1C7", "buyut": "#D9D9D9", "abang": "#D9D9D9"}
+         "tamu_anak": "#F2C14E", "tamu_tua": "#C9B6E4", "tamu_pria": "#7FD1C7", "kakek": "#7FD1C7", "buyut": "#D9D9D9", "abang": "#D9D9D9", "bapak": "#D9D9D9", "becak": "#7FD1C7"}
 NAMA = {"ratih": "KAK RATIH", "dodi": "DODI", "nek": "NEK IJAH", "upik": "UPIK", "penelepon": "PENELEPON", "narator": "",
-        "tamu_anak": "TAMU", "tamu_tua": "TAMU", "tamu_pria": "TAMU", "kakek": "KAKEK", "buyut": "BUYUT", "abang": "ABANG"}
+        "tamu_anak": "TAMU", "tamu_tua": "TAMU", "tamu_pria": "TAMU", "kakek": "KAKEK", "buyut": "BUYUT", "abang": "ABANG", "bapak": "", "becak": ""}
 # DNA 13 Des (format satu-kasus): tokoh tamu memakai nama dari linimasa "nama_tamu", mis. {"tamu_tua": "NENEK"};
 # "gaya_sub": "dna" = teks bawah satu baris tanpa karaoke, label nama hanya saat suara selain Ratih bicara.
 NAMA.update({k: v.upper() for k, v in LIN.get("nama_tamu", {}).items()})
@@ -672,6 +672,7 @@ if "--hitung-saja" in sys.argv:   # 14 Des: hanya hitung waktu bidikan (_kerja/l
 if KERTAS:
     if os.environ.get("KERTAS_UJI"): NF = min(NF, int(os.environ["KERTAS_UJI"]))   # hanya untuk menguji alur antrean dengan cepat
     ren = {"nf": NF, "fps": FPS, "dur": DUR, "seg": [{**s, "b": min(s["b"], DUR)} for s in seg_adegan], "cap": CAP, "mulut": mulut, "label": LIN.get("label", ""), "label_mulai": LIN.get("label_mulai", 12), "label_akhir": LIN.get("label_akhir", DUR - 4.2)}
+    if "ukuran" in LIN: ren["ukuran"] = LIN["ukuran"]; ren["labels"] = [[q["teks"], round(jangkar(q), 3), round(jangkar(q) + q.get("dur", 4), 3)] for q in LIN.get("labels", [])]   # video panjang 16:9
     (tmp / "rencana.json").write_text(json.dumps(ren)); shutil.copy(tmp / "rencana.json", FOLDER / "_kerja/rencana.json")
     fr = tmp / "f"; g_ = [sys.executable, str(R / "studio-aset/kertas/gambar.py"), str(FOLDER), str(tmp / "rencana.json")]
     if CEK: subprocess.run([*g_, str(FOLDER / "_kerja"), "--cek", *map(str, CEK)], check=True); sys.exit()

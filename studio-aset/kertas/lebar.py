@@ -19,8 +19,8 @@ def _tl(c, teks, x, y, u, putar):
 class Lebar:                                                    # sama dengan Sprite, kanvasnya lebar
     def __init__(s): s.C = np.zeros((KH, KW, 3), np.float32); s.A = np.zeros((KH, KW), np.float32)
     def _atas(s, c, a): s.C = s.C * (1 - a[..., None]) + c * a[..., None]; s.A = s.A + a * (1 - s.A)
-    def lapis(s, f, tex, by=12, bl=14, ba=.6, tepi=.35, dalam=.22, kasar=1.0, alpha=1.0):
-        m = tL(f, kasar); tex = kL(tex) if isinstance(tex, str) else tex
+    def lapis(s, f, tex, by=12, bl=14, ba=.6, tepi=.35, dalam=.22, kasar=1.0, alpha=1.0, potong=None):
+        m = tL(f, kasar); m = m if potong is None else m * potong; tex = kL(tex) if isinstance(tex, str) else tex
         if ba: M = np.float32([[1, 0, -.55 * by], [0, 1, .8 * by]]); s._atas(np.zeros(3, np.float32), cv2.GaussianBlur(cv2.warpAffine(m, M, (KW, KH)), (0, 0), max(1, bl)) * ba * (1 - m))
         t = np.broadcast_to(tex, (KH, KW, 3)).copy()
         if dalam: g = cv2.resize(cv2.GaussianBlur(cv2.resize(m, (KW // 4, KH // 4), interpolation=cv2.INTER_AREA), (0, 0), 6.5), (KW, KH)); t *= (1 - dalam * (1 - np.clip(g * 1.25, 0, 1)))[..., None]

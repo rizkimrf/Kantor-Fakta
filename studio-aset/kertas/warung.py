@@ -1,17 +1,52 @@
 """TUJUH PIRING (video panjang 1): warung Nenek di seberang Stasiun Tegal, tamu-tamu 1998, piring, bangku."""
 from lebar import *
 from pemeran import _pria
+from pagar import IB, _ibu_badan, _tangan_ib, _ibu_kepala, _pj, orang_ibu
+from tokoh import _leher, _sandal, _redup, _jalur
+import inspect, tangan as _TG
+FOTO = (.96, .92, .86)
+# ---------------------------------------------------------------- pemeran video ini. Hantu 1998 = hitam-putih seperti foto lama; Bapak basah kebiruan
 BR_ = ('badan', 'kepala', 'pki', 'pka', 'kki', 'kka', 'alis', 'm0', 'm1')
-@sprite(*['ku_' + q for q in BR_])
-def _kuli(): return _pria('ku', '#8d877b', '#645e54', pola(lurik(58, .22), '#6f6a60', '#57524a'), kertas('#7a7468'), 'jabrik', '')
-@sprite(*['sb_' + q for q in BR_])
-def _simbah(): return _pria('sb', '#a19b8f', '#736d62', pola(lurik(40, .34), '#7d776b', '#5b564c'), kertas('#8c8679'), 'putih', 'putih', True)
-@sprite(*['tx_' + q for q in BR_])
-def _tamu_b(): return _pria('tx', '#8a8478', '#625c52', pola(kawung(60), '#5b564e', '#726c61'), kertas('#4f4b44'), 'klimis', 'tipis')
-@sprite(*['tc_' + q for q in BR_])
-def _tamu_c(): return _pria('tc', '#979185', '#6b655a', pola(parang(66), '#67625a', '#7f796e'), kertas('#5a554d'), 'belah', 'tipis')
-@sprite(*['bw_' + q for q in BR_])
-def _bapak_basah(): return _pria('bw', '#a5a196', '#747067', pola(kawung(58), '#4b4d4d', '#5e605f'), kertas('#434646'), 'belah', '')
+PR = dict(ku=dict(kulit='#8d877b', gelap='#645e54', baju=('lurik', '#6f6a60', '#57524a'), kerah='#7a7468', rambut='jabrik', kumis='', celana='#4e4a43'),
+          sb=dict(kulit='#a19b8f', gelap='#736d62', baju=('lurik', '#7d776b', '#5b564c'), kerah='#8c8679', rambut='putih', kumis='putih', tua=True, celana='#5d584f'),
+          tx=dict(kulit='#8a8478', gelap='#625c52', baju=('kawung', '#5b564e', '#726c61'), kerah='#4f4b44', rambut='klimis', kumis='tipis', celana='#44413b'),
+          tc=dict(kulit='#979185', gelap='#6b655a', baju=('parang', '#67625a', '#7f796e'), kerah='#5a554d', rambut='belah', kumis='tipis', celana='#4a463f'),
+          bw=dict(kulit='#a9a8a0', gelap='#75746c', baju=('kawung', '#4a5054', '#5f676b'), kerah='#42484b', rambut='belah', kumis='', celana='#393e41'),
+          ba=dict(kulit='#b0805f', gelap='#855c44', baju=('kawung', '#3c5560', '#5e7a82'), kerah='#33474f', rambut='belah', kumis='', celana='#3a3f40'),
+          bc=dict(kulit='#8f6347', gelap='#684530', baju=('lurik', '#8a6a3c', '#5f4727'), kerah='#a08455', rambut='klimis', kumis='tipis', celana='#4a4a42'),
+          dn=dict(kulit='#b98b69', gelap='#8d654b', baju=('kawung', '#2d5650', '#4e8276'), kerah='#1f3d39', rambut='jabrik', kumis='', celana='#3b3a44'))
+for _n, _q in PR.items(): UK[_n] = dict(hip=446, bahu=(112, 68), L=(204, 196), kulit=_q['kulit'])
+def _kain(q, s=1.0): m, a, b = q['baju']; return pola({'lurik': lurik(int(34 * s), .32), 'kawung': kawung(int(54 * s)), 'parang': parang(int(58 * s))}[m], a, b)
+def _pr_muka(n): q = PR[n]; return _pria(n, q['kulit'], q['gelap'], _kain(q, 1.2), kertas(q['kerah']), q['rambut'], q['kumis'], q.get('tua', False))
+def _pr_tubuh(n):
+    q = PR[n]; b = 138; K = Sprite(); K.lapis(P(('M', X(-b), Y(78)), ('C', X(-b + 6), Y(30), X(-90), Y(16), X(-52), Y(12)), ('L', X(52), Y(12)), ('C', X(90), Y(16), X(b - 6), Y(30), X(b), Y(78)), ('C', X(b - 6), Y(220), X(b - 6), Y(340), X(b), Y(480)), ('C', X(70), Y(492), X(-70), Y(492), X(-b), Y(480)), ('C', X(-b + 6), Y(340), X(-b + 6), Y(220), X(-b), Y(78)), ('Z',)), _kain(q), by=14, bl=16); _leher(K, _redup(q['kulit'], .82), 78)
+    K.datar(G(4, (X(0), Y(90)), (X(0), Y(486))), kertas('#1d1713'), alpha=.55); K.lapis(banyak(*[E(X(0), Y(y), 6.5, 6.5) for y in (150, 230, 310, 390)]), kertas(q['kulit']), by=3, bl=3)
+    for s in (-1, 1): K.lapis(P(('M', X(s * 50), Y(2)), ('L', X(0), Y(82)), ('L', X(s * 34), Y(122)), ('L', X(s * 92), Y(30)), ('Z',)), kertas(q['kerah'], .06), by=5, bl=6)
+    o = {f'tb_{n}': K.jadi((NX, NY + 446))}; K = Sprite(); h = 446; _sandal(K, (-62, 62), h + 498, q['kulit'])
+    for s in (-1, 1): K.lapis(P(('M', X(s * 60 - 60), Y(h - 20)), ('L', X(s * 60 + 60), Y(h - 20)), ('L', X(s * 62 + 45), Y(h + 480)), ('L', X(s * 62 - 45), Y(h + 480)), ('Z',)), kertas(q['celana'], .08, .05), by=9, bl=10)
+    o[f'tk_{n}'] = K.jadi((NX, NY + h)); K = Sprite()
+    for s in (-1, 1): K.lapis(P(('M', X(s * 74 - 46), Y(h + 60)), ('L', X(s * 74 + 46), Y(h + 60)), ('L', X(s * 78 + 38), Y(h + 372)), ('L', X(s * 78 - 38), Y(h + 372)), ('Z',)), kertas(q['celana'], .08, .05), by=9, bl=10)
+    _sandal(K, (-78, 78), h + 388, q['kulit'])
+    for s in (-1, 1): K.lapis(P(('M', X(s * 62 - 66), Y(h - 34)), ('L', X(s * 62 + 66), Y(h - 34)), ('C', X(s * 72 + 74), Y(h + 40), X(s * 78 + 66), Y(h + 96), X(s * 78 + 52), Y(h + 118)), ('L', X(s * 78 - 52), Y(h + 118)), ('C', X(s * 78 - 66), Y(h + 96), X(s * 72 - 66), Y(h + 40), X(s * 62 - 66), Y(h - 34)), ('Z',)), kertas(_redup(q['celana'], 1.12), .08, .05), by=14, bl=15, ba=.7)
+    o[f'tk_{n}_duduk'] = K.jadi((NX, NY + h)); K = Sprite(); L = 400; a, b, lg = 38, 25, .62 * 400
+    K.lapis(P(('M', X(-b - 5), Y(lg - 40)), ('L', X(b + 5), Y(lg - 40)), ('C', X(b + 3), Y(L * .8), X(b), Y(L * .9), X(b - 2), Y(L + 16)), ('L', X(-b + 2), Y(L + 16)), ('C', X(-b), Y(L * .9), X(-b - 3), Y(L * .8), X(-b - 5), Y(lg - 40)), ('Z',)), kertas(q['kulit'], .06, .03), by=9, bl=10, dalam=.28)
+    e = a - (a - b - 5) * min(1, lg / L); K.lapis(P(('M', X(-a), Y(6)), ('C', X(-a), Y(-26), X(a), Y(-26), X(a), Y(6)), ('L', X(e + 3), Y(lg)), ('C', X(e * .4), Y(lg + 7), X(-e * .4), Y(lg + 7), X(-e - 3), Y(lg)), ('Z',)), _kain(q), by=9, bl=10, dalam=.28); K.lapis(P(('M', X(-e - 5), Y(lg - 13)), ('L', X(e + 5), Y(lg - 13)), ('L', X(e + 4), Y(lg + 5)), ('L', X(-e - 4), Y(lg + 5)), ('Z',)), kertas(q['kerah']), by=3, bl=4, ba=.5); o[f'tl_{n}'] = K.jadi((NX, NY)); return o
+def _daf(nm, f, isi, dasar):
+    f.kunci, f.sumber = nm, dasar; sprite(*isi)(f)
+for _n in PR:
+    _s = str(PR[_n]); _daf(f'prm_{_n}', (lambda n=_n: _pr_muka(n)), [f'{_n}_{q}' for q in BR_], _s + 'muka'); _daf(f'prt_{_n}', (lambda n=_n: _pr_tubuh(n)), [f'tb_{_n}', f'tk_{_n}', f'tk_{_n}_duduk', f'tl_{_n}'], _s + 'tubuh'); _daf(f'prg_{_n}', (lambda n=_n: __import__('tokoh')._tgn(n)), [f'tt_{_n}_bulat', f'tt_{_n}_buka'], _s + 'tangan')
+# perempuan: pb = buruh pabrik (1998), pd = pedagang pasar (1998), rd = Rara umur 31, nm = Nenek muda tidak dipakai
+IB.update(pb=dict(kulit='#a59f93', gelap='#77716a', rambut='#35322f', baju=('#75716a', '#7d7972'), bawah=('#55514a', '#5b574f'), kerah='#b3ae a2'.replace(' ', ''), mata='#e6e2d8', bibir='#6b625b'), pd=dict(kulit='#8f897d', gelap='#655f55', rambut='#6a665f', baju=('#5f5a52', '#8a8478'), bawah=('#4c4841', '#6a655b'), kerah='#969084', mata='#e6e2d8', bibir='#59514b'), rd=dict(kulit='#c08c66', gelap='#94664a', rambut='#2b2024', baju=('#9c6d2c', '#c79a4c'), bawah=('#5b3a26', '#8d6844'), kerah='#e0d0aa', mata='#efe8d6', bibir='#94483f'))
+for _n in ('pb', 'pd', 'rd'):
+    UK[_n] = dict(hip=430, bahu=(100, 66), L=(192, 186), kulit=IB[_n]['kulit']); _s = str(IB[_n])
+    _daf(f'ibb_{_n}', (lambda n=_n: _ibu_badan(n)), [f'tb_{_n}', f'tk_{_n}', f'tl_{_n}'], _s + 'b'); _daf(f'ibt_{_n}', (lambda n=_n: _tangan_ib(n)), [f'tt_{_n}_bulat', f'tt_{_n}_buka'], _s + 't'); _daf(f'ibk_{_n}', (lambda n=_n: _ibu_kepala(n)), [f'{_n}_{q}' for q in _pj(_n)], _s + 'k')
+_TG.daftar('tbw', '#a9a8a0', '#5b5a54', '#d3d0c6', 1.04, 1.04, lengan=.95); _TG.daftar('tku', '#8d877b', '#4c473f', '#b9b3a6', 1.0, 1.08); _TG.daftar('tdn', '#b98b69', '#76523c', '#dcb494', 1.0, 1.02); _TG.daftar('trd', '#c08c66', '#875d43', '#dfa694', .98, .94)
+def tokohL(im, cam, n, xy, s, t, kepala=None, **k):
+    """satu pintu untuk semua tokoh: perempuan memakai kepala Ibu, yang lain kepala pria/Nenek/Rara"""
+    if n in IB: return orang_ibu(im, cam, n, xy, s, t, kepala=kepala, **k)
+    if n in PR and k.get('kaki') == 'duduk': h = UK[n]['hip'] * s; tempel(im, S[f'tk_{n}_duduk'], dx=xy[0] - NX, dy=xy[1] + h - (NY + UK[n]['hip']), sx=s, cam=cam, p=(NX, NY + UK[n]['hip'])); k = {**k, 'kaki': None}
+    return orang(im, cam, n, xy, s, t, kepala=kepala, **k)
+# ---------------------------------------------------------------- set
 @sprite('wr_latar')
 def _latar():
     """dalam warung: dinding papan, rak botol, jendela ke jalan, pintu bertirai kain ke kamar belakang (kanan)"""
@@ -46,24 +81,3 @@ def _meja():
 @sprite('wr_lampu')
 def _lampu():
     K = Lebar(); K.lapis(G(5, (960, -160), (960, 60)), kL('#161211'), by=4, bl=4); K.lapis(poli((916, 56), (1004, 56), (1052, 118), (868, 118)), kL('#4b6a60', .07, .05), by=9, bl=10); K.lapis(E(960, 126, 30, 32), kL('#f6e6b8', .04), by=4, bl=5, tepi=.6, dalam=0); return dict(wr_lampu=K.jadi((960, -90)))
-@sprite('pr_kosong', 'pr_nasi', 'pr_suap', 'sd_', 'koin')
-def _piring():
-    o = {}; F = lambda K: (K.lapis(E(540, 960, 150, 44), kertas('#d9d6c8', .05), by=10, bl=12), K.datar(E(540, 957, 118, 31), kertas('#c3c0b1', .05)), K.datar(G(4, (430, 948), (500, 926, 590, 926, 652, 948)), kertas('#6c8b94'), alpha=.7))
-    for k in ('pr_kosong', 'pr_nasi', 'pr_suap'):
-        K = Sprite(); F(K)
-        if k != 'pr_kosong':
-            K.lapis(P(('M', 444, 956), ('C', 450, 896, 500, 866, 544, 868), *([('C', 566, 870, 574, 888, 588, 890), ('C', 612, 892, 630, 926, 636, 956)] if k == 'pr_suap' else [('C', 596, 868, 632, 908, 638, 956)]), ('C', 590, 974, 490, 974, 444, 956), ('Z',)), kertas('#f0ebdc', .08), by=6, bl=8, dalam=.12)
-            r = np.random.default_rng(3); K.datar(banyak(*[E(540 + r.uniform(-78, 78), 930 + r.uniform(-34, 24), 7, 3.4, r.uniform(-1, 1)) for _ in range(26)]), kertas('#cfc8b4'), alpha=.7); K.lapis(P(('M', 470, 950), ('C', 486, 912, 540, 916, 556, 948), ('C', 536, 966, 492, 966, 470, 950), ('Z',)), kertas('#dba646', .07), by=4, bl=5)
-        o[k] = K.jadi((540, 980))
-    K = Sprite(); K.lapis(banyak(E(540, 900, 21, 32), G(10, (540, 925), (540, 1040))), kertas('#b9bdb8', .06, .05), by=5, bl=6, tepi=.5); o['sd_'] = K.jadi((540, 1030)); K = Sprite(); K.lapis(E(540, 960, 34, 14), kertas('#b7a468', .07), by=5, bl=5, tepi=.6); K.datar(E(540, 958, 24, 8), kertas('#8f7f4c')); o['koin'] = K.jadi((540, 960)); return o
-
-def meja_makan(im, cam, t, tamu, henti=0.0, piring=7):
-    """tamu = daftar (tokoh, x, menunduk 0..1, makan 0..1); badannya di belakang meja"""
-    tempel(im, S['wr_lampu'], rot=.014 * halus(t, .8), cam=cam)
-    for i, (n, x, td, mk) in enumerate(tamu):
-        nd = math.sin(t * 3.1 + i * 1.9) * mk * (1 - henti); pria(im, cam, n, (x, 636 + 16 * td + 5 * nd), .41, t + i * 1.7, lirik=(0, 14 * td), sipit=.55 + .85 * td, m=max(0, .55 * nd), rot=.05 * math.sin(i * 2.2) * td)
-    tempel(im, S['wr_meja'], cam=cam)
-    for i, (n, x, td, mk) in enumerate(tamu):
-        tempel(im, S['pr_nasi' if mk else 'pr_suap'], dx=x + 8 - 540, dy=796 - 980, sx=.58, cam=cam)
-        if mk: v = .5 + .5 * math.sin(t * 3.1 + i * 1.9) * (1 - henti); tempel(im, S['sd_'], dx=x + 48 - 540, dy=campur(770, 716, v) - 1030, sx=.62, rot=-.5 - .35 * v, cam=cam)
-    return im
