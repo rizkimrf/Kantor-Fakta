@@ -1,4 +1,17 @@
 PUTUSAN: PASS
+Sidik video: e22f00b2494d
+
+Dimas, 26 Des 2026. Cerita 9 "Boros", putaran ke-5, terbatas pada tambalan detik 5,2-5,6 (disalin Ken dari laporan Dimas; sidik dihitung Ken dengan rumus baru atas permintaan Dimas).
+- Siku, lengan, tangan, tang 5,17-8,9: BERES. Siku selalu menekuk ke bawah; sambungan 334 ke 335 mulus.
+- Tanda "lihat dulu" 30,78 (tuas sakelar) dan 50,50 (tirai panggung mulai menutup): gerak yang dimaksud, bukan cacat.
+- Semua 3.114 bingkai video cocok dengan gambarnya. WAJIB pada video: tidak ada.
+- SARAN cerita berikutnya: tuas sakelar turun 2-3 bingkai bersama jari; tirai masuk dari balik bingkai jendela.
+- Catatan Ken: sesudah PASS, final.mp4 dirakit ulang dari gambar yang sama dengan maxrate 8000k (saran 1 Dimas); gambarnya tidak berubah dan cek_bingkai dijalankan lagi.
+- Risiko iklan (korban anak) di bawah tetap berlaku; keputusan Bos.
+
+---
+# Riwayat putaran ke-4 (versi lama)
+Putusan waktu itu: PASS
 Sidik video: 427f61b1942b
 
 Dimas, 25 Des 2026. Cerita 9 "Boros", putaran ke-4. Sidik saya hitung sendiri. PASS hanya berlaku untuk sidik ini dan hanya untuk mutu gambar; soal iklan lihat di bawah.

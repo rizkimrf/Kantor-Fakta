@@ -41,6 +41,14 @@ Bukti: `laporan/2026-12-24/dna-akun.md` (16 akun, 25 naskah). Bos: "saya tidak i
 **Tidak menyalin.** Sebelum rekam, naskah dicek terhadap `data/akun` (tidak ada 5 kata berurutan yang sama) dan ujung cerita tidak sama dengan video pesaing.
 Contoh: `laporan/2026-12-24/kerja/v5/{k06,k05,k07}/naskah_suara.txt`. Nilai 72 jam: rata-rata ditonton 70%, detik 5→10 80%, tetap menonton 57%. Dua dari tiga video lewat 5.000 = lanjut; kalau tidak, yang diganti CERITANYA, bukan gambarnya.
 
+## RENDER HANYA DI LAPTOP BOS (Bos 26 Des 00.50 — mengalahkan semua aturan "render penuh" di bawah dan di skill lain)
+- Kantor cloud hanya membuat pra-konten. `mesin.py <folder>` tanpa `--cek`/`--audio-saja` DILARANG di cloud.
+- Urutan: naskah lulus → suara (izin kredit per rekaman) → `linimasa.json` + `adegan.py` → `python scripts/pra_konten.py <folder> --animatik x.mp4` → Ken melihat semua lembar `/tmp/pra/...` → Dimas memeriksa → `bungkus_cerita.py` → zip + animatik ke Bos.
+- Laptop: ANTREAN.bat merender lalu `cek_bingkai.py` membaca semua gambar dan bingkai; yang rusak digambar ulang sendiri satu kali; yang tetap salah masuk `MESIN\gagal`, bukan HASIL. CEK.bat mengulang pemeriksaan kapan saja.
+- "LIHAT DULU" dari laptop = ada bagian gambar yang melompat dalam satu bingkai. Ken menilai dari `... periksa.jpg`; bila cacat, kirim paket perbaikan (`cari_perbaikan.py`) supaya laptop hanya menggambar ulang detik itu.
+- Lengan: siku berbalik arah saat target tangan melewati tinggi bahu dari bawah ke atas (Cerita 9 detik 5,38; Cerita 10 putaran 1). Mulai gerakan dari sisi yang sama dengan akhirnya, atau potong adegan di antaranya. Cek dengan `_jalur` di sepanjang gerakan sebelum menggambar.
+- Video uji di cloud memakai pengaturan video yang sama dengan mesin (mesin kertas: medium, crf 22, `maxrate` dari `linimasa.json`, biasanya 8000k).
+
 ## UJI CERITA 8–10 — SATU KATA YANG KEMBALI (Bos 25 Des 01.32: "jika ada langsung perbaiki untuk tahap cerita 8 dan 9 nya")
 Bukti: `laporan/2026-12-25/riset-akun-selalu-ramai.md` (116 akun, 15 negara) dan peta niche 1.089 kanal (dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx, `data/peta_niche.csv`). **Gambar, pemeran, dan suara tetap terkunci (§DNA TERKUNCI).** Yang diuji hanya bentuk ceritanya, di Cerita 8, 9, 10; Cerita 5–7 tetap bentuk lama.
 1. **Kalimat 1 = kejadian rumah biasa + kebalikannya** ("Gelas Rara kosong lagi. Padahal Rara nggak minum."). Akibat dan sebab yang bertabrakan, diucapkan tokoh, ≤ 5 dtk.

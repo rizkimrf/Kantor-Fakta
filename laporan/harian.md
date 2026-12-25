@@ -642,3 +642,8 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 1. Format A: buka dengan aksi penonton + "kok tahu?" seperti Pintu (81,3% vs median A 53,2%).
 2. Penutup: sebut episode berikutnya secara konkret (janji seri) — targetkan subs/1.000 ≥ 1,4.
 3. Sampul/caption TikTok: tampilkan masalah rumah yang mau dikirim ke keluarga (Sabun 10,1 share/1.000 vs median 2,7).
+
+## 26 Des 2026 02.15 — aturan produksi baru
+- Bos 00.50: render penuh hanya di laptop. Pra-konten lewat `scripts/pra_konten.py`; laptop memeriksa semua gambar dan bingkai lewat `scripts/cek_bingkai.py` dan CEK.bat.
+- Pemeriksa baru menemukan siku Kakek berbalik di Cerita 9 detik 5,38. Diperbaiki, Dimas PASS, paket perbaikan diuji di tiruan laptop: 26 gambar digambar ulang, 7 menit 22 detik, semua lulus.
+- Cerita 11 dan 12: naskah selesai, rekaman menunggu izin Bos.
