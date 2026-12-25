@@ -1,3 +1,34 @@
+# Evaluasi harian — Jum 25 Des 2026, 18.30 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` (10.22 UTC) · `tarik_akar.py` (Analytics telat ±2 hari: K04 & K06 belum masuk) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P3**) · Supermetrics (TikTok, Reels publik).
+**Malam ini (unggah manual Bos):** Cerita 7 Cermin 19.30, lalu Cerita 5 Dipanggil Sekali 21.00. Saat dicek 18.22–18.26 keduanya belum tayang (jamnya memang belum tiba). Cerita 7: berkas di Kantor = yang dilulusi Dimas (SHA `986ab2c4`), tanpa QC ulang. Cerita 5: berkasnya hanya di laptop Bos; review Ken dan pemeriksaan otomatis LULUS, tetapi **catatan QC Dimas dan persetujuan versi kertas tidak ada di repo**, jadi tahapnya tetap `produksi`.
+
+## Kasus tamat — Gerbang Pasar
+| Umur | Kasus | YT views | YT tetap menonton* | YT % ditonton | YT subs/1.000 | IG views / komentar | TikTok views / komentar / rata tonton | Komentar gabungan/1.000 |
+|---|---|---|---|---|---|---|---|---|
+| 118,7 jam | P1 Jangan Bersiul | 1.439 (+3) | 52,1% | 46,7% | 3,5 (5) | 2.420 / 0 | 170 / 2 / 22,8 dtk (32%) | 1,0 |
+| 96 jam | P2 Bel Kamar 7 | 1.297 (+10) | 45,0% | 51,1% | 0,8 (1) | 1.844 / 0 | 451 / 0 / 10,7 dtk (15%) | 0 |
+| 71 jam | P3 Menyapu | 1.412 (+15) | **49,0%** | 47,7% | 0 | 1.872 / 0 | 286 / 0 / 12,3 dtk (17%) | 0 |
+| 47,5 jam | **K04 Jemuran** | 1.379 (+21) | Studio 25 Des 01.06: 55,9% | UNKNOWN | UNKNOWN | 6.965 / 5 | belum diunggah | 0,6 |
+| 22 jam | **K06 Potong Kuku** (kertas) | **4.241** | Studio di ±4,7 jam: 50,2% | UNKNOWN | UNKNOWN | 2.107 / 0 | **2.938 / 7 / 35,4 dtk (44%)** | 0,8 |
+
+*engagedViews ÷ views; K04 & K06 dari layar Studio. Instagram rata-rata ditonton: UNKNOWN untuk semua.
+- **K04: GAGAL** (48 jam). Komentar 0,6/1.000, syarat 5; tetap menonton 55,9%, syarat 65%. Angka Instagram 6.965 kemungkinan termasuk tayangan Facebook (petak profil 25 Des: 1.597); dengan angka petak pun komentarnya hanya 1,7/1.000.
+- **P3: tetap GAGAL**, kini juga di tetap menonton (49,0%). P1 & P2 tetap GAGAL.
+- **K06: belum dinilai** (Sab 26 Des 20.30). TikTok naik 607 → 2.938 dalam ±17 jam, 6,5× rekor horor sebelumnya (P2 451), 15 dibagikan. YouTube 4.241 = ±3× kasus lain, tetapi hanya +139 sejak 01.06. Baru satu video, jadi penyebabnya belum bisa disimpulkan.
+
+## ATURAN TERKUNCI — bukti ketiga
+Kalimat perkenalan "Malam ini [nama] … di [kota]": P3 turun 6,2 poin (7,2 dtk) dan 7,8 poin (9,4 dtk) di kalimat itu; sisa detik 10 = 64%. Sama dengan P1 dan P2. Tidak ada aturan baru; detik 0–12 tetap hanya kejadian aneh.
+
+## Serial lama & akun
+- YT: II 5/9 1.192, 36,8% | II 4/9 1.347, 38,2% | II 3/9 1.303, 37,0% | II 2/9 1.219, 44,2%.
+- Subscriber YouTube **112 (+2)** · TikTok 793 (+2) · Facebook 60 (+0) · Instagram 23 (dibaca 01.06).
+- Pantangan daerah dari penonton: belum ada. Tiga komentar TikTok K06 yang terbaca hanya "1", "2", "3"; 5 komentar Instagram K04 tidak terbaca. Komentar YouTube K06 masih 0, jadi komentar tersemat belum terpasang.
+
+## Untuk sesi berikutnya
+1. Sab 26 Des: nilai K06 di 48 jam (20.30, jadi angkanya dibaca sesi Min 27), dan catat Cerita 7 & 5 di ±24 jam.
+2. **Ruang simpan Kantor Visual hampir penuh: 1.039,7 dari 1.073,7 MB (sisa ±34 MB, cukup 1 video).** Jangan mengunggah video baru ke sana sebelum Bos mengizinkan penghapusan video lama.
+3. Cerita 8 & 9: jangan direkam atau dirender ulang.
+
 > **Ken, 25 Des 11.35 — untuk sesi 18.17:** Cerita 8 & 9 sudah dirakit dan paket laptopnya dikirim ke Bos (chat). JANGAN merekam, merender, atau mengubah keduanya. Malam ini yang tayang Cerita 7 (19.30) dan Cerita 5 (21.00).
 
 > **Ken, 25 Des 04.35 — untuk sesi 09.47 dan 18.17 hari ini. Baca ini dulu.**
