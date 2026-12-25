@@ -8,7 +8,7 @@ def _retak(*jalur): return banyak(*[G(w, *t) for w, *t in jalur])
 _BYN = ('belakang', 'kepala', 'pki', 'pka', 'kki', 'kka', 'm0', 'm1')
 def _wajah_buyut(pre, kl, gl, rb, cekung, mt, retak):
     """poros dagu (540,1015); tua, pipi cekung, rambut putih terurai, retakan menyebar dari bibir (retak=True)"""
-    o = {}; r = np.random.default_rng(5)
+    o = {}; r = np.random.default_rng(5); hd, kp, br, bg, kr = ('#8c644e', '#8a6350', '#7a4a40', '#4d2a26', '#5e4234') if pre == 'bh' else ('#7f796e', '#79736a', '#4a443c', '#231f1b', '#575146')      # 25 Des (temuan Dimas): hidung, kelopak, bibir, celah bibir, keriput; yang masih hidup ikut warna kulitnya, bukan abu-abu
     K = Sprite(); K.lapis(P(('M', 540, 470), ('C', 360, 466, 300, 600, 312, 780), ('C', 320, 930, 262, 1060, 286, 1240), ('L', 316, 1196), ('L', 338, 1270), ('L', 372, 1192), ('L', 408, 1262), ('L', 446, 1180), ('L', 634, 1180), ('L', 670, 1258), ('L', 706, 1196), ('L', 742, 1274), ('L', 766, 1198), ('L', 796, 1236), ('C', 818, 1060, 760, 930, 768, 780), ('C', 780, 600, 720, 466, 540, 470), ('Z',)), kertas(rb, .10, .17, True), by=12, bl=14)
     gh = '#a0967f' if pre == 'bh' else '#807b70'               # 25 Des (temuan Dimas): helai rambut & belahan, supaya tidak terbaca kerudung atau mukena
     for s in (-1, 1):
@@ -17,9 +17,9 @@ def _wajah_buyut(pre, kl, gl, rb, cekung, mt, retak):
     K.lapis(P(('M', 384, 736), ('C', 376, 600, 448, 548, 540, 548), ('C', 632, 548, 704, 600, 696, 736), ('C', 700, 792, 664, 836, 660, 890), ('C', 652, 956, 598, 1016, 540, 1018), ('C', 482, 1016, 428, 956, 420, 890), ('C', 416, 836, 380, 792, 384, 736), ('Z',)), kertas(kl, .07, .04), by=14, bl=16, dalam=.40)
     for s in (-1, 1): K.datar(E(540 + s * 104, 884, 34, 58, s * .25), kertas(gl), kasar=3, alpha=.38)                                                                                     # pipi cekung
     for cx in (462, 618): K.datar(E(cx, 776, 70, 60), kertas(cekung, .05), kasar=1.6, alpha=.85 if retak else .55); K.lapis(E(cx, 774, 47, 44), kertas(mt, .035), by=5, bl=5, ba=.6, tepi=.25, dalam=.3, kasar=.7)
-    for y, l in ((612, 130), (640, 156), (668, 140)): K.datar(G(4.5, (540 - l / 2, y + 7), (540 - l / 4, y - 6, 540 + l / 4, y - 6, 540 + l / 2, y + 7)), kertas('#575146'), alpha=.85)
-    for s in (-1, 1): K.datar(banyak(*[G(4, (540 + s * 126, 770 + d), (540 + s * 140, 764 + d * 1.6), (540 + s * 150, 758 + d * 2.4)) for d in (-14, 0, 14)]), kertas('#575146'), alpha=.8); K.datar(G(5.5, (540 + s * 42, 866), (540 + s * 72, 892, 540 + s * 78, 930, 540 + s * 62, 968)), kertas('#575146'), alpha=.85)
-    K.lapis(P(('M', 532, 780), ('C', 524, 834, 502, 852, 512, 872), ('C', 526, 884, 554, 884, 568, 872), ('C', 578, 852, 556, 834, 548, 780), ('Z',)), kertas('#7f796e'), by=5, bl=6, ba=.55, dalam=.12)
+    for y, l in ((612, 130), (640, 156), (668, 140)): K.datar(G(4.5, (540 - l / 2, y + 7), (540 - l / 4, y - 6, 540 + l / 4, y - 6, 540 + l / 2, y + 7)), kertas(kr), alpha=.85)
+    for s in (-1, 1): K.datar(banyak(*[G(4, (540 + s * 126, 770 + d), (540 + s * 140, 764 + d * 1.6), (540 + s * 150, 758 + d * 2.4)) for d in (-14, 0, 14)]), kertas(kr), alpha=.8); K.datar(G(5.5, (540 + s * 42, 866), (540 + s * 72, 892, 540 + s * 78, 930, 540 + s * 62, 968)), kertas(kr), alpha=.85)
+    K.lapis(P(('M', 532, 780), ('C', 524, 834, 502, 852, 512, 872), ('C', 526, 884, 554, 884, 568, 872), ('C', 578, 852, 556, 834, 548, 780), ('Z',)), kertas(hd), by=5, bl=6, ba=.55, dalam=.12)
     if retak: K.datar(_retak((5.5, (500, 930), (470, 916), (452, 884), (424, 872)), (4, (470, 916), (446, 930), (436, 958)), (3.5, (452, 884), (462, 856)), (5.5, (582, 928), (612, 910), (626, 876), (652, 866)), (4, (612, 910), (636, 924), (640, 952)), (3.5, (626, 876), (616, 850)),
                    (5, (520, 972), (506, 992), (512, 1012)), (4, (562, 974), (578, 990), (572, 1010)), (3.5, (506, 992), (478, 996)), (3.5, (578, 990), (604, 986)), (4, (540, 548), (552, 580), (534, 606)), (3.2, (552, 580), (580, 592)), (3.6, (400, 700), (424, 716), (420, 742)), (3.6, (682, 690), (660, 704), (664, 734))), kertas(RETAK), kasar=1.3, alpha=.92)
     K.lapis(P(('M', 540, 520), ('C', 476, 540, 420, 590, 398, 700), ('C', 384, 780, 372, 860, 342, 960), ('C', 322, 900, 330, 820, 332, 740), ('C', 330, 566, 420, 462, 540, 462), ('C', 660, 462, 750, 566, 748, 740), ('C', 750, 820, 758, 900, 738, 960), ('C', 708, 860, 696, 780, 682, 700), ('C', 660, 590, 604, 540, 540, 520), ('Z',)), kertas(rb, .10, .17, True), by=10, bl=11)
@@ -31,9 +31,9 @@ def _wajah_buyut(pre, kl, gl, rb, cekung, mt, retak):
     for a in ((398, 690, 384, 800, 402, 900, 388, 1000), (684, 700, 700, 800, 676, 890, 694, 980)): K.lapis(G(6, a[:2], a[2:]), kertas(rb), by=3, bl=4, ba=.5, tepi=.1, dalam=0)
     o['by_kepala'] = K.jadi((540, 1015))
     for k, cx in (('by_pki', 462), ('by_pka', 618)): K = Sprite(); K.datar(E(cx, 776, 10.5, 10.5), kertas('#141210', .03), kasar=.4); o[k] = K.jadi((cx, 776))
-    for k, cx in (('by_kki', 462), ('by_kka', 618)): K = Sprite(); K.lapis(P(('M', cx - 54, 720), ('L', cx + 54, 720), ('L', cx + 50, 758), ('C', cx + 24, 772, cx - 24, 772, cx - 50, 758), ('Z',)), kertas('#79736a', .07), by=5, bl=6, ba=.55); o[k] = K.jadi((cx, 720))
-    K = Sprite(); K.lapis(P(('M', 488, 944), ('C', 510, 930, 530, 934, 540, 940), ('C', 550, 934, 570, 930, 592, 944), ('C', 572, 962, 508, 962, 488, 944), ('Z',)), kertas('#4a443c', .08), by=2, bl=3, ba=.4, tepi=.15, dalam=0); K.datar(banyak(G(4, (490, 945), (520, 950, 560, 950, 590, 945)), G(3, (516, 949), (511, 964)), G(2.6, (547, 950), (551, 963), (546, 976)), G(2.4, (573, 947), (580, 957)), G(2.4, (531, 944), (527, 933))), kertas('#231f1b')); o['by_m0'] = K.jadi((540, 944))
-    K = Sprite(); K.lapis(E(540, 946, 58, 40), kertas('#4a443c', .08), by=3, bl=4, ba=.5, tepi=.25, dalam=0); K.datar(E(540, 948, 45, 29), kertas('#17120f')); K.datar(banyak(*[G(3.4, (540 + 52 * math.cos(a), 946 + 35 * math.sin(a)), (540 + 64 * math.cos(a), 946 + 46 * math.sin(a))) for a in (.62, 2.05, 2.38, 4.45)]), kertas('#231f1b')); o['by_m1'] = K.jadi((540, 946)); return {pre + k[2:]: v for k, v in o.items()}
+    for k, cx in (('by_kki', 462), ('by_kka', 618)): K = Sprite(); K.lapis(P(('M', cx - 54, 720), ('L', cx + 54, 720), ('L', cx + 50, 758), ('C', cx + 24, 772, cx - 24, 772, cx - 50, 758), ('Z',)), kertas(kp, .07), by=5, bl=6, ba=.55); o[k] = K.jadi((cx, 720))
+    K = Sprite(); K.lapis(P(('M', 488, 944), ('C', 510, 930, 530, 934, 540, 940), ('C', 550, 934, 570, 930, 592, 944), ('C', 572, 962, 508, 962, 488, 944), ('Z',)), kertas(br, .08), by=2, bl=3, ba=.4, tepi=.15, dalam=0); K.datar(banyak(G(4, (490, 945), (520, 950, 560, 950, 590, 945)), G(3, (516, 949), (511, 964)), G(2.6, (547, 950), (551, 963), (546, 976)), G(2.4, (573, 947), (580, 957)), G(2.4, (531, 944), (527, 933))), kertas(bg)); o['by_m0'] = K.jadi((540, 944))
+    K = Sprite(); K.lapis(E(540, 946, 58, 40), kertas(br, .08), by=3, bl=4, ba=.5, tepi=.25, dalam=0); K.datar(E(540, 948, 45, 29), kertas('#17120f')); K.datar(banyak(*[G(3.4, (540 + 52 * math.cos(a), 946 + 35 * math.sin(a)), (540 + 64 * math.cos(a), 946 + 46 * math.sin(a))) for a in (.62, 2.05, 2.38, 4.45)]), kertas(bg)); o['by_m1'] = K.jadi((540, 946)); return {pre + k[2:]: v for k, v in o.items()}
 @sprite(*['by_' + q for q in _BYN])
 def _buyut(): return _wajah_buyut('by', '#8f897e', '#5d574d', '#8b877e', '#2f2a24', '#d9d5c9', True)
 @sprite(*['bz_' + q for q in _BYN])
@@ -51,7 +51,7 @@ def buyut(im, cam, xy, s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.55, belakang
         if alpha > .003: lp = im.copy(); buyut(lp, cam, xy, s, t, lirik, m, rot, sipit, belakang, 1.0, mulut, rupa_, retak, senyum, badan); cv2.addWeighted(lp, alpha, im, 1 - alpha, 0, dst=im)
         return
     c = di(cam, (540, 1015), xy, s); r = rot + .010 * halus(t, .9, 4); k = dict(rot=r, cam=c, p=(540, 1015), alpha=alpha); f = dict(cam=c, alpha=alpha); n = rupa_
-    if belakang: tempel(im, S[n + '_belakang'], **{**k, 'rot': r * .8})
+    if belakang: tempel(im, S['by_rambut_penuh' if belakang == 'belah' else n + '_belakang'], **{**k, 'rot': r * .8})          # 'belah' = terbelah kiri dan kanan, leher terlihat
     if badan: tempel(im, S[('bh' if n == 'bh' else 'by') + '_badan'], sx=1, sy=1 + .005 * math.sin(t * 1.7), cam=c, alpha=alpha)
     if n == 'by' and retak < 1: tempel(im, S['bz_kepala'], **k)
     if n != 'by' or retak > 0: tempel(im, S[n + '_kepala'], **{**k, 'alpha': alpha * (retak if n == 'by' else 1)})

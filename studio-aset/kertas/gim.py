@@ -85,9 +85,11 @@ def _muka_buyut():
     c0 = (1, 540, 960, 540, 960); r = gabung([(S['by_kepala'], dict(cam=c0)), (S['by_pki'], dict(cam=c0, dy=4)), (S['by_pka'], dict(cam=c0, dy=4)), (S['by_kki'], dict(cam=c0, sy=.30)), (S['by_kka'], dict(cam=c0, sy=.30)), (S['by_m0'], dict(cam=c0))], (540, 1015)); return dict(by_muka=r)
 @sprite('by_rambut_penuh')
 def _rambut_penuh():
-    """rambut Buyut saat kepalanya menghadap depan tetapi badannya membelakangi: ujungnya bergerigi selebar rambut dan helainya turun juga di bawah dagu (di gambar lain bagian itu tertutup badan)"""
-    K = Sprite(); K.lapis(P(('M', 540, 470), ('C', 360, 466, 300, 600, 312, 780), ('C', 320, 930, 262, 1060, 286, 1240), *[('L', x, y) for x, y in ((314, 1206), (340, 1300), (378, 1214), (416, 1336), (456, 1220), (496, 1352), (538, 1224), (580, 1346), (620, 1216), (660, 1330), (698, 1210), (734, 1294), (766, 1202), (796, 1238))], ('C', 818, 1060, 760, 930, 768, 780), ('C', 780, 600, 720, 466, 540, 470), ('Z',)), kertas('#d9d5c9', .10, .17, True), by=12, bl=14)
-    for i, x in enumerate(range(314, 780, 21)): t = (x - 540) / 240; K.datar(G((3.6, 2.4, 3.0)[i % 3], (540 + 214 * t, 700 + 250 * (1 - abs(t))), (540 + 226 * t, 940, x, 1080, x + 5 * t, 1196 + (i * 53) % 96)), kertas('#5f5b53' if i % 3 == 0 else '#807b70'), alpha=.85)
+    """rambut Buyut saat kepalanya menghadap depan tetapi badannya membelakangi: terbelah, jatuh di KIRI dan KANAN wajah sampai ujungnya yang bergerigi. Di bawah dagu kosong, jadi leher dan punggung bajunya terlihat (25 Des, temuan Dimas: rambut yang menutup leher terbaca janggut)"""
+    K = Sprite(); K.lapis(P(('M', 540, 470), ('C', 360, 466, 300, 600, 312, 780), ('C', 320, 930, 262, 1060, 286, 1240), *[('L', x, y) for x, y in ((312, 1206), (336, 1300), (366, 1214), (394, 1326), (420, 1220), (440, 1284))], ('C', 446, 1190, 474, 1130, 472, 1060), ('C', 470, 1010, 452, 970, 440, 930), ('L', 640, 930), ('C', 628, 970, 610, 1010, 608, 1060), ('C', 606, 1130, 634, 1190, 642, 1276),
+        *[('L', x, y) for x, y in ((662, 1216), (690, 1330), (716, 1210), (742, 1294), (768, 1202), (796, 1238))], ('C', 818, 1060, 760, 930, 768, 780), ('C', 780, 600, 720, 466, 540, 470), ('Z',)), kertas('#d9d5c9', .10, .17, True), by=12, bl=14)
+    for s_ in (-1, 1):
+        for i in range(8): v = i / 7; K.datar(G((3.6, 2.4, 3.0)[i % 3], (540 + s_ * (132 + 84 * v), 760 + 60 * v), (540 + s_ * (112 + 120 * v), 940, 540 + s_ * (96 + 146 * v), 1080, 540 + s_ * (118 + 128 * v), 1184 + (i * 53) % 74)), kertas('#5f5b53' if i % 3 == 0 else '#807b70'), alpha=.85)
     return dict(by_rambut_penuh=K.jadi((540, 1015)))
 @sprite('by_depan')
 def _depan_buyut(): z = di((1, 540, 960, 540, 960), (540, 1015), (540, 1062), .98); return dict(by_depan=gabung([(S['by_rambut_penuh'], dict(cam=z)), (S['by_muka'], dict(cam=z))], (540, 1080)))
@@ -96,7 +98,7 @@ def _sisi(n):
     """gambar sprite di kanvas penuh + tengah dan setengah lebar kepala di tiap baris"""
     if n not in _kp:
         sp = S[n]; k = np.zeros((H, W, 4), np.uint8); h, w = sp['im'].shape[:2]; k[sp['y']:sp['y'] + h, sp['x']:sp['x'] + w] = sp['im']; i = k[:, :, 3] > 150; ada = i.any(1); kr = np.where(ada, i.argmax(1), 0).astype(np.float32); kn = np.where(ada, W - 1 - i[:, ::-1].argmax(1), 0).astype(np.float32)
-        kr[ada] = cv2.blur(kr[ada][:, None], (1, 9))[:, 0]; kn[ada] = cv2.blur(kn[ada][:, None], (1, 9))[:, 0]; _kp[n] = (k, (kr + kn) / 2, (kn - kr) / 2, ada)
+        kr[ada] = cv2.blur(kr[ada][:, None], (1, 9))[:, 0]; kn[ada] = cv2.blur(kn[ada][:, None], (1, 9))[:, 0]; lb = kn - kr; j = np.where(ada & (lb >= .985 * lb.max()))[0][-1] - 6; kr[j:], kn[j:] = kr[j], kn[j]; _kp[n] = (k, (kr + kn) / 2, (kn - kr) / 2, ada)
     return _kp[n]
 def _kepala_putar(b, q):
     """25 Des (temuan Dimas: kepala menyempit seperti kertas dibalik): kepala dianggap bulat. q 0 = belakang, 1 = depan; rambut belakang bergeser ke kiri dan wajahnya datang dari sisi kanan"""
@@ -159,7 +161,7 @@ def pegang_gelas(im, cam, tg, xy, s=1.0, isi=0.0, t=0, rot=0.0, cermin=1, ukur=.
     """tangan menggenggam gelas: jari di belakang kaca (terlihat menembus), ibu jari di depan. xy = tengah dasar gelas (dunia), rot = arah lengan (0 = lengan datang dari bawah)"""
     a = .52 * cermin + rot; wx, wy = xy[0] - cermin * 150 * s * math.cos(rot) + 0 * s, xy[1] - 30 * s + 60 * s * math.sin(rot) * cermin; kw = dict(rot=a, sebar=.25, tekuk=[.16, .14, .18, .30, .10], t=t, cermin=cermin, gerak=.25, potong=potong)
     if tg == 'tr': tempel(im, S['pergelangan_r'], dx=wx - 540, dy=wy - 960, sx=ukur * s, cam=cam); kw['potong'] = 1206   # pergelangan yang menekuk: sendinya bulat, bukan ujung lengan terpotong lurus
-    TG.tangan(im, cam, tg, (wx, wy), ukur * s, jari=(0, 1, 2, 3), **kw); gelas(im, cam, xy, s, isi, t); TG.tangan(im, cam, tg, (wx, wy), ukur * s, jari=(4,), telapak=False, pudar=True, **{**kw, 'rot': a + .16 * cermin})
+    TG.tangan(im, cam, tg, (wx, wy), ukur * s, jari=(0, 1, 2, 3), **kw); lengan_ and lengan_(); gelas(im, cam, xy, s, isi, t); TG.tangan(im, cam, tg, (wx, wy), ukur * s, jari=(4,), telapak=False, pudar=True, **{**kw, 'rot': a + .16 * cermin})
 @sprite('lengan_by', 'lengan_bh')
 def _lengan_buyut():
     """lengan kebaya lurik Buyut untuk tangan bidikan dekat (dipakai lengan()): by = hantu, bh = masih hidup"""

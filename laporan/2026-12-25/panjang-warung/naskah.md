@@ -55,7 +55,7 @@ RATIH: [softly] Nenek hafal semua yang makan di warungnya. Siapa yang nggak doya
 
 *sandal diseret, berhenti di pintu*
 
-TAMU TUA: [tired] Bu... nasinya masih ada?
+TUKANG BECAK: [tired] Bu... nasinya masih ada?
 
 NENEK: [flat] Habis.
 
@@ -220,7 +220,7 @@ RATIH: [softly] Besok malamnya, Nenek yang masak. Dua piring, dua kertas. "Masih
 
 RATIH: [low voice] Tinggal satu.
 
-*lampu padam · langkah basah*
+*lampu padam · hening · hantaman · langkah basah*
 
 RATIH: [low voice] Piring terakhir dilewati begitu saja. Langkahnya berhenti di pintu kamar Rara. Nenek sudah berdiri di sana.
 

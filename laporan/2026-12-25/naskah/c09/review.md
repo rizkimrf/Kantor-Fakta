@@ -9,3 +9,8 @@ Versi 1 terkirim sebelum diperiksa Dimas, belum dirender Bos. Naskah, suara toko
 7. Teks "Dik... gelap." tidak menimpa bohlam putih.
 Catatan iklan: korban di cerita ini anak-anak (diceritakan, tidak diperlihatkan). `panduan/kebijakan-monetisasi.md` baris 18: bisa kena iklan terbatas setelah channel dimonetisasi. Keputusan di Bos.
 Dilihat mata: 1 gambar per 1,15 detik + gerakan cepat, lebar 384-480 px.
+
+## Versi 4 (25 Des 14.0x-14.2x, sesudah REVISI ketiga Dimas; suara dan panjang tidak berubah)
+- Abang kecil di sumur punya lengan dan kepalan; embernya dipegang tangan kanan; leher menyambung ke rambut (25,4-28,1).
+- Sumur di jendela bertiang (8,9-15,8); empat jendela rumah menyala sebelum potongan dekat (36,5-37,1).
+- Catatan untuk cerita berikutnya: sakelar jangan di bawah tombol kanan aplikasi; warna teks Ratih dan Abang dibedakan.

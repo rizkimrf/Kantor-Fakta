@@ -21,10 +21,10 @@ def potong(u, T, p, M):
 # 3. malam pertama di sumur, malam kedua di jendela
 def dua_malam(u, T, p, M):
     k = p['kedua']; cam, n = bidik(u, T, (0, (1.05, 540, 900), (1.16, 548, 880)), (k - .12, (1.18, 520, 960), (1.34, 480, 1010)), batas=BR); q = np.zeros((H, W, 3), np.uint8); z = di(cam, (540, 960), (540, 820), .62) if n == 0 else cam; tempel(q, S['luar'], cam=cam); q = (q * (1.0 if n == 0 else .72)).astype(np.uint8)
-    tempel(q, S['sm_dalam'], cam=di(cam, (540, 1440), (724, 1150), .36)); tempel(q, S['sm_depan'], cam=di(cam, (540, 1440), (724, 1150), .36))   # sumurnya tetap ada di malam kedua, gelap
+    tempel(q, S['sm_tiang'], cam=di(cam, (540, 1440), (724, 1220), .30)); tempel(q, S['sm_dalam'], cam=di(cam, (540, 1440), (724, 1220), .30)); tempel(q, S['sm_depan'], cam=di(cam, (540, 1440), (724, 1220), .30))   # sumurnya tetap ada di malam kedua, gelap
     if n: q = (q * .80).astype(np.uint8); w = eio((u - k) / .9); ab = (campur(300, 372, w), 1110); lp = q.copy(); abang(lp, cam, ab, .84, u, m=0); abang_bohlam(lp, cam, ab, .84, u, (0, 214)); q = cv2.addWeighted(lp, .40 + .50 * w, q, .60 - .50 * w, 0)
-    tempel(q, S['jendela_dalam'], cam=cam); L = [(*layar(cam, 724, 1040), 300, 1.05, HANGAT), (*layar(cam, 540, 700), 900, .80, DINGIN)] if n == 0 else [(*layar(cam, 340, 1180), 420, .95, HANGAT), (*layar(cam, 640, 600), 900, .62, DINGIN)]
-    o = cahaya(q, u, L, biru=.92, jenuh=.62, terang=1.06); return _titik(o, cam, 724, 1062, .38, .95, u) if n == 0 else _titik(o, cam, campur(300, 372, eio((u - k) / .9)), 1262, .62, .85, u)
+    tempel(q, S['jendela_dalam'], cam=cam); L = [(*layar(cam, 724, 1117), 300, 1.05, HANGAT), (*layar(cam, 540, 700), 900, .80, DINGIN)] if n == 0 else [(*layar(cam, 340, 1180), 420, .95, HANGAT), (*layar(cam, 640, 600), 900, .62, DINGIN)]
+    o = cahaya(q, u, L, biru=.92, jenuh=.62, terang=1.06); return _titik(o, cam, 724, 1143, .34, .95, u) if n == 0 else _titik(o, cam, campur(300, 372, eio((u - k) / .9)), 1262, .62, .85, u)
 # 4. "Dik... gelap."
 def dik(u, T, p, M):
     d = p['dik']; lj = eio((u - T + .38) / .18); cam = (1, 540, 960, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .45).astype(np.uint8); s = 2.10 + .12 * eio(u / T) + 1.0 * lj; abang(im, cam, (540, 1340 + 270 * lj), s, u, m=max(M.m('abang'), .8 * lj), alis=.9, lirik=(0, 3)); abang_bohlam(im, cam, (540, 1340 + 270 * lj), s, u, (0, 226), sb=.714)
@@ -40,7 +40,7 @@ def abangmu(u, T, p, M):
     if n == 0: im = kosong('bg_ruang', cam); orang(im, cam, 'n', (520, 1020), .98, u, kiri=(-122, 424), kanan=(30, 190), depan=('kiri', 'kanan'), condong=-.02, kepala=dict(lirik=(-14, 12), m=M.m('tamu_tua'), rot=-.05 + .012 * math.sin(u * 8), sipit=None, melotot=.0, air=u + .4) if 0 else dict(lirik=(-14, 12), m=M.m('tamu_tua'), rot=-.05 + .012 * math.sin(u * 8), air=u + .4)); return cahaya(im, u, [(*layar(cam, 700, 780), 760, 1.06 * lampu(u), HANGAT)], biru=.70, jenuh=.62, terang=1.05)
     im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .75).astype(np.uint8); hd = 1 - eio((u - m) / .06); z = di(cam, (540, 1440), (400, 1330), .52)
     if n < 3:
-        tempel(im, S['sm_tiang'], cam=di(cam, (540, 960), (400, 1080), .52)); tempel(im, S['sm_dalam'], cam=z); tempel(im, S['sm_depan'], cam=z); x = campur(150, 262, eio((u - d) / 1.8)) - 400 * (n == 2); tempel(im, S['ah_punggung'], cam=di(cam, (540, 1820), (x, 1560), .46), rot=.02 * math.sin(u * 6)); tempel(im, S['ember'], cam=di(cam, (540, 660), (x + 96, 1392), .40), rot=.06 * math.sin(u * 5)); tempel(im, S['bohlam'], cam=di(cam, (540, 960), (430, 930), .5)) if 0 else None
+        tempel(im, S['sm_tiang'], cam=di(cam, (540, 960), (400, 1080), .52)); tempel(im, S['sm_dalam'], cam=z); tempel(im, S['sm_depan'], cam=z); x = campur(150, 262, eio((u - d) / 1.8)) - 400 * (n == 2); abang_ember(im, cam, (x, 1560), .46, u); tempel(im, S['bohlam'], cam=di(cam, (540, 960), (430, 930), .5)) if 0 else None
         tempel(im, S['kabel_utuh'], dx=430 - 540, dy=652 - 300, sx=.62, sy=.985, cam=cam); bohlam_putus(im, cam, (430, 1000), .30, u, kabel=False, rot=math.pi, nyala=hd); tempel(im, S['dinding_pintu'], dx=-42, cam=cam); _tangan_sakelar(im, cam, 'tka', u, m, u < m); yk = 1300 - 60 * eio((u - m + .5) / .4) + 46 * eio((u - m) / .10); lengan(im, cam, 'k', (860 + .333 * 215, yk + .943 * 215), .92, -.34)   # lengan baju lurik Kakek: penonton tahu tangan siapa
         o = cahaya(im, u, [(*layar(cam, 420, 1150), 560, 1.10 * hd, HANGAT), (*layar(cam, 820, 1000), 520, .66, HANGAT), (*layar(cam, 300, 900), 900, .55, DINGIN)], biru=1.05, jenuh=.40, terang=1.08); return _titik(o, cam, 430, 1080, .34, .95 * hd, u) if hd > .03 else o
     tempel(im, S['sm_dalam'], cam=cam); tempel(im, S['sm_depan'], cam=cam); tempel(im, S['ember'], dx=770 - 540, dy=1438 - 660, sx=.92, rot=1.42, cam=cam); tempel(im, S['sandal_anak'], dx=352 - 540, dy=1556 - 1020, sx=.80, rot=.05, cam=cam); return cahaya(im, u, [(*layar(cam, 500, 1400), 620, 1.25, DINGIN)], biru=1.20, jenuh=.40, terang=1.16)
@@ -57,7 +57,7 @@ def nyalain(u, T, p, M):
     return o if n == 0 else _titik(o, cam, bl[0], bl[1] - 20, .60, .5, u)
 # 8. cuma satu yang gelap
 def satu_gelap(u, T, p, M):
-    k = p['kakek']; cam, n = bidik(u, T, (0, (1.02, 540, 980), (1.12, 560, 985)), (k - .10, (2.0, 664, 1030), (2.7, 664, 1020)), batas=BR); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .72).astype(np.uint8); q = [(eio((u - w) / .12) if n == 0 else 1) * (i != 2) for i, w in enumerate((.10, .38, 9, .66, .92))]
+    k = p['kakek']; cam, n = bidik(u, T, (0, (1.02, 540, 980), (1.12, 560, 985)), (k - .10, (2.0, 664, 1030), (2.7, 664, 1020)), batas=BR); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .72).astype(np.uint8); q = [(eio((u - w) / .12) if n == 0 else 1) * (i != 2) for i, w in enumerate((0, .14, 9, .28, .42))]
     rumah(im, cam, u, q); o = cahaya(im, u, [(*layar(cam, x, y), 260 * cam[0], .62 * a, HANGAT) for (x, y), a in zip(JD, q)] + [(300, 300, 800, .60, DINGIN), (560, 1150, 700, .42, DINGIN)], biru=1.10, jenuh=.66, terang=1.10)
     for (x, y), a in zip(JD, q): o = silau(o, *layar(cam, x, y), 130 * cam[0], .22 * a) if a > .02 else o
     v = eio((u - k - .55) / .5) if n else 0                      # di jendela yang gelap itu, bohlam kecil menyala sendiri

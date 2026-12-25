@@ -36,19 +36,29 @@ def _benda9():
     K.lapis(tali, kertas('#8f9391', .06), by=5, bl=6); K.lapis(poli((430, 750), (650, 750), (620, 960), (460, 960)), kertas('#5f7f86', .07, .06), by=12, bl=14); K.lapis(E(540, 752, 112, 26), kertas('#7f9ea5', .05), by=4, bl=5, ba=.5); K.datar(E(540, 756, 94, 18), kertas('#1d2a2f'), alpha=.85); o['ember'] = K.jadi((540, 660)); K = Sprite()
     for x, r in ((492, -.16), (592, .20)): K.lapis(E(x, 960, 32, 66, r), kertas('#8a6b3a', .07, .06), by=8, bl=9); K.datar(E(x, 962, 24, 54, r), kertas('#a98a52', .06), alpha=.7); K.lapis(banyak(G(9, (x - 24, 962), (x, 924)), G(9, (x + 24, 962), (x, 924))), kertas('#b0322c', .05), by=4, bl=4)
     o['sandal_anak'] = K.jadi((540, 1020)); K = Sprite(); K.lapis(poli((530, 960), (550, 960), (554, 1140), (526, 1140)), kertas('#7a5230', .07, .12), by=6, bl=7); K.lapis(E(540, 1148, 74, 20), kertas('#6b4526', .07, .1), by=7, bl=8); K.lapis(poli((474, 820), (606, 820), (660, 978), (420, 978)), kertas('#e7cd96', .05, .05), by=9, bl=11); K.datar(banyak(G(4, (500, 824), (462, 974)), G(4, (540, 822), (540, 976)), G(4, (580, 824), (618, 974))), kertas('#b99557'), alpha=.6); o['lampu_meja'] = K.jadi((540, 1160)); return o
-@sprite('ab_kaki', 'ah_punggung')
+@sprite('ab_kaki', 'ah_punggung', 'ah_jari')
 def _abang_badan():
     o = {}; K = Sprite()
     for s_ in (-1, 1): x_ = lambda v: 540 + s_ * v; K.lapis(P(('M', x_(24), 1560), ('L', x_(108), 1560), ('L', x_(98), 1846), ('L', x_(36), 1846), ('Z',)), kertas('#a8a194', .06, .04), by=8, bl=10); K.lapis(E(x_(72), 1862, 58, 24), kertas('#b1aa9c', .06), by=8, bl=9); K.datar(G(6, (x_(60), 1600), (x_(64), 1720), (x_(58), 1810)), kertas('#6d675c'), alpha=.4)
     K.lapis(poli((338, 1380), (742, 1380), (736, 1650), (556, 1652), (540, 1540), (524, 1652), (344, 1650)), kertas('#4a463f', .08, .06), by=12, bl=14); o['ab_kaki'] = K.jadi((540, 1400)); K = Sprite()   # Abang hidup dari belakang: baju kuning, celana pendek, rambut mangkok
     for s_ in (-1, 1): x_ = lambda v: 540 + s_ * v; K.lapis(P(('M', x_(24), 1480), ('L', x_(104), 1480), ('L', x_(92), 1800), ('L', x_(36), 1800), ('Z',)), kertas('#b98560', .06), by=8, bl=9); K.lapis(E(x_(64), 1812, 50, 20), kertas('#8a6b3a', .06), by=8, bl=8)
     K.lapis(poli((354, 1330), (726, 1330), (722, 1560), (552, 1562), (540, 1470), (528, 1562), (358, 1560)), kertas('#3b4a63', .07), by=11, bl=13)
-    for s_ in (-1, 1): x_ = lambda v: 540 + s_ * v; K.lapis(P(('M', x_(170), 1080), ('C', x_(228), 1120, x_(244), 1240, x_(226), 1360), ('L', x_(172), 1352), ('C', x_(184), 1240, x_(168), 1180, x_(140), 1130), ('Z',)), kertas('#b98560', .06), by=9, bl=10)
-    K.lapis(P(('M', 330, 1390), ('C', 322, 1220, 336, 1110, 390, 1066), ('C', 440, 1040, 640, 1040, 690, 1066), ('C', 744, 1110, 758, 1220, 750, 1390), ('Z',)), pola(rebung(84), '#a5752c', '#d2a04a'), by=14, bl=18); K.lapis(poli((486, 960), (594, 960), (600, 1052), (480, 1052)), kertas('#a2704d'), by=5, bl=6)
+    K.lapis(P(('M', 330, 1390), ('C', 322, 1220, 336, 1110, 390, 1066), ('C', 440, 1040, 640, 1040, 690, 1066), ('C', 744, 1110, 758, 1220, 750, 1390), ('Z',)), pola(rebung(84), '#a5752c', '#d2a04a'), by=14, bl=18); K.lapis(poli((488, 880), (592, 880), (600, 1056), (480, 1056)), kertas('#a2704d'), by=5, bl=6)
     for s_ in (-1, 1): K.lapis(E(540 + s_ * 182, 830, 30, 46, s_ * .12), kertas('#a87551'), by=7, bl=8)
     K.lapis(P(('M', 540, 500), ('C', 392, 494, 340, 610, 348, 740), ('C', 350, 830, 372, 900, 420, 930), *[('L', 420 + i * 24, 930 + (22 if i % 2 else 0)) for i in range(1, 10)], ('L', 660, 930), ('C', 708, 900, 730, 830, 732, 740), ('C', 740, 610, 688, 494, 540, 500), ('Z',)), kertas('#1f1b1a', .12, .16), by=12, bl=14)
     for a in ((536, 506, 440, 600, 424, 880), (540, 506, 500, 620, 494, 900), (544, 506, 590, 620, 590, 900), (548, 506, 650, 600, 660, 880)): K.datar(G(4, a[:2], (a[2], a[3], a[2], a[3], a[4], a[5])), kertas('#4a4240'), alpha=.75)
-    o['ah_punggung'] = K.jadi((540, 1820)); return o
+    for s_ in (-1, 1):                                          # 25 Des (temuan Dimas): lengan utuh dan kepalan di kiri-kanan badan; yang kanan memegang gagang ember (AHG)
+        x_ = lambda v: 540 + s_ * v; K.lapis(P(('M', x_(190), 1220), ('C', x_(206), 1300, x_(208), 1360, x_(206), 1424), ('L', x_(254), 1424), ('C', x_(262), 1350, x_(262), 1290, x_(250), 1216), ('Z',)), kertas('#b98560', .06, .03), by=7, bl=9, dalam=.26)
+        K.lapis(P(('M', x_(200), 1412), ('C', x_(186), 1440, x_(190), 1486, x_(216), 1496), ('C', x_(246), 1504, x_(272), 1484, x_(270), 1448), ('C', x_(268), 1424, x_(258), 1410, x_(240), 1406), ('Z',)), kertas('#b98560', .06, .03), by=6, bl=8, dalam=.24); K.datar(banyak(*[G(4, (x_(210 + 16 * i), 1452), (x_(212 + 16 * i), 1490)) for i in range(3)]), kertas('#86583c'), alpha=.6)
+        K.lapis(P(('M', x_(138), 1066), ('C', x_(210), 1068, x_(250), 1110, x_(262), 1176), ('L', x_(276), 1262), ('C', x_(250), 1282, x_(206), 1284, x_(178), 1272), ('L', x_(166), 1180), ('Z',)), pola(rebung(84), '#a5752c', '#d2a04a'), by=10, bl=12, dalam=.28)
+    o['ah_punggung'] = K.jadi((540, 1820)); K = Sprite()
+    for i in range(4): K.lapis(G(19 - i, (746 + 15 * i, 1436), (744 + 15 * i, 1452, 748 + 15 * i, 1468, 750 + 14 * i, 1482)), kertas('#b98560', .06, .03), by=3, bl=4, ba=.5, dalam=.2)
+    o['ah_jari'] = K.jadi((540, 1820)); return o
+AHG = (770, 1462)                                               # titik genggam ember di tangan kanan Abang dari belakang (satuan ah_punggung, poros 540,1820)
+def abang_ember(im, cam, xy, s, t):
+    """Abang dari belakang, berjalan membawa ember: badan → gagang ember di telapak → jari menutup gagangnya. Embernya selalu ikut tangannya"""
+    r = .02 * math.sin(t * 6); k = dict(cam=di(cam, (540, 1820), xy, s), rot=r); tempel(im, S['ah_punggung'], **k); dx, dy = AHG[0] - 540, AHG[1] - 1820; gx, gy = xy[0] + s * (dx * math.cos(r) - dy * math.sin(r)), xy[1] + s * (dx * math.sin(r) + dy * math.cos(r))
+    tempel(im, S['ember'], cam=di(cam, (540, 660), (gx, gy), .40), rot=.06 * math.sin(t * 5)); tempel(im, S['ah_jari'], **k)
 @sprite('jendela_dalam')
 def _jendela_dalam():
     """jendela kamar dari dalam, besar: lubang 170-910 x 330-1330"""

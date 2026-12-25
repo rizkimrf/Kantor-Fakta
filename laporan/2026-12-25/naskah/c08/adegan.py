@@ -8,8 +8,8 @@ def kamar(cam, k=.60, pagi=False):
     im = kosong('bg_kamar', cam); pagi and tempel(im, S['jendela_pagi'], cam=cam); return (im * k).astype(np.uint8) if k != 1 else im
 # 1a. detik 0: Buyut minum dari gelas Rara sambil menatap penonton
 def awal(u, T, p, M):
-    cam = jaga((1.0 + .02 * u, 540, 960, 540, 960), BR); im = kosong('bg_kamar', (1.55, 430, 880, 540, 900)); im = (im * .60).astype(np.uint8); meja_kamar(im, cam); q = eio(u / 2.6); isi = 1.0 - .34 * q; yb = 1150 + 46 * q; sr = .5 + .5 * math.sin(u * 9)
-    buyut(im, cam, (540, yb), 1.62, u, lirik=(0, -13), m=.30 + .14 * sr, rot=.0, sipit=.35); gelas(im, cam, (GX, GY), 1.18, isi, u)
+    cam = jaga((1.0 + .02 * u, 540, 960, 540, 960), BR); im = kosong('bg_kamar', (1.55, 430, 880, 540, 900)); im = (im * .60).astype(np.uint8); q = eio(u / 2.6); isi = 1.0 - .34 * q; yb = 1150 + 46 * q; sr = .5 + .5 * math.sin(u * 9)
+    buyut(im, cam, (540, yb), 1.62, u, lirik=(0, -13), m=.30 + .14 * sr, rot=.0, sipit=.35, badan=True); meja_kamar(im, cam); gelas(im, cam, (GX, GY), 1.18, isi, u)
     return cahaya(im, u, [(900, 760, 900, 1.00, HANGAT), (540, 760, 560, .52, FOTO)], biru=.74, jenuh=.70, terang=1.06)
 # 1b. paginya: gelas kosong diangkat Rara
 def pagi(u, T, p, M):
@@ -22,7 +22,7 @@ def tabur(u, T, p, M):
     b = p['biar']; cam, n = bidik(u, T, (0, (1.02, 540, 1180), (1.12, 540, 1200)), (b - .10, (1.34, 520, 900), (1.46, 520, 890)), batas=(0, 0, W, 2200)); im = kamar(cam, .66)
     if n == 0:
         rara(im, cam, (164, 1530), .74, u, lirik=(26, 4), alis=1.0, rot=.10, badan=False); meja_kamar(im, cam); gelas(im, cam, (GX + 30, GY + 40), 1.14, .86, u); j = .05 * math.sin(u * 17); garam(im, cam, GX + 20, 1046, 1210, u, .10, 1.8, n=170, lebar=30)
-        tempel(im, S['stoples'], dx=214 - 540, dy=1840 - 1110, sx=1.0, cam=cam); tempel(im, S['sendok'], dx=742 - 540, dy=760 - 720, sx=.86, rot=.62 + j, cam=cam); lengan(im, cam, 'n', (764, 664), 1.05, 3.72); tangan(im, cam, 'tn', (764, 682), .90, 3.86 + j * .6, .2, [.86, .92, .96, .98, .70], u, potong=1300)
+        tempel(im, S['stoples'], dx=214 - 540, dy=1840 - 1110, sx=1.0, cam=cam); tempel(im, S['sendok'], dx=742 - 540, dy=760 - 720, sx=.86, rot=.62 + j, cam=cam); tangan(im, cam, 'tn', (764, 682), .90, 3.86 + j * .6, .2, [.86, .92, .96, .98, .70], u, potong=1300); lengan(im, cam, 'n', (764, 664), 1.05, 3.72)   # manset menutup pergelangan
         L = [(*layar(cam, 800, 700), 900, 1.10, HANGAT), (*layar(cam, 540, 1250), 420, .40, HANGAT)]
     else:
         v = keluar((u - b) / .45); X, Y, s = 470, 1000, 1.02; wx, wy = campur(690, 716, v), campur(1330, 992, v); tl = -.20 + .09 * math.sin(u * 5.2) * v
@@ -33,12 +33,12 @@ def tabur(u, T, p, M):
 # 3. jam dua: airnya turun sendiri; di balik gelas ada yang mendekat
 def teguk(u, T, p, M):
     a, b = p['satu'], p['dua']; cam, n = bidik(u, T, (0, (1.10, 560, 1330), (1.22, 550, 1300)), (b - .12, (1.55, 540, 1270), (1.75, 540, 1250)), batas=(0, 0, W, 2100)); im = kamar(cam, .40); q1, q2 = eio((u - a) / .45), eio((u - b) / .45); isi = .90 - .24 * q1 - .26 * q2
-    dk = eio((u - a - .2) / 1.2); buyut(im, cam, (540, 1420 - 40 * dk), .74 + .50 * dk + .22 * q2, u, lirik=(0, 6), sipit=.30, alpha=.16 + .55 * dk + .29 * q2, mulut=True, m=.0); meja_kamar(im, cam, 1520); weker(im, cam, (872, 1490), .92, 2.0, u)
+    dk = eio((u - a - .2) / 1.2); buyut(im, cam, (540, 1420 - 40 * dk), .74 + .50 * dk + .22 * q2, u, lirik=(0, 6), sipit=.30, alpha=.16 + .55 * dk + .29 * q2, mulut=True, m=.0, badan=True); meja_kamar(im, cam, 1520); weker(im, cam, (872, 1490), .92, 2.0, u)
     gelas(im, cam, (GX, GY + 30), 1.10, isi + .012 * math.sin(u * 11) * (q1 * (1 - eio((u - a - .7) / .5)) + q2), u); return cahaya(im, u, [(*layar(cam, 900, 1000), 620 * cam[0], .46, DINGIN), (*layar(cam, 540, 1240), 420 * cam[0], .30 + .55 * dk, FOTO), (*layar(cam, 872, 1450), 260 * cam[0], .42, HANGAT)], biru=.66, jenuh=.60, terang=1.08)
 # 4. "Asin."
 def asin(u, T, p, M):
     a = p['asin']; lj = eio((u - T + .40) / .18); cam = (1, 540, 960, 540, 960); im = (kosong('bg_kamar', (1.6, 540, 900, 540, 960)) * .22).astype(np.uint8); s = 2.55 + .16 * eio(u / T) + 1.0 * lj; kr = eio((u - a) / .12) * (1 - eio((u - a - .5) / .4))
-    buyut(im, cam, (540, 1530 + 230 * lj), s, u, lirik=(0, 2 + 6 * kr), m=max(M.m('buyut'), .85 * lj), sipit=max(0, .30 * (1 - 1.2 * lj) + .55 * kr), rot=.03 * math.sin(u * 2)); return cahaya(im, u, [(540, 860, 760, 1.06, FOTO), (860, 420, 500, .22, HANGAT)], biru=.66, jenuh=.70, terang=1.06)
+    buyut(im, cam, (540, 1530 + 230 * lj), s, u, lirik=(0, 2 + 6 * kr), m=max(M.m('buyut'), .85 * lj), sipit=max(0, .30 * (1 - 1.2 * lj) + .55 * kr), rot=.03 * math.sin(u * 2), badan=True); return cahaya(im, u, [(540, 860, 760, 1.06, FOTO), (860, 420, 500, .22, HANGAT)], biru=.66, jenuh=.70, terang=1.06)
 # 5. Nenek mengenali ibunya; fotonya ada di dinding
 def kaget(u, T, p, M):
     i = p['ibu']; cam, n = bidik(u, T, (0, (1.40, 500, 940), (1.52, 500, 920)), batas=BR); im = kosong('bg_ruang', cam); f = dict(dx=262 - 540, dy=520 - 714, sx=.80, cam=cam); tempel(im, S['foto_buyut'], **f); tempel(im, S['pita'], **f); X, Y, s = 690, 1030, .98; v = keluar(u / .4); tr = 3 * math.sin(u * 12); wx, wy = X + 6 + tr, campur(1390, 1150, v)
@@ -49,7 +49,7 @@ def kaget(u, T, p, M):
 def pegang(u, T, p, M):
     d = p['danu']; cam, n = bidik(u, T, (0, (1.20, 530, 1110), (1.30, 520, 1120)), batas=BR); im = kamar(cam, .74); lk = eio((u - d + .2) / .4); X, Y, s = 300, 1190, .90
     buyut(im, cam, (788, 1040), .90, u, lirik=(-24, 12), sipit=.62, rot=-.06, badan=True); orang(im, cam, 'r', (X, Y), s, u, kiri=(-96, 268), kanan=(98, 268), depan=('kiri', 'kanan'), condong=.03, kepala=dict(lirik=(26 - 44 * lk, -8 + 6 * lk), m=M.m('tamu_anak'), alis=.7, rot=.06 - .08 * lk))
-    pg = (X + 252, Y + 74 + 2 * math.sin(u * 1.6)); tangan(im, cam, 'tb', pg, .46, -1.36, .55, [.30, .34, .38, .42, .2], u, cermin=-1, potong=1290); lengan_tekuk(im, cam, 'tl_by', (628, 1226), (pg[0] + 6, pg[1] - 2), .88)   # tangannya memegang bahu Rara
+    pg = (X + 252, Y + 74 + 2 * math.sin(u * 1.6)); tangan(im, cam, 'tb', pg, .46, -1.36, .55, [.30, .34, .38, .42, .2], u, cermin=-1, potong=1290); lengan_tekuk(im, cam, 'tl_by', (640, 1178), (pg[0] + 6, pg[1] - 2), .88, sisi=1)   # tangannya memegang bahu Rara
     return cahaya(im, u, [(*layar(cam, 420, 900), 780, 1.04 * lampu(u), HANGAT), (*layar(cam, 790, 900), 420, .55, FOTO)], biru=.74, jenuh=.66, terang=1.06)
 # 7 & 12. yang meminta minum: terbaring, tangannya keluar dari bawah selimut mengangkat gelas kosong (susunan sama)
 def _minta(u, T, p, M, siapa):
@@ -69,7 +69,7 @@ def minta_danu(u, T, p, M):
 def _main(u, T, p, M, siapa):
     m = p['menang']; cam, n = bidik(u, T, (0, (1.06, 540, 950), (1.18, 540, 930)), batas=BR); im = (kosong('bg_ruang', cam) * .46).astype(np.uint8); g = ruang_tv(im, di(cam, (540, 1000), (540, 830), 1.10), u + 3, siapa == 'buyut'); q = eio((u - m - .15) / .85) if siapa == 'buyut' else 0.0; punggung(im, cam, siapa, u, (540, 1390), 1.0, q, main=1 - q)
     lj = eio((u - T + .34) / .16) if siapa == 'buyut' else 0; w = (1.05, .95, .80) if siapa == 'danu' else FOTO; o = cahaya(im, u, [(g[0], g[1], 560, 1.20 * (1 + .06 * halus(u, 11)), w), (g[0], g[1], 260, .55, w), (900, 1500, 520, .22, HANGAT), (540, 1250, 420, .50 * q, FOTO)], biru=.44, jenuh=.62 if siapa == 'buyut' else .40, terang=1.08)
-    if lj > 0: z = np.zeros((H, W, 3), np.uint8); z[:] = (18, 15, 14); buyut(z, (1, 540, 960, 540, 960), (540, campur(1290, 1640, lj)), campur(1.3, 3.0, lj), u, m=.75 * lj, sipit=0); z = cahaya(z, u, [(540, 840, 900, 1.08, FOTO)], biru=.62, jenuh=.70, terang=1.05); k = min(1, 5 * lj); o = cv2.addWeighted(z, k, o, 1 - k, 0)
+    if lj > 0: z = np.zeros((H, W, 3), np.uint8); z[:] = (18, 15, 14); xy, sk = (540, campur(1290, 1640, lj)), campur(1.3, 3.0, lj); kb = di((1, 540, 960, 540, 960), (540, 1062), xy, sk / .98); [tempel(z, S[n_], cam=kb) for n_ in ('bp2_badan', 'bp2_lki', 'bp2_lka')]; buyut(z, (1, 540, 960, 540, 960), xy, sk, u, m=.75 * lj, sipit=0, belakang='belah'); z = cahaya(z, u, [(540, 840, 900, 1.08, FOTO)], biru=.62, jenuh=.70, terang=1.05); k = min(1, 5 * lj); o = cv2.addWeighted(z, k, o, 1 - k, 0)
     return o
 def main_danu(u, T, p, M): return _main(u, T, p, M, 'danu')
 def main_buyut(u, T, p, M): return _main(u, T, p, M, 'buyut')
@@ -84,7 +84,7 @@ def tidak_asin(u, T, p, M):
         X, Y, s = 470, 1040, 1.02; v = keluar((u + .1) / .5); wx, wy = campur(620, 678, v), campur(1374, 1350, v); gx, gy = wx + 36, wy - 116; orang(im, cam, 'r', (X, Y), s, u, kiri=(-96, 268), kanan=((wx - X) / s, (wy - Y) / s), tkanan=None, depan=('kiri', 'kanan'), condong=.03, kepala=dict(lirik=(18, -6), m=M.m('tamu_anak'), alis=.8, rot=.05, senyum=True))
         pegang_gelas(im, cam, 'tr', (gx + 30, gy + 110), .60, .86, u, rot=.75, ukur=.80, potong=1250); L = [(*layar(cam, 620, 860), 820, 1.12 * lampu(u), HANGAT)]
     else:
-        q = eio((u - y) / 1.0); buyut(im, cam, (560, 1120), 1.36, u, lirik=(-10, 12 - 8 * q), sipit=.55 + .25 * q, retak=1 - q, senyum=q > .55, m=.22 * (1 - eio((u - y - .3) / .3)), rot=-.03, badan=True); gy = campur(1400, 1560, eio((u - y - .3) / .5)); lengan(im, cam, 'by', (560 - 120 - .54 * 66, gy - 22 + .84 * 66), .84, .57); pegang_gelas(im, cam, 'tb', (560, gy), .80, .70 - .30 * q, u, rot=.05, ukur=1.02); L = [(*layar(cam, 760, 820), 820, .92 + .22 * q, HANGAT), (*layar(cam, 540, 900), 520, .50 - .2 * q, FOTO)]
+        q = eio((u - y) / 1.0); buyut(im, cam, (560, 1120), 1.36, u, lirik=(-10, 12 - 8 * q), sipit=.55 + .25 * q, retak=1 - q, senyum=q > .55, m=.22 * (1 - eio((u - y - .3) / .3)), rot=-.03, badan=True); gy = campur(1400, 1560, eio((u - y - .3) / .5)); pegang_gelas(im, cam, 'tb', (560, gy), .80, .70 - .30 * q, u, rot=.05, ukur=1.02, lengan_=lambda: lengan(im, cam, 'by', (560 - 120 - .54 * 66, gy - 22 + .84 * 66), .84, .57)); L = [(*layar(cam, 760, 820), 820, .92 + .22 * q, HANGAT), (*layar(cam, 540, 900), 520, .50 - .2 * q, FOTO)]
     return cahaya(im, u, L, biru=.76, jenuh=.68, terang=1.06)
 # 11. besoknya: badannya tidak bisa bangun
 def kaku(u, T, p, M):
@@ -99,6 +99,6 @@ def radio(u, T, p, M):
     return im
 ADEGAN = dict(awal=awal, pagi=pagi, tabur=tabur, teguk=teguk, asin=asin, kaget=kaget, pegang=pegang, minta=minta, main_danu=main_danu, sampai_pagi=sampai_pagi, tidak_asin=tidak_asin, kaku=kaku, minta_danu=minta_danu, main_buyut=main_buyut, radio=radio)
 def sampul():                                                   # wajah & tulisan di dalam petak 3:4 Instagram (y 240-1680)
-    cam = (1, 540, 960, 540, 960); im = kosong('bg_kamar', (1.55, 430, 880, 540, 1010)); im = (im * .72).astype(np.uint8); meja_kamar(im, cam, 1610); buyut(im, cam, (540, 1360), 1.42, .9, lirik=(0, -12), m=.36, sipit=.32); gelas(im, cam, (540, 1700), 1.02, .72, .9)
+    cam = (1, 540, 960, 540, 960); im = kosong('bg_kamar', (1.55, 430, 880, 540, 1010)); im = (im * .72).astype(np.uint8); buyut(im, cam, (540, 1360), 1.42, .9, lirik=(0, -12), m=.36, sipit=.32, badan=True); meja_kamar(im, cam, 1610); gelas(im, cam, (540, 1700), 1.02, .72, .9)
     return cahaya(im, .9, [(900, 860, 940, 1.06, HANGAT), (540, 1000, 620, .66, FOTO)], biru=.80, jenuh=.76, terang=1.12)
 SAMPUL = dict(teks=('SIAPA YANG', 'HAUS?'), y=396)
