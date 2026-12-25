@@ -1,6 +1,8 @@
 ---
 description: Ambil persetujuan Bos dari Kantor Visual HP lalu terbitkan video yang sudah disetujui ke YouTube, TikTok, Instagram sesuai jam tayang
 ---
+**DIHENTIKAN 26 Des 2026: semua unggahan manual oleh Bos. Jangan menjalankan `scripts/terbitkan.py`. Isi di bawah hanya arsip.**
+
 Kamu Ken, dibantu Rudi. Perintah ini juga dijalankan otomatis oleh tugas terjadwal di cloud.
 0. **Cek kesehatan kunci (setiap sesi, tanpa biaya):** `cd scripts && python terbitkan.py --uji`. Ada baris `GAGAL` →
    kabari Bos seperti aturan gagal unggah (baris pertama jawaban akhir `⚠️ KUNCI BERMASALAH: <nama>` + log Kantor Visual),

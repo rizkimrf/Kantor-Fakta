@@ -652,4 +652,5 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 ## 26 Des 2026 02.55 — WAJIB dibaca sesi 09.47
 - Suara Cerita 11 dan 12 sudah direkam (520 kredit). Jangan direkam lagi.
 - Aturan Bos 26 Des 00.50 mengalahkan teks tugas terjadwal: JANGAN render penuh di cloud (lihat CLAUDE.md blok teratas dan `kentongan-inti` §RENDER HANYA DI LAPTOP BOS). JANGAN merekam cerita lain tanpa izin Bos per rekaman. Gaya siluet noir di teks tugas sudah tidak berlaku; gaya terkunci adalah panggung kertas.
-- Pra-konten Cerita 11 dan 12 dikerjakan Ken di chat Bos. Sesi 09.47 tidak mengerjakannya supaya tidak bentrok.
+- Pembagian kerja: sesi 09.47 mengerjakan pra-konten Cerita 11 lalu Cerita 12. Ken di chat Bos mengerjakan Tujuh Piring (`laporan/2026-12-25/panjang-warung/`); sesi 09.47 tidak menyentuhnya. Pakai tanda `dikerjakan` di `status.json`.
+- `CLAUDE.md` sudah diringkas ke aturan 26 Des; versi lama di `panduan/arsip/CLAUDE-sd-2026-12-26.md`.

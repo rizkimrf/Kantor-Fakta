@@ -1,6 +1,4 @@
 ---
-description: Produksi semua video bertahap "produksi" (suara, visual, rakit, thumbnail) lalu review oleh manajer.
+description: Pra-konten Shorts sampai paket siap dirender di laptop Bos (tanpa render di cloud)
 ---
-Untuk setiap folder `antrean/*` dengan `tahap: produksi` (paling lama dulu): delegasikan ke **editor**.
-Setelah `tahap: review`, lakukan review manajer sesuai CLAUDE.md → `menunggu_persetujuan`.
-Akhiri dengan laporan. Sebutkan video mana yang perlu ditonton pemilik.
+Ikuti `CLAUDE.md` §ATURAN YANG BERLAKU SEKARANG butir 2 dan 3. Ambil cerita `disetujui` yang tayangnya paling dekat dan suaranya sudah ada, beri tanda `dikerjakan`, kerjakan sampai paket siap, commit & push tiap tahap. Tidak merender penuh, tidak merekam tanpa `SIAP-REKAM.md`.
