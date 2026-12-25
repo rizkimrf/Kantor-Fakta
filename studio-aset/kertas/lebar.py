@@ -11,7 +11,11 @@ def kL(h, k=.055, g=0): return warna(h)[None, None] * (1 + k * _sl[..., None] + 
 def tL(f, kasar=1.0):
     s = cairo.ImageSurface(cairo.FORMAT_A8, KW, KH); c = cairo.Context(s); c.set_source_rgba(1, 1, 1, 1); c.translate(OX, OY); f(c); s.flush(); m = np.frombuffer(s.get_data(), np.uint8).reshape(KH, s.get_stride())[:, :KW].astype(np.float32) / 255
     return cv2.remap(m, _X + _nx * kasar, _Y + _ny * kasar, cv2.INTER_LINEAR) if kasar else m
-def pL(motif, h1, h2, k=.05): m = tL(motif, .6)[..., None]; return kL(h1, k) * (1 - m) + kL(h2, k) * m
+def pL(motif, h1, h2, k=.05):                                   # motif kain ditulis untuk kanvas 1080; di sini diulang sampai selebar layar
+    import kertas as _kt; lama = _kt.W; _kt.W = KW + 200
+    try: m = tL(lambda c: (c.translate(-OX, -OY), motif(c)), .6)[..., None]
+    finally: _kt.W = lama
+    return kL(h1, k) * (1 - m) + kL(h2, k) * m
 def tulisL(teks, x, y, ukuran, font='Poppins-Bold.ttf', putar=0): return lambda c: _tl(c, teks, x, y, ukuran, putar)
 def _tl(c, teks, x, y, u, putar):
     im = Image.new('L', (KW, KH), 0); ImageDraw.Draw(im).text((x + OX, y + OY), teks, font=huruf('Poppins-Bold.ttf', u), fill=255, anchor='mm'); im = im.rotate(-putar, center=(x + OX, y + OY), resample=Image.BICUBIC) if putar else im
