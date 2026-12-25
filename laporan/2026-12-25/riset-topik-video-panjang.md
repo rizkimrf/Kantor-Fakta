@@ -21,13 +21,13 @@ Permintaan Bos 13.25: "untuk video long apakah kamu sudah riset juga topik yang 
 Empat teratas 37% (37/99), sisanya 11% (33/287); peluang kebetulan 5 per 100 juta. Antar empat teratas bedanya belum pasti (contohnya sedikit).
 - **Ada hitungan di judul:** 30% meledak, tanpa hitungan 16% (peluang kebetulan 1%). Contoh: Rakaat Kelima 1,09 jt, 3 Pantangan 1,15 jt, Enam Perias 682 rb dalam 7 hari, Jarum Ketujuh 436 rb.
 - **Panjang:** 16–25 menit 25%, 25–45 menit 19%, 12–16 menit 18%, 8–12 menit 13%, di bawah 8 menit 6%.
-- **Kanal baru:** dari 18 kanal berumur < 65 hari, 17 punya video panjang ≥ 100 rb; yang pertama biasanya video ke-3 (tengah). Mereka mengunggah 1,7–5 video panjang seminggu. 23% video panjangnya tembus 100 rb.
+- **Kanal baru:** dari 18 kanal berumur < 65 hari, 17 punya video panjang ≥ 100 rb; yang pertama biasanya video ke-3 (tengah). Kebanyakan mengunggah 2–5 video panjang seminggu; yang satu seminggu (Samar Bayang) dan 1,7 seminggu (Kelir Malam) juga meledak di video pertama. 23% video panjangnya tembus 100 rb.
 
 ## 2. Ditonton sampai akhir
 YouTube tidak membuka angka tonton-sampai-habis milik kanal lain. Ukuran terdekat yang terbuka: grafik "paling sering diputar ulang" (19 video panjang), pembuka & penutup naskah (22 video), komentar teratas (6 video).
 - Lonjakan tiap ±2,4 menit. Lonjakan besar pertama ±menit 6 (33% durasi). Lonjakan besar terakhir di 74% (tengah); yang di 81–93%: Kelir Malam, Sukma Rawi, Warung yang Terlihat Selalu Tutup, Penjual Jamu, Rantang, Enam Perias, Bambu Rebah.
-- 18 dari 20 video ≥ 250 rb membuka dengan kejadian, larangan, atau pengakuan. Tidak satu pun meminta subscribe di awal. Yang membuka dengan "tekan tombol subscribe" berhenti di 107 tayangan.
-- Yang membuat orang berhenti, kata mereka sendiri: bisikan terlalu lama (158, 93, 62, 45, 40 suka; "akhirnya aku skip"), suara dan gambar tidak serempak (82), tanpa latar suara (11).
+- 16 dari 20 video ≥ 250 rb membuka langsung dengan kejadian, larangan, atau pengakuan; sisanya dua menggambarkan tempat, satu renungan, satu menyebut nama kanal (9 kata). Tidak satu pun meminta subscribe di awal. Yang membuka dengan "tekan tombol subscribe" berhenti di 107 tayangan.
+- Yang membuat orang berhenti, kata mereka sendiri: bisikan terlalu lama (158, 93, 62, 45, 40 suka; "akhirnya aku skip"; satu komentar 225 suka justru membelanya), suara dan gambar tidak serempak (82), tanpa latar suara (11).
 - Yang mereka tulis: siapa yang salah ("Kehilangan 1 Bagas adalah keuntungan", 153 suka; "bagas yg berbuat dimas yg kena", 138) dan pengalaman sendiri (warung ibuku tiba-tiba sepi; aku tiap hari menjemur malam).
 
 ## 3. Kata yang dicari (SEO)
@@ -37,7 +37,7 @@ Data: `data/kata_kunci_horor.csv`. YouTube Indonesia per bulan (perkiraan vidIQ)
 - YouTube menilai kecocokan dari judul, tag, deskripsi, dan isi videonya, lalu dari lama tonton untuk kata itu (support.google.com/youtube/answer/16090438). TikTok melarang menumpuk kata yang tidak berhubungan (tiktok.com/creator-academy/article/Getting-discovered-with-Search).
 
 ## 4. Akibatnya untuk kita
-- **Radio Rusia UVB-76 (Panjang 1 lama) bukan pembuka yang tepat.** Topik benda/radio 4%, dan "uvb-76" cuma ±3 rb pencarian YouTube sebulan; minat YouTube Indonesia nol di 49 dari 53 minggu. Disimpan untuk sekitar 10 Februari 2027, waktu latihan berikutnya diperkirakan ramai diberitakan.
+- **Radio Rusia UVB-76 (Panjang 1 lama) bukan pembuka yang tepat.** Topik benda/radio 4%, dan "uvb-76" cuma ±3 rb pencarian YouTube sebulan; di Google Trends, minat YouTube Indonesia terlalu kecil untuk diukur di 49 dari 53 minggu. Disimpan untuk sekitar 10 Februari 2027, waktu latihan berikutnya diperkirakan ramai diberitakan.
 - **Radio Kakek (Panjang 2 lama)** termasuk benda + kematian. Dipertahankan sebagai urutan ke-5 atau ke-6 dengan judul hitungan (lima nama, lima malam).
 - **Panjang 1 yang baru: Tujuh Piring** (warung + penglaris + hitungan mundur). Naskah lengkap: `laporan/2026-12-25/panjang-warung/naskah.md`.
 - Urutan berikutnya, satu per minggu, semua cerita baru: (2) pamali magrib · (3) hajatan/tetangga · (4) gunung (paling dicari) · (5) ibadah, ditulis hati-hati · (6) Radio Kakek.

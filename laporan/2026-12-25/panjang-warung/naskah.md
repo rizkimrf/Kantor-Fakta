@@ -1,24 +1,25 @@
-# Tujuh Piring · Naskah v2 (Putri & Ken, 25 Des 2026)
-Video panjang ±15 menit · 16:9 · panggung kertas & batik · cerita fiksi, tamat dalam satu video · tayang 20.00 WITA
-**Suara belum direkam.** Izin kredit ElevenLabs ditanyakan ke Bos dulu.
+# Tujuh Piring · Naskah v3, versi ringkas (Putri & Ken, 25 Des 2026)
+Video panjang ±9 menit · 16:9 · panggung kertas & batik · cerita fiksi, tamat dalam satu video · tayang 20.00 WITA
+**Suara belum direkam.** Izin kredit ElevenLabs ditanyakan ke Bos dulu. Versi 15 menit disimpan di `naskah-v2-15-menit.md`.
 
+- **Kenapa ±9 menit (Bos 25 Des 14.25: "jangan langsung 15 menit"):** video 8-10 menit meledak 16%, hampir sama dengan 12-16 menit (18%); di bawah 8 menit cuma 6%. Batas 8 menit juga dijaga supaya iklan tengah bisa dipasang nanti.
 - **Topik:** warung & penglaris, peringkat 1 riset topik 25 Des (9 dari 18 videonya meledak, di 7 kanal berbeda) + hitungan mundur (judul berhitungan 30% meledak, tanpa hitungan 16%).
 - **Kalimat pertama = kejadiannya.** Tidak ada salam, logo, nama kanal, atau perkenalan.
 - **Kata yang kembali:** "Habis." Lawannya: "Masih ada."
-- **Hitungan:** tujuh piring, turun satu tiap malam. **Benda yang diulang:** piring, koin, sarung kotak-kotak, bungkusan daun pisang, bangku basah.
+- **Benda yang diulang:** piring, koin, sarung kotak-kotak, bungkusan daun pisang, bangku basah.
 - **Manusia yang salah:** Nenek, dengan kebohongan kecil yang semua orang pernah dengar.
 - **Tebakan penonton:** siapa yang punya piring kedua (satu kata).
 
 ---
 
 ## 0:00 · Jam dua belas
-*gelap · piring ditaruh di meja kayu, satu-satu · sendok beradu pelan*
+*gelap · piring ditaruh di meja kayu, satu-satu*
 
 RATIH: [low voice] Warung Nenek tutup jam sepuluh. Jam dua belas malam... ramai.
 
-*bangku kayu berderit · banyak sendok, tanpa suara orang*
+*banyak sendok, tanpa suara orang*
 
-RATIH: [softly] Nggak ada yang ngobrol, nggak ada yang lewat pintu. Cuma suara orang makan. Lahap sekali, kayak sudah lama nggak ketemu nasi.
+RATIH: [softly] Nggak ada yang ngobrol. Nggak ada yang lewat pintu. Cuma suara orang makan.
 
 RARA: [whispers] Empat... lima... enam... tujuh.
 
@@ -26,16 +27,14 @@ RARA: [whispers] Empat... lima... enam... tujuh.
 
 RATIH: [slowly] Nenek sudah pesan dua hal. Kalau dengar suara piring, jangan keluar kamar. Dan jangan dihitung.
 
-*hening · satu kursi diputar pelan*
-
 RATIH: [low voice] Rara baru ingat yang kedua.
 
-**Gambar:** detik 0 langsung meja panjang di warung gelap: enam tamu hitam-putih seperti foto lama, menunduk, makan. Yang ketujuh di ujung tidak makan; bajunya basah, wajahnya menghadap kita. Mata Rara di celah tirai. Waktu ia menghitung, enam sendok berhenti bersamaan dan kepala mereka tetap menunduk. Kursi paling ujung berputar pelan ke arah tirai.
+**Gambar:** detik 0 langsung meja panjang di warung gelap: enam tamu hitam-putih seperti foto lama, menunduk, makan. Yang ketujuh di ujung tidak makan; bajunya basah, wajahnya menghadap kita. Mata Rara di celah tirai. Waktu ia menghitung, enam sendok berhenti bersamaan.
 
-## 0:47 · Kucing yang bayar
-*ayam jantan · kompor minyak*
+## 0:35 · Kucing yang bayar
+*ayam jantan*
 
-RATIH: [softly] Paginya panci sudah kosong. Di meja ada tujuh piring. Enam bersih seperti habis dicuci. Yang ketujuh masih penuh, cuma hilang sesuap. Di sebelahnya ada tujuh uang logam, dijajar lurus.
+RATIH: [softly] Paginya, di meja ada tujuh piring. Enam bersih. Yang ketujuh masih penuh, cuma hilang sesuap. Di sebelahnya, tujuh uang logam.
 
 RARA: Nek, semalam hantunya makan lagi, ya?
 
@@ -45,19 +44,14 @@ RARA: Kucingnya bayar, Nek?
 
 *koin disapu ke kaleng*
 
-RATIH: [playfully] Nenek nggak jawab. Kalau ditanya soal malam, yang jawab tangannya. Koinnya disapu ke kaleng biskuit, cepat-cepat, terus kalengnya masuk ke bawah ranjang. Nggak pernah dipakai belanja. Itu sudah kaleng ketiga.
+RATIH: [playfully] Nenek nggak jawab. Koinnya disapu ke kaleng biskuit. Itu sudah kaleng kelima.
 
-RATIH: [softly] Rara umurnya delapan tahun. Tidurnya di kamar belakang warung, selimutan sarung kotak-kotak yang kebesaran. Dari kecil nggak mau diganti.
-Tiap pagi, di samping bantalnya, selalu ada bungkusan kecil dari daun pisang. Isinya sesuap nasi, masih hangat. Rara pikir itu dari Nenek.
-Terus ada Mas Danu. Tugasnya cuci piring. Kenyataannya, dia yang menghabiskan piring ketujuh.
+RATIH: [softly] Rara umurnya delapan tahun. Tidurnya di kamar belakang, pakai sarung kotak-kotak yang kebesaran. Tiap pagi, di samping bantalnya ada bungkusan daun pisang. Isinya sesuap nasi, masih hangat. Rara pikir itu dari Nenek.
 
-MAS DANU: [mouth full] Sayang, Ra. Masih penuh begini.
+**Gambar:** label kertas "Tegal, 2003". Deretan koin dari dekat, tangan Nenek menyapunya. Rara di kasur, sarung sampai menutupi kaki. Daun pisang dibuka, uap tipis.
 
-**Gambar:** deretan koin dari dekat → tangan Nenek menyapunya. Rara di kasur, sarung sampai menutupi kaki. Daun pisang dibuka, uap tipis. Mas Danu makan sambil melirik pintu.
-
-## 2:05 · Satu kata
-RATIH: [softly] Warungnya di seberang Stasiun Tegal. Waktu itu tahun 2003. Yang makan di situ kuli, tukang becak, sama orang yang ketinggalan kereta. Nenek hafal semuanya. Dia tahu siapa yang nggak doyan pedas, dia tahu siapa yang utangnya sudah panjang. Kuning telur paling besar selalu buat Rara.
-Jeleknya Nenek cuma satu. Itu pun cuma satu kata.
+## 1:20 · Satu kata
+RATIH: [softly] Nenek hafal semua yang makan di warungnya. Siapa yang nggak doyan pedas, siapa yang utangnya panjang. Jeleknya cuma satu. Itu pun cuma satu kata.
 
 *sandal diseret, berhenti di pintu*
 
@@ -67,83 +61,66 @@ NENEK: [flat] Habis.
 
 RATIH: [low voice] Padahal pancinya masih separuh. Rara lihat sendiri.
 
-RARA: Nek, itu masih...
+RATIH: [softly] Tukang becak itu mengangguk. Katanya nggak apa-apa. Terus dia mengayuh lagi, satu tangannya memegangi perut.
 
-NENEK: Sst.
+NENEK: [low voice] Dikasih satu, besok datang sepuluh. Nanti kita makan apa?
 
-RATIH: [softly] Tukang becak itu mengangguk. Katanya nggak apa-apa. Terus dia mengayuh lagi, pelan, satu tangannya memegangi perut.
+RATIH: [slowly] Mungkin kamu pernah dengar kalimat itu. Di rumahmu sendiri.
 
-NENEK: [low voice] Dikasih satu, besok datang sepuluh. Nanti kita sendiri mau makan apa?
+**Gambar:** dua bidikan bersebelahan: wajah tukang becak, lalu isi panci. Nenek menutup panci dengan kain.
 
-RATIH: [slowly] Kamu mungkin pernah dengar kalimat itu. Mungkin di rumahmu sendiri.
+## 2:05 · Penglaris
+RATIH: [low voice] Orang pasar mulai ngomong. Warung lain nasinya sisa, warung Nenek tiap malam habis. Pasti penglaris.
 
-**Gambar:** papan warung, rel di seberang jalan. Dua bidikan bersebelahan: wajah tukang becak, lalu isi panci. Nenek menutup panci dengan kain.
+RATIH: [low voice] Yang aneh justru bangku di depan warung. Nggak ada yang boleh duduk di situ. Kata Nenek, basah.
 
-## 3:05 · Penglaris
-RATIH: [low voice] Lama-lama orang pasar mulai ngomong. Warung lain nasinya sisa, warung Nenek tiap malam habis. Padahal lewat jam sepuluh nggak ada yang beli. Kata mereka penjelasannya cuma satu. Penglaris.
+*angin kering*
 
-MAS DANU: [nervous] Kata Bu Yati, kalau warung pakai penglaris, pasti ada yang ditanam di bawah mejanya.
-
-*kolong meja digeledah*
-
-RATIH: [playfully] Jadi mereka berdua masuk ke kolong meja. Yang ketemu cuma sandal sebelah, tutup botol, sama tempe goreng yang sudah jadi batu.
-
-MAS DANU: ...Itu punya saya.
-
-RATIH: [low voice] Di dalam warung nggak ada apa-apa. Yang aneh justru di luar.
-Di depan warung ada bangku panjang, dan nggak ada yang boleh duduk di situ. Rara pernah tanya kenapa. Jawaban Nenek pendek saja. Basah.
-
-*jangkrik · angin kering*
-
-RATIH: [slowly] Waktu itu kemarau. Sudah tiga bulan nggak turun hujan.
+RATIH: [slowly] Padahal sudah tiga bulan nggak turun hujan.
 
 *tetes air*
 
-RATIH: [low voice] Dan bangkunya memang basah. Dari ujung ke ujung, airnya menetes terus ke tanah yang retak-retak. Cuma ada satu bagian yang kering, di tengah. Kecil. Pas buat satu anak.
-Rara coba duduk di situ. Agak sempit. Tapi anehnya... rasanya pernah.
+RATIH: [low voice] Dan bangkunya memang basah. Cuma satu bagian yang kering, di tengah. Kecil. Pas buat satu anak.
 
-**Gambar:** orang pasar berbisik, siluet. Kolong meja, dua kepala. Bangku panjang di tanah retak, air menetes dari ujung papan; di tengahnya satu bentuk kering seukuran anak kecil. Rara duduk pas di situ.
+RATIH: [softly] Rara coba duduk di situ. Anehnya... rasanya pernah.
 
-## 4:35 · Rencana anak delapan tahun
-RATIH: [softly] Malam Jumat Kliwon, Rara punya rencana. Rencana anak delapan tahun. Kalau yang datang itu hantu, berarti hantunya lapar. Kalau lapar, ya dikasih makan.
+**Gambar:** orang pasar berbisik, siluet. Bangku panjang di tanah retak, air menetes dari ujung papan; di tengahnya satu bentuk kering seukuran anak kecil. Rara duduk pas di situ.
+
+## 2:45 · Masih ada
+RATIH: [softly] Malam Jumat Kliwon, Rara punya rencana. Kalau yang datang itu hantu, berarti hantunya lapar. Kalau lapar, ya dikasih makan.
 
 MAS DANU: Kamu kebanyakan dengar cerita horor di radio, Ra.
 
-RATIH: [softly] Dia siapkan satu piring nasi hangat, pakai telur dadar. Di pinggirnya diselipkan kertas kecil, tulisannya miring-miring. "Masih ada."
+RATIH: [playfully] Itu Mas Danu, yang cuci piring.
 
-*jam berdentang · piring · sendok*
+RATIH: [softly] Rara siapkan satu piring, pakai telur dadar. Di pinggirnya ada kertas kecil, tulisannya miring-miring. "Masih ada."
+
+*jam berdentang · sendok*
 
 RARA: [whispers] Empat... lima... enam.
 
-*menunggu*
-
 RATIH: [low voice] Piring ketujuh ada. Yang duduk nggak ada.
 
-*sendok-sendok jalan terus · napas, dekat sekali*
+*sendok jalan terus · napas, dekat sekali*
 
-RATIH: [slowly] Terus Rara dengar suara napas. Bukan dari meja.
+RATIH: [slowly] Terus Rara dengar suara napas. Dari sebelahnya.
 
-*hening total satu detik*
+*hening total satu detik · hantaman*
 
-RATIH: [low voice] Dari sebelahnya.
-
-*hantaman*
-
-RATIH: [nervous] Ada laki-laki jongkok di balik tirai yang sama. Bajunya basah kuyup. Enam orang yang di meja melihat nasi. Yang satu ini... melihat Rara.
+RATIH: [nervous] Ada laki-laki jongkok di balik tirai yang sama. Bajunya basah kuyup. Enam orang di meja melihat nasi. Yang satu ini... melihat Rara.
 
 *tetes air di lantai*
 
-RATIH: [slowly] Tangannya naik. Rara nggak bisa teriak. Tapi tangan itu cuma memegang ujung sarung Rara yang melorot, terus menariknya lagi, pelan-pelan, sampai ke bahu.
-Waktu Rara berani menengok, di situ sudah nggak ada siapa-siapa. Cuma lantai yang basah.
+RATIH: [slowly] Tangannya naik. Cuma menarik sarung Rara yang melorot, pelan-pelan, sampai ke bahu. Waktu Rara berani menengok, orangnya sudah nggak ada. Lantainya basah.
 
-**Gambar:** Rara menulis di lantai. Enam tamu hitam-putih duduk, kursi ketujuh kosong. Kamera geser pelan dari celah tirai ke samping Rara: separuh wajah laki-laki itu, air di ujung dagu. Tangannya merapikan sarung.
+**Gambar:** Rara menulis di lantai. Enam tamu duduk, kursi ketujuh kosong. Kamera geser pelan dari celah tirai ke samping Rara: separuh wajah laki-laki itu, air di ujung dagu. Tangannya merapikan sarung.
 
-## 6:05 · Hitung mundur
-RATIH: [softly] Paginya, piringnya tinggal enam. Kertas kecil itu hilang. Rara langsung paham aturannya. Satu piring yang sengaja disiapkan, satu tamu yang pulang dan nggak balik lagi.
+## 4:00 · Hitung mundur
+RATIH: [softly] Paginya, piringnya tinggal enam. Kertas kecil itu hilang. Satu piring yang sengaja disiapkan, satu tamu yang pulang.
 
 *jam berdentang*
 
-RATIH: [low voice] Malam kedua, yang duduk di piring itu tangannya besar, telapaknya luka bekas tali. Nasinya dikepal dulu, baru dimakan. Sebelum pudar, dia menoleh ke tirai.
+RATIH: [low voice] Malam kedua, kuli. Tangannya luka bekas tali.
 
 TAMU PRIA: [softly] Nuwun, Nduk.
 
@@ -151,31 +128,17 @@ RATIH: [softly] Lima.
 
 *jam berdentang*
 
-RATIH: [softly] Malam ketiga, simbah-simbah. Nasinya nggak disentuh. Cuma kuahnya, diseruput sampai bunyi.
+RATIH: [softly] Malam ketiga, simbah-simbah. Yang dihabiskan cuma kuahnya. Empat.
 
-TAMU TUA: [softly] Anget.
+*jam berdentang*
 
-RATIH: [softly] Empat.
-Malam itu Mas Danu ikut mengintip. Dan karena dia Mas Danu, yang dia lihat cuma piring ketujuh. Masih penuh, nggak ada yang jaga. Dia merangkak keluar, ambil sendoknya, terus...
+RATIH: [softly] Malam keempat, mbak-mbak berseragam pabrik. Telurnya dimakan paling akhir, sama seperti Rara. Tiga.
 
-*sendok ditahan · hening*
+RATIH: [low voice] Cuma piring ketujuh yang masih penuh terus. Dan tiap pagi, lantai di samping kasur Rara basah.
 
-RATIH: [slowly] Sendoknya ditahan dari seberang.
+**Gambar:** satu adegan makan per tamu, tangan dan piring dari dekat, wajahnya setengah gelap. Angka di papan tulis warung dihapus kapur: 6, 5, 4, 3. Jejak air dari pintu ke kasur.
 
-*piring bergetar · langkah lari*
-
-MAS DANU: [trembling] Tangannya dingin, Ra. Dingin, tapi nggak marah. Dia cuma geleng-geleng.
-
-RATIH: [softly] Malam keempat, mbak-mbak. Seragam pabriknya masih rapi. Telurnya dia simpan di pinggir piring, buat dimakan paling akhir. Rara juga selalu begitu. Mereka lihat-lihatan. Yang satu ketawa. Yang satu pudar.
-Tiga.
-
-*hening*
-
-RATIH: [low voice] Rara makin berani, sampai nggak sadar ada yang nggak ikut berkurang. Piring ketujuh masih penuh terus, cuma hilang sesuap. Dan tiap pagi, lantai di samping kasurnya basah.
-
-**Gambar:** satu adegan makan per tamu, tangan dan piring dari dekat, wajahnya setengah gelap. Angka di papan tulis warung dihapus kapur: 6, 5, 4, 3. Sendok ditarik dua arah. Jejak air dari pintu ke kasur.
-
-## 7:50 · Nenek tahu
+## 4:45 · Nenek tahu
 *piring jatuh*
 
 NENEK: [angry] Siapa yang suruh kamu ngasih makan mereka?
@@ -186,13 +149,9 @@ NENEK: [shouting] Nenek tahu mereka lapar!
 
 *hening*
 
-NENEK: [low voice] Selama mereka masih lapar, mereka cuma makan. Kalau yang lain sudah pulang semua... yang terakhir nggak akan minta nasi.
+NENEK: [low voice] Selama masih lapar, mereka cuma makan. Kalau yang lain sudah pulang... yang terakhir nggak akan minta nasi.
 
-RARA: Terus minta apa?
-
-RATIH: [slowly] Nenek diam lama sekali.
-
-RARA: Tapi kan Nenek juga tiap pagi ngasih Rara nasi bungkus.
+RARA: Tapi Nenek juga tiap pagi ngasih Rara nasi bungkus.
 
 NENEK: [slowly] ...Nasi bungkus apa?
 
@@ -202,53 +161,31 @@ RATIH: [low voice] Nenek nggak pernah membungkus nasi buat Rara. Sekali pun.
 
 **Gambar:** kertas "Masih ada" di tangan Nenek yang gemetar. Wajah Rara, lalu bungkusan daun di tangannya. Kamera turun ke lantai: jejak basah berhenti tepat di sebelah kasur.
 
-## 8:35 · Pintu dikunci
-RATIH: [low voice] Malam itu pintu kamar Rara dikunci dari luar. Buat jaga-jaga, kata Nenek.
-
-*jam berdentang dua belas · langkah basah mendekat · gagang pintu bergerak sekali*
-
-RATIH: [slowly] Gagangnya bergerak. Sekali. Terus berhenti. Rara baru mau lega.
-
-*tetes air, dekat*
-
-RATIH: [low voice] Waktu dia dengar tetes air... dari dalam kamar.
-
-*hening*
-
-RATIH: [softly] Dia memejamkan mata, pura-pura tidur. Ada yang jongkok di samping bantalnya. Ada yang ditaruh di situ, pelan sekali. Kecil, dan hangat.
-Waktu Rara membuka mata, yang ada cuma bungkusan daun pisang. Masih berasap.
-
+## 5:20 · Halaman terakhir
 *tiga ketukan keras di jendela · hantaman*
 
-MAS DANU: [nervous] Ra! Ini saya. Buka jendelanya. Kamu harus lihat ini.
+MAS DANU: [nervous] Ra! Ini saya. Kamu harus lihat ini.
 
-**Gambar:** gagang pintu dari dekat. Wajah Rara merem, bayangan jongkok lewat di dinding. Bungkusan daun di bantal, asapnya naik. Jendela diketuk: bayangan besar, ternyata rambut Mas Danu.
+RATIH: [softly] Yang dibawa Mas Danu buku utang warung. Di halaman paling akhir ada tulisan tangan Nenek. Judulnya "Habis." Di bawahnya, tujuh baris.
 
-## 9:30 · Halaman terakhir
+RATIH: [slowly] Kuli, tangannya luka. Simbah, minta kuahnya saja. Buruh pabrik, baru diberhentikan.
 
-RATIH: [softly] Yang dibawa Mas Danu buku utang warung. Sampulnya biru. Semua orang yang belum bayar ada di situ. Tapi Mas Danu membukanya dari belakang.
-Di halaman paling akhir ada tulisan tangan Nenek. Judulnya satu kata. "Habis."
-Di bawahnya, tujuh baris.
-Kuli, tangannya luka. Simbah, minta kuahnya saja. Buruh pabrik, baru diberhentikan.
-[slowly] Itu bukan utang orang ke Nenek. Itu utang Nenek ke orang.
+RATIH: [slowly] Halaman itu kebalikannya. Nenek yang berutang ke orang.
 
 *halaman dibalik angin*
 
-RATIH: [softly] Tahun 1998, harga beras naik terus. Orang yang kemarin masih kerja, hari ini sudah nggak. Mereka datang ke warung bukan bawa uang, cuma bawa lapar. Dan Nenek takut. Jadi dia pakai satu kata yang paling gampang.
-Tujuh kali dia bilang habis. Tujuh kali juga pancinya masih isi.
+RATIH: [softly] Tahun 1998, harga beras naik terus. Nenek takut. Tujuh kali dia bilang habis. Tujuh kali pancinya masih isi.
 
 RARA: Yang nomor tujuh siapa, Mas?
 
-RATIH: [low voice] Mas Danu nggak jawab. Bukunya diputar, biar Rara baca sendiri.
+RATIH: [low voice] Bukunya diputar, biar Rara baca sendiri.
 
 RARA: [slowly] "Bapak... anaknya tiga tahun."
 
-**Gambar:** halaman buku memenuhi layar; tiap baris yang dibaca berubah jadi tamu yang sudah kita lihat. Baris ketujuh: tintanya luntur kena air.
+**Gambar:** bayangan besar di jendela, ternyata rambut Mas Danu. Halaman buku memenuhi layar; tiap baris yang dibaca berubah jadi tamu yang sudah kita lihat. Baris ketujuh: tintanya luntur kena air.
 
-## 10:40 · Yang ketujuh
-*kunci pintu diputar*
-
-RATIH: [low voice] Kunci pintu diputar. Nenek sudah berdiri di situ. Entah dari kapan.
+## 6:15 · Yang ketujuh
+RATIH: [low voice] Nenek sudah berdiri di pintu. Entah dari kapan.
 
 NENEK: [trembling] Malam itu hujan.
 
@@ -265,35 +202,29 @@ RATIH: [softly] Di balik sarungnya ada anak kecil, lagi tidur.
 NENEK: Habis, Pak.
 
 RATIH: [slowly] Laki-laki itu melihat ke dalam warung, sebentar saja. Terus dia senyum. Katanya, nggak apa-apa, Bu.
-Lampu warung dimatikan. Hujannya nggak.
 
-*hujan reda · ayam jantan*
+*lampu dimatikan · hujan reda, ayam jantan*
 
-RATIH: [slowly] Paginya Nenek buka pintu. Laki-laki itu masih duduk di bangku depan, basah kuyup. Sarungnya dipakai menutupi anaknya. Anaknya kering.
-Di tangan anak itu ada bungkusan daun pisang. Isinya sesuap nasi. Entah dia dapat dari mana.
-Bapaknya... nggak bangun lagi.
-
-*hening*
+RATIH: [slowly] Paginya dia masih di bangku depan, basah kuyup. Sarungnya dipakai menutupi anaknya. Anaknya kering, tangannya memegang sesuap nasi, dibungkus daun pisang. Entah dari mana. Bapaknya... nggak bangun lagi.
 
 RARA: [trembling] Nek. Anaknya sekarang di mana?
 
 *hening panjang*
 
-RATIH: [slowly] Nenek nggak jawab. Nenek cuma melihat sarung yang dipakai Rara.
-Kotak-kotak. Kebesaran.
+RATIH: [slowly] Nenek cuma melihat sarung yang dipakai Rara. Kotak-kotak. Kebesaran.
 
-**Gambar:** warung yang sama tahun 1998, hujan dari potongan kertas. Bidikan yang sama persis dengan adegan tukang becak: wajah, lalu panci. Pagi: dua sosok di bangku dari belakang, satu kering satu basah. Kembali ke Rara; kamera turun ke sarungnya.
+**Gambar:** label kertas "Tegal, 1998", hujan dari potongan kertas. Bidikan yang sama persis dengan adegan tukang becak: wajah, lalu panci. Pagi: dua sosok di bangku dari belakang, satu kering satu basah. Kembali ke Rara; kamera turun ke sarungnya.
 
-## 12:00 · Piring terakhir
-RATIH: [softly] Malam itu Nenek yang masak. Tangannya gemetar. Dia siapkan dua piring, dua kertas, tulisannya sama. "Masih ada."
-Lewat jam dua belas sedikit, dua tamu pulang.
-[low voice] Tinggal satu.
+## 7:15 · Piring terakhir
+RATIH: [softly] Besok malamnya, Nenek yang masak. Dua piring, dua kertas. "Masih ada." Dua tamu pulang.
 
-*lampu padam · tetes air · langkah basah*
+RATIH: [low voice] Tinggal satu.
 
-RATIH: [low voice] Piring terakhir nggak disentuh. Langkahnya lewat begitu saja. Dari bangku depan, lewat meja, terus berhenti di pintu kamar Rara. Nenek sudah berdiri di sana.
+*lampu padam · langkah basah*
 
-NENEK: [trembling] Habis. Sudah habis, Pak. Pulang. Jangan anak ini.
+RATIH: [low voice] Piring terakhir dilewati begitu saja. Langkahnya berhenti di pintu kamar Rara. Nenek sudah berdiri di sana.
+
+NENEK: [trembling] Habis. Sudah habis, Pak. Jangan anak ini.
 
 *hening total dua detik*
 
@@ -303,36 +234,32 @@ BAPAK: [softly] Malam itu... saya lihat pancinya, Bu.
 
 BAPAK: [softly] Masih ada.
 
-RATIH: [slowly] Dia tahu. Dari dulu dia tahu Nenek bohong. Dan waktu itu, dia tetap bilang nggak apa-apa.
+RATIH: [slowly] Dari dulu dia tahu Nenek bohong. Dan waktu itu, dia tetap bilang nggak apa-apa.
 
-*Nenek menangis · kunci jatuh ke lantai*
+*Nenek menangis*
 
-RATIH: [softly] Nenek minggir.
-Laki-laki itu jongkok di samping kasur. Air masih menetes dari rambutnya. Bungkusan daunnya dibuka.
+RATIH: [softly] Nenek minggir. Laki-laki itu jongkok di samping kasur, membuka bungkusan daunnya.
 
 BAPAK: [softly] Makan dulu, Nak.
 
-RATIH: [softly] Sesuap nasi, masih hangat. Rara kenal rasanya. Itu rasa tiap pagi, selama lima tahun. Dan tiap malam, dia bayar. Satu koin buat satu suap.
+RATIH: [softly] Rara kenal rasanya. Itu rasa tiap pagi, selama lima tahun. Dan tiap malam, bapaknya bayar. Satu koin buat satu suap.
 
 RARA: [crying] Bapak... sudah makan?
 
 *hening*
 
-RATIH: [slowly] Lima tahun dia cari makan buat anaknya. Nggak ada satu orang pun yang pernah nanya itu ke dia.
+RATIH: [slowly] Lima tahun dia cari makan buat anaknya. Nggak ada yang pernah nanya itu ke dia.
 
 RARA: [softly] Masih ada, Pak.
 
 *piring digeser · satu sendok*
 
-RATIH: [softly] Piring terakhir itu dimakannya pelan-pelan, sampai bersih. Waktu dia mau menaruh koin, Rara yang geleng-geleng.
-Dan waktu sendoknya ditaruh, bangku di depan warung sudah kering.
+RATIH: [softly] Piring terakhir itu dimakannya sampai bersih. Dan bangku di depan warung, sudah kering.
 
-**Gambar:** warung gelap, hanya satu piring kena cahaya. Kaki basah melewati meja. Nenek merentangkan tangan di pintu. Bapak dari dekat: wajahnya biasa, capek, ramah. Tangan Rara mendorong piring. Tangan Bapak dengan koin, tangan kecil Rara menutupnya lagi. Bangku depan, tetes terakhir jatuh lalu berhenti.
+**Gambar:** warung gelap, hanya satu piring kena cahaya. Kaki basah melewati meja. Nenek merentangkan tangan di pintu. Bapak dari dekat: wajahnya biasa, capek, ramah. Tangan Rara mendorong piring. Bangku depan, tetes terakhir jatuh lalu berhenti.
 
-## 13:55 · Besoknya
+## 8:45 · Sekarang
 *siang · bel becak*
-
-RATIH: [softly] Besoknya tukang becak itu lewat lagi. Nggak mampir. Cuma lewat.
 
 NENEK: [shouting] Pak!
 
@@ -340,18 +267,11 @@ NENEK: [shouting] Pak!
 
 NENEK: [softly] Masih ada. Duduk.
 
-MAS DANU: Tempenya tinggal satu, Nek.
+RATIH: [softly] Sejak hari itu, nggak ada yang ditolak lagi.
 
-NENEK: Kasih dia.
+RATIH: [softly] Sekarang Rara tiga puluh satu tahun. Warungnya dia kasih nama baru. "Masih Ada." Nenek meninggal bulan lalu.
 
-RATIH: [playfully] Itu pertama kalinya Mas Danu merelakan tempe.
-
-**Gambar:** tukang becak duduk di bangku depan yang sudah kering. Nenek menyendok nasi sampai penuh.
-
-## 14:20 · Sekarang
-RATIH: [softly] Sekarang Rara tiga puluh satu tahun. Warungnya masih di seberang stasiun. Namanya diganti, dia cat sendiri, tulisannya masih miring-miring. "Masih Ada."
-Nenek meninggal bulan lalu.
-Tiap malam sebelum tutup, Rara tetap menaruh satu piring di bangku depan. Buat siapa saja yang lapar. Paginya selalu bersih.
+RATIH: [softly] Tiap malam, Rara menaruh satu piring di bangku depan, buat siapa saja yang lapar.
 
 *jam berdentang dua belas*
 
@@ -361,13 +281,11 @@ RATIH: [low voice] Tadi pagi... piringnya dua.
 
 RATIH: [slowly] Yang satu lagi... punya siapa, ya?
 
-*sepuluh detik gambar akhir: studio 101,3 redup, dua bingkai video*
+*gambar akhir: studio 101,3 redup, dua bingkai video*
 
 RATIH: [softly] Di sini 101,3. Masih ada... yang belum tidur?
 
-*lampu ON AIR padam*
-
-**Gambar:** papan "MASIH ADA" menyala. Bangku depan jam dua belas: satu piring, lalu kabut lewat, dua piring. Gambar terakhir sama dengan gambar pertama: sendok bergerak sendiri, kali ini dua.
+**Gambar:** tukang becak duduk di bangku depan yang sudah kering. Papan "MASIH ADA" menyala. Bangku depan jam dua belas: satu piring, lalu kabut lewat, dua piring. Gambar terakhir sama dengan gambar pertama: sendok bergerak sendiri, kali ini dua.
 
 ---
 
@@ -386,7 +304,7 @@ Cerita horor animasi Indonesia tentang warung yang dituduh pakai penglaris, pada
 Tegal, 2003. Rara delapan tahun, tidur di kamar belakang warung. Nenek sudah pesan: kalau dengar suara piring, jangan keluar, dan jangan dihitung. Rara menghitungnya.
 
 (bab bertimestamp, diisi dari video jadi)
-0:00 Jam dua belas · Kucing yang bayar · Satu kata · Penglaris · Rencana anak delapan tahun · Hitung mundur · Nenek tahu · Pintu dikunci · Halaman terakhir · Yang ketujuh · Piring terakhir · Sekarang
+0:00 Jam dua belas · Kucing yang bayar · Satu kata · Penglaris · Masih ada · Hitung mundur · Nenek tahu · Halaman terakhir · Yang ketujuh · Piring terakhir · Sekarang
 
 Cerita fiksi. Semua tokoh dan kejadian rekaan.
 #AnimasiHoror #CeritaHoror #HororIndonesia
@@ -396,11 +314,11 @@ Cerita fiksi. Semua tokoh dan kejadian rekaan.
 **Kata yang dicari, masuk ke mana** (YouTube = perkiraan vidIQ untuk Indonesia; Google = data Google Ads; tren = Google Trends untuk YouTube Indonesia):
 | Kata | Dicari per bulan | Tempatnya |
 |---|---|---|
-| cerita horor | YouTube ±521 rb · Google 12.100 | diucapkan Mas Danu (4:40), deskripsi baris 2, tag |
+| cerita horor | YouTube ±521 rb · Google 12.100 | diucapkan Mas Danu (2:55), deskripsi baris 2, tag |
 | animasi horor | YouTube ±245 rb, naik lebih dari 3x sejak pertengahan November | judul, deskripsi, tagar |
-| hantu | Google 165.000 | diucapkan Rara (0:55) dan Ratih (4:35) |
-| malam jumat kliwon | Google 4.400 | diucapkan Ratih (4:35) |
-| penglaris | (bagian dari topik terkuat) | diucapkan 2x (3:05-3:20), deskripsi |
+| hantu | Google 165.000 | diucapkan Rara (0:50) dan Ratih (2:45) |
+| malam jumat kliwon | Google 4.400 | diucapkan Ratih (2:45) |
+| penglaris | (bagian dari topik terkuat) | diucapkan Ratih (2:10), deskripsi |
 | warung, jam dua belas malam | (topik & waktu) | kalimat pertama |
 | cerita misteri, kisah horor | YouTube ±122 rb, ±172 rb | tag, caption TikTok/IG |
 | radio horor | YouTube ±109 rb | tag, nama kanal |
@@ -409,17 +327,20 @@ Cerita fiksi. Semua tokoh dan kejadian rekaan.
 
 **Komentar tersemat:** Rara masih menaruh satu piring tiap malam. Kak Ratih belum berani tanya yang satu lagi punya siapa.
 
-**Potongan 45 detik untuk TikTok/IG/FB/Shorts (adegan 0:00-0:47, tanpa kredit suara baru):**
+**Potongan 35 detik untuk TikTok/IG/FB/Shorts (adegan 0:00-0:35, tanpa kredit suara baru):**
 - TikTok: Warung Nenek tutup jam 10. Jam 12 malam ramai lagi. Cerita lengkapnya di YouTube Radio Kentongan. #ceritahoror #animasihoror #penglaris
 - Instagram: Nenek sudah pesan, jangan dihitung. Rara baru ingat yang kedua. Lengkapnya di YouTube, tautan di bio. #ceritahoror #animasihoror #hororindonesia
 - Facebook: Tujuh piring, tujuh koin, dan nggak ada satu pun pembeli. Cerita lengkapnya di YouTube Radio Kentongan.
 - Shorts: tautkan video panjangnya lewat "Video terkait".
 
-## Peta kejutan (dari 19 video panjang yang diukur: satu lonjakan tiap ±2,4 menit)
-0:45 sendok berhenti · 1:00 tujuh koin · 4:15 bangku basah di musim kemarau · 5:35 laki-laki di balik tirai yang sama (37%) · 7:10 sendok ditahan · 8:25 "nasi bungkus apa?" · 8:55 tetes air dari dalam kamar · 10:30 "Bapak, anaknya tiga tahun" · 11:50 sarung Rara (78%) · 12:50 "masih ada" (85%) · 14:50 piringnya dua (98%)
+## Peta kejutan (dari 19 video panjang yang diukur: satu lonjakan tiap ±2,4 menit; di sini tiap ±1 menit)
+0:20 sendok berhenti · 0:45 tujuh koin · 2:25 bangku basah di musim kemarau · 3:35 laki-laki di balik tirai yang sama (37%) · 5:10 "nasi bungkus apa?" (54%) · 5:22 ketukan di jendela · 6:10 "Bapak, anaknya tiga tahun" · 7:10 sarung Rara (75%) · 7:50 "masih ada" (82%) · 9:20 piringnya dua (97%)
+
+## Yang dibuang dari versi 15 menit
+Kolong meja dan tempe yang jadi batu, Mas Danu berebut sendok, pintu yang dikunci dari luar, perkenalan warung, dan sebagian penjelasan tahun 1998. Tidak ada petunjuk yang hilang: koin, sarung, bungkusan daun, lantai basah, dan bangku tetap terjawab sebelum menit 8:45.
 
 ## Pemeriksaan
-- Logika: Rara 3 tahun di 1998, 8 tahun di 2003, 31 tahun di 2026. Hujan hanya di 1998; tahun 2003 kemarau. Koin ketujuh = harga sesuap nasi yang ditaruh di samping bantal Rara. Bungkusan daun, lantai basah, sarung, dan bagian kering di bangku semuanya terjawab sebelum menit 13.
+- Logika: Rara 3 tahun di 1998, 8 tahun di 2003, 31 tahun di 2026. Hujan hanya di 1998; tahun 2003 kemarau. Tujuh piring → enam → lima → empat → tiga → (dua piring disiapkan Nenek) satu.
 - Ramah iklan: tidak ada darah, tidak ada anak yang meninggal, kematian hanya disebut. Pekerja miskin digambarkan dengan hormat.
-- Keaslian: `cek_orisinal.py` bersih (5 kata berurutan) terhadap 4.290 teks dan 36 transkrip video horor yang dibaca hari ini.
+- Lebih dari 8 menit, jadi iklan tengah tetap bisa dipasang nanti. Titiknya: 2:45, 5:20, 7:15 (tepat di pergantian bab).
 - Pemeran: Rara, Nenek, Mas Danu, Ratih = boneka & suara yang sudah ada. Tamu dan Bapak = suara TAMU yang sudah ada; gambarnya baru.

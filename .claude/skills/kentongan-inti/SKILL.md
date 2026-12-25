@@ -10,7 +10,7 @@ Channel Ternyata Begitu sudah diganti total. **Tebe & Nadia tidak dipakai lagi d
 **Dunia:** radio komunitas kecil 101,3 FM di gedung bekas kantor pos, ujung pasar sebuah kota kecil. Siaran 23.00–02.00. Jam studio selalu macet di **01.13**. Semua cerita **berlatar Indonesia** (Bos 5 Des).
 **Tagline:** "Masih ada yang belum tidur?"
 
-**VIDEO PANJANG = FOKUS UTAMA YOUTUBE (Bos 25 Des 13.25).** Tanpa pengenalan apa pun: detik 0 langsung kejadiannya. Topik dari peringkat `data/topik_video_panjang.csv` (warung & penglaris, ibadah, pamali magrib, hajatan & tetangga), ada hitungan, 15–25 menit, kata yang dicari masuk ke ucapan, subtitle, judul, deskripsi, caption. Aturan lengkap: `panduan/standar-video-panjang.md` §0A. Kalau tenaga atau kredit kurang, Shorts yang dikurangi.
+**VIDEO PANJANG = FOKUS UTAMA YOUTUBE (Bos 25 Des 13.25).** Tanpa pengenalan apa pun: detik 0 langsung kejadiannya. Topik dari peringkat `data/topik_video_panjang.csv` (warung & penglaris, ibadah, pamali magrib, hajatan & tetangga), ada hitungan, **mulai ±9 menit, tidak di bawah 8 menit (Bos 25 Des 14.25)**, kata yang dicari masuk ke ucapan, subtitle, judul, deskripsi, caption. Aturan lengkap: `panduan/standar-video-panjang.md` §0A. Kalau tenaga atau kredit kurang, Shorts yang dikurangi.
 
 ## DNA TERKUNCI 24 DES — PANGGUNG KERTAS (Bos 24 Des 13.55, 14.06, 14.09 — mengalahkan SEMUA aturan di bawah bila bertentangan)
 Bukti: `laporan/2026-12-24/dna-akun.md` (16 akun, 25 naskah). Bos: "saya tidak ingin kita terus berubah-ubah gayanya". **Gambar, pemeran, suara, dan bentuk cerita dikunci sampai 24 Jan 2027**; hanya Bos yang boleh membukanya. Yang boleh diperbaiki tiap minggu: cerita, kalimat pertama, judul.
