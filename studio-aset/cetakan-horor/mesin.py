@@ -74,6 +74,14 @@ def ayun(seg, k, lo=80, hi=560):
     for x, y in zip(t, g): call(T, "Add point", float(x), float(y))
     call([T, M], "Replace pitch tier"); o = call(M, "Get resynthesis (overlap-add)").values[0][:len(seg)]
     return np.pad(o, (0, len(seg) - len(o)))
+def ayun_jadi(seg, i, k):
+    """hasil ayun disimpan di audio/ayun dan ikut paket laptop: laptop tidak perlu Praat atau internet, dan suaranya sama persis"""
+    if abs(k - 1) < .02: return seg
+    f = FOLDER / f"audio/ayun/b{i:02d}_{k:.2f}.npz"; r = float(np.sqrt((seg ** 2).mean()) + 1e-9)
+    if f.exists():
+        q = np.load(f)
+        if abs(int(q["n"]) - len(seg)) <= 200 and abs(r / float(q["r"]) - 1) < .03: o = q["y"].astype(np.float64) / 32768; return np.pad(o, (0, max(0, len(seg) - len(o))))[:len(seg)]
+    o = np.clip(ayun(seg, k) * 32768, -32767, 32767).astype(np.int16); f.parent.mkdir(exist_ok=True); [z.unlink() for z in f.parent.glob(f"b{i:02d}_*.npz")]; np.savez_compressed(f, y=o, n=len(seg), r=r); return o.astype(np.float64) / 32768
 def ratakan(x, target=-20.0, kuat=.8, naik=17.0):
     """24 Des (K06 v5): bisikan ElevenLabs bisa 20 dB di bawah kalimat biasa -> hilang di speaker HP. Ratakan keras-lembut per frasa (warna bisik tetap), jeda tidak ikut dinaikkan."""
     from scipy.ndimage import uniform_filter1d as uf, gaussian_filter1d as gf
@@ -126,7 +134,7 @@ for b, L in zip(baris, LIN["baris"]):
         for d_, g_ in ((.071, .34), (.118, .30), (.187, .24), (.262, .19), (.349, .14), (.468, .09), (.611, .05)): n_ = int(d_ * SR); ek[n_:] += bs[:-n_] * g_ * L.get("gema", 1.0)
         seg = ek * .9
     b["seg"] = regang(seg, f, LIN.get("nada", {}).get(b["siapa"], 0) if KERTAS else 0); b["f"] = f
-    if KERTAS: b["seg"] = ayun(b["seg"], L.get("ayun", (LIN.get("ayun") or {}).get(b["siapa"], 1.0)))
+    if KERTAS: b["seg"] = ayun_jadi(b["seg"], baris.index(b), L.get("ayun", (LIN.get("ayun") or {}).get(b["siapa"], 1.0)))
     if KERTAS: b["seg"] = ratakan(b["seg"], LIN.get("perata", -20.0) + L.get("keras", 0))
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
     if KERTAS and b is baris[0]:                                # 24 Des: tidak ada hening di awal; potong sampai bunyi pertama (akun viral: suara mulai 0,00 dtk)
@@ -519,7 +527,7 @@ for E in LIN.get("sfx", []):
         s_ = lp(s_, E.get("terang", 2100)); s_ = s_ / rms1(s_) + bp(rng.standard_normal(n_), 900, 2600) * .10; L_ = np.concatenate([s_ * am, np.zeros(int(1.1 * SR))]); ir = [np.concatenate([[1.0], .055 * r_.standard_normal(int(1.1 * SR)) * np.exp(-np.arange(int(1.1 * SR)) / SR / .34)]) for _ in (0, 1)]; add_lapis(np.stack([lp(sg.fftconvolve(L_, q_)[:len(L_)], 3200) for q_ in ir], 1), t0, .044 * g)   # + gema ruang supaya tidak terdengar seperti dengung mesin
     elif j == "terkam":     # 24 Des: wajah hantu menerkam ke layar: gugus dawai digesek pendek + dentum rendah + desir (tanpa teriakan), dipakai di jeda tanpa ucapan
         n_ = int(E.get("dur", 1.5) * SR); x_ = np.arange(n_) / SR; r_ = np.random.default_rng(E.get("benih", 3)); s_ = sum(sum(np.sin(2 * np.pi * f_ * k_ * (x_ + .0009 * np.sin(2 * np.pi * r_.uniform(5, 8) * x_)) + r_.uniform(0, 6)) / k_ ** 1.1 for k_ in range(1, 7)) for f_ in (233.1, 246.9, 329.6, 349.2, 466.2, 493.9, 659.3, 698.5)); s_ = lp(s_, 3600); s_ = s_ / rms1(s_) * np.exp(-x_ / .26)
-        s_ += np.sin(2 * np.pi * np.cumsum(92 - 46 * (1 - np.exp(-x_ / .08))) / SR) * np.exp(-x_ / .24) * 2.0 + bp(rng.standard_normal(n_), 260, 2400) * np.exp(-x_ / .07) * 1.6; ir_ = r_.standard_normal(int(.9 * SR)) * np.exp(-np.arange(int(.9 * SR)) / SR / .25) * .02; s_ = s_ + lp(sg.fftconvolve(s_, ir_)[:n_], 2600); s_[-int(.2 * SR):] *= np.linspace(1, 0, int(.2 * SR)); add(serang(s_, 3), t0, .16 * g)
+        s_ += np.sin(2 * np.pi * np.cumsum(92 - 46 * (1 - np.exp(-x_ / .08))) / SR) * np.exp(-x_ / .24) * 2.0 + bp(rng.standard_normal(n_), 260, 2400) * np.exp(-x_ / .07) * 1.6; ir_ = r_.standard_normal(int(.9 * SR)) * np.exp(-np.arange(int(.9 * SR)) / SR / .25) * .02; s_ = s_ + lp(sg.fftconvolve(s_, ir_)[:n_], 2600); s_[-int(.2 * SR):] *= np.linspace(1, 0, int(.2 * SR)); s_ = serang(s_, E["serang"]) if E.get("serang") else s_; add(serang(s_, 3), t0, .16 * g)
     elif j == "napas":      # napas berat dekat telinga: tarik lalu embus
         for q_, (d0, d_, f1, f2, gg) in enumerate(((0, .75, 700, 2600, .8), (.95, 1.15, 320, 1500, 1.0))): n_ = int(d_ * SR); add_lapis(serang(bp(rng.standard_normal(n_), f1, f2) * np.hanning(n_) ** 1.3, 40), t0 + d0, .10 * g * gg, pan=E.get("pan", .55))
     elif j == "cungkil":    # ujung kunci mencungkil foto: gesekan kertas pendek berulang + ketukan kecil di bingkai

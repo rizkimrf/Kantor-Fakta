@@ -9,12 +9,10 @@
 
 ## Berikutnya
 1. [x] **08.59 selesai 09.05:** PANJANG-01 riset fakta (21 butir READY) + kerangka 10 menit di `laporan/2026-12-25/panjang-01/riset.md`; kartu Kantor & dokumen dibetulkan. **Berikutnya untuk PANJANG-01:** naskah lengkap ±7.000 huruf dari kerangka itu (Putri), cek naskah Ken, baru tanya izin kredit suara.
-2. **Sesudah suara masuk** (`git pull`, `c08/audio/narasi.mp3` ada), per cerita:
-   a. `python scripts/ukur_akting.py laporan/2026-12-25/naskah/c08` → isi `"ayun"` di linimasa sesuai `saran_ayun` (Ratih paling sering perlu ±1,25; tokoh yang sudah ≥ 3,0 biarkan 1,0).
-   b. `python3 studio-aset/cetakan-horor/mesin.py <folder> --suara-ke /tmp/c8.wav && python scripts/ukur_suara.py /tmp/c8.wav`; baca baris "lapisan": efek ≤ ±18 per menit, latar −13 dB atau lebih pelan, selisih tokoh ≤ 3 dB (uji suara tiruan 04.45: 18,3 & 17,6 per menit, −13,2 & −14,2 dB; `cek_kertas.py` 16/16 dan 19/19).
-   c. Lembar kontak + lihat gambar per kalimat (aturan Bos 00.05: ekspresi, perubahan perasaan, logika ruang). Perhatikan: `awal` (mulut Buyut ikut gelas), `teguk` (air turun tepat di kata), `main_buyut` (kepala berputar lalu menerkam di jeda), `jangan` (bohlam padam ≤ 0,4 dtk).
-   d. Render. Adegan dua cerita ini ringan (0,1–0,4 dtk per bingkai), jadi bisa dicoba di cloud (±10 menit) sebelum meminta laptop.
-   e. `python3 scripts/cek_kertas.py`, `scripts/periksa_akhir.py`, sampul (`SAMPUL`/`sampul()` BELUM ditulis di kedua adegan), pratinjau ke Bos dulu ("nanti kirimkan dulu buat saya preview"), baru ke `antrean/` dan kartu Kantor.
+2. [x] **Cerita 8 & 9 dirakit 10.24–11.32 (Bos 10.24: "buat cerita berikutnya untuk saya produksi di laptop siang ini").** Paket: `Cerita 8 - Sebentar.zip`, `Cerita 9 - Boros.zip` + pratinjau, dikirim di chat. Lulus `periksa_akhir.py` (COCOK semua, 22/22) dan diuji di folder mirip laptop tanpa Praat/pip (gambar beda 0,000%, suara beda ≤ 0,14 dB). Cerita 8 53,8 dtk, Cerita 9 51,9 dtk.
+   - Hasil olahan nada (`ayun`) sekarang disimpan di `audio/ayun/*.npz` dan ikut paket, jadi laptop tidak perlu Praat atau internet. Jalankan `mesin.py <folder> --suara-ke x.wav` sekali sebelum membungkus; pembungkus menolak kalau kosong.
+   - Pelajaran: kamera jangan `getar` pada bisikan (cek_mulus membacanya patah); lampu berkedip cepat juga; `terkam` sesudah hening pakai `"serang": 22`; sampul: tulisan di y 285–1600, wajah 250–1670.
+   - Menunggu Bos: tonton pratinjau, jalankan ANTREAN.bat, lalu unggah 26 & 27 Des 19.30.
 3. PANJANG-02 dan Cerita 11: naskah lengkap (izin kredit suara ditanyakan lagi).
 
 ## Menunggu kata Bos

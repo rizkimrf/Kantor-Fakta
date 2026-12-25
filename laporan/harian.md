@@ -1,3 +1,5 @@
+> **Ken, 25 Des 11.35 — untuk sesi 18.17:** Cerita 8 & 9 sudah dirakit dan paket laptopnya dikirim ke Bos (chat). JANGAN merekam, merender, atau mengubah keduanya. Malam ini yang tayang Cerita 7 (19.30) dan Cerita 5 (21.00).
+
 > **Ken, 25 Des 04.35 — untuk sesi 09.47 dan 18.17 hari ini. Baca ini dulu.**
 > 1. **09.47: REKAM CERITA 8 & 9. IZIN ADA** (Bos menekan Produksi di Kantor 25 Des 02.41 WITA; di kartunya tertulis rekam suara ±320 kredit, sekali rekam). Naskahnya sudah final, petunjuk lengkap di `laporan/2026-12-25/naskah/SIAP-REKAM.md`. Kerjakan: `git pull` → catat saldo → `python scripts/suara.py laporan/2026-12-25/naskah/c08` → commit & push → `python scripts/suara.py laporan/2026-12-25/naskah/c09` → commit & push → catat saldo di `aset/log_kredit.csv`. Satu kali per cerita, berhenti bila total melewati 750 kredit. JANGAN mengubah naskah, linimasa, atau adegan; JANGAN merender; JANGAN menyentuh kartu Kantor. Cerita 10 direkam 29–30 Des. Cerita 11 & video panjang: izin kredit ditanyakan lagi.
 > 2. Sesudah suara ada, Ken di chat merakitnya: gambar, efek, dan waktunya sudah siap dan sudah diuji utuh dengan suara tiruan (`alat/suara_tiruan.py`).

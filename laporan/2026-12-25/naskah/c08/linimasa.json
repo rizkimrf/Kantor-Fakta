@@ -380,7 +380,8 @@
    "geser": -0.46,
    "dur": 0.9,
    "puncak": 2,
-   "g": 1.0
+   "g": 1.0,
+   "serang": 22
   },
   {
    "jenis": "kotakmusik",
@@ -511,7 +512,8 @@
    "geser": -0.4,
    "dur": 0.8,
    "puncak": 2,
-   "g": 1.0
+   "g": 1.0,
+   "serang": 22
   },
   {
    "jenis": "dentum",

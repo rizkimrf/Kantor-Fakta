@@ -9,7 +9,7 @@ def awal(u, T, p, M):
     s = 1.52; xy = (540, 1062); g = 2.2 * halus(u, 2.1, 4); abang(im, cam, xy, s, u, kepala=False)
     for q in ('ab_lki', 'ab_lka'): tempel(im, S[q], dx=0, dy=18 + g, sx=1.12, cam=cam)
     tempel(im, S['sm_depan'], cam=cam); abang(im, cam, xy, s, u, badan=False, lirik=(0, 4), alis=.4, m=0); bohlam_putus(im, cam, (540, 1322 + g), 1.04, u); tempel(im, S['ab_jari'], dx=0, dy=22 + g, sx=1.12, cam=cam); tetes(im, cam, u + .55, ((258, 716, .10, 330), (823, 706, 1.05, 360)), 1.0)
-    n = 1 + .05 * halus(u, 13, 1); o = cahaya(im, u, [(540, 1230, 520, .62 * n, FOTO), (540, 1230, 250, .20 * n, HANGAT), (540, 1640, 560, .42, HANGAT), (180, 300, 700, .34, DINGIN), (900, 330, 420, .34, DINGIN)], biru=.86, jenuh=.74, terang=1.04); return silau(o, 540, 1190, 250, .60 * n)
+    n = 1 + .05 * halus(u, 13, 1); o = cahaya(im, u, [(540, 1230, 520, .62 * n, FOTO), (540, 1230, 250, .20 * n, HANGAT), (540, 1640, 560, .42, HANGAT), (180, 300, 700, .34, DINGIN), (900, 330, 420, .34, DINGIN)], biru=.86, jenuh=.74, terang=1.33); return silau(o, 540, 1190, 250, .60 * n)
 def _titik(im, cam, x, y, s, k, u): o = silau(im, *layar(cam, x, y - 70 * s), 210 * s * cam[0] + 40, k * (1 + .06 * halus(u, 12))); return o
 # 1b. Rara di jendela dapur; kabel yang sudah dipotong tergantung di depan
 def kabel(u, T, p, M):
@@ -28,8 +28,8 @@ def dua_malam(u, T, p, M):
     o = cahaya(q, u, L, biru=.92, jenuh=.62, terang=1.06); return _titik(o, cam, 724, 1062, .38, .95, u) if n == 0 else _titik(o, cam, campur(300, 372, eio((u - k) / .9)), 1262, .62, .85, u)
 # 4. "Dik... gelap."
 def dik(u, T, p, M):
-    d = p['dik']; lj = eio((u - T + .38) / .18); cam = getar((1, 540, 960, 540, 960), u - d, 9); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .45).astype(np.uint8); s = 2.10 + .12 * eio(u / T) + 1.0 * lj; abang(im, cam, (540, 1340 + 270 * lj), s, u, m=max(M.m('abang'), .8 * lj), alis=.9, lirik=(0, 3)); bohlam_putus(im, cam, (540, 1730 + 260 * lj), 1.5, u)
-    n = 1 + .06 * halus(u, 13, 1); o = cahaya(im, u, [(540, 1560, 700, .95 * n, HANGAT), (540, 900, 640, .62, FOTO)], biru=.74, jenuh=.70, terang=1.05); return silau(o, 540, 1560, 330, .62 * n * (1 - .6 * lj))
+    d = p['dik']; lj = eio((u - T + .38) / .18); cam = (1, 540, 960, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .45).astype(np.uint8); s = 2.10 + .12 * eio(u / T) + 1.0 * lj; abang(im, cam, (540, 1340 + 270 * lj), s, u, m=max(M.m('abang'), .8 * lj), alis=.9, lirik=(0, 3)); bohlam_putus(im, cam, (540, 1730 + 260 * lj), 1.5, u)
+    n = 1 + .03 * halus(u, 13, 1); o = cahaya(im, u, [(540, 1560, 700, .95 * n, HANGAT), (540, 900, 640, .62, FOTO)], biru=.74, jenuh=.70, terang=1.05); return silau(o, 540, 1560, 330, .62 * n * (1 - .6 * lj))
 # 5. lebih kecil dari Rara
 def tinggi(u, T, p, M):
     k = p['kok']; cam, _ = bidik(u, T, (0, (1.14, 540, 1120), (1.26, 520, 1110)), batas=BR); im = (kosong('bg_kamar', cam) * .78).astype(np.uint8); ax, ay, as_ = 330, 1190, .74; abang_utuh(im, cam, (ax, ay), as_, u, lirik=(10, -4), alis=.5, m=0); bx, by = ax + 30, ay + 250; bohlam_putus(im, cam, (bx, by), .50, u); X, Y, s = 730, 1010, .98; v = keluar((u - k + .2) / .5); wx, wy = campur(620, 372, v), campur(1330, 806, v)
@@ -64,12 +64,12 @@ def satu_gelap(u, T, p, M):
 # 9. Kakek menekan sakelar berkali-kali
 def gelap(u, T, p, M):
     n_ = p['nyalakan']; cam, _ = bidik(u, T, (0, (1.40, 500, 990), (1.56, 500, 980)), batas=BR); im = (kosong('bg_ruang', cam) * .55).astype(np.uint8); X, Y, s = 440, 1010, .98; tk = .5 + .5 * math.sin(u * 13); sakelar(im, cam, (770, 960), .52, tk > .5); wx, wy = 742, 1052 + 16 * tk
-    orang(im, cam, 'kk', (X, Y), s, u, kiri=(-122, 424), kanan=((wx - X) / s, (wy - Y) / s), depan=('kiri', 'kanan'), condong=.05, kepala=dict(lirik=(22 - 40 * eio((u - n_ + .3) / .2) * (u < n_ + .4), 2), m=M.m('kakek'), alis=1.4, sipit=.12, rot=.04)); return cahaya(im, u, [(*layar(cam, 420, 860), 520, .62, DINGIN), (*layar(cam, 780, 900), 360, .30, FOTO)], biru=1.05, jenuh=.40, terang=1.05)
+    orang(im, cam, 'kk', (X, Y), s, u, kiri=(-122, 424), kanan=((wx - X) / s, (wy - Y) / s), depan=('kiri', 'kanan'), condong=.05, kepala=dict(lirik=(22 - 40 * eio((u - n_ + .3) / .2) * (u < n_ + .4), 2), m=M.m('kakek'), alis=1.4, sipit=.12, rot=.04)); return cahaya(im, u, [(*layar(cam, 420, 860), 520, .62, DINGIN), (*layar(cam, 780, 900), 360, .30, FOTO)], biru=1.05, jenuh=.40, terang=1.28)
 # 10. "Jangan, Kek. Boros."
 def jangan(u, T, p, M):
     b = p['boros']; mt = p.get('tiup', T - .45); cam, _ = bidik(u, T, (0, (1.02, 540, 960), (1.12, 530, 955)), batas=BR); im = (kosong('bg_ruang', cam) * .50).astype(np.uint8); hd = 1 - eio((u - mt) / .10); abang(im, cam, (300, 1150), 1.12, u, m=max(M.m('abang'), .35 * eio((u - mt + .30) / .2) * (u < mt + .1)), lirik=(12, -3), alis=.2, senyum=u > b + .5 and u < mt - .3); bohlam_putus(im, cam, (300, 1490), .92, u, nyala=hd); sakelar(im, cam, (760, 900), 1.06, u < .55); r = .92 - .05 * eio((u - .45) / .1); TG.tangan(im, cam, 'ta', (640, 1108 - 26 * eio((u - .05) / .4) + 16 * eio((u - .55) / .1)), .74, r, .3, [.04, .82, .92, .96, .60], u, potong=1560)
     n = 1 + .06 * halus(u, 13, 1); o = cahaya(im, u, [(*layar(cam, 300, 1400), 620, 1.05 * n * hd, HANGAT), (*layar(cam, 330, 900), 460, .46 * hd, FOTO), (*layar(cam, 860, 980), 380, .40 * hd + .05, HANGAT)], biru=.70 + .40 * (1 - hd), jenuh=.66 - .30 * (1 - hd), terang=1.05 * (1.62 - .62 * hd)); return _titik(o, cam, 300, 1460, .92, .8 * n * hd, u) if hd > .03 else o
-def radio(u, T, p, M): isi = satu_gelap(1.4, 9, dict(kakek=99), M); KAM.clear(); return panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8), redup=.92 - .5 * (math.sin(u * 23) > .7) * (u > T - 2.2) * (u < T - 1.5))
+def radio(u, T, p, M): isi = satu_gelap(1.4, 9, dict(kakek=99), M); KAM.clear(); return panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8), redup=.92 - .30 * eio((u - T + 2.25) / .55))   # di kata "mati?" lampunya meredup sekali dan tidak kembali
 ADEGAN = dict(awal=awal, kabel=kabel, potong=potong, dua_malam=dua_malam, dik=dik, tinggi=tinggi, abangmu=abangmu, nyalain=nyalain, satu_gelap=satu_gelap, gelap=gelap, jangan=jangan, radio=radio)
 def sampul():                                                   # wajah, bohlam & tulisan di dalam petak 3:4 Instagram (y 240-1680)
     cam = (1.2, 540, 800, 540, 960); im = np.zeros((H, W, 3), np.uint8); tempel(im, S['luar'], cam=cam); im = (im * .86).astype(np.uint8); tempel(im, S['sm_tiang'], cam=cam); tempel(im, S['kabel_atas'], dx=880 - 540, dy=130 - 200, sx=.92, rot=.02, cam=cam); tempel(im, S['sm_dalam'], cam=cam)

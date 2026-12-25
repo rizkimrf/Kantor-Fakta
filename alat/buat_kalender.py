@@ -7,8 +7,8 @@ JADWAL = [  # id, folder antrean, tanggal, jam, judul, tahap, tahap_waktu, sumbe
  ('cerita-6', '2026-12-23_k06-potong-kuku-malam', '2026-12-24', '20.30', 'Cerita 6 · Potong Kuku Malam', 'Tayang', '2026-12-24T19:45:09Z', V5 / 'k06', 'Sudah tayang. Komentar tersemat belum terpasang di YouTube (0 komentar): salin dari kartu ini, lalu sematkan. Sampul baru juga ada di sini.'),
  ('cerita-7', '2026-12-23_k07-cermin-ditutup-kain', '2026-12-25', '19.30', 'Cerita 7 · Cermin Ditutup Kain', 'Siap upload', '2026-12-24T12:00:00Z', V5 / 'k07', 'Judul dan komentar tersemat BARU (25 Des, hasil riset). Pakai sampul baru di kartu ini.'),
  ('cerita-5', '2026-12-22_k05-dipanggil-sekali', '2026-12-25', '21.00', 'Cerita 5 · Dipanggil Sekali', 'Siap upload', '2026-12-24T16:51:57Z', V5 / 'k05', 'Judul dan komentar tersemat BARU (25 Des, hasil riset). Videonya di laptop, folder HASIL. Pakai sampul baru di kartu ini.'),
- ('cerita-8', 'cerita-8-sebentar', '2026-12-26', '19.30', 'Cerita 8 · Sebentar', 'Render', '2026-12-25T02:55:00Z', N / 'c08', 'Suara direkam 25 Des 09.54. Paket laptop: Cerita 8 dan 9.zip di chat. Ekstrak ke D:\\Radio Kentongan, lalu klik ANTREAN.bat.'),
- ('cerita-9', 'cerita-9-boros', '2026-12-27', '19.30', 'Cerita 9 · Boros', 'Render', '2026-12-25T02:55:00Z', N / 'c09', 'Suara direkam 25 Des 09.54. Paket laptop: Cerita 8 dan 9.zip di chat. Ekstrak ke D:\\Radio Kentongan, lalu klik ANTREAN.bat.'),
+ ('cerita-8', 'cerita-8-sebentar', '2026-12-26', '19.30', 'Cerita 8 · Sebentar', 'Render', '2026-12-25T02:55:00Z', N / 'c08', 'Suara direkam 25 Des 09.54. Paket laptop: Cerita 8 - Sebentar.zip di chat. Ekstrak ke D:\\Radio Kentongan, lalu klik ANTREAN.bat.'),
+ ('cerita-9', 'cerita-9-boros', '2026-12-27', '19.30', 'Cerita 9 · Boros', 'Render', '2026-12-25T02:55:00Z', N / 'c09', 'Suara direkam 25 Des 09.54. Paket laptop: Cerita 9 - Boros.zip di chat. Ekstrak ke D:\\Radio Kentongan, lalu klik ANTREAN.bat.'),
  ('cerita-10', 'cerita-10-nanti-dijemput', '2026-12-31', '21.00', 'Cerita 10 · Nanti Dijemput', 'Naskah', '2026-12-24T16:40:00Z', N / 'c10', 'Khusus malam tahun baru. Naskah final. Suara direkam 29-30 Desember.'),
 ]
 D = []

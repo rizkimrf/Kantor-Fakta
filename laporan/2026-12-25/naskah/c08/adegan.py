@@ -36,7 +36,7 @@ def teguk(u, T, p, M):
     gelas(im, cam, (GX, GY + 30), 1.10, isi + .012 * math.sin(u * 11) * (q1 * (1 - eio((u - a - .7) / .5)) + q2), u); return cahaya(im, u, [(*layar(cam, 900, 1000), 620 * cam[0], .46, DINGIN), (*layar(cam, 540, 1240), 420 * cam[0], .30 + .55 * dk, FOTO), (*layar(cam, 872, 1450), 260 * cam[0], .42, HANGAT)], biru=.66, jenuh=.60, terang=1.08)
 # 4. "Asin."
 def asin(u, T, p, M):
-    a = p['asin']; lj = eio((u - T + .40) / .18); cam = getar((1, 540, 960, 540, 960), u - a, 12); im = (kosong('bg_kamar', (1.6, 540, 900, 540, 960)) * .22).astype(np.uint8); s = 2.55 + .16 * eio(u / T) + 1.0 * lj; kr = eio((u - a) / .12) * (1 - eio((u - a - .5) / .4))
+    a = p['asin']; lj = eio((u - T + .40) / .18); cam = (1, 540, 960, 540, 960); im = (kosong('bg_kamar', (1.6, 540, 900, 540, 960)) * .22).astype(np.uint8); s = 2.55 + .16 * eio(u / T) + 1.0 * lj; kr = eio((u - a) / .12) * (1 - eio((u - a - .5) / .4))
     buyut(im, cam, (540, 1530 + 230 * lj), s, u, lirik=(0, 2 + 6 * kr), m=max(M.m('buyut'), .85 * lj), sipit=.30 + .55 * kr - .25 * lj, rot=.03 * math.sin(u * 2)); return cahaya(im, u, [(540, 860, 760, 1.06, FOTO), (860, 420, 500, .22, HANGAT)], biru=.66, jenuh=.70, terang=1.06)
 # 5. Nenek mengenali ibunya; fotonya ada di dinding
 def kaget(u, T, p, M):
