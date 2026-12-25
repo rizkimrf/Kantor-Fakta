@@ -68,5 +68,107 @@
    "Ratih di meja radio; lampu studio berkedip"
   ],
   "alasan_v3": "25 Des 04.xx (Bos 02.39): kesalahan Kakek dibuat jelas (Abang mengambil air untuk Kakek), Rara sendiri yang menenangkan Abang, kalimat dibuat lisan. Rincian: laporan/2026-12-25/riset-naskah-suara-emosi.md"
- }
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0.0,
+    5.0
+   ],
+   "narasi": "Nek, kok lampu sumur nyala lagi? Padahal kabelnya sudah dipotong Kakek.",
+   "visual": "Abang memegang bohlam menyala di samping sumur, menatap penonton",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    5.3,
+    8.6
+   ],
+   "narasi": "Sudah, biar gelap saja. Boros.",
+   "visual": "Kakek memegang tang, kabel terpotong di tangannya, menutup pintu dapur",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    9.0,
+    14.9
+   ],
+   "narasi": "Malam pertama, lampunya di sumur. Malam kedua, sudah di jendela.",
+   "visual": "titik lampu di sumur; lalu titik yang sama di balik jendela kamar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.9,
+    17.3
+   ],
+   "narasi": "Dik... gelap.",
+   "visual": "bohlam menyala tepat di wajah Abang, memenuhi jendela",
+   "pembicara": "abang"
+  },
+  {
+   "dtk": [
+    18.3,
+    22.7
+   ],
+   "narasi": "Nek, dia manggil Rara \"Dik\". Kok badannya lebih kecil dari Rara?",
+   "visual": "Rara mengukur tinggi: tangannya di atas kepala Abang",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    23.4,
+    30.7
+   ],
+   "narasi": "Itu abangmu, Nak. Dulu dia ambil air buat Kakek, lampu sumurnya malah dimatikan.",
+   "visual": "Nenek; lalu ember kecil & sandal kecil di bibir sumur, tangan Kakek di sakelar, lampunya padam",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    32.4,
+    36.0
+   ],
+   "narasi": "Bang, Rara nyalain semua lampu, ya. Biar nggak gelap.",
+   "visual": "Rara menyalakan lampu satu per satu; Abang duduk di tengah cahaya, tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    36.6,
+    39.3
+   ],
+   "narasi": "Cuma lampu kamar Kakek yang nggak mau nyala.",
+   "visual": "satu jendela tetap hitam",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.8,
+    41.9
+   ],
+   "narasi": "Siapa itu? Nyalakan lampunya!",
+   "visual": "Kakek menekan sakelar berkali-kali; gelap",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    42.6,
+    45.3
+   ],
+   "narasi": "Jangan, Kek. Boros.",
+   "visual": "tangan kecil Abang di sakelar (susunan sama dengan tangan Kakek di baris 6), wajahnya diterangi bohlam; klik, gelap",
+   "pembicara": "abang",
+   "twist": true
+  },
+  {
+   "dtk": [
+    46.6,
+    50.1
+   ],
+   "narasi": "Kamu tidur lampunya nyala, atau mati?",
+   "visual": "Ratih di meja radio; lampu studio berkedip",
+   "pembicara": "ratih"
+  }
+ ]
 }

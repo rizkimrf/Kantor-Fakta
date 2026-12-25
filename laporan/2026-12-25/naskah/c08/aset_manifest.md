@@ -1,0 +1,2 @@
+# Manifes aset — Cerita 8 "Sebentar" (gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, `adegan.py`); tokoh Rara, Nenek, Buyut, Mas Danu rancangan sendiri; permainan di layar TV karangan sendiri (kotak-kotak sederhana), bukan tiruan gim yang ada. Semua efek bunyi (teguk, garam, tuang, weker, bunyi gim), kotak musik, dawai: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 25 Des 2026. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.

@@ -35,9 +35,7 @@
   "abang": 1.0
  },
  "ayun": {
-  "ratih": 1.25,
-  "tamu_tua": 1.1,
-  "tamu_anak": 1.1
+  "ratih": 1.28
  },
  "penutup": [
   {
@@ -122,7 +120,11 @@
    "sub_y": 1400,
    "tr": 0,
    "gerak": "diam",
-   "efek": "sumur"
+   "efek": "sumur",
+   "keras": 3.0,
+   "keras_kata": {
+    "0-1": 2
+   }
   },
   {
    "adegan": "tinggi",
@@ -223,7 +225,8 @@
    "gema": 0.6,
    "jeda_kata": {
     "2": 0.7
-   }
+   },
+   "keras": 3.0
   },
   {
    "adegan": "radio",

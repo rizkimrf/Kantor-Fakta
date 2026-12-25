@@ -94,3 +94,7 @@ def radio(u, T, p, M):
         q = im.copy(); c = (1, 540, 960, 540, 960); gelas(q, c, (404, 1788), .50, .80 - .46 * eio((u - 1.6) / max(1.2, T - 3.4)), u); im = cv2.addWeighted(q, e, im, 1 - e, 0)
     return im
 ADEGAN = dict(awal=awal, pagi=pagi, tabur=tabur, teguk=teguk, asin=asin, kaget=kaget, pegang=pegang, minta=minta, main_danu=main_danu, sampai_pagi=sampai_pagi, tidak_asin=tidak_asin, kaku=kaku, minta_danu=minta_danu, main_buyut=main_buyut, radio=radio)
+def sampul():                                                   # wajah & tulisan di dalam petak 3:4 Instagram (y 240-1680)
+    cam = (1, 540, 960, 540, 960); im = kosong('bg_kamar', (1.55, 430, 880, 540, 1010)); im = (im * .72).astype(np.uint8); meja_kamar(im, cam, 1610); buyut(im, cam, (540, 1360), 1.42, .9, lirik=(0, -12), m=.36, sipit=.32); gelas(im, cam, (540, 1700), 1.02, .72, .9)
+    return cahaya(im, .9, [(900, 860, 940, 1.06, HANGAT), (540, 1000, 620, .66, FOTO)], biru=.80, jenuh=.76, terang=1.12)
+SAMPUL = dict(teks=('SIAPA YANG', 'HAUS?'), y=396)

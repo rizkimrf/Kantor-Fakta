@@ -34,9 +34,11 @@
   "buyut": -2.0
  },
  "ayun": {
-  "ratih": 1.25,
-  "tamu_tua": 1.15,
-  "tamu_anak": 1.1
+  "tamu_anak": 1.3,
+  "tamu_tua": 1.19,
+  "ratih": 1.12,
+  "buyut": 1.3,
+  "tamu_pria": 1.3
  },
  "penutup": [
   {
@@ -105,7 +107,7 @@
   {
    "adegan": "asin",
    "tegang": 0.7,
-   "jeda": 1.0,
+   "jeda": 0.95,
    "p": {
     "asin": "k:0"
    },
@@ -114,12 +116,16 @@
    ],
    "sub_y": 1400,
    "tr": 0,
-   "gerak": "diam"
+   "gerak": "diam",
+   "keras": 3.0,
+   "keras_kata": {
+    "0-0": 2.5
+   }
   },
   {
    "adegan": "kaget",
    "tegang": 0.35,
-   "jeda": 0.74,
+   "jeda": 0.68,
    "p": {
     "ibu": "k:1"
    },
@@ -129,7 +135,10 @@
    ],
    "sub_y": 1400,
    "tr": 0,
-   "gerak": "diam"
+   "gerak": "diam",
+   "keras_kata": {
+    "0-0": 5
+   }
   },
   {
    "adegan": "pegang",
@@ -160,7 +169,11 @@
    "sub_y": 1400,
    "tr": 0,
    "gerak": "diam",
-   "sobek": 0.45
+   "sobek": 0.45,
+   "keras": 3.0,
+   "keras_kata": {
+    "0-3": 2
+   }
   },
   {
    "adegan": "main_danu",
@@ -193,7 +206,7 @@
   {
    "adegan": "tidak_asin",
    "tegang": 0.05,
-   "jeda": 0.72,
+   "jeda": 0.6,
    "p": {
     "yang": "k:2"
    },
@@ -209,7 +222,7 @@
   {
    "adegan": "kaku",
    "tegang": 0.35,
-   "jeda": 0.62,
+   "jeda": 0.54,
    "p": {
     "badan": "k:5"
    },
@@ -250,12 +263,16 @@
    ],
    "sub_y": 1400,
    "tr": 0,
-   "gerak": "diam"
+   "gerak": "diam",
+   "keras": 3.0,
+   "keras_kata": {
+    "0-4": 2
+   }
   },
   {
    "adegan": "radio",
    "tegang": 0.25,
-   "jeda": 1.5,
+   "jeda": 1.12,
    "p": {},
    "sub_akhir": [
     2,

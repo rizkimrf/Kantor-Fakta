@@ -74,5 +74,134 @@
    "Ratih di meja radio, gelas di sampingnya tinggal setengah"
   ],
   "alasan_v3": "25 Des 04.xx (Bos 02.39): kalimat dibuat selisan 27 Shorts Kok Sepi? yang diukur; satu manusia yang jelas salah (komentar paling disukai di niche menilai manusianya, bukan hantunya); Buyut memohon dengan suaranya sendiri, bukan diceritakan Ratih; kalimat Mas Danu kembali utuh dari mulut Buyut. Rincian: laporan/2026-12-25/riset-naskah-suara-emosi.md"
- }
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0.0,
+    4.3
+   ],
+   "narasi": "Nek, kok gelas Rara kosong lagi? Padahal Rara nggak minum.",
+   "visual": "Buyut minum dari gelas Rara sambil menatap penonton (gelas.py)",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.6,
+    9.8
+   ],
+   "narasi": "Malam ini Nenek kasih garam, biar ketahuan siapa yang minum.",
+   "visual": "tangan Nenek menabur garam ke gelas, Rara mengintip",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    10.2,
+    14.4
+   ],
+   "narasi": "Jam dua. Satu teguk, dua teguk...",
+   "visual": "gelas di meja, airnya turun sendiri dua kali",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.4,
+    16.1
+   ],
+   "narasi": "Asin.",
+   "visual": "wajah Buyut memenuhi layar, bibir retak",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    17.0,
+    19.4
+   ],
+   "narasi": "Bu...? Ibu kan sudah nggak ada.",
+   "visual": "Nenek menutup mulut, mata membesar",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    20.0,
+    23.2
+   ],
+   "narasi": "Katanya masih nunggu air dari Mas Danu, Nek.",
+   "visual": "Rara memegang tangan Buyut, menoleh ke Nenek",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    23.9,
+    26.5
+   ],
+   "narasi": "Danu... Buyut haus, Nak.",
+   "visual": "KILAS BALIK warna pudar: Buyut masih hidup di ranjang, tangannya meraih ke arah penonton",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    26.9,
+    29.1
+   ],
+   "narasi": "Sebentar, Buyut, dikit lagi menang.",
+   "visual": "punggung Mas Danu di depan TV gim, tangan memegang stik, tidak menoleh",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    29.6,
+    32.1
+   ],
+   "narasi": "Buyut menunggu sampai pagi.",
+   "visual": "jendela dari gelap ke terang; tangan Buyut sudah turun; TV masih menyala",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.8,
+    35.1
+   ],
+   "narasi": "Ini, Buyut, yang ini nggak asin.",
+   "visual": "Rara menyodorkan gelas baru; retakan memudar, Buyut tersenyum pelan",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    35.8,
+    40.2
+   ],
+   "narasi": "Besoknya, Mas Danu yang haus. Badannya nggak bisa bangun.",
+   "visual": "Mas Danu telentang, cuma matanya yang bergerak; bibirnya mulai retak",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.7,
+    42.9
+   ],
+   "narasi": "Nek... Danu haus.",
+   "visual": "tangan Mas Danu meraih ke arah penonton (susunan sama dengan Buyut di baris 7)",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.8,
+    46.4
+   ],
+   "narasi": "Sebentar, Nak. Dikit lagi menang.",
+   "visual": "PUNGGUNG BUYUT di depan TV gim, tangan memegang stik, tidak menoleh (susunan sama dengan baris 8); di ujung kalimat kepalanya mulai berputar",
+   "pembicara": "buyut",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.7,
+    51.9
+   ],
+   "narasi": "Siapa yang terakhir minta tolong, dan kamu jawab \"sebentar\"?",
+   "visual": "Ratih di meja radio, gelas di sampingnya tinggal setengah",
+   "pembicara": "ratih"
+  }
+ ]
 }

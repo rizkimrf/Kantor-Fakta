@@ -1,0 +1,2 @@
+# Manifes aset — Cerita 9 "Boros" (gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, `adegan.py`); tokoh Rara, Nenek, Kakek, Abang rancangan sendiri; motif pucuk rebung digambar dari bentuk dasar, bukan salinan kain siapa pun. Semua efek bunyi (bohlam, sakelar, tetes air, tang), kotak musik, dawai: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 25 Des 2026. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.
