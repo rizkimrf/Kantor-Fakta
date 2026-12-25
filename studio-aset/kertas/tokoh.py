@@ -82,7 +82,7 @@ def _jalur(S_, W_, L1, L2, siku, sisi=1):
     """siku None = manusia: dari dua kemungkinan tekukan dipilih siku yang ke LUAR & ke BAWAH (catatan Bos 24 Des 15.47); +1/-1 = dipaksa (hanya untuk hantu)"""
     S_, W_ = np.array(S_, float), np.array(W_, float); v = W_ - S_; d = np.hypot(*v) + 1e-6; dm = min(d, (L1 + L2) * .992); W2 = S_ + v / d * dm; a = (L1 ** 2 - L2 ** 2 + dm ** 2) / (2 * dm); hh = math.sqrt(max(0, L1 ** 2 - a ** 2)); n = np.array([-v[1], v[0]]) / d
     if siku is None:                                        # lengan manusia yang turun tampak lurus dari depan (siku menekuk ke belakang), tidak berkacak pinggang
-        siku = max((1, -1), key=lambda k: sisi * (n[0] * k) + .75 * (n[1] * k)); hh = min(hh, 104 if W2[1] < 215 else 46)
+        siku = max(-1.0, min(1.0, (sisi * n[0] + .75 * n[1]) / .28)) or 1e-6; hh = min(hh, float(np.interp(W2[1], (170, 260), (104, 46))))   # 26 Des: arah siku dan besar tekukannya berubah halus, tidak lagi berbalik dalam satu gambar
     E_ = S_ + v / d * a + n * hh * siku; A_, B_ = S_ + (E_ - S_) * .58, E_ + (W2 - E_) * .42; u = np.linspace(0, 1, 13)[:, None]; bz = (1 - u) ** 2 * A_ + 2 * u * (1 - u) * E_ + u ** 2 * B_
     q = np.vstack([np.linspace(S_, A_, 4)[:-1], bz, np.linspace(B_, W2, 5)[1:]]); return q, W2, min(4.0 if siku == 0 else 1.75, (L1 + L2) / max(1.0, float(np.hypot(*np.diff(q, axis=0).T).sum())))   # siku 0 = lengan lurus ke arah penonton (memendek karena perspektif)
 @sprite('tk_n_lutut')

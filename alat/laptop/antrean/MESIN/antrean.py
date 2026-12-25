@@ -110,6 +110,7 @@ def kerjakan(d, k):
     print('   Membuat sampul ...'); jalankan([py, str(mesin / 'kertas/gambar.py'), str(c), str(c / '_kerja/rencana.json'), str(w), '--sampul', str(w / 'sampul.jpg')], env, log)
     if lama_ or not os.environ.get('KERTAS_UJI'): mutu(w, c, b, env, k, bool(lama_))
     h = HASIL / judul; h.mkdir(exist_ok=True); lama_ or salin(c / 'final.mp4', h / f'{judul}.mp4'); salin(w / 'sampul.jpg', h / f'{judul} sampul.jpg'); (w / 'periksa.jpg').exists() and salin(w / 'periksa.jpg', h / f'{judul} periksa.jpg')
+    (d / 'subtitle.srt').exists() and salin(d / 'subtitle.srt', h / f'{judul} subtitle.srt')
     salin(d / 'bahan.tgz', BAHAN / f'{sd[:12]}.tgz'); tulis(BAHAN / f'{sd[:12]}.json', dict(k, caption=(d / 'caption.txt').read_text(encoding='utf-8') if (d / 'caption.txt').exists() else ''))
     catat(sd, judul=judul, status='selesai', waktu=kini(), video=sidik(h / f'{judul}.mp4'), sampul=sidik(h / f'{judul} sampul.jpg')); lama_ or os.environ.get('KERTAS_UJI') or simpan_histori(sd, k, b, c); shutil.rmtree(w, ignore_errors=True)
     if lama_: catat(lama_, status='sampul diganti'); [(BAHAN / f'{lama_[:12]}{e}').unlink(missing_ok=True) for e in ('.tgz', '.json')]

@@ -74,4 +74,6 @@ L = dict(ukuran=[1920, 1080], gaya_visual='kertas', gaya_sub='dna', sub_maks_hur
  penutup=[dict(adegan='radio', lanjut=True, durasi=2.6, jeda=.2, tegang=.15)], baris=[baris(q, i) for i, q in enumerate(B)], sfx=SFX)
 # hujan 1998 dilihat dari depan warung sebelum Bapak bicara
 L['baris'][56]['sisip'] = [dict(adegan='hujan98', durasi=2.6, p={}, tr=0, gerak='diam', tegang=.2)]; L['baris'][56]['jeda'] = .6
+for i, r, d in ((51, '4-4', 9), (80, '2-2', 4), (69, '0-4', -2.5)):       # kata yang tenggelam atau terlalu keras di speaker HP
+    L['baris'][i]['keras_kata'] = {r: d}
 (F / 'linimasa.json').write_text(json.dumps(L, ensure_ascii=False, indent=1)); print(len(B), 'baris', sum(1 + len(q[3]) for q in B), 'bidikan', len(SFX), 'bunyi')

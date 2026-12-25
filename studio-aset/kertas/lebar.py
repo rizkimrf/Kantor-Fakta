@@ -9,6 +9,7 @@ _gl = cv2.blur(cv2.GaussianBlur(np.random.default_rng(9).standard_normal((KH, KW
 _nx, _ny = _bl(46, 11, 1.5) + _bl(9, 13, .55), _bl(46, 12, 1.5) + _bl(9, 14, .55); _X, _Y = np.meshgrid(np.arange(KW, dtype=np.float32), np.arange(KH, dtype=np.float32))
 def kL(h, k=.055, g=0): return warna(h)[None, None] * (1 + k * _sl[..., None] + g * _gl[..., None])
 def tL(f, kasar=1.0):
+    if isinstance(f, np.ndarray): return f                      # topeng yang sudah jadi (tulisan sampul)
     s = cairo.ImageSurface(cairo.FORMAT_A8, KW, KH); c = cairo.Context(s); c.set_source_rgba(1, 1, 1, 1); c.translate(OX, OY); f(c); s.flush(); m = np.frombuffer(s.get_data(), np.uint8).reshape(KH, s.get_stride())[:, :KW].astype(np.float32) / 255
     return cv2.remap(m, _X + _nx * kasar, _Y + _ny * kasar, cv2.INTER_LINEAR) if kasar else m
 def pL(motif, h1, h2, k=.05):                                   # motif kain ditulis untuk kanvas 1080; di sini diulang sampai selebar layar

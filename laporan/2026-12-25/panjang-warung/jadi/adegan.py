@@ -87,7 +87,7 @@ def wajah(n, siapa, xy=(960, 640), s=.92, pagi=False, k=.8, geser=(0, 0), z=(1.0
         return sinar(im, u, cam) if sinar else (siang(im, u, 1.0, 860, 420) if pagi else hidup(im, u, cam, xy[0], 420, 760))
     return f
 SEP = lambda im, u, cam: cahayaL(im, u, [(860, 420, 900, 1.0, (.55, .85, 1.15))], biru=.75, jenuh=.42, terang=1.1)
-A['pesan'] = wajah('n', None, kanan=lambda u, T, p: (150, 96 + 8 * math.sin(u * 5)), kiri=(-120, 424), depan=('kiri', 'kanan'), kp=lambda u, T, p, M: dict(lirik=(0, 8), m=.45 * abs(math.sin(u * 7.3)) * (u < T - .4), rot=.02 * math.sin(u * 3)), sinar=SEP, geser=(-160, 0))
+A['pesan'] = wajah('n', None, kanan=lambda u, T, p: (196, 150 + 9 * math.sin(u * 5)), kiri=(-120, 424), depan=('kiri', 'kanan'), kp=lambda u, T, p, M: dict(lirik=(0, 8), m=.45 * abs(math.sin(u * 7.3)) * (u < T - .4), rot=.02 * math.sin(u * 3)), sinar=SEP, geser=(-160, 0))
 A['pesan2'] = wajah('n', None, xy=(960, 760), s=1.35, z=(1.0, 1.12), kp=lambda u, T, p, M: dict(lirik=(0, 6), m=.45 * abs(math.sin(u * 7.3)) * (u < T - .4), melotot=.35), sinar=SEP, geser=(-160, 0))
 # ---------------------------------------------------------------- pagi: piring dan koin
 def meja_pagi(im, cam, n=7, akhir='pr_suap'):
@@ -420,7 +420,7 @@ def _jongkok():
 @adegan('jongkok')
 def _(u, T, p, M):
     b = p.get('jongkok', 1.2); cam, _ = bidikL(u, T, (0, (1.1, 1000, 560), (1.45, 1060, 660))); im = kamar(cam, tirai=.35); v = eio((u - b + .2) / .8); n = eio(u / .8); orang(im, cam, 'n', (campur(420, 250, n), 480), .50, u, kaki='berdiri', kiri=(-40, 120), kanan=(40, 120), depan=('kiri', 'kanan'), kepala=dict(lirik=(20, 8), m=0, tutup=.2, air=u)); rara_kasur(im, cam, u, dict(lirik=(-26, -4), m=0, alis=.9), x=1300)
-    x = campur(640, 930, v); (bapak_lutut(im, cam, u, x, dict(lirik=(22, 6), m=0, sipit=.7, mulut='bp_murung'), kiri=(-90, 300), kanan=(150, 300), depan=('kiri', 'kanan')) if v > .5 else tokohL(im, cam, 'bw', (x, 440 + 60 * v), .56, u, kaki='berdiri', kiri=(-118, 424), kanan=(118, 424), kepala=dict(lirik=(22, 8), m=0, sipit=.7, mulut='bp_murung'))); return cahayaL(im, u, [(*layar(cam, x, 520), 380 * cam[0], .75, FOTO), (*layar(cam, 1300, 700), 380 * cam[0], .75, HANGAT), (*layar(cam, 1280, 330), 420, .4, DINGIN)], biru=.9, jenuh=.55, terang=1.10)
+    x = campur(640, 930, v); (bapak_lutut(im, cam, u, x, dict(lirik=(22, 6), m=0, sipit=.7, mulut='bp_murung'), kiri=(-90, 300), kanan=(150, 300), depan=('kiri', 'kanan')) if v > .5 else tokohL(im, cam, 'bw', (x, 440 + 250 * v), .56, u, kaki='berdiri', kiri=(campur(-118, -90, min(1, 2 * v)), campur(424, 300, min(1, 2 * v))), kanan=(campur(118, 150, min(1, 2 * v)), campur(424, 300, min(1, 2 * v))), depan=('kiri', 'kanan'), kepala=dict(lirik=(22, 8), m=0, sipit=.7, mulut='bp_murung'))); return cahayaL(im, u, [(*layar(cam, x, 520), 380 * cam[0], .75, FOTO), (*layar(cam, 1300, 700), 380 * cam[0], .75, HANGAT), (*layar(cam, 1280, 330), 420, .4, DINGIN)], biru=.9, jenuh=.55, terang=1.10)
 @adegan('buka_daun')
 def _(u, T, p, M):
     cam, _ = bidikL(u, T, (0, (1.0, 960, 540), (1.10, 960, 560))); im = kosongL('alas_dekat', cam); v = eio((u - .3) / .7); (tempel(im, S['daun_buka'], dx=960 - 540, dy=640 - 1000, sx=1.15 * campur(.6, 1, v), sy=1.15, cam=cam), tempel(im, S['daun_nasi'], dx=960 - 540, dy=610 - 1000, sx=.95, cam=cam)); v < .98 and tempel(im, S['daun_tutup'], dx=960 - 540, dy=660 - 1050, sx=1.25 * (1 - .3 * v), sy=1.25 * (1 - v) + .02, cam=cam, alpha=1 - v ** 3); [tangan(im, cam, 'tbw', (960 + sg * campur(420, 620, v), 960), 1.05, rot=-sg * .80, tekuk=.3, t=u, cermin=-sg) for sg in (-1, 1)]; im = cahayaL(im, u, [(900, 480, 860, 1.0, FOTO), (1500, 200, 700, .55, HANGAT)], biru=.75, jenuh=.55, terang=1.08); _uap(im, cam, u, 960, 520, v); return im
@@ -458,9 +458,9 @@ def _(u, T, p, M): cam, _ = bidikL(u, T, (0, (1.9, 860, 360), (2.3, 850, 320)));
 def _(u, T, p, M): cam, _ = bidikL(u, T, (0, (1.0, 960, 540), (1.12, 960, 540))); im = ruang(jagaL((1.7, 700, 640, 960, 540)), .85, True); im = kosongL('lt_kayu', jagaL((1.2, 960, 540, 960, 540))); im = cv2.convertScaleAbs(im, alpha=.8); tempel(im, foto_nenek_dinding(), dx=960 - 540, dy=520 - 960, sx=1.35, cam=cam); return siang(im, u, .92, 860, 380)
 @adegan('taruh')
 def _(u, T, p, M):
-    cam, _ = bidikL(u, T, (0, (1.25, 960, 640), (1.5, 900, 680))); im = depan(cam, u, 1, False, papan='pn_ada'); v = eio((u - .8) / .8); w = eio((u - 2.2) / 1.6); x = campur(940, 1290, w); xy = (x, 470); tg = (campur(-150, -190, v), campur(230, 330, v)) if w < .05 else (-110, 400)
+    cam, _ = bidikL(u, T, (0, (1.25, 960, 640), (1.5, 900, 680))); im = depan(cam, u, 1, False, papan='pn_ada'); v = 1.0; w = eio((u - 2.2) / 1.6); x = campur(940, 1290, w); xy = (x, 470); tg = (campur(-150, -190, v), campur(230, 330, v)) if w < .05 else (-110, 400)
     if w < .05: tokohL(im, cam, 'rd', xy, .47, u, kaki='berdiri', kanan=(110, 400), tanpa=('kiri',), depan=('kanan',), kepala=dict(lirik=(-16, 16), m=0, senyum=True)); h = (x + tg[0] * .47, xy[1] + tg[1] * .47)
-    else: tokohL(im, cam, 'rd', xy, .47, u, kaki='berdiri', kiri=(-110, 400), kanan=(110, 400), ayun=.03 * math.sin(u * 6) * (w < .98), kepala=dict(lirik=(campur(-16, 10, w), 6), m=0, senyum=True))
+    else: tokohL(im, cam, 'rd', xy, .47, u, kaki='berdiri', kiri=(campur(-190, -110, eio((w - .05) / .4)), campur(330, 400, eio((w - .05) / .4))), kanan=(110, 400), ayun=.03 * math.sin(u * 6) * (w < .98), kepala=dict(lirik=(campur(-16, 10, w), 6), m=0, senyum=True))
     px, py = (780, 836) if v >= 1 else (campur(h[0] - 24, 780, v), campur(h[1] + 8, 836, v)); tempel(im, S['pr_nasi'], dx=px - 540, dy=py - 980 + 16, sx=.46, cam=cam)
     if w < .05: orang_lengan(im, cam, 'rd', xy, .47, u, 'kiri', tg)
     tempel(im, S['pita'], dx=x - 540, dy=xy[1] - 5 - 1015, sx=.47, cam=cam, p=(540, 1015)); return depan_malam(im, u, cam, 1.0, [(*layar(cam, 860, 640), 420, .5, HANGAT)])
@@ -495,5 +495,14 @@ def _tiraiR():
     return o
 A['radio'] = radio
 ADEGAN = A
-def sampul(): raise NotImplementedError
-SAMPUL = dict(teks=('SIAPA', 'YANG MAKAN?'))
+def sampul():
+    """tujuh piring, enam sendok melayang sendiri, satu wajah basah yang menatap kita"""
+    cam = (1.0, 960, 540, 960, 540); im = ruang(jagaL((1.35, 700, 420, 960, 540)), .8)
+    orang(im, cam, 'bw', (1450, 640), 1.12, 1.3, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(lirik=(0, 2), sipit=.12, m=.0, mulut='bp_murung')); tetesL(im, cam, .8, 1450, 800, 900, 2.3, .2, .8)
+    tempel(im, S['td_b'], dx=1720 - 960, cam=cam)
+    m = jagaL((1.62, 760, 800, 960, 870)); tempel(im, S['wr_meja'], cam=m)
+    for i in range(7):
+        x = 138 + i * 268; tempel(im, S['pr_nasi' if i < 6 else 'pr_suap'], dx=x - 540, dy=925 - 980, sx=.92, cam=cam)
+        if i < 4: tempel(im, S['sd_'], dx=x + 40 - 540, dy=722 + 30 * math.sin(i * 2.3) - 1030, sx=1.7, rot=-.55 + .22 * math.sin(i * 1.7), cam=cam)
+    return cahayaL(im, .9, [(1430, 330, 470, 1.0, FOTO), (520, 900, 760, .62, HANGAT), (1300, 930, 480, .40, HANGAT)], biru=.62, jenuh=.80, terang=1.12)
+SAMPUL = dict(teks=('SIAPA', 'YANG MAKAN?'), ukuran=150, lebar=1020, x=590, y=190)

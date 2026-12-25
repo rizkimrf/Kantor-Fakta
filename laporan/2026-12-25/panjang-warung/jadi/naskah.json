@@ -1,0 +1,827 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "panjang",
+ "versi": 3,
+ "judul": "Tujuh Piring di Warung Nenek, Padahal Tak Ada Pembeli | Animasi Horor Indonesia",
+ "latar": "Warung nasi di Tegal, 2003 dan 1998 (hanya di label kertas)",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 101,
+  "judul": "Tujuh Piring",
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "tempat": "Warung (fiktif) di Tegal",
+  "kota_label": "Tegal, 2003,Tegal, 1998",
+  "kebohongan": "habis",
+  "kata_kembali": "Masih ada",
+  "emosi": "takut, lalu malu, lalu menangis untuk seorang bapak",
+  "dikirim_ke": "orang tua yang selalu bilang sudah makan",
+  "makhluk": "Bapak hitam-putih, wajah lelah, bajunya basah. Tanpa luka.",
+  "anak_aman": true,
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "enam tamu hitam-putih makan di warung yang sudah tutup, yang ketujuh menatap kita"
+  },
+  "pemicu_komentar": [
+   "Siapa punya piring kedua",
+   "Pernah bilang habis padahal masih ada",
+   "Bapak yang tidak pernah bilang belum makan"
+  ],
+  "orisinal": "Cerita karangan tim; cek_orisinal.",
+  "jawaban_satu_kata": [
+   "nenek",
+   "bapak"
+  ]
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0.0,
+    5.6
+   ],
+   "narasi": "Warung Nenek tutup jam sepuluh. Jam dua belas malam... ramai.",
+   "visual": "buka, buka2",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    6.2,
+    11.1
+   ],
+   "narasi": "Nggak ada yang ngobrol. Nggak ada yang lewat pintu. Cuma suara orang makan.",
+   "visual": "deret, luar_malam, suap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    11.6,
+    15.3
+   ],
+   "narasi": "Empat... lima... enam... tujuh.",
+   "visual": "intip, tujuh",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    16.4,
+    23.6
+   ],
+   "narasi": "Nenek sudah pesan dua hal. Kalau dengar suara piring, jangan keluar kamar. Dan jangan dihitung.",
+   "visual": "henti, pesan, pesan2",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.2,
+    26.2
+   ],
+   "narasi": "Rara baru ingat yang kedua.",
+   "visual": "sadar, tatap",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.8,
+    38.2
+   ],
+   "narasi": "Paginya, di meja ada tujuh piring. Enam bersih. Yang ketujuh masih penuh, cuma hilang sesuap. Di sebelahnya, tujuh uang logam.",
+   "visual": "pagi7, piring7, koin7",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    38.8,
+    41.4
+   ],
+   "narasi": "Nek, semalam hantunya makan lagi, ya?",
+   "visual": "tanya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    42.0,
+    42.9
+   ],
+   "narasi": "Kucing.",
+   "visual": "kucing",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    43.3,
+    45.1
+   ],
+   "narasi": "Kucingnya bayar, Nek?",
+   "visual": "bayar",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    45.8,
+    51.8
+   ],
+   "narasi": "Nenek nggak jawab. Koinnya disapu ke kaleng biskuit. Itu sudah kaleng kelima.",
+   "visual": "nenek_diam, sapu, lima_kaleng",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    52.6,
+    68.4
+   ],
+   "narasi": "Rara umurnya delapan tahun. Tidurnya di kamar belakang, pakai sarung kotak-kotak yang kebesaran. Tiap pagi, di samping bantalnya ada bungkusan daun pisang. Isinya sesuap nasi, masih hangat. Rara pikir itu dari Nenek.",
+   "visual": "kamar_pagi, tidur_atas, bungkus, nasi_hangat, rara_senyum",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    69.3,
+    80.5
+   ],
+   "narasi": "Nenek hafal semua yang makan di warungnya. Siapa yang nggak doyan pedas, siapa yang utangnya panjang. Jeleknya cuma satu. Itu pun cuma satu kata.",
+   "visual": "melayani, buku_kiri, nenek_cu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    81.4,
+    84.0
+   ],
+   "narasi": "Bu... nasinya masih ada?",
+   "visual": "becak_tanya",
+   "pembicara": "becak"
+  },
+  {
+   "dtk": [
+    84.6,
+    85.7
+   ],
+   "narasi": "Habis.",
+   "visual": "habis",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    86.3,
+    90.2
+   ],
+   "narasi": "Padahal pancinya masih separuh. Rara lihat sendiri.",
+   "visual": "panci_separuh, rara_lihat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    90.7,
+    97.9
+   ],
+   "narasi": "Tukang becak itu mengangguk. Katanya nggak apa-apa. Terus dia mengayuh lagi, satu tangannya memegangi perut.",
+   "visual": "becak_angguk, becak_jalan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    98.6,
+    104.1
+   ],
+   "narasi": "Dikasih satu, besok datang sepuluh. Nanti kita makan apa?",
+   "visual": "nenek_tutup",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    104.9,
+    109.7
+   ],
+   "narasi": "Mungkin kamu pernah dengar kalimat itu. Di rumahmu sendiri.",
+   "visual": "rara_kamera",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    110.6,
+    118.2
+   ],
+   "narasi": "Orang pasar mulai ngomong. Warung lain nasinya sisa, warung Nenek tiap malam habis. Pasti penglaris.",
+   "visual": "pasar, pasar_dekat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    118.8,
+    125.5
+   ],
+   "narasi": "Yang aneh justru bangku di depan warung. Nggak ada yang boleh duduk di situ. Kata Nenek, basah.",
+   "visual": "luar_siang, bangku",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    126.3,
+    129.5
+   ],
+   "narasi": "Padahal sudah tiga bulan nggak turun hujan.",
+   "visual": "tanah",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    130.4,
+    137.1
+   ],
+   "narasi": "Dan bangkunya memang basah. Cuma satu bagian yang kering, di tengah. Kecil. Pas buat satu anak.",
+   "visual": "bangku_basah",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    137.7,
+    142.0
+   ],
+   "narasi": "Rara coba duduk di situ. Anehnya... rasanya pernah.",
+   "visual": "rara_duduk, rara_ingat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    143.3,
+    153.1
+   ],
+   "narasi": "Malam Jumat Kliwon, Rara punya rencana. Kalau yang datang itu hantu, berarti hantunya lapar. Kalau lapar, ya dikasih makan.",
+   "visual": "kamar_malam, rara_rencana",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    153.7,
+    156.9
+   ],
+   "narasi": "Kamu kebanyakan dengar cerita horor di radio, Ra.",
+   "visual": "danu_cuci",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    157.3,
+    160.1
+   ],
+   "narasi": "Itu Mas Danu, yang cuci piring.",
+   "visual": "danu_dekat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    160.8,
+    169.4
+   ],
+   "narasi": "Rara siapkan satu piring, pakai telur dadar. Di pinggirnya ada kertas kecil, tulisannya miring-miring. \"Masih ada.\"",
+   "visual": "siapkan, kertas",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    171.1,
+    173.6
+   ],
+   "narasi": "Empat... lima... enam.",
+   "visual": "intip2",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    174.3,
+    177.4
+   ],
+   "narasi": "Piring ketujuh ada. Yang duduk nggak ada.",
+   "visual": "enam_tamu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    178.3,
+    182.7
+   ],
+   "narasi": "Terus Rara dengar suara napas. Dari sebelahnya.",
+   "visual": "napas_",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    184.2,
+    193.7
+   ],
+   "narasi": "Ada laki-laki jongkok di balik tirai yang sama. Bajunya basah kuyup. Enam orang di meja melihat nasi. Yang satu ini... melihat Rara.",
+   "visual": "sebelah, meja_nunduk, bapak_cu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    194.5,
+    205.8
+   ],
+   "narasi": "Tangannya naik. Cuma menarik sarung Rara yang melorot, pelan-pelan, sampai ke bahu. Waktu Rara berani menengok, orangnya sudah nggak ada. Lantainya basah.",
+   "visual": "tarik_sarung, kosong_sebelah, lantai_basah",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    207.1,
+    216.2
+   ],
+   "narasi": "Paginya, piringnya tinggal enam. Kertas kecil itu hilang. Satu piring yang sengaja disiapkan, satu tamu yang pulang.",
+   "visual": "pagi6, papan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    217.7,
+    221.8
+   ],
+   "narasi": "Malam kedua, kuli. Tangannya luka bekas tali.",
+   "visual": "tamu_ku, tangan_ku",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    222.3,
+    223.2
+   ],
+   "narasi": "Nuwun, Nduk.",
+   "visual": "nuwun",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    223.7,
+    224.4
+   ],
+   "narasi": "Lima.",
+   "visual": "papan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    225.9,
+    231.7
+   ],
+   "narasi": "Malam ketiga, simbah-simbah. Yang dihabiskan cuma kuahnya. Empat.",
+   "visual": "tamu_sb, papan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    233.2,
+    240.5
+   ],
+   "narasi": "Malam keempat, mbak-mbak berseragam pabrik. Telurnya dimakan paling akhir, sama seperti Rara. Tiga.",
+   "visual": "tamu_pb, papan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    241.2,
+    247.9
+   ],
+   "narasi": "Cuma piring ketujuh yang masih penuh terus. Dan tiap pagi, lantai di samping kasur Rara basah.",
+   "visual": "piring7, kasur_basah",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    249.3,
+    251.5
+   ],
+   "narasi": "Siapa yang suruh kamu ngasih makan mereka?",
+   "visual": "marah",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    251.9,
+    253.9
+   ],
+   "narasi": "Mereka lapar, Nek.",
+   "visual": "rara_takut",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    254.2,
+    256.1
+   ],
+   "narasi": "Nenek tahu mereka lapar!",
+   "visual": "teriak",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    257.6,
+    266.2
+   ],
+   "narasi": "Selama masih lapar, mereka cuma makan. Kalau yang lain sudah pulang... yang terakhir nggak akan minta nasi.",
+   "visual": "nenek_cerita, terakhir",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    267.0,
+    270.7
+   ],
+   "narasi": "Tapi Nenek juga tiap pagi ngasih Rara nasi bungkus.",
+   "visual": "rara_tapi",
+   "pembicara": "tamu_anak",
+   "twist": true
+  },
+  {
+   "dtk": [
+    271.6,
+    274.6
+   ],
+   "narasi": "...Nasi bungkus apa?",
+   "visual": "nenek_beku",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    276.1,
+    280.4
+   ],
+   "narasi": "Nenek nggak pernah membungkus nasi buat Rara. Sekali pun.",
+   "visual": "bungkus_tangan, jejak_kasur",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    282.0,
+    285.5
+   ],
+   "narasi": "Ra! Ini saya. Kamu harus lihat ini.",
+   "visual": "jendela_danu",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    286.2,
+    298.1
+   ],
+   "narasi": "Yang dibawa Mas Danu buku utang warung. Di halaman paling akhir ada tulisan tangan Nenek. Judulnya \"Habis.\" Di bawahnya, tujuh baris.",
+   "visual": "buku_tutup, buku",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    298.8,
+    307.2
+   ],
+   "narasi": "Kuli, tangannya luka. Simbah, minta kuahnya saja. Buruh pabrik, baru diberhentikan.",
+   "visual": "baris",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    307.9,
+    312.4
+   ],
+   "narasi": "Halaman itu kebalikannya. Nenek yang berutang ke orang.",
+   "visual": "buku_pan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    313.2,
+    325.5
+   ],
+   "narasi": "Tahun 1998, harga beras naik terus. Nenek takut. Tujuh kali dia bilang habis. Tujuh kali pancinya masih isi.",
+   "visual": "nenek98, tujuh_antre, panci_separuh",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    326.3,
+    328.6
+   ],
+   "narasi": "Yang nomor tujuh siapa, Mas?",
+   "visual": "tanya_danu",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    329.2,
+    332.4
+   ],
+   "narasi": "Bukunya diputar, biar Rara baca sendiri.",
+   "visual": "buku_putar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    333.3,
+    337.1
+   ],
+   "narasi": "\"Bapak... anaknya tiga tahun.\"",
+   "visual": "baris7",
+   "pembicara": "tamu_anak",
+   "twist": true
+  },
+  {
+   "dtk": [
+    338.6,
+    342.8
+   ],
+   "narasi": "Nenek sudah berdiri di pintu. Entah dari kapan.",
+   "visual": "nenek_pintu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    343.6,
+    345.8
+   ],
+   "narasi": "Malam itu hujan.",
+   "visual": "nenek_ingat",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    349.0,
+    351.6
+   ],
+   "narasi": "Bu... nasinya masih ada?",
+   "visual": "bapak_tanya",
+   "pembicara": "bapak"
+  },
+  {
+   "dtk": [
+    352.1,
+    353.3
+   ],
+   "narasi": "Habis.",
+   "visual": "habis98",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    354.0,
+    356.9
+   ],
+   "narasi": "Sesuap saja, Bu. Bukan buat saya.",
+   "visual": "bapak_sesuap",
+   "pembicara": "bapak"
+  },
+  {
+   "dtk": [
+    357.4,
+    361.5
+   ],
+   "narasi": "Di balik sarungnya ada anak kecil, lagi tidur.",
+   "visual": "anak_sarung",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    362.2,
+    363.7
+   ],
+   "narasi": "Habis, Pak.",
+   "visual": "habis98b",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    364.5,
+    374.1
+   ],
+   "narasi": "Laki-laki itu melihat ke dalam warung, sebentar saja. Terus dia senyum. Katanya, nggak apa-apa, Bu.",
+   "visual": "bapak_lihat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    376.9,
+    393.6
+   ],
+   "narasi": "Paginya dia masih di bangku depan, basah kuyup. Sarungnya dipakai menutupi anaknya. Anaknya kering, tangannya memegang sesuap nasi, dibungkus daun pisang. Entah dari mana. Bapaknya... nggak bangun lagi.",
+   "visual": "bangku98, tangan_anak, bangku98b",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    395.2,
+    398.1
+   ],
+   "narasi": "Nek. Anaknya sekarang di mana?",
+   "visual": "rara_tanya",
+   "pembicara": "tamu_anak",
+   "twist": true
+  },
+  {
+   "dtk": [
+    400.1,
+    405.9
+   ],
+   "narasi": "Nenek cuma melihat sarung yang dipakai Rara. Kotak-kotak. Kebesaran.",
+   "visual": "nenek_lihat, sarung_rara",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    407.7,
+    415.2
+   ],
+   "narasi": "Besok malamnya, Nenek yang masak. Dua piring, dua kertas. \"Masih ada.\" Dua tamu pulang.",
+   "visual": "masak, dua_piring, dua_pulang",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    416.0,
+    417.2
+   ],
+   "narasi": "Tinggal satu.",
+   "visual": "satu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    419.8,
+    427.8
+   ],
+   "narasi": "Piring terakhir dilewati begitu saja. Langkahnya berhenti di pintu kamar Rara. Nenek sudah berdiri di sana.",
+   "visual": "kaki_lewat, hadang",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    428.5,
+    433.3
+   ],
+   "narasi": "Habis. Sudah habis, Pak. Jangan anak ini.",
+   "visual": "nenek_mohon",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    435.3,
+    438.1
+   ],
+   "narasi": "Malam itu... saya lihat pancinya, Bu.",
+   "visual": "bapak_jawab",
+   "pembicara": "bapak",
+   "twist": true
+  },
+  {
+   "dtk": [
+    439.1,
+    440.1
+   ],
+   "narasi": "Masih ada.",
+   "visual": "bapak_jawab2",
+   "pembicara": "bapak"
+  },
+  {
+   "dtk": [
+    441.2,
+    447.3
+   ],
+   "narasi": "Dari dulu dia tahu Nenek bohong. Dan waktu itu, dia tetap bilang nggak apa-apa.",
+   "visual": "lihat_panci, nenek_nangis",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    448.5,
+    454.4
+   ],
+   "narasi": "Nenek minggir. Laki-laki itu jongkok di samping kasur, membuka bungkusan daunnya.",
+   "visual": "jongkok, buka_daun",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    455.1,
+    456.4
+   ],
+   "narasi": "Makan dulu, Nak.",
+   "visual": "makan_nak",
+   "pembicara": "bapak"
+  },
+  {
+   "dtk": [
+    457.2,
+    467.4
+   ],
+   "narasi": "Rara kenal rasanya. Itu rasa tiap pagi, selama lima tahun. Dan tiap malam, bapaknya bayar. Satu koin buat satu suap.",
+   "visual": "rara_makan, koin_taruh",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    468.3,
+    470.9
+   ],
+   "narasi": "Bapak... sudah makan?",
+   "visual": "rara_nangis",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    472.1,
+    477.8
+   ],
+   "narasi": "Lima tahun dia cari makan buat anaknya. Nggak ada yang pernah nanya itu ke dia.",
+   "visual": "bapak_diam",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    478.7,
+    480.1
+   ],
+   "narasi": "Masih ada, Pak.",
+   "visual": "dorong",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    481.4,
+    487.3
+   ],
+   "narasi": "Piring terakhir itu dimakannya sampai bersih. Dan bangku di depan warung, sudah kering.",
+   "visual": "bapak_makan, bangku_kering",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    489.3,
+    490.1
+   ],
+   "narasi": "Pak!",
+   "visual": "nenek_panggil",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    490.9,
+    493.5
+   ],
+   "narasi": "Masih ada. Duduk.",
+   "visual": "becak_duduk",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    494.2,
+    497.6
+   ],
+   "narasi": "Sejak hari itu, nggak ada yang ditolak lagi.",
+   "visual": "ramai",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    498.6,
+    506.8
+   ],
+   "narasi": "Sekarang Rara tiga puluh satu tahun. Warungnya dia kasih nama baru. \"Masih Ada.\" Nenek meninggal bulan lalu.",
+   "visual": "rara_dewasa, papan_nama, foto_dinding",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    507.6,
+    513.2
+   ],
+   "narasi": "Tiap malam, Rara menaruh satu piring di bangku depan, buat siapa saja yang lapar.",
+   "visual": "taruh",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    515.1,
+    517.8
+   ],
+   "narasi": "Tadi pagi... piringnya dua.",
+   "visual": "dua_di_bangku",
+   "pembicara": "ratih",
+   "twist": true
+  },
+  {
+   "dtk": [
+    518.7,
+    521.9
+   ],
+   "narasi": "Yang satu lagi... punya siapa, ya?",
+   "visual": "dua_dekat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    522.9,
+    527.4
+   ],
+   "narasi": "Di sini 101,3. Masih ada... yang belum tidur?",
+   "visual": "radio",
+   "pembicara": "ratih"
+  }
+ ]
+}

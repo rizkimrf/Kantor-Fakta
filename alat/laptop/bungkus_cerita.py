@@ -31,7 +31,7 @@ with tempfile.TemporaryDirectory() as t:
             q = u.get(nm)
             if isinstance(q, dict): cap += f'== {nm.upper()} ==\r\n' + '\r\n'.join(l + str(q[k]).replace('\n', '\r\n') for k, l in (('judul', 'JUDUL\r\n'), ('deskripsi', '\r\nDESKRIPSI\r\n'), ('caption', ''), ('teks', ''), ('komentar_tersemat', '\r\nKOMENTAR TERSEMAT\r\n')) if q.get(k)) + '\r\n\r\n'
             elif q: cap += f'== {nm.upper()} ==\r\n' + str(q).replace('\n', '\r\n') + '\r\n\r\n'
-        (D / 'caption.txt').write_text(cap, encoding='utf-8', newline='')
+        (D / 'caption.txt').write_text(cap, encoding='utf-8', newline=''); (F / 'subtitle.srt').exists() and shutil.copy(F / 'subtitle.srt', D / 'subtitle.srt')
     luar.unlink(missing_ok=True)
     with zipfile.ZipFile(luar, 'w', zipfile.ZIP_DEFLATED) as z:
         for p in sorted(Path(t).rglob('*')): z.write(p, p.relative_to(t))

@@ -1,0 +1,2 @@
+# Manifes aset — Tujuh Piring (video panjang 1, gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, `adegan.py`); semua tokoh rancangan sendiri; motif lurik, kawung, parang digambar dari bentuk dasar, bukan salinan kain siapa pun. Tulisan tangan digambar goresan demi goresan. Semua efek bunyi (sendok, hujan, tetes, jam, bel becak) dan musik: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 25 Des 2026. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.

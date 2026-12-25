@@ -848,7 +848,10 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.08
+   "tegang": 0.08,
+   "keras_kata": {
+    "4-4": 9
+   }
   },
   {
    "adegan": "buku_putar",
@@ -1065,7 +1068,10 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.2
+   "tegang": 0.2,
+   "keras_kata": {
+    "0-4": -2.5
+   }
   },
   {
    "adegan": "bapak_jawab2",
@@ -1194,7 +1200,10 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.08
+   "tegang": 0.08,
+   "keras_kata": {
+    "2-2": 4
+   }
   },
   {
    "adegan": "ramai",
