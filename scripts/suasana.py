@@ -183,6 +183,9 @@ class Suasana:
         ref = np.std(self.vo[np.abs(self.vo).max(1) > 1e-3]) if np.any(np.abs(self.vo) > 1e-3) else 1.0
         duck = 1 - mengalah * np.clip(rms_vo / (ref + 1e-12), 0, 1)
         ref = ref if ref > 0 else .1
+        if self.vo.dtype == np.float32:                    # video panjang: dihitung di tempat, tanpa larik tambahan (memori laptop)
+            del rms_vo; self.latar *= (self.redam * duck).astype(np.float32)[:, None]; del duck; self.latar += self.fx; self.latar *= np.float32(ref); self.latar += self.vo; q = self.latar
+            self.skala = .89 / (max(float(q.max()), -float(q.min())) + 1e-9); q *= np.float32(self.skala); return q
         mix = self.vo + (self.latar * (self.redam * duck)[:, None] + self.fx) * ref
         self.skala = .89 / (np.max(np.abs(mix)) + 1e-9)   # dipakai mesin.py --suara-ke untuk memisah suara tokoh dan latar
         return (mix / (np.max(np.abs(mix)) + 1e-9) * .89).astype(np.float32)

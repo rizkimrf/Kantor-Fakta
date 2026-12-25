@@ -586,8 +586,10 @@ teg_a = np.interp(tt, np.arange(NF) / FPS, teg)
 d1 = np.sin(2 * np.pi * 41.2 * tt) + .7 * np.sin(2 * np.pi * 43.7 * tt) + .5 * np.sin(2 * np.pi * 61.7 * tt + 1)     # gesekan rendah
 d2 = sum(np.sin(2 * np.pi * f * tt + j) for j, f in enumerate((233.1, 246.9, 349.2))) * (.5 + .5 * np.sin(2 * np.pi * .23 * tt))  # disonan tinggi tipis
 nz = bp(rng.standard_normal(N), 150, 700) * (.6 + .4 * np.sin(2 * np.pi * .4 * tt))
-bed = (d1 / rms1(d1) * 1.0 + d2 / rms1(d2) * .35 + nz / rms1(nz) * .45) / 1.2 * teg_a ** 1.4
+bed = (d1 / rms1(d1) * 1.0 + d2 / rms1(d2) * .35 + nz / rms1(nz) * .45) / 1.2 * teg_a ** 1.4; del d1, d2, nz   # 26 Des: video 9 menit; larik yang sudah dipakai langsung dilepas (laptop 8 GB)
 bed = bed * sua.redam   # 14 Des: sfx "jeda" juga meredam dengung tegang -> hening sungguhan sebelum hantaman (dulu hanya latar yang diredam)
+if N > 200 * SR:                                          # video panjang: larik besar disimpan 32 bit (separuh memori)
+    fx, lapis_, bed = fx.astype(np.float32), lapis_.astype(np.float32), bed.astype(np.float32); sua.latar, sua.vo, sua.fx = sua.latar.astype(np.float32), sua.vo.astype(np.float32), sua.fx.astype(np.float32)
 # suara tokoh di panggung stereo
 for b in baris:
     seg = b["seg"].copy(); fade = min(len(seg) // 4, int(.03 * SR))
@@ -597,6 +599,7 @@ for b in baris:
 ref = np.std(sua.vo[np.abs(sua.vo).max(1) > 1e-3])
 if KERTAS: lapis_ += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-19 / 20)
 else: fx += np.stack([bed, np.roll(bed, 300)], 1) * ref * 10 ** (-11 / 20)    # ≈ -11 dB di bawah suara saat tegang penuh
+del bed
 if KERTAS:   # 24 Des: efek & dengung selalu di bawah suara tokoh (pita 300-6000 Hz, selisih minimal 9 dB saat ada yang bicara); di sela kata efek utuh
     from scipy.ndimage import uniform_filter1d as uf, minimum_filter1d as mf, gaussian_filter1d as gf
     _e = lambda x: np.sqrt(uf(bp(x.mean(1), 300, 6000) ** 2, int(.05 * SR)) + 1e-12)[::64]
@@ -609,23 +612,24 @@ if KERTAS:   # lapisan panjang: batas tetap di bawah suara + mengalah sangat pel
     _v = np.sqrt(uf(sua.vo.mean(1) ** 2, int(.08 * SR)) + 1e-12)[::256] / ref; _g = np.ones(len(_v)); k1, k2 = 1 - np.exp(-256 / SR / .35), 1 - np.exp(-256 / SR / 1.2)
     for i_ in range(1, len(_v)): m_ = .62 if _v[i_] > .22 else 1.0; _g[i_] = _g[i_ - 1] + (m_ - _g[i_ - 1]) * (k1 if m_ < _g[i_ - 1] else k2)
     lp_ = np.sqrt(uf(lapis_.mean(1) ** 2, int(.25 * SR)) + 1e-12)[::256]; _g *= np.minimum(1, ref * 10 ** (LIN.get("batas_lapis", -9) / 20) / np.maximum(lp_, 1e-9)); lapis_ *= np.interp(np.arange(N), np.arange(len(_g)) * 256, gf(_g, .12 * SR / 256))[:, None]
-    fx = fx + lapis_
+    fx += lapis_
+del lapis_
 if KERTAS and (FOLDER / "_kerja").exists(): np.savez_compressed(FOLDER / "_kerja/_lapis.npz", vo=np.stack([bp(sua.vo.mean(1), 300, 2600), sua.vo.mean(1)], 1)[::8].astype(np.float32), fx=np.stack([bp(fx.mean(1), 300, 2600), fx.mean(1)], 1)[::8].astype(np.float32))   # untuk mengukur jarak suara tokoh dan efek
 _vo = sua.vo.copy() if "--suara-ke" in sys.argv else None                  # suara tokoh saja, untuk scripts/ukur_suara.py
-sua.vo += fx                                                              # efek kejadian (level mutlak, seperti cetakan pembuka)
+sua.vo += fx; del fx                                                      # efek kejadian (level mutlak, seperti cetakan pembuka)
 # latar suasana naik saat tegang (Bos 6 Des: 8–12 dB di bawah suara, bukan 16–25)
 if KERTAS and LIN.get("dengung", -13) is not None:   # 24 Des (hasil ukur suara akun viral): ganti desis jangkrik dengan dengung rendah yang tidak putus
     def _dg(sd):
         r_ = np.random.default_rng(sd); q = sum(w_ * np.sin(2 * np.pi * f_ * tt + r_.uniform(0, 6.28)) * (.72 + .28 * np.sin(2 * np.pi * r_.uniform(.05, .13) * tt + r_.uniform(0, 6.28))) for f_, w_ in ((34.3, .85), (36.1, .35), (68.9, 1.0), (71.2, .4), (103.1, .42), (138.0, .15), (172.4, .10), (207.1, .06))); nz_ = bp(r_.standard_normal(N), 45, 170); return q / rms1(q) + nz_ / rms1(nz_) * .32
-    dg = np.stack([_dg(3), _dg(4)], 1); dg = dg / rms1(dg) * (1 + .35 * teg_a)[:, None]
-    sua.latar *= (1 + .5 * teg_a)[:, None]; sua.latar += dg * 10 ** (LIN.get("dengung", -13) / 20); DUCK = LIN.get("mengalah", .29)
+    dg = np.stack([_dg(3), _dg(4)], 1).astype(sua.latar.dtype); dg /= rms1(dg); dg *= (1 + .35 * teg_a)[:, None]
+    sua.latar *= (1 + .5 * teg_a)[:, None]; dg *= 10 ** (LIN.get("dengung", -13) / 20); sua.latar += dg; del dg; DUCK = LIN.get("mengalah", .29)
 else: sua.latar *= (1 + 1.6 * teg_a)[:, None]; DUCK = .5
 if "reda" in EV:   # M2-09: hujan & latar mereda sesudah puncak
     r0, rd, rk = EV["reda"]; sua.latar *= (1 - (1 - rk) * np.clip((tt - r0) / rd, 0, 1))[:, None]
 if KERTAS and LIN.get("hentak", 1):   # hentakan tepat di detik 0 bersama kata pertama (tidak ikut diredam): dentum pendek + ketukan kayu 150-500 Hz supaya terdengar di speaker HP
     n_ = int(1.6 * SR); x_ = np.arange(n_) / SR; h_ = np.sin(2 * np.pi * np.cumsum(88 - 44 * (1 - np.exp(-x_ / .09))) / SR) * np.exp(-x_ / .30) * 1.25 + bp(rng.standard_normal(n_), 150, 520) * np.exp(-x_ / .045) * 1.5 + bp(rng.standard_normal(n_), 900, 4200) * np.exp(-x_ / .010) * .55 + lp(rng.standard_normal(n_), 260) * np.exp(-x_ / .45) * .35
     h_ = serang(h_, 1.5); sua.vo[:n_] += np.stack([h_, h_], 1) * ref / rms1(h_[:int(.1 * SR)]) * 10 ** (LIN.get("hentak_db", 5) / 20)
-mix = sua.campur(DUCK)
+tt = teg_a = None; mix = sua.campur(DUCK)
 wf.write(tmp / "mix.wav", SR, (mix[:int(DUR * SR)] * 32767).astype(np.int16))
 KOMP = "acompressor=threshold=-20dB:ratio=3:attack=10:release=200"
 def _lufs(af):
