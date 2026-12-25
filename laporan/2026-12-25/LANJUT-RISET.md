@@ -8,7 +8,7 @@
 - [x] `naskah/SIAP-REKAM.md` ada; sesi 09.47 merekam.
 
 ## Berikutnya
-1. [x] **08.59 selesai 09.05:** PANJANG-01 riset fakta (22 butir READY) + kerangka 10 menit di `laporan/2026-12-25/panjang-01/riset.md`; kartu Kantor & dokumen dibetulkan. **Berikutnya untuk PANJANG-01:** naskah lengkap ±7.000 huruf dari kerangka itu (Putri), cek naskah Ken, baru tanya izin kredit suara.
+1. [x] **08.59 selesai 09.05:** PANJANG-01 riset fakta (21 butir READY) + kerangka 10 menit di `laporan/2026-12-25/panjang-01/riset.md`; kartu Kantor & dokumen dibetulkan. **Berikutnya untuk PANJANG-01:** naskah lengkap ±7.000 huruf dari kerangka itu (Putri), cek naskah Ken, baru tanya izin kredit suara.
 2. **Sesudah suara masuk** (`git pull`, `c08/audio/narasi.mp3` ada), per cerita:
    a. `python scripts/ukur_akting.py laporan/2026-12-25/naskah/c08` → isi `"ayun"` di linimasa sesuai `saran_ayun` (Ratih paling sering perlu ±1,25; tokoh yang sudah ≥ 3,0 biarkan 1,0).
    b. `python3 studio-aset/cetakan-horor/mesin.py <folder> --suara-ke /tmp/c8.wav && python scripts/ukur_suara.py /tmp/c8.wav`; baca baris "lapisan": efek ≤ ±18 per menit, latar −13 dB atau lebih pelan, selisih tokoh ≤ 3 dB (uji suara tiruan 04.45: 18,3 & 17,6 per menit, −13,2 & −14,2 dB; `cek_kertas.py` 16/16 dan 19/19).
