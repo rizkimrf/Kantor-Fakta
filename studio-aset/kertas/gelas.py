@@ -9,8 +9,10 @@ _BYN = ('belakang', 'kepala', 'pki', 'pka', 'kki', 'kka', 'm0', 'm1')
 def _wajah_buyut(pre, kl, gl, rb, cekung, mt, retak):
     """poros dagu (540,1015); tua, pipi cekung, rambut putih terurai, retakan menyebar dari bibir (retak=True)"""
     o = {}; r = np.random.default_rng(5)
-    K = Sprite(); K.lapis(P(('M', 540, 470), ('C', 360, 466, 300, 600, 312, 780), ('C', 320, 930, 262, 1060, 286, 1240), ('L', 316, 1196), ('L', 338, 1270), ('L', 372, 1192), ('L', 408, 1262), ('L', 446, 1180), ('L', 634, 1180), ('L', 670, 1258), ('L', 706, 1196), ('L', 742, 1274), ('L', 766, 1198), ('L', 796, 1236), ('C', 818, 1060, 760, 930, 768, 780), ('C', 780, 600, 720, 466, 540, 470), ('Z',)), kertas(rb, .10, .14), by=12, bl=14)
-    for x0, x1 in ((330, 300), (356, 344), (724, 738), (752, 780)): K.datar(G(4, (x0, 700), (x0 - 8, 900), (x1, 1160)), kertas('#5f5b53'), alpha=.8)
+    K = Sprite(); K.lapis(P(('M', 540, 470), ('C', 360, 466, 300, 600, 312, 780), ('C', 320, 930, 262, 1060, 286, 1240), ('L', 316, 1196), ('L', 338, 1270), ('L', 372, 1192), ('L', 408, 1262), ('L', 446, 1180), ('L', 634, 1180), ('L', 670, 1258), ('L', 706, 1196), ('L', 742, 1274), ('L', 766, 1198), ('L', 796, 1236), ('C', 818, 1060, 760, 930, 768, 780), ('C', 780, 600, 720, 466, 540, 470), ('Z',)), kertas(rb, .10, .17, True), by=12, bl=14)
+    gh = '#a0967f' if pre == 'bh' else '#807b70'               # 25 Des (temuan Dimas): helai rambut & belahan, supaya tidak terbaca kerudung atau mukena
+    for s in (-1, 1):
+        for i in range(8): x0 = 150 + i * 8.5; K.datar(G((3.4, 2.4, 2.9)[i % 3], (540 + s * x0, 640 + i * 9), (540 + s * (x0 + 10), 800, 540 + s * (x0 + 2 + i * 2), 960, 540 + s * (x0 + 14 + (i % 3) * 7), 1130 + (i * 37) % 96)), kertas('#5f5b53' if i % 3 == 0 else gh), alpha=.85)
     o['by_belakang'] = K.jadi((540, 1015)); K = Sprite()
     K.lapis(P(('M', 384, 736), ('C', 376, 600, 448, 548, 540, 548), ('C', 632, 548, 704, 600, 696, 736), ('C', 700, 792, 664, 836, 660, 890), ('C', 652, 956, 598, 1016, 540, 1018), ('C', 482, 1016, 428, 956, 420, 890), ('C', 416, 836, 380, 792, 384, 736), ('Z',)), kertas(kl, .07, .04), by=14, bl=16, dalam=.40)
     for s in (-1, 1): K.datar(E(540 + s * 104, 884, 34, 58, s * .25), kertas(gl), kasar=3, alpha=.38)                                                                                     # pipi cekung
@@ -20,20 +22,24 @@ def _wajah_buyut(pre, kl, gl, rb, cekung, mt, retak):
     K.lapis(P(('M', 532, 780), ('C', 524, 834, 502, 852, 512, 872), ('C', 526, 884, 554, 884, 568, 872), ('C', 578, 852, 556, 834, 548, 780), ('Z',)), kertas('#7f796e'), by=5, bl=6, ba=.55, dalam=.12)
     if retak: K.datar(_retak((5.5, (500, 930), (470, 916), (452, 884), (424, 872)), (4, (470, 916), (446, 930), (436, 958)), (3.5, (452, 884), (462, 856)), (5.5, (582, 928), (612, 910), (626, 876), (652, 866)), (4, (612, 910), (636, 924), (640, 952)), (3.5, (626, 876), (616, 850)),
                    (5, (520, 972), (506, 992), (512, 1012)), (4, (562, 974), (578, 990), (572, 1010)), (3.5, (506, 992), (478, 996)), (3.5, (578, 990), (604, 986)), (4, (540, 548), (552, 580), (534, 606)), (3.2, (552, 580), (580, 592)), (3.6, (400, 700), (424, 716), (420, 742)), (3.6, (682, 690), (660, 704), (664, 734))), kertas(RETAK), kasar=1.3, alpha=.92)
-    K.lapis(P(('M', 540, 520), ('C', 476, 540, 420, 590, 398, 700), ('C', 384, 780, 372, 860, 342, 960), ('C', 322, 900, 330, 820, 332, 740), ('C', 330, 566, 420, 462, 540, 462), ('C', 660, 462, 750, 566, 748, 740), ('C', 750, 820, 758, 900, 738, 960), ('C', 708, 860, 696, 780, 682, 700), ('C', 660, 590, 604, 540, 540, 520), ('Z',)), kertas(rb, .10, .14), by=10, bl=11)
+    K.lapis(P(('M', 540, 520), ('C', 476, 540, 420, 590, 398, 700), ('C', 384, 780, 372, 860, 342, 960), ('C', 322, 900, 330, 820, 332, 740), ('C', 330, 566, 420, 462, 540, 462), ('C', 660, 462, 750, 566, 748, 740), ('C', 750, 820, 758, 900, 738, 960), ('C', 708, 860, 696, 780, 682, 700), ('C', 660, 590, 604, 540, 540, 520), ('Z',)), kertas(rb, .10, .17, True), by=10, bl=11)
     for a in ((534, 470, 440, 520, 372, 700), (538, 486, 470, 540, 410, 660), (546, 470, 640, 520, 708, 700), (542, 486, 610, 540, 670, 660)): K.datar(G(3.6, (a[0], a[1]), (a[2], a[3], a[2], a[3], a[4], a[5])), kertas('#5b574f'))
+    for s in (-1, 1):
+        for i in range(7): t = i / 6; K.datar(G((2.6, 3.2, 2.2)[i % 3], (540 + s * 5, 468 + 44 * t), (540 + s * (92 - 12 * t), 468 + 58 * t, 540 + s * (194 - 44 * t), 548 + 60 * t, 540 + s * (205 - 56 * t), 742 - 66 * t)), kertas(gh), alpha=.85)
+        for i, (x0, y1) in enumerate(((203, 930), (192, 958), (180, 914), (168, 890))): K.datar(G(2.6, (540 + s * x0, 730 + 14 * i), (540 + s * (x0 + 5), 820, 540 + s * (x0 + 1), 870, 540 + s * (x0 + 6), y1)), kertas(gh), alpha=.8)
+    K.datar(P(('M', 537, 464), ('L', 543, 464), ('L', 548, 526), ('L', 540, 536), ('L', 532, 526), ('Z',)), kertas(gl, .06), alpha=.80)      # kulit kepala di belahan rambut
     for a in ((398, 690, 384, 800, 402, 900, 388, 1000), (684, 700, 700, 800, 676, 890, 694, 980)): K.lapis(G(6, a[:2], a[2:]), kertas(rb), by=3, bl=4, ba=.5, tepi=.1, dalam=0)
     o['by_kepala'] = K.jadi((540, 1015))
     for k, cx in (('by_pki', 462), ('by_pka', 618)): K = Sprite(); K.datar(E(cx, 776, 10.5, 10.5), kertas('#141210', .03), kasar=.4); o[k] = K.jadi((cx, 776))
     for k, cx in (('by_kki', 462), ('by_kka', 618)): K = Sprite(); K.lapis(P(('M', cx - 54, 720), ('L', cx + 54, 720), ('L', cx + 50, 758), ('C', cx + 24, 772, cx - 24, 772, cx - 50, 758), ('Z',)), kertas('#79736a', .07), by=5, bl=6, ba=.55); o[k] = K.jadi((cx, 720))
-    K = Sprite(); K.lapis(P(('M', 488, 944), ('C', 510, 930, 530, 934, 540, 940), ('C', 550, 934, 570, 930, 592, 944), ('C', 572, 962, 508, 962, 488, 944), ('Z',)), kertas('#4a443c', .08), by=2, bl=3, ba=.4, tepi=.15, dalam=0); K.datar(banyak(G(4, (490, 945), (520, 950, 560, 950, 590, 945)), *[G(3, (x, 934), (x + 2, 958)) for x in (508, 528, 552, 574)]), kertas('#231f1b')); o['by_m0'] = K.jadi((540, 944))
-    K = Sprite(); K.lapis(E(540, 946, 58, 40), kertas('#4a443c', .08), by=3, bl=4, ba=.5, tepi=.25, dalam=0); K.datar(E(540, 948, 45, 29), kertas('#17120f')); K.datar(banyak(*[G(3.4, (540 + 52 * math.cos(a), 946 + 35 * math.sin(a)), (540 + 64 * math.cos(a), 946 + 46 * math.sin(a))) for a in (.4, 1.0, 1.7, 2.4, 2.9, 3.7, 4.3, 5.0, 5.7)]), kertas('#231f1b')); o['by_m1'] = K.jadi((540, 946)); return {pre + k[2:]: v for k, v in o.items()}
+    K = Sprite(); K.lapis(P(('M', 488, 944), ('C', 510, 930, 530, 934, 540, 940), ('C', 550, 934, 570, 930, 592, 944), ('C', 572, 962, 508, 962, 488, 944), ('Z',)), kertas('#4a443c', .08), by=2, bl=3, ba=.4, tepi=.15, dalam=0); K.datar(banyak(G(4, (490, 945), (520, 950, 560, 950, 590, 945)), G(3, (516, 949), (511, 964)), G(2.6, (547, 950), (551, 963), (546, 976)), G(2.4, (573, 947), (580, 957)), G(2.4, (531, 944), (527, 933))), kertas('#231f1b')); o['by_m0'] = K.jadi((540, 944))
+    K = Sprite(); K.lapis(E(540, 946, 58, 40), kertas('#4a443c', .08), by=3, bl=4, ba=.5, tepi=.25, dalam=0); K.datar(E(540, 948, 45, 29), kertas('#17120f')); K.datar(banyak(*[G(3.4, (540 + 52 * math.cos(a), 946 + 35 * math.sin(a)), (540 + 64 * math.cos(a), 946 + 46 * math.sin(a))) for a in (.62, 2.05, 2.38, 4.45)]), kertas('#231f1b')); o['by_m1'] = K.jadi((540, 946)); return {pre + k[2:]: v for k, v in o.items()}
 @sprite(*['by_' + q for q in _BYN])
 def _buyut(): return _wajah_buyut('by', '#8f897e', '#5d574d', '#8b877e', '#2f2a24', '#d9d5c9', True)
 @sprite(*['bz_' + q for q in _BYN])
 def _buyut_utuh(): return _wajah_buyut('bz', '#989287', '#666055', '#8b877e', '#3a342d', '#d9d5c9', False)          # hantu yang sudah diberi minum: retakannya hilang
 @sprite(*['bh_' + q for q in _BYN])
-def _buyut_hidup(): return _wajah_buyut('bh', '#a37a60', '#6f4a39', '#cfcabd', '#7a5145', '#efe8d6', False)         # kilas balik: masih hidup
+def _buyut_hidup(): return _wajah_buyut('bh', '#a37a60', '#6f4a39', '#cfcabd', '#7a5145', '#d3cab6', False)         # kilas balik: masih hidup
 @sprite('by_ms', 'bh_ms')
 def _senyum_buyut():
     o = {}
@@ -41,6 +47,9 @@ def _senyum_buyut():
     return o
 def buyut(im, cam, xy, s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.55, belakang=True, alpha=1.0, mulut=True, rupa_='by', retak=1.0, senyum=False, badan=False):
     """rupa_ 'by' = hantu retak, 'bh' = masih hidup; retak 1..0 = retakannya memudar; badan = ikut badan kebaya dari depan"""
+    if alpha < .999:                                            # memudar sebagai satu bentuk utuh: rambut tidak terlihat menembus wajah
+        if alpha > .003: lp = im.copy(); buyut(lp, cam, xy, s, t, lirik, m, rot, sipit, belakang, 1.0, mulut, rupa_, retak, senyum, badan); cv2.addWeighted(lp, alpha, im, 1 - alpha, 0, dst=im)
+        return
     c = di(cam, (540, 1015), xy, s); r = rot + .010 * halus(t, .9, 4); k = dict(rot=r, cam=c, p=(540, 1015), alpha=alpha); f = dict(cam=c, alpha=alpha); n = rupa_
     if belakang: tempel(im, S[n + '_belakang'], **{**k, 'rot': r * .8})
     if badan: tempel(im, S[('bh' if n == 'bh' else 'by') + '_badan'], sx=1, sy=1 + .005 * math.sin(t * 1.7), cam=c, alpha=alpha)

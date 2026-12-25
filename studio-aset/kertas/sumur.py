@@ -40,6 +40,9 @@ def _abang():
     o['ab_badan'] = K.jadi((540, 1200)); return o
 def abang(im, cam, xy, s=1.0, t=0, lirik=(0, 0), m=0, rot=0, sipit=.04, alis=0, senyum=False, badan=True, kepala=True, alpha=1.0, manik=1.0, tutup=0.0):
     """manik = lebar manik mata (1 = melebar karena gelap, .45 = biasa); digambar dua tahap supaya tangan bisa di antaranya"""
+    if alpha < .999:                                            # memudar sebagai satu bentuk utuh: leher tidak terlihat menembus dagu
+        if alpha > .003: lp = im.copy(); abang(lp, cam, xy, s, t, lirik, m, rot, sipit, alis, senyum, badan, kepala, 1.0, manik, tutup); cv2.addWeighted(lp, alpha, im, 1 - alpha, 0, dst=im)
+        return
     c = di(cam, (540, 1015), xy, s); r = rot + .010 * halus(t, 1.0, 8); k = dict(rot=r, cam=c, p=(540, 1015), alpha=alpha); f = dict(cam=c, alpha=alpha); dy = -4 * m
     if badan: tempel(im, S['ab_badan'], dy=-30, sx=1, sy=1 + .005 * math.sin(t * 1.9), cam=c, alpha=alpha)
     if not kepala: return

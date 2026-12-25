@@ -18,7 +18,9 @@ def topeng(f, kasar=1.0):
         s = cairo.ImageSurface(cairo.FORMAT_A8, W, H); c = cairo.Context(s); c.set_source_rgba(1, 1, 1, 1); f(c); s.flush(); st = s.get_stride(); m = np.frombuffer(s.get_data(), np.uint8).reshape(H, st)[:, :W].astype(np.float32) / 255
     return cv2.remap(m, XX + nx * kasar, YY + ny * kasar, cv2.INTER_LINEAR) if kasar else m
 def warna(h): h = h.lstrip('#'); return np.array([int(h[i:i + 2], 16) for i in (4, 2, 0)], np.float32) / 255      # BGR
-def kertas(h, k=.055, g=0): return warna(h)[None, None] * (1 + k * SERAT[..., None] + g * GARISS[..., None])
+_TEGAK = lambda q: np.vstack([q.T, q.T[::-1]])[:H, :W]                  # serat yang sama, arahnya turun (rambut panjang)
+SERAT_T, GARISS_T = _TEGAK(SERAT), _TEGAK(GARISS)
+def kertas(h, k=.055, g=0, tegak=False): return warna(h)[None, None] * (1 + k * (SERAT_T if tegak else SERAT)[..., None] + g * (GARISS_T if tegak else GARISS)[..., None])
 def P(*seg):
     def f(c):
         for q in seg:
@@ -206,15 +208,19 @@ def cahaya(im, t, sinar, dasar=(.30, .235, .17), biru=1.0, jenuh=.62, terang=1.0
 def lampu(t, seed=0): return 1 + .03 * halus(t, 7.1, seed) + .015 * halus(t, 19, seed + 2)
 # ---- gudang sprite: dibuat saat pertama dipakai, disimpan di disk menurut isi kodenya ----
 CACHE = Path(os.environ.get('KERTAS_CACHE', '/tmp/kertas_cache')); CACHE.mkdir(exist_ok=True)
-_buat = {}
+_buat, _isi_berkas = {}, {}
+def _berkas(f):                                                 # 25 Des: isi seluruh berkas ikut jadi kunci; dulu fungsi pembantu yang berubah (mis. _wajah_buyut) tetap memakai bentuk lama dari gudang
+    n = f.__code__.co_filename
+    if n not in _isi_berkas: _isi_berkas[n] = Path(n).read_text(encoding='utf-8')
+    return _isi_berkas[n]
 class _Gudang(dict):
     def __missing__(s, k):
-        f = _buat[k]; nm = getattr(f, 'kunci', f.__name__); h = hashlib.md5((getattr(f, 'sumber', None) or inspect.getsource(f)).encode() + (_dasar + nm).encode()).hexdigest()[:16]; b = CACHE / f'{nm}_{h}.pkl'
+        f = _buat[k]; nm = getattr(f, 'kunci', f.__name__); h = hashlib.md5(((getattr(f, 'sumber', None) or inspect.getsource(f)) + _berkas(f) + _dasar + nm).encode()).hexdigest()[:16]; b = CACHE / f'{nm}_{h}.pkl'
         if b.exists(): isi = pickle.loads(b.read_bytes())
         else: isi = f(); b.write_bytes(pickle.dumps(isi, 4))
         s.update(isi); return dict.__getitem__(s, k)
 S = _Gudang()
-_dasar = ''.join(inspect.getsource(q) for q in (topeng, kertas, Sprite, pola, belah, gabung))
+_dasar = Path(__file__).read_text(encoding='utf-8')
 def sprite(*nama):
     def d(f):
         for n in nama: _buat[n] = f

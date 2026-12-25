@@ -4,6 +4,7 @@ from tokoh import *
 from benda_duka import *
 import tangan as TG
 from pemeran import _puter
+from tokoh import _jalur
 TG.daftar('ta', '#b3ac9f', '#5b554b', '#d3cdbf', .84, .92, lengan=.84); TG.daftar('tah', '#c39069', '#865b41', '#e2b295', .84, .92, lengan=.84)
 JD = ((236, 1010), (416, 1010), (664, 1010), (844, 1010), (540, 690))   # tengah tiap jendela rumah (dunia); nomor 3 = kamar Kakek
 @sprite('rumah', 'jd_nyala', 'jd_gelap')
@@ -57,6 +58,28 @@ def _jendela_dalam():
     kain = pola(rebung(84), '#6e2f33', '#a5674e')
     for s_ in (-1, 1): x_ = lambda v: 540 + s_ * v; K.lapis(P(('M', x_(470), 236), ('L', x_(300), 240), ('C', x_(330), 620, x_(352), 900, x_(420), 1130), ('L', x_(476), 1440), ('L', x_(560), 1440), ('L', x_(560), 236), ('Z',)), kain, by=14, bl=18)
     K.lapis(kotak(20, 214, 1040, 34, 15), kertas('#8a6236', .08, .14), by=9, bl=11); return dict(jendela_dalam=K.jadi((540, 830)))
+AL = (202, 150)                                                 # lengan atas & bawah Abang (satuan Abang, dari dagu)
+@sprite('dinding_pintu')
+def _dinding_pintu():
+    """potongan dinding dapur di kanan layar tempat sakelar lampu sumur menempel (di luarnya: sumur dan langit malam); poros (540, 960)"""
+    K = Sprite(); K.lapis(poli((694, -60), (1140, -60), (1140, 1990), (694, 1990)), kertas('#4d4a3a', .09, .15), by=8, bl=22)
+    for x in (836, 962, 1072): K.datar(G(5, (x, -60), (x - 4, 500, x + 5, 1200, x - 2, 1990)), kertas('#26251d'), alpha=.75)
+    K.lapis(poli((672, -60), (728, -60), (732, 1990), (668, 1990)), kertas('#5e4631', .09, .15), by=8, bl=14); K.datar(G(3, (722, -60), (719, 700, 725, 1300, 722, 1990)), kertas('#33251a'), alpha=.6); return dict(dinding_pintu=K.jadi((540, 960)))
+@sprite('ab_lengan', 'ab_jari_ki', 'kabel_utuh')
+def _abang_lengan():
+    """lengan lurus Abang (sumbu x 540, bahu y 300; dilengkungkan lentur()): lengan baju pendek bermotif sama dengan bajunya + lengan bawah; satu tangan penggenggam; kabel lampu yang belum dipotong"""
+    o = {}; K = Sprite(); L = sum(AL); kl = '#b9b2a4'; x_, y_ = (lambda v: NX + v), (lambda v: NY + v)
+    K.lapis(P(('M', x_(-30), y_(70)), ('L', x_(30), y_(70)), ('C', x_(32), y_(L * .6), x_(28), y_(L * .85), x_(25), y_(L + 14)), ('L', x_(-25), y_(L + 14)), ('C', x_(-28), y_(L * .85), x_(-32), y_(L * .6), x_(-30), y_(70)), ('Z',)), kertas(kl, .06, .03), by=9, bl=10, dalam=.28)
+    K.lapis(P(('M', x_(-45), y_(12)), ('C', x_(-45), y_(-30), x_(45), y_(-30), x_(45), y_(12)), ('L', x_(51), y_(136)), ('C', x_(20), y_(147), x_(-20), y_(147), x_(-51), y_(136)), ('Z',)), pola(rebung(84), '#777165', '#a8a191'), by=9, bl=11, dalam=.28); K.datar(G(4, (x_(-49), y_(122)), (x_(-20), y_(133), x_(20), y_(133), x_(49), y_(122))), kertas('#5b554b'), alpha=.6); o['ab_lengan'] = K.jadi((NX, NY)); K = Sprite(); s = -1
+    K.lapis(P(('M', 540 + s * 96, 1262), ('C', 540 + s * 116, 1300, 540 + s * 104, 1346, 540 + s * 74, 1360), ('C', 540 + s * 50, 1362, 540 + s * 34, 1340, 540 + s * 34, 1310), ('C', 540 + s * 34, 1276, 540 + s * 60, 1250, 540 + s * 96, 1262), ('Z',)), kertas(kl, .06, .03), by=6, bl=8, dalam=.26)
+    for i, y in enumerate((1276, 1300, 1324, 1346)): K.lapis(G(23 - i, (540 + s * 66, y + 4), (540 + s * 30, y - 3, 540 + s * 12, y - 1, 540 - s * 26, y + 3)), kertas(kl, .06, .03), by=4, bl=5, ba=.55, dalam=.22)
+    o['ab_jari_ki'] = K.jadi((540, 1300)); K = Sprite(); K.lapis(G(9, (540, 300), (545, 420, 535, 520, 540, 640)), kertas('#3a322b', .1), by=5, bl=5, ba=.6, tepi=.6); o['kabel_utuh'] = K.jadi((540, 300)); return o
+def abang_lengan(im, cam, xy, s, k, ke, siku=None):
+    """satu lengan: k = -1 kiri layar / +1 kanan layar; ke = pergelangan (satuan Abang dari dagu); siku 0 = lurus memendek"""
+    pt, _, sk = _jalur((k * 150, 72), ke, *AL, -k if siku is None else siku, k); tempel(im, lentur(S['ab_lengan'], pt + (NX, NY), skala=sk), dx=xy[0] - NX, dy=xy[1] - NY, sx=s, cam=cam, p=(NX, NY))
+def abang_bohlam(im, cam, xy, s, u, b=(0, 300), nyala=1.0, satu=False, sb=.684):
+    """kedua tangan Abang menggenggam bohlam di depan badan (satu = hanya tangan kiri layar). Balikan: letak soket di dunia"""
+    [abang_lengan(im, cam, xy, s, k, (b[0] + k * 72, b[1] + 12)) for k in ((-1,) if satu else (-1, 1))]; bx, by = xy[0] + b[0] * s, xy[1] + b[1] * s; bohlam_putus(im, cam, (bx, by), sb * s, u, nyala=nyala); tempel(im, S['ab_jari_ki' if satu else 'ab_jari'], dx=bx - 540, dy=by - 1300, sx=.737 * s, cam=cam); return bx, by
 def abang_utuh(im, cam, xy, s=1.0, t=0, **k):
     """badan utuh, berdiri; xy = dagu"""
     tempel(im, S['ab_kaki'], dy=-14, cam=di(cam, (540, 1015), xy, s)); abang(im, cam, xy, s, t, **k)

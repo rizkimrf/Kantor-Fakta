@@ -20,7 +20,7 @@ def _teks(c):                                                   # kotak teks baw
     if k not in _ck:
         u = 58; F = huruf('Poppins-Bold.ttf', u); kata = c['kata']; brs, cur = [], ''
         for w in kata:
-            if cur and F.getlength(cur + ' ' + w) > 850: brs.append(cur); cur = w
+            if cur and F.getlength(cur + ' ' + w) > 716: brs.append(cur); cur = w
             else: cur = (cur + ' ' + w).strip()
         brs.append(cur)
         if len(brs) == 2:                                       # seimbangkan dua baris

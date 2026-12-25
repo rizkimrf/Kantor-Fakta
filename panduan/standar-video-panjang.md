@@ -10,7 +10,9 @@ Mesin: `scripts/siapkan_paket_panjang.py` (cloud) → `scripts/pratinjau_paket.p
 - **Satu benda rumah diulang ≥ 12 kali** sepanjang cerita (rantang, cermin, centong di video yang ramai); jangan benda upacara.
 - **Hitungan** diperkenalkan di 1:30–3:00 (lima orang, empat puluh malam, tujuh nama) dan berjalan sampai menit 9; tiap 60–90 dtk satu bukti baru, tiap penjelasan masuk akal gugur satu per satu.
 - **Kebenaran ±65–75%:** pelakunya orang dekat, kesalahannya satu kata sehari-hari (`data/kata_kembali.json`). Sesudahnya satu kebaikan kecil, lalu kata itu kembali. Penutup = pertanyaan satu kata, penonton menebak pelakunya.
-- **Durasi 12–20 menit.** Di kanal yang sama, 1,6× lebih panjang dari biasanya = 2,3× views; lebih pendek = 0,4–0,65× (hubungan, belum tentu sebab). Sesudah 6 cerita panjang: gabungan ±1 jam (bukan kumpulan Shorts).
+- **SELALU CERITA BARU (Bos 25 Des 12.24: "lebih bagus video long bikin baru saja, dengan DNA Viral").** Tidak ada kompilasi, tidak ada kumpulan Shorts, tidak ada gabungan video lama. Data yang ditimbang: `laporan/2026-12-25/riset-jam-unggah.md` §5.
+- **Jam tayang: 20.00 WITA (19.00 WIB)**, jam yang dipakai Kelir Malam, Lewat Jam 12, dan Lewat Magrib (`riset-jam-unggah.md` §2).
+- **Durasi 12–20 menit.** Di kanal yang sama, 1,6× lebih panjang dari biasanya = 2,3× views; lebih pendek = 0,4–0,65× (hubungan, belum tentu sebab).
 - **Dicari:** judul = kejadiannya dalam kalimat biasa + " | Animasi Horor Indonesia"; frasa yang sama sekali di baris 1 deskripsi. Bukan huruf besar semua. Kata yang dicari: cerita horor animasi, animasi horor indonesia, cerita horor pengantar tidur, radio horor.
 - **Beranda:** total menit yang ditonton lebih penting daripada persennya (support.google.com/youtube/answer/141805). Uji 3 judul/sampul lewat fitur "Uji & bandingkan" kalau tersedia di akun.
 - **Sampul:** 2–4 kata + satu benda + satu cahaya hangat.

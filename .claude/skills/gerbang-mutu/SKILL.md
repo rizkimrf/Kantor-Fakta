@@ -3,6 +3,15 @@ name: gerbang-mutu
 description: Cara Ken mengecek fakta naskah dan meninjau video akhir Ternyata Begitu (kemulusan, zona aman, sampul, potensi viral) sebelum dikirim ke Bos.
 ---
 # Gerbang Mutu (Ken) — "Benar dulu, baru menarik."
+## CEK GAMBAR KERTAS (wajib, Bos 25 Des 12.03 "kok bisa lolos QC sih")
+Pemeriksaan otomatis (`cek_kertas.py`, `periksa_akhir.py`) hanya menghitung kesamaan, gerak, dan suara. Bentuk yang salah hanya terlihat oleh mata.
+- Paket laptop tidak boleh dikirim sebelum Dimas menulis `PUTUSAN: PASS` + sidik video di `qc.md` (`python alat/laptop/bungkus_cerita.py --sidik <folder>`; pembungkusnya menolak kalau belum).
+- Lihat minimal 1 gambar per 1,2 detik, lebar ≥ 480 px per gambar, ditambah 4 gambar di setiap gerakan cepat (menoleh, menerkam, sakelar ditekan). Lembar kecil 200 px tidak dihitung sebagai pemeriksaan.
+- Tangan: setiap tangan punya lengan dan baju sampai bahu atau tepi layar; benda yang dipegang menyentuh jari; siku di dalam jangkauan; tidak ada garis atau goresan liar di dekat lipatan.
+- Kepala: menoleh tidak boleh menyempit seperti kertas dibalik; hantu memudar sebagai satu bentuk (rambut tidak tembus wajah); garis kelopak tidak tertinggal saat mata terbuka penuh.
+- Mulut dan mata cocok dengan emosi kalimatnya (takut bukan senyum); retak, luka, dan benda khas tidak melompat antaradegan.
+- Logika: lampu yang disebut menyala memang bercahaya; sakelar turun tepat saat lampunya padam dan ada bunyi kliknya; benda menggantung punya gantungan; tokoh tidak terpotong di tepi layar; benda latar tetap ada di adegan berikutnya.
+- Teks: tidak melewati x 900 (tombol kanan) dan tidak menutupi benda paling terang.
 ## Cek fakta (cek_fakta.md, maks 15 baris)
 Setiap kalimat didukung riset.md · judul tidak menyesatkan · tidak ada nasihat berbahaya · **RESEP VIRAL** (`.claude/skills/naskah-viral/referensi/resep-viral.md`): `python scripts/cek_standar.py antrean/<folder>` LULUS + T1–T3, U2–U4, U6, U8, U10–U11 dan butir format (A1–A4 / B1–B6) ditulis satu per satu "ya/tidak + bukti" + uji banding Rudi (R1) ada di cek_seo.md. **Tidak ada skor 1–10.**
 

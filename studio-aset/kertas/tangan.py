@@ -39,9 +39,9 @@ def _telapak(n):
             for x, y in ((-60, 1016), (-20, 1000), (21, 1005), (58, 1026)):
                 for dy in (-6, 3, 12): c.set_line_width(1.9); c.move_to(*L(x - 13, y + dy)); c.curve_to(*L(x - 4, y + dy - 4), *L(x + 4, y + dy - 4), *L(x + 13, y + dy)); c.stroke()
     ln = _isi(LW, LH, garis) * m; C = C * (1 - .42 * ln[..., None]) + gl * .42 * ln[..., None]; _dasar[n] = (C, m); return _dasar[n]
-def _jari(i, n, tk, sd, melengkung):
+def _jari(i, n, tk, sd, melengkung, dalam=None):
     """titik tengah + setengah lebar jari -> poligon mulus; hasil juga ujung & arah ujung untuk kuku"""
-    g = GAYA[n]; dx, y0, _, pj, lb = (JR + (JP,))[i]; b = g['lebar']; lb = lb * (b if i < 4 else (b + 1) / 2); pj = pj * g['jari'] * (1 - (.56 if i < 4 else .34) * tk ** 1.25); x0 = 540 + dx * b; N = 26; u = np.linspace(0, 1, N); masuk = 46 if i < 4 else 58
+    g = GAYA[n]; dx, y0, _, pj, lb = (JR + (JP,))[i]; b = g['lebar']; lb = lb * (b if i < 4 else (b + 1) / 2); pj = pj * g['jari'] * (1 - (.56 if i < 4 else .34) * tk ** 1.25); x0 = 540 + dx * b; N = 26; u = np.linspace(0, 1, N); masuk = dalam or (46 if i < 4 else 58)
     ang = sd + melengkung * (u - .12).clip(0) ** 1.15; st = (pj + masuk) / (N - 1); px = x0 - masuk * math.sin(sd) + np.concatenate([[0], np.cumsum(np.sin((ang[1:] + ang[:-1]) / 2) * st)]); py = y0 + masuk * math.cos(sd) - np.concatenate([[0], np.cumsum(np.cos((ang[1:] + ang[:-1]) / 2) * st)])
     v = (u * (pj + masuk) - masuk) / pj; buku = lambda c_, w_: np.exp(-((v - c_) / w_) ** 2); w = lb * (1.0 - .16 * v.clip(0, 1) + .045 * buku(.46, .09) + .03 * buku(.76, .07) - .035 * buku(.25, .10) - .03 * buku(.62, .08)); ujung = lb * .80 / pj; q = ((v - (1 - ujung)) / ujung).clip(0, 1); w = w * np.sqrt(np.clip(1 - q ** 2.3, 0, 1)) * (1 - .0 * q)
     nxx, nyy = np.cos(ang), np.sin(ang); kiri = np.stack([px - nxx * w, py - nyy * w], 1); kanan = np.stack([px + nxx * w, py + nyy * w], 1); return kiri, kanan, px, py, ang, lb, pj, v
@@ -53,18 +53,20 @@ def _muka(n):
         c.set_line_cap(cairo.LINE_CAP_ROUND)
         for lw, q in ((4.2, ((-70, 1052), (-30, 1050), (-14, 1100), (-26, 1180))), (3.6, ((-66, 1046), (-20, 1056), (30, 1076), (62, 1104))), (3.4, ((74, 1040), (40, 1046), (0, 1036), (-34, 1012))), (2.4, ((8, 1182), (14, 1140), (12, 1100), (6, 1056))), (2.6, ((-36, 1206), (-10, 1214), (14, 1214), (36, 1204)))): c.set_line_width(lw); c.move_to(*L(*q[0])); c.curve_to(*L(*q[1]), *L(*q[2]), *L(*q[3])); c.stroke()
     ln = _isi(LW, LH, garis) * m; C = C * (1 - .50 * ln[..., None]) + gl * .50 * ln[..., None]; _dasar[(n, 't')] = (C, m); return _dasar[(n, 't')]
-def rupa(n, sudut, tekuk, urut, lengkung, telapak=True, balik=False, seed=0, muka=False):
+def rupa(n, sudut, tekuk, urut, lengkung, telapak=True, balik=False, seed=0, muka=False, pudar=False):
     """sprite tangan utuh pada pose ini"""
     g = GAYA[n]; C0_, m0 = _muka(n) if muka else _telapak(n); C = C0_.copy() if telapak else np.zeros((LH, LW, 3), np.float32); A = m0.copy() if telapak else np.zeros((LH, LW), np.float32); gl = warna(g['gelap']); T = _tekstur(g['kulit'], 1); r = np.random.default_rng(3 + seed)
     if balik: C[:], A[:] = 0, 0
     kerja = []
     for i in urut:
-        kiri, kanan, px, py, ang, lb, pj, v = _jari(i, n, tekuk[i], sudut[i], lengkung[i]); pts = np.vstack([kiri, kanan[::-1]]) - (X0, Y0); x0, y0 = np.floor(pts.min(0)).astype(int) - 26; x1, y1 = np.ceil(pts.max(0)).astype(int) + 26; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(LW, x1), min(LH, y1); w, h = x1 - x0, y1 - y0
+        kiri, kanan, px, py, ang, lb, pj, v = _jari(i, n, tekuk[i], sudut[i], lengkung[i], 128 if pudar else None); pts = np.vstack([kiri, kanan[::-1]]) - (X0, Y0); x0, y0 = np.floor(pts.min(0)).astype(int) - 26; x1, y1 = np.ceil(pts.max(0)).astype(int) + 26; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(LW, x1), min(LH, y1); w, h = x1 - x0, y1 - y0
         if w < 8 or h < 8: continue
         sl = np.s_[y0:y1, x0:x1]; pl = pts - (x0, y0); m = _isi(w, h, lambda c: (c.move_to(*pl[0]), [c.line_to(*q) for q in pl[1:]], c.close_path(), c.fill())); D = np.stack([px, py], 1) - (X0 + x0, Y0 + y0)
         # tanjakan 0..1 dari pangkal: jari tumbuh dari punggung tangan tanpa garis sambungan
         j = int(np.searchsorted(v, .10)); d = np.array([math.sin(ang[j]), -math.cos(ang[j])]); gx, gy = _LX[:h, :w], _LY[:h, :w]; ramp = np.clip(((gx - D[j][0]) * d[0] + (gy - D[j][1]) * d[1]) / 46 + .05, 0, 1)
+        rp = np.clip(((gx - D[0][0]) * d[0] + (gy - D[0][1]) * d[1]) / 66 - .06, 0, 1) if pudar else 1.0   # 25 Des (temuan Dimas): ibu jari yang digambar sendiri di depan gelas dulu berpangkal terpotong lurus seperti jari putus
         if not telapak or balik: ramp = np.ones_like(ramp)
+        m = m * rp
         sh = cv2.GaussianBlur(cv2.warpAffine(m, np.float32([[1, 0, -4], [0, 1, 6]]), (w, h)), (0, 0), 5.5) * .55 * ramp * (1 - m) * A[sl]; C[sl] *= (1 - sh)[..., None]
         tx = T[sl] * (1.16 if muka else 1.0); s = cv2.GaussianBlur(m, (0, 0), 8.5); ddl = .34 * (1 - np.clip(s * 1.26, 0, 1)); tx *= (1 - ddl * ramp)[..., None]; q = np.clip(m - cv2.warpAffine(m, np.float32([[1, 0, -2.2], [0, 1, 3.0]]), (w, h)), 0, 1) * ramp; tx += (q * .22)[..., None] * np.array([.75, .9, 1.0], np.float32)
         def lipat(c):
@@ -91,9 +93,9 @@ def rupa(n, sudut, tekuk, urut, lengkung, telapak=True, balik=False, seed=0, muk
     q = np.clip(A - cv2.warpAffine(A, np.float32([[1, 0, -1.8], [0, 1, 2.6]]), (LW, LH)), 0, 1); C += (q * .30)[..., None] * np.array([.75, .9, 1.0], np.float32); F = np.dstack([C * A[..., None], A]); F = cv2.remap(F, _LX + _nx * .8, _LY + _ny * .8, cv2.INTER_LINEAR)
     kc = cv2.resize(F[:, :, 3], (LW // 4, LH // 4), interpolation=cv2.INTER_AREA); b = cv2.resize(cv2.GaussianBlur(cv2.warpAffine(kc, np.float32([[1, 0, -1.6], [0, 1, 2.4]]), (LW // 4, LH // 4)), (0, 0), 2.6), (LW, LH)) * .55; F[:, :, 3] = F[:, :, 3] + b * (1 - F[:, :, 3]); F[:, :, :3] /= 1.6
     return dict(im=(np.clip(F, 0, 1) * 255 + .5).astype(np.uint8), x=X0, y=Y0, p=(540, 1200))
-def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True, muka=False, potong=None):
+def tangan(im, cam, n, xy, s=1.0, rot=0.0, sebar=1.0, tekuk=0.0, t=0, cermin=1, gerak=1.0, jari=range(5), alpha=1.0, ukur=None, balik=False, telapak=True, muka=False, potong=None, pudar=False):
     """xy = letak pergelangan; rot 0 = jari ke atas; tekuk 0..1 (atau daftar 5: telunjuk, tengah, manis, kelingking, ibu jari)"""
     tk = [max(0.0, min(1.0, q)) for q in (tekuk if hasattr(tekuk, '__len__') else [tekuk] * 5)]; J = JR + (JP,); sd = [J[i][2] * (sebar if i < 4 else .55 + .45 * sebar) + .022 * gerak * halus(t, 1.6 + .2 * i, i) for i in range(5)]; lk = [(.10 if i == 0 else .04 if i == 1 else -.05 if i == 2 else -.13 if i == 3 else .50) + (.16, .06, -.06, -.16, .30)[i] * tk[i] + .03 * gerak * halus(t, 2.0 + .3 * i, i + 3) for i in range(5)]
-    urut = [i for i in (4, 3, 0, 2, 1) if i in jari]; sp = rupa(n, sd, tk, urut, lk, telapak, balik, muka=muka); z, cx, cy, ox, oy = cam
+    urut = [i for i in (4, 3, 0, 2, 1) if i in jari]; sp = rupa(n, sd, tk, urut, lk, telapak, balik, muka=muka, pudar=pudar); z, cx, cy, ox, oy = cam
     if potong: sp = dict(im=sp['im'][:max(1, potong - sp['y'])], x=sp['x'], y=sp['y'], p=sp['p'])   # hanya telapak & jari (disambung ke lengan tokoh)
     tempel(im, sp, dx=xy[0] - 540, dy=xy[1] - 1200, rot=rot, sx=cermin * s, sy=s, cam=cam, alpha=alpha)

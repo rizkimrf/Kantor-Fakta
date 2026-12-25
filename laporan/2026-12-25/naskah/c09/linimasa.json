@@ -148,7 +148,8 @@
    "jeda": 0.45,
    "p": {
     "dulu": "k:3",
-    "mati": "k:akhir:0.04"
+    "mati": "k:akhir:0.04",
+    "lampu": "k:9"
    },
    "sub_akhir": [
     2,
@@ -420,7 +421,7 @@
    "baris": 9,
    "kata": "awal",
    "geser": -0.45,
-   "dur": 2.6,
+   "dur": 3.9,
    "g": 1.0
   },
   {
@@ -444,12 +445,19 @@
    "puncak": 1
   },
   {
+   "jenis": "saklar",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.56,
+   "g": 1.25
+  },
+  {
    "jenis": "lampu",
    "baris": 10,
    "kata": "awal",
-   "geser": -0.55,
+   "geser": -0.53,
    "n": 1,
-   "g": 0.9
+   "g": 0.7
   },
   {
    "jenis": "napas",

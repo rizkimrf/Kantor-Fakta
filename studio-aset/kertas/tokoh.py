@@ -44,14 +44,14 @@ def _bawah(n):
         w_ = {'pm': '#33373c', 'om': '#3b352f', 'bp': '#2d343a'}[n]; _sandal(K, (-62, 62), h + 498, UK[n]['kulit'])
         for s in (-1, 1): K.lapis(P(('M', X(s * 60 - 60), Y(h - 20)), ('L', X(s * 60 + 60), Y(h - 20)), ('L', X(s * 62 + 45), Y(h + 480)), ('L', X(s * 62 - 45), Y(h + 480)), ('Z',)), kertas(w_, .08, .05), by=9, bl=10)
     return dict([(f'tk_{n}', K.jadi((NX, NY + h)))])
-def _lengan(n, naik=None):
+def _lengan(n, naik=None, kulit=True):
     """lengan lurus (sumbu x=540, mulai y=300) yang nanti dilengkungkan oleh lentur()"""
     K = Sprite(); L = sum(UK[n]['L']); k = UK[n]['kulit']; a, b = {'r': (31, 21)}.get(n, (38, 25)); lg = naik * L if naik else {'n': .96, 'r': .36, 'pm': .66, 'om': .95, 'bp': .60, 'kk': .72, 'gk': .72}[n] * L
     tx = {'n': lambda: pola(parang(58), '#5c2430', '#93594a'), 'r': lambda: pola(kawung(58), '#b98a3a', '#8a6428'), 'pm': lambda: pola(lurik(30, .4), '#5a4c40', '#352c27'), 'om': lambda: pola(parang(56), '#2f2f35', '#5e574e'), 'bp': lambda: pola(kawung(52), '#33434a', '#54666a'), 'kk': lambda: pola(lurik(38, .3), '#7a6f5c', '#55493c'), 'gk': lambda: pola(lurik(38, .3), '#8b8374', '#645d51')}[n]()
-    K.lapis(P(('M', X(-b - 5), Y(lg - 40)), ('L', X(b + 5), Y(lg - 40)), ('C', X(b + 3), Y(L * .8), X(b), Y(L * .9), X(b - 2), Y(L + 16)), ('L', X(-b + 2), Y(L + 16)), ('C', X(-b), Y(L * .9), X(-b - 3), Y(L * .8), X(-b - 5), Y(lg - 40)), ('Z',)), kertas(k, .06, .03), by=9, bl=10, dalam=.28)
+    if kulit: K.lapis(P(('M', X(-b - 5), Y(lg - 40)), ('L', X(b + 5), Y(lg - 40)), ('C', X(b + 3), Y(L * .8), X(b), Y(L * .9), X(b - 2), Y(L + 16)), ('L', X(-b + 2), Y(L + 16)), ('C', X(-b), Y(L * .9), X(-b - 3), Y(L * .8), X(-b - 5), Y(lg - 40)), ('Z',)), kertas(k, .06, .03), by=9, bl=10, dalam=.28)
     q = a - (a - b - 5) * min(1, lg / L); K.lapis(P(('M', X(-a), Y(6)), ('C', X(-a), Y(-26), X(a), Y(-26), X(a), Y(6)), ('L', X(q + 3), Y(lg)), ('C', X(q * .4), Y(lg + 7), X(-q * .4), Y(lg + 7), X(-q - 3), Y(lg)), ('Z',)), tx, by=9, bl=10, dalam=.28)
     if n != 'r': K.lapis(P(('M', X(-q - 5), Y(lg - 13)), ('L', X(q + 5), Y(lg - 13)), ('L', X(q + 4), Y(lg + 5)), ('L', X(-q - 4), Y(lg + 5)), ('Z',)), kertas({'n': '#c9ab74', 'pm': '#6b5c4e', 'om': '#3f3d40', 'bp': '#3d4e55', 'kk': '#8a7e6c', 'gk': '#9c9484'}[n]), by=3, bl=4, ba=.5)
-    return dict([(f'tl_{n}' + ('_naik' if naik else ''), K.jadi((NX, NY)))])   # naik = lengan baju melorot saat tangan diangkat
+    return dict([(f'tl_{n}' + ('_naik' if naik else '') + ('' if kulit else '_polos'), K.jadi((NX, NY)))])   # naik = lengan baju melorot saat tangan diangkat
 def _tgn(n):
     """tangan kecil sederhana, pergelangan di (540,300), jari ke bawah (arah lengan): bulat = menggenggam santai, buka = telapak terbuka, pegang = menjepit benda"""
     k = UK[n]['kulit']; g = _redup(k, .60); tr = _redup(k, 1.13); u = .80 if n == 'r' else 1.0; o = {}; XX_ = lambda v: X(v * u); YY_ = lambda v: Y(v * u)
@@ -67,11 +67,17 @@ def _daftar(n):
 for _n in UK: _daftar(_n)
 def _naik_om(): return _lengan('om', .56)
 _naik_om.kunci, _naik_om.sumber = 'tl_om_naik', inspect.getsource(_lengan) + str(UK['om']) + '.56'; sprite('tl_om_naik')(_naik_om)
+def _polos_n(): return _lengan('n', kulit=False)
+_polos_n.kunci, _polos_n.sumber = 'tl_n_polos', inspect.getsource(_lengan) + str(UK['n']) + 'polos'; sprite('tl_n_polos')(_polos_n)
 def lentur(sp, pts, g=4, skala=1.0):
     """lengkungkan sprite lengan lurus mengikuti jalur titik (koordinat lokal) — satu bentuk utuh, motif kain ikut melengkung"""
-    p = np.asarray(pts, np.float32); d = np.diff(p, axis=0); L = np.hypot(d[:, 0], d[:, 1]) + 1e-6; e = d / L[:, None]; cum = np.concatenate([[0], np.cumsum(L)]); x0, y0 = np.floor(p.min(0)).astype(int) - 64; x1, y1 = np.ceil(p.max(0)).astype(int) + 64; w, h = (x1 - x0) // g + 2, (y1 - y0) // g + 2
-    gx, gy = np.meshgrid(np.arange(w, dtype=np.float32) * g + x0, np.arange(h, dtype=np.float32) * g + y0); q = np.stack([gx, gy], -1).reshape(-1, 1, 2) - p[None, :-1]; pr = (q * e[None]).sum(-1); lo = np.zeros(len(L), np.float32); hi = L.copy(); lo[0] = -60; hi[-1] += 60; pc = np.clip(pr, lo[None], hi[None]); r = q - pc[..., None] * e[None]; ds = (r ** 2).sum(-1); k = ds.argmin(1); i = np.arange(len(k)); u = cum[k] + pc[i, k]; v = -(e[k, 0] * q[i, k, 1] - e[k, 1] * q[i, k, 0])
-    mx = (NX + v).reshape(h, w).astype(np.float32) - sp['x']; my = (NY + u * skala).reshape(h, w).astype(np.float32) - sp['y']; W_, H_ = w * g, h * g; A = np.float32([[g, 0, 0], [0, g, 0]]); mx = cv2.warpAffine(mx, A, (W_, H_), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); my = cv2.warpAffine(my, A, (W_, H_), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); return dict(im=cv2.remap(sp['im'], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0)), x=int(x0), y=int(y0), p=(NX, NY))
+    p = np.asarray(pts, np.float32); d = np.diff(p, axis=0); L = np.hypot(d[:, 0], d[:, 1]) + 1e-6; e = d / L[:, None]; cum = np.concatenate([[0], np.cumsum(L)]); x0, y0 = np.floor(p.min(0)).astype(int) - 64; x1, y1 = np.ceil(p.max(0)).astype(int) + 64; w, h = (x1 - x0) // g + 2, (y1 - y0) // g + 2; lo = np.zeros(len(L), np.float32); hi = L.copy(); lo[0] = -60; hi[-1] += 60
+    def peta(xy):
+        q = xy.reshape(-1, 1, 2) - p[None, :-1]; pc = np.clip((q * e[None]).sum(-1), lo[None], hi[None]); r = q - pc[..., None] * e[None]; k = (r ** 2).sum(-1).argmin(1); i = np.arange(len(k)); u = cum[k] + pc[i, k]; v = -(e[k, 0] * q[i, k, 1] - e[k, 1] * q[i, k, 0]); return (NX + v - sp['x']).astype(np.float32), (NY + u * skala - sp['y']).astype(np.float32)
+    gx, gy = np.meshgrid(np.arange(w, dtype=np.float32) * g + x0, np.arange(h, dtype=np.float32) * g + y0); kx, ky = (q.reshape(h, w) for q in peta(np.stack([gx, gy], -1))); W_, H_ = w * g, h * g; A = np.float32([[g, 0, 0], [0, g, 0]]); mx, my = (cv2.warpAffine(q, A, (W_, H_), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE) for q in (kx, ky))
+    lebar = lambda a: np.maximum.reduce([a[:-1, :-1], a[1:, :-1], a[:-1, 1:], a[1:, 1:]]) - np.minimum.reduce([a[:-1, :-1], a[1:, :-1], a[:-1, 1:], a[1:, 1:]]); lk = np.argwhere((lebar(kx) > 2.5 * g) | (lebar(ky) > 2.5 * g * max(1.0, skala)))   # 25 Des: petak yang dibelah garis lipatan (petanya melompat dari lengan atas ke lengan bawah) dihitung per piksel; dulu diinterpolasi dan jadi coretan merah di samping lengan Nenek
+    if len(lk): oy, ox = (q.ravel()[None] for q in np.mgrid[0:g, 0:g]); Y_, X_ = (lk[:, :1] * g + oy).ravel(), (lk[:, 1:] * g + ox).ravel(); mx[Y_, X_], my[Y_, X_] = peta(np.stack([X_ + x0, Y_ + y0], -1).astype(np.float32))
+    return dict(im=cv2.remap(sp['im'], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0)), x=int(x0), y=int(y0), p=(NX, NY))
 def _jalur(S_, W_, L1, L2, siku, sisi=1):
     """siku None = manusia: dari dua kemungkinan tekukan dipilih siku yang ke LUAR & ke BAWAH (catatan Bos 24 Des 15.47); +1/-1 = dipaksa (hanya untuk hantu)"""
     S_, W_ = np.array(S_, float), np.array(W_, float); v = W_ - S_; d = np.hypot(*v) + 1e-6; dm = min(d, (L1 + L2) * .992); W2 = S_ + v / d * dm; a = (L1 ** 2 - L2 ** 2 + dm ** 2) / (2 * dm); hh = math.sqrt(max(0, L1 ** 2 - a ** 2)); n = np.array([-v[1], v[0]]) / d
