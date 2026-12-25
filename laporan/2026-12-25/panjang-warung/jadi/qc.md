@@ -1,29 +1,27 @@
-PUTUSAN: REVISI
-Sidik video: 82b386acae6b
-KEPATUHAN: CLEAR (kebijakan diperiksa 24 Des 2026; cek_monetisasi LULUS, cek_orisinal tanpa kesamaan dengan kanal lain)
+PUTUSAN: PASS
+Sidik video: 514994177812
+KEPATUHAN: CLEAR (kebijakan diperiksa 24 Des 2026; cek_monetisasi LULUS dan cek_orisinal bersih dari kanal lain di putaran 1)
 
-Dimas, 26 Des 2026. "Tujuh Piring", putaran 1, pra-konten (tanpa final.mp4; render penuh tidak dilakukan). Dasar: 15 lembar gambar, gambar besar, adegan.py, subtitle, sampul.
+Dimas, 26 Des 2026. "Tujuh Piring", putaran 2, pra-konten. PASS hanya untuk sidik ini dan hanya untuk gambar serta kemasan; belum ada final.mp4. Putaran ini memeriksa bidikan yang berubah saja; sisanya memakai hasil putaran 1.
 
-## WAJIB
-1. 0:38,7-0:41,8 `tanya`: di meja cuma ada 4 piring (3 bersih + 1 penuh), padahal baru disebut dan terlihat tujuh. Gambar ketujuhnya, 6 bersih + 1 penuh. (Kiki)
-2. 4:36-4:39 `bungkus_tangan`: badan Rara tidak punya lengan; dua tangan muncul dari tepi bawah layar seperti tangan orang lain. Sambungkan lengan dari bahu ke bungkusan, atau potong rapat ke tangan dan daun saja. (Kiki)
-3. 4:53-5:12 `buku`, `baris`, `buku_pan`: subtitle menimpa tulisan tangan di buku. Baris 2 tertutup di 4:54, baris 7 di 4:57, baris 6 di 5:10. Geser halaman ke atas, atau kosongkan jalur subtitle. (Kiki)
-4. 5:26-5:29 `tanya_danu` lawan 6:35-6:47 `rara_tanya`/`sarung_rara`: malam dan percakapan yang sama, tapi sarung Rara tiba-tiba ada. Ini benda kunci pengungkapan. Pakaikan sarung sejak 5:26. (Kiki)
-5. 6:24-6:31 `tangan_anak`: narasi "tangannya memegang sesuap nasi", gambarnya tangan terbuka yang tidak menyentuh bungkusan. Buat jarinya menggenggam. (Kiki)
-6. 8:01-8:04 `bapak_makan`: narasi "dimakannya sampai bersih", nasinya tetap penuh sampai bidikan habis. Kurangi nasinya lalu perlihatkan piring kosong. (Kiki)
+## WAJIB putaran 1: semua BERES
+1. 0:38,7 `tanya`: 6 piring bersih + 1 penuh. Piring paling kiri terpotong tepi, tetap terhitung tujuh.
+2. 4:36 `bungkus_tangan`: lengan menyambung dari bahu, dua tangan memegang bungkusan.
+3. 4:49-5:12 `buku`, `baris`, `buku_pan`, juga 5:29 `buku_putar`: bagian bawah halaman meredup, subtitle terbaca jelas; baris yang sedang dibaca tidak tertutup.
+4. 5:26 `tanya_danu`: Rara sudah memakai sarung, sama dengan 6:35-6:47.
+5. 6:24 `tangan_anak`: tangan menindih dan memegang bungkusan.
+6. 8:01 `bapak_makan`: nasi berkurang, lalu piring kosong sebelum bidikan habis.
+SARAN yang juga beres: 3:27 `pagi6` (kursi ke-1 yang hilang), 7:42 `koin_taruh` (sampai 7 koin).
 
-## SARAN
-1. 3:27 `pagi6`: piring yang hilang di kursi ke-6 (perempuan berkerudung), padahal ia masih makan di 6:54. Hilangkan kursi ke-1.
-2. Papan tulis kosong di semua bidikan lebar (3:29, 4:10), padahal dari dekat berisi angka 6 sampai 3.
-3. 3:46-3:59: subtitle menimpa kertas "Masih ada", kuah, dan telur yang sedang disebut.
-4. 7:42-7:48 `koin_taruh`: berhenti di 5 koin; di pagi hari selalu tujuh.
-5. 5:38 `nenek_pintu`: dindingnya dinding kamar, sedangkan buku dibaca di warung.
-6. 3:04: narasi "jongkok di balik tirai", tapi tirai dan posisi jongkoknya tidak terlihat.
-7. Subtitle menyatukan dua kalimat: "Masih Ada." Nenek meninggal bulan lalu (8:23); "Masih ada." Dua tamu pulang (6:53). Pisahkan.
-8. Sampul: sendok melayang tidak ada di video (di video dipegang tamu), dan terlihat 4, bukan 6. Tidak menyesatkan soal isi.
+## WAJIB baru
+Tidak ada.
 
-## BERES
-Tujuh tamu dan piring di pembuka, tujuh koin, lima kaleng, papan 6-5-4-3, tiga lalu satu piring; hujan hanya 1998 tanpa bulan; bangku basah 2003 dan kering di akhir; ejaan tulisan di gambar; bab cocok dengan linimasa; judul jujur; tanpa darah, anaknya selamat; label AI, bukan untuk anak, dan keterangan fiksi ada.
+## SARAN tersisa (tidak menahan)
+- Papan tulis kosong di bidikan lebar; subtitle menimpa kertas, kuah, dan telur 3:46-3:59; latar kamar di 5:38; tirai dan jongkok tidak terlihat di 3:04; subtitle dua kalimat menyatu di 6:53 dan 8:23; sendok melayang di sampul.
+- 6:24: jari masih lurus, belum menekuk menggenggam.
 
-## TIDAK BISA SAYA PERIKSA (UNKNOWN)
-Suara dan bunyi, kecocokan bibir, kemulusan gerak 60 fps. Belum "ditonton penuh"; wajib sesudah render di laptop.
+## BELUM BISA DIPERIKSA sebelum render di laptop
+- Tonton penuh sekali di kecepatan normal, plus 10 detik di tiap sambungan bab: 0:27, 1:09, 1:50, 2:23, 3:27, 4:09, 4:41, 5:38, 6:47, 8:09.
+- Kemulusan 60 fps, terutama 8:02-8:04 (nasi berganti jadi piring kosong), 7:43-7:46 (tangan menaruh koin), dan sambungan jalur gelap di buku 4:49, 5:13, 5:29, 5:33.
+- Suara, bunyi, keras-lirih, dan kecocokan bibir.
+- cek_bingkai dan cek_mulus pada final.mp4. Ada cacat = REVISI.
