@@ -11,7 +11,7 @@ import cv2, numpy as np
 AKAR = Path(__file__).resolve().parent; F = Path(sys.argv[1]).resolve(); arg = lambda n: sys.argv[sys.argv.index(n) + 1] if n in sys.argv else None
 BINGKAI, SAMPUL, AC, V = Path(arg('--bingkai') or '.'), Path(arg('--sampul')), F / 'acuan', F / 'final.mp4'; HANYA = '--hanya-sampul' in sys.argv; BATAS = .05   # persen titik yang boleh berbeda (derau kompresi)
 def kecil(p):
-    i = cv2.imread(str(p)); assert i is not None, f'{p} tidak terbaca'; return cv2.resize(i, (540, 960), interpolation=cv2.INTER_AREA)
+    i = cv2.imread(str(p)); assert i is not None, f'{p} tidak terbaca'; return cv2.resize(i, (540, 960) if i.shape[0] > i.shape[1] else (960, 540), interpolation=cv2.INTER_AREA)
 def simpan(p, i): cv2.imwrite(str(p), i, [cv2.IMWRITE_JPEG_QUALITY, 92, cv2.IMWRITE_JPEG_SAMPLING_FACTOR, cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])   # warna penuh: motif kain yang rapat tidak dianggap berbeda karena kompresi
 def beda(a, b): d = cv2.absdiff(cv2.blur(a, (3, 3)), cv2.blur(b, (3, 3))).max(axis=2); return float((d > 12).mean() * 100)
 def pilih(R):                                                   # dua gambar per adegan (seperempat dan tiga perempat), plus gambar pertama dan terakhir
@@ -35,10 +35,12 @@ def sampul_terpotong():
     Wajah harus utuh di dalamnya. Tulisan juga harus masuk potongan 4:5 dan tidak duduk di bawah, tempat angka tayangan. Letaknya dicatat gambar.py --sampul."""
     p = SAMPUL.with_suffix('.letak.json')
     if not p.exists(): return ['letak wajah dan tulisan tidak tercatat']
-    L = json.loads(p.read_text()); return [f'tulisan {t}' for t, a, b, c, d in L['teks'] if a < 40 or b < 285 or c > 1040 or d > 1600] + sorted({f'wajah {n.split("_")[0]}' for n, a, b, c, d in L['wajah'] if a < 10 or b < 250 or c > 1070 or d > 1670}) + ([] if L['teks'] else ['tulisan tidak ada'])
+    L = json.loads(p.read_text())
+    if L.get('lebar'): return [f'tulisan {t}' for t, a, b, c, d in L['teks'] if a < 60 or b < 40 or c > 1860 or d > 1040 or (c > 1560 and d > 920)] + ([] if L['teks'] else ['tulisan tidak ada'])   # sampul 16:9: pojok kanan bawah tertutup tulisan durasi YouTube
+    return [f'tulisan {t}' for t, a, b, c, d in L['teks'] if a < 40 or b < 285 or c > 1040 or d > 1600] + sorted({f'wajah {n.split("_")[0]}' for n, a, b, c, d in L['wajah'] if a < 10 or b < 250 or c > 1070 or d > 1670}) + ([] if L['teks'] else ['tulisan tidak ada'])
 def periksa_sampul():
     q = beda(cv2.imread(str(AC / 'sampul.jpg')), kecil(SAMPUL)); cek('COCOK', q <= BATAS, 'sampul sama dengan contoh dari Claude')
-    t = sampul_terpotong(); cek('LULUS', not t, 'wajah dan tulisan sampul utuh di petak Instagram dan TikTok' if not t else 'sampul akan terpotong di Instagram: ' + ', '.join(t)); return q
+    t = sampul_terpotong(); cek('LULUS', not t, 'wajah dan tulisan sampul utuh di petak profil' if not t else 'sampul akan terpotong atau tertutup: ' + ', '.join(t)); return q
 H = []
 def cek(jenis, ok, t): H.append(ok); print(f'{jenis if ok else ("BERBEDA" if jenis == "COCOK" else "TIDAK LULUS")}: {t}'.replace('.', ',') if jenis == 'COCOK' else f'{jenis if ok else "TIDAK LULUS"}: {t}', flush=True)
 if '--acuan-sampul' in sys.argv: simpan(AC / 'sampul.jpg', kecil(SAMPUL))

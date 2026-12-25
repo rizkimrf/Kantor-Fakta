@@ -27,16 +27,36 @@ def buka(k):
             if q.read() != b'\xff\xd9': return None
     except OSError: return None
     i = cv2.imread(str(p), cv2.IMREAD_REDUCED_GRAYSCALE_4); return i if i is not None and i.shape == (h, w) else None
-with ThreadPoolExecutor(4) as ex: G = list(ex.map(buka, range(NF)))
-q = [k for k, g in enumerate(G) if g is None]
-if q: tolak.append(f'gambar hilang atau rusak: {len(q)} buah di detik {sebut(q)}'); rusak |= set(q)
-G = [g if g is not None else np.zeros((h, w), np.uint8) for g in G]
-q = [k for k, g in enumerate(G) if k not in rusak and (g.std() < 4 or g.mean() < 6)]
-if q: tolak.append(f'layar kosong di detik {sebut(q)}'); rusak |= set(q)
-# 2. perubahan antar gambar, per petak
 bw, bh = w // 15, h // 15; petak = lambda a, b: cv2.resize(cv2.absdiff(a, b), (bw, bh), interpolation=cv2.INTER_AREA).astype(np.float32)
-P = np.stack([petak(G[k - 1], G[k]) for k in range(1, NF)]); P = np.concatenate([P[:1] * 0, P]); M = P.mean((1, 2))      # P[k] = beda gambar k dengan k-1
-q = [k for k in range(1, NF - 1) if M[k] > 6 and M[k + 1] > 6 and float(petak(G[k - 1], G[k + 1]).mean()) < .35 * min(M[k], M[k + 1])]
+# dibaca bertahap 300 gambar sekali ambil (26 Des: video panjang 30 ribu gambar tidak muat di memori laptop kalau dibaca sekaligus); videonya dicocokkan di putaran yang sama
+pv = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', str(V), '-an', '-vf', f'scale={w}:{h}:flags=area,format=gray', '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.PIPE); kosong, hilang, nyasar, bedav, P = [], [], [], [], np.zeros((NF, bh, bw), np.float32); habis = False; NOL = np.zeros((h, w), np.uint8)
+with ThreadPoolExecutor(4) as ex:
+    G = {}
+    for a in range(0, NF, 300):
+        z = min(NF, a + 300); perlu = [k for k in range(max(0, a - 3), min(NF, z + 3)) if k not in G]; G.update(zip(perlu, ex.map(buka, perlu))); [G.pop(k) for k in list(G) if k < a - 3]
+        for k in perlu:
+            if G[k] is None: hilang.append(k); G[k] = NOL
+            elif G[k].std() < 4 or G[k].mean() < 6: kosong.append(k)
+        for k in range(a, z):
+            if k: P[k] = petak(G[k - 1], G[k])
+        for n in range(a, z):
+            if habis: break
+            s_ = pv.stdout.read(w * h)
+            if len(s_) < w * h: habis = True; break
+            v = np.frombuffer(s_, np.uint8).reshape(h, w); d = float(cv2.absdiff(v, G[n]).mean())
+            if d > 5: bedav.append(n)
+            elif d > 1.2:                                       # lebih mirip gambar dua langkah di sebelahnya = tertukar atau tertinggal
+                for o in (-3, -2, 2, 3):
+                    if 0 <= n + o < NF and float(cv2.absdiff(v, G[n + o]).mean()) < .6 * d: bedav.append(n); break
+        for k in range(max(1, a), min(NF - 1, z)):              # gambar nyasar: k berbeda dari kedua tetangganya, padahal tetangganya mirip
+            m0, m1 = float(P[k].mean()), float(petak(G[k], G[k + 1]).mean())
+            if m0 > 6 and m1 > 6 and float(petak(G[k - 1], G[k + 1]).mean()) < .35 * min(m0, m1): nyasar.append(k)
+while not habis and pv.stdout.read(1 << 20): pass
+if hilang: tolak.append(f'gambar hilang atau rusak: {len(hilang)} buah di detik {sebut(hilang)}'); rusak |= set(hilang)
+if kosong: tolak.append(f'layar kosong di detik {sebut(kosong)}'); rusak |= set(kosong)
+# 2. perubahan antar gambar, per petak
+M = P.mean((1, 2))                                              # P[k] = beda gambar k dengan k-1
+q = [k for k in nyasar if k not in rusak]
 if q: tolak.append(f'gambar nyasar (satu gambar dari adegan lain) di detik {sebut(q)}'); rusak |= set(q)
 i, q = 1, []
 while i < NF:                                                   # butiran kertas berganti 15 kali per detik dan tokoh selalu bernapas: diam total >= 0,25 detik berarti membeku
@@ -51,18 +71,8 @@ if len(pt) != NF: tolak.append(f'jumlah bingkai video {len(pt)}, seharusnya {NF}
 if len(pt) > 1:
     q = [k + 1 for k, d in enumerate(np.diff(pt)) if abs(d - 1 / FPS) > .25 / FPS]
     if q: tolak.append(f'video tersendat (jarak antar bingkai tidak rata) di detik {sebut(q)}')
-p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', str(V), '-an', '-vf', f'scale={w}:{h}:flags=area,format=gray', '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.PIPE); n, q = 0, []
-while True:
-    s = p.stdout.read(w * h)
-    if len(s) < w * h: break
-    if n < NF:
-        v = np.frombuffer(s, np.uint8).reshape(h, w); d = float(cv2.absdiff(v, G[n]).mean())
-        if d > 5: q.append(n)
-        elif d > 1.2:                                           # lebih mirip gambar dua langkah di sebelahnya = tertukar atau tertinggal
-            for o in (-3, -2, 2, 3):
-                if 0 <= n + o < NF and float(cv2.absdiff(v, G[n + o]).mean()) < .6 * d: q.append(n); break
-    n += 1
-e = p.stderr.read().decode(errors='replace').strip(); p.wait()
+q = bedav
+e = pv.stderr.read().decode(errors='replace').strip(); pv.wait()
 if e: tolak.append(f'berkas video rusak: {e.splitlines()[0][:90]}')
 if q: tolak.append(f'video tidak sama dengan gambarnya (bingkai hilang, ganda, atau tertukar) di detik {sebut(q)}')
 D = [float(x) if x.strip() not in ('', 'N/A') else 0 for x in (subprocess.run(['ffprobe', '-v', 'error', '-select_streams', s, '-show_entries', 'stream=duration', '-of', 'csv=p=0', str(V)], capture_output=True, text=True).stdout for s in ('v:0', 'a:0'))]

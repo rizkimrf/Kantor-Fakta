@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as t:
         qc = (F / 'qc.md').read_text() if (F / 'qc.md').exists() else ''; assert 'PUTUSAN: PASS' in qc and sidik_video(F)[:12] in qc, f'{judul}: belum lulus pemeriksaan Dimas untuk versi ini (qc.md harus memuat "PUTUSAN: PASS" dan sidik {sidik_video(F)[:12]})'
         with open(D / 'bahan.tgz', 'wb') as _f, gzip.GzipFile('', 'wb', 9, _f, mtime=0) as _g, tarfile.open(fileobj=_g, mode='w') as z: [z.add(p, 'kantor/' + str(p.relative_to(R)), filter=polos) for p in MESIN]; [z.add(p, 'cerita/' + str(p.relative_to(F)), filter=polos) for p in berkas]
         sd, sv = hashlib.sha256((D / 'bahan.tgz').read_bytes()).hexdigest(), sidik_video(F); L = riw.setdefault(judul, []); sama = [q['sidik'] for q in L if q['video'] == sv and q['sidik'] != sd]; sd in [q['sidik'] for q in L] or L.append(dict(sidik=sd, video=sv))
-        json.dump(dict(judul=judul, sidik=sd, video_sama=sama, durasi=ren['dur'], fps=ren['fps'], bingkai=ren['nf'], ukuran=[1080, 1920], periksa=True, **(dict(perbaikan=json.loads((F / '_kerja/perbaikan.json').read_text())) if (F / '_kerja/perbaikan.json').exists() else {})), open(D / 'keterangan.json', 'w'), indent=1)
+        json.dump(dict(judul=judul, sidik=sd, video_sama=sama, durasi=ren['dur'], fps=ren['fps'], bingkai=ren['nf'], ukuran=ren.get('ukuran', [1080, 1920]), periksa=True, **(dict(perbaikan=json.loads((F / '_kerja/perbaikan.json').read_text())) if (F / '_kerja/perbaikan.json').exists() else {})), open(D / 'keterangan.json', 'w'), indent=1)
         u = json.loads((F / 'unggah.json').read_text()) if (F / 'unggah.json').exists() else {}; cap = ''
         for nm in ('youtube', 'tiktok', 'instagram', 'facebook'):
             q = u.get(nm)

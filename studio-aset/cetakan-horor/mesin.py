@@ -556,6 +556,16 @@ for E in LIN.get("sfx", []):
             n_ = int(1.3 * SR); x_ = np.arange(n_) / SR; s_ = np.sin(2 * np.pi * np.cumsum(760 + 900 * np.exp(-((x_ - .03) / .018) ** 2)) / SR) * np.exp(-x_ / .030); ek = s_.copy()
             for d_, g_ in ((.083, .5), (.139, .4), (.211, .32), (.307, .22), (.433, .15), (.601, .09)): k_ = int(d_ * SR); ek[k_:] += s_[:-k_] * g_
             add(serang(lp(ek, 3000), 4), t0 + jj * E.get("jarak", 1.4), .22 * g, pan=E.get("pan", -.2))
+    elif j == "hujanlama":  # 26 Des (Tujuh Piring): hujan di satu bagian cerita saja: desis rapat + tetes besar, naik dan turun pelan
+        d_ = max(2.0, E.get("dur", 8.0)); n_ = int(d_ * SR); s_ = bp(rng.standard_normal(n_), 500, 5200) * .5 + lp(rng.standard_normal(n_), 380) * .9
+        for tb in rng.uniform(0, d_ - .1, int(26 * d_)): m_ = int(.03 * SR); i_ = int(tb * SR); x_ = np.arange(m_) / SR; s_[i_:i_ + m_] += np.sin(2 * np.pi * rng.uniform(900, 2600) * x_) * np.exp(-x_ / .005) * rng.uniform(.5, 1.6)
+        nk_ = min(d_ / 3, E.get("naik", 1.5)); x_ = np.arange(n_) / SR; s_ *= np.minimum(1, x_ / nk_) * np.minimum(1, (d_ - x_) / min(d_ / 3, E.get("pudar", 2.0))); add_lapis(np.stack([s_, np.roll(s_, 911)], 1), t0, .075 * g)
+    elif j == "jamdentang": # jam dinding berdentang jauh: nada rendah berlapis, "n" kali
+        for jj in range(E.get("n", 2)):
+            n_ = int(2.6 * SR); x_ = np.arange(n_) / SR; s_ = sum(a_ * np.sin(2 * np.pi * f_ * x_ + f_) * np.exp(-x_ / d_) for f_, a_, d_ in ((196, .8, 1.1), (392.7, .6, .8), (589, .35, .5), (823, .3, .35), (1178, .15, .2))); add(serang(s_, 6), t0 + jj * E.get("jarak", 1.15), .10 * g, pan=E.get("pan", -.4))
+    elif j == "belbecak":   # bel becak: kring dua kali
+        for d0 in (0, .34):
+            n_ = int(.30 * SR); x_ = np.arange(n_) / SR; s_ = (np.sin(2 * np.pi * 2093 * x_) + .6 * np.sin(2 * np.pi * 3140 * x_) + .4 * np.sin(2 * np.pi * 4710 * x_)) * (.5 + .5 * np.sign(np.sin(2 * np.pi * 24 * x_))) * np.exp(-x_ / .16); add(serang(lp(s_, 6000), 4), t0 + d0, .09 * g, pan=E.get("pan", .4))
     elif j == "saklar":     # sakelar rumah lama: cetek ganda berbadan
         for d0, gg in [(q_ * E.get("jarak", .3) + a_, b_) for q_ in range(E.get("n", 1)) for a_, b_ in ((0, 1.0), (.034, .7))]: n_ = int(.12 * SR); x_ = np.arange(n_) / SR; add(serang(bp(rng.standard_normal(n_), 1300, 6200) * np.exp(-x_ / .005) + np.sin(2 * np.pi * 340 * x_) * np.exp(-x_ / .016) * .8 + np.sin(2 * np.pi * 2150 * x_) * np.exp(-x_ / .008) * .4, 2), t0 + d0, .34 * g * gg, pan=E.get("pan", .15))
     elif j == "bohlam":     # bohlam menyala: denting kawat pijar + dengung 100 Hz yang berkedip

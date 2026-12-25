@@ -93,7 +93,8 @@ def pasang_histori(k, w, b):
     tanda.touch(); tulis_riwayat(f'Perbaikan: hanya {sum(z - a + 1 for a, z in pb["rentang"])} dari {nf} gambar yang digambar ulang')
 def kerjakan(d, k):
     judul, sd = k['judul'], k['sidik']; w = KERJA / sd[:12]; mulai = time.time(); log = MESIN / 'log.txt'
-    if shutil.disk_usage(KERJA).free < 5e9: raise RuntimeError('ruang kosong di drive C kurang dari 5 GB')
+    perlu = max(5e9, k['bingkai'] * 5.2e5 + 2e9)                  # video panjang: 30 ribu gambar
+    if not (w / 'video.ok').exists() and shutil.disk_usage(KERJA).free + sum(p.stat().st_size for p in (w / 'bingkai').rglob('f*.jpg')) < perlu: raise RuntimeError(f'ruang kosong di drive C kurang dari {perlu / 1e9:.0f} GB')
     if shutil.disk_usage(AKAR).free < 1e9: raise RuntimeError('ruang kosong di drive ini kurang dari 1 GB')
     if not (w / '.siap').exists():
         shutil.rmtree(w, ignore_errors=True); w.mkdir(parents=True)

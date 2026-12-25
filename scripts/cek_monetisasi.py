@@ -57,7 +57,7 @@ def main(folder):
     if mp.exists():
         j = json.loads(subprocess.run(["ffprobe", "-v", "0", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "json", str(mp)], capture_output=True, text=True).stdout)
         v = next(q for q in j["streams"] if q["codec_type"] == "video"); d = float(j["format"]["duration"]); su = any(q["codec_type"] == "audio" for q in j["streams"])
-        cek("M8 teknis: 1080x1920, 10-180 dtk, bersuara", (v["width"], v["height"]) == (1080, 1920) and 10 <= d <= 180 and su, f"{v['width']}x{v['height']}, {d:.1f} dtk, suara {'ada' if su else 'TIDAK ada'}")
+        cek("M8 teknis: 1080x1920 10-180 dtk atau 1920x1080 minimal 8 menit, bersuara", ((v["width"], v["height"]) == (1080, 1920) and 10 <= d <= 180 or (v["width"], v["height"]) == (1920, 1080) and d >= 480) and su, f"{v['width']}x{v['height']}, {d:.1f} dtk, suara {'ada' if su else 'TIDAK ada'}")
     # M9 jangan mengunggah cerita yang sama dua kali di platform yang sama
     dobel = [p for p, t in (S.get("terbit") or {}).items() if isinstance(t, dict) and t.get("versi_lama")]
     cek("M9 tidak ada versi lama di platform yang sama", not dobel, f"versi lama sudah ada di: {dobel} -> ganti atau lewati, jangan unggah dua kali" if dobel else "ok", keras=False)
