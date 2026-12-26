@@ -1,9 +1,10 @@
 {
  "playlist": "satu-kasus",
- "tahap": "pra_konten",
+ "tahap": "paket_siap",
  "masalah": null,
  "riwayat": [
-  "26 Des 02.40 WITA: suara direkam sekali (izin Bos 02.35). Berikutnya: pra_konten."
+  "26 Des 02.40 WITA: suara direkam sekali (izin Bos 02.35). Berikutnya: pra_konten.",
+  "26 Des 10.35 WITA: pra-konten selesai, Dimas PASS putaran 2, paket laptop dibungkus. Berikutnya: render di laptop Bos."
  ],
- "dikerjakan": "sesi 09.47 (Ken) 2026-12-26 09.58 WITA"
+ "dikerjakan": null
 }

@@ -4,3 +4,4 @@
 - Susunan "janji" (28,9-32,1: Bapak di atas, Mbah Sum di tangga, kaleng PAKU penuh) = "balas" (43,2-47,3: Mbah Sum di atas, Bapak di tangga, kaleng yang sama).
 - Terkaman: 17,1-17,5. Petunjuk saat ditonton ulang: kaleng PAKU penuh sudah terlihat sejak detik 2,4.
 - Sudah diperbaiki sebelum diserahkan: kaki Rara terpotong di atas, wajah Mbah Sum terpotong di tepi, cepol terbaca seperti kerah, anak tangga ke-13 bocor sebelum "empuk", siku Rara berbalik di 2,6.
+- Dimas: putaran 1 REVISI (badan Mbah Sum tampak tanpa kepala, Rara menginjak bahunya, tepi layar kosong); putaran 2 PASS.
