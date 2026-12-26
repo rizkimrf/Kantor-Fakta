@@ -49,6 +49,131 @@
   },
   "nomor": 11,
   "anak_aman": true,
-  "gema_dari": "awal"
- }
+  "gema_dari": "awal",
+  "gambar_per_baris": [
+   "wajah Kakek es lilin hitam-putih berdaun basah di bibir selokan bawah pohon nangka, mulutnya minta tolong; lalu Rara menunjuk pohon, tidak ada orang",
+   "dilihat dari dasar selokan: Bapak mengajak Rara jalan terus, tangan pucat terulur dari bawah",
+   "orang lewat melirik pohon, menadahkan tangan berdoa, lalu berjalan cepat; dua titik mata di lubang selokan",
+   "wajah Kakek menggigil di dasar selokan, lalu memenuhi layar",
+   "Rara mengenali suaranya; termos ES LILIN sendirian berdaun di tepi gang",
+   "lubang selokan tanpa tutup dan sepasang sandal; lalu dari dalam, langit berganti siang dan tangannya turun",
+   "Bapak menunduk menyesal, Kakek berdiri di belakangnya",
+   "Rara mengulurkan jaketnya ke dua tangan pucat; Kakek tersenyum memakainya",
+   "motor Bapak oleng di depan pohon nangka, lalu tergeletak tanpa Bapak",
+   "Bapak di dasar selokan, daun menempel di wajahnya, berteriak ke atas",
+   "Kakek berjaket Rara di bibir selokan, tangan Bapak terulur dari bawah (susunan sama dengan baris 2)",
+   "panggung radio Ratih; di gang itu Kakek masih berdiri"
+  ]
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.5
+   ],
+   "narasi": "Pak, pohon nangka itu kok minta tolong? Padahal nggak ada orangnya.",
+   "visual": "wajah Kakek es lilin hitam-putih berdaun basah di bibir selokan bawah pohon nangka, mulutnya minta tolong; lalu Rara menunjuk pohon, tidak ada orang",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.5,
+    8.7
+   ],
+   "narasi": "Hantu itu, Ra. Jalan terus. Bukan urusan kita.",
+   "visual": "dilihat dari dasar selokan: Bapak mengajak Rara jalan terus, tangan pucat terulur dari bawah",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    8.7,
+    14.0
+   ],
+   "narasi": "Semua yang lewat dengar. Semua baca doa, terus jalan lebih cepat.",
+   "visual": "orang lewat melirik pohon, menadahkan tangan berdoa, lalu berjalan cepat; dua titik mata di lubang selokan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.0,
+    15.9
+   ],
+   "narasi": "Dingin, Nak.",
+   "visual": "wajah Kakek menggigil di dasar selokan, lalu memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    15.9,
+    20.5
+   ],
+   "narasi": "Pak, itu suara Kakek es lilin! Yang tiga hari nggak jualan.",
+   "visual": "Rara mengenali suaranya; termos ES LILIN sendirian berdaun di tepi gang",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    20.5,
+    25.6
+   ],
+   "narasi": "Di bawah pohon itu ada selokan dalam. Tutupnya lama hilang.",
+   "visual": "lubang selokan tanpa tutup dan sepasang sandal; lalu dari dalam, langit berganti siang dan tangannya turun",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    25.6,
+    28.2
+   ],
+   "narasi": "Bapak kira... hantu.",
+   "visual": "Bapak menunduk menyesal, Kakek berdiri di belakangnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    28.2,
+    32.0
+   ],
+   "narasi": "Kek, ini jaket Rara. Dipakai, ya.",
+   "visual": "Rara mengulurkan jaketnya ke dua tangan pucat; Kakek tersenyum memakainya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    32.0,
+    36.3
+   ],
+   "narasi": "Besok malamnya, motor Bapak selip di depan pohon nangka.",
+   "visual": "motor Bapak oleng di depan pohon nangka, lalu tergeletak tanpa Bapak",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    36.3,
+    39.3
+   ],
+   "narasi": "Tolong! Ada orang di bawah sini!",
+   "visual": "Bapak di dasar selokan, daun menempel di wajahnya, berteriak ke atas",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    39.3,
+    42.7
+   ],
+   "narasi": "Jalan terus. Bukan urusan kita.",
+   "visual": "Kakek berjaket Rara di bibir selokan, tangan Bapak terulur dari bawah (susunan sama dengan baris 2)",
+   "pembicara": "kakek",
+   "twist": true
+  },
+  {
+   "dtk": [
+    42.7,
+    48.8
+   ],
+   "narasi": "Kalau ada yang minta tolong, kamu berhenti, atau jalan terus?",
+   "visual": "panggung radio Ratih; di gang itu Kakek masih berdiri",
+   "pembicara": "ratih"
+  }
+ ]
 }

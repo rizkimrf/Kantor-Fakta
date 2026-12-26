@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Ada jejak basah di rumahku, padahal semalam nggak hujan",
+ "latar": "teras, ruang tamu, dan pintu depan (fiktif) di Cirebon, 1996",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 26 Des.",
+  "judul": "Tunggu di Luar",
+  "tempat": "teras, ruang tamu, dan pintu depan",
+  "kota_label": "Cirebon, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Om Toni": "",
+   "Ratih": "",
+   "Bi Inah": ""
+  },
+  "gema": [
+   "Tunggu di luar aja, Bi. Lantainya baru dipel.",
+   "Tunggu di luar aja, Pak. Lantainya baru dipel."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "tunggu di luar|dipel",
+  "kata_kembali": "Tunggu di luar aja",
+  "menerkam": "Permisi",
+  "jawaban_satu_kata": [
+   "bibi",
+   "kurir",
+   "aku"
+  ],
+  "makhluk": "Bi Inah hitam-putih basah kuyup, rambut dan bajunya selalu menetes, jarinya keriput karena terlalu lama kena air. Tanpa luka.",
+  "pemicu_komentar": [
+   "Pernah lihat orang disuruh nunggu di luar",
+   "Om Toni keterlaluan atau biasa saja",
+   "Pintunya siapa yang mengunci",
+   "Rara memberi handuk"
+  ],
+  "emosi": "curiga, lalu kasihan dan marah, lalu puas dan merinding",
+  "dikirim_ke": "teman yang pernah disuruh nunggu di luar",
+  "nomor": 14,
+  "anak_aman": true
+ }
+}

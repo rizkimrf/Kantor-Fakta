@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Gudang sekolah diketuk dari dalam, padahal isinya cuma kursi",
+ "latar": "lorong sekolah malam hari, gudang, dan kelas (fiktif) di Magelang, 1997",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 26 Des.",
+  "judul": "Cuma Bercanda",
+  "tempat": "lorong sekolah malam hari, gudang, dan kelas",
+  "kota_label": "Magelang, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Mas Danu": "",
+   "Ratih": "",
+   "Pak Karto": ""
+  },
+  "gema": [
+   "Cuma bercanda, Pak. Lima menit lagi saya buka.",
+   "Cuma bercanda, Nak. Lima menit lagi saya buka."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "cuma bercanda|lima menit",
+  "kata_kembali": "Cuma bercanda",
+  "menerkam": "Danu",
+  "jawaban_satu_kata": [
+   "teman",
+   "kakak",
+   "guru"
+  ],
+  "makhluk": "Pak Karto hitam-putih berdebu tebal seperti barang gudang, sarang laba-laba dari telinga ke bahu. Tanpa luka.",
+  "pemicu_komentar": [
+   "Bercanda yang kelewatan itu apa",
+   "Mas Danu lupa atau sengaja",
+   "Pernah dikunci teman",
+   "Kenapa tidak ada yang mencari Pak Karto"
+  ],
+  "emosi": "penasaran, lalu marah, lalu merinding",
+  "dikirim_ke": "teman yang bercandanya kelewatan",
+  "nomor": 16,
+  "anak_aman": true
+ }
+}

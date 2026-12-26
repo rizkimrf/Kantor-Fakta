@@ -2,7 +2,7 @@
  "format_resep": "satu-kasus",
  "bentuk": "pendek",
  "versi": 1,
- "judul": "Tangga di rumahku nambah satu tiap malam, kok bisa?",
+ "judul": "Tangga di rumahku nambah satu, padahal tadi cuma dua belas",
  "latar": "Rumah bertingkat kayu (fiktif) di Solo (Solo, 1995)",
  "pembuka": "kejadian",
  "kasus": {
@@ -51,6 +51,141 @@
    "apa": "anak tangga paling atas membuka mata"
   },
   "nomor": 12,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "gambar_per_baris": [
+   "anak tangga paling atas membuka mata: wajah Mbah Sum hitam-putih berserat kayu; lalu Rara dan Bapak di depan tangga bernomor kapur sampai dua belas, ada satu lagi di atasnya",
+   "Bapak tidak menoleh, kaleng PAKU penuh di belakangnya",
+   "kaki Rara naik satu-satu melewati angka 11 dan 12, lalu menginjak kain yang empuk",
+   "wajah Mbah Sum meringis di anak tangga, lalu tegak memenuhi layar",
+   "Rara mengenali Mbah Sum yang terbaring menjadi anak tangga",
+   "wajah Mbah Sum bercerita; papan nomor dua belas goyang sendiri",
+   "kalender disilang sebulan; Mbah Sum (hidup) menunjuk papan itu kepada Bapak",
+   "Bapak di atas mengibaskan tangan, kaleng PAKU penuh di sampingnya",
+   "Rara melompati Mbah Sum, Mbah Sum tersenyum",
+   "papan nomor dua belas patah, kaki Bapak masuk",
+   "Bapak berteriak, Mbah Sum muncul di belakangnya",
+   "Mbah Sum di atas mengibaskan tangan di dekat kaleng PAKU yang sama, Bapak terjepit (susunan sama dengan baris 8)",
+   "panggung radio Ratih; tangganya masih tiga belas"
+  ]
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.7
+   ],
+   "narasi": "Pak, tangga kita kok nambah satu? Padahal tadi cuma dua belas.",
+   "visual": "anak tangga paling atas membuka mata: wajah Mbah Sum hitam-putih berserat kayu; lalu Rara dan Bapak di depan tangga bernomor kapur sampai dua belas, ada satu lagi di atasnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.7,
+    7.9
+   ],
+   "narasi": "Salah hitung itu. Sudah, tidur.",
+   "visual": "Bapak tidak menoleh, kaleng PAKU penuh di belakangnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    7.9,
+    15.7
+   ],
+   "narasi": "Rara naik lagi, pelan-pelan. Sebelas, dua belas. Yang ketiga belas, empuk.",
+   "visual": "kaki Rara naik satu-satu melewati angka 11 dan 12, lalu menginjak kain yang empuk",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.7,
+    17.5
+   ],
+   "narasi": "Aduh.",
+   "visual": "wajah Mbah Sum meringis di anak tangga, lalu tegak memenuhi layar",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    17.5,
+    20.5
+   ],
+   "narasi": "Mbah Sum? Kok tidurnya di tangga?",
+   "visual": "Rara mengenali Mbah Sum yang terbaring menjadi anak tangga",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    20.5,
+    24.9
+   ],
+   "narasi": "Mbah jatuh, Nduk. Anak tangganya goyang.",
+   "visual": "wajah Mbah Sum bercerita; papan nomor dua belas goyang sendiri",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    24.9,
+    28.9
+   ],
+   "narasi": "Sudah sebulan Mbah Sum minta tangga itu dibetulkan.",
+   "visual": "kalender disilang sebulan; Mbah Sum (hidup) menunjuk papan itu kepada Bapak",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    28.9,
+    32.1
+   ],
+   "narasi": "Besok aja, Mbah. Paku saya habis.",
+   "visual": "Bapak di atas mengibaskan tangan, kaleng PAKU penuh di sampingnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    32.1,
+    35.8
+   ],
+   "narasi": "Mbah, Rara lompatin, ya. Biar nggak sakit.",
+   "visual": "Rara melompati Mbah Sum, Mbah Sum tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    35.8,
+    40.5
+   ],
+   "narasi": "Malam itu juga, kaki Bapak kejepit di anak tangga yang sama.",
+   "visual": "papan nomor dua belas patah, kaki Bapak masuk",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.5,
+    43.2
+   ],
+   "narasi": "Tolong! Panggil orang!",
+   "visual": "Bapak berteriak, Mbah Sum muncul di belakangnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.2,
+    47.3
+   ],
+   "narasi": "Besok aja, Pak. Paku saya habis.",
+   "visual": "Mbah Sum di atas mengibaskan tangan di dekat kaleng PAKU yang sama, Bapak terjepit (susunan sama dengan baris 8)",
+   "pembicara": "buyut",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.3,
+    52.6
+   ],
+   "narasi": "Di rumahmu, apa yang masih \"besok aja\"?",
+   "visual": "panggung radio Ratih; tangganya masih tiga belas",
+   "pembicara": "ratih"
+  }
+ ]
 }

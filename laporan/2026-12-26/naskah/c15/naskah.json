@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Celenganku bunyi sendiri, padahal nggak ada yang pegang",
+ "latar": "kamar Rara, kamar Paman, dan tempat tidur Kakek (fiktif) di Pontianak, 1995",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 26 Des.",
+  "judul": "Pinjam Dulu",
+  "tempat": "kamar Rara, kamar Paman, dan tempat tidur Kakek",
+  "kota_label": "Pontianak, 1995",
+  "tokoh": {
+   "Rara": "",
+   "Paman": "",
+   "Ratih": "",
+   "Kakek": ""
+  },
+  "gema": [
+   "Pinjam dulu, Kek. Minggu depan saya ganti.",
+   "Pinjam dulu, Nak. Minggu depan Kakek ganti."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "pinjam dulu|minggu depan",
+  "kata_kembali": "Pinjam dulu",
+  "menerkam": "Kurang",
+  "jawaban_satu_kata": [
+   "teman",
+   "ibu",
+   "kakak"
+  ],
+  "makhluk": "Kakek hitam-putih, kedua matanya tertutup koin lama; waktu menerkam koinnya jatuh. Tanpa luka.",
+  "pemicu_komentar": [
+   "Siapa yang belum balikin uangmu",
+   "Paman jahat atau kepepet",
+   "Kakek meminjam napasnya",
+   "Rara memberikan celengannya"
+  ],
+  "emosi": "curiga, lalu marah ke Paman, lalu puas dan merinding",
+  "dikirim_ke": "teman yang utangnya belum dibayar",
+  "nomor": 15,
+  "anak_aman": true
+ }
+}

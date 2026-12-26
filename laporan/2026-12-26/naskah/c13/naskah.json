@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Bantalku basah tiap pagi, padahal aku nggak nangis",
+ "latar": "kamar Rara dan kamar Nenek (fiktif) di Malang, 1994",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 26 Des.",
+  "judul": "Cuma Masuk Angin",
+  "tempat": "kamar Rara dan kamar Nenek",
+  "kota_label": "Malang, 1994",
+  "tokoh": {
+   "Rara": "",
+   "Bapak": "",
+   "Ratih": "",
+   "Nenek": ""
+  },
+  "gema": [
+   "Cuma masuk angin, Bu. Dikerok juga sembuh.",
+   "Cuma masuk angin, Nak. Dikerok juga sembuh."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "cuma masuk angin|dikerok",
+  "kata_kembali": "Cuma masuk angin",
+  "menerkam": "Sakit",
+  "jawaban_satu_kata": [
+   "ibu",
+   "bapak",
+   "nenek"
+  ],
+  "makhluk": "Nenek hitam-putih, bekas air mata seperti noda air di kertas foto; wajahnya makin luntur ke bawah. Tanpa luka.",
+  "pemicu_komentar": [
+   "Siapa yang sakitnya dianggap sepele",
+   "Bapak salah atau tidak tahu",
+   "Kerokan atau ke dokter",
+   "Rara memberikan bantalnya"
+  ],
+  "emosi": "penasaran, lalu sedih dan marah, lalu merinding",
+  "dikirim_ke": "yang suka bilang sakitnya nggak apa-apa",
+  "nomor": 13,
+  "anak_aman": true
+ }
+}
