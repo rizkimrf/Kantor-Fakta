@@ -1,3 +1,5 @@
+**Rekaman 27 Des dini hari:** suara Cerita 13 & 14 SELESAI (537 kredit, batas 700; saldo terpakai 14.778/31.322), ada di `laporan/2026-12-26/naskah/c13/audio` & `c14/audio`. Jangan direkam lagi. Pra-konten keduanya sedang dikerjakan sesi ini.
+
 # Evaluasi harian — Sab 26 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` & `tarik_akar.py` (10.22 UTC; Analytics telat ±2 hari, Cerita 5-7 belum masuk) · Supermetrics TIKBA (TikTok) dan data publik Instagram · `peta_retensi.py` (kurva baru: **K04**) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
 **Malam ini:** Cerita 8 Sebentar 19.30 dan Cerita 9 Boros 21.00. Kedua kartu lengkap: judul, deskripsi dengan baris fiksi, caption, komentar tersemat, sampul. Tidak ada yang perlu diperbaiki.
