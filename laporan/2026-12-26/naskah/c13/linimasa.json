@@ -123,7 +123,7 @@
   },
   {
    "adegan": "kenal",
-   "tegang": 0.15,
+   "tegang": 0.3,
    "jeda": 0.72,
    "p": {
     "kok": "k:1"
@@ -138,7 +138,7 @@
   },
   {
    "adegan": "penuh",
-   "tegang": 0.3,
+   "tegang": 0.35,
    "jeda": 0.2,
    "p": {},
    "sub_akhir": [
@@ -159,7 +159,7 @@
   },
   {
    "adegan": "seminggu",
-   "tegang": 0.1,
+   "tegang": 0.15,
    "jeda": 0.35,
    "p": {
     "minta": "k:2"
@@ -175,7 +175,7 @@
   },
   {
    "adegan": "janji",
-   "tegang": 0.1,
+   "tegang": 0.32,
    "jeda": 0.25,
    "p": {
     "dikerok": "k:4"
@@ -190,8 +190,8 @@
   },
   {
    "adegan": "beri",
-   "tegang": 0.1,
-   "jeda": 0.45,
+   "tegang": 0.32,
+   "jeda": 0.16,
    "p": {},
    "sub_akhir": [
     3,
@@ -340,6 +340,14 @@
   {
    "jenis": "tetes",
    "baris": 5,
+   "kata": "awal",
+   "geser": -0.44,
+   "g": 0.8,
+   "n": 1
+  },
+  {
+   "jenis": "tetes",
+   "baris": 5,
    "kata": "akhir",
    "geser": 0.05,
    "g": 0.8,
@@ -353,8 +361,8 @@
    "geser": 0.2,
    "g": 0.42,
    "sampai": {
-    "baris": 7,
-    "kata": 4,
+    "baris": 9,
+    "kata": 1,
     "geser": 0
    },
    "pudar": 1.0
@@ -363,7 +371,7 @@
    "jenis": "tik",
    "baris": 7,
    "kata": "akhir",
-   "geser": 0.05,
+   "geser": -0.24,
    "g": 0.6
   },
   {

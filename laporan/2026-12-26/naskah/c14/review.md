@@ -1,0 +1,6 @@
+# Review Ken: Cerita 14 "Tunggu di Luar" (pra-konten, 27 Des 2026)
+53,1 detik, 21 bidikan adegan. Suara asli 264 kredit, tidak direkam ulang.
+- Bingkai 0: wajah Bi Inah hitam-putih basah kuyup di ambang pintu, airnya terus menetes.
+- Susunan "janji" (28,1-31,9: Om Toni di ambang pintu, Bi Inah di halaman kehujanan) = susunan "balas" (42,7-47,7: Bi Inah di ambang pintu, Om Toni di halaman kehujanan), lalu pintunya menutup.
+- Terkaman: 16,3-16,9. Petunjuk saat ditonton ulang: jejaknya kaki telanjang manusia sejak detik 1, padahal Om Toni bilang kucing.
+- Sudah diperbaiki sebelum diserahkan: wajah hantu terlalu putih, garis cahaya di bawah pintu terbaca seperti rusak, Bi Inah menutupi jendela berisi tamu, kisi jendela tepat di mata Om Toni.

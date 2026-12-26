@@ -3,7 +3,7 @@
  "bentuk": "pendek",
  "versi": 1,
  "judul": "Ada jejak basah di rumahku, padahal semalam nggak hujan",
- "latar": "teras, ruang tamu, dan pintu depan (fiktif) di Cirebon, 1996",
+ "latar": "rumah bertegel Om Toni (fiktif) di Cirebon, 1996",
  "pembuka": "kejadian",
  "kasus": {
   "bagian": 1,
@@ -18,10 +18,10 @@
   "tempat": "teras, ruang tamu, dan pintu depan",
   "kota_label": "Cirebon, 1996",
   "tokoh": {
-   "Rara": "",
-   "Om Toni": "",
-   "Ratih": "",
-   "Bi Inah": ""
+   "Rara": "anak; memberikan handuknya",
+   "Om Toni": "menyuruh orang menunggu di luar waktu hujan",
+   "Bi Inah": "hantu; menunggu gaji di luar rumah",
+   "Kak Ratih": "narator"
   },
   "gema": [
    "Tunggu di luar aja, Bi. Lantainya baru dipel.",
@@ -46,6 +46,145 @@
   "emosi": "curiga, lalu kasihan dan marah, lalu puas dan merinding",
   "dikirim_ke": "teman yang pernah disuruh nunggu di luar",
   "nomor": 14,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "wajah basah kuyup di ambang pintu, airnya terus menetes"
+  },
+  "gambar_per_baris": [
+   "wajah Bi Inah hitam-putih basah kuyup di ambang pintu; lalu jejak kaki basah bertambah di tegel; lalu Rara menunjuk lantai di depan Om Toni",
+   "Om Toni melirik ke arah lain, lalu menyodorkan tongkat pel kepada Rara",
+   "jejak basah berjalan dari pintu depan melewati ruang tamu; malam ketiga berhenti berdampingan di depan pintu kamar Rara",
+   "wajah Bi Inah di ambang pintu kamar, lalu menerkam memenuhi layar",
+   "Rara mengenali Bi Inah yang basah kuyup di pintu kamarnya",
+   "wajah Bi Inah bercerita; kedua telapak tangannya keriput dan menetes",
+   "kilas balik: Bi Inah (hidup) menggigil di halaman waktu hujan, bayangan Om Toni dan tamunya di jendela; lalu keduanya minum kopi di dalam, Bi Inah terlihat di jendela",
+   "Om Toni di ambang pintu yang hangat mengibaskan tangan, Bi Inah di halaman kehujanan",
+   "Rara menyodorkan handuknya; Bi Inah berhanduk tersenyum",
+   "Om Toni pulang kehujanan berpayung koran; gagang pintu digoyang tidak mau terbuka",
+   "Om Toni menempelkan telapak tangan di kaca jendela dari luar",
+   "Bi Inah berhanduk di ambang pintu, Om Toni di halaman kehujanan (susunan sama dengan baris 8); lalu pintunya menutup",
+   "panggung radio Ratih; Om Toni masih menunggu di teras, Bi Inah melihat dari jendela"
+  ]
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.9
+   ],
+   "narasi": "Om, lantai kita kok penuh jejak basah? Padahal semalam nggak hujan.",
+   "visual": "wajah Bi Inah hitam-putih basah kuyup di ambang pintu; lalu jejak kaki basah bertambah di tegel; lalu Rara menunjuk lantai di depan Om Toni",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.9,
+    7.6
+   ],
+   "narasi": "Kucing itu, Ra. Pel lagi.",
+   "visual": "Om Toni melirik ke arah lain, lalu menyodorkan tongkat pel kepada Rara",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    7.6,
+    14.9
+   ],
+   "narasi": "Malam kedua, jejaknya sampai ruang tamu. Malam ketiga, berhenti di depan kamar.",
+   "visual": "jejak basah berjalan dari pintu depan melewati ruang tamu; malam ketiga berhenti berdampingan di depan pintu kamar Rara",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.9,
+    16.9
+   ],
+   "narasi": "Permisi.",
+   "visual": "wajah Bi Inah di ambang pintu kamar, lalu menerkam memenuhi layar",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    16.9,
+    19.6
+   ],
+   "narasi": "Bi Inah? Kok basah kuyup?",
+   "visual": "Rara mengenali Bi Inah yang basah kuyup di pintu kamarnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    19.6,
+    23.6
+   ],
+   "narasi": "Bibi nunggu gaji, Non. Dari sore.",
+   "visual": "wajah Bi Inah bercerita; kedua telapak tangannya keriput dan menetes",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    23.6,
+    28.1
+   ],
+   "narasi": "Malam itu hujan deras, dan Om Toni lagi ada tamu.",
+   "visual": "kilas balik: Bi Inah (hidup) menggigil di halaman waktu hujan, bayangan Om Toni dan tamunya di jendela; lalu keduanya minum kopi di dalam, Bi Inah terlihat di jendela",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    28.1,
+    31.9
+   ],
+   "narasi": "Tunggu di luar aja, Bi. Lantainya baru dipel.",
+   "visual": "Om Toni di ambang pintu yang hangat mengibaskan tangan, Bi Inah di halaman kehujanan",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    31.9,
+    34.7
+   ],
+   "narasi": "Masuk, Bi. Ini handuk Rara.",
+   "visual": "Rara menyodorkan handuknya; Bi Inah berhanduk tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    34.7,
+    39.8
+   ],
+   "narasi": "Besoknya, Om Toni pulang kehujanan. Pintunya nggak mau dibuka.",
+   "visual": "Om Toni pulang kehujanan berpayung koran; gagang pintu digoyang tidak mau terbuka",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.8,
+    42.7
+   ],
+   "narasi": "Buka! Dingin di sini!",
+   "visual": "Om Toni menempelkan telapak tangan di kaca jendela dari luar",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    42.7,
+    47.7
+   ],
+   "narasi": "Tunggu di luar aja, Pak. Lantainya baru dipel.",
+   "visual": "Bi Inah berhanduk di ambang pintu, Om Toni di halaman kehujanan (susunan sama dengan baris 8); lalu pintunya menutup",
+   "pembicara": "buyut",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.7,
+    53.1
+   ],
+   "narasi": "Di rumahmu, siapa yang paling sering disuruh nunggu?",
+   "visual": "panggung radio Ratih; Om Toni masih menunggu di teras, Bi Inah melihat dari jendela",
+   "pembicara": "ratih"
+  }
+ ]
 }
