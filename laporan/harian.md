@@ -717,3 +717,7 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 
 ## Keputusan Bos 26 Des 18.10 (chat)
 - Malam ini: Cerita 8 (19.30) dan Cerita 9 (21.00). Video panjang Tujuh Piring tayang Minggu 27 Des. Cerita 10 "Nanti Dijemput" digeser ke 31 Des malam (cerita malam tahun baru); kalender Kantor Visual sudah diperbarui.
+
+## Tujuh Piring dirender Bos (26 Des 23.15)
+- 34 menit menggambar, 8 menit merakit. Semua pemeriksaan lulus kecuali satu penolakan KELIRU di `cek_mulus.py` (439,23): bingkainya digambar ulang di sini, semuanya berbeda dan bergerak. "LIHAT DULU" 8 titik pertama: teks bawah yang hilang atau potongan adegan biasa. Pemeriksa diperbaiki untuk layar lebar.
+- Videonya ada di laptop Bos: MESIN\gagal\Tujuh Piring.mp4 (tidak perlu render ulang).

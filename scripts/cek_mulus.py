@@ -70,7 +70,7 @@ for g in grup:
 for k in range(2, len(d) - 2):
     kiri, kanan = max(d[k - 2], d[k - 1]), max(d[k + 1], d[k + 2])
     if max(d[k + 1:k + 5]) > 8 or max(d[max(0, k - 4):k]) > 8: continue        # 24 Des: tepat sebelum/sesudah peralihan adegan (sobekan kertas) gerak memang mereda, bukan tersendat
-    if min(kiri, kanan) > 1.2 and d[k] < 0.35 * min(kiri, kanan):
+    if min(kiri, kanan) > 1.2 and d[k] < 0.35 * min(kiri, kanan) and (not LEBAR or d[k] < .22):   # 26 Des: layar lebar, tekstur kertas dan teks yang memudar membuat gerak naik turun; bingkai dobel sungguhan nyaris 0 (Tujuh Piring 439,27 = 0,39: ditolak keliru)
         masalah.append(f"gerak tersendat (frame dobel) di {k / fps:.2f} dtk")
 # gerak berbalik arah tiba-tiba (mis. membesar lalu mengecil = efek pantul) terdeteksi sebagai dua lonjakan beruntun
 for k in range(3, len(d) - 3):

@@ -78,7 +78,7 @@ if q: tolak.append(f'video tidak sama dengan gambarnya (bingkai hilang, ganda, a
 D = [float(x) if x.strip() not in ('', 'N/A') else 0 for x in (subprocess.run(['ffprobe', '-v', 'error', '-select_streams', s, '-show_entries', 'stream=duration', '-of', 'csv=p=0', str(V)], capture_output=True, text=True).stdout for s in ('v:0', 'a:0'))]
 if abs(D[0] - D[1]) > .12: tolak.append(f'panjang suara {D[1]:.2f} detik, gambar {D[0]:.2f} detik: suara dan bibir bisa meleset'.replace('.', ','))
 # 4. lompatan sebagian gambar dalam satu bingkai (lengan berbalik, badan jatuh), bukan potongan adegan
-teks = np.zeros((bh, bw), bool); teks[int(.66 * bh):int(.80 * bh)] = True; gt = {round(c[x] * FPS) + o for c in R['cap'] for x in ('a', 'b') for o in range(-2, 9)}; sob = [(int(s['a'] * FPS) - 2, int((s['a'] + s['sobek']) * FPS) + 3) for s in R['seg'] if s.get('sobek')]; tk = []
+teks = np.zeros((bh, bw), bool); teks[int(.66 * bh):int(.80 * bh)] = True; LW > LH and teks.__setitem__(slice(int(.80 * bh), None), True); gt = {round(c[x] * FPS) + o for c in R['cap'] for x in ('a', 'b') for o in range(-2, 9)}; sob = [(int(s['a'] * FPS) - 2, int((s['a'] + s['sobek']) * FPS) + 3) for s in R['seg'] if s.get('sobek')]; tk = []
 for k in range(4, NF - 4):
     if k in rusak or any(a <= k <= b for a, b in sob): continue
     tt = np.maximum(P[k - 3:k].max(0), P[k + 1:k + 4].max(0)); L = (P[k] > 11) & (P[k] > 2.6 * tt + 2)

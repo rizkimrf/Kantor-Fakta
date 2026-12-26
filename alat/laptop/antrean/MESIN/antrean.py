@@ -45,7 +45,7 @@ def mutu(w, c, b, env, k, sampul_saja=False):
     if p.returncode:
         [tulis_riwayat(t) for t in p.stderr.strip().splitlines()[-3:]]
         if sampul_saja: shutil.rmtree(w, ignore_errors=True); raise RuntimeError('sampul baru tidak lulus pemeriksaan, jadi sampul lama tidak diganti.')
-        g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tidak lulus pemeriksaan, jadi videonya tidak dimasukkan ke HASIL.')
+        g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); (w / 'sampul.jpg').exists() and salin(w / 'sampul.jpg', g / f'{k["judul"]} sampul.jpg'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tidak lulus pemeriksaan, jadi videonya tidak dimasukkan ke HASIL. Videonya tersimpan di MESIN\\gagal. Foto layar ini lalu kirim ke Ken SEBELUM klik ANTREAN lagi.')
 def periksa_bingkai(w, c, b, env, k, log, nf):
     """Bos 26 Des 00.50: laptop memeriksa sendiri SEMUA gambar dan SEMUA bingkai video (hilang, rusak, kosong, nyasar, membeku, tersendat). Yang salah digambar atau dirakit ulang sendiri satu kali; kalau tetap salah, videonya tidak masuk HASIL."""
     skrip = w / 'kantor/scripts/cek_bingkai.py'; skrip = skrip if skrip.exists() else MESIN / 'cek_bingkai.py'   # cerita lama belum membawa pemeriksanya
@@ -132,4 +132,4 @@ for i, (d, k) in enumerate(daftar, 1):
         kerjakan(d, k); jadi += 1
     except KeyboardInterrupt: print('\nDihentikan. Klik ANTREAN.bat untuk melanjutkan.'); sys.exit(4)
     except Exception as e: gagal.append(k['judul']); print(f'   GAGAL: {e}')
-print(f'\nBaru dibuat: {jadi}. Gagal: {len(gagal)}.' + (' Klik ANTREAN.bat sekali lagi. Kalau tetap gagal, foto layar ini lalu kirim ke Ken.' if gagal else '')); sys.exit(2 if gagal else 0)
+print(f'\nBaru dibuat: {jadi}. Gagal: {len(gagal)}.' + (' Baca pesan GAGAL di atas, foto layar ini, lalu kirim ke Ken.' if gagal else '')); sys.exit(2 if gagal else 0)
