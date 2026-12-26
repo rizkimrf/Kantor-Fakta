@@ -1,3 +1,9 @@
+> **HASIL 09.47 (26 Des, 10.36 WITA): paket laptop Cerita 11 & 12 SIAP (Dimas PASS putaran 2 untuk keduanya). 0 kredit, tidak ada rekaman.** Sumber: `laporan/2026-12-26/naskah/c11` & `c12`; set baru `studio-aset/kertas/nangka.py` & `tangga.py`. Zip dan animatik dikirim lewat sesi; bungkus ulang: `python alat/laptop/bungkus_cerita.py x.zip "Cerita 11 - Bukan Urusan Kita=laporan/2026-12-26/naskah/c11" "Cerita 12 - Besok Aja=laporan/2026-12-26/naskah/c12"` (bila `_kerja/` hilang, jalankan `pra_konten.py` dulu, sidik harus sama).
+> Jadwal: C11 Min 27 Des 21.00 · C12 Sen 28 Des 19.30. **Kartu C12 masih `menunggu`** (Bos baru mengizinkan rekaman, belum menekan Produksi). Judul C12 diganti "Tangga di rumahku nambah satu, padahal tadi cuma dua belas": judul lama menulis "tiap malam", di ceritanya hanya satu malam.
+> Laptop mungkin menandai C12 detik 17,1 dan C11 detik 34,3 "LIHAT DULU": gerakan menerkam dan motor rebah, bukan salah render.
+> Naskah baru menunggu Bos: C13 Cuma Masuk Angin · C14 Tunggu di Luar · C15 Pinjam Dulu · C16 Cuma Bercanda (`c13`–`c16`, 12/12, keaslian bersih). Jangan direkam sebelum ada SIAP-REKAM. Suara diperlukan paling lambat 27 Des supaya slot 28 Des 21.00 terisi.
+> C5 & C7 dicatat tayang (4 platform ditandai Bos 25 Des).
+
 # Evaluasi harian — Jum 25 Des 2026, 18.30 WITA (Rudi; diperiksa Ken)
 **Rekaman 26 Des dini hari:** suara Cerita 11 & 12 SELESAI (520 kredit, batas 700; saldo terpakai 14.241/31.322), ada di `laporan/2026-12-26/naskah/c11/audio` & `c12/audio`. Jangan direkam lagi.
 Sumber: `statistik_youtube.py` (10.22 UTC) · `tarik_akar.py` (Analytics telat ±2 hari: K04 & K06 belum masuk) · `statistik_sosial.py` (TikTok OK; Instagram GAGAL `media_count`, pesan sama; Facebook tanpa insight) · `peta_retensi.py` (kurva baru: **P3**) · Supermetrics (TikTok, Reels publik).
