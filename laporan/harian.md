@@ -665,3 +665,6 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 - Pra-konten selesai, Dimas PASS (sidik 514994177812), paket "Tujuh Piring.zip" dikirim ke Bos. Render penuh di laptop; perlu ruang kosong ±19 GB di drive C.
 - Uji di sini: program laptop menggambar 600 gambar pertama sampai selesai, dan semua pemeriksa dijalankan pada video tiruan 8:50. Itu menemukan tiga hal yang akan menolak videonya di akhir (batas 90 detik, hening yang disengaja, huruf letup); sudah diperbaiki.
 - Sudah berlaku untuk semua cerita: `scripts/cek_gerak.py` (benda dan siku melompat, tanpa menggambar) dan gerbang terang/DNA/monetisasi di akhir `pra_konten.py`. Jalankan keduanya sebelum Dimas.
+
+## Keputusan Bos 26 Des 18.10 (chat)
+- Malam ini: Cerita 8 (19.30) dan Cerita 9 (21.00). Video panjang Tujuh Piring tayang Minggu 27 Des. Cerita 10 "Nanti Dijemput" digeser ke 31 Des malam (cerita malam tahun baru); kalender Kantor Visual sudah diperbarui.
