@@ -1,5 +1,5 @@
 # Peta retensi — Surat tua ini tahu semua lagu yang kami putar malam ini
-YouTube `TDVUNMbtij8` · durasi 1:07 · penonton organik · data s.d. 2026-12-23 (dibuat `scripts/peta_retensi.py`)
+YouTube `TDVUNMbtij8` · durasi 1:07 · penonton organik · data s.d. 2026-12-26 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

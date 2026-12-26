@@ -10,12 +10,16 @@
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "id": "manual",
-      "waktu": "2026-12-25T13:01:19Z"
+      "id": "4U2yOWLH-y8",
+      "waktu": "2026-12-25T13:01:19Z",
+      "url": "https://youtube.com/shorts/4U2yOWLH-y8",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "id": "manual",
-      "waktu": "2026-12-25T13:01:20Z"
+      "waktu": "2026-12-25T13:01:20Z",
+      "video_id": "7723224895974313217",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7723224895974313217?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "id": "manual",
@@ -93,5 +97,24 @@
   "sha256": {
     "master.mp4": "0f7b5a7528b410c062f9868cc73c610a10c8af446d6b0b373a87a3db34edc05c",
     "final.mp4": "986ab2c4121eb1a3ac1db43e820f5b442aaad5eb717aed3af4122f7dfacc7fcf"
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-26T10:22+00:00",
+      "video_id": "4U2yOWLH-y8",
+      "umur_jam": 21.4,
+      "views": 1482,
+      "likes": 13,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-26T10:22+00:00",
+      "platform_id": "7723224895974313217",
+      "umur_jam": 21.4,
+      "views": 1046,
+      "likes": 64,
+      "komentar": 0,
+      "share": 3
+    }
   }
 }

@@ -1,3 +1,52 @@
+# Evaluasi harian — Sab 26 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py` & `tarik_akar.py` (10.22 UTC; Analytics telat ±2 hari, Cerita 5-7 belum masuk) · Supermetrics TIKBA (TikTok) dan data publik Instagram · `peta_retensi.py` (kurva baru: **K04**) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
+**Malam ini:** Cerita 8 Sebentar 19.30 dan Cerita 9 Boros 21.00. Kedua kartu lengkap: judul, deskripsi dengan baris fiksi, caption, komentar tersemat, sampul. Tidak ada yang perlu diperbaiki.
+
+## Cerita 5-7 (bentuk lama, 68-80 detik)
+| | Cerita 5 Dipanggil Sekali | Cerita 6 Potong Kuku | Cerita 7 Cermin |
+|---|---|---|---|
+| Umur (YouTube) | 23,8 jam | 46,0 jam | 21,4 jam |
+| YouTube views | 1.117 | **4.288** (+47 sehari) | 1.482 |
+| Tetap menonton | belum ada | belum ada (Studio di ±4,7 jam: 50,2%) | belum ada |
+| Rata-rata ditonton | belum ada | belum ada | belum ada |
+| Bertahan detik 5 ke 10 | belum ada | belum ada | belum ada |
+| TikTok views | 312 | 2.988 | 1.047 |
+| TikTok rata-rata tonton | 14,3 dtk (18%) | 35,3 dtk (44%) | 22,0 dtk (32%) |
+| TikTok tamat | 2,8% | 11,4% | 6,3% |
+| TikTok dibagikan | 2 | 15 | 3 |
+| Instagram views* | **30.905** | 2.193 | 9.374 |
+| Facebook views | belum ada | belum ada | belum ada |
+
+*Kemungkinan termasuk tayangan Facebook. Rata-rata ditonton Instagram: belum ada.
+- **Cerita 6: BELUM BISA DIPUTUSKAN.** Umurnya 46 jam (48 jam jatuh 20.22 malam ini) dan dua angka penentunya belum keluar. Angka awal Studio 50,2% ada di bawah syarat 60%, tetapi itu dibaca di ±4,7 jam.
+- **Cerita 5 dan 7:** diputuskan sesudah 48 jam, Minggu malam.
+- **Bentuk lama lawan bentuk pendek:** belum ada pembanding. Cerita 8 dan 9 baru tayang malam ini.
+- Tiap platform memilih cerita berbeda: Cerita 5 ramai di Instagram, tetapi paling sepi di YouTube dan TikTok. Sebabnya belum diketahui.
+- Video panjang baru: belum tayang (Tujuh Piring, Min 27 Des 09.00).
+
+## Tempat penonton pergi (saran untuk cerita, kalimat pertama, judul)
+K04 (71,5 jam): tetap menonton 52,6%, rata-rata ditonton 48,6%, 1.388 views. Turun 5,7 poin di detik 7, tepat di "Malam ini, daster Lina masih tergantung di jemuran". P1 (detik 8) dan P3 (detik 9) juga paling banyak ditinggalkan di kalimat "Malam ini ...". Bertahan dari detik 5 ke 10: K04 69%, P3 62%, P1 61%, P2 60%.
+**Saran:** detik 5-10 langsung berisi kejadian berikutnya, tanpa kalimat pengantar "Malam ini, ...". Gambar, pemeran, dan suara tidak diubah.
+
+## Cek sesudah tayang (data YouTube, 18.24)
+| | Baris "Cerita fiksi" | Komentar tersemat | Kategori |
+|---|---|---|---|
+| Cerita 5 | ada | belum | masih Education |
+| Cerita 6 | **belum** | belum | masih Education |
+| Cerita 7 | **belum** | belum | masih Education |
+Tugas Bos: tambahkan baris itu di Cerita 6 dan 7, sematkan komentar Ratih di ketiganya, ubah kategori ke Entertainment. Caption Instagram Cerita 5, 6, 7 juga tanpa baris fiksi.
+
+## Akun
+Subscriber YouTube 117 (+5 dari 25 Des 18.22; terbaca 118 tadi malam) · TikTok 793 (+0) · Facebook 80 (+20) · pengikut Instagram belum ada hari ini.
+
+## Untuk sesi 09.47
+1. **Cerita 12-16 disetujui Bos** (tombol Produksi, 26 Des 17.53). Itu izin naskah, BUKAN izin rekam. Cerita 13-16 jangan direkam sebelum ada `SIAP-REKAM.md` dari Ken di chat. Suara Cerita 13 diperlukan 27 Des supaya slot Sen 28 Des 21.00 terisi.
+2. Kartu usulan yang menunggu Bos sekarang 0 (minimal 4): siapkan usulan baru.
+3. Slot kosong: Rab 30 Des 21.00 dan Kam 31 Des 19.30. Min 27 Des 19.30 juga tanpa Shorts (hari itu ada video panjang 09.00).
+4. Kartu Kalender Tujuh Piring dan Cerita 10 belum punya sampul (berkasnya ada di `laporan/2026-12-25/panjang-warung/jadi/acuan/` dan `laporan/2026-12-25/naskah/c10/acuan/`). Teks Cerita 13-16 di Kalender baru judul.
+
+---
+
 > **HASIL 09.47 (26 Des, 10.36 WITA): paket laptop Cerita 11 & 12 SIAP (Dimas PASS putaran 2 untuk keduanya). 0 kredit, tidak ada rekaman.** Sumber: `laporan/2026-12-26/naskah/c11` & `c12`; set baru `studio-aset/kertas/nangka.py` & `tangga.py`. Zip dan animatik dikirim lewat sesi; bungkus ulang: `python alat/laptop/bungkus_cerita.py x.zip "Cerita 11 - Bukan Urusan Kita=laporan/2026-12-26/naskah/c11" "Cerita 12 - Besok Aja=laporan/2026-12-26/naskah/c12"` (bila `_kerja/` hilang, jalankan `pra_konten.py` dulu, sidik harus sama).
 > Jadwal: C11 Min 27 Des 21.00 · C12 Sen 28 Des 19.30. **Kartu C12 masih `menunggu`** (Bos baru mengizinkan rekaman, belum menekan Produksi). Judul C12 diganti "Tangga di rumahku nambah satu, padahal tadi cuma dua belas": judul lama menulis "tiap malam", di ceritanya hanya satu malam.
 > Laptop mungkin menandai C12 detik 17,1 dan C11 detik 34,3 "LIHAT DULU": gerakan menerkam dan motor rebah, bukan salah render.

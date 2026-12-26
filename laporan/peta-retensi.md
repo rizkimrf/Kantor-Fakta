@@ -1,9 +1,10 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-25 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-26 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | Jangan jemur baju sampai malam di Banjarmasin | 1:07 | 108% | 44% | 19% | 0.46 | – | 0:07 Ratih: "Malam ini, daster Lina masih tergantung di jemuran." |
 | 2026-12-22 | Jangan buang debu keluar pintu setelah magrib | 1:12 | 110% | 44% | 20% | 0.61 | – | 0:09 Ratih: "Malam ini Rina sendirian di rumah neneknya di Makassar." |
 | 2026-12-21 | Jangan datangi bel kamar 7 lewat tengah malam | 1:10 | 115% | 46% | 29% | 0.77 | – | 0:06 Ratih: "jangan didatangi." |
 | 2026-12-20 | Jangan bersiul setelah magrib di Martapura | 1:13 | 112% | 40% | 25% | 0.63 | – | 0:08 Ratih: "Malam ini Salma menjaga adiknya, Udin, di rumah pinggir sungai |

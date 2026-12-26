@@ -1,5 +1,5 @@
 # Peta retensi — Jam satu malam, seorang kakek datang membawa radio Upik
-YouTube `NSgYG8AyNq4` · durasi 1:08 · penonton organik · data s.d. 2026-12-23 (dibuat `scripts/peta_retensi.py`)
+YouTube `NSgYG8AyNq4` · durasi 1:08 · penonton organik · data s.d. 2026-12-26 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

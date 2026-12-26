@@ -63,12 +63,17 @@
   "thumb_asset_id": "af13aee71c63e0f82a5563fe36aa3903",
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-25T10:22+00:00",
+      "diambil_utc": "2026-12-26T10:22+00:00",
       "video_id": "-RkKRsra_2E",
-      "umur_jam": 47.5,
-      "views": 1379,
+      "umur_jam": 71.5,
+      "views": 1388,
       "likes": 18,
-      "komentar": 0
+      "komentar": 0,
+      "menit_ditonton": 425,
+      "rata_durasi_dtk": 32,
+      "persen_ditonton": 48.58,
+      "subscriber_didapat": 5,
+      "share": 3
     }
   }
 }
