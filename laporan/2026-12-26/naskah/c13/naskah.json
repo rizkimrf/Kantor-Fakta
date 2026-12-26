@@ -3,7 +3,7 @@
  "bentuk": "pendek",
  "versi": 1,
  "judul": "Bantalku basah tiap pagi, padahal aku nggak nangis",
- "latar": "kamar Rara dan kamar Nenek (fiktif) di Malang, 1994",
+ "latar": "rumah kayu Rara dan Nenek (fiktif) di Malang, 1994",
  "pembuka": "kejadian",
  "kasus": {
   "bagian": 1,
@@ -18,10 +18,10 @@
   "tempat": "kamar Rara dan kamar Nenek",
   "kota_label": "Malang, 1994",
   "tokoh": {
-   "Rara": "",
-   "Bapak": "",
-   "Ratih": "",
-   "Nenek": ""
+   "Rara": "anak; memberikan bantalnya",
+   "Bapak": "menyepelekan sakitnya Nenek",
+   "Nenek": "hantu; seminggu minta diantar ke dokter",
+   "Kak Ratih": "narator"
   },
   "gema": [
    "Cuma masuk angin, Bu. Dikerok juga sembuh.",
@@ -46,6 +46,145 @@
   "emosi": "penasaran, lalu sedih dan marah, lalu merinding",
   "dikirim_ke": "yang suka bilang sakitnya nggak apa-apa",
   "nomor": 13,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kejadian_pertama": {
+   "detik": 0.0,
+   "apa": "noda basah di bantal membuka mata"
+  },
+  "gambar_per_baris": [
+   "noda basah di bantal membuka mata: wajah Nenek hitam-putih yang meluntur; lalu paginya Rara memegang bantal basah di depan Bapak, foto Nenek berpita di dinding",
+   "Bapak menunjuk atap yang kering, lalu matanya menghindar",
+   "langit cerah di jendela dan bantal di jemuran; weker jam dua; Rara di bantal, wajah Nenek terisak di samping telinganya",
+   "wajah Nenek di bantal, lalu menerkam memenuhi layar",
+   "Rara duduk di kasur, mengenali Nenek di bantalnya",
+   "wajah Nenek bercerita; bantal Nenek yang basah menetes ke lantai",
+   "kalender Malang disilang tujuh hari; Nenek (hidup) duduk di dipan memegang dada, Bapak tidak menoleh",
+   "Bapak berdiri menyodorkan koin kerokan, balsem di ambalan, Nenek duduk di dipan",
+   "Rara menyerahkan bantalnya kepada Nenek; lalu ia tidur di guling, tangan pucat mengusap rambutnya",
+   "Bapak memegang dada di bantal yang basah; air mengalir dari seprai ke lantai",
+   "Bapak duduk di dipan meminta tolong, Nenek muncul di depannya",
+   "Nenek berdiri menyodorkan koin yang sama, Bapak duduk di dipan (susunan sama dengan baris 8)",
+   "panggung radio Ratih; wajah di bantal itu masih menunggu"
+  ]
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.1
+   ],
+   "narasi": "Pak, bantal Rara kok basah tiap pagi? Padahal Rara nggak nangis.",
+   "visual": "noda basah di bantal membuka mata: wajah Nenek hitam-putih yang meluntur; lalu paginya Rara memegang bantal basah di depan Bapak, foto Nenek berpita di dinding",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    5.1,
+    8.5
+   ],
+   "narasi": "Bocor itu. Sudah, dijemur saja.",
+   "visual": "Bapak menunjuk atap yang kering, lalu matanya menghindar",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    8.5,
+    14.7
+   ],
+   "narasi": "Tiga malam nggak hujan. Jam dua, ada yang terisak di samping telinganya.",
+   "visual": "langit cerah di jendela dan bantal di jemuran; weker jam dua; Rara di bantal, wajah Nenek terisak di samping telinganya",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    14.7,
+    16.5
+   ],
+   "narasi": "Sakit.",
+   "visual": "wajah Nenek di bantal, lalu menerkam memenuhi layar",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    16.5,
+    19.8
+   ],
+   "narasi": "Nenek? Kok nangisnya di bantal Rara?",
+   "visual": "Rara duduk di kasur, mengenali Nenek di bantalnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    19.8,
+    23.1
+   ],
+   "narasi": "Bantal Nenek sudah penuh, Nak.",
+   "visual": "wajah Nenek bercerita; bantal Nenek yang basah menetes ke lantai",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    23.1,
+    26.4
+   ],
+   "narasi": "Seminggu Nenek minta diantar ke dokter.",
+   "visual": "kalender Malang disilang tujuh hari; Nenek (hidup) duduk di dipan memegang dada, Bapak tidak menoleh",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    26.4,
+    30.1
+   ],
+   "narasi": "Cuma masuk angin, Bu. Dikerok juga sembuh.",
+   "visual": "Bapak berdiri menyodorkan koin kerokan, balsem di ambalan, Nenek duduk di dipan",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    30.1,
+    34.2
+   ],
+   "narasi": "Nek, pakai bantal Rara. Rara pakai guling.",
+   "visual": "Rara menyerahkan bantalnya kepada Nenek; lalu ia tidur di guling, tangan pucat mengusap rambutnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    34.2,
+    39.7
+   ],
+   "narasi": "Besok malamnya, dada Bapak sesak. Seprainya basah sampai ke lantai.",
+   "visual": "Bapak memegang dada di bantal yang basah; air mengalir dari seprai ke lantai",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.7,
+    42.7
+   ],
+   "narasi": "Bu, tolong antar saya ke dokter.",
+   "visual": "Bapak duduk di dipan meminta tolong, Nenek muncul di depannya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    42.7,
+    47.6
+   ],
+   "narasi": "Cuma masuk angin, Nak. Dikerok juga sembuh.",
+   "visual": "Nenek berdiri menyodorkan koin yang sama, Bapak duduk di dipan (susunan sama dengan baris 8)",
+   "pembicara": "tamu_tua",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.6,
+    53.5
+   ],
+   "narasi": "Siapa yang terakhir bilang sakit, dan kamu bilang \"cuma\"?",
+   "visual": "panggung radio Ratih; wajah di bantal itu masih menunggu",
+   "pembicara": "ratih"
+  }
+ ]
 }

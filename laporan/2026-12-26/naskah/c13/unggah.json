@@ -1,1 +1,51 @@
-{"youtube": {"judul": "Bantalku basah tiap pagi, padahal aku nggak nangis"}}
+{
+ "label_ai": true,
+ "label_konten_ai": true,
+ "catatan": "unggah manual",
+ "untuk_anak": false,
+ "kategori": "Entertainment",
+ "jadwal": "2026-12-28 21:00 WITA",
+ "youtube": {
+  "judul": "Bantalku basah tiap pagi, padahal aku nggak nangis",
+  "deskripsi": "Bantal Rara basah tiap pagi. Bapak bilang bocor. Padahal tiga malam nggak hujan, dan jam dua ada yang terisak di samping telinganya.\nMalang, 1994.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #malang",
+  "playlist": "Rara & Nenek",
+  "tag": [
+   "animasi horor",
+   "animasi horor indonesia",
+   "cerita horor",
+   "cerita horor animasi",
+   "cerita seram",
+   "horor indonesia",
+   "cerita horor malang"
+  ],
+  "komentar_tersemat": "Ibuku. Hari Selasa. Aku jawab \"istirahat aja\". — Ratih, 101,3"
+ },
+ "tiktok": {
+  "caption": "Kalau bantalmu lembap pagi ini, coba cium. Kalau baunya balsem, jangan dijemur dulu.\nPadahal tiga malam nggak hujan. Malang, 1994.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #malang"
+ },
+ "instagram": {
+  "caption": "Kalau bantalmu lembap pagi ini, coba cium. Kalau baunya balsem, jangan dijemur dulu.\nPadahal tiga malam nggak hujan. Malang, 1994.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #malang"
+ },
+ "facebook": {
+  "caption": "Kalau bantalmu lembap pagi ini, coba cium. Kalau baunya balsem, jangan dijemur dulu.\nPadahal tiga malam nggak hujan. Malang, 1994.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #malang"
+ },
+ "pendukung": {
+  "threads": "\"Pak, bantal Rara kok basah tiap pagi?\"\n\n\"Bocor itu. Sudah, dijemur saja.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Terakhir ada yang bilang sakit di rumahmu, kamu jawab apa?",
+  "stiker_pilihan": "Diantar · \"Cuma\"",
+  "balasan_siap": [
+   {
+    "bila": "bertanya Bapak diantar atau tidak",
+    "balas": "Katanya cuma masuk angin. — Ratih"
+   },
+   {
+    "bila": "bertanya kenapa Nenek baik ke Rara",
+    "balas": "Rara yang memberikan bantalnya. — Ratih"
+   },
+   {
+    "bila": "bercerita orang tuanya sedang sakit",
+    "balas": "Malam ini ditanya lagi, ya. — Ratih"
+   }
+  ]
+ }
+}
