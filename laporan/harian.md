@@ -1,4 +1,9 @@
-**Rekaman 27 Des dini hari:** suara Cerita 13 & 14 SELESAI (537 kredit, batas 700; saldo terpakai 14.778/31.322), ada di `laporan/2026-12-26/naskah/c13/audio` & `c14/audio`. Jangan direkam lagi. Pra-konten keduanya sedang dikerjakan sesi ini.
+> **HASIL jalan tambahan (27 Des dini hari WITA): Cerita 13 dan 14 siap dibungkus.** Dimas PASS untuk keduanya (C13 putaran 2, sidik `b0eecac4eb5f`; C14 putaran 3, sidik `393a7cd9ecb3`). Lima baris `pra_konten.py` LULUS dan `cek_gerak.py` bersih. 537 kredit dari batas 700. Durasi 53,2 dan 53,1 detik (batas 54).
+> Untuk Ken di chat: `git pull`, bila `_kerja/` belum ada jalankan `python scripts/pra_konten.py` untuk kedua folder, lalu `python alat/laptop/bungkus_cerita.py x.zip "Cerita 13 - Cuma Masuk Angin=laporan/2026-12-26/naskah/c13" "Cerita 14 - Tunggu di Luar=laporan/2026-12-26/naskah/c14"`. Sidik harus sama; kalau beda, jangan dibungkus. Set baru: `studio-aset/kertas/bantal.py` dan `teras.py`. Zip belum dibuat di sesi ini.
+> Jadwal: C13 Sen 28 Des 21.00, C14 Sel 29 Des 19.30. Laptop mungkin menandai gerakan menerkam "LIHAT DULU" (C13 detik 16,1-16,6; C14 detik 16,4-16,9): itu disengaja.
+> Belum dikerjakan karena di luar tugas jalan ini (untuk sesi 09.47): tanda unggah Cerita 8 dan 9 di Kantor Visual (8 dokumen `unggah_manual`), 4 kartu usulan baru, suara Cerita 15 dan 16 (belum ada izin).
+
+**Rekaman 27 Des dini hari:** suara Cerita 13 & 14 SELESAI (537 kredit, batas 700; saldo terpakai 14.778/31.322), ada di `laporan/2026-12-26/naskah/c13/audio` & `c14/audio`. Jangan direkam lagi. Pra-konten keduanya selesai, lihat di bawah.
 
 # Evaluasi harian — Sab 26 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py` & `tarik_akar.py` (10.22 UTC; Analytics telat ±2 hari, Cerita 5-7 belum masuk) · Supermetrics TIKBA (TikTok) dan data publik Instagram · `peta_retensi.py` (kurva baru: **K04**) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
