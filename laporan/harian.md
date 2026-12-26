@@ -726,3 +726,7 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 - Cerita gagal dikerjakan PERBAIKI.bat, ANTREAN.bat melewatinya. Laptop menggambar ulang bagian yang ditandai, merakit, dan memeriksa lagi sendiri. Gambar dan video yang ditolak tidak dibuang lagi.
 - Paket perbaikan: `bungkus_cerita.py ... --mesin --perbaiki`. Pemeriksa terbaru ikut di `MESIN/periksa` dan dipakai untuk cerita lama.
 - Uji menemukan Cerita 11 dan 12 (paket pagi 26 Des) akan ditolak di laptop: tulisan/wajah sampul terpotong, bunyi "terkam" dikira terputus. Sampul dan pemeriksa diperbaiki, keduanya jadi sampai HASIL di simulasi. `pra_konten.py` sekarang juga memeriksa sampul dan suara: harus LIMA baris LULUS.
+
+## Keputusan Bos 27 Des 03.09 (chat)
+- Cerita 13 dan 14: rekam (izin di `laporan/2026-12-27/SIAP-REKAM.md`) lalu pra-konten sampai paket siap. Bos merender siang ini, jadi harus selesai sebelum 11.00 WITA. Cerita 15 dan 16 menunggu izin.
+- Histori laptop disimpan semua, Bos yang menghapus manual sesudah arsip (03.07).
