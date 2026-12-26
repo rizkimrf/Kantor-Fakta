@@ -1,6 +1,6 @@
 {
- "label_mulai": 2.9,
- "label_akhir": 7.2,
+ "label_mulai": 4.7,
+ "label_akhir": 8.4,
  "gaya_sub": "dna",
  "gaya_visual": "kertas",
  "hook_penuh": true,
@@ -53,7 +53,9 @@
    "adegan": "awal",
    "tegang": 0.2,
    "jeda": 0,
-   "p": {},
+   "p": {
+    "minta": "k:5"
+   },
    "sub_akhir": [
     4,
     6,

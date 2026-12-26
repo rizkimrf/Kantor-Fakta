@@ -1,25 +1,29 @@
 {
-  "tahap": "produksi",
+  "tahap": "tayang",
   "id_usulan": "K05",
   "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
   "format_resep": "satu-kasus",
   "playlist": "satu-kasus",
   "rencana_tayang": "2026-12-25 19:30 WITA",
   "catatan_bos": "",
-  "masalah": "Versi siluet lama JANGAN diunggah. Diganti versi kertas (laporan/2026-12-24/kerja/v5); Bos menyetujui ulang.",
+  "masalah": null,
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T10:50:10Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T12:53:35Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T12:53:35Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T12:53:36Z"
     }
   },
   "riwayat": [
@@ -52,6 +56,11 @@
       "waktu": "2026-12-24T10:26:21Z",
       "siapa": "Ken",
       "teks": "disetujui → produksi: persetujuan versi lama tidak berlaku (Keputusan Bos 24 Des). Disamakan dengan Kantor Visual."
+    },
+    {
+      "waktu": "2026-12-26T10:25+08:00",
+      "siapa": "Ken",
+      "teks": "Cerita 5 versi kertas: Bos menandai sudah diunggah manual di 4 platform (Kantor Visual) → tayang."
     }
   ],
   "video_asset_id": "dbcd97e242af7e85732162b6382ff6f9",

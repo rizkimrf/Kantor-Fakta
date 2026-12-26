@@ -56,11 +56,11 @@ def _motor():
     K.lapis(G(20, (330, 1300), (520, 1290)), kertas('#5b5f5e', .06), by=6, bl=7); K.lapis(G(22, (760, 1300), (712, 1120), (690, 1010)), kertas('#8f9391', .06, .06), by=7, bl=8, tepi=.4); K.lapis(P(('M', 466, 1230), ('C', 500, 1190, 610, 1190, 640, 1236), ('L', 622, 1318), ('L', 486, 1318), ('Z',)), kertas('#6e716e', .07, .08), by=8, bl=9); K.lapis(G(18, (470, 1330), (330, 1336), (236, 1326)), kertas('#a7a9a3', .06), by=6, bl=7, tepi=.4)
     K.lapis(P(('M', 236, 1112), ('C', 300, 1070, 420, 1086, 500, 1130), ('C', 560, 1164, 620, 1160, 668, 1108), ('L', 700, 1010), ('L', 742, 1020), ('C', 738, 1120, 700, 1210, 640, 1236), ('C', 560, 1230, 470, 1216, 420, 1200), ('C', 350, 1190, 280, 1170, 236, 1112), ('Z',)), kertas('#8c2f2a', .07, .07), by=14, bl=16, tepi=.45); K.lapis(P(('M', 640, 1170), ('C', 676, 1080, 700, 1030, 712, 1000), ('L', 760, 1010), ('C', 760, 1110, 730, 1220, 690, 1300), ('C', 660, 1290, 640, 1240, 640, 1170), ('Z',)), kertas('#d8d2c2', .06, .05), by=9, bl=10, tepi=.4)
     K.lapis(P(('M', 224, 1078), ('C', 300, 1040, 440, 1050, 512, 1090), ('C', 500, 1120, 420, 1118, 380, 1110), ('C', 320, 1106, 260, 1110, 224, 1078), ('Z',)), kertas('#1f1c1b', .08, .06), by=8, bl=9, tepi=.4); K.lapis(P(('M', 690, 1010), ('C', 690, 960, 740, 940, 776, 960), ('L', 780, 1016), ('C', 750, 1034, 710, 1030, 690, 1010), ('Z',)), kertas('#8c2f2a', .07), by=8, bl=9); K.lapis(E(778, 986, 17, 30), kertas('#fff0c4', .03), by=2, bl=4, ba=.4); K.lapis(G(16, (716, 960), (690, 916), (640, 912)), kertas('#26282a', .06), by=6, bl=7, tepi=.4); K.lapis(P(('M', 642, 1254), ('C', 690, 1180, 830, 1180, 880, 1262), ('L', 858, 1268), ('C', 810, 1206, 710, 1206, 664, 1268), ('Z',)), kertas('#8c2f2a', .07), by=7, bl=8); K.lapis(E(236, 1130, 14, 18), kertas('#d9542f'), by=3, bl=4); o['mt_badan'] = K.jadi((540, 1408)); return o
-def motor(im, cam, xy, s, putar=0.0, rot=0.0, pengendara=None, t=0):
-    """xy = titik tanah di tengah; pengendara(im, cam) digambar di antara motor dan tangan"""
+def motor(im, cam, xy, s, putar=0.0, rot=0.0, rebah=1.0):
+    """xy = titik tanah di tengah; rebah 1 = tegak, .46 = tergeletak"""
     c = di(cam, (540, 1408), xy, s); a, b = math.cos(rot), math.sin(rot)
-    for x in (330, 760): u, v = x - 540, 1300 - 1408; tempel(im, S['mt_roda'], dx=a * u - b * v, dy=1408 + b * u + a * v - 960, rot=putar + rot, cam=c)
-    tempel(im, S['mt_badan'], rot=rot, cam=c)
+    for x in (330, 760): u, v = x - 540, 1300 - 1408; tempel(im, S['mt_roda'], dx=a * u - b * v, dy=1408 + (b * u + a * v) * rebah - 960, rot=putar + rot if rebah > .98 else rot, sy=rebah, cam=c)
+    tempel(im, S['mt_badan'], rot=rot, sy=rebah, cam=c)
 # ---------------------------------------------------------------- gang di bawah pohon nangka
 JL = 1330                                                       # garis jalan tempat orang berdiri (dunia)
 SL = (690, 1500)                                                # tengah lubang selokan
@@ -91,8 +91,13 @@ def _gang_nangka():
     for i in range(120):
         a, q = r.uniform(0, 6.28), r.uniform(0, 1) ** .6; x, y_ = 800 + 470 * q * math.cos(a), 240 + 250 * q * math.sin(a); daun(K, x, y_, r.uniform(.8, 1.15), r.uniform(-.9, .9) + math.pi, ('#2f4230', '#38502f', '#2a3b2f', '#44582f')[i % 4], False, '#1b271a')
     o['nk_tajuk'] = K.jadi((880, 380)); return o
-def gang_nangka(cam, t=0, angin=1.0):
-    im = kosong('nk_latar', cam); tempel(im, S['nk_pohon'], cam=cam); tempel(im, S['nk_tajuk'], rot=.010 * angin * halus(t, 1.3, 2), cam=cam); return im
+TR = (300, 1372, .50)                                           # termos es lilin: selalu di sini, ukuran sama di semua bidikan gang
+def barang(im, cam):
+    """milik Kakek yang tertinggal: termos di tepi gang dan sandal di bibir lubang; ada sejak adegan pertama, tidak pernah berpindah"""
+    x, y, s = TR; tempel(im, S['termos'], dx=x - 540, dy=y - 1092, sx=s, rot=-.03, cam=cam); [tempel(im, S['dn_jatuh'], dx=x + a - 540, dy=y + b - 960, sx=z, sy=z * .8, rot=r, cam=cam) for a, b, z, r in ((-16, -157, .21, 1.2), (34, -161, .17, .3), (-50, 3, .22, 2.0), (50, 6, .20, 4.0))]
+    tempel(im, S['sandal'], dx=812 - 540, dy=1420 - 940, sx=.34, sy=.30, rot=.1, cam=cam)
+def gang_nangka(cam, t=0, angin=1.0, milik=True):
+    im = kosong('nk_latar', cam); tempel(im, S['nk_pohon'], cam=cam); milik and barang(im, cam); tempel(im, S['nk_tajuk'], rot=.010 * angin * halus(t, 1.3, 2), cam=cam); return im
 def daun_jatuh(im, cam, t, n=5, seed=2, area=(420, 1050, 420, 1360)):
     r = np.random.default_rng(seed)
     for i in range(n): x, ph, v = r.uniform(area[0], area[1]), r.uniform(0, 1), r.uniform(.20, .30); u = (t * v + ph) % 1; a = min(1, 8 * u, 8 * (1 - u)); tempel(im, S['dn_jatuh'], dx=x + 46 * math.sin(6 * u + i) - 540, dy=campur(area[2], area[3], u) - 960, sx=.36, sy=.36 * (.45 + .55 * abs(math.cos(5 * u + i))), rot=2.4 * u + i, cam=cam, alpha=a)
@@ -100,9 +105,11 @@ def daun_jatuh(im, cam, t, n=5, seed=2, area=(420, 1050, 420, 1360)):
 def _satu_daun(): K = Sprite(); daun(K, 540, 960, 1.0, 0, '#7c6a34', False); return dict(dn_jatuh=K.jadi((540, 960)))
 # ---------------------------------------------------------------- dari DALAM selokan melihat ke atas: dua dinding bata berlumut, bibir beton, langit & tajuk
 BB = 1010                                                       # tepi atas bibir selokan (telapak kaki orang di atas, dunia)
+@sprite('sl_bulan')
+def _bulan(): K = Sprite(); K.lapis(E(236, 250, 70, 70), kertas('#e3dabb', .05), by=0, ba=0, tepi=.2, dalam=.1); return dict(sl_bulan=K.jadi((236, 250)))
 @sprite('sl_langit', 'sl_dinding', 'sl_dasar')
 def _dalam_selokan():
-    r = np.random.default_rng(5); K = Sprite(); K.lapis(kotak(-9, -9, W + 18, H + 18), kertas('#2b3d56', .07, .04), ba=0, tepi=0, dalam=0); K.lapis(E(236, 250, 70, 70), kertas('#e3dabb', .05), by=0, ba=0, tepi=.2, dalam=.1); K.lapis(P(('M', 830, 1100), ('C', 850, 700, 860, 400, 850, 120), ('L', 1010, 120), ('C', 1010, 500, 1020, 800, 1050, 1100), ('Z',)), kertas('#4a3a2d', .10, .05), by=10, bl=14)
+    r = np.random.default_rng(5); K = Sprite(); K.lapis(kotak(-9, -9, W + 18, H + 18), kertas('#2b3d56', .07, .04), ba=0, tepi=0, dalam=0); K.lapis(P(('M', 830, 1100), ('C', 850, 700, 860, 400, 850, 120), ('L', 1010, 120), ('C', 1010, 500, 1020, 800, 1050, 1100), ('Z',)), kertas('#4a3a2d', .10, .05), by=10, bl=14)
     for i in range(64): a, q = r.uniform(0, 6.28), r.uniform(0, 1) ** .6; daun(K, 900 + 420 * q * math.cos(a), 90 + 210 * q * math.sin(a), r.uniform(.8, 1.1), r.uniform(-.9, .9) + math.pi, ('#2f4230', '#38502f', '#2a3b2f')[i % 3], False, '#1b271a')
     o = dict(sl_langit=opak(K)); K = Sprite(); K.lapis(kotak(-20, BB + 20, 1120, 1000), kertas('#2a2722', .07), ba=0, tepi=0, dalam=0)
     for j in range(8):
@@ -114,6 +121,6 @@ def _dalam_selokan():
 def bata(cam):
     """dinding bata selokan memenuhi layar (bidikan dekat di dasar selokan)"""
     im = np.zeros((H, W, 3), np.uint8); [tempel(im, S['sl_dinding'], dy=d, cam=cam) for d in (450, -350, -1150)]; return im
-def dari_selokan(cam, t, atas=None, dasar=True):
+def dari_selokan(cam, t, atas=None, dasar=True, bulan=1.0):
     """atas(im) menggambar orang yang berdiri di bibir selokan (telapak di BB, sebagian kakinya tertutup bibir)"""
-    im = kosong('sl_langit', cam); atas and atas(im); tempel(im, S['sl_dinding'], cam=cam); dasar and tempel(im, S['sl_dasar'], cam=cam); return im
+    im = kosong('sl_langit', cam); tempel(im, S['sl_bulan'], cam=cam, alpha=bulan); tempel(im, S['termos'], dx=130 - 540, dy=BB + 30 - 1092, sx=TR[2], cam=cam); atas and atas(im); tempel(im, S['sl_dinding'], cam=cam); dasar and tempel(im, S['sl_dasar'], cam=cam); return im

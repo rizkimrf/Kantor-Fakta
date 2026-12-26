@@ -1,5 +1,5 @@
 {
-  "tahap": "disetujui",
+  "tahap": "tayang",
   "id_usulan": "K07",
   "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
   "format_resep": "satu-kasus",
@@ -10,16 +10,20 @@
   "suara_sampel": "A",
   "terbit": {
     "youtube": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T13:01:19Z"
     },
     "tiktok": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T13:01:20Z"
     },
     "instagram": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T13:01:20Z"
     },
     "facebook": {
-      "catatan": "unggah manual"
+      "id": "manual",
+      "waktu": "2026-12-25T13:01:20Z"
     }
   },
   "riwayat": [
@@ -77,6 +81,11 @@
       "waktu": "2026-12-24T20:06+08:00",
       "siapa": "Bos",
       "teks": "Chat: \"kirimkan saja semua ke kantor radio kentongan, lengkap seperti biasa anggap saya sudah setujui semua di kantor\"."
+    },
+    {
+      "waktu": "2026-12-26T10:25+08:00",
+      "siapa": "Ken",
+      "teks": "Cerita 7: Bos menandai sudah diunggah manual di 4 platform (Kantor Visual) → tayang."
     }
   ],
   "video_asset_id": "e41b5b81a8609b0fc8ed6f813ea73f50",
