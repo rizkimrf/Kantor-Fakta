@@ -26,7 +26,7 @@ def baca(cmd):
 a = np.frombuffer(baca(["ffmpeg", "-v", "error", "-i", str(v), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"]), np.int16).astype(float) / 32768
 h = 80; e = np.sqrt(np.add.reduceat(a[: len(a) // h * h] ** 2, np.arange(0, len(a) // h * h, h)) / h); db = 20 * np.log10(e + 1e-7)
 D = len(a) / 16000
-_lh = folder / "_kerja/linimasa_hasil.json"; _lh = json.loads(_lh.read_text()) if _lh.exists() else {}; UCAP = [(b["t0"], b["t1"]) for b in _lh.get("baris", [])]; BEL = [(q["t"], q["t"] + 2.5) for q in _lh.get("sfx", []) if q.get("jenis") == "belbecak"]
+_lh = folder / "_kerja/linimasa_hasil.json"; _lh = json.loads(_lh.read_text()) if _lh.exists() else {}; UCAP = [(b["t0"], b["t1"]) for b in _lh.get("baris", [])]; BEL = [(q["t"], q["t"] + 2.5) for q in _lh.get("sfx", []) if q.get("jenis") == "belbecak"] + [(q["t"] - .03, q["t"] + .06) for q in _lh.get("sfx", []) if q.get("jenis") == "terkam"]
 for i in range(1, len(db)):
     if (db[i - 1] > -30 and db[i] < db[i - 1] - 25) or (db[i] > -30 and db[i - 1] < db[i] - 25):
         t = i * h / 16000
@@ -70,7 +70,7 @@ for g in grup:
 for k in range(2, len(d) - 2):
     kiri, kanan = max(d[k - 2], d[k - 1]), max(d[k + 1], d[k + 2])
     if max(d[k + 1:k + 5]) > 8 or max(d[max(0, k - 4):k]) > 8: continue        # 24 Des: tepat sebelum/sesudah peralihan adegan (sobekan kertas) gerak memang mereda, bukan tersendat
-    if min(kiri, kanan) > 1.2 and d[k] < 0.35 * min(kiri, kanan) and (not LEBAR or d[k] < .22):   # 26 Des: layar lebar, tekstur kertas dan teks yang memudar membuat gerak naik turun; bingkai dobel sungguhan nyaris 0 (Tujuh Piring 439,27 = 0,39: ditolak keliru)
+    if min(kiri, kanan) > 1.2 and d[k] < 0.35 * min(kiri, kanan) and d[k] < (.22 if LEBAR else .3):   # 26 Des: bingkai dobel sudah diperiksa pasti per bingkai 60 fps di cek_bingkai.py, di sini hanya jaring kedua. layar lebar, tekstur kertas dan teks yang memudar membuat gerak naik turun; bingkai dobel sungguhan nyaris 0 (Tujuh Piring 439,27 = 0,39: ditolak keliru)
         masalah.append(f"gerak tersendat (frame dobel) di {k / fps:.2f} dtk")
 # gerak berbalik arah tiba-tiba (mis. membesar lalu mengecil = efek pantul) terdeteksi sebagai dua lonjakan beruntun
 for k in range(3, len(d) - 3):

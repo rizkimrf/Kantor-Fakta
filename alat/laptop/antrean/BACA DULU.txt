@@ -26,11 +26,16 @@ PEMERIKSAAN OTOMATIS (sama dengan di Claude)
 COCOK        gambar, suara, dan sampul sama dengan contoh dari Claude
 LULUS        suara tidak terputus, gerak halus, sesuai DNA, aman monetisasi
              wajah dan tulisan sampul tidak terpotong di petak Instagram dan TikTok
-TIDAK LULUS  videonya tidak dimasukkan ke HASIL. Klik ANTREAN.bat sekali lagi. Kalau tetap tidak lulus, foto layarnya lalu kirim ke Ken.
+TIDAK LULUS  bagian yang ditandai digambar ulang sendiri, lalu dirakit dan diperiksa lagi.
+             Kalau tetap tidak lulus, foto layarnya lalu kirim ke Ken. Hasil kerjanya tidak dibuang.
+
+PERBAIKI.bat
+Hanya mengerjakan cerita yang gagal, sampai masuk HASIL. ANTREAN.bat melewati cerita itu,
+jadi cerita lain tidak terganggu. Aman dihentikan: klik lagi, dilanjutkan.
 
 KALAU ADA ADEGAN YANG SALAH
 Gambar per bingkai dari 6 cerita terakhir disimpan di MESIN\histori (sekitar 1,3 GB per cerita).
-Ken mengirim paket perbaikan. Ekstrak seperti biasa, pilih Ganti (Replace), lalu klik ANTREAN.bat.
+Ken mengirim paket perbaikan. Ekstrak seperti biasa, pilih Ganti (Replace), lalu klik ANTREAN.bat (atau PERBAIKI.bat kalau ceritanya gagal).
 Hanya detik yang salah yang digambar ulang, lalu digabung dengan gambar lama.
 Jangan hapus folder MESIN\histori. Kalau terhapus, ceritanya digambar dari awal (sekitar 10 menit).
 

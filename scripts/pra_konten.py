@@ -1,7 +1,7 @@
 """PRA-KONTEN tanpa render penuh (Bos 26 Des 00.50: "tidak usah produksi render di sini juga, cukup menyiapkan pra kontennya saja, proses produksi ada di laptop saya").
 python scripts/pra_konten.py <folder cerita> [--animatik keluar.mp4]
 Hanya menggambar ±2 gambar per detik, bukan 60: contoh untuk dicocokkan laptop (acuan/), lembar untuk Dimas, sampul, campuran suara, dan animatik (gambar diam + suara asli) untuk Bos. Render penuh dan pemeriksaan tiap bingkai terjadi di laptop."""
-import json, os, shutil, subprocess, sys
+import json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 import cv2, numpy as np
 R_ = Path(__file__).resolve().parents[1]; F = Path(sys.argv[1]).resolve(); AN = sys.argv[sys.argv.index('--animatik') + 1] if '--animatik' in sys.argv else None
@@ -27,5 +27,10 @@ terang = [float(cv2.cvtColor(cv2.resize(cv2.imread(str(T / f'b/f{f:05d}.jpg')), 
 H = [('terang: rata-rata >= 28, 3 detik pertama >= 30, tergelap >= 14', np.mean(terang) >= 28 and np.mean(awal) >= 30 and min(terang) >= 14, f'{np.mean(terang):.0f}, {np.mean(awal):.0f}, {min(terang):.0f} di detik {semua[int(np.argmin(terang))] / fps:.1f}')]
 for n_, s_ in (('DNA dan gaya kertas', 'cek_kertas.py'), ('aturan monetisasi', 'cek_monetisasi.py')):
     r_ = subprocess.run([py, str(R_ / 'scripts' / s_), str(F)], capture_output=True, text=True); H.append((n_, r_.returncode == 0, ' | '.join(t.strip() for t in r_.stdout.splitlines() if '[X ' in t or 'GAGAL ' in t) or r_.stderr[-200:]))
+# yang dulu baru ketahuan sesudah Bos merender (26 Des, Cerita 11 & Tujuh Piring): sampul terpotong dan suara
+Lt = Path(tempfile.mkdtemp()); (Lt / '_kerja').mkdir(); shutil.copy(F / '_kerja/linimasa_hasil.json', Lt / '_kerja/'); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f"color=gray:s={'320x180' if LEBAR else '180x320'}:r=30", '-i', str(T / 'suara.wav'), '-shortest', '-c:v', 'libx264', '-preset', 'ultrafast', '-c:a', 'aac', '-b:a', '192k', str(Lt / 'final.mp4')], check=True)
+r_ = subprocess.run([py, str(R_ / 'scripts/cek_mulus.py'), str(Lt)], capture_output=True, text=True).stdout; q_ = [t.strip(' -') for t in r_.splitlines() if 'audio terpotong' in t]
+s_ = (R_ / 'scripts/periksa_akhir.py').read_text(); g_ = dict(np=np, subprocess=subprocess, json=json, F=Lt, V=Lt / 'final.mp4', SAMPUL=F / 'thumbnail.png'); exec(s_[s_.index('def gelombang'):s_.index('def periksa_sampul')], g_)
+q_ += [f'suara hilang di detik {t}' for t in g_['putus'](g_['gelombang']())]; H.append(('suara tidak terpotong', not q_, '; '.join(q_[:4]))); q_ = g_['sampul_terpotong'](); H.append(('sampul utuh di petak profil', not q_, ', '.join(q_))); shutil.rmtree(Lt)
 for a_, ok, b_ in H: print(f"{'LULUS' if ok else 'TIDAK LULUS'}: {a_} — {b_}")
 (F / '_kerja/periksa.json').write_text(json.dumps(dict(lulus=bool(all(q[1] for q in H)), pra=True))); sys.exit(0 if all(q[1] for q in H) else 1)

@@ -1,5 +1,5 @@
 """Kerjakan semua cerita di folder CERITA satu per satu. Aman dihentikan kapan saja: klik lagi, yang sudah jadi dilewati, yang terputus dilanjutkan."""
-import subprocess, tarfile, time
+import re, subprocess, tarfile, time
 from umum import *
 _k = kunci_tunggal(); subprocess.run(['pkill', '-9', '-f', str(KERJA) + '/'], check=False)   # sisa proses dari jendela yang ditutup
 def pekerja():
@@ -38,6 +38,8 @@ def jalankan(perintah, env, log, bingkai=None, nf=0):
             tahap = s
     if p.returncode: raise RuntimeError('mesin berhenti:\n      ' + '\n      '.join(Path(log).read_text(errors='replace').strip().splitlines()[-6:]))
     if bingkai: d = time.time() - tr; tulis_riwayat(f'Video selesai dirakit dalam {lama(d)}'); catat('laju', rakit=round(d / nf, 5))
+class TidakLulus(RuntimeError):
+    def __init__(s, L): super().__init__('; '.join(L)); s.L = L
 def mutu(w, c, b, env, k, sampul_saja=False):
     """pemeriksaan yang sama persis dengan di Claude Code: scripts/periksa_akhir.py ikut di dalam bahan cerita. Tidak lulus = tidak masuk HASIL."""
     print('   Memeriksa sampul ...' if sampul_saja else '   Memeriksa mutu, sama dengan di Claude (1-3 menit) ...'); t0 = time.time(); p = subprocess.run([sys.executable, str(w / 'kantor/scripts/periksa_akhir.py'), str(c), '--bingkai', str(b), '--sampul', str(w / 'sampul.jpg')] + ['--hanya-sampul'] * sampul_saja, env=env, capture_output=True, text=True)
@@ -45,7 +47,33 @@ def mutu(w, c, b, env, k, sampul_saja=False):
     if p.returncode:
         [tulis_riwayat(t) for t in p.stderr.strip().splitlines()[-3:]]
         if sampul_saja: shutil.rmtree(w, ignore_errors=True); raise RuntimeError('sampul baru tidak lulus pemeriksaan, jadi sampul lama tidak diganti.')
-        g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4'); (w / 'sampul.jpg').exists() and salin(w / 'sampul.jpg', g / f'{k["judul"]} sampul.jpg'); shutil.rmtree(w, ignore_errors=True); raise RuntimeError('tidak lulus pemeriksaan, jadi videonya tidak dimasukkan ke HASIL. Videonya tersimpan di MESIN\\gagal. Foto layar ini lalu kirim ke Ken SEBELUM klik ANTREAN lagi.')
+        raise TidakLulus([t for t in p.stdout.splitlines() if t.startswith(('TIDAK LULUS', 'BERBEDA'))] or ['pemeriksaannya berhenti di tengah'])
+PERIKSA = MESIN / 'periksa'
+def pasang_pemeriksa(w, k):
+    """pemeriksa terbaru dipakai juga untuk cerita yang bahannya lebih lama (Bos 26 Des 23.24: perbaikan lewat .bat, bukan lewat chat)"""
+    try: baru = int((PERIKSA / 'versi').read_text())
+    except (OSError, ValueError): return
+    if baru > k.get('pemeriksa', 0): [shutil.copyfile(p, w / 'kantor/scripts' / p.name) for p in PERIKSA.glob('*.py')]
+def simpan_gagal(w, c, k): g = MESIN / 'gagal'; g.mkdir(exist_ok=True); salin(c / 'final.mp4', g / f'{k["judul"]}.mp4')
+def mutu_sampai_jadi(w, c, b, env, k, log, nf):
+    """tidak lulus = bagian yang ditandai digambar ulang, videonya dirakit dan diperiksa lagi, sendiri. Hasil kerja tidak pernah dibuang."""
+    try: return mutu(w, c, b, env, k)
+    except TidakLulus as e: L = e.L
+    tt = sorted({float(x.replace(',', '.')) for t in L if 'suara' not in t for x in re.findall(r'(?<![\d.,])(\d+[.,]\d+)(?= dtk|[,)]|$)', t.split(':', 1)[-1])}); F_ = k['fps']; rusak = sorted({f for x in tt for f in range(int((x - .2) * F_), int((x + .2) * F_) + 1) if 0 <= f < nf})
+    if rusak:
+        lama_isi = {f: sidik(b / f'f{f:05d}.jpg') for f in rusak if (b / f'f{f:05d}.jpg').exists()}; [(b / f'f{f:05d}.jpg').unlink(missing_ok=True) for f in rusak]; tulis_riwayat(f'Diperbaiki sendiri: {len(rusak)} gambar di sekitar detik ' + ', '.join(f'{x:.2f}'.replace('.', ',') for x in tt[:6]) + ' digambar ulang, video dirakit ulang')
+        (w / 'video.ok').unlink(missing_ok=True); jalankan([sys.executable, str(w / 'kantor/studio-aset/cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k); (w / 'video.ok').touch(); periksa_bingkai(w, c, b, env, k, log, nf)
+        try: return mutu(w, c, b, env, k)
+        except TidakLulus as e: L = e.L
+        sama = all(sidik(b / f'f{f:05d}.jpg') == q for f, q in lama_isi.items())
+        if sama and len(L) == 1 and 'gerak tersendat' in L[0] and not re.search('hilang|dobel dengan|rusak|terpotong|sinkron|durasi|transisi', L[0].split(':', 2)[-1]): tulis_riwayat('LIHAT DULU: ' + L[0].split(':', 1)[1].strip() + '. Gambarnya sudah dibuat ulang dan sama persis, dan semua bingkai lulus satu per satu, jadi videonya tetap dimasukkan ke HASIL. Tonton detik itu sebelum mengunggah.'); return
+    simpan_gagal(w, c, k); raise RuntimeError('tetap tidak lulus sesudah diperbaiki sendiri. Gambar dan videonya disimpan, jadi TIDAK perlu render dari awal. Foto layar ini lalu kirim ke Ken; paket perbaikannya tinggal diekstrak lalu klik PERBAIKI.bat.')
+def ambil_kerja_lama(w, k):
+    """paket perbaikan dari Ken untuk video yang sama: gambar dan video yang tersimpan dipindahkan, tidak dibuat lagi"""
+    for s in k.get('video_sama', []):
+        o = KERJA / s[:12]; bo = o / 'bingkai' / f'{o.name}_cerita'
+        if o != w and (o / 'video.ok').exists() and bo.exists():
+            bb = w / 'bingkai' / f'{w.name}_cerita'; bb.parent.mkdir(parents=True, exist_ok=True); shutil.rmtree(bb, ignore_errors=True); os.replace(bo, bb); os.replace(o / 'cerita/final.mp4', w / 'cerita/final.mp4'); (o / 'cerita/_kerja').exists() and shutil.copytree(o / 'cerita/_kerja', w / 'cerita/_kerja', dirs_exist_ok=True); (w / 'video.ok').touch(); shutil.rmtree(o, ignore_errors=True); tulis_riwayat('Memakai gambar dan video yang sudah jadi sebelumnya.'); return
 def periksa_bingkai(w, c, b, env, k, log, nf):
     """Bos 26 Des 00.50: laptop memeriksa sendiri SEMUA gambar dan SEMUA bingkai video (hilang, rusak, kosong, nyasar, membeku, tersendat). Yang salah digambar atau dirakit ulang sendiri satu kali; kalau tetap salah, videonya tidak masuk HASIL."""
     skrip = w / 'kantor/scripts/cek_bingkai.py'; skrip = skrip if skrip.exists() else MESIN / 'cek_bingkai.py'   # cerita lama belum membawa pemeriksanya
@@ -99,20 +127,21 @@ def kerjakan(d, k):
     if not (w / '.siap').exists():
         shutil.rmtree(w, ignore_errors=True); w.mkdir(parents=True)
         with tarfile.open(d / 'bahan.tgz') as t: t.extractall(w, filter='data')
-        (w / '.siap').touch()
+        ambil_kerja_lama(w, k); (w / '.siap').touch()
     else: print('   Melanjutkan pekerjaan yang terputus.')
     n = pekerja(); env = dict(os.environ, KERTAS_LANJUT='1', KERTAS_PEKERJA=str(n), KERTAS_CACHE=str(w / 'gudang'), KERTAS_BINGKAI=str(w / 'bingkai')); (w / 'gudang').mkdir(exist_ok=True); py, mesin = sys.executable, w / 'kantor/studio-aset'; c = w / 'cerita'; b = w / 'bingkai' / f'{w.name}_cerita'; b.mkdir(parents=True, exist_ok=True)
-    log.write_text(f'{judul} {kini()} {n} pekerja\n')
+    log.write_text(f'{judul} {kini()} {n} pekerja\n'); pasang_pemeriksa(w, k)
     nf = min(k['bingkai'], int(os.environ.get('KERTAS_UJI', 10 ** 9))); lama_ = video_jadi(k)
     if lama_: tulis_riwayat(f'{judul} - sampul baru {kini()}'); print('   Videonya sudah jadi dan tidak berubah. Hanya sampulnya yang dibuat ulang (kurang dari 2 menit).'); (c / '_kerja').mkdir(exist_ok=True); tulis(c / '_kerja/rencana.json', dict(fps=k['fps'], nf=1, seg=[], cap=[], mulut=[]))
-    elif not (w / 'video.ok').exists(): tulis_riwayat(f'{judul} - mulai {kini()} - {n} pekerja'); pasang_histori(k, w, b); jalankan([py, str(mesin / 'cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k); (w / 'video.ok').touch()
+    if not lama_ and not (w / 'video.ok').exists(): tulis_riwayat(f'{judul} - mulai {kini()} - {n} pekerja'); pasang_histori(k, w, b); jalankan([py, str(mesin / 'cetakan-horor/mesin.py'), str(c)], env, log, b, nf); periksa(c / 'final.mp4', k); (w / 'video.ok').touch()
     lama_ or periksa_bingkai(w, c, b, env, k, log, nf)
     print('   Membuat sampul ...'); jalankan([py, str(mesin / 'kertas/gambar.py'), str(c), str(c / '_kerja/rencana.json'), str(w), '--sampul', str(w / 'sampul.jpg')], env, log)
-    if lama_ or not os.environ.get('KERTAS_UJI'): mutu(w, c, b, env, k, bool(lama_))
+    if lama_: mutu(w, c, b, env, k, True)
+    elif not os.environ.get('KERTAS_UJI'): mutu_sampai_jadi(w, c, b, env, k, log, nf)
     h = HASIL / judul; h.mkdir(exist_ok=True); lama_ or salin(c / 'final.mp4', h / f'{judul}.mp4'); salin(w / 'sampul.jpg', h / f'{judul} sampul.jpg'); (w / 'periksa.jpg').exists() and salin(w / 'periksa.jpg', h / f'{judul} periksa.jpg')
     (d / 'subtitle.srt').exists() and salin(d / 'subtitle.srt', h / f'{judul} subtitle.srt')
     salin(d / 'bahan.tgz', BAHAN / f'{sd[:12]}.tgz'); tulis(BAHAN / f'{sd[:12]}.json', dict(k, caption=(d / 'caption.txt').read_text(encoding='utf-8') if (d / 'caption.txt').exists() else ''))
-    catat(sd, judul=judul, status='selesai', waktu=kini(), video=sidik(h / f'{judul}.mp4'), sampul=sidik(h / f'{judul} sampul.jpg')); lama_ or os.environ.get('KERTAS_UJI') or simpan_histori(sd, k, b, c); shutil.rmtree(w, ignore_errors=True)
+    catat(sd, judul=judul, status='selesai', waktu=kini(), video=sidik(h / f'{judul}.mp4'), sampul=sidik(h / f'{judul} sampul.jpg')); lama_ or os.environ.get('KERTAS_UJI') or simpan_histori(sd, k, b, c); shutil.rmtree(w, ignore_errors=True); (MESIN / 'gagal' / f'{judul}.mp4').unlink(missing_ok=True)
     if lama_: catat(lama_, status='sampul diganti'); [(BAHAN / f'{lama_[:12]}{e}').unlink(missing_ok=True) for e in ('.tgz', '.json')]
     tulis_riwayat(f'SELESAI: {judul} dalam {lama(time.time() - mulai)}'); tulis_riwayat('')
 daftar = []
@@ -122,7 +151,14 @@ for d in sorted(p for p in CERITA.iterdir() if p.is_dir()):
     elif k and (d / 'bahan.tgz').exists(): daftar.append((d, k))
     else: print(f'DILEWATI  {d.name}: berkas ceritanya tidak lengkap.')
 if not daftar: print('Belum ada cerita baru di folder CERITA.'); sys.exit(0)
-print(f'Ada {len(daftar)} cerita di antrean.\n'); ars = terarsip(); gagal, jadi = [], 0
+_pakai = {s[:12] for _, k in daftar for s in (k['sidik'], *k.get('video_sama', []))}; [shutil.rmtree(p, ignore_errors=True) for p in KERJA.iterdir() if p.is_dir() and p.name not in _pakai]   # sisa kerja cerita yang sudah tidak ada di CERITA
+# PERBAIKI.bat (Bos 26 Des 23.27): cerita yang gagal dikerjakan terpisah, ANTREAN.bat tidak terganggu
+PERBAIKI = bool(os.environ.get('KENTONGAN_PERBAIKI')); _cat = baca(CATATAN, {}); pernah = lambda k: ((MESIN / 'gagal' / f'{k["judul"]}.mp4').exists() or bool(k.get('perbaiki'))) and not (_cat.get(k['sidik'], {}).get('status') == 'selesai' and (HASIL / k['judul'] / f'{k["judul"]}.mp4').exists()); _g = [q for q in daftar if pernah(q[1])]
+if PERBAIKI:
+    daftar = _g
+    if not daftar: print('Tidak ada cerita yang gagal. Semuanya beres.'); sys.exit(0)
+elif _g: [print(f'DILEWATI  {k["judul"]}: perlu perbaikan. Klik PERBAIKI.bat.') for _, k in _g]; daftar = [q for q in daftar if not pernah(q[1])]
+print(f'Ada {len(daftar)} cerita ' + ('yang diperbaiki.\n' if PERBAIKI else 'di antrean.\n')); ars = terarsip(); gagal, jadi = [], 0
 for i, (d, k) in enumerate(daftar, 1):
     print(f'[{i}/{len(daftar)}] {k["judul"]}'); h = HASIL / k['judul']; c = baca(CATATAN, {}).get(k['sidik'], {})
     try:
@@ -132,4 +168,4 @@ for i, (d, k) in enumerate(daftar, 1):
         kerjakan(d, k); jadi += 1
     except KeyboardInterrupt: print('\nDihentikan. Klik ANTREAN.bat untuk melanjutkan.'); sys.exit(4)
     except Exception as e: gagal.append(k['judul']); print(f'   GAGAL: {e}')
-print(f'\nBaru dibuat: {jadi}. Gagal: {len(gagal)}.' + (' Baca pesan GAGAL di atas, foto layar ini, lalu kirim ke Ken.' if gagal else '')); sys.exit(2 if gagal else 0)
+print(f'\nBaru dibuat: {jadi}. Gagal: {len(gagal)}.' + (' Foto layar ini lalu kirim ke Ken. Hasil kerjanya disimpan.' if gagal else '')); sys.exit(2 if gagal else 0)

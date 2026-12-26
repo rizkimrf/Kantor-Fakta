@@ -105,5 +105,5 @@ def radio(u, T, p, M):
     c = (1.0, 540, 960, 540, 960); isi = tangga(c, u, tigabelas=dict(sipit=.12 + 1.2 * kedip(u, 1, 2.4), lirik=(0, 6))); isi = cahaya(isi, u, [(540, 1300, 900, 1.0, HANGAT), (480, 880, 420, .95, FOTO)], biru=.84, jenuh=.66, terang=1.18); KAM.clear(); return panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8), redup=.92 - .30 * eio((u - T + 2.25) / .55))
 ADEGAN = dict(awal=awal, tanya=tanya, salah=salah, naik=naik, aduh=aduh, kenal=kenal, jatuh=jatuh, sebulan=sebulan, janji=janji, lompat=lompat, kejepit=kejepit, tolong=tolong, balas=balas, radio=radio)
 def sampul():
-    cam = (1.0, 540, 960, 540, 960); im = _papan_muka(cam, .92); _muka(im, cam, .9, (1370, 880), 1.52, lirik=(0, 6), sipit=.12, alis=.4); return cahaya(im, .9, [(520, 880, 760, .98, FOTO), (900, 1500, 760, .52, HANGAT), (180, 1500, 560, .34, HANGAT)], biru=.86, jenuh=.68, terang=1.22)
+    cam = (1.0, 540, 960, 540, 960); im = _papan_muka(cam, .92); _muka(im, cam, .9, (1500, 880), 1.52, lirik=(0, 6), sipit=.12, alis=.4); return cahaya(im, .9, [(520, 880, 760, .98, FOTO), (900, 1500, 760, .52, HANGAT), (180, 1500, 560, .34, HANGAT)], biru=.86, jenuh=.68, terang=1.22)
 SAMPUL = dict(teks=('ANAK TANGGA', 'KE-13'), y=396)

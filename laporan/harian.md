@@ -721,3 +721,8 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 ## Tujuh Piring dirender Bos (26 Des 23.15)
 - 34 menit menggambar, 8 menit merakit. Semua pemeriksaan lulus kecuali satu penolakan KELIRU di `cek_mulus.py` (439,23): bingkainya digambar ulang di sini, semuanya berbeda dan bergerak. "LIHAT DULU" 8 titik pertama: teks bawah yang hilang atau potongan adegan biasa. Pemeriksa diperbaiki untuk layar lebar.
 - Videonya ada di laptop Bos: MESIN\gagal\Tujuh Piring.mp4 (tidak perlu render ulang).
+
+## PERBAIKI.bat (Bos 26 Des 23.24-23.27)
+- Cerita gagal dikerjakan PERBAIKI.bat, ANTREAN.bat melewatinya. Laptop menggambar ulang bagian yang ditandai, merakit, dan memeriksa lagi sendiri. Gambar dan video yang ditolak tidak dibuang lagi.
+- Paket perbaikan: `bungkus_cerita.py ... --mesin --perbaiki`. Pemeriksa terbaru ikut di `MESIN/periksa` dan dipakai untuk cerita lama.
+- Uji menemukan Cerita 11 dan 12 (paket pagi 26 Des) akan ditolak di laptop: tulisan/wajah sampul terpotong, bunyi "terkam" dikira terputus. Sampul dan pemeriksa diperbaiki, keduanya jadi sampai HASIL di simulasi. `pra_konten.py` sekarang juga memeriksa sampul dan suara: harus LIMA baris LULUS.

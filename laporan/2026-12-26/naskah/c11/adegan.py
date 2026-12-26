@@ -94,4 +94,4 @@ def radio(u, T, p, M):
 ADEGAN = dict(awal=awal, tanya=tanya, jalan=jalan, semua=semua, dingin=dingin, kenal=kenal, selokan=selokan, kira=kira, jaket=jaket, selip=selip, tolong=tolong, balas=balas, radio=radio)
 def sampul():
     cam = (1.0, 540, 960, 540, 960); im = (gang_nangka(jaga((1.7, 760, 1000, 540, 900), BR), .9, milik=False) * .8).astype(np.uint8); kakek_es(im, cam, 'eh', (540, 1370), 1.42, 1.9, kepala=dict(lirik=(0, 2), m=.7, sipit=.16, alis=1.0), kaki=None, kiri=(-120, 420), kanan=(120, 420)); tempel(im, S['sl_dinding'], dy=1660 - BB, cam=cam); return cahaya(im, .9, [(540, 1120, 700, .80, FOTO), (180, 420, 620, .44, DINGIN), (900, 1660, 620, .44, HANGAT)], biru=.90, jenuh=.64, terang=1.20)
-SAMPUL = dict(teks=('POHON ITU', 'MINTA TOLONG'), y=396)
+SAMPUL = dict(teks=('POHON ITU', 'MINTA TOLONG'), y=396, lebar=880)
