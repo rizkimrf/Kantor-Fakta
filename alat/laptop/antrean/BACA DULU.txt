@@ -34,10 +34,10 @@ Hanya mengerjakan cerita yang gagal, sampai masuk HASIL. ANTREAN.bat melewati ce
 jadi cerita lain tidak terganggu. Aman dihentikan: klik lagi, dilanjutkan.
 
 KALAU ADA ADEGAN YANG SALAH
-Gambar per bingkai dari 2 cerita terakhir disimpan di MESIN\histori (sekitar 1,3 GB per cerita).
+Gambar per bingkai semua cerita disimpan di MESIN\histori (Short sekitar 1,3 GB, video panjang sekitar 14 GB).
 Ken mengirim paket perbaikan. Ekstrak seperti biasa, pilih Ganti (Replace), lalu klik ANTREAN.bat (atau PERBAIKI.bat kalau ceritanya gagal).
 Hanya detik yang salah yang digambar ulang, lalu digabung dengan gambar lama.
-Isi MESIN\histori boleh dihapus kalau penyimpanan penuh. Kalau nanti perlu diperbaiki, ceritanya digambar dari awal (sekitar 10 menit).
+Isi MESIN\histori tidak dihapus otomatis. Hapus manual sesudah ceritanya diarsipkan. Kalau nanti perlu diperbaiki, ceritanya digambar dari awal (sekitar 10 menit).
 
 KALAU HANYA SAMPULNYA YANG DIGANTI
 Videonya tidak dibuat ulang. ANTREAN.bat hanya mengganti sampul di folder HASIL, kurang dari 2 menit.

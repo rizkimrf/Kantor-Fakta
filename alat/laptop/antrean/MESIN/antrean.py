@@ -89,18 +89,13 @@ def periksa_bingkai(w, c, b, env, k, log, nf):
 def video_jadi(k):
     """cerita yang hanya berganti sampul: sidik bahan lamanya kalau videonya masih ada di HASIL dan sama persis dengan yang dulu lulus"""
     c, v = baca(CATATAN, {}), HASIL / k['judul'] / f'{k["judul"]}.mp4'; return next((s for s in k.get('video_sama', []) if v.exists() and c.get(s, {}).get('status') == 'selesai' and c[s].get('video') == sidik(v)), None)
-HISTORI, SIMPAN = MESIN / 'histori', 2                            # gambar per bingkai dari cerita yang sudah jadi: 1 berkas (±1,3 GB) per cerita, 2 terbaru; video panjang (±14 GB) tidak disimpan (Bos 27 Des: penyimpanan)
+HISTORI = MESIN / 'histori'                                        # gambar per bingkai dari cerita yang sudah jadi: 1 berkas per cerita (Short ±1,3 GB, video panjang ±14 GB). Bos 27 Des 03.07: disimpan semua supaya revisi mudah, Bos hapus manual sesudah arsip. Program tidak pernah menghapusnya sendiri.
 def simpan_histori(sd, k, b, c):
     """Bos 25 Des 12.17: "frame by frame nya ada di laptop, jadi kalau ada yang salah tinggal render yang salah". Gagal menyimpan tidak menggagalkan ceritanya."""
     try:
-        HISTORI.mkdir(exist_ok=True); perlu = sum(p.stat().st_size for p in b.glob('f*.jpg')); lama_ = sorted(HISTORI.glob('*.tar'), key=lambda p: p.stat().st_mtime)
-        for p in lama_:
-            if p.stat().st_size > 4e9: p.unlink()
-        lama_ = [p for p in lama_ if p.exists()]
-        if perlu > 4e9: return
+        HISTORI.mkdir(exist_ok=True); perlu = sum(p.stat().st_size for p in b.glob('f*.jpg'))
         for p in HISTORI.glob('*.sebagian'): p.unlink()
-        while lama_ and (len(lama_) >= SIMPAN or shutil.disk_usage(AKAR).free < perlu + 6e9): lama_.pop(0).unlink()
-        if shutil.disk_usage(AKAR).free < perlu + 3e9: tulis_riwayat('Histori gambar tidak disimpan: ruang kosong di drive ini kurang.'); return
+        if shutil.disk_usage(AKAR).free < perlu + 3e9: tulis_riwayat('Histori gambar cerita ini tidak disimpan karena ruang kosong di drive D kurang. Videonya tetap jadi. Hapus isi MESIN\\histori dari cerita yang sudah diarsipkan.'); return
         print('   Menyimpan histori gambar ...'); t = HISTORI / f'{sd[:12]}.sebagian'
         with tarfile.open(t, 'w', bufsize=1 << 20) as z: [z.add(p, p.name) for p in sorted(b.glob('f*.jpg'))]; z.add(c / '_kerja/rencana.json', 'rencana.json')
         os.replace(t, HISTORI / f'{sd[:12]}.tar'); catat(sd, histori=k['bingkai'])
