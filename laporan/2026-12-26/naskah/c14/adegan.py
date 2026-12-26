@@ -28,10 +28,10 @@ def pel(u, T, p, M):
     tempel(im, S['pel'], dx=X0_ - 540, dy=Y0_ + 30 - 760, sx=.86, rot=.05 * (1 - q), cam=cam); orang_lengan(im, cam, 'om', (800, yo), .82, u, 'kiri', (hx, hy), siku=(None, None)); return cahaya(im, u, _siang(cam, (*layar(cam, 600, 1050), 900, .96, HANGAT)), biru=.94, jenuh=.70, terang=1.10)
 # 3. malam kedua di ruang tamu, malam ketiga di depan kamar
 def malam2(u, T, p, M):
-    cam, _ = bidik(u, T, (0, (1.12, 540, 1120), (1.26, 560, 1240)), batas=BR); im = ruang_tamu(cam, u); q = max(0, (u - p['jejak'] + .3) * 3.6); jejak(im, cam, MASUK, q); genang(im, cam, 268, 1372, .26 * eio(u / .6), .7); return cahaya(im, u, _malam(cam, (*layar(cam, 420, 1480), 760, .92 * lampu(u, 2), HANGAT)), biru=1.12, jenuh=.56, terang=1.20)
+    cam, _ = bidik(u, T, (0, (1.14, 540, 1130), (1.28, 560, 1330)), batas=BR); im = ruang_tamu(cam, u); q = max(0, (u - p['jejak'] + .3) * 3.6); jejak(im, cam, MASUK, q); genang(im, cam, 268, 1372, .26 * eio(u / .6), .7); return cahaya(im, u, _malam(cam, (*layar(cam, 420, 1480), 760, .92 * lampu(u, 2), HANGAT)), biru=1.12, jenuh=.56, terang=1.20)
 SAMPAI = [(560, 1880, .80, .06), (530, 1770, .70, -.05), (555, 1670, .61, .05), (532, 1585, .54, -.04), (545, 1510, .48, .03), (540, 1420, .44, 0), (540, 1420, .44, 0)]
 def depan_kamar(u, T, p, M):
-    h = p['henti']; cam, _ = bidik(u, T, (0, (1.16, 540, 1090), (1.40, 540, 1170)), batas=BR); im = pintu_kamar(cam, 0); jejak(im, cam, SAMPAI, max(0, (u - .15) * 5 / max(.6, h - .1)) if u < h + .1 else 5 + (u - h) * 6, tuju=-1); genang(im, cam, 540, 1392, .34 * eio((u - h - .2) / 1.2), .8)
+    h = p['henti']; cam, _ = bidik(u, T, (0, (1.16, 540, 1130), (1.38, 540, 1290)), batas=BR); im = pintu_kamar(cam, 0); jejak(im, cam, SAMPAI, max(0, (u - .15) * 5 / max(.6, h - .1)) if u < h + .1 else 5 + (u - h) * 6, tuju=-1); genang(im, cam, 540, 1392, .34 * eio((u - h - .2) / 1.2), .8)
     return cahaya(im, u, [(*layar(cam, 540, 1420), 760, .94 * lampu(u, 2), HANGAT), (*layar(cam, 540, 700), 620, .52, DINGIN)], biru=1.05, jenuh=.56, terang=1.18)
 # 4. "Permisi." -> menerkam
 def permisi(u, T, p, M):
@@ -74,7 +74,7 @@ def janji(u, T, p, M):
 def balas(u, T, p, M):
     b, t_ = p['lantai'], p['tutup']; cam, n = bidik(u, T, (0, *K1), (b - .10, *K2), batas=BR); y = _tl('ih', SP, KP); d = (u - t_) / .5
     im = teras(cam, u, False, None if d <= 0 else d, dalam=lambda q: inah(q, cam, 'ih', (XP, y), SP, u, handuk=True, kepala=dict(lirik=(-20, 12) if n == 0 else (campur(-16, 0, eio((u - b - .9) / .3)), 8), m=M.m('buyut'), sipit=.24, alis=.4, senyum=True, rot=-.03)))
-    _luar_pintu(im, cam, u, 'om', lirik=(24, -12), m=0, alis=1.4, sipit=.10, mulut='bp_murung'); hujan_teras(im, cam, u); return cahaya(im, u, [(*layar(cam, 752, 760), 560 * cam[0] ** .5, 1.0, FOTO), (*layar(cam, 280, 1000), 760 * cam[0] ** .5, .86, DINGIN), (*layar(cam, 900, 1300), 420, .30, HANGAT)], biru=.98, jenuh=.60, terang=1.16)
+    _luar_pintu(im, cam, u, 'om', lirik=(24, -12), m=0, alis=1.4, sipit=.10, mulut='bp_murung'); hujan_teras(im, cam, u); return cahaya(im, u, [(*layar(cam, 752, 760), 560 * cam[0] ** .5, .80 if n == 0 else .94, FOTO), (*layar(cam, 280, 1000), 760 * cam[0] ** .5, .86, DINGIN), (*layar(cam, 900, 1300), 420, .30, HANGAT)], biru=.98, jenuh=.60, terang=1.16)
 # 9. handuk Rara
 def masuk(u, T, p, M):
     cam, _ = bidik(u, T, (0, (1.18, 520, 1000), (1.26, 510, 1000)), batas=BR); im = ruang_tamu(cam, u, buka=1, kursi=False); inah(im, cam, 'ih', (330, _tl('ih', .82, 1500)), .82, u, kepala=dict(lirik=(20, 12), sipit=.36, alis=1.0, rot=.03)); genang(im, cam, 330, 1512, .46, .7); s = .94; x, y = 760, _tl('r', .94, 1640); q = eio((u + .1) / .5); hx, hy = campur(-60, -112, q), campur(214, 196, q)
@@ -91,11 +91,11 @@ def gagang(u, T, p, M):
 # 11. "Buka!" dari balik kaca jendela
 def buka(u, T, p, M):
     cam, _ = bidik(u, T, (0, (2.10, 810, 640), (2.26, 810, 636)), batas=BR); b = 10 * max(0, math.sin(u * 9)); s = .56
-    def luar(q): h = orang(q, cam, 'om', (728, 806), s, u, kaki=None, kiri=(-150, -20 + b), kanan=(214, -40 - b * .5), tkiri='buka', tkanan='buka', depan=('kiri', 'kanan'), kepala=dict(lirik=(10 * math.sin(u * 2.6), 6), m=M.m('tamu_pria'), alis=1.6, sipit=.05, rot=.02 * math.sin(u * 6), mulut='bp_murung'))
+    def luar(q): h = orang(q, cam, 'om', (800, 806), s, u, kaki=None, kiri=(-214, -24 + b), kanan=(214, -40 - b * .5), tkiri='buka', tkanan='buka', depan=('kiri', 'kanan'), kepala=dict(lirik=(10 * math.sin(u * 2.6), 6), m=M.m('tamu_pria'), alis=1.6, sipit=.05, rot=.02 * math.sin(u * 6), mulut='bp_murung'))
     im = ruang_tamu(cam, u, hujan_=1.1, luar=luar); return cahaya(im, u, [(*layar(cam, 810, 640), 620, 1.06, DINGIN), (*layar(cam, 810, 700), 420, .50 * lampu(u, 2), HANGAT), (160, 1500, 620, .42, HANGAT)], biru=.92, jenuh=.58, terang=1.20)
 # 13. Ratih: di teras itu masih ada yang menunggu
 def radio(u, T, p, M):
-    c = (1.0, 540, 960, 540, 960); isi = teras(c, u, False, 1.0, di_jendela=lambda q: inah(q, c, 'ih', (275, 806), .54, u, handuk=True, kaki=None, tts=False, kepala=dict(lirik=(6, 8), sipit=.12 + 1.2 * kedip(u, 1, 2.4)))); orang(isi, c, 'om', (580, _tl('om', .74, 1640)), .74, u, kiri=(26, 214), kanan=(-22, 246), depan=('kiri', 'kanan'), kepala=dict(lirik=(18, 4), m=0, alis=1.3, sipit=.3, rot=.04, mulut='bp_murung')); hujan_teras(isi, c, u); isi = cahaya(isi, u, [(275, 680, 420, 1.0, FOTO), (480, 1100, 640, .70, HANGAT), (760, 900, 640, .56, DINGIN)], biru=1.05, jenuh=.62, terang=1.22); KAM.clear(); return panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8), redup=.92 - .30 * eio((u - T + 2.25) / .55))
+    c = (1.0, 540, 960, 540, 960); isi = teras(c, u, False, 1.0, di_jendela=lambda q: inah(q, c, 'ih', (275, 806), .54, u, handuk=True, kaki=None, tts=False, kepala=dict(lirik=(6, 8), sipit=.12 + 1.2 * kedip(u, 1, 2.4)))); orang(isi, c, 'om', (580, _tl('om', .74, 1640)), .74, u, kiri=(26, 214), kanan=(-22, 246), depan=('kiri', 'kanan'), kepala=dict(lirik=(18, 4), m=0, alis=1.3, sipit=.3, rot=.04, mulut='bp_murung')); hujan_teras(isi, c, u); isi = cahaya(isi, u, [(275, 680, 420, .66, FOTO), (480, 1100, 640, .70, HANGAT), (760, 900, 640, .56, DINGIN)], biru=1.05, jenuh=.62, terang=1.22); KAM.clear(); return panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8), redup=.92 - .30 * eio((u - T + 2.25) / .55))
 ADEGAN = dict(awal=awal, lantai14=lantai14, tanya=tanya, salah=salah, pel=pel, malam2=malam2, depan_kamar=depan_kamar, permisi=permisi, kenal=kenal, gaji=gaji, sore=sore, lalu=lalu, tamu=tamu, janji=janji, masuk=masuk, handuk=handuk, pulang=pulang, gagang=gagang, buka=buka, balas=balas, radio=radio)
 def sampul():
     cam = (1.0, 540, 960, 540, 960); im = (ruang_tamu(jaga((1.5, 420, 900, 540, 960), BR), .9, buka=1, kursi=False) * .82).astype(np.uint8); inah(im, cam, 'ih', (540, 1430), 1.46, .9, kepala=dict(lirik=(0, 5), sipit=.10, alis=.7), kaki=None); return cahaya(im, .9, [(540, 1140, 720, .98, FOTO), (140, 420, 620, .52, HANGAT), (940, 1660, 620, .46, HANGAT)], biru=.90, jenuh=.66, terang=1.18)
