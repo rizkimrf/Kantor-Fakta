@@ -1,0 +1,392 @@
+{
+ "label_mulai": 2.9,
+ "label_akhir": 7.2,
+ "gaya_sub": "dna",
+ "gaya_visual": "kertas",
+ "hook_penuh": true,
+ "nama_tamu": {
+  "tamu_anak": "",
+  "tamu_tua": "",
+  "tamu_pria": "",
+  "kakek": "",
+  "buyut": "",
+  "abang": ""
+ },
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.42,
+ "maxrate": "8000k",
+ "fps": 60,
+ "mengalah": 0.12,
+ "dengung": -20,
+ "batas_lapis": -15.5,
+ "latar": {
+  "jangkrik": null,
+  "kodok": null,
+  "angin": -37,
+  "drone": null,
+  "derit": null
+ },
+ "batas_efek": -8.5,
+ "label": "Surabaya, 1996",
+ "seed": 111,
+ "nada": {
+  "ratih": -1.2,
+  "kakek": -0.4
+ },
+ "ayun": {
+  "ratih": 1.25,
+  "tamu_pria": 1.12,
+  "kakek": 1.25
+ },
+ "penutup": [
+  {
+   "adegan": "radio",
+   "lanjut": true,
+   "durasi": 1.7,
+   "jeda": 0.2,
+   "tegang": 0.2
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "awal",
+   "tegang": 0.2,
+   "jeda": 0,
+   "p": {},
+   "sub_akhir": [
+    4,
+    6,
+    10
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam",
+   "potong": [
+    {
+     "kata": 7,
+     "adegan": "tanya",
+     "p": {
+      "ada": "k:9"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "jalan",
+   "tegang": 0.15,
+   "jeda": 0.25,
+   "p": {
+    "jalan": "k:3",
+    "bukan": "k:5"
+   },
+   "sub_akhir": [
+    2,
+    4,
+    7
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "semua",
+   "tegang": 0.35,
+   "jeda": 0.32,
+   "p": {
+    "doa": "k:4",
+    "terus": "k:7"
+   },
+   "sub_akhir": [
+    3,
+    6,
+    10
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "dingin",
+   "tegang": 0.75,
+   "jeda": 0.45,
+   "p": {},
+   "sub_akhir": [
+    1
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "kenal",
+   "tegang": 0.2,
+   "jeda": 0.72,
+   "p": {
+    "yang": "k:6"
+   },
+   "sub_akhir": [
+    2,
+    5,
+    10
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "selokan",
+   "tegang": 0.4,
+   "jeda": 0.35,
+   "p": {
+    "tutup": "k:7"
+   },
+   "sub_akhir": [
+    3,
+    6,
+    9
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "kira",
+   "tegang": 0.2,
+   "jeda": 0.4,
+   "p": {
+    "hantu": "k:2"
+   },
+   "sub_akhir": [
+    1,
+    2
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "jaket",
+   "tegang": 0.1,
+   "jeda": 0.45,
+   "p": {
+    "dipakai": "k:4"
+   },
+   "sub_akhir": [
+    3,
+    5
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "selip",
+   "tegang": 0.4,
+   "jeda": 0.55,
+   "p": {
+    "selip": "k:4",
+    "depan": "k:6"
+   },
+   "sub_akhir": [
+    1,
+    4,
+    8
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam",
+   "sobek": 0.45
+  },
+  {
+   "adegan": "tolong",
+   "tegang": 0.5,
+   "jeda": 0.35,
+   "p": {
+    "ada": "k:1"
+   },
+   "sub_akhir": [
+    0,
+    5
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "balas",
+   "tegang": 0.6,
+   "jeda": 0.72,
+   "p": {
+    "jalan": "k:0",
+    "bukan": "k:2"
+   },
+   "sub_akhir": [
+    1,
+    4
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "radio",
+   "tegang": 0.2,
+   "jeda": 0.7,
+   "p": {},
+   "sub_akhir": [
+    4,
+    6,
+    9
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "napas",
+   "baris": 0,
+   "kata": "awal",
+   "geser": 0.02,
+   "g": 0.5,
+   "pan": 0
+  },
+  {
+   "jenis": "dawai",
+   "baris": 0,
+   "kata": "awal",
+   "geser": 0.15,
+   "g": 0.55,
+   "dur": 2.6,
+   "naik": 0.7,
+   "benih": 111
+  },
+  {
+   "jenis": "detak",
+   "baris": 2,
+   "kata": 7,
+   "geser": 0,
+   "g": 0.32,
+   "n": 4,
+   "jarak": 0.34,
+   "serang": 0.03
+  },
+  {
+   "jenis": "jeda",
+   "baris": 3,
+   "kata": "awal",
+   "geser": -0.42,
+   "dur": 0.4,
+   "sisa": 0.35
+  },
+  {
+   "jenis": "terkam",
+   "baris": 4,
+   "kata": "awal",
+   "geser": -0.62,
+   "g": 0.95,
+   "dur": 0.9,
+   "puncak": 2
+  },
+  {
+   "jenis": "dawai",
+   "baris": 5,
+   "kata": 1,
+   "geser": 0,
+   "g": 0.65,
+   "dur": 2.6,
+   "naik": 0.82,
+   "benih": 115
+  },
+  {
+   "jenis": "tik",
+   "baris": 5,
+   "kata": "akhir",
+   "geser": 0.05,
+   "g": 0.6
+  },
+  {
+   "jenis": "kotakmusik",
+   "baris": 7,
+   "kata": "awal",
+   "geser": 0.1,
+   "g": 0.4,
+   "sampai": {
+    "baris": 7,
+    "kata": 5,
+    "geser": 0.4
+   },
+   "pudar": 0.8
+  },
+  {
+   "jenis": "sobek",
+   "baris": 8,
+   "kata": 4,
+   "geser": 0.05,
+   "g": 0.45,
+   "dur": 0.7
+  },
+  {
+   "jenis": "dentum",
+   "baris": 8,
+   "kata": 6,
+   "geser": 0,
+   "g": 0.5,
+   "lihat": 0,
+   "puncak": 1
+  },
+  {
+   "jenis": "napas",
+   "baris": 9,
+   "kata": "awal",
+   "geser": -0.35,
+   "g": 0.45,
+   "pan": 0.2
+  },
+  {
+   "jenis": "dawai",
+   "baris": 9,
+   "kata": 1,
+   "geser": 0,
+   "g": 0.65,
+   "dur": 2.0,
+   "naik": 0.86,
+   "benih": 117
+  },
+  {
+   "jenis": "jeda",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.62,
+   "dur": 0.58,
+   "sisa": 0.25
+  },
+  {
+   "jenis": "dentum",
+   "baris": 10,
+   "kata": 2,
+   "geser": 0.05,
+   "g": 0.4,
+   "lihat": 0,
+   "puncak": 1
+  },
+  {
+   "jenis": "napas",
+   "baris": 11,
+   "kata": "awal",
+   "geser": -0.7,
+   "g": 0.4,
+   "pan": -0.3
+  },
+  {
+   "jenis": "dentum",
+   "baris": 11,
+   "kata": "akhir",
+   "geser": 0.9,
+   "g": 0.16,
+   "lihat": 0
+  }
+ ]
+}

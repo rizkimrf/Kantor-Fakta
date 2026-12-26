@@ -1,0 +1,430 @@
+{
+ "label_mulai": 2.9,
+ "label_akhir": 7.2,
+ "gaya_sub": "dna",
+ "gaya_visual": "kertas",
+ "hook_penuh": true,
+ "nama_tamu": {
+  "tamu_anak": "",
+  "tamu_tua": "",
+  "tamu_pria": "",
+  "kakek": "",
+  "buyut": "",
+  "abang": ""
+ },
+ "cepat": 1.0,
+ "jeda": 0.3,
+ "jeda_napas_maks": 0.42,
+ "maxrate": "8000k",
+ "fps": 60,
+ "mengalah": 0.12,
+ "dengung": -20,
+ "batas_lapis": -15.5,
+ "latar": {
+  "jangkrik": null,
+  "kodok": null,
+  "angin": -37,
+  "drone": null,
+  "derit": null
+ },
+ "batas_efek": -8.5,
+ "label": "Solo, 1995",
+ "seed": 121,
+ "nada": {
+  "ratih": -1.2,
+  "buyut": -0.4
+ },
+ "ayun": {
+  "buyut": 1.15
+ },
+ "penutup": [
+  {
+   "adegan": "radio",
+   "lanjut": true,
+   "durasi": 1.7,
+   "jeda": 0.2,
+   "tegang": 0.2
+  }
+ ],
+ "baris": [
+  {
+   "adegan": "awal",
+   "tegang": 0.2,
+   "jeda": 0,
+   "p": {},
+   "sub_akhir": [
+    2,
+    5,
+    10
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam",
+   "potong": [
+    {
+     "kata": 6,
+     "adegan": "tanya",
+     "p": {
+      "dua": "k:9"
+     }
+    }
+   ]
+  },
+  {
+   "adegan": "salah",
+   "tegang": 0.1,
+   "jeda": 0.25,
+   "p": {
+    "sudah": "k:3"
+   },
+   "sub_akhir": [
+    2,
+    4
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "naik",
+   "tegang": 0.45,
+   "jeda": 0.35,
+   "p": {
+    "sebelas": "k:4",
+    "duabelas": "k:5",
+    "ketiga": "k:8",
+    "empuk": "k:10"
+   },
+   "sub_akhir": [
+    3,
+    4,
+    6,
+    9,
+    10
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "aduh",
+   "tegang": 0.75,
+   "jeda": 0.45,
+   "p": {
+    "aduh": "k:0"
+   },
+   "sub_akhir": [
+    0
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "kenal",
+   "tegang": 0.15,
+   "jeda": 0.72,
+   "p": {
+    "kok": "k:2"
+   },
+   "sub_akhir": [
+    1,
+    5
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "jatuh",
+   "tegang": 0.3,
+   "jeda": 0.3,
+   "p": {
+    "anak": "k:3",
+    "goyang": "k:5"
+   },
+   "sub_akhir": [
+    2,
+    5
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "sebulan",
+   "tegang": 0.1,
+   "jeda": 0.42,
+   "p": {
+    "mbah": "k:2",
+    "tangga": "k:5"
+   },
+   "sub_akhir": [
+    1,
+    4,
+    7
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam",
+   "sobek": 0.45
+  },
+  {
+   "adegan": "janji",
+   "tegang": 0.1,
+   "jeda": 0.25,
+   "p": {
+    "paku": "k:3"
+   },
+   "sub_akhir": [
+    2,
+    5
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "lompat",
+   "tegang": 0.1,
+   "jeda": 0.55,
+   "p": {
+    "lompat": "k:2",
+    "biar": "k:4"
+   },
+   "sub_akhir": [
+    3,
+    6
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam",
+   "sobek": 0.45
+  },
+  {
+   "adegan": "kejepit",
+   "tegang": 0.4,
+   "jeda": 0.5,
+   "p": {
+    "kejepit": "k:5"
+   },
+   "sub_akhir": [
+    2,
+    5,
+    10
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "tolong",
+   "tegang": 0.5,
+   "jeda": 0.3,
+   "p": {
+    "panggil": "k:1"
+   },
+   "sub_akhir": [
+    0,
+    2
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "balas",
+   "tegang": 0.6,
+   "jeda": 0.72,
+   "p": {
+    "paku": "k:3"
+   },
+   "sub_akhir": [
+    2,
+    5
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  },
+  {
+   "adegan": "radio",
+   "tegang": 0.2,
+   "jeda": 0.7,
+   "p": {},
+   "sub_akhir": [
+    1,
+    4,
+    6
+   ],
+   "sub_y": 1400,
+   "tr": 0,
+   "gerak": "diam"
+  }
+ ],
+ "sfx": [
+  {
+   "jenis": "derit",
+   "baris": 0,
+   "kata": "awal",
+   "geser": 0.05,
+   "g": 0.5
+  },
+  {
+   "jenis": "dawai",
+   "baris": 0,
+   "kata": "awal",
+   "geser": 0.15,
+   "g": 0.55,
+   "dur": 2.4,
+   "naik": 0.7,
+   "benih": 121
+  },
+  {
+   "jenis": "detak",
+   "baris": 2,
+   "kata": 4,
+   "geser": 0,
+   "g": 0.32,
+   "n": 1,
+   "jarak": 0.6,
+   "serang": 0.03
+  },
+  {
+   "jenis": "detak",
+   "baris": 2,
+   "kata": 5,
+   "geser": 0,
+   "g": 0.32,
+   "n": 1,
+   "jarak": 0.6,
+   "serang": 0.03
+  },
+  {
+   "jenis": "dawai",
+   "baris": 2,
+   "kata": 7,
+   "geser": 0,
+   "g": 0.7,
+   "dur": 2.4,
+   "naik": 0.85,
+   "benih": 123
+  },
+  {
+   "jenis": "derit",
+   "baris": 2,
+   "kata": "akhir",
+   "geser": 0.05,
+   "g": 0.6
+  },
+  {
+   "jenis": "jeda",
+   "baris": 3,
+   "kata": "awal",
+   "geser": -0.42,
+   "dur": 0.4,
+   "sisa": 0.35
+  },
+  {
+   "jenis": "terkam",
+   "baris": 4,
+   "kata": "awal",
+   "geser": -0.62,
+   "g": 0.95,
+   "dur": 0.9,
+   "puncak": 2
+  },
+  {
+   "jenis": "derit",
+   "baris": 5,
+   "kata": 4,
+   "geser": 0,
+   "g": 0.5
+  },
+  {
+   "jenis": "kotakmusik",
+   "baris": 6,
+   "kata": "awal",
+   "geser": 0.2,
+   "g": 0.42,
+   "sampai": {
+    "baris": 7,
+    "kata": 3,
+    "geser": 0
+   },
+   "pudar": 1.0
+  },
+  {
+   "jenis": "tik",
+   "baris": 7,
+   "kata": "akhir",
+   "geser": 0.05,
+   "g": 0.7
+  },
+  {
+   "jenis": "dentum",
+   "baris": 9,
+   "kata": 5,
+   "geser": 0.05,
+   "g": 0.5,
+   "lihat": 0,
+   "puncak": 1
+  },
+  {
+   "jenis": "derit",
+   "baris": 9,
+   "kata": "akhir",
+   "geser": 0.02,
+   "g": 0.5
+  },
+  {
+   "jenis": "napas",
+   "baris": 10,
+   "kata": "awal",
+   "geser": -0.35,
+   "g": 0.45,
+   "pan": 0.2
+  },
+  {
+   "jenis": "dawai",
+   "baris": 10,
+   "kata": 1,
+   "geser": -0.2,
+   "g": 0.65,
+   "dur": 2.2,
+   "naik": 0.86,
+   "benih": 127
+  },
+  {
+   "jenis": "jeda",
+   "baris": 11,
+   "kata": "awal",
+   "geser": -0.62,
+   "dur": 0.58,
+   "sisa": 0.25
+  },
+  {
+   "jenis": "dentum",
+   "baris": 11,
+   "kata": 3,
+   "geser": 0.05,
+   "g": 0.4,
+   "lihat": 0,
+   "puncak": 1
+  },
+  {
+   "jenis": "tik",
+   "baris": 11,
+   "kata": "akhir",
+   "geser": 0.06,
+   "g": 0.7
+  },
+  {
+   "jenis": "derit",
+   "baris": 12,
+   "kata": "akhir",
+   "geser": 0.8,
+   "g": 0.4
+  }
+ ]
+}

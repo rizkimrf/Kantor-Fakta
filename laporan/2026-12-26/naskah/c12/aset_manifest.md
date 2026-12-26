@@ -1,0 +1,2 @@
+# Manifes aset — Cerita 12 "Besok Aja" (gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, set baru `tangga.py`, `adegan.py`); Rara dan Bapak = pemeran tetap; Mbah Sum, tangga, dan kaleng paku dirancang sendiri. Motif kawung dan parang digambar dari bentuk dasar, bukan salinan kain siapa pun. Semua efek bunyi dan musik latar: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 26 Des 2026. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.

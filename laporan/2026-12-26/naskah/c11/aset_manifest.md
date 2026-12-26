@@ -1,0 +1,2 @@
+# Manifes aset — Cerita 11 "Bukan Urusan Kita" (gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, set baru `nangka.py`, `adegan.py`); Rara, Bapak, dan orang lewat = pemeran tetap; Kakek es lilin, pohon nangka, selokan, termos, dan motor dirancang sendiri, tanpa merek. Motif kawung, lurik, parang digambar dari bentuk dasar. Semua efek bunyi dan musik latar: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 26 Des 2026. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.
