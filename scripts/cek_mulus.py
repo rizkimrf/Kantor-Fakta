@@ -74,7 +74,7 @@ for k in range(2, len(d) - 2):
         masalah.append(f"gerak tersendat (frame dobel) di {k / fps:.2f} dtk")
 # gerak berbalik arah tiba-tiba (mis. membesar lalu mengecil = efek pantul) terdeteksi sebagai dua lonjakan beruntun
 for k in range(3, len(d) - 3):
-    if d[k] > 2 and d[k - 1] > 2 and d[k] > 1.8 * d[k - 1] and d[k - 2] > 1.8 * d[k - 1]:
+    if d[k] > 2 and d[k - 1] > 2 and d[k] > 1.8 * d[k - 1] and d[k - 2] > 1.8 * d[k - 1] and max(d[k - 2], d[k]) < 20:   # 27 Des: di atas 20 = potongan adegan, bukan gerak (Cerita 13 detik 47,33: potongan lalu kamera mundur makin cepat)
         masalah.append(f"gerak patah/berbalik arah di {k / fps:.2f} dtk")
 # --- 28 Nov (Bos: "smooth, tidak nyendat, betah ditonton")
 # a) kecepatan frame harus tetap 30 fps tanpa frame hilang

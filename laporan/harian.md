@@ -737,3 +737,6 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 ## Keputusan Bos 27 Des 03.09 (chat)
 - Cerita 13 dan 14: rekam (izin di `laporan/2026-12-27/SIAP-REKAM.md`) lalu pra-konten sampai paket siap. Bos merender siang ini, jadi harus selesai sebelum 11.00 WITA. Cerita 15 dan 16 menunggu izin.
 - Histori laptop disimpan semua, Bos yang menghapus manual sesudah arsip (03.07).
+
+## Cerita 13 dan 14 dibungkus (Ken, 27 Des 05.40)
+- Diuji di tiruan laptop: keduanya masuk HASIL, semua lulus. Uji menemukan penolakan keliru di Cerita 13 detik 47,33 (potongan adegan lalu kamera mundur dikira "gerak patah"); `cek_mulus.py` diperbaiki. "LIHAT DULU" Cerita 14 (12,77 / 15,87 / 46,53) sudah dilihat: jejak kaki muncul dan mulut berganti, disengaja.
