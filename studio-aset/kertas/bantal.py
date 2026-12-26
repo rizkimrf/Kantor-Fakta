@@ -6,6 +6,7 @@ from nanti import _abu, _NN
 from tangga import _lukis
 from gim import weker
 from benda import _papan_dinding
+from tokoh import _sandal
 FOTO = (.96, .92, .86)
 KAKI = 1500                                                     # telapak kaki orang di kamar Nenek
 DUDUK = 1130                                                    # permukaan kasur tempat duduk
@@ -86,7 +87,7 @@ def _kamar_nenek():
     K.lapis(kotak(700, 800, 420, 24), kertas('#6b4a32', .08, .15), by=14, bl=15, tepi=.45); [K.lapis(poli((a, 822), (a + 20, 822), (a + 14, 884)), kertas('#4b3322', .07), by=5, bl=6) for a in (740, 990)]
     K.lapis(kotak(912, 706, 86, 94, 12), kertas('#4f7a54', .06, .05), by=9, bl=10, tepi=.5); K.lapis(kotak(906, 688, 98, 30, 7), kertas('#b9a25c', .06, .06), by=4, bl=5); K.lapis(kotak(918, 734, 74, 40, 3), kertas('#e6dcc0', .05), by=2, bl=3, ba=.5); K.datar(tulis('BALSEM', 955, 754, 19), kertas('#2b2019'), kasar=.2)
     o['kn_latar'] = opak(K); lg = P(('M', x, y), ('L', x + w, y), ('L', x + w, y + h), ('L', x, y + h), ('Z',))
-    K = Sprite(); K.lapis(lg, kertas('#28384c', .05), ba=0, tepi=0, dalam=.2); K.lapis(E(x + 236, y + 96, 44, 44), kertas('#e3dabb', .05), by=0, ba=0, tepi=.2, dalam=.1); r = np.random.default_rng(6); K.datar(banyak(*[E(x + r.uniform(12, w - 12), y + r.uniform(12, h * .55), q, q) for q in r.uniform(1.6, 3.6, 26)]), kertas('#dfe0d0'), kasar=.2, alpha=.85); K.lapis(poli((x, y + 318), (x + 90, y + 286), (x + 200, y + 324), (x + w, y + 296), (x + w, y + h), (x, y + h)), kertas('#172029', .06), by=4, bl=7, ba=.4); o['kn_malam'] = K.jadi((540, 960))
+    K = Sprite(); K.lapis(lg, kertas('#28384c', .05), ba=0, tepi=0, dalam=.2); K.lapis(E(x + 58, y + 78, 38, 38), kertas('#e3dabb', .05), by=0, ba=0, tepi=.2, dalam=.1); r = np.random.default_rng(6); K.datar(banyak(*[E(x + r.uniform(12, w - 12), y + r.uniform(12, h * .55), q, q) for q in r.uniform(1.6, 3.6, 26)]), kertas('#dfe0d0'), kasar=.2, alpha=.85); K.lapis(poli((x, y + 318), (x + 90, y + 286), (x + 200, y + 324), (x + w, y + 296), (x + w, y + h), (x, y + h)), kertas('#172029', .06), by=4, bl=7, ba=.4); o['kn_malam'] = K.jadi((540, 960))
     K = Sprite(); K.lapis(lg, kertas('#d9dcc6', .05), ba=0, tepi=0, dalam=.15); K.lapis(poli((x, y + 318), (x + 90, y + 286), (x + 200, y + 324), (x + w, y + 296), (x + w, y + h), (x, y + h)), kertas('#93a184', .07), by=4, bl=7, ba=.3); o['kn_pagi'] = K.jadi((540, 960))
     K = Sprite(); K.lapis(banyak(G(5, (x - 4, y + 176), (x + 110, y + 196, x + 220, y + 196, x + w + 4, y + 172))), kertas('#b9b19c'), by=3, bl=4, ba=.4); K.lapis(P(('M', x + 86, y + 186), ('C', x + 130, y + 192, x + 200, y + 192, x + 244, y + 184), ('C', x + 256, y + 230, x + 254, y + 270, x + 246, y + 304), ('C', x + 200, y + 316, x + 130, y + 316, x + 84, y + 306), ('C', x + 74, y + 270, x + 74, y + 230, x + 86, y + 186), ('Z',)), pola(kawung(34), '#cfc7b0', '#a9a38c'), by=8, bl=9, tepi=.4); K.datar(E(x + 165, y + 250, 46, 38), kertas('#55504a'), kasar=2, alpha=.45); K.lapis(banyak(*[kotak(x + a, y + 172, 10, 34, 3) for a in (102, 218)]), kertas('#8a5a34', .06), by=3, bl=3); o['kn_jemur'] = K.jadi((540, 960))
     K = Sprite(); g = lambda d, e: (lambda c: (c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD), c.rectangle(x - d, y - d, w + 2 * d, h + 2 * d), c.rectangle(x + e, y + e, w - 2 * e, h - 2 * e), c.fill())); K.lapis(g(32, -2), kertas('#59402c', .08, .14), by=12, bl=14, ba=.65); K.lapis(kotak(x + w / 2 - 8, y, 16, h), kertas('#59402c', .08, .1), by=5, bl=6, ba=.5); K.lapis(poli((x - 48, y + h + 22), (x + w + 48, y + h + 18), (x + w + 54, y + h + 54), (x - 54, y + h + 58)), kertas('#6a4d35', .08, .14), by=12, bl=13); o['kn_kusen'] = K.jadi((540, 960))
@@ -111,9 +112,19 @@ def kamar_nenek(cam, t, pagi=False, foto=True, jemur=False, bantal_=True, air_=0
     koin_ and koin(im, cam, (800, 772), .46); tempel(im, S['kn_dipan'], cam=cam); bantal_ and bantal(im, cam, (92, 1072), .34, .9 if air_ > 0 else 0, -.06, True); kucur(im, cam, air_); return im
 def nenek_duduk(im, cam, x, s, t, hantu=False, **k):
     f = nenek_b if hantu else (lambda im, cam, xy, s, t, **q: orang(im, cam, 'n', xy, s, t, **q)); return f(im, cam, (x, DUDUK - 430 * s), s, t, kaki='duduk', **k)
-def bapak_dipan(im, cam, x, s, t, **k): return bapak_duduk(im, cam, (x, DUDUK - 446 * s), s, t, **k)
-def bapak_baring(im, cam, t, m=0.0):
+@sprite('kn_bp_duduk')
+def _bp_duduk13():
+    """celana Bapak saat duduk di tepi dipan: paha maju dan membuka melewati tepi baju, lipatan lutut, betis pendek menggantung"""
+    K = Sprite(); h = UK['bp']['hip']; _sandal(K, (-104, 104), h + 372, UK['bp']['kulit'])
+    for s in (-1, 1): K.lapis(P(('M', X(s * 112 - 50), Y(h + 90)), ('L', X(s * 112 + 50), Y(h + 90)), ('L', X(s * 104 + 40), Y(h + 358)), ('L', X(s * 104 - 40), Y(h + 358)), ('Z',)), kertas('#242b31', .08, .05), by=9, bl=10, dalam=.3)
+    for s in (-1, 1):
+        V = lambda v: X(s * v); K.lapis(P(('M', V(2), Y(h - 40)), ('L', V(134), Y(h - 40)), ('C', V(176), Y(h - 6), V(206), Y(h + 50), V(198), Y(h + 104)), ('C', V(190), Y(h + 156), V(60), Y(h + 162), V(36), Y(h + 118)), ('C', V(20), Y(h + 84), V(6), Y(h + 40), V(2), Y(h - 40)), ('Z',)), kertas('#38434b', .08, .05), by=18, bl=18, ba=.85, tepi=.4, dalam=.24)
+        K.datar(banyak(G(5, (V(60), Y(h + 118)), (V(100), Y(h + 134), V(150), Y(h + 132), V(180), Y(h + 108))), G(4, (V(120), Y(h + 10)), (V(140), Y(h + 40), V(146), Y(h + 60), V(142), Y(h + 84)))), kertas('#161b1f'), alpha=.55)
+    return dict(kn_bp_duduk=K.jadi((NX, NY + h)))
+def bapak_dipan(im, cam, x, s, t, **k):
+    h = UK['bp']['hip'] * s; tempel(im, S['kn_bp_duduk'], dx=x - NX, dy=DUDUK - NY - UK['bp']['hip'], sx=s, cam=cam); return orang(im, cam, 'bp', (x, DUDUK - h), s, t, kaki=None, **k)
+def bapak_baring(im, cam, t, m=0.0, air_=0.0):
     """Bapak berbaring di dipan: kepala di bantal, badan di bawah selimut, satu tangan jatuh ke luar"""
-    g = .5 + .5 * math.sin(t * 5.2); pria(im, cam, 'bp', (222, 1048), .34, t, badan=False, rot=-math.pi / 2 + .02 * g, lirik=(8, -4), m=m, alis=1.3, sipit=.3, mulut='bp_murung'); tempel(im, S['kn_gunduk'], sy=1 + .05 * g, cam=cam)
-def tangan_jatuh(im, cam, t): TG.tangan(im, cam, 'tp', (398 + 2 * math.sin(t * 1.6), 1168), .36, math.pi + .05 * math.sin(t * 1.6), .5, [.2, .24, .3, .36, .3], t, gerak=.6, potong=1330)
+    g = .5 + .5 * math.sin(t * 5.2); pria(im, cam, 'bp', (222, 1048), .34, t, badan=False, rot=-math.pi / 2 + .02 * g, lirik=(8, -4), m=m, alis=1.3, sipit=.3, mulut='bp_murung'); air_ and kucur(im, cam, air_); tangan_jatuh(im, cam, t); tempel(im, S['kn_gunduk'], sy=1 + .05 * g, cam=cam)
+def tangan_jatuh(im, cam, t): TG.tangan(im, cam, 'tp', (420 + 2 * math.sin(t * 1.6), 1150), .25, math.pi + .05 * math.sin(t * 1.6), .5, [.2, .24, .3, .36, .3], t, gerak=.6, potong=1420)
 with basah(): pass                                              # dibuat saat dimuat, supaya cek_gerak.py (yang mengganti tempel) tidak gagal membuatnya
