@@ -51,6 +51,8 @@ Subscriber YouTube 130 (+13) · TikTok 794 (+1) · Facebook 103 (+23) · Instagr
 
 ---
 
+**Rekaman 27 Des malam (22.48 WITA):** suara Cerita 15 & 16 SELESAI, masing-masing satu kali (izin Bos 22.43; 534 kredit, batas 700; saldo terpakai 15.312/31.322). Durasi suara 45,7 dan 44,7 detik; semua kata punya cap waktu, tidak ada jeda kosong panjang. Belum didengar telinga manusia. Ada di `laporan/2026-12-26/naskah/c15/audio` & `c16/audio`. Jangan direkam lagi. Berikutnya: pra-konten oleh Ken di chat; Cerita 17-20 belum punya izin rekam.
+
 > **HASIL 09.47 (27 Des, 09.57 WITA): tidak ada pra-konten baru, 0 kredit.** Cerita 10-14 sudah berpaket; Cerita 15 dan 16 belum punya izin rekam (tidak ada SIAP-REKAM yang terbuka).
 > Naskah baru: C17 Udah Makan Kok · C18 Titip Dulu Ya · C19 Sudah Tua, Wajar · C20 Bukan Aku (`laporan/2026-12-27/naskah/c17`-`c20`; `cek_kertas.py` 12/12, keaslian bersih, M4/M5/M7c lulus). Kartunya `menunggu`. Butir monetisasi lain baru bisa diperiksa sesudah pra-konten; Dimas belum memeriksa keempatnya.
 > C17 dekat dengan C08 (orang tua diabaikan: haus, lapar); dijarakkan 4 hari, balasannya berbeda.

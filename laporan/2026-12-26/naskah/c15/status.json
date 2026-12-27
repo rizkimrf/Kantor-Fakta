@@ -1,10 +1,11 @@
 {
-  "playlist": "satu-kasus",
-  "tahap": "disetujui",
-  "masalah": null,
-  "riwayat": [
-    "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
-    "26 Des 17.53 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum direkam: menunggu izin rekam Bos di chat."
-  ],
-  "dikerjakan": "Kiki (rekam suara) 27 Des 22.50 WITA"
+ "playlist": "satu-kasus",
+ "tahap": "suara",
+ "masalah": null,
+ "riwayat": [
+  "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
+  "26 Des 17.53 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum direkam: menunggu izin rekam Bos di chat.",
+  "27 Des 22.48 WITA: suara direkam sekali (izin Bos 27 Des 22.43). Berikutnya: pra_konten."
+ ],
+ "dikerjakan": null
 }
