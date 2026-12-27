@@ -1,3 +1,10 @@
+> **HASIL 09.47 (27 Des, 09.57 WITA): tidak ada pra-konten baru, 0 kredit.** Cerita 10-14 sudah berpaket; Cerita 15 dan 16 belum punya izin rekam (tidak ada SIAP-REKAM yang terbuka).
+> Naskah baru: C17 Udah Makan Kok · C18 Titip Dulu Ya · C19 Sudah Tua, Wajar · C20 Bukan Aku (`laporan/2026-12-27/naskah/c17`-`c20`; `cek_kertas.py` 12/12, keaslian bersih, M4/M5/M7c lulus). Kartunya `menunggu`. Butir monetisasi lain baru bisa diperiksa sesudah pra-konten; Dimas belum memeriksa keempatnya.
+> C17 dekat dengan C08 (orang tua diabaikan: haus, lapar); dijarakkan 4 hari, balasannya berbeda.
+> Teks unggahan C15 dan C16 lengkap. Sampul C10, C13, C14, dan Tujuh Piring dipasang di Kalender. C08 (YouTube cnl07c0j96o) dan C09 (KvAokMHig-s) dicatat tayang.
+> Jadwal usulan: C17 Rab 30 Des 21.00 · C18 Kam 31 Des 19.30 · C19 Jum 1 Jan 19.30 · C20 Jum 1 Jan 21.00. Min 27 Des 19.30 tetap tanpa Shorts.
+> **Mendesak:** suara C15 harus direkam paling lambat 28 Des pagi supaya slot Sel 29 Des 21.00 terisi. Tujuh Piring belum terlihat di YouTube pada 09.56 (jadwal 09.00).
+
 > **HASIL jalan tambahan (27 Des dini hari WITA): Cerita 13 dan 14 siap dibungkus.** Dimas PASS untuk keduanya (C13 putaran 2, sidik `b0eecac4eb5f`; C14 putaran 3, sidik `393a7cd9ecb3`). Lima baris `pra_konten.py` LULUS dan `cek_gerak.py` bersih. 537 kredit dari batas 700. Durasi 53,2 dan 53,1 detik (batas 54).
 > Untuk Ken di chat: `git pull`, bila `_kerja/` belum ada jalankan `python scripts/pra_konten.py` untuk kedua folder, lalu `python alat/laptop/bungkus_cerita.py x.zip "Cerita 13 - Cuma Masuk Angin=laporan/2026-12-26/naskah/c13" "Cerita 14 - Tunggu di Luar=laporan/2026-12-26/naskah/c14"`. Sidik harus sama; kalau beda, jangan dibungkus. Set baru: `studio-aset/kertas/bantal.py` dan `teras.py`. Zip belum dibuat di sesi ini.
 > Jadwal: C13 Sen 28 Des 21.00, C14 Sel 29 Des 19.30. Laptop mungkin menandai gerakan menerkam "LIHAT DULU" (C13 detik 16,1-16,6; C14 detik 16,4-16,9): itu disengaja.
