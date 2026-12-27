@@ -46,6 +46,127 @@
   "emosi": "penasaran, lalu marah ke Paman, lalu merinding",
   "dikirim_ke": "kakak atau adik yang menjaga orang tua di rumah",
   "nomor": 17,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kejadian_pertama": "Sendok di dapur mengetuk piring sendiri, dapurnya kosong"
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.1
+   ],
+   "narasi": "Paman, sendok di dapur kok bunyi terus? Padahal dapurnya kosong.",
+   "visual": "Mbah hitam-putih berpupil sendok di depan piring kosong; sendok mengetuk piring sendiri; Rara mengadu ke Paman di ruang depan",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    5.1,
+    7.8
+   ],
+   "narasi": "Cicak itu, Ra. Tidur sana.",
+   "visual": "Paman tidak percaya dan menyuruh Rara tidur",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    7.8,
+    15.0
+   ],
+   "narasi": "Rara mengintip. Sendoknya mengetuk piring kosong. Ting. Ting. Makin cepat.",
+   "visual": "Rara mengintip dari balik tirai; sendok mengetuk makin cepat, lalu tangan pucat yang memegangnya terlihat",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.0,
+    17.0
+   ],
+   "narasi": "Lapar.",
+   "visual": "Mbah berpupil sendok berbisik, lalu wajahnya memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    17.0,
+    20.3
+   ],
+   "narasi": "Mbah? Kok piringnya nggak ada nasinya?",
+   "visual": "Rara mengenali Mbah yang duduk di meja makan dengan piring kosong",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    20.3,
+    23.5
+   ],
+   "narasi": "Belum dikasih, Nduk. Dari kemarin.",
+   "visual": "Mbah bercerita, lalu piring kosongnya terlihat dekat",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    23.5,
+    29.1
+   ],
+   "narasi": "Dulu, tiap Ibu nelepon nanyain Mbah, yang jawab selalu Paman.",
+   "visual": "dulu: telepon dinding berdering, Paman yang mengangkat, Mbah mengulurkan tangan dari meja",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.1,
+    32.4
+   ],
+   "narasi": "Udah makan kok, Mbak. Tadi malah nambah.",
+   "visual": "Paman berdiri di telepon, Mbah duduk di meja dengan piring kosong",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    32.4,
+    36.2
+   ],
+   "narasi": "Mbah, ini nasi Rara. Masih hangat.",
+   "visual": "Rara menaruh sepiring nasi hangat untuk Mbah; Mbah tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    36.2,
+    40.6
+   ],
+   "narasi": "Besoknya, tiap suapan Paman hilang sebelum sampai mulut.",
+   "visual": "nasi di sendok Paman hilang sebelum masuk mulut",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.6,
+    43.9
+   ],
+   "narasi": "Mbak, saya lapar! Tolong!",
+   "visual": "Paman memanggil dari meja dengan piring kosong; Mbah sudah memegang gagang telepon",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.9,
+    47.8
+   ],
+   "narasi": "Udah makan kok, Nak. Tadi malah nambah.",
+   "visual": "susunan yang sama: Mbah berdiri di telepon, Paman duduk di meja dengan piring kosong",
+   "pembicara": "kakek",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.8,
+    53.3
+   ],
+   "narasi": "Hari ini, siapa yang belum kamu tanya sudah makan?",
+   "visual": "panggung radio: Mbah mengetuk piring kosong, tirai menutup",
+   "pembicara": "ratih"
+  }
+ ]
 }

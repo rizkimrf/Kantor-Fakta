@@ -1,6 +1,51 @@
 {
+ "label_ai": true,
+ "label_konten_ai": true,
+ "catatan": "unggah manual",
+ "untuk_anak": false,
+ "kategori": "Entertainment",
  "jadwal": "2026-12-30 21:00 WITA",
  "youtube": {
-  "judul": "Sendok di dapur bunyi terus, padahal dapurnya kosong"
+  "judul": "Sendok di dapur bunyi terus, padahal dapurnya kosong",
+  "deskripsi": "Sendok di dapur bunyi terus. Paman bilang cicak. Rara mengintip, dan piringnya kosong.\nPurwokerto, 1996.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #purwokerto",
+  "playlist": "Rara & Nenek",
+  "tag": [
+   "animasi horor",
+   "animasi horor indonesia",
+   "cerita horor",
+   "cerita horor animasi",
+   "cerita seram",
+   "horor indonesia",
+   "cerita horor purwokerto"
+  ],
+  "komentar_tersemat": "Tadi sore Nek Ijah menaruh satu piring lagi di meja warung. Katanya buat yang belum ditanya. — Ratih, 101,3"
+ },
+ "tiktok": {
+  "caption": "Kalau dengar sendok mengetuk piring malam ini, tengok dulu piringnya. Ada isinya atau tidak.\nPadahal dapurnya kosong. Purwokerto, 1996.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #purwokerto"
+ },
+ "instagram": {
+  "caption": "Kalau dengar sendok mengetuk piring malam ini, tengok dulu piringnya. Ada isinya atau tidak.\nPadahal dapurnya kosong. Purwokerto, 1996.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #purwokerto"
+ },
+ "facebook": {
+  "caption": "Kalau dengar sendok mengetuk piring malam ini, tengok dulu piringnya. Ada isinya atau tidak.\nPadahal dapurnya kosong. Purwokerto, 1996.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #purwokerto"
+ },
+ "pendukung": {
+  "threads": "\"Paman, sendok di dapur kok bunyi terus?\"\n\n\"Cicak itu, Ra. Tidur sana.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Orang di rumah yang belum kamu tanya sudah makan...",
+  "stiker_pilihan": "Sudah kutanya · Belum",
+  "balasan_siap": [
+   {
+    "bila": "bertanya Paman bagaimana",
+    "balas": "Tadi malah nambah, kata Mbah. — Ratih"
+   },
+   {
+    "bila": "bertanya kenapa Ibu tidak tahu",
+    "balas": "Yang menjawab teleponnya selalu orang yang sama. — Ratih"
+   },
+   {
+    "bila": "bercerita teringat orang tua atau kakek neneknya",
+    "balas": "Teleponnya masih di meja. Belum terlalu malam. — Ratih"
+   }
+  ]
  }
 }

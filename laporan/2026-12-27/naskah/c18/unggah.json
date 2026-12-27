@@ -1,6 +1,51 @@
 {
+ "label_ai": true,
+ "label_konten_ai": true,
+ "catatan": "unggah manual",
+ "untuk_anak": false,
+ "kategori": "Entertainment",
  "jadwal": "2026-12-31 19:30 WITA",
  "youtube": {
-  "judul": "Kardus itu balik lagi ke rumahku, padahal sudah dibuang"
+  "judul": "Kardus itu balik lagi ke rumahku, padahal sudah dibuang",
+  "deskripsi": "Kardus itu sudah dibuang ke kali. Baliknya ke teras. Dibuang lagi, baliknya ke kamar.\nPalembang, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #palembang",
+  "playlist": "Rara & Nenek",
+  "tag": [
+   "animasi horor",
+   "animasi horor indonesia",
+   "cerita horor",
+   "cerita horor animasi",
+   "cerita seram",
+   "horor indonesia",
+   "cerita horor palembang"
+  ],
+  "komentar_tersemat": "Di ruang siaran juga ada satu kardus. Rafianya merah. Tidak ada yang ingat siapa yang menaruh. — Ratih, 101,3"
+ },
+ "tiktok": {
+  "caption": "Coba lihat pojok rumahmu malam ini. Kalau ada kardus yang bukan punyamu, jangan dibuang dulu.\nPadahal sudah dibuang. Dua kali. Palembang, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #palembang"
+ },
+ "instagram": {
+  "caption": "Coba lihat pojok rumahmu malam ini. Kalau ada kardus yang bukan punyamu, jangan dibuang dulu.\nPadahal sudah dibuang. Dua kali. Palembang, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #palembang"
+ },
+ "facebook": {
+  "caption": "Coba lihat pojok rumahmu malam ini. Kalau ada kardus yang bukan punyamu, jangan dibuang dulu.\nPadahal sudah dibuang. Dua kali. Palembang, 1998.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #palembang"
+ },
+ "pendukung": {
+  "threads": "\"Om, kardus ini kok balik lagi?\"\n\n\"Salah lihat kamu. Buang lagi.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Barang orang yang masih ada di rumahmu...",
+  "stiker_pilihan": "Masih ada · Sudah kembali",
+  "balasan_siap": [
+   {
+    "bila": "bertanya apa isi kardusnya",
+    "balas": "Kakek juga tidak pernah membukanya. Bukan punya dia. — Ratih"
+   },
+   {
+    "bila": "bertanya Om Toni bagaimana",
+    "balas": "Masih di bangku itu. Sore katanya diambil. — Ratih"
+   },
+   {
+    "bila": "bercerita ada barang titipan di rumahnya",
+    "balas": "Punya siapa? Mungkin dia juga lupa. — Ratih"
+   }
+  ]
  }
 }

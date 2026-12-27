@@ -46,6 +46,127 @@
   "emosi": "penasaran, lalu kasihan, lalu puas dan merinding",
   "dikirim_ke": "teman yang barangnya masih dititip di rumah kita",
   "nomor": 18,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kejadian_pertama": "Kardus yang sudah dibuang ada lagi di teras"
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.8
+   ],
+   "narasi": "Om, kardus ini kok balik lagi? Padahal tadi sudah dibuang.",
+   "visual": "Kakek hitam-putih memeluk kardus, rafia merah melilit kedua tangannya; kardus ada lagi di teras; Rara menunjuknya kepada Om Toni",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.8,
+    7.5
+   ],
+   "narasi": "Salah lihat kamu. Buang lagi.",
+   "visual": "Om Toni tidak percaya, lalu membawa kardus itu pergi",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    7.5,
+    13.9
+   ],
+   "narasi": "Dibuang ke kali, baliknya ke teras. Dibuang lagi, baliknya ke kamar.",
+   "visual": "kardus hanyut di kali, ada lagi di teras; hanyut lagi, ada di kamar Rara dengan tangan pucat di atasnya",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    13.9,
+    15.6
+   ],
+   "narasi": "Punyamu.",
+   "visual": "Kakek berbisik, lalu wajahnya memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    15.6,
+    19.4
+   ],
+   "narasi": "Kakek penjaga pasar? Kok masih dibawa-bawa?",
+   "visual": "Rara mengenali Kakek penjaga pasar yang memeluk kardus",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    19.4,
+    23.3
+   ],
+   "narasi": "Takut hilang, Nak. Kakek jagain terus.",
+   "visual": "Kakek bercerita; dekat: rafia melilit kedua tangannya",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    23.3,
+    27.4
+   ],
+   "narasi": "Kakek nunggu yang punya, sampai nggak pernah pulang.",
+   "visual": "dulu: Kakek menunggu di bangku pasar dari sore sampai malam",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.4,
+    30.4
+   ],
+   "narasi": "Titip dulu ya, Kek. Sore saya ambil.",
+   "visual": "Om Toni berdiri menyerahkan kardus, Kakek duduk di bangku menerimanya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    30.4,
+    34.2
+   ],
+   "narasi": "Kek, sudah Rara terima. Kakek pulang, ya.",
+   "visual": "Rara menerima kardus itu, rafianya lepas; Kakek tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    34.2,
+    40.1
+   ],
+   "narasi": "Paginya, Om Toni duduk di pasar meluk kardus. Tangannya nggak bisa lepas.",
+   "visual": "Om Toni duduk di bangku pasar memeluk kardus; dekat: rafia melilit tangannya",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.1,
+    43.3
+   ],
+   "narasi": "Kek, ambil! Saya mau pulang!",
+   "visual": "Om Toni memohon, Kakek muncul berdiri di sampingnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.3,
+    47.3
+   ],
+   "narasi": "Titip dulu ya, Nak. Sore saya ambil.",
+   "visual": "susunan yang sama: Kakek berdiri, Om Toni duduk di bangku memeluk kardus",
+   "pembicara": "kakek",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.3,
+    51.8
+   ],
+   "narasi": "Barang siapa yang masih dititip di rumahmu?",
+   "visual": "panggung radio: Kakek di bangku pasar memeluk kardus, tirai menutup",
+   "pembicara": "ratih"
+  }
+ ]
 }

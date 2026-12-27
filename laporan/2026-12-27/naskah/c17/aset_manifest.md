@@ -1,0 +1,2 @@
+# Manifes aset — Cerita 17 "Udah Makan Kok" (gaya kertas sobek & batik)
+Semua gambar: kode sendiri (`studio-aset/kertas/`, `adegan.py`); set baru `dapur.py`; Rara dan Paman = pemeran tetap; Mbah berblangkon, telepon dinding, taplak, sendok, piring dirancang sendiri. Motif kawung, lurik, parang, dan megamendung digambar dari bentuk dasar. Semua efek bunyi dan musik latar: disintesis `mesin.py`/`scripts/suasana.py`. Suara: ElevenLabs eleven_v4 (akun Bos), direkam 28 Des 2026. Huruf: Poppins (lisensi terbuka OFL). Tanpa rekaman, foto, musik, atau gambar pihak lain.

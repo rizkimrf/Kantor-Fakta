@@ -66,7 +66,7 @@ def ketukan(u, waktu, lama=.26):
     """0..1: seberapa terangkat sendoknya; 0 tepat di setiap waktu ketukan"""
     d = min([abs(u - w) for w in waktu] or [9]); return eio(d / lama)
 def uap(im, cam, t, xy, s=1.0, k=1.0):
-    for i in range(3): q = (t * .45 + i / 3) % 1; tempel(im, S['dp_uap'], dx=xy[0] + (i - 1) * 46 * s + 12 * math.sin(t * 2 + i * 2) - 540, dy=xy[1] - 170 * s * q - 960, sx=s * (.7 + .4 * q), cam=cam, alpha=k * .38 * math.sin(math.pi * q))
+    for i in range(3): q = (t * .45 + i / 3) % 1; [tempel(im, S['dp_uap'], dx=xy[0] + (i - 1) * 46 * s + 12 * math.sin(t * 2 + i * 2) - 540, dy=xy[1] - 170 * s * q - 960, sx=s * (.7 + .4 * q), cam=cam, alpha=k * .24 * math.sin(math.pi * q)) for _ in (0, 1)]
 @sprite('dp_uap', 'pt_tirai', 'pt_isi')
 def _tirai():
     o = {}; K = Sprite(); K.lapis(G(13, (540, 1020), (516, 990, 566, 950, 540, 910)), kertas('#eef0ea', .04), by=3, bl=6, ba=.25, tepi=.4); o['dp_uap'] = K.jadi((540, 960)); K = Sprite(); x, y, w, h = PT17; K.lapis(kotak(x - 36, y - 36, w + 72, h + 40), kertas('#5b3f2a', .08, .15), by=14, bl=16, tepi=.45); K.lapis(kotak(x, y, w, h), kertas('#d0a45c', .05), ba=0, tepi=0, dalam=.25); K.lapis(kotak(x, y + 640, w, h - 640), kertas('#7a5140', .06), by=-3, bl=5); o['pt_isi'] = K.jadi((540, 960))
