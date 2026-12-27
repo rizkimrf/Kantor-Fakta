@@ -46,6 +46,127 @@
   "emosi": "penasaran, lalu marah, lalu merinding",
   "dikirim_ke": "teman yang bercandanya kelewatan",
   "nomor": 16,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kejadian_pertama": "Pintu gudang sekolah diketuk dari dalam, padahal isinya cuma kursi rusak"
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    5.6
+   ],
+   "narasi": "Mas, gudang sekolah kok diketuk dari dalam? Padahal isinya cuma kursi rusak.",
+   "visual": "wajah Pak Karto berdebu di balik jeruji pintu gudang; gerendel melonjak tiap ketukan; Rara menunjuk pintu di depan Mas Danu",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    5.6,
+    8.2
+   ],
+   "narasi": "Angin, Ra. Biarin.",
+   "visual": "Mas Danu menyepelekan, matanya menghindar",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    8.2,
+    13.4
+   ],
+   "narasi": "Tiap malam makin pelan. Malam ini, ada suaranya.",
+   "visual": "ketukan makin pelan di lorong; Rara menempelkan telinga, wajah di balik jeruji muncul perlahan",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    13.4,
+    15.1
+   ],
+   "narasi": "Danu.",
+   "visual": "Pak Karto memanggil, lalu wajahnya menembus jeruji memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    15.1,
+    19.7
+   ],
+   "narasi": "Itu Pak Karto, penjaga sekolah! Katanya pulang kampung.",
+   "visual": "Rara mengenalinya; kursi jaga kosong dengan kartu pulang kampung",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    19.7,
+    24.2
+   ],
+   "narasi": "Minggu lalu, Mas Danu mengunci Pak Karto di gudang itu.",
+   "visual": "minggu lalu: Pak Karto menaruh kursi rusak di gudang, Mas Danu mengendap; tangannya mendorong gerendel",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.2,
+    27.8
+   ],
+   "narasi": "Cuma bercanda, Pak. Lima menit lagi saya buka.",
+   "visual": "Mas Danu memegang gerendel sambil bercanda, Pak Karto di balik jeruji",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    27.8,
+    31.8
+   ],
+   "narasi": "Lalu bel pulang bunyi, dan Mas Danu lupa.",
+   "visual": "bel pulang berayun; Mas Danu berjalan pergi, Pak Karto masih di balik jeruji",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    31.8,
+    35.7
+   ],
+   "narasi": "Pak, pintunya sudah Rara buka. Pulang, ya.",
+   "visual": "Rara membuka pintu; Pak Karto berdiri di ambang gudang dan tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    35.7,
+    40.2
+   ],
+   "narasi": "Besoknya, lemari kelas Mas Danu terkunci dari luar.",
+   "visual": "lemari kelas bergoyang; tangan pucat mendorong gerendel yang sama",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.2,
+    42.8
+   ],
+   "narasi": "Buka! Saya di dalam!",
+   "visual": "wajah Mas Danu panik di balik jeruji lemari",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    42.8,
+    47.0
+   ],
+   "narasi": "Cuma bercanda, Nak. Lima menit lagi saya buka.",
+   "visual": "susunan yang sama: Pak Karto memegang gerendel, Mas Danu di balik jeruji",
+   "pembicara": "kakek",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.0,
+    51.7
+   ],
+   "narasi": "Bercanda siapa yang paling nggak lucu buatmu?",
+   "visual": "panggung radio: Pak Karto menunggu di depan lemari, tirai menutup",
+   "pembicara": "ratih"
+  }
+ ]
 }

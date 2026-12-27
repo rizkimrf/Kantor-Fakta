@@ -2,7 +2,7 @@
  "format_resep": "satu-kasus",
  "bentuk": "pendek",
  "versi": 1,
- "judul": "Celenganku bunyi sendiri, padahal nggak ada yang pegang",
+ "judul": "Celengan Rara bunyi sendiri, padahal nggak ada yang pegang",
  "latar": "kamar Rara, kamar Paman, dan tempat tidur Kakek (fiktif) di Pontianak, 1995",
  "pembuka": "kejadian",
  "kasus": {
@@ -46,6 +46,127 @@
   "emosi": "curiga, lalu marah ke Paman, lalu puas dan merinding",
   "dikirim_ke": "teman yang utangnya belum dibayar",
   "nomor": 15,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kejadian_pertama": "Celengan Rara gemerincing sendiri di ambalan, tidak ada yang memegang"
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.8
+   ],
+   "narasi": "Paman, celengan Rara kok bunyi sendiri? Padahal nggak ada yang pegang.",
+   "visual": "Kakek hitam-putih bermata koin mendengarkan celengan ayam; celengan bergoyang sendiri di ambalan; Rara mengadu ke Paman",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.8,
+    8.2
+   ],
+   "narasi": "Tikus itu. Sini, Paman simpan aja.",
+   "visual": "Paman tidak percaya, lalu mengambil celengan itu dari tangan Rara",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    8.2,
+    15.1
+   ],
+   "narasi": "Malamnya, di kamar Paman ada yang menghitung koin. Satu. Dua. Pelan.",
+   "visual": "Paman tidur di kamar yang dindingnya berfoto Kakek berpita; tangan pucat menaruh koin satu, dua, tiga di meja",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    15.1,
+    17.0
+   ],
+   "narasi": "Kurang.",
+   "visual": "Kakek bermata koin berbisik, koinnya jatuh, wajahnya memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    17.0,
+    20.0
+   ],
+   "narasi": "Kakek? Kok ngitungnya di sini?",
+   "visual": "Rara mengenali Kakek yang memegang koin di samping dipan Paman",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    20.0,
+    24.7
+   ],
+   "narasi": "Kakek mau beli obat, Nak. Uangnya dipinjam Paman.",
+   "visual": "Kakek bercerita, lalu menunjuk Paman yang tidur",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    24.7,
+    29.5
+   ],
+   "narasi": "Setahun lalu, uang obat itu ada di bawah bantal Kakek.",
+   "visual": "setahun lalu: Kakek menyelipkan uang obat ke bawah bantal; tangan lain menariknya keluar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.5,
+    32.7
+   ],
+   "narasi": "Pinjam dulu, Kek. Minggu depan saya ganti.",
+   "visual": "Paman berdiri memegang uang obat, Kakek duduk di dipan dengan tangan terulur",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    32.7,
+    35.6
+   ],
+   "narasi": "Kek, ambil celengan Rara aja.",
+   "visual": "Rara menyerahkan celengannya kepada Kakek",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    35.6,
+    41.3
+   ],
+   "narasi": "Besok paginya, dompet Paman kosong. Napasnya juga tinggal separuh.",
+   "visual": "dompet kosong di tangan Paman; Paman memegang dada, napasnya keluar seperti gumpalan kertas",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    41.3,
+    43.6
+   ],
+   "narasi": "Kek, napas saya!",
+   "visual": "Paman memohon, Kakek sudah berdiri di sampingnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.6,
+    47.7
+   ],
+   "narasi": "Pinjam dulu, Nak. Minggu depan Kakek ganti.",
+   "visual": "susunan yang sama: Kakek berdiri menampung napas Paman di telapaknya, Paman duduk di dipan",
+   "pembicara": "kakek",
+   "twist": true
+  },
+  {
+   "dtk": [
+    47.7,
+    52.0
+   ],
+   "narasi": "Uang siapa yang masih kamu pinjam?",
+   "visual": "panggung radio: Kakek duduk di dipan memangku celengan, tirai menutup",
+   "pembicara": "ratih"
+  }
+ ]
 }
