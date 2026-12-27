@@ -3,6 +3,7 @@ Cacatnya punya sebab: ia terlalu lama menjaga titipan, jadi tali rafia kardus it
 Denah PASAR: los tertutup di belakang, bangku penjaga di kanan depan; yang berdiri di kiri, yang duduk di kanan. TERAS: jendela kiri, pintu kanan. KAMAR: dinding papan ungu, ranjang kiri, tikar tengah."""
 from dapur import *
 from warung import tokohL
+from nanti import _abu
 import bantal                                                    # dinding kamar Rara, celana duduk
 KJ = 1174                                                        # permukaan bangku pasar
 daftar_orang('jp', dict(kulit='#96694a', gelap='#6d4a34', baju=('lurik', '#41596a', '#2c3e4c'), kerah='#56707f', rambut='putih', kumis='', tua=True, celana='#3a3a40')); daftar_orang('jh', dict(kulit='#a6a094', gelap='#6f695e', baju=('lurik', '#74716a', '#55524b'), kerah='#8a867b', rambut='putih', kumis='', tua=True, celana='#52504b'), True)
@@ -25,11 +26,15 @@ def _titipan():
         o[n + '_peci'] = K.jadi((540, 1015)); K = Sprite(); K.lapis(P(('M', 474, 986), ('C', 500, 1002, 580, 1002, 606, 986), ('C', 604, 1040, 572, 1084, 540, 1096), ('C', 508, 1084, 476, 1040, 474, 986), ('Z',)), kertas(sr, .08, .10), by=6, bl=7, tepi=.5); K.datar(banyak(*[G(3, (540 + i * 18, 1004), (540 + i * 11, 1066)) for i in (-2, -1, 0, 1, 2)]), kertas('#a49e90'), alpha=.6); o[n + '_janggut'] = K.jadi((540, 1015))
         K = Sprite(); K.lapis(P(('M', NX - 122, NY + 26), ('C', NX - 100, NY - 6, NX - 50, NY - 2, NX - 40, NY + 22), ('C', NX - 34, NY + 150, NX - 44, NY + 300, NX - 40, NY + 420), ('L', NX - 118, NY + 424), ('C', NX - 110, NY + 300, NX - 126, NY + 150, NX - 122, NY + 26), ('Z',)), pola(banyak(lurik(40, .3, 0), lambda c: [(c.set_line_width(14), c.move_to(-9, y), c.line_to(W + 9, y), c.stroke()) for y in range(0, H, 44)]), g1, g2), by=9, bl=10, tepi=.45); o[n + '_sarung'] = K.jadi((NX, NY))
     return o
+@sprite('jh_duduk')
+def _duduk_h(): return dict(jh_duduk=_abu(bantal._bp_duduk13()['kn_bp_duduk'], .96))
 def _hias(im, cam, n, neck, dagu, s, t, kp):
     r = kp.get('rot', 0) + .011 * halus(t, 1.2, 4); c = di(cam, (540, 1015), dagu, s); tempel(im, S[n + '_janggut'], rot=r, cam=c); tempel(im, S[n + '_peci'], rot=r, cam=c)
 def penjaga(im, cam, n, xy, s, t, kepala=None, senyum=False, **k):
     """Kakek penjaga pasar ('jp' hidup, 'jh' hantu)"""
-    kp = dict(kepala or {}); kp.setdefault('mulut', f'{n}_ms' if senyum else f'{n}_murung'); tg = k.pop('tanpa', ()); h = tokohL(im, cam, n, xy, s, t, kepala='kosong', tanpa=tuple(q for q in ('kiri', 'kanan')), **k); tempel(im, S[n + '_sarung'], dx=xy[0] - NX, dy=xy[1] - NY, sx=s, cam=cam)
+    kp = dict(kepala or {}); kp.setdefault('mulut', f'{n}_ms' if senyum else f'{n}_murung'); tg = k.pop('tanpa', ())
+    if k.get('kaki') == 'duduk': tempel(im, S['kn_bp_duduk' if n == 'jp' else 'jh_duduk'], dx=xy[0] - NX, dy=xy[1] + 446 * s - NY - UK['bp']['hip'], sx=s, cam=cam); k['kaki'] = None      # pangkuan lebar, sama dengan Om Toni
+    h = tokohL(im, cam, n, xy, s, t, kepala='kosong', tanpa=tuple(q for q in ('kiri', 'kanan')), **k); tempel(im, S[n + '_sarung'], dx=xy[0] - NX, dy=xy[1] - NY, sx=s, cam=cam)
     [orang_lengan(im, cam, n, xy, s, t, q, k.get(q, (-120 if q == 'kiri' else 120, 420)), **({'t' + q: k['t' + q]} if 't' + q in k else {})) for q in ('kiri', 'kanan') if q not in tg]; pria(im, cam, n, h['kepala'], s, t, badan=False, **kp); _hias(im, cam, n, xy, h['kepala'], s, t, kp); return h
 def berdiri(n, s): return KAKI - (676 if n == 'r' else 944) * s
 def duduk_y(s): return KJ - 446 * s
@@ -61,8 +66,8 @@ def _set18():
     K = Sprite(); K.lapis(kotak(-20, -20, 1120, 700), kertas('#1f2c3b', .06), ba=0, tepi=0, dalam=.1); K.lapis(E(780, 250, 62, 62), kertas('#e3dabb', .05), by=0, ba=0, tepi=.2, dalam=.1); K.datar(banyak(*[E(a, b, 3.5, 3.5) for a, b in ((90, 130), (210, 330), (330, 90), (470, 260), (600, 140), (960, 120), (1010, 380), (150, 480))]), kertas('#dfe0d0'), kasar=.2)
     K.lapis(P(('M', -40, 700), ('L', -40, 560), ('C', 60, 500, 120, 560, 200, 540), ('C', 300, 470, 360, 560, 460, 552), ('C', 560, 520, 640, 570, 760, 548), ('C', 860, 500, 960, 560, 1120, 520), ('L', 1120, 700), ('Z',)), kertas('#141f27', .07), by=5, bl=9)
     for a, b in ((150, 610), (620, 618), (880, 606)): K.lapis(banyak(kotak(a - 70, b - 30, 140, 74), poli((a - 92, b - 28), (a, b - 92), (a + 92, b - 28))), kertas('#2a2622', .07, .1), by=6, bl=7); K.datar(kotak(a - 18, b - 6, 32, 30), kertas('#d9a552'))
-    K.lapis(kotak(-20, 660, 1120, 760), kertas('#22394a', .06, .04), by=-4, bl=8, tepi=.3, dalam=.15); K.datar(banyak(*[E(780 + (i % 3 - 1) * 22, 700 + i * 46, 66 - i * 3, 7) for i in range(12)]), kertas('#cfc7a4'), kasar=2, alpha=.45); o['kl_latar18'] = opak(K)
-    K = Sprite(); K.datar(banyak(*[G(5, (-60 + (i * 271) % 1150, 740 + i * 34), (30 + (i * 271) % 1150, 734 + i * 34), (130 + (i * 271) % 1150, 742 + i * 34)) for i in range(19)]), kertas('#5d7f90'), kasar=.8, alpha=.7); o['kl_air'] = K.jadi((540, 960))
+    K.lapis(kotak(-20, 660, 1120, 1320), kertas('#22394a', .06, .04), by=-4, bl=8, tepi=.3, dalam=.15); K.datar(banyak(*[E(780 + (i % 3 - 1) * 22, 700 + i * 46, max(18, 66 - i * 3), 7) for i in range(18)]), kertas('#cfc7a4'), kasar=2, alpha=.45); o['kl_latar18'] = opak(K)
+    K = Sprite(); K.datar(banyak(*[G(5, (-60 + (i * 271) % 1150, 740 + i * 34), (30 + (i * 271) % 1150, 734 + i * 34), (130 + (i * 271) % 1150, 742 + i * 34)) for i in range(34)]), kertas('#5d7f90'), kasar=.8, alpha=.7); o['kl_air'] = K.jadi((540, 960))
     K = Sprite(); K.lapis(kotak(-20, 1360, 1120, 34), kertas('#3a2c38', .08, .12), by=7, bl=8); _lantai18(K, 1388, '#6a4d3c', '#3a281e'); K.lapis(poli((250, 1450), (990, 1450), (1080, 1720), (150, 1720)), pola(lurik(26, .4), '#b39a66', '#8a7347'), by=6, bl=8, tepi=.4); K.lapis(banyak(G(9, (250, 1450), (990, 1450)), G(9, (150, 1720), (1080, 1720))), kertas('#8c3a34'), by=2, bl=3)
     K.lapis(kotak(-60, 900, 60 + 96, 560, 8), kertas('#5b3f2a', .08, .15), by=12, bl=13, tepi=.45); K.lapis(kotak(-60, 1160, 330, 300, 10), pola(kawung(80), '#41586b', '#7d95a3'), by=16, bl=18, tepi=.4); K.lapis(P(('M', -40, 1170), ('C', -30, 1070, 200, 1070, 214, 1130), ('C', 224, 1180, 60, 1190, -40, 1176), ('Z',)), kertas('#d8cdb4', .05), by=9, bl=11, tepi=.5); o['km_bawah'] = K.jadi((540, 960))
     K = Sprite(); K.lapis(kotak(-9, -9, W + 18, H + 18), kertas('#4b463b', .07), ba=0, tepi=0, dalam=0); K.lapis(kotak(-20, -20, 1120, 1450), kertas('#7f745c', .07, .05), ba=0, tepi=0, dalam=.1)
