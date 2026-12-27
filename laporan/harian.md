@@ -818,3 +818,6 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 - Direkam 27 Des 22.48 (534 kredit). Dimas PASS (c15 431c6103385f, c16 f85a89934b89). Uji render penuh di tiruan laptop: dua-duanya LULUS. "LIHAT DULU" di 16,57 (c15) dan 14,73 (c16) = terkaman, disengaja.
 - Pelajaran: getaran pintu di bidikan dekat maks +-1,7 px dunia (z 3), dan getaran tidak boleh mulai < 0,2 dtk sesudah titik potong. Animasi baru wajib diuji render penuh sebelum paket dikirim.
 - Cerita 13 dan 14 sudah dirender Bos dari flashdisk (AMAN: 2). Berikutnya: izin rekam Cerita 17 (Rab 30 Des 21.00) dan 18 (Kam 31 Des 19.30).
+
+## Tambahan Ken, 28 Des dini hari
+Cerita 17 dan 18 direkam (537 kredit), Dimas PASS putaran 2, lulus simulasi laptop penuh. Paket "Cerita 15 sampai 18.zip" dikirim ke Bos (menggantikan paket 15-16). Berikutnya: Cerita 19 dan 20 menunggu izin rekam Bos.
