@@ -811,3 +811,8 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 
 ## BERSIHKAN.bat (Bos 27 Des 18.45)
 - Hapus sisa kerja di Ubuntu (`MESIN/bersih.py`), lalu rapatkan disk Ubuntu dengan diskpart (`MESIN/kecilkan.ps1`). Bagian Ubuntu diuji di sini, bagian Windows belum pernah dijalankan di laptop sungguhan.
+
+## Cerita 15 dan 16 (Ken, 28 Des dini hari)
+- Direkam 27 Des 22.48 (534 kredit). Dimas PASS (c15 431c6103385f, c16 f85a89934b89). Uji render penuh di tiruan laptop: dua-duanya LULUS. "LIHAT DULU" di 16,57 (c15) dan 14,73 (c16) = terkaman, disengaja.
+- Pelajaran: getaran pintu di bidikan dekat maks +-1,7 px dunia (z 3), dan getaran tidak boleh mulai < 0,2 dtk sesudah titik potong. Animasi baru wajib diuji render penuh sebelum paket dikirim.
+- Cerita 13 dan 14 sudah dirender Bos dari flashdisk (AMAN: 2). Berikutnya: izin rekam Cerita 17 (Rab 30 Des 21.00) dan 18 (Kam 31 Des 19.30).

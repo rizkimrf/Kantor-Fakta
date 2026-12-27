@@ -1,7 +1,7 @@
 PUTUSAN: PASS
-Sidik video: 33855139877a
+Sidik video: f85a89934b89
 
-Dimas, 28 Des 2026. Cerita 16 "Cuma Bercanda", pra-konten putaran 2. PASS hanya untuk adegan.py SHA256 2aec2a76568e7827 dan thumbnail.png SHA256 ac18041ed7776d2a. Belum ada final.mp4; video jadi tetap diperiksa di laptop (P16-P18, cek_bingkai). (Disalin Ken dari laporan Dimas.)
+Dimas, 28 Des 2026. Cerita 16 "Cuma Bercanda", pra-konten putaran 4 (getaran dan waktu ketukan pintu dihaluskan; syarat: render uji penuh lulus). PASS hanya untuk adegan.py SHA256 8e20242dfae20504 dan thumbnail.png SHA256 ac18041ed7776d2a. Belum ada final.mp4; video jadi tetap diperiksa di laptop (P16-P18, cek_bingkai). (Disalin Ken dari laporan Dimas.)
 Dilihat: semua 12 lembar (dua putaran), bingkai tambahan 24 (putaran 1) dan 36 (putaran 2).
 
 ## WAJIB

@@ -10,10 +10,10 @@ def _foto(cam, k=1.0): return (*layar(cam, 700, 580), 420 * cam[0] ** .5, k, FOT
 # 1a. detik 0: wajah berdebu di balik jeruji pintu gudang
 ZL = 3.0
 def awal(u, T, p, M):
-    g = ketuk(u, (.02, .34, .66, .98, 1.30), 5); cam = jaga((ZL + .06 * u, 700, 575, 540, 930), BR); im = lorong(cam, u, gx=g, dalam=di_lubang('kh', cam, u, lirik=(3 * math.sin(u * 1.4), 5), sipit=1.0 * kedip(u + .5, 0, 2.2) + .12, alis=.8, m=0, rot=.02)); return cahaya(im, u, [(540, 880, 760, 1.0, FOTO), (120, 300, 620, .50, HANGAT), (960, 1600, 620, .40, HANGAT)], biru=.92, jenuh=.68, terang=1.18)
+    g = ketuk(u, (.02, .34, .66, .98), 1.5); cam = jaga((ZL + .06 * u, 700, 575, 540, 930), BR); im = lorong(cam, u, gx=g, dalam=di_lubang('kh', cam, u, lirik=(3 * math.sin(u * 1.4), 5), sipit=1.0 * kedip(u + .5, 0, 2.2) + .12, alis=.8, m=0, rot=.02)); return cahaya(im, u, [(540, 880, 760, 1.0, FOTO), (120, 300, 620, .50, HANGAT), (960, 1600, 620, .40, HANGAT)], biru=.92, jenuh=.68, terang=1.18)
 # 1b. gerendelnya melonjak tiap ketukan
 def getar_(u, T, p, M):
-    g = ketuk(u, (.05, .36, .67, .98), 9); cam, _ = bidik(u, T, (0, (2.15, 560, 860), (2.35, 550, 880)), batas=BR); im = lorong(cam, u, gx=g); return cahaya(im, u, _malam(cam, u, (*layar(cam, 520, 890), 640, .96 * lampu(u), HANGAT)), biru=1.0, jenuh=.64, terang=1.18)
+    g = ketuk(u, (.23, .54, .85, 1.16), 7); cam, _ = bidik(u, T, (0, (2.15, 560, 860), (2.35, 550, 880)), batas=BR); im = lorong(cam, u, gx=g); return cahaya(im, u, _malam(cam, u, (*layar(cam, 520, 890), 640, .96 * lampu(u), HANGAT)), biru=1.0, jenuh=.64, terang=1.18)
 # 1c. Rara menunjuk, Mas Danu melihat ke arah lain
 def tanya(u, T, p, M):
     cam, _ = bidik(u, T, (0, (1.03, 540, 985), (1.09, 540, 985)), batas=BR); im = lorong(cam, u); danu(im, cam, (884, _tl('dn', .80)), .80, u + 1, kiri=(-122, 424), kanan=(118, 424), kepala=dict(lirik=(campur(-20, 20, eio((u - .5) / .3)), 6), m=0, alis=.3, sipit=.62, rot=.02))
@@ -78,7 +78,7 @@ def terkunci(u, T, p, M):
     k = eio((u - p['kunci']) / .32); cam, _ = bidik(u, T, (0, (2.35, 500, 900), (2.55, 500, 905)), batas=BR); im = lorong(cam, u, lemari=True, kunci=k, dalam=samar(di_lubang('dn', cam, u, dy=-30, lirik=(-18, 10), sipit=.05, alis=1.5, m=0, mulut='bp_murung'), .5), gx=ketuk(u, (p['kunci'] + .34, p['kunci'] + .8), 7)); _geser(u, k, cam, im, 'tw'); return cahaya(im, u, [(*layar(cam, 420, 860), 820, .96, PAGI), (*layar(cam, 420, 940), 420, .40, FOTO)], biru=.98, jenuh=.62, terang=1.12)
 # 11. "Buka! Saya di dalam!" = bingkai pertama, orangnya lain
 def dalam_(u, T, p, M):
-    g = ketuk(u, (.05, .4, .75, 1.1, 1.5), 6); cam = jaga((2.8 + .10 * u, 700, 575, 540, 930), BR); im = lorong(cam, u, lemari=True, gx=g, dalam=di_lubang('dn', cam, u, dy=-34, lirik=(16 * math.sin(u * 2.6), 5), sipit=.02, alis=1.6, m=M.m('tamu_pria'), mulut='bp_murung', rot=.03 * math.sin(u * 5))); return cahaya(im, u, [(540, 880, 760, 1.10 * lampu(u, 2), HANGAT), (140, 300, 620, .50, PAGI), (940, 1600, 600, .34, DINGIN)], biru=.96, jenuh=.64, terang=1.14)
+    g = ketuk(u, (.05, .4, .75, 1.1, 1.5), 1.7); cam = jaga((2.8 + .10 * u, 700, 575, 540, 930), BR); im = lorong(cam, u, lemari=True, gx=g, dalam=di_lubang('dn', cam, u, dy=-34, lirik=(16 * math.sin(u * 2.6), 5), sipit=.02, alis=1.6, m=M.m('tamu_pria'), mulut='bp_murung', rot=.03 * math.sin(u * 5))); return cahaya(im, u, [(540, 880, 760, 1.10 * lampu(u, 2), HANGAT), (140, 300, 620, .50, PAGI), (940, 1600, 600, .34, DINGIN)], biru=.96, jenuh=.64, terang=1.14)
 # 13. Ratih: masih ada yang menunggu dibuka
 def radio(u, T, p, M):
     c = (1.0, 540, 960, 540, 960); isi = lorong(c, u, lemari=True, gx=ketuk(u, (.5, .85, 2.0, 2.35, 3.4), 6), dalam=di_lubang('dn', c, u, dy=-30, lirik=(-18, 6), sipit=.05, alis=1.5, m=0, mulut='bp_murung')); karto(isi, c, 'kh', (XK, _tl('kh', SK)), SK, u, kiri=(-122, 424), kanan=TGG(u * .5), depan=('kiri', 'kanan'), senyum=True, kepala=dict(lirik=(2, 6), m=0, alis=.4, sipit=.16 + kedip(u, 1, 2.4), rot=.02)); isi = cahaya(isi, u, [(320, 740, 620, 1.0, FOTO), (700, 600, 460, .86, HANGAT), (540, 1500, 800, .56, HANGAT)], biru=.96, jenuh=.66, terang=1.20); KAM.clear(); return panggung_radio(isi, u / 1.2, u, tutup=max(0, (u - T + 1.4) / .8), redup=.92 - .30 * eio((u - T + 2.25) / .55))
