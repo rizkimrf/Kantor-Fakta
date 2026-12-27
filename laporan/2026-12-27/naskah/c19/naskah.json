@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Sisirku penuh rambut putih, padahal rambutku hitam",
+ "latar": "kamar Rara dan halaman rumah (fiktif) di Samarinda, 1995",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 27 Des.",
+  "judul": "Sudah Tua, Wajar",
+  "tempat": "kamar Rara dan halaman rumah (fiktif)",
+  "kota_label": "Samarinda, 1995",
+  "tokoh": {
+   "Rara": "",
+   "Bapak": "",
+   "Ratih": "",
+   "Nenek": ""
+  },
+  "gema": [
+   "Sudah tua, wajar. Nanti juga ingat.",
+   "Sudah tua, wajar. Nanti juga ingat."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "sudah tua, wajar|nanti juga ingat",
+  "kata_kembali": "Sudah tua, wajar",
+  "menerkam": "Rontok",
+  "jawaban_satu_kata": [
+   "nenek",
+   "kakek",
+   "ayah"
+  ],
+  "makhluk": "Nenek hitam-putih, rambut putih terurai sampai lantai menutup separuh wajah; waktu menerkam rambutnya tersibak. Tanpa luka.",
+  "pemicu_komentar": [
+   "Nenek pernah lupa nama siapa",
+   "Bapak tega atau sibuk",
+   "Rara menyisir rambut Nenek",
+   "Pernah menjemput kakek yang tersesat"
+  ],
+  "emosi": "penasaran, lalu sedih, lalu merinding",
+  "dikirim_ke": "saudara yang serumah dengan kakek atau nenek yang mulai pikun",
+  "nomor": 19,
+  "anak_aman": true
+ }
+}

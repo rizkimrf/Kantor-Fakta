@@ -1,6 +1,26 @@
 {
   "playlist": "satu-kasus",
-  "tahap": "naskah",
+  "tahap": "tayang",
   "masalah": null,
-  "riwayat": []
+  "riwayat": [
+    "26 Des: ditandai Bos sudah diunggah di 4 platform (dicatat sesi 09.47, 27 Des)."
+  ],
+  "terbit": {
+    "facebook": {
+      "id": "manual",
+      "waktu": "2026-12-26T13:12:54Z"
+    },
+    "instagram": {
+      "id": "manual",
+      "waktu": "2026-12-26T13:12:54Z"
+    },
+    "tiktok": {
+      "id": "manual",
+      "waktu": "2026-12-26T13:12:54Z"
+    },
+    "youtube": {
+      "id": "manual",
+      "waktu": "2026-12-26T13:12:54Z"
+    }
+  }
 }

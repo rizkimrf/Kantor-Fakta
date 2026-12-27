@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Kaca rumahku pecah lagi, padahal baru dipasang",
+ "latar": "ruang depan dan halaman rumah (fiktif) di Bogor, 1997",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 27 Des.",
+  "judul": "Bukan Aku",
+  "tempat": "ruang depan dan halaman rumah (fiktif)",
+  "kota_label": "Bogor, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Mas Danu": "",
+   "Ratih": "",
+   "Pak Min": ""
+  },
+  "gema": [
+   "Bukan aku. Pak Min, tuh.",
+   "Bukan aku. Mas Danu, tuh."
+  ],
+  "gema_dari": "awal",
+  "kebohongan": "bukan aku|tuh",
+  "kata_kembali": "Bukan aku",
+  "menerkam": "Bukan saya",
+  "jawaban_satu_kata": [
+   "guru",
+   "kakak",
+   "teman"
+  ],
+  "makhluk": "Pak Min hitam-putih, wajahnya terlihat di balik kaca retak sehingga garis retaknya melintas di wajah; waktu menerkam kacanya hilang, garisnya tetap. Tanpa luka, pecahan kaca tidak mengenai siapa pun.",
+  "pemicu_komentar": [
+   "Pernah dituduh padahal bukan pelakunya",
+   "Mas Danu harusnya mengaku",
+   "Kenapa Ibu langsung percaya",
+   "Rara satu-satunya yang percaya"
+  ],
+  "emosi": "penasaran, lalu kesal, lalu puas",
+  "dikirim_ke": "kakak atau adik yang suka melempar kesalahan",
+  "nomor": 20,
+  "anak_aman": true
+ }
+}

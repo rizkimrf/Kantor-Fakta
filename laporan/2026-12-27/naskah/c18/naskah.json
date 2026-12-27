@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Kardus itu balik lagi ke rumahku, padahal sudah dibuang",
+ "latar": "teras, kamar, dan bangku penjaga pasar (fiktif) di Palembang, 1998",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 27 Des.",
+  "judul": "Titip Dulu Ya",
+  "tempat": "teras, kamar, dan bangku penjaga pasar (fiktif)",
+  "kota_label": "Palembang, 1998",
+  "tokoh": {
+   "Rara": "",
+   "Om Toni": "",
+   "Ratih": "",
+   "Kakek penjaga pasar": ""
+  },
+  "gema": [
+   "Titip dulu ya, Kek. Sore saya ambil.",
+   "Titip dulu ya, Nak. Sore saya ambil."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "titip dulu ya|sore saya ambil",
+  "kata_kembali": "Titip dulu ya",
+  "menerkam": "Punyamu",
+  "jawaban_satu_kata": [
+   "teman",
+   "mantan",
+   "tetangga"
+  ],
+  "makhluk": "Kakek penjaga pasar hitam-putih, tali rafia kardus melilit kedua tangannya sampai menyatu, kopiah berdebu. Tanpa luka.",
+  "pemicu_komentar": [
+   "Isi kardusnya apa",
+   "Barang titipan yang tidak pernah diambil",
+   "Om Toni lupa atau sengaja",
+   "Kenapa Kakek tidak pulang saja"
+  ],
+  "emosi": "penasaran, lalu kasihan, lalu puas dan merinding",
+  "dikirim_ke": "teman yang barangnya masih dititip di rumah kita",
+  "nomor": 18,
+  "anak_aman": true
+ }
+}

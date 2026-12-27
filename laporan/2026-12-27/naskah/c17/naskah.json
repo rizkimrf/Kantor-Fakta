@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Sendok di dapur bunyi terus, padahal dapurnya kosong",
+ "latar": "dapur, meja makan, dan telepon rumah (fiktif) di Purwokerto, 1996",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 27 Des.",
+  "judul": "Udah Makan Kok",
+  "tempat": "dapur, meja makan, dan telepon rumah (fiktif)",
+  "kota_label": "Purwokerto, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Paman": "",
+   "Ratih": "",
+   "Mbah": ""
+  },
+  "gema": [
+   "Udah makan kok, Mbak. Tadi malah nambah.",
+   "Udah makan kok, Nak. Tadi malah nambah."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "udah makan kok|nambah",
+  "kata_kembali": "Udah makan kok",
+  "menerkam": "Lapar",
+  "jawaban_satu_kata": [
+   "ibu",
+   "bapak",
+   "nenek"
+  ],
+  "makhluk": "Mbah hitam-putih, piring kosong di pangkuan, bayangan sendok di kedua matanya; waktu menerkam sendoknya berhenti. Badan tetap wajar, tanpa luka.",
+  "pemicu_komentar": [
+   "Paman tega atau malas",
+   "Siapa yang sering bohong di telepon",
+   "Kenapa Ibu tidak curiga",
+   "Rara memberikan nasinya"
+  ],
+  "emosi": "penasaran, lalu marah ke Paman, lalu merinding",
+  "dikirim_ke": "kakak atau adik yang menjaga orang tua di rumah",
+  "nomor": 17,
+  "anak_aman": true
+ }
+}
