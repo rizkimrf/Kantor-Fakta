@@ -803,3 +803,6 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 
 ## Sampul Tujuh Piring versi 2 (27 Des 16.55)
 - Bos meminta pendapat soal 2 sampul dari YouTube AI. Ditolak: jumlah piring 9 dan 8 (cerita tujuh), wajah kecil atau tersenyum jahat (Bapak sedih). Yang diambil: suasana lebih gelap, lampu teplok, meja hangat. Sampul baru dibuat dari aset sendiri.
+
+## Flashdisk (Bos 27 Des 18.42)
+- Bos mau folder Radio Kentongan di flashdisk. Keempat .bat sekarang menyambungkan drive lepas ke Ubuntu dulu (`mount -t drvfs`); di drive D jalurnya sama seperti sebelumnya. BELUM pernah diuji di Windows sungguhan. Render tetap di drive C (±19 GB untuk video panjang).

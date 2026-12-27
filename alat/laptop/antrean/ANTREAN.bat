@@ -10,6 +10,13 @@ exit /b
 :cek
 wsl -d Ubuntu-24.04 -u root -- true >nul 2>&1
 if not "%errorlevel%"=="0" goto belum
+wsl -d Ubuntu-24.04 -u root --cd "%~dp0." -- test -f MESIN/jalan.sh >nul 2>&1
+if "%errorlevel%"=="0" goto siap
+rem Flashdisk tidak disambungkan otomatis ke Ubuntu, jadi disambungkan dulu.
+set "KD=%~d0"
+set "KD=%KD:~0,1%"
+wsl -d Ubuntu-24.04 -u root --cd / --exec bash -c "l=$(echo %KD% | tr A-Z a-z); umount -l /mnt/$l 2>/dev/null; mkdir -p /mnt/$l; mount -t drvfs %KD%: /mnt/$l"
+:siap
 wsl -d Ubuntu-24.04 -u root --cd "%~dp0." -- bash MESIN/jalan.sh antrean
 if not "%errorlevel%"=="0" goto gagal
 echo.

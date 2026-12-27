@@ -17,7 +17,7 @@ def polos(t): t.uid = t.gid = 0; t.uname = t.gname = ''; t.mtime = 0; return t
 with tempfile.TemporaryDirectory() as t:
     A = Path(t) / 'Radio Kentongan' if LENGKAP else Path(t); C = A / 'CERITA'; C.mkdir(parents=True)
     if LENGKAP: shutil.copytree(S, A, dirs_exist_ok=True, ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan')); [(A / n).mkdir(exist_ok=True) for n in ('HASIL', 'ARSIP')]
-    if PROGRAM and not LENGKAP: shutil.copytree(S / 'MESIN', A / 'MESIN', ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan', 'histori')); [shutil.copy(S / n, A / n) for n in ('BACA DULU.txt', 'CEK.bat', 'PERBAIKI.bat')]
+    if PROGRAM and not LENGKAP: shutil.copytree(S / 'MESIN', A / 'MESIN', ignore=shutil.ignore_patterns('__pycache__', 'catatan.json', 'log.txt', 'bahan', 'histori')); [shutil.copy(S / n, A / n) for n in ('BACA DULU.txt', 'ANTREAN.bat', 'ARSIP.bat', 'CEK.bat', 'PERBAIKI.bat')]
     if PROGRAM or LENGKAP: shutil.copy(R / 'scripts/cek_bingkai.py', A / 'MESIN/cek_bingkai.py'); (A / 'MESIN/periksa').mkdir(exist_ok=True); [shutil.copy(R / 'scripts' / n, A / 'MESIN/periksa' / n) for n in PEMERIKSA]; (A / 'MESIN/periksa/versi').write_text(str(VERSI))
     for judul, f in daftar:
         assert re.fullmatch(r'[A-Za-z0-9 ._-]+', judul), 'judul folder hanya huruf, angka, spasi, titik, garis'; F = (R / f).resolve(); D = C / judul; D.mkdir()
