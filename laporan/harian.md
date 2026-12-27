@@ -747,3 +747,6 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 
 ## Cerita 13 dan 14 dibungkus (Ken, 27 Des 05.40)
 - Diuji di tiruan laptop: keduanya masuk HASIL, semua lulus. Uji menemukan penolakan keliru di Cerita 13 detik 47,33 (potongan adegan lalu kamera mundur dikira "gerak patah"); `cek_mulus.py` diperbaiki. "LIHAT DULU" Cerita 14 (12,77 / 15,87 / 46,53) sudah dilihat: jejak kaki muncul dan mulut berganti, disengaja.
+
+## Sampul Tujuh Piring versi 2 (27 Des 16.55)
+- Bos meminta pendapat soal 2 sampul dari YouTube AI. Ditolak: jumlah piring 9 dan 8 (cerita tujuh), wajah kecil atau tersenyum jahat (Bapak sedih). Yang diambil: suasana lebih gelap, lampu teplok, meja hangat. Sampul baru dibuat dari aset sendiri.

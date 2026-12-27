@@ -503,13 +503,14 @@ def _tiraiR():
 A['radio'] = radio
 ADEGAN = A
 def sampul():
-    """tujuh piring, enam sendok melayang sendiri, satu wajah basah yang menatap kita"""
-    cam = (1.0, 960, 540, 960, 540); im = ruang(jagaL((1.35, 700, 420, 960, 540)), .8)
-    orang(im, cam, 'bw', (1450, 640), 1.12, 1.3, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(lirik=(0, 2), sipit=.12, m=.0, mulut='bp_murung')); tetesL(im, cam, .8, 1450, 800, 900, 2.3, .2, .8)
-    tempel(im, S['td_b'], dx=1720 - 960, cam=cam)
+    cam = (1.0, 960, 540, 960, 540); im = ruang(jagaL((1.35, 700, 420, 960, 540)), .62)
+    K = Lebar(); K.lapis(poli((1136, 452), (1204, 452), (1214, 500), (1126, 500)), kL('#5a4632', .06, .1), by=5, bl=6, tepi=.4); K.lapis(E(1170, 446, 42, 16), kL('#7a6244', .05), by=3, bl=4); K.lapis(poli((1148, 440), (1140, 392), (1154, 330), (1186, 330), (1200, 392), (1192, 440)), kL('#f0c98a', .04), by=3, bl=5, tepi=.3, alpha=1.0) if False else K.datar(poli((1148, 440), (1138, 392), (1155, 326), (1185, 326), (1202, 392), (1192, 440)), kL('#c9762c', .04)); K.datar(E(1170, 402, 13, 30), kL('#ffe49a', .02)); K.datar(E(1170, 414, 7, 14), kL('#ff7a1a', .02))
+    tempel(im, K.jadi((960, 540)), cam=cam)
+    orang(im, cam, 'bw', (1450, 640), 1.16, 1.3, kiri=(-120, 420), kanan=(120, 420), kaki=None, kepala=dict(lirik=(0, 2), sipit=.04, m=.0, mulut='bp_murung')); tetesL(im, cam, .8, 1450, 800, 900, 2.3, .2, .8)
+    tempel(im, S['td_b'], dx=1730 - 960, cam=cam)
     m = jagaL((1.62, 760, 800, 960, 870)); tempel(im, S['wr_meja'], cam=m)
     for i in range(7):
-        x = 138 + i * 268; tempel(im, S['pr_nasi' if i < 6 else 'pr_suap'], dx=x - 540, dy=925 - 980, sx=.92, cam=cam)
+        x = 142 + i * 266; tempel(im, S['pr_nasi' if i < 6 else 'pr_suap'], dx=x - 540, dy=925 - 980, sx=.84, cam=cam)
         if i < 4: tempel(im, S['sd_'], dx=x + 40 - 540, dy=722 + 30 * math.sin(i * 2.3) - 1030, sx=1.7, rot=-.55 + .22 * math.sin(i * 1.7), cam=cam)
-    return cahayaL(im, .9, [(1430, 330, 470, 1.0, FOTO), (520, 900, 760, .62, HANGAT), (1300, 930, 480, .40, HANGAT)], biru=.62, jenuh=.80, terang=1.12)
+    return cahayaL(im, .9, [(1440, 330, 215, .92, FOTO), (1160, 400, 230, .85, (1.2, .66, .22)), (470, 940, 640, .78, HANGAT), (400, 650, 360, .45, HANGAT), (1250, 930, 460, .5, HANGAT)], dasar=(.20, .19, .17), biru=.62, jenuh=.95, terang=1.22)
 SAMPUL = dict(teks=('SIAPA', 'YANG MAKAN?'), ukuran=150, lebar=1020, x=590, y=190)
