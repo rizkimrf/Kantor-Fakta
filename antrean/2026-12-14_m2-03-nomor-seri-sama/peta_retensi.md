@@ -1,5 +1,5 @@
 # Peta retensi — Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada
-YouTube `Z9V85UpfD70` · durasi 1:09 · penonton organik · data s.d. 2026-12-24 (dibuat `scripts/peta_retensi.py`)
+YouTube `Z9V85UpfD70` · durasi 1:09 · penonton organik · data s.d. 2026-12-27 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

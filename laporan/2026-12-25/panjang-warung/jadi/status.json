@@ -1,16 +1,36 @@
 {
- "playlist": "satu-kasus",
- "bab": [
-  0,
-  5,
-  11,
-  18,
-  23,
-  32,
-  39,
-  46,
-  54,
-  65,
-  79
- ]
+  "playlist": "satu-kasus",
+  "bab": [
+    0,
+    5,
+    11,
+    18,
+    23,
+    32,
+    39,
+    46,
+    54,
+    65,
+    79
+  ],
+  "tahap": "tayang",
+  "riwayat": [
+    "27 Des 16.53 WITA: tayang di YouTube (53Q5XIkeOOA), diunggah Bos."
+  ],
+  "terbit": {
+    "youtube": {
+      "id": "53Q5XIkeOOA",
+      "waktu": "2026-12-27T08:53:30Z"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-27T10:25+00:00",
+      "video_id": "53Q5XIkeOOA",
+      "umur_jam": 1.5,
+      "views": 16,
+      "likes": 2,
+      "komentar": 1
+    }
+  }
 }

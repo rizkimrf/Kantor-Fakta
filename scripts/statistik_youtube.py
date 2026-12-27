@@ -18,7 +18,7 @@ Pemakaian: python scripts/statistik_youtube.py            (sinkron + snapshot)
 """
 import csv, datetime, difflib, json, os, re, sys, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
-from _umum import ROOT, muat_env
+from _umum import ROOT, berkas_status, id_konten, muat_env
 
 muat_env()
 WITA = datetime.timezone(datetime.timedelta(hours=8))
@@ -52,7 +52,7 @@ def norm(judul):
 def folder_konten():
     """Semua folder yang sudah/akan tayang beserta judul YouTube rencananya."""
     hasil = []
-    for st in sorted((ROOT / "antrean").glob("*/status.json")):
+    for st in berkas_status():
         s = json.loads(st.read_text(encoding="utf-8"))
         if s.get("tahap") not in ("tayang", "terjadwal", "disetujui"):
             continue
@@ -69,14 +69,14 @@ def cocokkan(konten, unggahan):
         n = norm(k["judul"])
         persis = [u for u in sisa.values() if norm(u["judul"]) == n and n]
         if len(persis) == 1:
-            pasangan[k["folder"].name] = persis[0]; sisa.pop(persis[0]["id"])
+            pasangan[id_konten(k["folder"])] = persis[0]; sisa.pop(persis[0]["id"])
     for k in konten:
-        if k["folder"].name in pasangan or not k["judul"]:
+        if id_konten(k["folder"]) in pasangan or not k["judul"]:
             continue
         skor = sorted(((difflib.SequenceMatcher(None, norm(k["judul"]), norm(u["judul"])).ratio(), u) for u in sisa.values()),
                       key=lambda x: -x[0])
         if skor and skor[0][0] >= 0.8 and (len(skor) == 1 or skor[0][0] - skor[1][0] >= 0.1):
-            pasangan[k["folder"].name] = skor[0][1]; sisa.pop(skor[0][1]["id"])
+            pasangan[id_konten(k["folder"])] = skor[0][1]; sisa.pop(skor[0][1]["id"])
     return pasangan, list(sisa.values())
 
 
@@ -150,12 +150,12 @@ def simpan(konten, pasangan, dasar, lanjut, unggahan):
         w = csv.DictWriter(f, fieldnames=KOLOM)
         if baru: w.writeheader()
         for k in konten:
-            v = pasangan.get(k["folder"].name)
+            v = pasangan.get(id_konten(k["folder"]))
             if not v: continue
             s = k["status"]; vid = v["id"]
             t = datetime.datetime.fromisoformat(terbit_map[vid].replace("Z", "+00:00"))
             umur = round((SEKARANG - t).total_seconds() / 3600, 1)
-            baris = {"diambil_utc": SEKARANG.isoformat(timespec="minutes"), "content_id": k["folder"].name, "video_id": vid, "umur_jam": umur,
+            baris = {"diambil_utc": SEKARANG.isoformat(timespec="minutes"), "content_id": id_konten(k["folder"]), "video_id": vid, "umur_jam": umur,
                      "format": s.get("format_resep") or s.get("seri") or s.get("format") or "lama", **dasar.get(vid, {}), **((lanjut or {}).get(vid, {}))}
             w.writerow({c: baris.get(c, "") for c in KOLOM})
             yt = s.setdefault("terbit", {}).setdefault("youtube", {})
@@ -191,7 +191,7 @@ def main():
     simpan(konten, pasangan, dasar, lanjut, unggahan)
     print(f"Unggahan di channel: {len(unggahan)} · cocok dengan folder: {len(pasangan)} · folder tanpa pasangan: {len(konten) - len(pasangan)}")
     for k in konten:
-        if k["folder"].name not in pasangan and k["status"].get("tahap") == "tayang":
+        if id_konten(k["folder"]) not in pasangan and k["status"].get("tahap") == "tayang":
             print(f"  BELUM COCOK: {k['folder'].name} (judul rencana: \"{k['judul'][:60]}\") → judul di YouTube mungkin diubah; isi ID manual")
     for u in tak_dikenal:
         print(f"  Video channel tanpa folder: {u['id']} \"{u['judul'][:60]}\"")

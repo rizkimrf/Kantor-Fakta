@@ -16,11 +16,32 @@
     },
     "tiktok": {
       "id": "manual",
-      "waktu": "2026-12-26T11:28:40Z"
+      "waktu": "2026-12-26T11:28:40Z",
+      "video_id": "7723572809271627015",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7723572809271627015?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "youtube": {
       "id": "cnl07c0j96o",
       "waktu": "2026-12-26T12:57:21Z"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-27T10:25+00:00",
+      "video_id": "cnl07c0j96o",
+      "umur_jam": 22.9,
+      "views": 2687,
+      "likes": 21,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-27T10:25+00:00",
+      "platform_id": "7723572809271627015",
+      "umur_jam": 23.0,
+      "views": 470,
+      "likes": 17,
+      "komentar": 0,
+      "share": 5
     }
   }
 }

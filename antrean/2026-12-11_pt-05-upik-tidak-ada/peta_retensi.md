@@ -1,5 +1,5 @@
 # Peta retensi — Jam satu kurang lima, Upik hilang dari studio terkunci
-YouTube `HcgV88wEMIg` · durasi 1:04 · penonton organik · data s.d. 2026-12-24 (dibuat `scripts/peta_retensi.py`)
+YouTube `HcgV88wEMIg` · durasi 1:04 · penonton organik · data s.d. 2026-12-27 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -15,7 +15,7 @@ Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.59; 0,50 =
 ## 3 titik bocor terbesar (tempat penonton pergi)
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
-| 0:05 | −11.1 poin | Ratih: "Pintu studio masih digerendel dari dalam." |
+| 0:05 | −11.0 poin | Ratih: "Pintu studio masih digerendel dari dalam." |
 | 0:07 | −8.2 poin | Ratih: "Upik biasa tidur di bangku warung Nek Ijah, tepat di depan studio." |
 | 0:09 | −3.9 poin | Ratih: "Upik biasa tidur di bangku warung Nek Ijah, tepat di depan studio." |
 

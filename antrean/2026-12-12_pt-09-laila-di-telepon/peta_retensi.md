@@ -1,5 +1,5 @@
 # Peta retensi — Bisikan di telepon memanggil nama penyiar, terakhir namaku
-YouTube `BnR4p_lMHFE` · durasi 1:27 · penonton organik · data s.d. 2026-12-24 (dibuat `scripts/peta_retensi.py`)
+YouTube `BnR4p_lMHFE` · durasi 1:27 · penonton organik · data s.d. 2026-12-27 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -17,7 +17,7 @@ Dibanding video YouTube lain sepanjang ini: **di atas rata-rata** (skor 0.62; 0,
 |---|---|---|
 | 0:03 | −4.0 poin | Ratih: "Termasuk yang kabelnya sudah dicabut." |
 | 0:06 | −10.8 poin | Ratih: "Aku Ratih, penyiar Radio Kentongan." |
-| 0:10 | −4.8 poin | Ratih: "Tujuh tahun lalu, adikku Laila hilang setelah menelepon radio ini." |
+| 0:10 | −5.0 poin | Ratih: "Tujuh tahun lalu, adikku Laila hilang setelah menelepon radio ini." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)
 - Kenapa orang pergi di titik itu (janji terlambat? jeda? istilah? gambar diam?): …

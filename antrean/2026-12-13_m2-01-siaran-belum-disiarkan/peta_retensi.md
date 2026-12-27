@@ -1,5 +1,5 @@
 # Peta retensi — Radio anak ini memutar suaraku sebelum aku bicara
-YouTube `2Xlapkit-UU` · durasi 1:01 · penonton organik · data s.d. 2026-12-24 (dibuat `scripts/peta_retensi.py`)
+YouTube `2Xlapkit-UU` · durasi 1:01 · penonton organik · data s.d. 2026-12-27 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -1,10 +1,11 @@
 {
  "playlist": "satu-kasus",
- "tahap": "paket_siap",
+ "tahap": "siap_upload",
  "masalah": null,
  "riwayat": [
   "26 Des 02.40 WITA: suara direkam sekali (izin Bos 02.35). Berikutnya: pra_konten.",
-  "26 Des 10.35 WITA: pra-konten selesai, Dimas PASS putaran 2, paket laptop dibungkus. Berikutnya: render di laptop Bos."
+  "26 Des 10.35 WITA: pra-konten selesai, Dimas PASS putaran 2, paket laptop dibungkus. Berikutnya: render di laptop Bos.",
+  "Ditandai Bos \"Siap upload\" di tab Kalender (dicatat sesi 18.17, 27 Des)."
  ],
  "dikerjakan": null
 }

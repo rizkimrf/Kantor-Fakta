@@ -17,7 +17,7 @@ import argparse, datetime, hashlib, json, os, re, statistics, sys, urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _umum import ROOT, muat_env
+from _umum import ROOT, berkas_status, id_konten, muat_env
 
 muat_env()
 SEKARANG = datetime.datetime.now(datetime.timezone.utc)
@@ -43,13 +43,13 @@ def persen(x):
 
 
 def video_kita(folder_arg, uji):
-    daftar = [Path(folder_arg)] if folder_arg else sorted(p.parent for p in (ROOT / "antrean").glob("*/status.json"))
+    daftar = [Path(folder_arg)] if folder_arg else [p.parent for p in berkas_status()]
     for f in daftar:
         s = json.loads((f / "status.json").read_text(encoding="utf-8"))
         yid = (((s.get("terbit") or {}).get("youtube")) or {})
         yid = yid.get("id") if isinstance(yid, dict) else None
         if uji and not (isinstance(yid, str) and ID_RE.match(yid)) and (f / "audio" / "waktu_kata.json").exists():
-            yid = "UJI" + hashlib.md5(f.name.encode()).hexdigest()[:8]
+            yid = "UJI" + hashlib.md5(id_konten(f).encode()).hexdigest()[:8]
         if isinstance(yid, str) and ID_RE.match(yid):
             yield f, s, yid
 
@@ -93,7 +93,7 @@ def detail_video(api, ids, uji, folders):
         out = {}
         for f, s, yid in folders:
             kata = json.loads((f / "audio" / "waktu_kata.json").read_text(encoding="utf-8"))["kata"]
-            out[yid] = {"judul": s.get("judul") or f.name, "durasi": int(kata[-1]["selesai"] + 2),
+            out[yid] = {"judul": s.get("judul") or id_konten(f), "durasi": int(kata[-1]["selesai"] + 2),
                         "terbit": (SEKARANG - datetime.timedelta(days=5)).isoformat()}
         return out
     out = {}
@@ -197,11 +197,11 @@ def main():
                     continue
         baris, jenis = kurva(api, yid, terbit.date().isoformat(), uji)
         if not baris:
-            print(f"  {f.name}: kurva retensi belum tersedia (data YouTube biasanya lengkap 2–3 hari setelah tayang)")
+            print(f"  {id_konten(f)}: kurva retensi belum tersedia (data YouTube biasanya lengkap 2–3 hari setelah tayang)")
             continue
         titik, ringkas, bocor = analisa(f, baris, v["durasi"])
         c = ctr.get(yid)
-        fj.write_text(json.dumps({"diambil_utc": SEKARANG.isoformat(timespec="minutes"), "folder": f.name, "judul": v["judul"],
+        fj.write_text(json.dumps({"diambil_utc": SEKARANG.isoformat(timespec="minutes"), "folder": id_konten(f), "judul": v["judul"],
                                   "durasi": v["durasi"], "terbit": v["terbit"], "jenis": jenis, "ringkas": ringkas,
                                   "bocor": bocor, "ctr": c, "titik": titik}, ensure_ascii=False), encoding="utf-8")
         md = [f"# Peta retensi — {v['judul']}",
@@ -220,11 +220,11 @@ def main():
         md += ["", "## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)",
                "- Kenapa orang pergi di titik itu (janji terlambat? jeda? istilah? gambar diam?): …",
                "- Aturan baru untuk naskah berikutnya: …"]
-        out = (dasar / "antrean" / f.name / "peta_retensi.md") if uji else (f / "peta_retensi.md")
+        out = (dasar / "antrean" / id_konten(f) / "peta_retensi.md") if uji else (f / "peta_retensi.md")
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text("\n".join(md) + "\n", encoding="utf-8")
         dibuat += 1
-        print(f"  {f.name}: detik 3 {persen(ringkas['detik_3'])} · akhir {persen(ringkas['akhir'])} · bocor terbesar "
+        print(f"  {id_konten(f)}: detik 3 {persen(ringkas['detik_3'])} · akhir {persen(ringkas['akhir'])} · bocor terbesar "
               + (f"{mmss(max(bocor, key=lambda b: b['turun_poin'])['detik'])}" if bocor else "–"))
 
     semua = []

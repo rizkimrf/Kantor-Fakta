@@ -4,6 +4,7 @@ Sumber: data/snapshot_youtube.csv (utama), data/snapshot_tiktok.csv, data/snapsh
 Hanya angka asli; yang belum ada = None. Video diiklankan dikeluarkan dari median & diberi tanda."""
 import csv, datetime, json, statistics
 from pathlib import Path
+from _umum import berkas_status, id_konten
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -33,9 +34,10 @@ def per_seribu(a, views):
 
 
 yt, tt, ig, fb = terbaru("snapshot_youtube.csv"), terbaru("snapshot_tiktok.csv"), terbaru("snapshot_instagram.csv"), terbaru("snapshot_facebook.csv")
+FOLDER = {id_konten(s.parent): s.parent for s in berkas_status()}
 video = []
 for cid in sorted(set(yt) | set(tt) | set(ig) | set(fb)):
-    folder = ROOT / "antrean" / cid
+    folder = FOLDER.get(cid, ROOT / "antrean" / cid)
     s = json.loads((folder / "status.json").read_text(encoding="utf-8")) if (folder / "status.json").exists() else {}
     judul = s.get("judul") or ""
     if not judul and (folder / "unggah.json").exists():

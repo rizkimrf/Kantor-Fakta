@@ -15,7 +15,7 @@ Pemakaian: python scripts/statistik_sosial.py              (TikTok + Instagram; 
 """
 import csv, datetime, difflib, json, os, re, sys, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
-from _umum import ROOT, muat_env
+from _umum import ROOT, berkas_status, id_konten, muat_env
 
 muat_env()
 UJI = "--uji-lokal" in sys.argv
@@ -51,7 +51,7 @@ def norm(t):
 
 def folder_konten(platform):
     hasil = []
-    for st in sorted((ROOT / "antrean").glob("*/status.json")):
+    for st in berkas_status():
         s = json.loads(st.read_text(encoding="utf-8"))
         if s.get("tahap") not in ("tayang", "terjadwal", "disetujui"):
             continue
@@ -73,7 +73,7 @@ def cocokkan(konten, posting):
             if k["jadwal"]:
                 j = datetime.datetime.fromisoformat(k["jadwal"]).astimezone(datetime.timezone.utc)
                 if abs((p["waktu"] - j).total_seconds()) > 3 * 86400: continue
-            kandidat.append((r, k["folder"].name, p["id"], p))
+            kandidat.append((r, id_konten(k["folder"]), p["id"], p))
     for r, nama, pid, p in sorted(kandidat, key=lambda x: -x[0]):
         if nama in pasangan or pid in terpakai: continue
         pasangan[nama] = p; terpakai.add(pid)
@@ -87,10 +87,10 @@ def tulis(platform, konten, pasangan, angka):
         w = csv.DictWriter(h, fieldnames=KOLOM)
         if baru: w.writeheader()
         for k in konten:
-            p = pasangan.get(k["folder"].name)
+            p = pasangan.get(id_konten(k["folder"]))
             if not p: continue
             s = k["status"]
-            baris = {"diambil_utc": SEKARANG.isoformat(timespec="minutes"), "content_id": k["folder"].name, "platform_id": p["id"],
+            baris = {"diambil_utc": SEKARANG.isoformat(timespec="minutes"), "content_id": id_konten(k["folder"]), "platform_id": p["id"],
                      "umur_jam": round((SEKARANG - p["waktu"]).total_seconds() / 3600, 1),
                      "format": s.get("format_resep") or s.get("seri") or s.get("format") or "lama", **angka.get(p["id"], {})}
             w.writerow({c: baris.get(c, "") for c in KOLOM})

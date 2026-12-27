@@ -5,6 +5,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def berkas_status():
+    """Semua status.json konten: antrean/ (lama) + laporan/<tanggal>/naskah/cNN dan laporan/<tanggal>/panjang-*/jadi (Cerita 8 ke atas)."""
+    lap = ROOT / "laporan"
+    return sorted((ROOT / "antrean").glob("*/status.json")) + sorted(lap.glob("*/naskah/c*/status.json")) + sorted(lap.glob("*/panjang-*/jadi/status.json"))
+
+
+def id_konten(folder):
+    """Content ID = nama folder; video panjang (folder `jadi`) memakai nama folder induknya."""
+    folder = Path(folder)
+    return folder.parent.name if folder.name == "jadi" else folder.name
+
+
 def muat_env():
     env = ROOT / ".env"
     if not env.exists():  # di cloud, kunci datang dari pengaturan environment claude.ai/code (bukan file .env)
