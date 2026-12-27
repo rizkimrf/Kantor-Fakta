@@ -1,3 +1,5 @@
+SELESAI 28 Des 2026 01.57 WITA: Cerita 17 (46,8 dtk, 267 kredit) dan Cerita 18 (45,1 dtk, 270 kredit), total 537 dari batas 700. Jangan direkam lagi.
+
 # SIAP REKAM: Cerita 17 dan Cerita 18 (Ken, 28 Des 2026 01.55 WITA)
 Izin Bos (chat 28 Des 01.49): "produksi cerita 17-18 lagi, lalu buatkan jadi satu zip dari cerita 15", jawaban atas pertanyaan "Boleh saya rekam suara Cerita 17 dan Cerita 18 di ElevenLabs?". Hanya Cerita 17 dan 18, masing-masing satu kali, maksimal 700 kredit untuk keduanya. Cerita 19-20 BELUM boleh direkam.
 
