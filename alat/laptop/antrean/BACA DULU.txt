@@ -43,3 +43,7 @@ KALAU HANYA SAMPULNYA YANG DIGANTI
 Videonya tidak dibuat ulang. ANTREAN.bat hanya mengganti sampul di folder HASIL, kurang dari 2 menit.
 
 Tidak perlu internet saat membuat video. Tidak memakai token Claude.
+
+BERSIHKAN.bat
+Menghapus sisa kerja render di dalam Ubuntu, lalu merapatkan disknya supaya drive C lega.
+Tidak menyentuh CERITA, HASIL, ARSIP, dan MESIN\histori.

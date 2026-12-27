@@ -806,3 +806,6 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 
 ## Flashdisk (Bos 27 Des 18.42)
 - Bos mau folder Radio Kentongan di flashdisk. Keempat .bat sekarang menyambungkan drive lepas ke Ubuntu dulu (`mount -t drvfs`); di drive D jalurnya sama seperti sebelumnya. BELUM pernah diuji di Windows sungguhan. Render tetap di drive C (±19 GB untuk video panjang).
+
+## BERSIHKAN.bat (Bos 27 Des 18.45)
+- Hapus sisa kerja di Ubuntu (`MESIN/bersih.py`), lalu rapatkan disk Ubuntu dengan diskpart (`MESIN/kecilkan.ps1`). Bagian Ubuntu diuji di sini, bagian Windows belum pernah dijalankan di laptop sungguhan.
