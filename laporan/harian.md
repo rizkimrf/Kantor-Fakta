@@ -821,3 +821,9 @@ Median organik YouTube % ditonton: lama 51,0% (9) · A 53,2% (4) · B 63,6% (5) 
 
 ## Tambahan Ken, 28 Des dini hari
 Cerita 17 dan 18 direkam (537 kredit), Dimas PASS putaran 2, lulus simulasi laptop penuh. Paket "Cerita 15 sampai 18.zip" dikirim ke Bos (menggantikan paket 15-16). Berikutnya: Cerita 19 dan 20 menunggu izin rekam Bos.
+
+## Laporan Senin 28 Des (Ken, 08.55 WITA) — WAJIB dibaca sesi 09.47 & 18.17
+- Cerita 11 dan 12 sudah tayang Min 27 Des (tanda unggah manual Bos diproses; status.json → tayang). Slot Sen 28 Des 19.30 jadi kosong; menunggu keputusan Bos, kalender tidak digeser sendiri.
+- Uji bentuk pendek belum 48 jam: sesi 18.17 Rab 30 Des menilai Cerita 8, 9, 11 (butuh tangkapan Studio).
+- 5 kartu baru `menunggu` di Kantor Visual (Cerita 21–24, Panjang 3), cek_orisinal bersih. Belum naskah final: label pembicara perlu diubah ke format naskah (RATIH, TAMU …) dan Cerita 22 dibawa masuk rumah (E13). Bank kata kembali habis → Laras mengisi ulang.
+- Detail: `laporan/2026-12-28/laporan.md`.

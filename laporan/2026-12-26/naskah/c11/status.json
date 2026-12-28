@@ -1,11 +1,33 @@
 {
- "playlist": "satu-kasus",
- "tahap": "siap_upload",
- "masalah": null,
- "riwayat": [
-  "26 Des 02.40 WITA: suara direkam sekali (izin Bos 02.35). Berikutnya: pra_konten.",
-  "26 Des 10.35 WITA: pra-konten selesai, Dimas PASS putaran 2, paket laptop dibungkus. Berikutnya: render di laptop Bos.",
-  "Ditandai Bos \"Siap upload\" di tab Kalender (dicatat sesi 18.17, 27 Des)."
- ],
- "dikerjakan": null
+  "playlist": "satu-kasus",
+  "tahap": "tayang",
+  "masalah": null,
+  "riwayat": [
+    "26 Des 02.40 WITA: suara direkam sekali (izin Bos 02.35). Berikutnya: pra_konten.",
+    "26 Des 10.35 WITA: pra-konten selesai, Dimas PASS putaran 2, paket laptop dibungkus. Berikutnya: render di laptop Bos.",
+    "Ditandai Bos \"Siap upload\" di tab Kalender (dicatat sesi 18.17, 27 Des)."
+  ],
+  "dikerjakan": null,
+  "terbit": {
+    "youtube": {
+      "id": "manual",
+      "waktu": "2026-12-27T12:02:42Z",
+      "catatan": "unggah manual (Kantor Visual)"
+    },
+    "tiktok": {
+      "id": "manual",
+      "waktu": "2026-12-27T12:02:42Z",
+      "catatan": "unggah manual (Kantor Visual)"
+    },
+    "instagram": {
+      "id": "manual",
+      "waktu": "2026-12-27T12:02:42Z",
+      "catatan": "unggah manual (Kantor Visual)"
+    },
+    "facebook": {
+      "id": "manual",
+      "waktu": "2026-12-27T12:02:42Z",
+      "catatan": "unggah manual (Kantor Visual)"
+    }
+  }
 }

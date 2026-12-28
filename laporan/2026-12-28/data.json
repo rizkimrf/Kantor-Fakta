@@ -1,0 +1,139 @@
+{
+ "diambil": "2026-12-28 ±08.30-08.45 WITA",
+ "sumber": {
+  "skrip_statistik": "tidak jalan: kunci YouTube/TikTok/IG/FB kosong di sesi Senin",
+  "youtube_analytics": "Supermetrics YT2 LatestVideos 20-28 Des (data analitik baru sampai ±25-26 Des)",
+  "youtube_publik": "Firecrawl youtube-com channel_shorts + video_details 28 Des 00.40 UTC",
+  "tiktok": "Supermetrics TIKBA videos 20-27 Des",
+  "snapshot": "data/snapshot_youtube.csv 26 & 27 Des 10.2x UTC"
+ },
+ "subscriber_youtube": {
+  "21_des": 100,
+  "28_des": 134
+ },
+ "youtube": {
+  "c05": {
+   "id": "RkXx0D7nKOI",
+   "bentuk": "lama",
+   "tayang": "25 Des 18.32",
+   "durasi": 78,
+   "views_48j_kira": 1166,
+   "views_publik": "1,1 rb",
+   "ditonton_pct": 47.17,
+   "subs": 2,
+   "share": 1
+  },
+  "c06": {
+   "id": "3pU4hX55Iz0",
+   "bentuk": "lama",
+   "tayang": "24 Des 20.20",
+   "durasi": 81,
+   "views_46j": 4288,
+   "views_publik": "4,3 rb",
+   "ditonton_pct": 40.57,
+   "subs": 4,
+   "share": 2,
+   "tetap_menonton": 50.2
+  },
+  "c07": {
+   "id": "4U2yOWLH-y8",
+   "bentuk": "lama",
+   "tayang": "25 Des 20.58",
+   "durasi": 69,
+   "views_45j": 1568,
+   "views_publik": "1,5 rb",
+   "ditonton_pct": 59.28,
+   "subs": 4,
+   "share": 1
+  },
+  "c08": {
+   "id": "cnl07c0j96o",
+   "bentuk": "pendek",
+   "tayang": "26 Des 19.30",
+   "views_publik_37j": "2,7 rb",
+   "views_23j": 2687,
+   "ditonton_pct": null
+  },
+  "c09": {
+   "id": "KvAokMHig-s",
+   "bentuk": "pendek",
+   "tayang": "26 Des 21.00",
+   "views_publik_35j": "5,2 rb",
+   "views_21j": 4812,
+   "ditonton_pct": null
+  },
+  "c11": {
+   "id": "SJtCfrtVAnE",
+   "bentuk": "pendek",
+   "tayang": "27 Des ±18.33",
+   "views_publik_14j": "2,9 rb",
+   "ditonton_pct": null
+  },
+  "c12": {
+   "id": "x27cxHxOGnI",
+   "bentuk": "pendek",
+   "tayang": "27 Des ±20.10",
+   "views_publik_12j": "1,2 rb",
+   "ditonton_pct": null
+  },
+  "panjang1": {
+   "id": "53Q5XIkeOOA",
+   "tayang": "27 Des 16.53",
+   "durasi": 530,
+   "views_16j": 58,
+   "suka": 3,
+   "jam_tonton": null
+  }
+ },
+ "tiktok": {
+  "c05": {
+   "views": 349,
+   "rata_tonton_dtk": 14.45,
+   "durasi": 77.97,
+   "tamat_pct": 3.06,
+   "share": 2
+  },
+  "c06": {
+   "views": 3035,
+   "rata_tonton_dtk": 34.9,
+   "durasi": 80.33,
+   "tamat_pct": 11.33,
+   "share": 15
+  },
+  "c07": {
+   "views": 1165,
+   "rata_tonton_dtk": 22.06,
+   "durasi": 68.13,
+   "tamat_pct": 6.02,
+   "share": 3
+  },
+  "c08": {
+   "views": 481,
+   "rata_tonton_dtk": 36.03,
+   "durasi": 53.8,
+   "tamat_pct": 13.58,
+   "share": 5
+  },
+  "c09": {
+   "views": 267,
+   "rata_tonton_dtk": 22.99,
+   "durasi": 51.93,
+   "tamat_pct": 8.81,
+   "share": 1
+  },
+  "c11": {
+   "views": 106,
+   "rata_tonton_dtk": 22.96,
+   "durasi": 48.83,
+   "tamat_pct": 10.18,
+   "share": 0
+  },
+  "c12": {
+   "views": 2874,
+   "rata_tonton_dtk": 40.81,
+   "durasi": 52.63,
+   "tamat_pct": 13.82,
+   "share": 5
+  }
+ }
+}
