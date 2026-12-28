@@ -1,33 +1,51 @@
-# Evaluasi harian — Min 27 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
-Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.25 UTC; kurva baru: **Cerita 6**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
-**Malam ini:** 21.00 Cerita 11 Bukan Urusan Kita, ditandai Bos siap diunggah; kartunya lengkap (judul, deskripsi dengan baris fiksi, caption, komentar tersemat, sampul). **19.30 kosong**, seperti rencana: hari ini jatah video panjang.
+# Evaluasi harian — Sen 28 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.22 UTC; kurva baru: **Cerita 5 dan 7**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
+**Malam ini:** 21.00 Cerita 13 Cuma Masuk Angin, siap diunggah; kartunya lengkap (judul, deskripsi dengan baris fiksi, caption, komentar tersemat, sampul). **19.30 kosong** (Cerita 12 sudah tayang kemarin). Cerita 14 sudah dirender dan bisa dimajukan, tetapi slot Sel 29 Des 19.30 jadi kosong.
 
 ## Putusan
-**Cerita 6 TIDAK LULUS:** tetap menonton **49,3%** (syarat 60%), rata-rata ditonton **40,4%** (syarat 75%), dari 4.246 views. Bertahan detik 5 ke 10: 73%, terbaik di antara K04 70%, P3 62%, P1 62%, P2 61%.
+**Cerita 5 dan Cerita 7 TIDAK LULUS.** Bentuk lama selesai dibaca: **0 dari 3 lulus**.
 
-| | C5 lama | C6 lama | C7 lama | C8 pendek | C9 pendek |
-|---|---|---|---|---|---|
-| Umur (YouTube) | 47,9 jam | 70,1 jam | 45,4 jam | 22,9 jam | 21,4 jam |
-| YouTube views | 1.166 | 4.307 | 1.568 | 2.687 | **4.812** |
-| Tetap menonton | belum ada | 49,3% | belum ada | belum ada | belum ada |
-| Rata-rata ditonton | belum ada | 40,4% | belum ada | belum ada | belum ada |
-| TikTok views | 346 | 3.023 | 1.160 | 470 | 247 |
-| TikTok rata-rata tonton | 14,4 dtk (18%) | 35,0 dtk (44%) | 22,1 dtk (32%) | **35,7 dtk (66%)** | 22,7 dtk (44%) |
-| TikTok tamat | 3,1% | 11,4% | 6,0% | 12,8% | 9,1% |
-| TikTok dibagikan | 2 | 15 | 3 | 5 | 1 |
-| Instagram views* | **36.431** | 2.210 | 9.554 | 19.535 | 2.804 |
+| Bentuk lama | Cerita 5 | Cerita 6 | Cerita 7 | Syarat |
+|---|---|---|---|---|
+| Tetap menonton | 59,3% (nyaris) | 49,5% | 54,0% | >= 60% |
+| Rata-rata ditonton | 47,2% | 40,6% | **59,3%** | >= 75% |
+| Detik 5 ke 10 | 77% | 73% | 76% | - |
+| YouTube views (umur) | 1.182 (72 jam) | 4.317 (94 jam) | 1.580 (69 jam) | - |
+| TikTok views | 350 | 3.042 | 1.165 | - |
+| TikTok rata-rata tonton | 14,7 dtk (19%) | 34,9 dtk (43%) | 22,1 dtk (32%) | - |
+| TikTok tamat | 3,2% | 11,3% | 6,1% | - |
+| TikTok dibagikan | 2 | 15 | 3 | - |
+| Instagram views* | 37.761 | 2.216 | 9.608 | - |
+
+| Bentuk pendek | Cerita 8 | Cerita 9 | Cerita 11 | Cerita 12 |
+|---|---|---|---|---|
+| Umur (YouTube) | 46,9 jam | 45,3 jam | 23,8 jam | 22,3 jam |
+| YouTube views | 2.729 | **5.210** | **4.375** | 1.316 |
+| Tetap menonton, rata-rata ditonton | belum ada | belum ada | belum ada | belum ada |
+| TikTok views | 483 | 268 | 174 | **2.988** |
+| TikTok rata-rata tonton | 36,3 dtk (67%) | 22,9 dtk (44%) | 23,8 dtk (49%) | **41,9 dtk (80%)** |
+| TikTok tamat | 13,8% | 8,8% | 8,6% | 13,9% |
+| TikTok dibagikan | 5 | 1 | 0 | 5 |
+| Instagram views* | 20.563 | 2.919 | 3.987 | 9.555 |
 
 *Kemungkinan termasuk tayangan Facebook. Rata-rata ditonton Instagram dan views Facebook: belum ada.
-- **Cerita 5** sudah 48 jam, tetapi angka YouTube-nya belum keluar (telat ±2 hari). **Cerita 7** genap 48 jam malam ini 20.59. Keduanya dibaca lagi Senin.
-- **Bentuk lama lawan pendek, umur 21-24 jam di YouTube:** pendek 4.812 dan 2.687; lama 4.241 (C6), 1.482 (C7), 1.117 (C5). Pendek mulai lebih baik daripada C5 dan C7, tetapi C6 juga mulai tinggi lalu tidak lulus. Belum ada pemenang.
-- Persen TikTok bentuk pendek terbantu durasinya (52-54 detik lawan 68-80). Dalam detik, C8 setara C6 dan C9 setara C7.
-- **Tujuh Piring** tayang di YouTube 16.53 (jadwal 09.00): 16 views di 1,5 jam, belum masuk umur baca.
+- **Cerita 8 dan 9** genap 48 jam malam ini (19.31 dan 21.04), tetapi angka retensi YouTube-nya belum keluar (telat 2-3 hari). Belum diputuskan; dibaca lagi Sel 29 dan Rab 30 Des.
+- **Lama lawan pendek, YouTube di umur 21-24 jam:** pendek 4.812 · 4.375 · 2.687 · 1.316 (median 3.531); lama 4.241 · 1.482 · 1.117 (median 1.482). Pendek lebih ramai, tetapi ramai belum berarti lulus: Cerita 6 juga ramai.
+- **TikTok:** pendek median 58% durasi, lama 32%. Sebagian karena durasinya lebih pendek (49-54 detik lawan 68-80).
+- **E13 (benda di dalam rumah):** gelas 67% dan tangga 80%, lawan lampu sumur 44% dan pohon 49%. Baru 4 cerita, tetap hipotesis.
+- **Tujuh Piring** 25,5 jam: 97 views, 3 suka; jam tonton belum ada. Arah dinilai sesudah 5 video.
 
 ## Tempat penonton pergi (saran untuk cerita, kalimat pertama, judul)
-Cerita 6 turun 12,5 poin di detik 13: "Di rumah itu cuma ada Nenek, Rara, dan Paman." K04, P1, P2, dan P3 juga turun (5,7-8,8 poin) di kalimat pengantar "Malam ini ...". Jadi 5 dari 5 cerita berkurva kehilangan penonton di kalimat yang mengenalkan orang atau tempat.
-**Saran:** detik 5-15 berisi kejadian berikutnya, bukan perkenalan. Naskah Cerita 15-20 sudah begitu. Gambar, pemeran, dan suara tidak diubah.
+Tiga dari tiga cerita lama kehilangan penonton di kalimat latar Ratih, tepat sesudah "kota, tahun":
+- Cerita 5, detik 23 (-5,3 poin): "Kata Bapak, Ibu pergi."
+- Cerita 6, detik 13 (-12,5 poin): "Di rumah itu cuma ada Nenek, Rara, dan Paman."
+- Cerita 7, detik 19 (-6,1 poin): "Pesan Kakek, jam itu untuk Rara."
 
-## Cek sesudah tayang (data YouTube, 18.25)
+**Saran:** kota dan tahun cukup di deskripsi, dan latar masa lalu diberikan lewat kejadian atau dialog. Naskah Cerita 13-18 sudah tanpa kalimat kota-tahun di awal, tetapi masih punya satu kalimat latar Ratih (contoh Cerita 13: "Seminggu Nenek minta diantar ke dokter."). Kalimat itu yang diperiksa saat kurvanya keluar. Gambar, pemeran, dan suara tidak diubah.
+
+**Koreksi alat:** `peta_retensi.py` mencocokkan kurva Cerita 5 dengan suara versi lama (cerita Bayu), jadi kalimat bocornya salah. Sudah diperbaiki lewat `waktu_kata_tayang` di `status.json`.
+
+## Cek sesudah tayang (data YouTube, 18.24)
 | | Baris "Cerita fiksi" | Komentar Ratih | Kategori |
 |---|---|---|---|
 | Cerita 5 | ada | belum | masih Education |
@@ -35,19 +53,20 @@ Cerita 6 turun 12,5 poin di detik 13: "Di rumah itu cuma ada Nenek, Rara, dan Pa
 | Cerita 7 | **belum** | belum | masih Education |
 | Cerita 8 | ada | **belum** | Entertainment |
 | Cerita 9 | ada | ada | Entertainment |
+| Cerita 11 | ada | **belum** | Entertainment |
+| Cerita 12 | ada | **belum** | Entertainment |
 | Tujuh Piring | ada | ada | Entertainment |
 
 Data publik menunjukkan komentarnya ada, tetapi tidak menunjukkan apakah sudah disematkan.
-**Tugas Bos:** baris fiksi di Cerita 6 dan 7; kategori Hiburan di Cerita 5-7; komentar Ratih di Cerita 5-8; unggah `subtitle.srt` Tujuh Piring (YouTube belum membaca subtitle).
+**Tugas Bos:** komentar Ratih di Cerita 5, 6, 7, 8, 11, 12; baris fiksi di Cerita 6 dan 7; kategori Hiburan di Cerita 5-7; `subtitle.srt` Tujuh Piring (belum terbaca).
 
 ## Akun
-Subscriber YouTube 130 (+13) · TikTok 794 (+1) · Facebook 103 (+23) · Instagram 39.
+Subscriber YouTube 136 (+6) · TikTok 794 (+0) · Facebook 104 (+1) · Instagram 41 (+2).
 
 ## Untuk sesi 09.47
-1. **Cerita 17-20 disetujui Bos** (tombol Produksi, 27 Des 16.36). Itu izin naskah, BUKAN izin rekam. Cerita 15-20 belum punya `SIAP-REKAM.md` yang terbuka. Suara C15 dibutuhkan Senin pagi untuk slot Sel 29 Des 21.00.
-2. Kartu usulan yang menunggu Bos sekarang 0 (minimal 4): siapkan usulan baru. Teks unggahan Cerita 17-20 di Kalender baru judul.
-3. Statistik dulu hanya membaca `antrean/`, jadi Cerita 8 ke atas tidak terhitung. Sudah diperbaiki (`berkas_status()` di `scripts/_umum.py`). Syaratnya: `status.json` cerita yang sudah diunggah bertahap `tayang`.
-4. Senin malam: Cerita 8 dan 9 genap 48 jam (19.31 dan 21.04).
+1. **Cerita 15 tayang Sel 29 Des 21.00 dan masih tercatat "Render"**: Bos perlu merendernya di laptop sebelum itu.
+2. Cerita 19 dan 20 belum punya izin rekam (paling lambat Rab 30 Des). Lima kartu usulan (Cerita 21-24, Panjang 3) menunggu pilihan Bos; Sab 2 dan Min 3 Jan masih kosong.
+3. Naskah Cerita 21 ke atas: tanpa kalimat "kota, tahun" yang diikuti kalimat latar di 25 detik pertama.
 
 ---
 

@@ -1,5 +1,5 @@
 # Peta retensi — Gantungan Upik kembar dengan foto penyiar pertama kami
-YouTube `IOcK6NVP0D0` · durasi 1:11 · penonton organik · data s.d. 2026-12-25 (dibuat `scripts/peta_retensi.py`)
+YouTube `IOcK6NVP0D0` · durasi 1:11 · penonton organik · data s.d. 2026-12-28 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -16,8 +16,8 @@ Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.59; 0,50 =
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
 | 0:06 | −9.7 poin | Ratih: "Aku Ratih, penyiar malam Radio Kentongan." |
-| 0:09 | −2.7 poin | Ratih: "Semalam, siaranku untuk besok malam putus di tengah kalimat." |
-| 0:11 | −5.2 poin | Ratih: "Semalam, siaranku untuk besok malam putus di tengah kalimat." |
+| 0:08 | −2.7 poin | Ratih: "Semalam, siaranku untuk besok malam putus di tengah kalimat." |
+| 0:11 | −5.1 poin | Ratih: "Semalam, siaranku untuk besok malam putus di tengah kalimat." |
 
 ## Untuk naskah berikutnya (Rudi/Ken isi, lalu salin aturannya ke laporan/harian.md)
 - Kenapa orang pergi di titik itu (janji terlambat? jeda? istilah? gambar diam?): …

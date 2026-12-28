@@ -10,14 +10,18 @@
   "dikerjakan": null,
   "terbit": {
     "youtube": {
-      "id": "manual",
+      "id": "SJtCfrtVAnE",
       "waktu": "2026-12-27T12:02:42Z",
-      "catatan": "unggah manual (Kantor Visual)"
+      "catatan": "unggah manual (Kantor Visual)",
+      "url": "https://youtube.com/shorts/SJtCfrtVAnE",
+      "dicocokkan": "judul (otomatis, statistik_youtube.py)"
     },
     "tiktok": {
       "id": "manual",
       "waktu": "2026-12-27T12:02:42Z",
-      "catatan": "unggah manual (Kantor Visual)"
+      "catatan": "unggah manual (Kantor Visual)",
+      "video_id": "7723929954471136564",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7723929954471136564?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
     },
     "instagram": {
       "id": "manual",
@@ -28,6 +32,25 @@
       "id": "manual",
       "waktu": "2026-12-27T12:02:42Z",
       "catatan": "unggah manual (Kantor Visual)"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-28T10:22+00:00",
+      "video_id": "SJtCfrtVAnE",
+      "umur_jam": 23.8,
+      "views": 4375,
+      "likes": 46,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-28T10:22+00:00",
+      "platform_id": "7723929954471136564",
+      "umur_jam": 23.8,
+      "views": 174,
+      "likes": 4,
+      "komentar": 3,
+      "share": 0
     }
   }
 }

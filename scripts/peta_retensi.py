@@ -57,6 +57,9 @@ def video_kita(folder_arg, uji):
 def kalimat_di(folder, t):
     """Kalimat yang sedang diucapkan di detik t (perkiraan dari waktu kata narasi)."""
     f = folder / "audio" / "waktu_kata.json"
+    st = folder / "status.json"  # versi yang tayang bisa berbeda dari audio di folder ini (Cerita 5): status.json -> "waktu_kata_tayang"
+    if st.exists() and (alih := json.loads(st.read_text(encoding="utf-8")).get("waktu_kata_tayang")):
+        f = ROOT / alih
     if not f.exists():
         return "(peta waktu kata tidak ada)"
     kata = json.loads(f.read_text(encoding="utf-8")).get("kata") or []

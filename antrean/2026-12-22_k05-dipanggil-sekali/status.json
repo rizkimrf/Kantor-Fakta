@@ -71,21 +71,27 @@
   "thumb_asset_id": "8c5b4bdca8579f136a71ef4cd772617c",
   "performa": {
     "youtube": {
-      "diambil_utc": "2026-12-27T10:25+00:00",
+      "diambil_utc": "2026-12-28T10:22+00:00",
       "video_id": "RkXx0D7nKOI",
-      "umur_jam": 47.9,
-      "views": 1166,
+      "umur_jam": 71.8,
+      "views": 1182,
       "likes": 19,
-      "komentar": 2
+      "komentar": 2,
+      "menit_ditonton": 447,
+      "rata_durasi_dtk": 36,
+      "persen_ditonton": 47.17,
+      "subscriber_didapat": 2,
+      "share": 1
     },
     "tiktok": {
-      "diambil_utc": "2026-12-27T10:25+00:00",
+      "diambil_utc": "2026-12-28T10:22+00:00",
       "platform_id": "7723193285447044353",
-      "umur_jam": 47.5,
-      "views": 346,
+      "umur_jam": 71.5,
+      "views": 350,
       "likes": 23,
       "komentar": 0,
       "share": 2
     }
-  }
+  },
+  "waktu_kata_tayang": "laporan/2026-12-24/kerja/v5/k05/audio/waktu_kata.json"
 }
