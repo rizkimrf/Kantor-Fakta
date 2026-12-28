@@ -51,6 +51,11 @@ Subscriber YouTube 130 (+13) · TikTok 794 (+1) · Facebook 103 (+23) · Instagr
 
 ---
 
+> **HASIL 09.47 (28 Des, 09.55 WITA): tidak ada pra-konten baru, 0 kredit.** Semua cerita yang sudah direkam (sampai Cerita 18) sudah berpaket; tidak ada SIAP-REKAM yang terbuka.
+> Teks unggahan Cerita 19 dan 20 lengkap (berkas `unggah.json` dan Kalender). `cek_kertas.py` 12/12 dan keaslian bersih. `cek_monetisasi.py` masih GAGAL di M1, M2, M3 karena manifes aset, adegan, dan catatan variasi baru dibuat saat pra-konten; Dimas belum memeriksa.
+> Tidak menulis naskah baru: stok 7 video sampai Kam 31 Des, dan 5 kartu menunggu Bos.
+> **Menunggu Bos:** izin rekam Cerita 19 dan 20 (paling lambat Rab 30 Des untuk tayang Jum 1 Jan) · slot Sen 28 Des 19.30 kosong · kartu Cerita 21-24 dan Panjang 3. Cerita 15 harus sudah dirender sebelum Sel 29 Des 21.00.
+
 **Rekaman 28 Des dini hari (01.57 WITA):** suara Cerita 17 & 18 SELESAI, masing-masing satu kali (izin Bos 01.49; 537 kredit, batas 700; saldo terpakai 15.849/31.322). Durasi suara 46,8 dan 45,1 detik; semua kata punya cap waktu, tidak ada jeda kosong panjang. Belum didengar telinga manusia. Ada di `laporan/2026-12-27/naskah/c17/audio` & `c18/audio`. Jangan direkam lagi. Berikutnya: pra-konten oleh Ken di chat; Cerita 19-20 belum punya izin rekam.
 
 **Rekaman 27 Des malam (22.48 WITA):** suara Cerita 15 & 16 SELESAI, masing-masing satu kali (izin Bos 22.43; 534 kredit, batas 700; saldo terpakai 15.312/31.322). Durasi suara 45,7 dan 44,7 detik; semua kata punya cap waktu, tidak ada jeda kosong panjang. Belum didengar telinga manusia. Ada di `laporan/2026-12-26/naskah/c15/audio` & `c16/audio`. Jangan direkam lagi. Berikutnya: pra-konten oleh Ken di chat; Cerita 17-20 belum punya izin rekam.

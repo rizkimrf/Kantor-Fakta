@@ -1,6 +1,51 @@
 {
+ "label_ai": true,
+ "label_konten_ai": true,
+ "catatan": "unggah manual",
+ "untuk_anak": false,
+ "kategori": "Entertainment",
  "jadwal": "2027-01-01 19:30 WITA",
  "youtube": {
-  "judul": "Sisirku penuh rambut putih, padahal rambutku hitam"
+  "judul": "Sisirku penuh rambut putih, padahal rambutku hitam",
+  "deskripsi": "Sisir Rara penuh rambut putih. Bapak bilang benang. Jam dua malam, ada yang duduk di pinggir kasurnya.\nSamarinda, 1995.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #samarinda",
+  "playlist": "Rara & Nenek",
+  "tag": [
+   "animasi horor",
+   "animasi horor indonesia",
+   "cerita horor",
+   "cerita horor animasi",
+   "cerita seram",
+   "horor indonesia",
+   "cerita horor samarinda"
+  ],
+  "komentar_tersemat": "Di laci mejaku ada sisir kayu. Rambut putihnya masih dua helai. Belum mau kubersihkan. — Ratih, 101,3"
+ },
+ "tiktok": {
+  "caption": "Kalau ada rambut putih di sisirmu pagi ini, jangan langsung dibuang. Ingat dulu itu rambut siapa.\nPadahal rambut Rara hitam. Samarinda, 1995.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #samarinda"
+ },
+ "instagram": {
+  "caption": "Kalau ada rambut putih di sisirmu pagi ini, jangan langsung dibuang. Ingat dulu itu rambut siapa.\nPadahal rambut Rara hitam. Samarinda, 1995.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #samarinda"
+ },
+ "facebook": {
+  "caption": "Kalau ada rambut putih di sisirmu pagi ini, jangan langsung dibuang. Ingat dulu itu rambut siapa.\nPadahal rambut Rara hitam. Samarinda, 1995.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #samarinda"
+ },
+ "pendukung": {
+  "threads": "\"Pak, sisir Rara kok penuh rambut putih?\"\n\n\"Benang itu. Buang aja.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Orang di rumah yang mulai sering lupa...",
+  "stiker_pilihan": "Nenek · Kakek",
+  "balasan_siap": [
+   {
+    "bila": "bertanya Bapak akhirnya bagaimana",
+    "balas": "Masih di halaman. Pintunya cuma satu. — Ratih"
+   },
+   {
+    "bila": "bertanya kenapa Nenek masuk kamar Rara",
+    "balas": "Pintu itu yang terakhir Nenek ingat. — Ratih"
+   },
+   {
+    "bila": "bercerita kakek atau neneknya mulai pikun",
+    "balas": "Temani jalannya. Pelan-pelan saja. — Ratih"
+   }
+  ]
  }
 }

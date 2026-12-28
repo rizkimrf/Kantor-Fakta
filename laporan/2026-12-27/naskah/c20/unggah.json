@@ -1,6 +1,51 @@
 {
+ "label_ai": true,
+ "label_konten_ai": true,
+ "catatan": "unggah manual",
+ "untuk_anak": false,
+ "kategori": "Entertainment",
  "jadwal": "2027-01-01 21:00 WITA",
  "youtube": {
-  "judul": "Kaca rumahku pecah lagi, padahal baru dipasang"
+  "judul": "Kaca rumahku pecah lagi, padahal baru dipasang",
+  "deskripsi": "Kaca rumah Rara pecah lagi. Mas Danu menunjuk Pak Min. Di kacanya ada bekas tangan, dari dalam.\nBogor, 1997.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #bogor",
+  "playlist": "Rara & Nenek",
+  "tag": [
+   "animasi horor",
+   "animasi horor indonesia",
+   "cerita horor",
+   "cerita horor animasi",
+   "cerita seram",
+   "horor indonesia",
+   "cerita horor bogor"
+  ],
+  "komentar_tersemat": "Gelas studio pecah tadi malam. Dodi langsung menunjuk aku. — Ratih, 101,3"
+ },
+ "tiktok": {
+  "caption": "Kalau ada kaca pecah di rumahmu malam ini, lihat dulu bekas tangannya. Dari luar, atau dari dalam.\nPadahal baru dipasang. Bogor, 1997.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #bogor"
+ },
+ "instagram": {
+  "caption": "Kalau ada kaca pecah di rumahmu malam ini, lihat dulu bekas tangannya. Dari luar, atau dari dalam.\nPadahal baru dipasang. Bogor, 1997.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #bogor"
+ },
+ "facebook": {
+  "caption": "Kalau ada kaca pecah di rumahmu malam ini, lihat dulu bekas tangannya. Dari luar, atau dari dalam.\nPadahal baru dipasang. Bogor, 1997.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #bogor"
+ },
+ "pendukung": {
+  "threads": "\"Mas, kaca ini kok pecah lagi?\"\n\n\"Bukan aku. Pak Min, tuh.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Dituduh, padahal bukan kamu...",
+  "stiker_pilihan": "Pernah · Sering",
+  "balasan_siap": [
+   {
+    "bila": "bertanya Mas Danu bohong atau tidak",
+    "balas": "Malam itu dia jujur. Baru sekali itu. — Ratih"
+   },
+   {
+    "bila": "bertanya siapa yang memecahkan kacanya",
+    "balas": "Pak Min cuma menyapu. Sapunya masih disimpan Rara. — Ratih"
+   },
+   {
+    "bila": "bercerita pernah dituduh",
+    "balas": "Rara pasti percaya kamu. — Ratih"
+   }
+  ]
  }
 }
