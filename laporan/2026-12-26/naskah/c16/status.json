@@ -1,13 +1,14 @@
 {
  "playlist": "satu-kasus",
- "tahap": "paket_siap",
+ "tahap": "siap_upload",
  "masalah": null,
  "riwayat": [
   "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
   "26 Des 17.53 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum direkam: menunggu izin rekam Bos di chat.",
   "27 Des 22.48 WITA: suara direkam sekali (izin Bos 27 Des 22.43). Berikutnya: pra_konten.",
   "27 Des 22.48 WITA: suara direkam sekali (izin Bos 27 Des 22.43).",
-  "28 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 4 (sidik f85a89934b89). Paket dibungkus untuk laptop Bos."
+  "28 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 4 (sidik f85a89934b89). Paket dibungkus untuk laptop Bos.",
+  "29 Des 12.07 WITA: Bos menandai Siap upload di Kalender (dicatat sesi 18.17)."
  ],
  "dikerjakan": null
 }

@@ -1,21 +1,44 @@
 {
- "playlist": "satu-kasus",
- "tahap": "tayang",
- "masalah": null,
- "riwayat": [
-  "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
-  "26 Des 17.53 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum direkam: menunggu izin rekam Bos di chat.",
-  "27 Des 03.20 WITA: suara direkam sekali (izin Bos 27 Des 03.09). Berikutnya: pra_konten.",
-  "27 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 2 (sidik b0eecac4eb5f). Siap dibungkus Ken di chat, lalu render di laptop Bos.",
-  "28 Des malam: ditandai Bos \"Tayang\" di Kalender, terbaca di YouTube (dicatat sesi 09.47, 29 Des). Centang per platform belum ada."
- ],
- "dikerjakan": null,
- "terbit": {
-  "youtube": {
-   "id": "uvEgrk_34Z4",
-   "url": "https://youtube.com/shorts/uvEgrk_34Z4",
-   "waktu": "2026-12-28T13:15:04Z",
-   "catatan": "unggah manual; waktu = saat ditandai Bos"
+  "playlist": "satu-kasus",
+  "tahap": "tayang",
+  "masalah": null,
+  "riwayat": [
+    "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
+    "26 Des 17.53 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum direkam: menunggu izin rekam Bos di chat.",
+    "27 Des 03.20 WITA: suara direkam sekali (izin Bos 27 Des 03.09). Berikutnya: pra_konten.",
+    "27 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 2 (sidik b0eecac4eb5f). Siap dibungkus Ken di chat, lalu render di laptop Bos.",
+    "28 Des malam: ditandai Bos \"Tayang\" di Kalender, terbaca di YouTube (dicatat sesi 09.47, 29 Des). Centang per platform belum ada."
+  ],
+  "dikerjakan": null,
+  "terbit": {
+    "youtube": {
+      "id": "uvEgrk_34Z4",
+      "url": "https://youtube.com/shorts/uvEgrk_34Z4",
+      "waktu": "2026-12-28T13:15:04Z",
+      "catatan": "unggah manual; waktu = saat ditandai Bos"
+    },
+    "tiktok": {
+      "video_id": "7724303794112138503",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7724303794112138503?utm_campaign=tt4d_open_api&utm_source=sbawukij5qng4hqm2i"
+    }
+  },
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-29T10:22+00:00",
+      "video_id": "uvEgrk_34Z4",
+      "umur_jam": 23.7,
+      "views": 5614,
+      "likes": 27,
+      "komentar": 2
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-29T10:22+00:00",
+      "platform_id": "7724303794112138503",
+      "umur_jam": 23.6,
+      "views": 940,
+      "likes": 48,
+      "komentar": 2,
+      "share": 2
+    }
   }
- }
 }

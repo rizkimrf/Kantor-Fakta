@@ -1,13 +1,15 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-28 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-29 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | Lampu ini nyala tiap malam, padahal kabelnya  | 0:52 | 110% | 37% | 23% | 0.62 | – | 0:05 Kakek: "Sudah, biar gelap saja." |
+| 2026-12-26 | Gelasku kosong tiap pagi, padahal aku nggak m | 0:54 | 110% | 54% | 22% | 0.56 | – | 0:07 Tamu_tua: "Malam ini Nenek kasih garam, biar ketahuan siapa yang minum |
 | 2026-12-25 | Kakek baru dimakamkan, tapi sekarang lagi dan | 1:09 | 118% | 52% | 27% | 0.71 | – | 0:19 Ratih: "Pesan Kakek, jam itu untuk Rara." |
 | 2026-12-25 | Tiap jam satu malam Ibu memanggilku. Kata Bap | 1:18 | 109% | 37% | 24% | 0.62 | – | 0:06 Tamu_tua: "Kalau cuma sekali, jangan dijawab." |
 | 2026-12-24 | Yang di kolong kasur minta dipotong kukunya | 1:21 | 107% | 33% | 17% | 0.67 | – | 0:13 Ratih: "Di rumah itu cuma ada Nenek, Rara, dan Paman." |
-| 2026-12-23 | Jangan jemur baju sampai malam di Banjarmasin | 1:07 | 108% | 44% | 19% | 0.46 | – | 0:07 Ratih: "Malam ini, daster Lina masih tergantung di jemuran." |
+| 2026-12-23 | Jangan jemur baju sampai malam di Banjarmasin | 1:07 | 108% | 44% | 20% | 0.51 | – | 0:07 Ratih: "Malam ini, daster Lina masih tergantung di jemuran." |
 | 2026-12-22 | Jangan buang debu keluar pintu setelah magrib | 1:12 | 110% | 44% | 20% | 0.61 | – | 0:09 Ratih: "Malam ini Rina sendirian di rumah neneknya di Makassar." |
 | 2026-12-21 | Jangan datangi bel kamar 7 lewat tengah malam | 1:10 | 115% | 46% | 29% | 0.78 | – | 0:06 Ratih: "jangan didatangi." |
 | 2026-12-20 | Jangan bersiul setelah magrib di Martapura | 1:13 | 112% | 40% | 25% | 0.63 | – | 0:08 Ratih: "Malam ini Salma menjaga adiknya, Udin, di rumah pinggir sungai |

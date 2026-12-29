@@ -1,3 +1,63 @@
+# Evaluasi harian — Sel 29 Des 2026, 18.26 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.22 UTC; kurva baru: **Cerita 8 dan 9**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
+**Malam ini:** Cerita 15 Pinjam Dulu sudah tayang lebih awal (YouTube 17.29, Instagram 17.37; TikTok belum terlihat). **Slot 19.30 kosong.** Cerita 16 sudah siap, tetapi sebaiknya tetap untuk Rab 30 Des 19.30 karena stok tinggal 2 hari.
+**Keputusan Bos (Kantor Visual, 12.07):** Cerita 21, 22, 23, 24, dan Panjang 3 disetujui. Rekam suara tetap menunggu izin di chat.
+
+## Putusan
+**Cerita 8 dan Cerita 9 TIDAK LULUS.** Cerita 11 dan 12 juga sudah berumur sekitar 48 jam, tetapi angka retensinya belum keluar (telat 2-3 hari).
+
+| | Cerita 8 | Cerita 9 | Bentuk lama (Cerita 5 · 6 · 7) | Syarat |
+|---|---|---|---|---|
+| Umur (YouTube) | 70,9 jam | 69,3 jam | selesai dibaca 28 Des | - |
+| Tetap menonton | 42,8% | 38,7% | 59,3 · 49,5 · 54,0% | >= 60% |
+| Rata-rata ditonton | 58,6% (31 dtk) | 47,7% (24 dtk) | 47,2 · 40,6 · 59,3% | >= 75% |
+| Detik 5 ke 10 | 74% | 67% | 77 · 73 · 76% | - |
+
+- **Bentuk pendek tidak bisa lagi mencapai 2 dari 3**, apa pun hasil Cerita 10 atau 11. Menurut aturan uji, bentuknya kembali ke 60-80 detik. Tetapi bentuk lama juga 0 dari 3, jadi Ken belum menyarankan kembali begitu saja. Usulan: tunggu angka Cerita 11 (Rab 30 atau Kam 31 Des), lalu Bos yang memutuskan.
+- Yang memilih lanjut menonton lebih sedikit di bentuk pendek (39-43% lawan 50-59%). Rata-rata ditontonnya setara: 47,7-58,6% lawan 40,6-59,3%. Baru 2 cerita lawan 3.
+
+| | Cerita 11 | Cerita 12 | Cerita 13 | Cerita 14 | Cerita 15 |
+|---|---|---|---|---|---|
+| Umur (YouTube) | 47,8 jam | 46,3 jam | 23,7 jam | 21,0 jam | 1 jam |
+| YouTube views | 5.524 | 1.327 | **5.614** | 2.108 | 1.201 |
+| Tetap menonton, rata-rata ditonton | belum ada | belum ada | belum ada | belum ada | belum ada |
+| TikTok views | 299 | **3.166** | 940 | 57 (3 jam) | belum ada |
+| TikTok rata-rata tonton | 21,1 dtk (43%) | **41,0 dtk (78%)** | 39,5 dtk (74%) | 23,3 dtk (44%) | belum ada |
+| TikTok tamat | 7,8% | 13,9% | **18,1%** | 9,0% | belum ada |
+| TikTok dibagikan | 0 | 5 | 2 | 0 | belum ada |
+| Instagram views* | 4.068 | 10.072 | 6.977 | 2.455 | 1.487 |
+
+Cerita 8: YouTube 2.732, TikTok 489 (36,4 dtk, 68%, tamat 13,9%, dibagikan 5), Instagram* 20.695. Cerita 9: YouTube 5.216, TikTok 270 (23,1 dtk, 44%, tamat 8,7%, dibagikan 1), Instagram* 2.928.
+*Kemungkinan termasuk tayangan Facebook. Rata-rata ditonton Instagram dan views Facebook: belum ada.
+- **Ramai belum berarti bertahan:** Cerita 9 paling ramai dari dua cerita yang dinilai, tetapi paling lemah ditonton.
+- **E13 (benda di dalam rumah):** YouTube Cerita 8 (gelas) 58,6% lawan Cerita 9 (lampu sumur) 47,7%. TikTok gelas 68%, tangga 78%, bantal 74% lawan lampu sumur 44%, pohon 43%. Searah di 5 cerita; Cerita 14 belum dihitung karena baru 57 views.
+- **Tujuh Piring** 49,5 jam: 135 views; jam tonton belum ada. Arah dinilai sesudah 5 video.
+
+## Tempat penonton pergi (saran untuk cerita, kalimat pertama, judul)
+Penonton pergi di detik 5-7, saat orang dewasa menjawab kalimat pertama Rara (4 dari 5 cerita):
+- Cerita 5, detik 6 (-6,3 poin): "Kalau cuma sekali, jangan dijawab."
+- Cerita 6, detik 6 (-5,5 poin): "Siapa yang di kolong?"
+- Cerita 8, detik 7 (-5,5 poin): "Malam ini Nenek kasih garam, biar ketahuan siapa yang minum."
+- Cerita 9, detik 5 (-6,1 poin) dan detik 7 (-5,4 poin): "Sudah, biar gelap saja. Boros."
+
+**Saran:** sesudah kalimat 1 langsung kejadian berikutnya; bantahan orang dewasa dipindah ke belakang. Cerita 11 dan seterusnya memakai susunan yang sama (Rara bertanya, orang dewasa membantah), jadi titik ini kemungkinan muncul lagi. Sebabnya belum pasti, karena detik 5-7 memang tempat turun yang umum. Maka diuji dulu (E14): Cerita 21 dan 23 memakai susunan baru, Cerita 22 dan 24 tetap. Naskahnya sudah disetujui Bos, jadi perubahan ditunjukkan ke Bos dulu. Gambar, pemeran, dan suara tidak diubah.
+
+## Cek sesudah tayang (data YouTube, 18.25)
+Baris fiksi, komentar Ratih, dan kategori sudah lengkap di Cerita 9, Cerita 14, dan Tujuh Piring. Sisanya:
+**Tugas Bos:** komentar Ratih di Cerita 5, 6, 7, 8, 11, 12, 13, 15 · baris fiksi di Cerita 6 dan 7 · kategori Hiburan di Cerita 5-7 (masih Education) · `subtitle.srt` Tujuh Piring (belum terbaca).
+Data publik tidak menunjukkan apakah komentar yang ada sudah disematkan.
+
+## Akun
+Subscriber YouTube 140 (+4) · TikTok 839 (+45) · Facebook 104 (+0) · Instagram 45 (+4).
+
+## Untuk sesi 09.47
+1. **Cerita 17 (Rab 30 Des 21.00) dan Cerita 18 (Kam 31 Des 19.30) masih tercatat Render**: Bos perlu merendernya.
+2. **Izin rekam Cerita 19 dan 20 paling lambat Rab 30 Des** untuk tayang Jum 1 Jan. Cerita 21-24 juga belum punya izin rekam.
+3. Siapkan pilihan naskah Cerita 21 dan 23 dengan susunan E14 untuk dilihat Bos. Tulis naskah lengkap Panjang 3.
+4. Tidak ada kartu usulan yang menunggu Bos (batas minimal 4): buat usulan baru.
+
+---
+
 > **HASIL 09.47 (29 Des, 10.00 WITA): tidak ada pra-konten baru, 0 kredit.** Semua cerita yang sudah direkam (sampai Cerita 18) sudah berpaket; tidak ada SIAP-REKAM yang terbuka.
 > Cerita 13 (uvEgrk_34Z4) dan Cerita 14 (71UFNGK3AfY) sudah tayang di YouTube dan ditandai Bos 28 Des malam. Centang per platform belum ada. Karena Cerita 14 maju sehari, **slot malam ini 19.30 kosong**.
 > **Cerita 15 (malam ini 21.00) masih tercatat Render**, begitu juga Cerita 16-18.

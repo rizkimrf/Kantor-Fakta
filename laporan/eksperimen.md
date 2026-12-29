@@ -62,3 +62,8 @@ Data: Supermetrics YT2 (analitik s.d. ±26 Des), halaman publik YouTube 28 Des, 
 ### Catatan 28 Des, 18.25 (sesi 18.17) — Rudi
 - **E12, patokan bentuk lama sudah lengkap: 0 dari 3 lulus.** Tetap menonton C5 59,3 · C6 49,5 · C7 54,0 (median 54,0%); rata-rata ditonton 47,2 · 40,6 · 59,3 (median 47,2%). Bentuk pendek: retensi YouTube belum ada; views ±22 jam median 3.531 lawan 1.482.
 - **E13:** TikTok ditonton C8 67% · C12 80% (dalam rumah) lawan C9 44% · C11 49% (luar rumah). n=4, tetap hipotesis.
+
+### Catatan 29 Des, 18.26 (sesi 18.17) — Rudi
+- **E12: Cerita 8 dan 9 tidak lulus.** Tetap menonton 42,8 dan 38,7%; rata-rata ditonton 58,6 dan 47,7%; detik 5 ke 10 74 dan 67%. Dua dari tiga lolos sudah tidak mungkin. Ditutup sesudah angka Cerita 11 keluar; pilihan bentuk diputuskan Bos.
+- **E13:** YouTube C8 58,6% lawan C9 47,7%. TikTok C8 68 · C12 78 · C13 74% (dalam rumah) lawan C9 44 · C11 43% (luar rumah). n=5, tetap hipotesis.
+- **E14 (usulan, belum disetujui Bos):** kalimat 2 berisi kejadian, bukan bantahan orang dewasa. Yang diubah hanya urutan baris itu. Cerita 21 dan 23 (baru) lawan Cerita 22 dan 24 (tetap). Diukur: detik 5 ke 10 (dasar 67-77%, tujuan >= 80%) dan tetap menonton. Dasar: 4 dari 5 kurva turun 5,5-6,3 poin di baris itu.
