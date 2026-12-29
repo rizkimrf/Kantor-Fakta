@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Kursi goyang di rumahku pindah tiap malam, padahal kosong",
+ "latar": "ruang tengah dan kamar tidur rumah (fiktif) di Padang, 1995",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 29 Des.",
+  "judul": "Terserah",
+  "tempat": "ruang tengah dan kamar tidur rumah (fiktif)",
+  "kota_label": "Padang, 1995",
+  "tokoh": {
+   "Rara": "",
+   "Om Rizal": "",
+   "Ratih": "",
+   "Angku": ""
+  },
+  "gema": [
+   "Terserah, Ngku. Di mana aja.",
+   "Terserah, Zal. Di mana aja."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "terserah|di mana aja",
+  "kata_kembali": "Terserah",
+  "menerkam": "Di mana?",
+  "jawaban_satu_kata": [
+   "aku",
+   "nenek",
+   "adik"
+  ],
+  "makhluk": "Angku hitam-putih, lelaki tua berpeci dan bersarung, memeluk satu bantal; waktu menerkam wajahnya maju dari balik sandaran kursi. Tanpa luka.",
+  "pemicu_komentar": [
+   "Aku tidak punya kamar sendiri",
+   "Om Rizal mengambil kamar orang tua",
+   "Kakek tidur di ruang tamu",
+   "Siapa yang duduk di kasur Om Rizal"
+  ],
+  "emosi": "penasaran, lalu sedih, lalu merinding",
+  "dikirim_ke": "saudara yang rumahnya ditinggali kakek atau nenek",
+  "nomor": 22,
+  "anak_aman": true
+ }
+}

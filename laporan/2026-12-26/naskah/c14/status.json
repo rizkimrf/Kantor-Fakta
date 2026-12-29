@@ -1,12 +1,21 @@
 {
  "playlist": "satu-kasus",
- "tahap": "paket_siap",
+ "tahap": "tayang",
  "masalah": null,
  "riwayat": [
   "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
   "26 Des 17.53 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum direkam: menunggu izin rekam Bos di chat.",
   "27 Des 03.20 WITA: suara direkam sekali (izin Bos 27 Des 03.09). Berikutnya: pra_konten.",
-  "27 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 3 (sidik 393a7cd9ecb3). Siap dibungkus Ken di chat, lalu render di laptop Bos."
+  "27 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 3 (sidik 393a7cd9ecb3). Siap dibungkus Ken di chat, lalu render di laptop Bos.",
+  "28 Des malam: ditandai Bos \"Tayang\" di Kalender, terbaca di YouTube (dicatat sesi 09.47, 29 Des). Centang per platform belum ada."
  ],
- "dikerjakan": null
+ "dikerjakan": null,
+ "terbit": {
+  "youtube": {
+   "id": "71UFNGK3AfY",
+   "url": "https://youtube.com/shorts/71UFNGK3AfY",
+   "waktu": "2026-12-28T13:39:30Z",
+   "catatan": "unggah manual; waktu = saat ditandai Bos"
+  }
+ }
 }

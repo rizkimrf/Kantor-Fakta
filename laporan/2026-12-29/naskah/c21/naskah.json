@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Bak mandiku penuh lagi, padahal airnya mati dari kemarin",
+ "latar": "kamar mandi dan sumur belakang rumah (fiktif) di Makassar, 1996",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 29 Des.",
+  "judul": "Nggak Apa-apa",
+  "tempat": "kamar mandi dan sumur belakang rumah (fiktif)",
+  "kota_label": "Makassar, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Om Fadli": "",
+   "Ratih": "",
+   "Daeng Nai": ""
+  },
+  "gema": [
+   "Satu jeriken lagi, Daeng. Nggak apa-apa, kan?",
+   "Satu jeriken lagi, Nak. Nggak apa-apa, kan?"
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "satu jeriken lagi|nggak apa-apa",
+  "kata_kembali": "Nggak apa-apa",
+  "menerkam": "Berat",
+  "jawaban_satu_kata": [
+   "ibu",
+   "ayah",
+   "aku"
+  ],
+  "makhluk": "Daeng Nai hitam-putih, perempuan tua berkerudung lilit, kedua tangan membawa jeriken; waktu menerkam wajahnya naik dari balik jeriken. Tanpa luka.",
+  "pemicu_komentar": [
+   "Ibu selalu bilang nggak apa-apa",
+   "Om Fadli tinggal bantu angkat satu",
+   "Pernah capek tapi tetap disuruh",
+   "Rara yang menyuruh Daeng duduk"
+  ],
+  "emosi": "penasaran, lalu kasihan, lalu puas",
+  "dikirim_ke": "saudara yang membiarkan ibunya bekerja sendirian",
+  "nomor": 21,
+  "anak_aman": true
+ }
+}

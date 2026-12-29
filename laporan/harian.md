@@ -1,3 +1,10 @@
+> **HASIL 09.47 (29 Des, 10.00 WITA): tidak ada pra-konten baru, 0 kredit.** Semua cerita yang sudah direkam (sampai Cerita 18) sudah berpaket; tidak ada SIAP-REKAM yang terbuka.
+> Cerita 13 (uvEgrk_34Z4) dan Cerita 14 (71UFNGK3AfY) sudah tayang di YouTube dan ditandai Bos 28 Des malam. Centang per platform belum ada. Karena Cerita 14 maju sehari, **slot malam ini 19.30 kosong**.
+> **Cerita 15 (malam ini 21.00) masih tercatat Render**, begitu juga Cerita 16-18.
+> Stok 2,5 hari (Cerita 15, 16, 17, 18, 10), di bawah batas 3 hari. Naskah final Cerita 21-24 ditulis di `laporan/2026-12-29/naskah/c21`-`c24`, menggantikan garis besar 28 Des: `cek_kertas.py` 12/12, keaslian bersih. `cek_monetisasi.py` masih GAGAL di M1, M2, M3 (baru bisa diisi saat pra-konten); Dimas belum memeriksa.
+> Latar masa lalu di keempatnya dibawa dialog; kalimat latar Ratih baru muncul sesudah kebohongannya diucapkan. Cerita 22 diganti ceritanya karena garis besarnya mirip Cerita 19; Cerita 24 memakai senter, bukan ketukan, karena Cerita 16 sudah ketukan.
+> **Menunggu Bos:** render Cerita 15 sebelum 21.00 · izin rekam Cerita 19 dan 20 (paling lambat Rab 30 Des untuk tayang Jum 1 Jan) · kartu Cerita 21-24 dan Panjang 3.
+
 # Evaluasi harian — Sen 28 Des 2026, 18.25 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.22 UTC; kurva baru: **Cerita 5 dan 7**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
 **Malam ini:** 21.00 Cerita 13 Cuma Masuk Angin, siap diunggah; kartunya lengkap (judul, deskripsi dengan baris fiksi, caption, komentar tersemat, sampul). **19.30 kosong** (Cerita 12 sudah tayang kemarin). Cerita 14 sudah dirender dan bisa dimajukan, tetapi slot Sel 29 Des 19.30 jadi kosong.
