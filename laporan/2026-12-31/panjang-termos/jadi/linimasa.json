@@ -20,7 +20,7 @@
  "maxrate": "9000k",
  "fps": 60,
  "mengalah": 0.12,
- "dengung": -20,
+ "dengung": -16.5,
  "batas_lapis": -15.5,
  "batas_efek": -8.5,
  "latar": {
@@ -2009,8 +2009,9 @@
    "baris": 53,
    "kata": "awal",
    "geser": -1.75,
-   "g": 0.5,
-   "n": 3
+   "g": 0.42,
+   "n": 3,
+   "serang": 16
   },
   {
    "jenis": "orkes",
