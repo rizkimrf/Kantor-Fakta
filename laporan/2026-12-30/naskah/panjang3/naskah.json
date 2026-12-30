@@ -1,0 +1,41 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "panjang",
+ "versi": 1,
+ "judul": "Tujuh malam termos hajatan terisi, padahal dapurnya mati | Animasi Horor Indonesia",
+ "latar": "Tenda hajatan di gang kampung (fiktif) di Klaten, 1997 (hanya di label kertas)",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 103,
+  "judul": "Tujuh Termos Hajatan",
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "tempat": "Kampung (fiktif) di Klaten",
+  "kota_label": "Klaten, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Nenek": "",
+   "Om Bayu": "",
+   "Pak Darmo": "",
+   "Mbah Karsih": "",
+   "Ratih": ""
+  },
+  "kebohongan": "cuma sekali",
+  "kata_kembali": "Cuma sekali",
+  "emosi": "penasaran, lalu sayang, lalu sedih, lalu puas",
+  "dikirim_ke": "tetangga yang menutup jalan untuk hajatan",
+  "makhluk": "Mbah Karsih hitam-putih, berkebaya rapi, memeluk termos hijau. Tanpa luka.",
+  "anak_aman": true,
+  "pemicu_komentar": [
+   "Tenda hajatan yang menutup gang",
+   "Musik sampai jam dua pagi",
+   "Tetangga tua yang tinggal sendiri",
+   "Permen jahe bagian Nenek"
+  ],
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "jawaban_satu_kata": [
+   "nama tetangga"
+  ]
+ }
+}

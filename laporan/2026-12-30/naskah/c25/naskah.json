@@ -1,0 +1,52 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Koran pagi datang terus, padahal sudah berhenti langganan",
+ "latar": "teras dan depan pagar rumah (fiktif) di Bandar Lampung, 1996",
+ "pembuka": "kejadian",
+ "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "judul": "Salah Sendiri",
+  "tempat": "teras dan depan pagar rumah (fiktif)",
+  "kota_label": "Bandar Lampung, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Om Yusuf": "",
+   "Ratih": "",
+   "Pak Slamet": ""
+  },
+  "gema": [
+   "Salah sendiri, Pak. Jalan pakai mata.",
+   "Salah sendiri, Nak. Jalan pakai mata."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "salah sendiri|pakai mata",
+  "kata_kembali": "Salah sendiri",
+  "menerkam": "Satu lagi",
+  "jawaban_satu_kata": [
+   "ayah",
+   "kakak",
+   "aku"
+  ],
+  "makhluk": "Pak Slamet hitam-putih, loper koran bertopi, tas koran di bahu; waktu menerkam wajahnya naik dari balik koran yang terbuka. Tanpa luka.",
+  "pemicu_komentar": [
+   "Olinya yang tumpah, orangnya yang disalahkan",
+   "Loper koran yang datang tiap subuh",
+   "Jatuh malah dimarahi",
+   "Rara yang menutup oli"
+  ],
+  "emosi": "penasaran, lalu kesal, lalu puas",
+  "dikirim_ke": "orang yang selalu menyalahkan yang jatuh",
+  "nomor": 25,
+  "anak_aman": true
+ }
+}

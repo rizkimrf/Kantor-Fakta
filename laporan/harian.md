@@ -58,6 +58,13 @@ Subscriber YouTube 140 (+4) · TikTok 839 (+45) · Facebook 104 (+0) · Instagra
 
 ---
 
+> **HASIL 09.47 (30 Des, 10.10 WITA): tidak ada pra-konten baru, 0 kredit.** Semua cerita yang sudah direkam (sampai Cerita 18) sudah berpaket; semua SIAP-REKAM sudah SELESAI. Tidak ada pesan atau keputusan baru di Kantor Visual.
+> **Naskah baru:** Cerita 25 Salah Sendiri, 26 Gitu Aja Kok Takut, 27 Kan Ada Kamu, 28 Nanti Juga Biasa (`laporan/2026-12-30/naskah`). `cek_kertas.py` 12/12, keaslian bersih. `cek_monetisasi.py` masih GAGAL di M1, M2, M3 (baru bisa diisi saat pra-konten); Dimas belum memeriksa. Keempatnya memakai susunan E14: kejadian dulu, bantahan orang dewasa hanya sekali di tengah.
+> **Panjang 3 Tujuh Termos Hajatan:** naskah lengkap v1, 993 kata, 82 baris, perkiraan 10 menit, ±2.500 kredit (perkiraan). `cek_kertas.py` 8/8, keaslian bersih; M1-M3 sama seperti di atas. Berubah dari garis besar: Mbah Karsih ditemukan malam keenam (versi lama bentrok dengan hitungan tujuh malam), dan Om Bayu berbohong soal bus.
+> **E14:** pilihan susunan Cerita 21 dan 23 ada di `laporan/2026-12-30/pilihan-susunan-e14.md`. Naskah yang disetujui tidak diubah. Karena Cerita 25-28 juga memakai susunan baru, pembanding susunan lama tinggal Cerita 22 dan 24.
+> Stok 2 hari (Cerita 16, 17, 18, 10), di bawah batas 3 hari.
+> **Menunggu Bos:** render Cerita 17 sebelum 21.00 malam ini dan Cerita 18 sebelum Kam 19.30 · izin rekam Cerita 19 dan 20 hari ini · 4 kartu Cerita 25-28 · pilihan susunan Cerita 21 dan 23 · izin rekam Cerita 21-24 dan Panjang 3.
+
 > **HASIL 09.47 (29 Des, 10.00 WITA): tidak ada pra-konten baru, 0 kredit.** Semua cerita yang sudah direkam (sampai Cerita 18) sudah berpaket; tidak ada SIAP-REKAM yang terbuka.
 > Cerita 13 (uvEgrk_34Z4) dan Cerita 14 (71UFNGK3AfY) sudah tayang di YouTube dan ditandai Bos 28 Des malam. Centang per platform belum ada. Karena Cerita 14 maju sehari, **slot malam ini 19.30 kosong**.
 > **Cerita 15 (malam ini 21.00) masih tercatat Render**, begitu juga Cerita 16-18.
