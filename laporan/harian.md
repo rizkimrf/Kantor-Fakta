@@ -932,3 +932,6 @@ Cerita 17 dan 18 direkam (537 kredit), Dimas PASS putaran 2, lulus simulasi lapt
 - Izin Bos 30 Des 12.09 (`laporan/2026-12-30/SIAP-REKAM.md`). Masing-masing satu kali, 413 kredit (Cerita 19 205, Cerita 20 208; batas 700). Saldo terpakai 16262 dari 31322.
 - Cerita 19: 35,6 detik, 70 kata. Cerita 20: 36,0 detik, 75 kata. Semua kata cocok dengan naskah v3 menurut cap waktu; belum didengarkan telinga manusia.
 - Berikutnya: pra-konten (`linimasa.json`, `adegan.py`), Dimas, lalu zip untuk render laptop Bos. Cerita 21-28 dan video panjang belum boleh direkam.
+
+## 30 Des 2026 siang (Ken, chat dengan Bos)
+Cerita 19 dan 20 ditulis ulang (naskah v3, disetujui Bos 12.09), direkam sekali (660 kredit: 329 + 331, batas 700), Dimas PASS, simulasi laptop penuh. Paket "Cerita 19 sampai 20.zip" dikirim. Aturan baru di kentongan-inti §PUTUS nomor 8-9: pembuka "kok" maks 1 dari 3 cerita; akhir terbuka 1 dari 4 cerita (E16). Pelajaran Dimas: lengan yang bergerak dari menggantung ke atas selalu berbalik di siku; mulai adegan dengan tangan sudah di posisi akhirnya. Cerita 21-28 tetap ditahan sampai ditulis ulang.

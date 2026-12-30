@@ -1,6 +1,6 @@
 {
  "playlist": "satu-kasus",
- "tahap": "produksi",
+ "tahap": "paket_siap",
  "masalah": null,
  "riwayat": [
   "27 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual. Suara belum direkam, belum ada izin.",
@@ -8,7 +8,8 @@
   "28 Des 09.55 WITA (sesi 09.47): teks unggahan lengkap. Suara masih menunggu izin rekam Bos di chat.",
   "30 Des siang WITA: Bos di chat meminta evaluasi diterapkan ke Cerita 19-20. Naskah v2 ditulis (v1 disimpan di naskah_suara-v1.txt). Menunggu Bos menyetujui naskah v2 dan izin rekam.",
   "30 Des 12.09 WITA: Bos di chat menyetujui naskah v3, izin rekam (batas 700 kredit untuk dua cerita), dan zip untuk render laptop.",
-  "30 Des 12.2x WITA: suara direkam sekali. Berikutnya: pra_konten, Dimas."
+  "30 Des 12.2x WITA: suara direkam sekali. Berikutnya: pra_konten, Dimas.",
+  "30 Des 13.xx WITA: Dimas PASS putaran 3 (sidik a3250c68f767), simulasi laptop penuh, dibungkus dalam \"Cerita 19 sampai 20.zip\"."
  ],
  "dikerjakan": null
 }
