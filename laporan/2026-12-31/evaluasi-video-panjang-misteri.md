@@ -20,7 +20,7 @@ Frekuensi Remang (konsep radio malam, slogannya juga untuk orang yang belum tidu
 2. **Keanehannya bertambah dan bisa diukur** setiap ±30 detik, bukan "malam kedua, malam ketiga" yang diringkas.
 3. **Penjelasan masuk akal gugur lewat bukti**, bukan lewat perenungan.
 4. **Balikan kedua di 65–75%** yang mengubah kejadian yang sudah dilihat penonton.
-5. **Kalimat terakhir membuka lagi** (10 dari 10 yang ramai tidak menutup dengan nasihat kecuali satu; yang sepi banyak menutup dengan penjelasan atau pertanyaan panjang).
+5. **Kalimat terakhir membuka lagi** di 7 dari 10 yang ramai; satu menutup hangat, satu menutup tenang, satu tidak terbaca (musik).
 6. Orang biasa yang disayang. Komentar terbanyak: tokoh kesayangan, "pas buat makan", teori siapa pelakunya, pengalaman sendiri. Kasus tanpa jawaban mengundang komentar teori paling panjang.
 7. Bukan penentu: "aku" atau orang ketiga (dua-duanya ramai), kecepatan 93–166 kata/mnt.
 
