@@ -49,6 +49,16 @@ Contoh: `laporan/2026-12-24/kerja/v5/{k06,k05,k07}/naskah_suara.txt`. Nilai 72 j
 - Lengan: siku berbalik arah saat target tangan melewati tinggi bahu dari bawah ke atas (Cerita 9 detik 5,38; Cerita 10 putaran 1). Mulai gerakan dari sisi yang sama dengan akhirnya, atau potong adegan di antaranya. Cek dengan `_jalur` di sepanjang gerakan sebelum menggambar.
 - Video uji di cloud memakai pengaturan video yang sama dengan mesin (mesin kertas: medium, crf 22, `maxrate` dari `linimasa.json`, biasanya 8000k).
 
+## BENTUK "PUTUS" (Bos 30 Des 11.47: "terapkan untuk cerita berikutnya ... jangan sampai kita stagnan"; mulai Cerita 19)
+Bukti `laporan/2026-12-30/bedah-tonton-habis.md`. Gambar, pemeran, dan suara tetap terkunci. Mengalahkan aturan penutup Ratih dan susunan baris di bawah. `"bentuk": "putus"`, gerbang P23–P26 di `cek_kertas.py`.
+1. Kalimat 1 = hal mustahil pada tubuh atau rumah Rara. Bingkai 0 memperlihatkannya, dengan susunan yang beda dari 3 cerita sebelumnya (`kasus.bingkai0`).
+2. Baris 2 = kejadian berikutnya yang terlihat saat itu juga. Tanpa bantahan "angin/tikus/salah hitung", tanpa ringkasan "malam kedua, malam ketiga".
+3. Masa lalu ≤ 2 baris, lewat dialog; Ratih tidak bercerita "dulu".
+4. Bahayanya sampai ke Rara, atau ada syarat yang harus dibayar. Lalu rasa aman palsu.
+5. Selesai di kalimat yang kembali; potong ≤ 0,4 dtk sesudah kata terakhir. Tanpa panggung radio. Pertanyaan Ratih pindah ke komentar tersemat.
+6. Kerangka (`kasus.kerangka`) bergilir: menular ke Rara · harus ada yang gantiin · hitungan mundur · orang di rumah ini bukan orangnya. Tidak sama dua kali berturut-turut.
+Video panjang: 45 detik pertama = kejadian langsung, perkenalan orang sesudahnya. Nilai 48 jam: Instagram lewati ≤ 22%, YouTube bertahan 5→10 ≥ 80%, rata-rata ditonton ≥ 75%.
+
 ## UJI CERITA 8–10 — SATU KATA YANG KEMBALI (Bos 25 Des 01.32: "jika ada langsung perbaiki untuk tahap cerita 8 dan 9 nya")
 Bukti: `laporan/2026-12-25/riset-akun-selalu-ramai.md` (116 akun, 15 negara) dan peta niche 1.089 kanal (dokumen https://claude.ai/artifact/APk28L7Gp4VctfXdJJzGCx, `data/peta_niche.csv`). **Gambar, pemeran, dan suara tetap terkunci (§DNA TERKUNCI).** Yang diuji hanya bentuk ceritanya, di Cerita 8, 9, 10; Cerita 5–7 tetap bentuk lama.
 1. **Kalimat 1 = kejadian rumah biasa + kebalikannya** ("Gelas Rara kosong lagi. Padahal Rara nggak minum."). Akibat dan sebab yang bertabrakan, diucapkan tokoh, ≤ 5 dtk.

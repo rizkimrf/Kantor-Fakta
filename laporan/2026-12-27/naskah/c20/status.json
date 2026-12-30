@@ -1,11 +1,12 @@
 {
  "playlist": "satu-kasus",
- "tahap": "disetujui",
+ "tahap": "cek_naskah",
  "masalah": null,
  "riwayat": [
   "27 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual. Suara belum direkam, belum ada izin.",
   "27 Des 16.36 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum diizinkan direkam.",
-  "28 Des 09.55 WITA (sesi 09.47): teks unggahan lengkap. Suara masih menunggu izin rekam Bos di chat."
+  "28 Des 09.55 WITA (sesi 09.47): teks unggahan lengkap. Suara masih menunggu izin rekam Bos di chat.",
+  "30 Des siang WITA: Bos di chat meminta evaluasi diterapkan ke Cerita 19-20. Naskah v2 ditulis (v1 disimpan di naskah_suara-v1.txt). Menunggu Bos menyetujui naskah v2 dan izin rekam."
  ],
  "dikerjakan": null
 }

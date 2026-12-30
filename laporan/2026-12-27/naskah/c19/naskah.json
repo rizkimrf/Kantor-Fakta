@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Sisirku penuh rambut putih, padahal rambutku hitam",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Rambutku putih semua, padahal umurku baru delapan tahun",
  "latar": "kamar Rara dan halaman rumah (fiktif) di Samarinda, 1995",
  "pembuka": "kejadian",
  "kasus": {
@@ -30,13 +30,8 @@
   "gema_dari": "tengah",
   "kebohongan": "sudah tua, wajar|nanti juga ingat",
   "kata_kembali": "Sudah tua, wajar",
-  "menerkam": "Rontok",
-  "jawaban_satu_kata": [
-   "nenek",
-   "kakek",
-   "ayah"
-  ],
-  "makhluk": "Nenek hitam-putih, rambut putih terurai sampai lantai menutup separuh wajah; waktu menerkam rambutnya tersibak. Tanpa luka.",
+  "menerkam": "Ini rumah siapa",
+  "makhluk": "Nenek hitam-putih, rambut terurai panjang, menyisir rambut Rara dari belakang. Tanpa luka.",
   "pemicu_komentar": [
    "Nenek pernah lupa nama siapa",
    "Bapak tega atau sibuk",
@@ -46,6 +41,8 @@
   "emosi": "penasaran, lalu sedih, lalu merinding",
   "dikirim_ke": "saudara yang serumah dengan kakek atau nenek yang mulai pikun",
   "nomor": 19,
-  "anak_aman": true
+  "anak_aman": true,
+  "kerangka": "menular ke Rara",
+  "bingkai0": "Rara berambut putih menghadap depan, tangan pucat memegang sisir di rambutnya; wajah Nenek muncul miring dari balik kepala Rara"
  }
 }

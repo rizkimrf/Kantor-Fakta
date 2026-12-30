@@ -9,7 +9,7 @@ JELAS = r"\b(jadi sebenarnya|artinya|pesan moral|itulah|maka dari itu|sejak saat
 def periksa(f):
     f = pathlib.Path(f); H = []; T = []
     def cek(k, ok, b=""): H.append((k, bool(ok), b))
-    n = json.loads((f / "naskah.json").read_text()); K = n["kasus"]; ada = (f / "linimasa.json").exists(); L = json.loads((f / "linimasa.json").read_text()) if ada else {}; PENDEK = n.get("bentuk") == "pendek"; PANJANG = n.get("bentuk") == "panjang"   # panjang = video 16:9 di atas 8 menit
+    n = json.loads((f / "naskah.json").read_text()); K = n["kasus"]; ada = (f / "linimasa.json").exists(); L = json.loads((f / "linimasa.json").read_text()) if ada else {}; PUTUS = n.get("bentuk") == "putus"; PENDEK = n.get("bentuk") == "pendek" or PUTUS; PANJANG = n.get("bentuk") == "panjang"   # panjang = video 16:9 di atas 8 menit
     B = [b for b in (f / "naskah_suara.txt").read_text().splitlines() if b.strip()]
     siapa = [b.split(":", 1)[0].strip() for b in B]; teks = [re.sub(r"\[[^\]]*\]\s*", "", b.split(":", 1)[1]).strip() for b in B]
     w = [len(kata(t)) for t in teks]; total = sum(w); dialog = sum(a for a, s in zip(w, siapa) if s != "RATIH"); semua = " ".join(teks); hrf = len(semua)
@@ -20,7 +20,13 @@ def periksa(f):
         tk = K.get("menerkam", "").lower(); im = next((i for i, x in enumerate(teks) if tk and tk in x.lower()), None)
         cek("P19 menerkam <= 34 kata dari awal (±16 dtk)", im is not None and sum(w[:im]) <= 34, f"\"{K.get('menerkam', '')}\" sesudah {sum(w[:im]) if im is not None else '?'} kata")
         cek("P20 kota & tahun tidak diucapkan", not re.search(r"\b(sembilan|delapan) (puluh )?(satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan)\b|\b19\d\d\b", semua.lower()) and not any(x.lower() in semua.lower() for x in K.get("kota_label", "").split(",")[:1] if x), K.get("kota_label", ""))
-        cek("P21 penutup bisa dijawab satu kata, kata itu diucapkan penonton sehari-hari", w[-1] <= 11 and len(K.get("jawaban_satu_kata") or []) >= 2 and bool(K.get("kata_kembali")), f"{K.get('kata_kembali')} -> {K.get('jawaban_satu_kata')}")
+        if PUTUS:                                                # Bos 30 Des: dasar laporan/2026-12-30/bedah-tonton-habis.md
+            BANTAH = r"\b(cicak|tikus|kucing|angin|benang|bocor|kipas|salah (lihat|hitung|dengar)|cuma mimpi|tidur sana)\b"
+            cek("P23 baris 2 = kejadian berikutnya, bukan bantahan orang dewasa", siapa[1] in ("RATIH", "TAMU ANAK") and not any(re.search(BANTAH, t.lower()) for t in teks[:4]), f"{siapa[1]}: \"{teks[1]}\"")
+            cek("P24 berakhir di kalimat yang kembali, tanpa penutup radio", siapa[-1] != "RATIH" and w[-1] <= 9, f"{siapa[-1]}: \"{teks[-1]}\"")
+            cek("P25 masa lalu lewat dialog, Ratih tidak bercerita 'dulu'", not any(x == "RATIH" and re.search(r"\b(dulu|setahun lalu|minggu lalu|sudah sebulan|seminggu)\b", t.lower()) for x, t in zip(siapa, teks)), "")
+            cek("P26 kerangka cerita & bingkai 0 dicatat (beda dari 3 cerita sebelumnya)", bool(K.get("kerangka")) and bool(K.get("bingkai0")), str(K.get("kerangka")))
+        else: cek("P21 penutup bisa dijawab satu kata, kata itu diucapkan penonton sehari-hari", w[-1] <= 11 and len(K.get("jawaban_satu_kata") or []) >= 2 and bool(K.get("kata_kembali")), f"{K.get('kata_kembali')} -> {K.get('jawaban_satu_kata')}")
         cek("P22 kalimat 1 punya hal yang bertentangan", bool(re.search(r"\b(padahal|kok|tapi)\b", teks[0].lower())), f"\"{teks[0]}\"")
     elif PANJANG: cek("P2 700-1.100 kata", 700 <= total <= 1100, f"{total} kata, {hrf} huruf")
     else: cek("P2 100-145 kata dan <= 1.050 huruf", 100 <= total <= 145 and hrf <= 1050, f"{total} kata, {hrf} huruf")
@@ -28,7 +34,7 @@ def periksa(f):
     b = K.get("kebohongan", ""); kena = [i for i, t in enumerate(teks) if b and all(q.lower() in t.lower() for q in b.split("|"))]
     awal_ok = kena and (kena[0] <= 1 if K.get("gema_dari") == "awal" else (.1 if PANJANG else .3) <= kena[0] / len(B) <= .7)   # 24 Des malam: K07 memakai kalimat anak di detik 0 yang kembali sebagai jawaban
     cek("P4 kalimat/kebohongan yang menghantui kembali di akhir", len(kena) >= 2 and awal_ok and kena[-1] >= len(B) - (len(B) // 4 if PANJANG else 3), f"\"{b}\" di baris {[i + 1 for i in kena]} dari {len(B)}")
-    cek("P5 penutup Ratih: satu pertanyaan, tanpa ajakan", siapa[-1] == "RATIH" and teks[-1].endswith("?") and w[-1] <= 14 and not re.search(AJAK, semua.lower()), f"\"{teks[-1]}\"")
+    if not PUTUS: cek("P5 penutup Ratih: satu pertanyaan, tanpa ajakan", siapa[-1] == "RATIH" and teks[-1].endswith("?") and w[-1] <= 14 and not re.search(AJAK, semua.lower()), f"\"{teks[-1]}\"")
     cek("P6 tidak menjelaskan / menasihati", not re.search(JELAS, semua.lower()), "")
     cek("P7 emosi, penerima kiriman, >= 3 pemicu, orisinalitas dicatat", all(K.get(x) for x in ("emosi", "dikirim_ke", "makhluk", "orisinal")) and len(K.get("pemicu_komentar") or []) >= 3, "")
     if ada: cek("P8 gaya kertas & batik (terkunci s.d. 24 Jan 2027)", L.get("gaya_visual") == "kertas" and (f / "adegan.py").exists(), str(L.get("gaya_visual")))

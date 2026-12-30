@@ -1,3 +1,5 @@
+> **PUTUSAN KEN 30 Des 12.xx (chat Bos): bentuk "putus" mulai Cerita 19.** Baca `laporan/2026-12-30/bedah-tonton-habis.md` dan `kentongan-inti` §BENTUK "PUTUS". Naskah v2 Cerita 19, 20, dan Panjang 3 menunggu Bos (naskah + izin rekam). **Cerita 21-28 DITAHAN: jangan direkam; tulis ulang dengan kerangka bergilir** (sesi 09.47 berikutnya, paling banyak 4 naskah). Pilihan E14 gugur, sudah termasuk di sini. Koreksi data: Cerita 11 tetap menonton 57,8% dan rata-rata ditonton 68,6%; Cerita 12 59,5% dan 73,0%.
+
 # Evaluasi harian — Sel 29 Des 2026, 18.26 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.22 UTC; kurva baru: **Cerita 8 dan 9**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
 **Malam ini:** Cerita 15 Pinjam Dulu sudah tayang lebih awal (YouTube 17.29, Instagram 17.37; TikTok belum terlihat). **Slot 19.30 kosong.** Cerita 16 sudah siap, tetapi sebaiknya tetap untuk Rab 30 Des 19.30 karena stok tinggal 2 hari.

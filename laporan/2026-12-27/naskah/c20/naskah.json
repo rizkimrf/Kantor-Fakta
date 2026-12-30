@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Kaca rumahku pecah lagi, padahal baru dipasang",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Di kaca ada orang nyapu, padahal di sini cuma kita",
  "latar": "ruang depan dan halaman rumah (fiktif) di Bogor, 1997",
  "pembuka": "kejadian",
  "kasus": {
@@ -24,19 +24,14 @@
    "Pak Min": ""
   },
   "gema": [
-   "Bukan aku. Pak Min, tuh.",
-   "Bukan aku. Mas Danu, tuh."
+   "Bukan aku, Bu. Pak Min, tuh.",
+   "Bukan saya, Bu. Mas Danu, tuh."
   ],
-  "gema_dari": "awal",
-  "kebohongan": "bukan aku|tuh",
+  "gema_dari": "tengah",
+  "kebohongan": "bukan|tuh",
   "kata_kembali": "Bukan aku",
   "menerkam": "Bukan saya",
-  "jawaban_satu_kata": [
-   "guru",
-   "kakak",
-   "teman"
-  ],
-  "makhluk": "Pak Min hitam-putih, wajahnya terlihat di balik kaca retak sehingga garis retaknya melintas di wajah; waktu menerkam kacanya hilang, garisnya tetap. Tanpa luka, pecahan kaca tidak mengenai siapa pun.",
+  "makhluk": "Pak Min hitam-putih, hanya ada di pantulan kaca, membawa sapu; waktu menerkam wajahnya menempel di kaca. Tanpa luka.",
   "pemicu_komentar": [
    "Pernah dituduh padahal bukan pelakunya",
    "Mas Danu harusnya mengaku",
@@ -46,6 +41,8 @@
   "emosi": "penasaran, lalu kesal, lalu puas",
   "dikirim_ke": "kakak atau adik yang suka melempar kesalahan",
   "nomor": 20,
-  "anak_aman": true
+  "anak_aman": true,
+  "kerangka": "harus ada yang gantiin",
+  "bingkai0": "Punggung Rara menghadap kaca; di pantulannya bukan cuma Rara, ada Pak Min menyapu tepat di belakangnya, wajahnya menoleh ke penonton"
  }
 }
