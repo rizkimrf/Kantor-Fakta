@@ -26,7 +26,7 @@
  "latar": {
   "jangkrik": null,
   "kodok": null,
-  "angin": -37,
+  "angin": -31,
   "drone": null,
   "derit": null
  },
@@ -97,7 +97,10 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.08
+   "tegang": 0.08,
+   "keras_kata": {
+    "0-0": 3
+   }
   },
   {
    "adegan": "n_teh",
@@ -165,9 +168,9 @@
      "kata": 4,
      "adegan": "terpal_ketuk",
      "p": {
-      "a": "k:5:.15",
-      "b": "k:5:.55",
-      "c": "k:5:.95"
+      "a": "k:akhir:.2",
+      "b": "k:akhir:.62",
+      "c": "k:akhir:1.04"
      },
      "tr": 0,
      "gerak": "diam"
@@ -176,7 +179,7 @@
   },
   {
    "adegan": "siluet",
-   "jeda": 0.9,
+   "jeda": 2.2,
    "p": {},
    "tr": 0,
    "gerak": "diam",
@@ -355,7 +358,10 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.08
+   "tegang": 0.08,
+   "keras_kata": {
+    "4-4": 3
+   }
   },
   {
    "adegan": "n_siapa",
@@ -496,8 +502,8 @@
      "adegan": "kolong_ketuk",
      "p": {
       "a": "k:4:.1",
-      "b": "k:4:.5",
-      "c": "k:4:.9"
+      "b": "k:4:.52",
+      "c": "k:4:.94"
      },
      "tr": 0,
      "gerak": "diam"
@@ -554,7 +560,10 @@
      "tr": 0,
      "gerak": "diam"
     }
-   ]
+   ],
+   "keras_kata": {
+    "0-1": 2
+   }
   },
   {
    "adegan": "rara_lubang",
@@ -815,7 +824,10 @@
      "tr": 0,
      "gerak": "diam"
     }
-   ]
+   ],
+   "keras_kata": {
+    "15-15": 3.5
+   }
   },
   {
    "adegan": "r_obat",
@@ -878,11 +890,14 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.4
+   "tegang": 0.4,
+   "keras_kata": {
+    "3-4": 5
+   }
   },
   {
    "adegan": "mbah_celah",
-   "jeda": 1.0,
+   "jeda": 1.9,
    "p": {},
    "tr": 0,
    "gerak": "diam",
@@ -970,8 +985,8 @@
      "adegan": "terpal_ketuk",
      "p": {
       "a": "k:7:.1",
-      "b": "k:8:.1",
-      "c": "k:9:.2",
+      "b": "k:7:.52",
+      "c": "k:7:.94",
       "kuat": 0.6
      },
      "tr": 0,
@@ -1073,7 +1088,10 @@
      "tr": 0,
      "gerak": "diam"
     }
-   ]
+   ],
+   "keras_kata": {
+    "0-0": 7
+   }
   },
   {
    "adegan": "r_bukan",
@@ -1292,8 +1310,8 @@
      "adegan": "terpal_ketuk",
      "p": {
       "a": "k:2:.1",
-      "b": "k:2:.6",
-      "c": "k:2:1.1"
+      "b": "k:2:.52",
+      "c": "k:2:.94"
      },
      "tr": 0,
      "gerak": "diam"
@@ -1377,7 +1395,10 @@
    "p": {},
    "tr": 0,
    "gerak": "diam",
-   "tegang": 0.08
+   "tegang": 0.08,
+   "keras_kata": {
+    "4-4": 9
+   }
   },
   {
    "adegan": "rd_rumah",
@@ -1461,8 +1482,8 @@
      "adegan": "ketuk_pagar",
      "p": {
       "a": "k:6:.1",
-      "b": "k:6:.6",
-      "c": "k:6:1.1"
+      "b": "k:6:.52",
+      "c": "k:6:.94"
      },
      "tr": 0,
      "gerak": "diam"
@@ -1528,8 +1549,8 @@
   {
    "jenis": "ketukan",
    "baris": 5,
-   "kata": 5,
-   "geser": 0.15,
+   "kata": "akhir",
+   "geser": 0.2,
    "g": 0.8,
    "n": 3
   },
@@ -1987,8 +2008,8 @@
    "jenis": "ketukan",
    "baris": 53,
    "kata": "awal",
-   "geser": -0.95,
-   "g": 0.6,
+   "geser": -1.75,
+   "g": 0.5,
    "n": 3
   },
   {

@@ -43,11 +43,11 @@ def _tm():
     o = {}
     for k, n, tt in (('tm', 'Karsih', True), ('tm_buka', 'Karsih', False), ('tm_lain', 'Tumirah', True)): K = Sprite(); _termos(K, n, tutup=tt); o[k] = K.jadi((540, 1300))
     return o
-@sprite('tmB_nama', 'tmB_lain', 'tmB_tutup')
+@sprite('tmB_nama', 'tmB_lain', 'tmB_lain0', 'tmB_tutup')
 def _tmB():
     """bagian termos dilihat dekat, digambar ulang 2,5 kali supaya tajam"""
     o = {}
-    for k, n, c in (('tmB_nama', 'Karsih', (540, 1030)), ('tmB_lain', 'Tumirah', (540, 1030)), ('tmB_tutup', 'Karsih', (540, 660))):
+    for k, n, c in (('tmB_nama', 'Karsih', (540, 1030)), ('tmB_lain', 'Tumirah', (540, 1030)), ('tmB_lain0', 'Tumirah', (540, 1030)), ('tmB_tutup', 'Karsih', (540, 660))):
         K = Sprite(); g = (lambda c: (lambda f: (lambda cr: (cr.save(), cr.translate(540, 960), cr.scale(2.5, 2.5), cr.translate(-c[0], -c[1]), f(cr), cr.restore()))))(c); _termos(K, n, g, 2.2); 
         if k == 'tmB_lain': K.datar(g(gores('rumah belakang', 540 - 105, 1126, 34, w=17, lb=4, seed=9, goyang=.6)), kertas(CK, .08), kasar=.4)
         o[k] = K.jadi((540, 960))
@@ -142,6 +142,8 @@ def _teras_mbah():
     K = Lebar(); [K.lapis(kotak(q, 590, 90, 30, 14), kL('#a3733f', .08, .12), by=8, bl=9) for q in (690, 1140)]; o['tr_tangan'] = K.jadi((960, 600)); K = Sprite(); K.lapis(poli((410, 980), (670, 980), (640, 1200), (440, 1200)), kertas('#a1583a', .07, .06), by=12, bl=13); K.lapis(kotak(396, 950, 288, 46, 8), kertas('#b56844', .07), by=5, bl=6); r = np.random.default_rng(2)
     for i in range(11): a = -1.25 + i * .25; x, y = 540 + 190 * math.sin(a), 960 - 210 * math.cos(a) - 20 * (i % 2); K.lapis(P(('M', 540, 960), ('C', 540 + 40 * math.sin(a), 880, x - 30, y + 30, x, y), ('C', x + 22, y + 40, 560 + 60 * math.sin(a), 900, 552, 960), ('Z',)), kertas('#5b7a45' if i % 2 else '#6c8c50', .08), by=5, bl=6)
     [K.lapis(banyak(*[E(x + 20 * math.cos(b), y + 20 * math.sin(b), 15, 15) for b in np.linspace(0, math.tau, 6)[:-1]]), kertas('#d8b24a', .07), by=4, bl=5) for x, y in ((400, 800), (520, 730), (640, 780), (700, 850))]; o['tr_pot'] = K.jadi((540, 1200)); return o
+@sprite('tj_kain')
+def _kain_mbah(): K = Lebar(); K.lapis(kotak(-200, -120, 2400, 1400), pL(kawung(150), '#4a3426', '#9a7448'), ba=0, tepi=0, dalam=0); [K.datar(G(26, (x, -100), (x + 90, 300, x - 80, 700, x + 40, 1180)), kL('#1d1416'), alpha=.30) for x in (260, 760, 1300, 1740)]; return dict(tj_kain=K.jadi((960, 540)))
 # ---------------------------------------------------------------- wartel, luar tenda, gang kota
 @sprite('wt_latar', 'wt_telepon', 'wt_gagang', 'wt_kaca')
 def _wartel():
