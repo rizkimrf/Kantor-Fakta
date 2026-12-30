@@ -1,9 +1,12 @@
 # Peta retensi semua video (terbaru di atas)
-Diperbarui 2026-12-29 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
+Diperbarui 2026-12-30 oleh `scripts/peta_retensi.py`. Rincian per video: `antrean/<folder>/peta_retensi.md`.
 Catatan: impresi/CTR sampul belum bisa lewat API (400 https://youtubeanalytics.googleapis.com/v2/reports: b'{\) → baca dari YouTube Studio.
 
 | Tayang | Video | Durasi | Detik 3 | Tengah | Akhir | vs YouTube | CTR | Bocor terbesar |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-27 | Tangga di rumahku nambah satu, padahal tadi c | 0:53 | 116% | 70% | 29% | 0.68 | – | 0:51 (narasi sudah selesai — bagian outro/penutup) |
+| 2026-12-27 | Pohon itu minta tolong tiap malam, padahal ng | 0:49 | 116% | 62% | 33% | 0.71 | – | 0:05 Tamu_pria: "Hantu itu, Ra." |
+| 2026-12-27 | Tujuh Piring di Warung Nenek, Padahal Tak Ada | 8:51 | 97% | 37% | 32% | 0.44 | – | 0:11 Ratih: "Cuma suara orang makan." |
 | 2026-12-26 | Lampu ini nyala tiap malam, padahal kabelnya  | 0:52 | 110% | 37% | 23% | 0.62 | – | 0:05 Kakek: "Sudah, biar gelap saja." |
 | 2026-12-26 | Gelasku kosong tiap pagi, padahal aku nggak m | 0:54 | 110% | 54% | 22% | 0.56 | – | 0:07 Tamu_tua: "Malam ini Nenek kasih garam, biar ketahuan siapa yang minum |
 | 2026-12-25 | Kakek baru dimakamkan, tapi sekarang lagi dan | 1:09 | 118% | 52% | 27% | 0.71 | – | 0:19 Ratih: "Pesan Kakek, jam itu untuk Rara." |

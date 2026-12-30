@@ -1,5 +1,61 @@
 > **PUTUSAN KEN 30 Des 12.xx (chat Bos): bentuk "putus" mulai Cerita 19.** Baca `laporan/2026-12-30/bedah-tonton-habis.md` dan `kentongan-inti` §BENTUK "PUTUS". Naskah v2 Cerita 19, 20, dan Panjang 3 menunggu Bos (naskah + izin rekam). **Cerita 21-28 DITAHAN: jangan direkam; tulis ulang dengan kerangka bergilir** (sesi 09.47 berikutnya, paling banyak 4 naskah). Pilihan E14 gugur, sudah termasuk di sini. Koreksi data: Cerita 11 tetap menonton 57,8% dan rata-rata ditonton 68,6%; Cerita 12 59,5% dan 73,0%.
 
+# Evaluasi harian — Rab 30 Des 2026, 18.26 WITA (Rudi; diperiksa Ken)
+Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.22 UTC; kurva baru: **Cerita 11, 12, Tujuh Piring**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · tangkapan Studio Bos 30 Des siang (Cerita 13, 14) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
+**Malam ini:** Cerita 16 sudah tayang kemarin 20.09 dan Cerita 10 sudah tayang hari ini 17.43 (YouTube, Instagram, TikTok). Kartu keduanya dibetulkan supaya tidak diunggah dua kali. **Slot 19.30 kosong. 21.00: Cerita 17, masih tercatat Render**; teks dan sampulnya lengkap.
+**Slot Kam 31 Des 21.00 kosong** karena Cerita 10 maju sehari.
+
+## Putusan
+**Cerita 11 dan Cerita 12 TIDAK LULUS.** Cerita 12 hampir: kurang 0,5 poin di tetap menonton dan 2 poin di rata-rata ditonton. **Uji bentuk pendek (E12) ditutup: 0 dari 4 lulus.**
+
+| | Cerita 11 | Cerita 12 | Cerita 8 · 9 | Bentuk lama (Cerita 5 · 6 · 7) | Syarat |
+|---|---|---|---|---|---|
+| Umur (YouTube) | 71,8 jam | 70,3 jam | 95 · 93 jam | > 117 jam | - |
+| Tetap menonton | 57,8% | 59,5% | 43,2 · 40,5% | 59,4 · 49,6 · 54,6% | >= 60% |
+| Rata-rata ditonton | 68,6% (33 dtk) | 73,0% (38 dtk) | 58,9 · 47,3% | 47,7 · 40,8 · 59,0% | >= 75% |
+| Detik 5 ke 10 | 75% | 81% | 73 · 69% | 75 · 73 · 77% | - |
+
+- **Bentuk pendek lawan bentuk lama (median):** rata-rata ditonton 63,7% lawan 47,7%; tetap menonton 50,5% lawan 54,6%. Baru 4 cerita lawan 3. Ken tidak menyarankan kembali ke 60-80 detik; lanjut ke bentuk "putus" yang sudah disetujui Bos, mulai Cerita 19.
+- **Cerita 13 dan 14 belum diputuskan resmi:** tetap menonton belum ada. Rata-rata ditonton di tangkapan Studio Bos 65,8% dan 60,2%, di bawah 75%. Kalau angka itu bertahan, keduanya tidak lulus.
+
+| | Cerita 13 | Cerita 14 | Cerita 15 | Cerita 16 | Cerita 10 |
+|---|---|---|---|---|---|
+| Umur (YouTube) | 47,7 jam | 45,0 jam | 24,9 jam | 22,2 jam | 0,7 jam |
+| YouTube views | **6.910** | 2.368 | 4.485 | 1.289 | 3.610 |
+| TikTok views | 1.004 | 291 | tidak terlihat | 169 | 24 |
+| TikTok rata-rata tonton | 38,9 dtk (73%) | 22,4 dtk (42%) | - | 26,0 dtk (50%) | terlalu dini |
+| TikTok tamat | 18,0% | 6,8% | - | 15,5% | terlalu dini |
+| TikTok dibagikan | 2 | 0 | - | 0 | 0 |
+| Instagram views* | 7.466 | 2.481 | 2.735 | 2.649 | 397 |
+
+Cerita 11: YouTube 5.668, TikTok 341 (21,7 dtk, 44%, tamat 8,4%, dibagikan 0), Instagram* 4.076. Cerita 12: YouTube 1.330, TikTok **16.701** (26,0 dtk, 49%, tamat 16,0%, dibagikan 10), Instagram* 10.128.
+*Termasuk tayangan Facebook. YouTube tetap menonton dan rata-rata ditonton Cerita 15, 16, 10: belum ada.
+- **Cerita 12 naik di TikTok:** 3.166 menjadi 16.701 views dalam sehari. Rata-rata ditonton turun dari 78% ke 49% saat penontonnya meluas, jadi angka TikTok yang masih kecil jangan dibaca sebagai mutu akhir.
+- **E13 (benda di dalam rumah) melemah:** di YouTube Cerita 11 (pohon, luar rumah) 68,6%, lebih tinggi dari Cerita 8 (gelas) 58,9%. Belum bisa jadi aturan.
+- **Tujuh Piring** 73,5 jam: 145 views, 5,1 jam tonton, rata-rata 3 menit 23 detik (38,3%). Kurvanya 97% di detik 3, 82% di detik 10, 62% di detik 30, 32% di akhir. Turun terbesar di detik 11 (-14,7 poin, "Cuma suara orang makan."). Contohnya kecil (97 views saat kurva dibaca); arah dinilai sesudah 5 video.
+
+## Tempat penonton pergi (saran untuk cerita, kalimat pertama, judul)
+1. **Detik 5-7, saat orang dewasa bicara: 6 dari 7 cerita.** Yang baru: Cerita 11 detik 5 (-4,4 poin, "Hantu itu, Ra."), Cerita 12 detik 7 (-3,4 poin, "Sudah, tidur."). Di Cerita 12 jawabannya paling pendek dan turunnya paling kecil; ini petunjuk, belum bukti.
+2. **Penutup radio: Cerita 8, 11, 12** (-3,3 · -3,8 · -4,6 poin, sesudah cerita selesai).
+
+**Saran:** tidak perlu aturan baru. Dua titik ini sudah dihapus di bentuk "putus" (Cerita 19 dan 20). Cerita 17 dan 18 masih memakai susunan lama, jadi pembanding yang benar adalah Cerita 19 dan 20.
+
+## Cek sesudah tayang (data YouTube, 18.26)
+Cerita 10 dan 16: baris fiksi dan kategori sudah benar, komentar Ratih belum ada.
+**Tugas Bos:** Cerita 15 belum ada di TikTok · komentar Ratih di Cerita 5, 6, 7, 8, 10, 11, 12, 13, 15, 16 · baris fiksi di Cerita 6 dan 7 · kategori Hiburan di Cerita 5-7 (masih Education) · `subtitle.srt` Tujuh Piring (belum terbaca).
+Data publik tidak menunjukkan apakah komentar sudah disematkan. Label konten AI juga tidak terbaca.
+
+## Akun
+Subscriber YouTube 161 (+21) · TikTok 1.117 (+278) · Facebook 105 (+1) · Instagram 46 (+1).
+
+## Untuk sesi 09.47
+1. **Stok 2 hari dan semuanya masih tercatat Render** (Cerita 17, 18, 19, 20). Mulai Sab 2 Jan belum ada cerita yang siap.
+2. Tulis ulang paling banyak 4 naskah bentuk "putus" dari Cerita 21-28, tunjukkan ke Bos, lalu minta izin rekam. Kartu Cerita 21-28 sudah ditandai "ditahan" di Kantor Visual.
+3. Slot Kam 31 Des 21.00: tanyakan ke Bos, dibiarkan kosong atau Cerita 19 dimajukan (slot Jum 1 Jan jadi tinggal satu).
+4. Baca tetap menonton Cerita 13 dan 14 pada evaluasi 31 Des.
+
+---
+
 # Evaluasi harian — Sel 29 Des 2026, 18.26 WITA (Rudi; diperiksa Ken)
 Sumber: `statistik_youtube.py`, `tarik_akar.py`, `peta_retensi.py` (10.22 UTC; kurva baru: **Cerita 8 dan 9**) · Supermetrics TIKBA (TikTok) dan IGPD2 (Instagram publik) · Instagram skrip GAGAL `media_count` (pesan sama) · Facebook tanpa statistik video (pesan sama).
 **Malam ini:** Cerita 15 Pinjam Dulu sudah tayang lebih awal (YouTube 17.29, Instagram 17.37; TikTok belum terlihat). **Slot 19.30 kosong.** Cerita 16 sudah siap, tetapi sebaiknya tetap untuk Rab 30 Des 19.30 karena stok tinggal 2 hari.

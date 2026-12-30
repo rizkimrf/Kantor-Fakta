@@ -70,3 +70,7 @@ Data: Supermetrics YT2 (analitik s.d. ±26 Des), halaman publik YouTube 28 Des, 
 | E15 | 30 Des 2026 | Bentuk "putus" (tanpa bantahan di baris 2, tanpa penutup radio) menahan lebih banyak penonton | naskah | Cerita 19, 20 vs Cerita 11-16 | rata-rata ditonton YouTube >= 75% dan Instagram lewati <= 22% | tetap menonton tidak turun di bawah 57% | dua-duanya gagal di 48-72 jam -> tinjau kalimat 1 dan bingkai 0 | menunggu izin rekam Bos |
 
 **E16 (30 Des 2026, Bos 12.09) Akhir terbuka 1 dari 4 cerita.** Cerita 19 terbuka, Cerita 20 tuntas. Ukuran: komentar + share per 1.000 views dan % ditonton, dinilai sesudah >= 3 cerita terbuka. Belum ada bukti sebelumnya.
+
+**Pembacaan 30 Des 2026, 18.17 (Rudi):**
+- **E12 DITUTUP, GAGAL: 0 dari 4 lulus.** C8 43,2/58,9 · C9 40,5/47,3 · C11 57,8/68,6 · C12 59,5/73,0 (tetap menonton/rata-rata ditonton, %). Median ditonton 63,7% lawan 47,7% bentuk lama; tetap menonton 50,5% lawan 54,6%. Dilanjutkan bentuk "putus" (E15).
+- **E13 melemah:** YouTube C11 (luar rumah) 68,6% > C8 (dalam rumah) 58,9%. Tetap hipotesis.

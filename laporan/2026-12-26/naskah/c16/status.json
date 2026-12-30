@@ -1,6 +1,6 @@
 {
  "playlist": "satu-kasus",
- "tahap": "siap_upload",
+ "tahap": "tayang",
  "masalah": null,
  "riwayat": [
   "26 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual.",
@@ -8,7 +8,27 @@
   "27 Des 22.48 WITA: suara direkam sekali (izin Bos 27 Des 22.43). Berikutnya: pra_konten.",
   "27 Des 22.48 WITA: suara direkam sekali (izin Bos 27 Des 22.43).",
   "28 Des dini hari WITA: pra-konten selesai, Dimas PASS putaran 4 (sidik f85a89934b89). Paket dibungkus untuk laptop Bos.",
-  "29 Des 12.07 WITA: Bos menandai Siap upload di Kalender (dicatat sesi 18.17)."
+  "29 Des 12.07 WITA: Bos menandai Siap upload di Kalender (dicatat sesi 18.17).",
+  "30 Des sesi 18.17: sudah tayang di YouTube, Instagram, TikTok (dicatat dari data platform)."
  ],
- "dikerjakan": null
+ "dikerjakan": null,
+ "terbit": {
+  "youtube": {
+   "id": "tylZxplfNho",
+   "url": "https://youtube.com/shorts/tylZxplfNho",
+   "waktu": "2026-12-29T12:09:05Z",
+   "catatan": "unggah manual"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/reel/DhiDW4UIwfL/",
+   "waktu": "2026-12-29T12:14:58Z",
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "video_id": "7724698689947815220",
+   "url": "https://www.tiktok.com/@radiokentongan/video/7724698689947815220",
+   "waktu": "2026-12-29T12:16:22Z",
+   "catatan": "unggah manual"
+  }
+ }
 }
