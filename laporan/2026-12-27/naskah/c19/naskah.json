@@ -46,6 +46,109 @@
   "bingkai0": "Rara berambut putih menghadap depan, tangan pucat memegang sisir di rambutnya; wajah Nenek muncul miring dari balik kepala Rara",
   "debat": "Bapak ikut lupa, atau Nenek memang tidak pernah ada",
   "akhir": "terbuka",
-  "bingkai_akhir": "Bapak menghadap depan, satu helai rambutnya putih, tangan pucat memegang sisir di rambutnya; pemilik tangan tidak terlihat"
- }
+  "bingkai_akhir": "Bapak menghadap depan, satu helai rambutnya putih, tangan pucat memegang sisir di rambutnya; pemilik tangan tidak terlihat",
+  "kejadian_pertama": "Paginya rambut Rara putih semua, padahal semalam hitam."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    2.7
+   ],
+   "narasi": "Pak, rambut Rara kok putih semua?",
+   "visual": "tangan pucat menyisir rambut Rara yang putih semua, wajah Nenek muncul dari belakang kepalanya; Rara bertanya kepada Bapak di balik koran",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    2.7,
+    9.6
+   ],
+   "narasi": "Jam dua, ada yang nyisirin Rara. Sekali sisir, satu helai jadi putih.",
+   "visual": "weker jam dua; Nenek berambut terurai menyisir Rara yang tertidur; tiap sisiran satu helai memutih",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.6,
+    12.1
+   ],
+   "narasi": "Ini rumah siapa, Nak?",
+   "visual": "Nenek berbisik, lalu wajahnya memenuhi layar",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    12.1,
+    15.0
+   ],
+   "narasi": "Nenek? Ini kan rumah Nenek.",
+   "visual": "Rara mengenali Nenek yang duduk di sampingnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    15.0,
+    18.9
+   ],
+   "narasi": "Nenek lupa jalan pulang. Temani, ya.",
+   "visual": "Nenek kebingungan di lorong berpintu sama, lalu meminta ditemani",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    18.9,
+    22.8
+   ],
+   "narasi": "Sudah tua, wajar. Nanti juga ingat.",
+   "visual": "Bapak membaca koran tanpa menoleh; kursi goyang di sebelahnya bergerak sendiri",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    22.8,
+    26.1
+   ],
+   "narasi": "Sini, Nek. Gantian Rara yang nyisirin.",
+   "visual": "Rara memegang sisir, lalu menyisir rambut Nenek; rambut Rara berangsur hitam",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    26.1,
+    29.4
+   ],
+   "narasi": "Paginya, rambut Rara hitam lagi.",
+   "visual": "pagi, rambut Rara hitam lagi",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.4,
+    32.3
+   ],
+   "narasi": "Pak, Nenek sudah ingat jalan pulang!",
+   "visual": "Rara mengabari Bapak; kursi goyang diam, sisir tertinggal di bantalannya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    32.3,
+    36.3
+   ],
+   "narasi": "Nenek siapa, Ra? Dari dulu kita cuma berdua.",
+   "visual": "Bapak heran; foto keluarga hanya berisi Bapak, Rara, dan kursi kosong",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    36.3,
+    39.5
+   ],
+   "narasi": "Terus, yang nyisirin Bapak itu siapa?",
+   "visual": "Rara menatap ke atas kepala Bapak; susunan bingkai pertama: tangan pucat menyisir rambut Bapak, tidak ada siapa-siapa di belakangnya",
+   "pembicara": "tamu_anak",
+   "twist": true
+  }
+ ]
 }

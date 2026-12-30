@@ -44,6 +44,118 @@
   "anak_aman": true,
   "kerangka": "harus ada yang gantiin",
   "bingkai0": "Punggung Rara menghadap kaca; di pantulannya bukan cuma Rara, ada Pak Min menyapu tepat di belakangnya, wajahnya menoleh ke penonton",
-  "debat": "Mas Danu pantas di dalam atau tidak; Rara salah atau tidak menyuruh keluar"
- }
+  "debat": "Mas Danu pantas di dalam atau tidak; Rara salah atau tidak menyuruh keluar",
+  "kejadian_pertama": "Rara melihat orang menyapu di dalam kaca, padahal di belakangnya tidak ada siapa-siapa."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.0
+   ],
+   "narasi": "Mas, jangan nengok. Di kaca ada orang nyapu.",
+   "visual": "punggung Rara di depan kaca; di pantulannya Pak Min berdiri di belakangnya; Mas Danu membelakangi kaca",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.0,
+    9.3
+   ],
+   "narasi": "Rara mundur satu langkah. Yang di kaca maju satu langkah.",
+   "visual": "Rara mundur, pantulan Rara mengecil; Pak Min di kaca melangkah maju dua kali",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.3,
+    11.5
+   ],
+   "narasi": "Bukan saya, Non.",
+   "visual": "Pak Min berbisik, lalu wajahnya menempel di kaca",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    11.5,
+    14.3
+   ],
+   "narasi": "Pak Min? Kok di dalam kaca?",
+   "visual": "Rara mengenali Pak Min tukang sapu",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    14.3,
+    17.9
+   ],
+   "narasi": "Saya cuma nyapu pecahannya. Sumpah.",
+   "visual": "Pak Min menyapu pecahan dari dalam kaca, lalu bersumpah",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    17.9,
+    20.6
+   ],
+   "narasi": "Bukan aku, Bu. Pak Min, tuh.",
+   "visual": "dulu: Mas Danu di kiri menunjuk Pak Min yang memegang sapu di depan kaca pecah",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    20.6,
+    24.5
+   ],
+   "narasi": "Padahal bolanya masih di tangan Mas Danu.",
+   "visual": "dekat: bola masih di tangan Mas Danu, lalu wajahnya menghindar",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.5,
+    27.5
+   ],
+   "narasi": "Rara percaya, Pak. Keluar, ya.",
+   "visual": "telapak Rara dan telapak Pak Min bertemu di kaca",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    27.5,
+    30.6
+   ],
+   "narasi": "Harus ada yang gantiin, Non.",
+   "visual": "mata Pak Min pindah ke Mas Danu yang memantulkan bola",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    30.6,
+    34.9
+   ],
+   "narasi": "Paginya, kacanya bersih. Pak Min sudah nggak ada.",
+   "visual": "pagi: kaca bersih dan kosong, sapu tertinggal di luar; pantulan Rara tersenyum lega",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    34.9,
+    37.8
+   ],
+   "narasi": "Ra! Kok aku yang di dalam?",
+   "visual": "Mas Danu di dalam kaca, telapaknya menempel; susunan bingkai pertama",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    37.8,
+    40.8
+   ],
+   "narasi": "Bukan saya, Bu. Mas Danu, tuh.",
+   "visual": "susunan yang sama: Pak Min di kiri menunjuk Mas Danu yang memegang sapu di dalam kaca",
+   "pembicara": "kakek",
+   "twist": true
+  }
+ ]
 }
