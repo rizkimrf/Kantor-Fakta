@@ -45,5 +45,32 @@
  },
  "facebook": {
   "caption": "Tendanya menutup gang tujuh malam. Tidak ada yang bertanya siapa yang tinggal di belakang. Lengkapnya di YouTube Radio Kentongan.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #hororindonesia"
+ },
+ "pendukung": {
+  "threads": "\"Termos hijau ini cuma ada satu di kampung.\"\n\n\"Nek... ini ada dua.\"\n\n(cerita fiksi) — Ratih, 101,3",
+  "story": "Termos hijau di meja hajatan. Pagi ini dua.",
+  "stiker_pilihan": "Dapurnya dikunci · Ada yang bawa",
+  "balasan_siap": [
+   {
+    "bila": "bertanya siapa yang ngobrol dengan Rara malam keempat",
+    "balas": "Pitanya memang sampai ke dia. — Ratih"
+   },
+   {
+    "bila": "bertanya pengantin perempuannya di mana",
+    "balas": "Sudah masuk duluan. Dia juga cuma dengar musiknya. — Ratih"
+   },
+   {
+    "bila": "bertanya siapa yang membuka pagar waktu Rara mengetuk",
+    "balas": "Aku juga belum dikabari. — Ratih"
+   },
+   {
+    "bila": "marah ke Om Bayu",
+    "balas": "Sekarang kalau ada hajatan, dia yang paling dulu buka jalan. — Ratih"
+   },
+   {
+    "bila": "bercerita punya tetangga tua yang tinggal sendiri",
+    "balas": "Siapa namanya? — Ratih"
+   }
+  ]
  }
 }

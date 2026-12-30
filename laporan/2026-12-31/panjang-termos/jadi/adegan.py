@@ -385,7 +385,7 @@ def _(u, T, p, M):
     return im
 def om_kurung(cam, u, kp, xy=(960, 560), s=.92, k=1.0, **q): im = kosongL('tj_dekat', jagaL((1.1, 960, 540, 960, 540))); om_malam(im, cam, u, xy, s, kp, **{'kaki': 'berdiri', **q}); return GL(im, u, cam, [(960, 460, 620, .95 * k * lampu(u), HANGAT)], jenuh=.6, terang=1.1)
 @adegan('om_dorong', pita=False)
-def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.12, 960, 540)); g = abs(math.sin(u * 4.2)); im = om_kurung(cam, u, dict(lirik=(0, -4), sipit=.35, alis=.8, m=.14, mulut='bp_murung'), kiri=(-150, 175 - 12 * g), kanan=(150, 175 - 12 * g), siku=(0, 0), tkiri='buka', tkanan='buka', depan=('kiri', 'kanan'), putar=(math.pi - .35, math.pi + .35)); return im
+def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.12, 960, 540)); g = abs(math.sin(u * 4.2)); im = om_kurung(cam, u, dict(lirik=(0, -4), sipit=.35, alis=.8, m=.14, mulut='bp_murung'), kiri=(-180, 90 - 14 * g), kanan=(180, 90 - 14 * g), tkiri='buka', tkanan='buka', depan=('kiri', 'kanan')); return im
 @adegan('dorong_dekat', pita=False)
 def _(u, T, p, M):
     g = .5 + .5 * math.sin(u * 5); cam, _ = bidikL(u, T, ZZ(1.0, 1.08)); im = kosongL('tj_dekat', cam); im = GL(im, u, cam, [(960, 560, 640, .95, HANGAT)], jenuh=.62, terang=1.1); t = kosongL('tj_dekat', cam); [tangan(t, cam, 'to', (960 + sg * 330, 1080 - 26 * g), 1.2, rot=-sg * .10, tekuk=.10 + .1 * g, t=u, cermin=-sg) for sg in (-1, 1)]; return GL(t, u, cam, [(960, 560, 640, 1.0, HANGAT)], jenuh=.62, terang=1.1)
