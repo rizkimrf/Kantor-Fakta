@@ -15,3 +15,10 @@ Kurva menunjukkan kapan orang pergi, bukan kenapa. Kurva kanal lain tidak terbuk
 ## Aturan baru: bentuk "putus" (gerbang `cek_kertas.py` P23-P26)
 Kalimat 1 mustahil pada tubuh/rumah Rara; baris 2 langsung kejadian; masa lalu <= 2 baris dialog; bahaya menular ke Rara atau ada syarat; rasa aman palsu; selesai di kalimat yang kembali, potong <= 0,4 dtk; pertanyaan Ratih pindah ke komentar tersemat.
 **Kerangka bergilir, tidak boleh sama dua kali berturut-turut:** (A) menular ke Rara, (B) harus ada yang gantiin, (C) hitungan mundur, (D) orang di rumah ini bukan orangnya. Bingkai 0 berbeda dari 3 cerita sebelumnya: susunan, bukan cuma wajahnya.
+
+## Tambahan 12.xx: sembilan tangkapan layar YouTube Studio (Bos 11.58)
+- Peta kehilangan per baris C11-C14 (poin, rata-rata; `bedah/kehilangan_per_baris.json`, `bedah/bedah_baris.py`): pertanyaan 15,3 · bantahan 16,0 · bukti malam 10,8 · bisikan+menerkam 1,4 · kenal 4,6 · masa lalu 10,6 · balasan 4,2 · radio 24,1. Akurasi baca gambar diuji di C11 lawan API: selisih 0-3 poin sesudah detik 10, sampai 7 poin di detik 5.
+- C13: 65,8% dan 6.807 views; C14: 60,2% dan 2.370; C16 1.275 (15 jam, +5 subscriber).
+- Views YouTube lawan rata-rata ditonton: korelasi peringkat 0,03 (n=9). C12 73% = 1.327 views; C9 47% = 5.236. Jangan menjanjikan views YouTube dari retensi.
+- Tujuh Piring: 143 views, 39,8% (3.31), 58% di 0.30 = setara video standar; 124 dari rekomendasi. Perlu tab Jangkauan (tayangan sampul, CTR).
+- Interaksi: komentar pemenang memperdebatkan siapa yang benar. Aturan baru: `kasus.debat` dan komentar tersemat berupa pilihan tentang ceritanya (P28). Bertentangan: pertanyaan pilihan di caption P1-P3 cuma 4, 0, 0 komentar.

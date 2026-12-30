@@ -16,7 +16,7 @@ def periksa(f):
     k0 = re.split(r"(?<=[?!])\s|(?<=[^.]\.)\s", teks[0])[0]
     cek("P1 kalimat pertama diucapkan tokoh (video panjang: langsung kejadian), <= 14 kata", (PANJANG or siapa[0] != "RATIH") and len(kata(k0)) <= 14, f"{siapa[0]}: \"{k0}\"")
     if PENDEK:
-        cek("P2 65-92 kata dan <= 620 huruf", 65 <= total <= 92 and hrf <= 620, f"{total} kata, {hrf} huruf")
+        cek(f"P2 {55 if PUTUS else 65}-92 kata dan <= 620 huruf", (55 if PUTUS else 65) <= total <= 92 and hrf <= 620, f"{total} kata, {hrf} huruf")
         tk = K.get("menerkam", "").lower(); im = next((i for i, x in enumerate(teks) if tk and tk in x.lower()), None)
         cek("P19 menerkam <= 34 kata dari awal (±16 dtk)", im is not None and sum(w[:im]) <= 34, f"\"{K.get('menerkam', '')}\" sesudah {sum(w[:im]) if im is not None else '?'} kata")
         cek("P20 kota & tahun tidak diucapkan", not re.search(r"\b(sembilan|delapan) (puluh )?(satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan)\b|\b19\d\d\b", semua.lower()) and not any(x.lower() in semua.lower() for x in K.get("kota_label", "").split(",")[:1] if x), K.get("kota_label", ""))
@@ -25,6 +25,8 @@ def periksa(f):
             cek("P23 baris 2 = kejadian berikutnya, bukan bantahan orang dewasa", siapa[1] in ("RATIH", "TAMU ANAK") and not any(re.search(BANTAH, t.lower()) for t in teks[:4]), f"{siapa[1]}: \"{teks[1]}\"")
             cek("P24 berakhir di kalimat yang kembali, tanpa penutup radio", siapa[-1] != "RATIH" and w[-1] <= 9, f"{siapa[-1]}: \"{teks[-1]}\"")
             cek("P25 masa lalu lewat dialog, Ratih tidak bercerita 'dulu'", not any(x == "RATIH" and re.search(r"\b(dulu|setahun lalu|minggu lalu|sudah sebulan|seminggu)\b", t.lower()) for x, t in zip(siapa, teks)), "")
+            cek("P27 baris 1 <= 8 kata (selesai +-3 dtk)", w[0] <= 8, f"{w[0]} kata")
+            cek("P28 ada yang bisa diperdebatkan penonton (kasus.debat)", bool(K.get("debat")), str(K.get("debat")))
             cek("P26 kerangka cerita & bingkai 0 dicatat (beda dari 3 cerita sebelumnya)", bool(K.get("kerangka")) and bool(K.get("bingkai0")), str(K.get("kerangka")))
         else: cek("P21 penutup bisa dijawab satu kata, kata itu diucapkan penonton sehari-hari", w[-1] <= 11 and len(K.get("jawaban_satu_kata") or []) >= 2 and bool(K.get("kata_kembali")), f"{K.get('kata_kembali')} -> {K.get('jawaban_satu_kata')}")
         cek("P22 kalimat 1 punya hal yang bertentangan", bool(re.search(r"\b(padahal|kok|tapi)\b", teks[0].lower())), f"\"{teks[0]}\"")
