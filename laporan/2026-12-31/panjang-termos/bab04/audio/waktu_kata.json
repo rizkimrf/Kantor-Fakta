@@ -1,0 +1,647 @@
+{
+ "model": "eleven_v4",
+ "kata": [
+  {
+   "kata": "Malam",
+   "mulai": 0.16,
+   "selesai": 0.56,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "keempat,",
+   "mulai": 0.64,
+   "selesai": 1.44,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Rara",
+   "mulai": 1.92,
+   "selesai": 2.32,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sembunyi",
+   "mulai": 2.48,
+   "selesai": 2.96,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "di",
+   "mulai": 3.04,
+   "selesai": 3.12,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "bawah",
+   "mulai": 3.2,
+   "selesai": 3.36,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "meja",
+   "mulai": 3.44,
+   "selesai": 3.68,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "prasmanan.",
+   "mulai": 3.76,
+   "selesai": 4.88,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Sandalnya",
+   "mulai": 5.2,
+   "selesai": 5.76,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "diikat",
+   "mulai": 5.88,
+   "selesai": 6.24,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "ke",
+   "mulai": 6.32,
+   "selesai": 6.4,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "kaki",
+   "mulai": 6.48,
+   "selesai": 6.64,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "meja,",
+   "mulai": 6.72,
+   "selesai": 7.52,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "biar",
+   "mulai": 7.6,
+   "selesai": 7.76,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "dia",
+   "mulai": 7.84,
+   "selesai": 8.0,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sendiri",
+   "mulai": 8.12,
+   "selesai": 8.48,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "nggak",
+   "mulai": 8.52,
+   "selesai": 8.64,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "bisa",
+   "mulai": 8.68,
+   "selesai": 8.88,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "kabur.",
+   "mulai": 8.96,
+   "selesai": 9.52,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Jam",
+   "mulai": 9.987,
+   "selesai": 10.107,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "dua,",
+   "mulai": 10.16,
+   "selesai": 10.72,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "musiknya",
+   "mulai": 11.04,
+   "selesai": 11.44,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "mati.",
+   "mulai": 11.52,
+   "selesai": 12.0,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Tiga",
+   "mulai": 12.48,
+   "selesai": 12.72,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "ketukan.",
+   "mulai": 12.8,
+   "selesai": 13.6,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Kali",
+   "mulai": 13.84,
+   "selesai": 14.0,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "ini",
+   "mulai": 14.08,
+   "selesai": 14.24,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "di",
+   "mulai": 14.32,
+   "selesai": 14.4,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "terpal,",
+   "mulai": 14.48,
+   "selesai": 15.28,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "tepat",
+   "mulai": 15.4,
+   "selesai": 15.76,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "di",
+   "mulai": 15.8,
+   "selesai": 15.84,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "belakang",
+   "mulai": 15.92,
+   "selesai": 16.2,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "kepalanya.",
+   "mulai": 16.24,
+   "selesai": 17.04,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Rara",
+   "mulai": 17.408,
+   "selesai": 17.68,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "belum",
+   "mulai": 17.76,
+   "selesai": 18.0,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "tidur?",
+   "mulai": 18.08,
+   "selesai": 18.64,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "Di",
+   "mulai": 19.027,
+   "selesai": 19.04,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "terpal",
+   "mulai": 19.12,
+   "selesai": 19.44,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "itu",
+   "mulai": 19.52,
+   "selesai": 19.76,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "ada",
+   "mulai": 19.88,
+   "selesai": 20.0,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sobekan,",
+   "mulai": 20.04,
+   "selesai": 21.04,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sebesar",
+   "mulai": 21.12,
+   "selesai": 21.44,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "uang",
+   "mulai": 21.52,
+   "selesai": 21.68,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "logam.",
+   "mulai": 21.76,
+   "selesai": 22.32,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Rara",
+   "mulai": 22.72,
+   "selesai": 22.96,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "mengintip.",
+   "mulai": 23.0,
+   "selesai": 23.68,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Dari",
+   "mulai": 24.08,
+   "selesai": 24.32,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sebelah",
+   "mulai": 24.4,
+   "selesai": 24.72,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sana...",
+   "mulai": 24.8,
+   "selesai": 25.84,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "ada",
+   "mulai": 25.96,
+   "selesai": 26.08,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "yang",
+   "mulai": 26.16,
+   "selesai": 26.24,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "mengintip",
+   "mulai": 26.293,
+   "selesai": 26.72,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "juga.",
+   "mulai": 26.76,
+   "selesai": 27.28,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Mbah",
+   "mulai": 27.669,
+   "selesai": 27.84,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Karsih.",
+   "mulai": 27.92,
+   "selesai": 28.64,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Kebayanya",
+   "mulai": 29.04,
+   "selesai": 29.6,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "rapi.",
+   "mulai": 29.68,
+   "selesai": 30.24,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Cuma",
+   "mulai": 30.64,
+   "selesai": 31.04,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "warnanya",
+   "mulai": 31.28,
+   "selesai": 31.76,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "hilang",
+   "mulai": 31.84,
+   "selesai": 32.0,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "semua,",
+   "mulai": 32.08,
+   "selesai": 32.88,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "seperti",
+   "mulai": 32.96,
+   "selesai": 33.28,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "foto",
+   "mulai": 33.36,
+   "selesai": 33.6,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "lama.",
+   "mulai": 33.8,
+   "selesai": 34.16,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Mbah...",
+   "mulai": 34.8,
+   "selesai": 35.76,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "katanya",
+   "mulai": 35.84,
+   "selesai": 36.16,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "naik",
+   "mulai": 36.24,
+   "selesai": 36.56,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "bus?",
+   "mulai": 36.64,
+   "selesai": 37.28,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Mbah",
+   "mulai": 37.413,
+   "selesai": 37.6,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "nggak",
+   "mulai": 37.68,
+   "selesai": 37.84,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "ke",
+   "mulai": 37.92,
+   "selesai": 38.0,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "mana-mana,",
+   "mulai": 38.08,
+   "selesai": 38.84,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "Nduk.",
+   "mulai": 38.88,
+   "selesai": 39.36,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "Pagarnya",
+   "mulai": 39.68,
+   "selesai": 40.16,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "ketutup.",
+   "mulai": 40.28,
+   "selesai": 41.2,
+   "pembicara": "buyut"
+  },
+  {
+   "kata": "Besok",
+   "mulai": 41.4,
+   "selesai": 41.52,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Rara",
+   "mulai": 41.56,
+   "selesai": 41.76,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "bilang",
+   "mulai": 41.84,
+   "selesai": 42.08,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "ke",
+   "mulai": 42.12,
+   "selesai": 42.16,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Om,",
+   "mulai": 42.24,
+   "selesai": 42.44,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "ya.",
+   "mulai": 42.48,
+   "selesai": 42.88,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Ini",
+   "mulai": 43.04,
+   "selesai": 43.2,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "pegang",
+   "mulai": 43.28,
+   "selesai": 43.44,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "dulu.",
+   "mulai": 43.52,
+   "selesai": 44.0,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Biar",
+   "mulai": 44.16,
+   "selesai": 44.32,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Mbah",
+   "mulai": 44.4,
+   "selesai": 44.56,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "nggak",
+   "mulai": 44.6,
+   "selesai": 44.72,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "lupa.",
+   "mulai": 44.8,
+   "selesai": 45.36,
+   "pembicara": "tamu_anak"
+  },
+  {
+   "kata": "Pita",
+   "mulai": 45.76,
+   "selesai": 45.84,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "rambut",
+   "mulai": 45.92,
+   "selesai": 46.16,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Rara,",
+   "mulai": 46.24,
+   "selesai": 46.72,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "merah.",
+   "mulai": 47.04,
+   "selesai": 47.6,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Didorong",
+   "mulai": 48.0,
+   "selesai": 48.48,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "lewat",
+   "mulai": 48.56,
+   "selesai": 48.8,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sobekan",
+   "mulai": 48.84,
+   "selesai": 49.2,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "itu.",
+   "mulai": 49.28,
+   "selesai": 49.68,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Dari",
+   "mulai": 50.0,
+   "selesai": 50.16,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sebelah",
+   "mulai": 50.24,
+   "selesai": 50.56,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sana,",
+   "mulai": 50.64,
+   "selesai": 51.36,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "ditarik",
+   "mulai": 51.4,
+   "selesai": 52.0,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "pelan-pelan.",
+   "mulai": 52.08,
+   "selesai": 52.72,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Rara",
+   "mulai": 53.187,
+   "selesai": 53.52,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sempat",
+   "mulai": 53.6,
+   "selesai": 54.08,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "menyentuh",
+   "mulai": 54.16,
+   "selesai": 54.48,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "jarinya.",
+   "mulai": 54.56,
+   "selesai": 55.44,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "Dingin",
+   "mulai": 55.68,
+   "selesai": 56.16,
+   "pembicara": "ratih"
+  },
+  {
+   "kata": "sekali.",
+   "mulai": 56.24,
+   "selesai": 57.12,
+   "pembicara": "ratih"
+  }
+ ]
+}
