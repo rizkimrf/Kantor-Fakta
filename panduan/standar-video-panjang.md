@@ -32,6 +32,15 @@ Bos: "tidak perlu pengenalan macam macam, saya ingin ini video long menjadi foku
 - **Sering:** satu per minggu cukup; jeda unggahan tidak memengaruhi pertumbuhan menurut YouTube.
 - Ukuran pertama: 1.000 tayangan dalam 7 hari, rata-rata ditonton > 4 menit.
 
+## 0B. PEMBUKA & BALIKAN (31 Des 2026, bukti: `laporan/2026-12-31/evaluasi-video-panjang-misteri.md`) — mengalahkan butir di bawah bila bertentangan
+1. **Detik 0–10 = satu fakta yang dianggap biasa + satu angka yang membantahnya.** Tidak mengulang keanehan yang sama dengan kalimat lain.
+2. **Sebelum 0:35 penonton sudah tahu satu pertanyaan** ("siapa yang membawa?"). Dilarang mendaftar benda atau kebiasaan sebelum pertanyaan itu ada.
+3. **Tidak ada malam yang diringkas berturut-turut.** Tiap malam yang disebut harus membawa bukti baru yang terlihat.
+4. **Dialog >= 30% kata.** Bukti datang dari mulut tokoh, bukan ringkasan Ratih.
+5. **Kejadian ±33%, balikan ±47%, balikan yang mengubah kejadian tadi ±70%, hukuman ±85%, kalimat terakhir membuka lagi.**
+6. Topik utama tidak boleh sumur, kamar, hotel, kos, cermin, atau radio (0 dari 34 tembus 100 rb). "Jangan" tidak dipakai di judul.
+7. Jangan memakai slogan atau salam yang mirip kanal radio malam lain (Frekuensi Remang).
+
 ## 1. Bentuk & durasi
 - **±9 menit untuk permulaan (§0A nomor 5)**, satu cerita utuh yang BERBEDA dari Shorts (Bos 14 Des). ≥ 8 menit supaya iklan tengah bisa dipasang.
 - **Cold open 0:00–0:45**: ancaman sudah terlihat di bingkai pertama (= sampul), kalimat 1 ≤ 12 kata berisi keanehan + tempat/angka, judul pembuka 2–4 kata sama persis dengan teks sampul, lalu logo kentongan 2,5 dtk. Tidak ada salam, tidak ada "sebelum mulai".

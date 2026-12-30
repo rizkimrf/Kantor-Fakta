@@ -1,3 +1,5 @@
+> **PUTUSAN KEN 31 Des 04.xx (chat Bos 03.50): video panjang ikut `panduan/standar-video-panjang.md` §0B.** Panjang 3 sekarang **v3** (`laporan/2026-12-30/naskah/panjang3/naskah_suara.txt`). BELUM ada izin rekam: sesi 09.47 jangan merekam sampai Bos bilang ya. Bukti: `laporan/2026-12-31/evaluasi-video-panjang-misteri.md`.
+
 > **PUTUSAN KEN 30 Des 12.xx (chat Bos): bentuk "putus" mulai Cerita 19.** Baca `laporan/2026-12-30/bedah-tonton-habis.md` dan `kentongan-inti` §BENTUK "PUTUS". Naskah v2 Cerita 19, 20, dan Panjang 3 menunggu Bos (naskah + izin rekam). **Cerita 21-28 DITAHAN: jangan direkam; tulis ulang dengan kerangka bergilir** (sesi 09.47 berikutnya, paling banyak 4 naskah). Pilihan E14 gugur, sudah termasuk di sini. Koreksi data: Cerita 11 tetap menonton 57,8% dan rata-rata ditonton 68,6%; Cerita 12 59,5% dan 73,0%.
 
 # Evaluasi harian — Rab 30 Des 2026, 18.26 WITA (Rudi; diperiksa Ken)

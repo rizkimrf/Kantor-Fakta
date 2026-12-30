@@ -1,3 +1,5 @@
+> v3 (31 Des): judul utama "Lima hari Mbah tidak kelihatan, tapi tehnya masih panas". "Lima hari" diucapkan Pak Darmo, "masih panas" di baris 5, "cerita horor" Om Bayu, "malam Jumat" Ratih. Kata "misteri" masuk judul uji ke-2 dan tagar deskripsi.
+
 # Panjang 3: kata yang dicari dan tempatnya (Rudi)
 | Kata | Tempat |
 |---|---|
