@@ -59,6 +59,8 @@ Bukti `laporan/2026-12-30/bedah-tonton-habis.md`. Gambar, pemeran, dan suara tet
 5. Selesai di kalimat yang kembali; potong ≤ 0,4 dtk sesudah kata terakhir. Tanpa panggung radio. Pertanyaan Ratih pindah ke komentar tersemat.
 6. Kerangka (`kasus.kerangka`) bergilir: menular ke Rara · harus ada yang gantiin · hitungan mundur · orang di rumah ini bukan orangnya. Tidak sama dua kali berturut-turut.
 7. Akhirnya menyisakan satu pilihan yang bisa diperdebatkan (`kasus.debat`): siapa yang benar, atau harus diapakan. Komentar tersemat = dua pilihan TENTANG CERITANYA, bukan pengakuan pribadi penonton.
+8. (Bos 30 Des 12.09) **Pola kalimat bergilir.** Cerita 11–18 semua dibuka "Pak/Om, … kok …?" dan ditutup ucapan si dewasa yang dibalikkan. Pembuka "kok" maks 1 dari 3 cerita; lainnya larangan ("Mas, jangan nengok…") atau kejadian langsung.
+9. (Bos 30 Des 12.09) **Akhir terbuka: 1 dari 4 cerita** (`kasus.akhir: "terbuka"`, gerbang P29). Kejadiannya jelas, SATU hal tidak dijawab, dua dugaan sama kuat, baris terakhir pertanyaan tokoh dengan gambar yang membuktikan sesuatu terjadi. Tetap ditulis fiksi, bukan "kisah nyata"; balasan komentar tidak membocorkan jawaban. Uji: komentar, share, % ditonton lawan akhir tuntas.
 Video panjang: 45 detik pertama = kejadian langsung, perkenalan orang sesudahnya. Nilai 48 jam: Instagram lewati ≤ 22%, YouTube bertahan 5→10 ≥ 80%, rata-rata ditonton ≥ 75%.
 
 ## UJI CERITA 8–10 — SATU KATA YANG KEMBALI (Bos 25 Des 01.32: "jika ada langsung perbaiki untuk tahap cerita 8 dan 9 nya")

@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "putus",
- "versi": 2,
- "judul": "Rambutku putih semua, padahal umurku baru delapan tahun",
+ "versi": 3,
+ "judul": "Jam dua malam, ada yang nyisirin rambutku",
  "latar": "kamar Rara dan halaman rumah (fiktif) di Samarinda, 1995",
  "pembuka": "kejadian",
  "kasus": {
@@ -24,26 +24,28 @@
    "Nenek": ""
   },
   "gema": [
-   "Sudah tua, wajar. Nanti juga ingat.",
-   "Sudah tua, wajar. Nanti juga ingat."
+   "ada yang nyisirin Rara",
+   "yang nyisirin Bapak itu siapa?"
   ],
-  "gema_dari": "tengah",
-  "kebohongan": "sudah tua, wajar|nanti juga ingat",
-  "kata_kembali": "Sudah tua, wajar",
+  "gema_dari": "awal",
+  "kebohongan": "yang nyisirin",
+  "kata_kembali": "nyisirin",
   "menerkam": "Ini rumah siapa",
   "makhluk": "Nenek hitam-putih, rambut terurai panjang, menyisir rambut Rara dari belakang. Tanpa luka.",
   "pemicu_komentar": [
-   "Nenek pernah lupa nama siapa",
-   "Bapak tega atau sibuk",
-   "Rara menyisir rambut Nenek",
+   "Bapak ikut lupa",
+   "Nenek memang tidak pernah ada",
+   "Siapa yang menyisir Bapak",
    "Pernah menjemput kakek yang tersesat"
   ],
-  "emosi": "penasaran, lalu sedih, lalu merinding",
+  "emosi": "penasaran, lalu hangat, lalu merinding",
   "dikirim_ke": "saudara yang serumah dengan kakek atau nenek yang mulai pikun",
   "nomor": 19,
   "anak_aman": true,
   "kerangka": "menular ke Rara",
   "bingkai0": "Rara berambut putih menghadap depan, tangan pucat memegang sisir di rambutnya; wajah Nenek muncul miring dari balik kepala Rara",
-  "debat": "Rara menolong Bapak atau membiarkannya"
+  "debat": "Bapak ikut lupa, atau Nenek memang tidak pernah ada",
+  "akhir": "terbuka",
+  "bingkai_akhir": "Bapak menghadap depan, satu helai rambutnya putih, tangan pucat memegang sisir di rambutnya; pemilik tangan tidak terlihat"
  }
 }

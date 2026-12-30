@@ -68,3 +68,5 @@ Data: Supermetrics YT2 (analitik s.d. ±26 Des), halaman publik YouTube 28 Des, 
 - **E13:** YouTube C8 58,6% lawan C9 47,7%. TikTok C8 68 · C12 78 · C13 74% (dalam rumah) lawan C9 44 · C11 43% (luar rumah). n=5, tetap hipotesis.
 - **E14 (usulan, belum disetujui Bos):** kalimat 2 berisi kejadian, bukan bantahan orang dewasa. Yang diubah hanya urutan baris itu. Cerita 21 dan 23 (baru) lawan Cerita 22 dan 24 (tetap). Diukur: detik 5 ke 10 (dasar 67-77%, tujuan >= 80%) dan tetap menonton. Dasar: 4 dari 5 kurva turun 5,5-6,3 poin di baris itu.
 | E15 | 30 Des 2026 | Bentuk "putus" (tanpa bantahan di baris 2, tanpa penutup radio) menahan lebih banyak penonton | naskah | Cerita 19, 20 vs Cerita 11-16 | rata-rata ditonton YouTube >= 75% dan Instagram lewati <= 22% | tetap menonton tidak turun di bawah 57% | dua-duanya gagal di 48-72 jam -> tinjau kalimat 1 dan bingkai 0 | menunggu izin rekam Bos |
+
+**E16 (30 Des 2026, Bos 12.09) Akhir terbuka 1 dari 4 cerita.** Cerita 19 terbuka, Cerita 20 tuntas. Ukuran: komentar + share per 1.000 views dan % ditonton, dinilai sesudah >= 3 cerita terbuka. Belum ada bukti sebelumnya.

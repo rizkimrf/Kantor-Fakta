@@ -29,12 +29,14 @@ def periksa(f):
             cek("P28 ada yang bisa diperdebatkan penonton (kasus.debat)", bool(K.get("debat")), str(K.get("debat")))
             cek("P26 kerangka cerita & bingkai 0 dicatat (beda dari 3 cerita sebelumnya)", bool(K.get("kerangka")) and bool(K.get("bingkai0")), str(K.get("kerangka")))
         else: cek("P21 penutup bisa dijawab satu kata, kata itu diucapkan penonton sehari-hari", w[-1] <= 11 and len(K.get("jawaban_satu_kata") or []) >= 2 and bool(K.get("kata_kembali")), f"{K.get('kata_kembali')} -> {K.get('jawaban_satu_kata')}")
-        cek("P22 kalimat 1 punya hal yang bertentangan", bool(re.search(r"\b(padahal|kok|tapi)\b", teks[0].lower())), f"\"{teks[0]}\"")
+        cek("P22 kalimat 1 punya hal yang bertentangan (bentuk putus: atau larangan/kejadian langsung)", bool(re.search(r"\b(padahal|kok|tapi)\b" + (r"|\b(jangan|ada)\b" if PUTUS else ""), teks[0].lower())), f"\"{teks[0]}\"")
     elif PANJANG: cek("P2 700-1.100 kata", 700 <= total <= 1100, f"{total} kata, {hrf} huruf")
     else: cek("P2 100-145 kata dan <= 1.050 huruf", 100 <= total <= 145 and hrf <= 1050, f"{total} kata, {hrf} huruf")
     cek(f"P3 dialog >= {15 if PANJANG else 25}% kata, >= 3 suara", dialog / total >= (.15 if PANJANG else .25) and len(set(siapa)) >= 3, f"{100 * dialog / total:.0f}% dialog, {sorted(set(siapa))}")
     b = K.get("kebohongan", ""); kena = [i for i, t in enumerate(teks) if b and all(q.lower() in t.lower() for q in b.split("|"))]
     awal_ok = kena and (kena[0] <= 1 if K.get("gema_dari") == "awal" else (.1 if PANJANG else .3) <= kena[0] / len(B) <= .7)   # 24 Des malam: K07 memakai kalimat anak di detik 0 yang kembali sebagai jawaban
+    TERBUKA = PUTUS and K.get("akhir") == "terbuka"              # Bos 30 Des 12.09: 1 dari 4 cerita, satu hal saja yang tidak dijawab
+    if TERBUKA: cek("P29 akhir terbuka: kalimat terakhir pertanyaan tokoh, dua dugaan & gambar akhir dicatat", teks[-1].endswith("?") and siapa[-1] != "RATIH" and " atau " in K.get("debat", "") and bool(K.get("bingkai_akhir")), K.get("debat", ""))
     cek("P4 kalimat/kebohongan yang menghantui kembali di akhir", len(kena) >= 2 and awal_ok and kena[-1] >= len(B) - (len(B) // 4 if PANJANG else 3), f"\"{b}\" di baris {[i + 1 for i in kena]} dari {len(B)}")
     if not PUTUS: cek("P5 penutup Ratih: satu pertanyaan, tanpa ajakan", siapa[-1] == "RATIH" and teks[-1].endswith("?") and w[-1] <= 14 and not re.search(AJAK, semua.lower()), f"\"{teks[-1]}\"")
     cek("P6 tidak menjelaskan / menasihati", not re.search(JELAS, semua.lower()), "")
