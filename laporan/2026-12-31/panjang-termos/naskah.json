@@ -1,0 +1,44 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "panjang",
+ "versi": 3,
+ "judul": "Lima hari Mbah tidak kelihatan, tapi tehnya masih panas | Animasi Horor Indonesia",
+ "latar": "Tenda hajatan di gang kampung (fiktif) di Klaten, 2003 (hanya di label kertas); penutup 2026, gang di kota",
+ "pembuka": "kejadian",
+ "kasus": {
+  "nomor": 103,
+  "judul": "Tujuh Termos Hajatan",
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "tempat": "Kampung (fiktif) di Klaten",
+  "kota_label": "Klaten, 2003",
+  "tokoh": {
+   "Rara": "",
+   "Nenek": "",
+   "Om Bayu": "",
+   "Pak Darmo": "",
+   "Mbah Karsih": "",
+   "Ratih": "",
+   "Nur (hanya di telepon, tidak bersuara)": ""
+  },
+  "kebohongan": "cuma sekali",
+  "kata_kembali": "Cuma sekali",
+  "emosi": "penasaran, lalu sayang, lalu sedih, lalu puas",
+  "dikirim_ke": "tetangga yang menutup jalan untuk hajatan",
+  "makhluk": "Mbah Karsih hitam-putih, berkebaya rapi, memeluk termos hijau. Tanpa luka.",
+  "anak_aman": true,
+  "pemicu_komentar": [
+   "Tenda hajatan yang menutup gang",
+   "Musik sampai jam dua pagi",
+   "Tetangga tua yang tinggal sendiri",
+   "Permen jahe bagian Nenek",
+   "Mbah Karsih yang bicara semalam itu siapa"
+  ],
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "jawaban_satu_kata": [
+   "nama tetangga"
+  ],
+  "akhir": "terbuka"
+ }
+}
