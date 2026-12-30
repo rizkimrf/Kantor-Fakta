@@ -1,4 +1,5 @@
 # Kenapa ceritanya tidak ditonton sampai habis (Ken, 30 Des 2026, permintaan Bos 11.47 & 11.54)
+Dokumen untuk Bos: https://claude.ai/artifact/4utqE47FLkWjTqTkMrb9bB
 Sumber: kurva YouTube Cerita 5-9 (data/retensi), Cerita 11, 12, Tujuh Piring (vidIQ, 30 Des, `bedah/kurva_c11_c12.json`), 9 tangkapan layar Instagram Bos (`bedah/ig_tangkapan_layar_30des.json`), TikTok TIKBA s.d. 29 Des, 27 naskah Kok Sepi?.
 ## Temuan
 1. **Penutup Ratih.** Poin yang hilang dari awal sampai akhir adegan radio: C8 39->22, C9 32->23, C11 55->33, C12 56->29. Yang masih ada waktu kalimat balasan selesai: C11 55%, C12 56%.
