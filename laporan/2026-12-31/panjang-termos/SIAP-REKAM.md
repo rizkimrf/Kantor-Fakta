@@ -1,3 +1,4 @@
+SELESAI (31 Des 2026, 04.05 WITA): bab01-bab11 terekam, satu kali per bab, tidak ada yang gagal. Total 2.577 kredit dari batas 3.000. Saldo 16262 -> 18839 dari 31322. Durasi suara mentah 7 menit 49 detik. Naskah tidak diubah. Jangan direkam lagi.
 # SIAP REKAM: Tujuh Termos Hajatan, video panjang 3 (Ken, 31 Des 2026 04.xx WITA)
 Izin Bos (chat 31 Des 03.57): "mulai produksi", jawaban atas permintaan merekam naskah v3 dengan batas 3.000 kredit ElevenLabs. Hanya cerita ini, satu kali.
 
