@@ -519,6 +519,15 @@ for E in LIN.get("sfx", []):
         for d_, g_ in ((.083, .35), (.127, .28), (.191, .2), (.277, .14)): k_ = int(d_ * SR); out[k_:] += out[:-k_] * g_
         out = lp(out, 5200)[:n_]; fd = int(1.2 * SR); out[:fd] *= np.linspace(0, 1, fd); ff = int(E.get("pudar", .35) * SR); out[-ff:] *= np.linspace(1, 0, ff) ** 1.5
         add_lapis(out, t0, .034 * g, pan=E.get("pan", -.15))
+    elif j == "orkes":        # 31 Des (Tujuh Termos): musik hajatan dari pengeras suara murah: kendang, bas, organ (melodi & ketukan buatan sendiri), pita sempit
+        d = E.get("dur", 6.0); n_ = int(d * SR); out = np.zeros(n_ + SR); r_ = np.random.default_rng(E.get("benih", 5)); lg = .215; mel = [0, None, 3, 5, 7, None, 5, 3, 5, None, 3, 0, -2, None, 0, None, 7, None, 8, 7, 5, None, 3, 5, 3, None, 0, -2, 0, None, None, None]; bas = [0, 0, -5, 0, -4, -4, -2, -2]
+        def _taruh(x_, i_): k_ = min(len(x_), len(out) - i_); k_ > 0 and out.__setitem__(slice(i_, i_ + k_), out[i_:i_ + k_] + x_[:k_])
+        xk = np.arange(int(.3 * SR)) / SR; dug = np.sin(2 * np.pi * np.cumsum(150 - 70 * (1 - np.exp(-xk / .03))) / SR) * np.exp(-xk / .09); tak = bp(r_.standard_normal(len(xk)), 700, 2600) * np.exp(-xk / .022); xo = np.arange(int(.42 * SR)) / SR
+        for q in range(int(d / lg)):
+            i_ = int(q * lg * SR); q % 8 in (0, 3, 6) and _taruh(dug * 1.1, i_); q % 8 in (2, 4, 5, 7) and _taruh(tak * (.9 if q % 8 == 4 else .55), i_); v = mel[q % 32]
+            if q % 4 == 0: f_ = 110 * 2 ** (bas[(q // 4) % 8] / 12); _taruh(np.sin(2 * np.pi * f_ * xo) * np.exp(-xo / .22) * .8, i_)
+            if v is not None: f_ = 440 * 2 ** (v / 12); _taruh(serang(sum(np.sin(2 * np.pi * f_ * h_ * xo * (1 + .0012 * np.sin(2 * np.pi * 6 * xo))) / h_ for h_ in (1, 2, 3, 4)) * np.minimum(1, (xo[-1] - xo) / .08) * .42, 8), i_)
+        lo_, hi_ = E.get("pita", (260, 3400)); out = bp(np.tanh(out * .9), lo_, hi_)[:n_]; fi, ff = int(E.get("masuk", .25) * SR), int(E.get("pudar", .5) * SR); out[:fi] *= np.linspace(0, 1, fi); out[-ff:] *= np.linspace(1, 0, ff) ** 1.4; add_lapis(serang(out, 30), t0, .075 * g, pan=E.get("pan", .2))
     elif j == "jeda": sua.jeda(t0, t0 + E.get("dur", 1.0), sisa=max(E.get("sisa", .3), 0 if E.get("penuh") else .62) if KERTAS else E.get("sisa", .3))   # gaya kertas: latar hanya mengecil, tidak pernah putus
     elif j == "dawai":      # 24 Des 16.25: gugus dawai sumbang (dibuat sendiri): naik pelan lalu lenyap pelan; dipakai saat wajah hantu terlihat
         d = E.get("dur", 3.0); n_ = int(d * SR); x_ = np.arange(n_) / SR; nk = E.get("naik", .7) * d; am = np.minimum(1, x_ / nk) ** 1.6 * np.minimum(1, (d - x_) / max(.05, d - nk)) ** .8; r_ = np.random.default_rng(E.get("benih", 7)); s_ = np.zeros(n_)
