@@ -62,16 +62,21 @@ def nenek19(im, cam, xy, s, t, kepala=None, tanpa=(), **k):
             if q not in tanpa: h.update(orang_lengan(im, cam, 'n', xy, s, t, q, k.get(q, (-116 if q == 'kiri' else 116, 420)), **({'t' + q: k['t' + q]} if 't' + q in k else {})))
     return h
 # ---------------------------------------------------------------- sisir, helai putih Bapak
-@sprite('sisir19', 'bp_uban', 'bp_uban2')
+@sprite('sisir19')
 def _sisir():
     o = {}; K = Sprite(); K.lapis(banyak(*[kotak(434 + i * 15.6, 952, 8.4, 74 if 0 < i < 13 else 80, 3) for i in range(14)]), kertas('#8a5a34', .07, .14), by=5, bl=6, tepi=.45); K.lapis(P(('M', 424, 966), ('C', 430, 902, 480, 886, 540, 886), ('C', 600, 886, 650, 902, 656, 966), ('Z',)), kertas('#9a663c', .08, .16), by=8, bl=9, tepi=.55); K.datar(banyak(G(4, (452, 944), (480, 910, 600, 910, 628, 944)), *[E(486 + i * 36, 930, 5, 5) for i in range(4)]), kertas('#5b381f'), alpha=.8); o['sisir19'] = K.jadi((540, 940))
-    for k, q in (('bp_uban', [(470, 490, 404, 540, 382, 690)]), ('bp_uban2', [(470, 490, 404, 540, 382, 690), (604, 486, 660, 540, 694, 690)])): K = Sprite(); K.lapis(banyak(*[_kv(v, 12) for v in q]), kertas('#e9e5da', .06), by=3, bl=4, ba=.4, tepi=.4); o[k] = K.jadi((540, 1015))
     return o
 def sisir(im, cam, xy, s, rot=0.0, alpha=1.0): tempel(im, S['sisir19'], dx=xy[0] - 540, dy=xy[1] - 940, sx=s, rot=rot, cam=cam, alpha=alpha)
 def tangan_sisir(im, cam, xy, s, t, rot=1.45, cermin=-1, tg='tw'):
     """tangan pucat menjepit sisir; xy = tengah punggung sisir; gigi sisir ke bawah. rot = arah jari"""
     c, q = math.cos(rot), math.sin(rot); d = 214 * s; sisir(im, cam, xy, 1.02 * s); TG.tangan(im, cam, tg, (xy[0] - d * q, xy[1] - 16 * s + d * c), .80 * s, rot, .22, [.52, .50, .54, .60, .34], t, cermin=cermin, gerak=.35)
-def uban_bapak(im, cam, dagu, s, t, rot=0.0, n=1): tempel(im, S['bp_uban' if n == 1 else 'bp_uban2'], rot=rot + .011 * halus(t, 1.2, 4), cam=di(cam, (540, 1015), dagu, s))
+@sprite('bp_kepala_u1', 'bp_kepala_u2')
+def _kepala_uban(): q = [(490, 500, 424, 548, 384, 680), (590, 500, 656, 548, 696, 680)]; return {f'bp_kepala_u{n}': _garis(S['bp_kepala'], banyak(*[_kv(v, 12) for v in q[:n]]), '#e9e5da', .96, .9) for n in (1, 2)}
+class uban_bapak:
+    """selama blok ini rambut Bapak beruban n helai"""
+    def __init__(s, n): s.n = n
+    def __enter__(s): s.lama = S['bp_kepala']; S['bp_kepala'] = S[f'bp_kepala_u{s.n}']
+    def __exit__(s, *a): S['bp_kepala'] = s.lama
 # ---------------------------------------------------------------- ruang tengah, lorong, foto berdua
 JD19 = (742, 380, 270, 400)
 @sprite('rt_latar', 'rt_goyang', 'rt_kursi', 'rt_koran', 'lr_latar')
@@ -108,5 +113,5 @@ def bapak19(im, cam, s, t, koran=0.0, **k):
 def lorong19(cam, t): return kosong('lr_latar', cam)
 def kamar19(cam, t, jam=2.0, sandaran=True):
     im = kosong('kr_dinding', cam); weker(im, cam, (900, 478), .56, jam, t); sandaran and tempel(im, S['ka_sandaran'], cam=cam); return im
-S['ab_n_m0'], S['nu_kepala'], S['r_poni_u9'], S['bp_murung']
+S['bp_kepala_u1'], S['ab_n_m0'], S['nu_kepala'], S['r_poni_u9'], S['bp_murung']
 foto_berdua()                                                    # dibuat saat dimuat, supaya cek_gerak.py tidak membaca tokoh di dalam foto sebagai lompatan

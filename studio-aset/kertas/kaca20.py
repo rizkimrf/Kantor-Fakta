@@ -25,6 +25,14 @@ def rara_punggung(im, cam, xy, s, t, rot=0.0, badan=True):
 def rara_belakang(im, cam, xy, s, t, kiri=(-98, 262), kanan=(98, 262), rot=0.0, tkanan='bulat', tkiri='bulat'):
     """badan utuh dari belakang; xy = pangkal leher"""
     h = orang(im, cam, 'r', xy, s, t, kiri=kiri, kanan=kanan, depan=(), kepala='kosong', tkanan=tkanan, tkiri=tkiri); tempel(im, S['r_krah_blk'], dx=xy[0] - 540, dy=xy[1] - 300, sx=s, cam=cam); tempel(im, S['r_blk'], rot=rot + .012 * halus(t, 1.3), cam=di(cam, (642, 1080), h['kepala'], s)); return h
+@sprite('r_poni_b')
+def _poni_balik(): sp = S['r_poni']; w = sp['im'].shape[1]; return dict(r_poni_b=dict(im=sp['im'][:, ::-1].copy(), x=2 * 642 - sp['x'] - w, y=sp['y'], p=sp['p']))
+def rara_pantul(im, cam, xy, s, t, **k):
+    """pantulan Rara: pitanya di sisi yang sama dengan punggungnya"""
+    lama = S['r_poni']; S['r_poni'] = S['r_poni_b']
+    try: return orang(im, cam, 'r', xy, s, t, **k)
+    finally: S['r_poni'] = lama
+def tunjuk(im, cam, h, tg, s, t): x, y, r = h['kanan']; TG.tangan(im, cam, tg, (x, y), s, r + math.pi, .3, [.0, .95, 1.0, 1.0, .8], t, potong=1266)
 def sapu(im, cam, xy, s, rot=0.0, hantu=False): tempel(im, S['sp20_h' if hantu else 'sp20'], dx=xy[0] - 540, dy=xy[1] - 760, sx=s, rot=rot, cam=cam)
 def bola(im, cam, xy, s, rot=0.0): tempel(im, S['bola20'], dx=xy[0] - 540, dy=xy[1] - 960, sx=s, rot=rot, cam=cam)
 def pakmin(im, cam, n, xy, s, t, kepala=None, senyum=False, sapu_=None, tanpa=(), **k):
@@ -65,4 +73,4 @@ def kaca(im, cam, isi=None, retak=False, kilat=1.0, biru=1.0, redup=1.0):
 def ruang20(cam, t, isi=None, meja=True, **k): im = kosong('k20_ruang', cam); kaca(im, cam, isi, **k); meja and tempel(im, S['k20_meja'], cam=cam); return im
 def danu(im, cam, xy, s, t, kepala=None, **k): return orang(im, cam, 'dn', xy, s, t, kepala=dict(kepala or {}), **k)
 def telapak_kaca(im, cam, tg, xy, s, t, cermin=1, rot=0.0, alpha=1.0): TG.tangan(im, cam, tg, xy, s, rot, .9, .06, t, cermin=cermin, gerak=.3, muka=True, potong=1330, alpha=alpha)
-S['mn_ikat'], S['k20_ruang'], S['bp_murung']
+S['r_poni_b'], S['mn_ikat'], S['k20_ruang'], S['bp_murung']
