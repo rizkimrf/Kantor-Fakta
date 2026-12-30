@@ -1,3 +1,5 @@
+SELESAI (30 Des 2026, 12.15 WITA): Cerita 19 terpakai 205 kredit, Cerita 20 terpakai 208 kredit, total 413 dari batas 700. Saldo 15849 -> 16262 dari 31322. Masing-masing direkam satu kali, naskah tidak diubah.
+
 # SIAP REKAM: Cerita 19 dan Cerita 20 (Ken, 30 Des 2026 12.15 WITA)
 Izin Bos (chat 30 Des 12.09): "kalo sudah sesuai baru kerjakan suara nya dan buat zip cerita nya agar saya render", jawaban atas pertanyaan rekam Cerita 19 dan 20 (perkiraan 500 kredit). Hanya Cerita 19 dan 20, masing-masing satu kali, maksimal 700 kredit untuk keduanya. Cerita 21-28 dan video panjang BELUM boleh direkam.
 

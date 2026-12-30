@@ -927,3 +927,8 @@ Cerita 17 dan 18 direkam (537 kredit), Dimas PASS putaran 2, lulus simulasi lapt
 - Uji bentuk pendek belum 48 jam: sesi 18.17 Rab 30 Des menilai Cerita 8, 9, 11 (butuh tangkapan Studio).
 - 5 kartu baru `menunggu` di Kantor Visual (Cerita 21–24, Panjang 3), cek_orisinal bersih. Belum naskah final: label pembicara perlu diubah ke format naskah (RATIH, TAMU …) dan Cerita 22 dibawa masuk rumah (E13). Bank kata kembali habis → Laras mengisi ulang.
 - Detail: `laporan/2026-12-28/laporan.md`.
+
+## Cerita 19 dan 20 direkam (sesi khusus rekam, 30 Des 12.15 WITA)
+- Izin Bos 30 Des 12.09 (`laporan/2026-12-30/SIAP-REKAM.md`). Masing-masing satu kali, 413 kredit (Cerita 19 205, Cerita 20 208; batas 700). Saldo terpakai 16262 dari 31322.
+- Cerita 19: 35,6 detik, 70 kata. Cerita 20: 36,0 detik, 75 kata. Semua kata cocok dengan naskah v3 menurut cap waktu; belum didengarkan telinga manusia.
+- Berikutnya: pra-konten (`linimasa.json`, `adegan.py`), Dimas, lalu zip untuk render laptop Bos. Cerita 21-28 dan video panjang belum boleh direkam.
