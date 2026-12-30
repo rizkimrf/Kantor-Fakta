@@ -1,3 +1,5 @@
+> **PAKET SIAP 31 Des 06.25: Tujuh Termos Hajatan.** PASS Dimas (sidik 9932decb78e9), zip dan pratinjau dikirim ke Bos di chat, kartu kalender `panjang-2` diusulkan Sab 2 Jan 20.00. Jangan mengubah adegan, linimasa, atau suaranya: Bos merender di laptop.
+
 > **REKAM 31 Des 04.05: Tujuh Termos Hajatan (Panjang 3) SELESAI.** 11 bab, 2.577 kredit dari batas 3.000 (saldo 18839/31322), suara mentah 7 menit 49 detik (sasaran 8-12 menit; jeda dan ambience belum dihitung). Audio di `laporan/2026-12-31/panjang-termos/babNN/audio/`. Jangan merekam ulang.
 
 > **PUTUSAN KEN 31 Des 04.xx (chat Bos 03.50): video panjang ikut `panduan/standar-video-panjang.md` §0B.** Panjang 3 sekarang **v3** (`laporan/2026-12-30/naskah/panjang3/naskah_suara.txt`). Izin rekam sudah ada (Bos, chat 03.57), perekaman dinyalakan Ken 04.xx lewat `laporan/2026-12-31/panjang-termos/SIAP-REKAM.md`. Sesi 09.47: jangan merekam ulang; gambar sedang dikerjakan Ken di chat. Bukti: `laporan/2026-12-31/evaluasi-video-panjang-misteri.md`.
