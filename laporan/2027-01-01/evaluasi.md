@@ -17,6 +17,7 @@ Tayangan di luar YouTube = IG + FB + TikTok, **tanpa lonjakan TikTok** (Cerita 6
 - Malam yang sama: Cerita 12 13.293 lawan Cerita 11 4.444 (27 Des); Cerita 13 8.602 lawan Cerita 14 3.124 (28 Des).
 - Ukuran kedua, kemiripan piksel dengan pembuka sebelumnya: rho -0,75 (n=11, p = 0,005). Kemiripan >= 0,70 (Cerita 10, 11, 14, 15, 17): 0 dari 5 yang lewat 8.000.
 - **Batas:** kelompok dibuat sesudah hasil terlihat; kelompok "sendirian" rata-rata lebih muda (1-5 hari lawan 3-7 hari); di YouTube arahnya terbalik.
+- Pengamatan tambahan (hipotesis): di Cerita 5-7 kalimat pertama terbaca UTUH di bingkai 0 ("Nek... ada yang manggil Rara."); di Cerita 8-17 cuma potongannya ("Pak, tangga kita"). Dicoba di pembuka baru Cerita 18.
 - Koreksi: 30 Des 11.54 Bos menduga penonton bosan karena gaya yang berulang, dan Ken menjawab itu bukan sebab utama yang terbukti. Data malam ini mendukung dugaan Bos, khusus untuk susunan gambar pertama.
 
 ## 2. Platform
