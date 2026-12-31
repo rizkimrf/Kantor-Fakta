@@ -1,4 +1,11 @@
 # Strategi percepatan Radio Kentongan · 24 Des 2026 – 7 Jan 2027 (malam Jumat Kliwon)
+> **Tambahan 1 Jan 2027 (chat Bos 01.42: "pikirkan cara lain agar konten kita cepat viral dan cepat menaikan akun"). Usulan, menunggu Bos:**
+> 1. **Format "Tiga Aturan"** (penonton memilih dalam 3 detik). Bukti: `data/peta_niche.csv`, kanal berumur <= 40 hari: POV n=7 median 192 subscriber/hari dan Shorts 30 rb; kanal lain n=30 96/hari dan 1,6 rb. Video POV/pilihan 0,78 komentar per 1.000 tayangan, lainnya 0. Draf `laporan/2027-01-01/naskah/tiga-aturan-01/`.
+> 2. **Barter animasi** (poin 2.2 di bawah belum pernah dijalankan). Sejak Januari 2027 video kolaborasi YouTube tampil otomatis di tab semua kanal yang ikut, sampai 10 kanal, Shorts boleh (support.google.com/youtube/answer/16554898). Calon awal (hampir tanpa Shorts, data 25 Des): Sukma Rawi, Lampu Teplok, Lewat Magrib, Cerita Lampu Tidur, Javanese Stories. Suara dari mereka sendiri, izin tertulis, Bos yang mengirim pesan.
+> 3. **Reels uji coba Instagram** untuk menguji dua pembuka cerita yang sama (akun profesional >= 200 pengikut).
+> 4. **Ramadan sekitar 8 Feb:** format yang menang di Januari jadi seri sahur.
+> 5. **Toko milik Bos:** video di HP etalase + QR kanal di kasir, tanpa imbalan.
+> Tidak dipilih: menambah unggahan per hari (hubungan dengan lantai views -0,39), carousel (jangkauan akun kecil separuh Reels), LIVE dengan suara rekaman (dianggap siaran bermutu rendah), unggah ulang video yang sama persis.
 Perintah Bos 24 Des 00.08–00.37: tonton sampai habis, komentar & kiriman tanpa diminta, emosi penonton, akun pendukung, monetisasi, iklan setelah terbukti. Berlaku untuk semua tahap; Rudi pemiliknya, Ken memeriksa.
 
 ## 1. Emosi penonton → tindakan
