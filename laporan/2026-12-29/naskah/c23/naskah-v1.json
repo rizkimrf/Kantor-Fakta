@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Mesin jahit itu bunyi lagi, padahal sudah dijual",
+ "latar": "ruang jahit dan kamar rumah (fiktif) di Kediri, 1997",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 29 Des.",
+  "judul": "Jangan Cengeng",
+  "tempat": "ruang jahit dan kamar rumah (fiktif)",
+  "kota_label": "Kediri, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Om Joko": "",
+   "Ratih": "",
+   "Mbah Kung": ""
+  },
+  "gema": [
+   "Jangan cengeng, Pak. Malu dilihat orang.",
+   "Jangan cengeng, Nak. Malu dilihat orang."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "jangan cengeng|malu dilihat orang",
+  "kata_kembali": "Jangan cengeng",
+  "menerkam": "Belum selesai",
+  "jawaban_satu_kata": [
+   "sepeda",
+   "mainan",
+   "HP"
+  ],
+  "makhluk": "Mbah Kung hitam-putih, lelaki tua berkacamata bulat dengan pita ukur di leher; waktu menerkam benangnya menegang ke arah layar. Jarum tidak mengenai kulit siapa pun.",
+  "pemicu_komentar": [
+   "Barangku pernah dijual tanpa bilang",
+   "Om Joko menjual kenangan demi motor",
+   "Kakekku juga penjahit",
+   "Dibilang cengeng waktu kecil"
+  ],
+  "emosi": "penasaran, lalu marah, lalu puas",
+  "dikirim_ke": "saudara yang pernah menjual barang orang tua tanpa izin",
+  "nomor": 23,
+  "anak_aman": true
+ }
+}

@@ -1,9 +1,9 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Jendelaku disenter tiap malam, padahal kamarku di lantai dua",
- "latar": "kamar lantai dua dan loteng rumah (fiktif) di Balikpapan, 1998",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Ada yang nyenter aku dari kolong kasur",
+ "latar": "kamar Rara dan kamar Om Hendra (fiktif) di Balikpapan, 1998",
  "pembuka": "kejadian",
  "kasus": {
   "bagian": 1,
@@ -13,9 +13,9 @@
    "Tidak memakai pantangan."
   ],
   "pantangan": "-",
-  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 29 Des.",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
   "judul": "Anak Kecil Tahu Apa",
-  "tempat": "kamar lantai dua dan loteng rumah (fiktif)",
+  "tempat": "kamar Rara dan kamar Om Hendra (fiktif)",
   "kota_label": "Balikpapan, 1998",
   "tokoh": {
    "Rara": "",
@@ -25,27 +25,146 @@
   },
   "gema": [
    "Anak kecil tahu apa. Tidur sana.",
-   "Anak kecil tahu apa. Tidur sana."
+   "Kata Om, anak kecil tahu apa."
   ],
   "gema_dari": "tengah",
-  "kebohongan": "anak kecil tahu apa|tidur sana",
+  "kebohongan": "anak kecil tahu apa",
   "kata_kembali": "Anak kecil tahu apa",
-  "menerkam": "Kelihatan?",
-  "jawaban_satu_kata": [
-   "ayah",
-   "kakak",
-   "guru"
-  ],
-  "makhluk": "Acil Imah hitam-putih, perempuan tua berdaster dengan rambut disanggul, memegang senter di bawah dagu; waktu menerkam wajahnya memenuhi kaca jendela. Tanpa luka.",
+  "menerkam": "Acil di sini",
+  "makhluk": "Acil Imah hitam-putih, perempuan tua berkerudung lilit, memegang senter; waktu menerkam wajahnya disinari dari bawah. Tanpa luka.",
   "pemicu_komentar": [
-   "Omonganku juga nggak pernah dipercaya",
-   "Om Hendra tinggal menengok sebentar",
-   "Rara membalas senternya",
-   "Tetangga tua yang tinggal sendirian"
+   "Rara tega atau adil",
+   "Om Hendra pantas menunggu",
+   "Omongan anak kecil sering tidak dipercaya",
+   "Kenapa tidak ada yang mengecek Acil"
   ],
-  "emosi": "penasaran, lalu menyesal, lalu puas",
-  "dikirim_ke": "kakak atau paman yang suka meremehkan anak kecil",
+  "emosi": "takut, lalu kesal, lalu puas yang tidak enak",
+  "dikirim_ke": "orang rumah yang tidak pernah percaya omongan adiknya",
   "nomor": 24,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kerangka": "harus ada yang gantiin",
+  "bingkai0": "Setinggi lantai: kaki Rara di depan, sinar senter keluar dari kolong kasur mengenai kakinya; yang memegang senter cuma terlihat jari pucatnya",
+  "debat": "Rara harus menarik Om Hendra keluar, atau membiarkannya dulu",
+  "kejadian_pertama": "Ada yang menyenter Rara dari kolong kasur."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.5
+   ],
+   "narasi": "Om, ada yang nyenter Rara dari kolong kasur.",
+   "visual": "setinggi lantai: sinar senter keluar dari kolong kasur mengenai kaki Rara yang berdiri; Om Hendra di pintu",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.5,
+    9.9
+   ],
+   "narasi": "Nyala tiga kali, mati. Nyala tiga kali lagi. Makin redup.",
+   "visual": "sinar di dinding: tiga kali, gelap, tiga kali, makin kuning",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.9,
+    11.8
+   ],
+   "narasi": "Acil di sini.",
+   "visual": "Rara menunduk ke kolong; wajah Acil Imah menyala dari bawah, lalu memenuhi layar",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    11.8,
+    15.3
+   ],
+   "narasi": "Acil Imah? Kok di bawah situ?",
+   "visual": "Rara mengenali Acil, tetangga sebelah",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    15.3,
+    20.2
+   ],
+   "narasi": "Acil jatuh, Nak. Nyenter terus, nggak ada yang datang.",
+   "visual": "Acil Imah berbaring miring memegang senter dengan dua tangan",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    20.2,
+    23.2
+   ],
+   "narasi": "Om, itu Acil minta tolong.",
+   "visual": "Rara menarik ujung baju Om Hendra",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    23.2,
+    26.6
+   ],
+   "narasi": "Anak kecil tahu apa. Tidur sana.",
+   "visual": "Om Hendra menonton TV tanpa menoleh; cahaya senter lewat tiga kali di dinding belakangnya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    26.6,
+    30.1
+   ],
+   "narasi": "Rara datang, Acil. Sini, Rara pegangin.",
+   "visual": "telapak Rara terulur ke kolong",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    30.1,
+    33.0
+   ],
+   "narasi": "Harus ada yang gantiin, Nak.",
+   "visual": "tangan Acil belum melepas senter; matanya pindah ke pintu",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    33.0,
+    35.5
+   ],
+   "narasi": "Sini senternya. Main terus.",
+   "visual": "Om Hendra merebut senter dari tangan Rara; lampunya menyala sendiri",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    35.5,
+    40.0
+   ],
+   "narasi": "Paginya, Acil sudah pulang. Kasur Om Hendra kosong.",
+   "visual": "pagi terang; kolong kasur Rara bersih; kasur Om Hendra rapi dan kosong",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    40.0,
+    43.4
+   ],
+   "narasi": "Ra! Om di bawah sini! Tolong!",
+   "visual": "setinggi lantai, susunan bingkai pertama: sinar dari kolong kasur Om Hendra tiga kali; mata Om Hendra terlihat",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.4,
+    46.9
+   ],
+   "narasi": "Kata Om, anak kecil tahu apa.",
+   "visual": "Rara jongkok di depan kolong, wajahnya tenang, tangannya belum terulur",
+   "pembicara": "tamu_anak",
+   "twist": true
+  }
+ ]
 }

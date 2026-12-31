@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Jendelaku disenter tiap malam, padahal kamarku di lantai dua",
+ "latar": "kamar lantai dua dan loteng rumah (fiktif) di Balikpapan, 1998",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 29 Des.",
+  "judul": "Anak Kecil Tahu Apa",
+  "tempat": "kamar lantai dua dan loteng rumah (fiktif)",
+  "kota_label": "Balikpapan, 1998",
+  "tokoh": {
+   "Rara": "",
+   "Om Hendra": "",
+   "Ratih": "",
+   "Acil Imah": ""
+  },
+  "gema": [
+   "Anak kecil tahu apa. Tidur sana.",
+   "Anak kecil tahu apa. Tidur sana."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "anak kecil tahu apa|tidur sana",
+  "kata_kembali": "Anak kecil tahu apa",
+  "menerkam": "Kelihatan?",
+  "jawaban_satu_kata": [
+   "ayah",
+   "kakak",
+   "guru"
+  ],
+  "makhluk": "Acil Imah hitam-putih, perempuan tua berdaster dengan rambut disanggul, memegang senter di bawah dagu; waktu menerkam wajahnya memenuhi kaca jendela. Tanpa luka.",
+  "pemicu_komentar": [
+   "Omonganku juga nggak pernah dipercaya",
+   "Om Hendra tinggal menengok sebentar",
+   "Rara membalas senternya",
+   "Tetangga tua yang tinggal sendirian"
+  ],
+  "emosi": "penasaran, lalu menyesal, lalu puas",
+  "dikirim_ke": "kakak atau paman yang suka meremehkan anak kecil",
+  "nomor": 24,
+  "anak_aman": true
+ }
+}
