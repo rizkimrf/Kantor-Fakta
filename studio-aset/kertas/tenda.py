@@ -90,6 +90,26 @@ def _tj():
     for x, y in ((1214, 114), (1726, 114), (1214, 1004), (1726, 1004)): K.datar(E(x, y, 9, 9), kL('#8c8d8a'))
     K.lapis(kotak(230, 320, 800, 480, 16), kL('#8d918c', .06, .08), by=16, bl=20, tepi=.5); K.datar(kotak(270, 360, 720, 120), kL('#22302b')); K.datar(kotak(270, 510, 720, 8), kL('#565a56')); K.datar(tulisL('KERAS', 880, 640, 44), kL('#2c2e2c'), alpha=.8); K.datar(banyak(*[G(5, (640 + 142 * math.cos(a), 640 + 142 * math.sin(a)), (640 + 164 * math.cos(a), 640 + 164 * math.sin(a))) for a in np.linspace(2.5, 6.9, 11)]), kL('#2c2e2c')); o['tj_speaker'] = K.jadi((960, 540))
     K = Lebar(); K.lapis(E(640, 640, 118, 118), kL('#2b2c2e', .06), by=9, bl=10, tepi=.5); K.lapis(kotak(632, 528, 16, 70, 6), kL('#e8dfc4'), by=2, bl=2, ba=.3); o['tj_knob'] = K.jadi((640, 640)); return o
+# ---------------------------------------------------------------- isi tenda hajatan (31 Des, cek ulang Bos 18.54: tenda kosong tidak terbaca sebagai hajatan)
+@sprite('tj_bendera', 'tj_tumpuk', 'tj_sound', 'mj_piring', 'mj_tudung')
+def _hias():
+    """umbul-umbul kertas, tumpukan kursi plastik, menara pengeras suara, tumpukan piring, tudung saji. Semua di belakang tokoh."""
+    o = {}; K = Lebar(); W4 = ('#a8392f', '#cfa23c', '#ddd2b4', '#5f8a57')
+    for (x0, y0), (x1, y1), tr, n in (((-150, 210), (300, 176), 70, 7), ((300, 176), (960, 196), 104, 10), ((960, 196), (1610, 176), 104, 10), ((1610, 176), (2070, 210), 70, 7)):
+        ln = lambda v: (x0 + (x1 - x0) * v, y0 + (y1 - y0) * v + 4 * tr * v * (1 - v)); K.datar(banyak(*[G(4, ln(i / 24), ln((i + 1) / 24)) for i in range(24)]), kL('#d8ccab'), kasar=.4)
+        for i in range(n): v = (i + .5) / n; x, y = ln(v); K.lapis(poli((x - 29, y - 3), (x + 29, y + 2), (x + 3 + 5 * math.sin(i * 2.1), y + 74)), kL(W4[(i + int(x0 > 900)) % 4], .06, .04), by=5, bl=6, ba=.45, tepi=.45)
+    o['tj_bendera'] = K.jadi((960, 0)); K = Lebar(); x = 430   # tumpukan kursi plastik merah; lantai y 850
+    K.lapis(banyak(*[G(15, (x + q, 640), (x + q * 1.12, 872)) for q in (-84, 84)]), kL('#5b2320', .06), by=8, bl=9)
+    for i in range(7): y = 690 - i * 34; w = 100 - i * .8; K.lapis(P(('M', x - w, y - 26), ('L', x + w, y - 30), ('L', x + w + 10, y + 12), ('C', x + 40, y + 26, x - 40, y + 26, x - w - 10, y + 14), ('Z',)), kL('#a63a33' if i % 2 else '#97332d', .06, .06), by=8, bl=9, tepi=.5)
+    y = 454; K.lapis(P(('M', x - 96, y + 6), ('C', x - 100, y - 120, x - 84, y - 156, x - 62, y - 160), ('L', x + 62, y - 164), ('C', x + 86, y - 158, x + 100, y - 118, x + 96, y + 2), ('Z',)), kL('#b1433a', .06, .06), by=12, bl=13, tepi=.5); K.lapis(banyak(*[kotak(x - 58 + i * 34, y - 126, 15, 94, 7) for i in range(4)]), kL('#1f3f63', .05), by=-3, bl=4, tepi=.15); o['tj_tumpuk'] = K.jadi((430, 860)); K = Lebar(); x = 1436
+    for y, h in ((604, 262), (354, 246)):
+        K.lapis(kotak(x - 122, y, 244, h, 8), kL('#2a2a2f', .06, .06), by=14, bl=16, tepi=.55); r = h * .32; K.lapis(E(x, y + h * .60, r, r), kL('#43444a', .05), by=5, bl=6); K.lapis(E(x, y + h * .60, r * .80, r * .80), kL('#17171a', .06), ba=0, dalam=.4); K.lapis(E(x, y + h * .60, r * .30, r * .30), kL('#56575c', .05), by=4, bl=5, tepi=.5); K.lapis(E(x, y + h * .16, 24, 24), kL('#3b3c41', .05), by=3, bl=4)
+    o['tj_sound'] = K.jadi((1436, 866)); K = Lebar(); x, y = 180, 776                                          # piring sewaan bertumpuk + gelas
+    for i in range(9): K.lapis(E(x, y - i * 12, 92, 17), kL('#ded8c8' if i % 2 else '#cfc8b6', .05), by=4, bl=5, ba=.5, tepi=.5)
+    K.lapis(E(x, y - 8 * 12 - 1, 60, 10), kL('#bdb5a2', .05), by=-2, bl=3, tepi=.2)
+    for i in range(4): K.lapis(P(('M', x + 128, y - 2 - i * 25), ('L', x + 176, y - 2 - i * 25), ('L', x + 184, y - 40 - i * 25), ('L', x + 120, y - 40 - i * 25), ('Z',)), kL('#a9bcc2', .05), by=3, bl=4, ba=.45, tepi=.6, alpha=.93)
+    o['mj_piring'] = K.jadi((180, 790)); K = Lebar(); x, y = 1716, 786                                         # tudung saji anyaman
+    f = P(('M', x - 176, y), ('C', x - 168, y - 104, x - 84, y - 158, x, y - 162), ('C', x + 84, y - 158, x + 168, y - 104, x + 176, y), ('C', x + 90, y + 16, x - 90, y + 16, x - 176, y), ('Z',)); K.lapis(f, pL(banyak(lurik(30, .5, 0), lambda c: [(c.set_line_width(9), c.move_to(-400, v), c.line_to(2600, v), c.stroke()) for v in range(500, 900, 24)]), '#a8402f', '#cf9f3e'), by=12, bl=14, tepi=.5, dalam=.34); K.lapis(banyak(kotak(x - 12, y - 184, 24, 28, 8)), kL('#7a2c22', .06), by=4, bl=5); K.lapis(P(('M', x - 182, y - 8), ('C', x - 90, y + 14, x + 90, y + 14, x + 182, y - 8), ('L', x + 182, y + 8), ('C', x + 90, y + 30, x - 90, y + 30, x - 182, y + 8), ('Z',)), kL('#8a3227', .06), by=5, bl=6, tepi=.4); o['mj_tudung'] = K.jadi((1716, 796)); return o
 @sprite('tj_dekat', 'tj_dekat2', 'tj_tepi', 'tj_lubang', 'tj_gelap')
 def _dekat():
     """terpal penuh layar; sobekan sebesar uang logam dilihat dekat (lubang tembus: 960,540, jari-jari 250)"""

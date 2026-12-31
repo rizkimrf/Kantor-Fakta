@@ -21,13 +21,14 @@ def DK(im, u, cam=CL, x=960, y=460, r=780, k=1.0, c=HANGAT, biru=.78, jenuh=.70)
 FT = lambda im, u, cam=CL: cahayaL(im, u, [(*layar(cam, 960, 460), 700, .98, FOTO), (200, 200, 700, .28, DINGIN)], biru=.85, jenuh=.42, terang=1.08)
 KN = lambda im, u, cam=CL: cahayaL(im, u, [(960, 420, 1000, 1.0, (.66, .90, 1.12))], biru=.80, jenuh=.62, terang=1.06)             # kenangan malam pertama
 # ---------------------------------------------------------------- tenda
-def dalam(cam, u, k=1.0, lampu_=True, drap=True, latar_='tj_latar'):
-    im = kosongL(latar_, cam); tempel(im, S['tj_bambu'], cam=cam); drap and tempel(im, S['tj_drap'], cam=cam)
+def dalam(cam, u, k=1.0, lampu_=True, drap=True, latar_='tj_latar', tumpuk=430, sound=True, bayang=None):
+    """tumpuk = letak tumpukan kursi (None = tidak ada); sound = menara pengeras suara di kanan; bayang(im) digambar di terpal, di belakang semua benda"""
+    im = kosongL(latar_, cam); bayang and bayang(im); tumpuk is not None and tempel(im, S['tj_tumpuk'], dx=tumpuk - 430, cam=cam); sound and tempel(im, S['tj_sound'], cam=cam); tempel(im, S['tj_bambu'], cam=cam); drap and (tempel(im, S['tj_bendera'], rot=.004 * halus(u, .7, 5), cam=cam), tempel(im, S['tj_drap'], cam=cam))
     for i, x in enumerate((-320, 330)): tempel(im, S['wr_lampu' if lampu_ else 'wr_lampu_mati'], dx=x, dy=20, rot=.012 * halus(u, .8, i), cam=cam)
     return im if k == 1 else cv2.convertScaleAbs(im, alpha=k)
 def letak(n, x0=960, g=205): return [x0 + (i - (n - 1) / 2) * g for i in range(n)]
 def meja(im, cam, n=0, u=0, x0=960, g=205, s=.42, hilang=(), pita_=None, y=806):
-    tempel(im, S['tj_meja'], cam=cam)
+    tempel(im, S['tj_meja'], cam=cam); [tempel(im, S[q], cam=cam) for q in ('mj_piring', 'mj_tudung')]
     for i, x in enumerate(letak(n, x0, g)):
         if i not in hilang: tempel(im, S['tm'], dx=x - 540, dy=y - 1300, sx=s, cam=cam)
 def lat(k=.72, z=1.5, x=960, y=420, siang_=True): return lambda cam, u: dalam(jagaL((z + (cam[0] - 1) * .5, x + (cam[1] - 960) * .4, y, 960, 540)), u, k, not siang_)
@@ -43,7 +44,7 @@ def wajah(n, siapa, xy=(960, 650), s=.95, lt=None, sinar=PG, kp=None, z=(1.0, 1.
 # ---------------------------------------------------------------- bab 1: satu jadi dua, jadi tiga
 def dekat_termos(im, cam, x=960, y=1085, s=1.36, k='tm', **q): tempel(im, S[k], dx=x - 540, dy=y - 1300, sx=s, cam=cam, **q)
 def alas_meja(cam, k=1.0):                                      # taplak dekat: meja prasmanan diperbesar, terpal di belakang
-    im = kosongL('tj_dekat', jagaL((1.15 + (cam[0] - 1) * .4, 960, 500, 960, 540))); im = cv2.convertScaleAbs(im, alpha=.72 * k); tempel(im, S['tj_meja'], dy=120, sx=1.35, sy=1.35, cam=cam); return im
+    im = dalam(jagaL((1.34 + (cam[0] - 1) * .4, 960, 380, 960, 540)), 0, .60 * k, False); tempel(im, S['tj_meja'], dy=120, sx=1.35, sy=1.35, cam=cam); return im
 @adegan('termos1', 'termos_dingin')
 def _(u, T, p, M):
     cam, _ = bidikL(u, T, ZZ(1.0, 1.10)); im = alas_meja(cam); dekat_termos(im, cam, y=1010, s=1.22); im = DK(im, u, cam, 900, 420, 860, c=PAGI, biru=.85, jenuh=.8); p.get('dingin') or uap(im, cam, u, 960, 100, .9, 1.2); return im
@@ -92,7 +93,9 @@ def putar_knob(cam, u, a0, a1, t0=.1, l=.7, tg='to', kuat=1.0, tangan_=True):
     if tangan_: q = 1 - G2(u, t0 + l + .25, .5); q > .01 and tangan(im, cam, tg, (campur(900, 720, q), campur(1500, 940, q)), .92, rot=-.10 + r * .18, tekuk=[.55, .6, .7, .8, .45], t=u)
     return im
 @adegan('speaker')
-def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 900, 560)); return ML(putar_knob(cam, u, -.6, 1.7), u, CL, 1.0, [(700, 600, 700, .5, HANGAT)])
+def _(u, T, p, M):
+    cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 900, 560)); im = ML(putar_knob(cam, u, -.6, 1.7), u, CL, 1.0, [(700, 600, 700, .5, HANGAT)]); ks = [p[q] for q in 'abc' if q in p]
+    return benjol(im, *layar(cam, 620, 190), getuk(u, ks) * .8, 230) if ks else im
 @adegan('speaker_mati')
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.14, 1200, 560, 160)); im = putar_knob(cam, u, 1.7, 1.7, kuat=1 - G2(u, .5, .1), tangan_=False); return GL(im, u, cam, [(1400, 620, 620, .8, HANGAT)])
 @adegan('speaker_sendiri', 'speaker_kecil')
@@ -118,11 +121,15 @@ def _(u, T, p, M): cam, _ = bidikL(u, T, (0, (1.35, 760, 560), (1.35, 1420, 520)
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 960, 540)); im = luar(cam, u, True); tempel(im, S['lt_tutup'], cam=cam); return luar_malam_(im, u, cam)
 @adegan('luar_pagi')
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.14, 1.0, 960, 560)); return PG(luar(cam, u), u, cam, .95, 1500, 200)
-reg('om_bangga', wajah('om', 'tamu_pria', lt=lat(.72, 1.5, 1100), kiri=(-196, 230), kanan=(196, 230), depan=('kiri', 'kanan'), kp=lambda u, T, p, M: dict(lirik=(0, 2), sipit=.7, alis=.5, rot=.03 * math.sin(u * 2))))
+def lat_bayang(x, y, s, a, b, k=.50, x0=1100):
+    """latar bidikan dekat + bayangan Mbah di balik terpal (titik dunia x, y), muncul detik a..b; tidak pernah disebut naskah"""
+    def f(cam, u): c = jagaL((1.5 + (cam[0] - 1) * .5, x0 + (cam[1] - 960) * .4, 420, 960, 540)); q = G2(u, a, .6) * (1 - G2(u, b, .5)); return dalam(c, u, .72, False, bayang=(lambda im: siluet(im, c, u, x, s, k * q, y)) if q > .02 else None)
+    return f
+reg('om_bangga', wajah('om', 'tamu_pria', lt=lat_bayang(760, 500, .60, 1.5, 3.4, .42), kiri=(-196, 230), kanan=(196, 230), depan=('kiri', 'kanan'), kp=lambda u, T, p, M: dict(lirik=(0, 2), sipit=.7, alis=.5, rot=.03 * math.sin(u * 2))))
 reg('rara_kamera', wajah('r', None, xy=(960, 700), s=1.08, kp=lambda u, T, p, M: dict(lirik=(campur(-24, 0, G2(u, .8)), campur(8, 0, G2(u, .8))), alis=campur(.2, .8, G2(u, .8))), z=(1.0, 1.16)))
 @adegan('gantung_kal')
 def _(u, T, p, M):
-    cam, _ = bidikL(u, T, ZZ(1.35, 1.5, 460, 420)); im = dalam(cam, u, 1, False); tempel(im, S['kl_kecil'], dx=300 - 540, dy=300 - 860, sx=.80, rot=.03 * math.sin(u * 4) * math.exp(-u), cam=cam); orang(im, cam, 'n', (600, 440), .66, u, kiri=(-360, campur(-60, -96, G2(u, .1))), kanan=(120, 420), depan=('kiri', 'kanan'), kaki=None, kepala=dict(lirik=(-22, -12))); meja(im, cam, 0, u); return PG(im, u, cam, 1, 600, 360)
+    cam, _ = bidikL(u, T, ZZ(1.35, 1.5, 460, 420)); im = dalam(cam, u, 1, False, tumpuk=None); tempel(im, S['kl_kecil'], dx=300 - 540, dy=300 - 860, sx=.80, rot=.03 * math.sin(u * 4) * math.exp(-u), cam=cam); orang(im, cam, 'n', (600, 440), .66, u, kiri=(-360, campur(-60, -96, G2(u, .1))), kanan=(120, 420), depan=('kiri', 'kanan'), kaki=None, kepala=dict(lirik=(-22, -12))); meja(im, cam, 0, u); return PG(im, u, cam, 1, 600, 360)
 @adegan('kalender')
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 960, 540)); im = kalender(cam, u, p['n'], p.get('coret')); return (ML if p.get('malam') else PG)(im, u, cam)
 def teras(cam, u, kursi=True, k=1.0):
@@ -254,7 +261,7 @@ def _kursi_d():
         for i in range(n): x = 960 + (i - (n - 1) / 2) * 260 * s; K.lapis(kotak(x - 80 * s, y - 190 * s, 160 * s, 120 * s, 14), kL('#a13a34', .06, .05), by=8, bl=9); K.lapis(kotak(x - 88 * s, y - 40 * s, 176 * s, 34 * s, 8), kL('#8c302b', .06), by=7, bl=8); K.lapis(banyak(*[G(11 * s, (x + q * s, y - 80 * s), (x + q * 1.05 * s, y + 100 * s)) for q in (-74, 74)]), kL('#4e5356', .06), by=5, bl=6)
     return dict(kursi_deret=K.jadi((960, 780)))
 @adegan('kursi_kosong', pita=False)
-def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 960, 560)); im = dalam(cam, u, 1, False); tempel(im, S['kursi_deret'], cam=cam); return PG(im, u, cam, .92)
+def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.14, 960, 520)); im = dalam(cam, u, 1, False, tumpuk=None, bayang=lambda q: siluet(q, cam, u, 800, .56, .50 * G2(u, .30, .5), 480)); tempel(im, S['kursi_deret'], cam=cam); return PG(im, u, cam, .92)
 def wartel_(cam, u, kn, kr, pegang=True):
     im = kosongL('wt_latar', cam); orang(im, cam, 'n', (980, 440), .74, u, tanpa=('kiri',), kanan=(110, 420), depan=('kanan',), kaki='berdiri', kepala=kn); orang(im, cam, 'r', (560, 590), .68, u, kaki='berdiri', kiri=(-96, 262), kanan=(120, 230), depan=('kiri', 'kanan'), kepala=kr); tempel(im, S['wt_gagang'], dx=838 - 540, dy=390 - 960, sx=.52, rot=.10, cam=cam); orang_lengan(im, cam, 'n', (980, 440), .74, u, 'kiri', (-176, 30)); tempel(im, S['wt_meja'], cam=cam); tempel(im, S['wt_telepon'], dx=1330 - 540, dy=912 - 1260, sx=.62, cam=cam); return im
 @adegan('wartel', pita=False)
@@ -276,7 +283,7 @@ reg('r_masih', wajah('r', 'tamu_anak', xy=(960, 660), s=1.0, lt=LW_, kp=lambda u
 # ---------------------------------------------------------------- bab 6-7: obat dan malam pertama
 reg('r_obat', wajah('r', 'tamu_anak', xy=(960, 660), s=.98, kiri=(-60, 200), kanan=(60, 200), depan=('kiri', 'kanan'), kp=lambda u, T, p, M: dict(lirik=(0 if u < 1.0 else 20, 18 if u < 1.0 else -10), alis=.9)), pita=False)
 @adegan('nenek_tiang', pita=False)
-def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.35, 1.5, 480, 480)); im = dalam(cam, u, 1, False); v = keluar(u / .5); orang(im, cam, 'n', (500, 445 + 12 * v), .68, u, condong=-.05 * v, kiri=(campur(-120, -270, v), campur(420, 120, v)), kanan=(-20, 200), depan=('kiri', 'kanan'), kaki=None, kepala=dict(lirik=(-4, 10), melotot=.5, melek=True)); meja(im, cam, 5, u, 1150, 190); return PG(im, u, cam, .95)
+def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.35, 1.5, 480, 480)); im = dalam(cam, u, 1, False, tumpuk=None); v = keluar(u / .5); orang(im, cam, 'n', (500, 445 + 12 * v), .68, u, condong=-.05 * v, kiri=(campur(-120, -270, v), campur(420, 120, v)), kanan=(-20, 200), depan=('kiri', 'kanan'), kaki=None, kepala=dict(lirik=(-4, 10), melotot=.5, melek=True)); meja(im, cam, 5, u, 1150, 190); return PG(im, u, cam, .95)
 @adegan('mbah_obat', pita=False)
 def _(u, T, p, M):
     cam, _ = bidikL(u, T, ZZ(1.15, 1.25, 960, 520)); im = LT(1.3, .55)(cam, u); v = G2(u, .5, .9); mbah(im, cam, 'mh', (960, 470), .92, u, kiri=(-60, 330), tanpa=('kanan',), depan=('kiri',), kaki='berdiri', kepala=dict(lirik=(0, 16), sipit=.8)); hx, hy = campur(1080, 990, v), campur(760, 620, v); tempel(im, S['ck_air'], dx=hx - 540, dy=hy - 1200 + 40, sx=.32, cam=cam); orang_lengan(im, cam, 'mh', (960, 470), .92, u, 'kanan', ((hx + 40 - 960) / .92, (hy - 470) / .92)); tempel(im, S['tm_buka'], dx=660 - 540, dy=1080 - 1300, sx=.66, cam=cam); return DK(im, u, cam, 960, 420, 620, .95)
@@ -306,7 +313,7 @@ def _(u, T, p, M): return celah(u, T, 'om', dict(lirik=(0, 8), sipit=.65, m=M.m(
 def _(u, T, p, M): v = eio(u / .8); return celah(u, T, 'mh', dict(lirik=(0, -2), sipit=.7), campur(330, -14, v), 'bl_latar', KN, lambda im, cam: None, kiri=(-60, 300), kanan=(60, 300), depan=('kiri', 'kanan'))
 reg('r_dengar', wajah('r', 'tamu_anak', xy=(960, 690), s=1.08, kp=lambda u, T, p, M: dict(lirik=(20, -12), alis=1.3, air=u + .3, rot=.02 * math.sin(u * 9)), z=(1.0, 1.12)), pita=False)
 # ---------------------------------------------------------------- bab 8: di balik pagar
-SN = lambda x=960, y=620, r=430: lambda im, u, cam: GL(im, u, cam, [(x, y, r, 1.15, (.84, 1.0, 1.12))], jenuh=.6, terang=1.12)
+SN = lambda x=960, y=620, r=430, k=1.15: lambda im, u, cam: GL(im, u, cam, [(x, y, r, k, (.84, 1.0, 1.12))], jenuh=.6, terang=1.12)
 @adegan('tarik_meja', pita=False)
 def _(u, T, p, M):
     b = p.get('darmo', 2.0); cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 960, 560)); im = belakang(cam, u, 0); x = -120 * (u % 1.1 / 1.1) - 40 * int(u / 1.1); tempel(im, S['bl_meja'], dx=x, rot=.01 * math.sin(u * 9), cam=cam); orang(im, cam, 'n', (430 + x * .5, 430), .62, u, kiri=(-120, 380), kanan=(170, 300), depan=('kiri', 'kanan'), condong=-.10, kaki='berdiri', kepala=dict(lirik=(18, 12), melotot=.3)); v = keluar((u - b) / .5); u > b and tokohL(im, cam, 'dm', (campur(2100, 1560, v) + x * .4, 420), .62, u, kiri=(-190, 320), kanan=(100, 400), depan=('kiri', 'kanan'), condong=-.06, kaki='berdiri', kepala=dict(lirik=(-18, 14), sipit=.6)); return SN(960, 620, 620)(im, u, cam)
@@ -332,7 +339,7 @@ def _(u, T, p, M):
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.12, 1.22, 900, 500)); im = kosongL('tr_latar', cam); tempel(im, S['kl_sobek'], dx=720 - 540, dy=430 - 960, sx=.42, cam=cam); tokohL(im, cam, 'dm', (1130, 500), .84, u, kiri=(-330, 60), kanan=(120, 420), depan=('kiri', 'kanan'), kaki='berdiri', kepala=dict(lirik=(campur(-22, 0, G2(u, 1.4)), 6), m=M.m('kakek'), sipit=.55, alis=.7)); return SN(900, 480, 560)(im, u, cam)
 @adegan('kal_sobek', pita=False)
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.18, 960, 560)); im = kosongL('tr_latar', jagaL((1.3, 760, 480, 960, 540))); im = cv2.convertScaleAbs(im, alpha=.8); tempel(im, S['kl_sobek'], dx=960 - 540, dy=545 - 960, sx=1.22, cam=cam); return SN(960, 540, 560)(im, u, cam)
-reg('r_bukan', wajah('r', 'tamu_anak', xy=(960, 700), s=1.12, lt=LT(1.3, .5), sinar=SN(960, 520, 560), kp=lambda u, T, p, M: dict(lirik=(18, -12), alis=1.4, air=u + .5, rot=.04 * math.sin(u * 7) * (u < 1.0)), z=(1.0, 1.14)), pita=False)
+reg('r_bukan', wajah('r', 'tamu_anak', xy=(960, 700), s=1.12, lt=LT(1.3, .5), sinar=SN(960, 520, 560, .80), kp=lambda u, T, p, M: dict(lirik=(18, -12), alis=1.4, air=u + .5, rot=.04 * math.sin(u * 7) * (u < 1.0)), z=(1.0, 1.14)), pita=False)
 @adegan('barisan_malam', pita=False)
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.05, 1.18, 960, 620)); im = dalam(cam, u); meja(im, cam, p.get('n', 5), u, 960, 230); return ML(im, u, cam, .92)
 @adegan('pangkuan', pita=False)
@@ -340,7 +347,7 @@ def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(2.3, 2.5, 960, 620)); im = teras(cam
 @adegan('pita_gagang', pita=False)
 def _(u, T, p, M):
     b = p.get('pita', 1.2); cam, _ = bidikL(u, T, (0, (1.0, 860, 540), (1.04, 900, 540)), (max(.05, b - .1), (1.40, 1330, 560), (1.62, 1390, 560))); im = cv2.convertScaleAbs(kosongL('tj_gelap', CL), alpha=1.0); tempel(im, S['tmB_nama'], dx=860 - 540, dy=560 - 960, sx=1.15, cam=cam); tempel(im, S['tj_pita'], dx=1452 - 540, dy=505 - 960, sx=.72, rot=.10 + .02 * math.sin(u * 1.4), cam=cam); return cahayaL(im, u, [(*layar(cam, 1250, 540), 700, 1.12, (.80, .98, 1.12))], biru=.85, jenuh=.78, terang=1.1)
-reg('n_maaf', wajah('n', 'tamu_tua', xy=(960, 730), s=1.25, lt=LT(1.3, .5), sinar=SN(960, 500, 560), kp=lambda u, T, p, M: dict(lirik=(-4, 16), air=u + .6, tutup=.10, rot=.02 * math.sin(u * 5)), z=(1.0, 1.12)), pita=False)
+reg('n_maaf', wajah('n', 'tamu_tua', xy=(960, 730), s=1.25, lt=LT(1.3, .5), sinar=SN(960, 500, 560, .80), kp=lambda u, T, p, M: dict(lirik=(-4, 16), air=u + .6, tutup=.10, rot=.02 * math.sin(u * 5)), z=(1.0, 1.12)), pita=False)
 @adegan('tuang', pita=False)
 def _(u, T, p, M):
     cam, _ = bidikL(u, T, ZZ(1.0, 1.06)); im = kosongL('lt_kayu', cam); v = G2(u, .1, .7); tempel(im, S['ck_kosong'], dx=1080 - 540, dy=1000 - 1200, sx=.92, cam=cam); tempel(im, S['ck_teh'], dx=1080 - 540, dy=1000 - 1200, sx=.92, cam=cam, alpha=G2(u, .9, 1.0)); r = campur(.75, 1.12, v); tempel(im, S['tm_tuang'], dx=600 - 540, dy=900 - 1300, sx=.95, rot=r, cam=cam, p=(540, 1000)); tx, ty = 600 + math.sin(r) * 285 * .95, 600 - math.cos(r) * 285 * .95
@@ -348,17 +355,17 @@ def _(u, T, p, M):
     tangan(im, cam, 'tr', (360, 900), .92, rot=.72, tekuk=.5, t=u); im = SN(960, 600, 680)(im, u, cam); uap(im, cam, u, 1080, 640, .9, .8); return im
 @adegan('rara_tiup', pita=False)
 def _(u, T, p, M):
-    cam, _ = bidikL(u, T, ZZ(1.05, 1.14, 960, 560)); im = LT(1.3, .5)(cam, u); xy, s = (960, 620), 1.0; orang(im, cam, 'r', xy, s, u, tanpa=('kiri', 'kanan'), depan=(), kaki=None, kepala=dict(lirik=(0, 24), m=.16, alis=.7, air=u + 1)); tempel(im, S['ck_teh'], dx=960 - 540, dy=890 - 1200, sx=.44, cam=cam); [orang_lengan(im, cam, 'r', xy, s, u, q, (sg * 100, 215)) for q, sg in (('kiri', -1), ('kanan', 1))]; im = SN(960, 560, 560)(im, u, cam); uap(im, cam, u, 990, 730, .8, .6); return im
+    cam, _ = bidikL(u, T, ZZ(1.05, 1.14, 960, 560)); im = LT(1.3, .5)(cam, u); xy, s = (960, 620), 1.0; orang(im, cam, 'r', xy, s, u, tanpa=('kiri', 'kanan'), depan=(), kaki=None, kepala=dict(lirik=(0, 24), m=.16, alis=.7, air=u + 1)); tempel(im, S['ck_teh'], dx=960 - 540, dy=890 - 1200, sx=.44, cam=cam); [orang_lengan(im, cam, 'r', xy, s, u, q, (sg * 100, 215)) for q, sg in (('kiri', -1), ('kanan', 1))]; im = SN(960, 560, 560, .80)(im, u, cam); uap(im, cam, u, 990, 730, .8, .6); return im
 @adegan('taruh_teh', pita=False)
 def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.2, 1.28, 880, 680)); im = teras(cam, u, False); duduk_mbah(im, cam, u); v = keluar(u / .7); tempel(im, S['ck_teh'], dx=700 - 540, dy=campur(900, 960, v) - 1200, sx=.24, cam=cam); im = SN(900, 640, 520)(im, u, cam); uap(im, cam, u, 700, 860, .8, .4); return im
-reg('r_gantian', wajah('r', 'tamu_anak', xy=(960, 690), s=1.06, lt=LT(1.3, .5), sinar=SN(960, 520, 560), kp=lambda u, T, p, M: dict(lirik=(-14, 10), alis=.8, air=u + 1.2), z=(1.0, 1.10)), pita=False)
+reg('r_gantian', wajah('r', 'tamu_anak', xy=(960, 690), s=1.06, lt=LT(1.3, .5), sinar=SN(960, 520, 560, .80), kp=lambda u, T, p, M: dict(lirik=(-14, 10), alis=.8, air=u + 1.2), z=(1.0, 1.10)), pita=False)
 # ---------------------------------------------------------------- bab 9-10: malam ketujuh
 reg('n_undur', wajah('n', 'tamu_tua', xy=(960, 720), s=1.18, kp=lambda u, T, p, M: dict(lirik=(16, 2), tutup=.05), z=(1.0, 1.08)), pita=False)
 reg('om_sebar', wajah('om', 'tamu_pria', lt=lat(.72, 1.5, 1100), kanan=(190, 160), depan=('kiri', 'kanan'), kp=lambda u, T, p, M: dict(lirik=(-14, 8), sipit=.9, rot=-.03), s=1.05, xy=(960, 690)), pita=False)
 def melati(im, cam, xy, s): tempel(im, S['melati'], dx=xy[0] - 540, dy=xy[1] + 8 * s - 300, sx=s * .92, cam=cam)
 @adegan('pesta', pita=False)
 def _(u, T, p, M):
-    cam, _ = bidikL(u, T, ZZ(1.0, 1.08, 960, 540)); im = dalam(cam, u)
+    cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 960, 520)); im = dalam(cam, u, tumpuk=None); mbah(im, cam, 'mk', (800, 418), .52, u, kaki='berdiri', kiri=(-70, 330), kanan=(70, 330), depan=(), kepala=dict(lirik=(0, 4), sipit=.5, m=0))
     for i, (n, x) in enumerate((('ps1', 330), ('ib', 620), ('ps2', 1300), ('rd2', 1620))): tokohL(im, cam, n, (x, 450), .60, u + i, kaki=None, kiri=(-90, 400), kanan=(90, 400), kepala=dict(lirik=((14, -14)[i > 1], 8), sipit=.6, m=0))
     tokohL(im, cam, 'om', (960, 440), .66, u, kaki=None, kiri=(-120, 420), kanan=(120, 420), kepala=dict(lirik=(0, 4), sipit=.45, m=0)); melati(im, cam, (960, 440), .66); meja(im, cam, 0, u); return ML(im, u, cam, 1.08)
 @adegan('tamu_pulang', pita=False)
@@ -373,7 +380,7 @@ def terbuka(cam, u, v=0.0):
     """malam ketujuh: sisi belakang tenda terbuka ke pagar kecil yang sudah dibuka; v = terpal belakang turun 0..1"""
     im = belakang(cam, u, 0, 1.0, k=.55); h = int(LH * v)
     if h > 0: t = kosongL('tj_latar', cam); im[:h] = t[:h]; y0 = max(0, h - 16); v < 1 and im.__setitem__(slice(y0, h), cv2.convertScaleAbs(im[y0:h], alpha=1.5)); y1 = min(LH, h + 60); y1 > h and im.__setitem__(slice(h, y1), (im[h:y1] * np.linspace(.35, 1, y1 - h)[:, None, None]).astype(np.uint8))
-    tempel(im, S['tj_bambu'], cam=cam); tempel(im, S['tj_drap'], cam=cam); [tempel(im, S['wr_lampu'], dx=x, dy=20, rot=.012 * halus(u, .8, i), cam=cam) for i, x in enumerate((-320, 330))]; return im
+    [tempel(im, S[q], cam=cam) for q in ('tj_sound', 'tj_bambu', 'tj_bendera', 'tj_drap')]; [tempel(im, S['wr_lampu'], dx=x, dy=20, rot=.012 * halus(u, .8, i), cam=cam) for i, x in enumerate((-320, 330))]; return im
 def tirai_turun(im, cam, v, x0, x1):
     """selembar terpal jatuh dari atas menutup kolom x0..x1"""
     if v <= 0: return
@@ -398,7 +405,7 @@ reg('om_napas', lambda u, T, p, M: om_kurung(bidikL(u, T, ZZ(1.2, 1.45, 960, 430
 def _(u, T, p, M): k = p.get('mode', 0); g = campur(-14, 330, eio((u - .1) / .9)) if k == 0 else 330 if k == 1 else campur(330, -14, eio((u - .2) / max(.8, T - 1.0))); return celah(u, T, 'mk', dict(lirik=(0, 6), sipit=.55, m=M.m('buyut')), g, 'bl_latar', FT, kiri=(-70, 300), kanan=(70, 300), depan=('kiri', 'kanan'))
 @adegan('subuh_tenda', pita=False)
 def _(u, T, p, M):
-    cam, _ = bidikL(u, T, ZZ(1.05, 1.16, 1000, 560)); im = dalam(cam, u, 1, False); x = campur(420, 640, eio(u / max(1, T))); orang(im, cam, 'r', (x, 560), .56, u, kaki='berdiri', ayun=.04 * math.sin(u * 5), kiri=(-96, 262), kanan=(96, 262), kepala=dict(lirik=(26, 6), alis=1.0)); om_duduk_(im, cam, u, (1220, 520), .60, None, True); return PG(im, u, cam, .9)
+    cam, _ = bidikL(u, T, ZZ(1.05, 1.16, 1000, 560)); im = dalam(cam, u, 1, False, tumpuk=None); x = campur(420, 640, eio(u / max(1, T))); orang(im, cam, 'r', (x, 560), .56, u, kaki='berdiri', ayun=.04 * math.sin(u * 5), kiri=(-96, 262), kanan=(96, 262), kepala=dict(lirik=(26, 6), alis=1.0)); om_duduk_(im, cam, u, (1220, 520), .60, None, True); return PG(im, u, cam, .9)
 def om_duduk_(im, cam, u, xy, s, kp=None, termos=False):
     tempel(im, S['tr_kursi'], dx=(xy[0] - 960), dy=xy[1] - 440 + 10, sx=.94, cam=cam); h = 446 * s; tempel(im, S['tk_om'], dx=xy[0] - 540, dy=xy[1] + h - (NY + 446), sx=s * 1.08, sy=s * .62, cam=cam, p=(540, NY + 446)); k = dict(lirik=(0, 16), sipit=.95, mulut='bp_murung', rot=.05); k.update(kp or {}); tokohL(im, cam, 'om', xy, s, u, kaki=None, tanpa=('kiri', 'kanan'), depan=(), kepala=k); melati(im, cam, xy, s)
     if termos: tempel(im, S['tm'], dx=xy[0] - 540 + 4, dy=xy[1] + 520 * s - 1300, sx=.52 * s, cam=cam)
@@ -435,7 +442,9 @@ def _(u, T, p, M):
 def _(u, T, p, M):
     ks = [p.get(q, d) for q, d in (('a', .5), ('b', 1.0), ('c', 1.5))]; e = getuk(u, ks, .10); cam, _ = bidikL(u, T, ZZ(1.0, 1.10, 960, 560)); im = kosongL('kt_belakang', cam); tempel(im, S['kt_pagar'], dx=4 * e * math.sin(u * 80), cam=cam); q = 1 - G2(u, ks[2] + .35, .5); q > .01 and tangan(im, cam, 'trd', (1180 + 500 * (1 - q) + 60 * (1 - e), campur(1500, 1010, q) + 30 * (1 - e)), 1.05, rot=-.30, tekuk=[.92, .92, .92, .92, .5], t=u); return KT(im, u, cam, .92)
 @adegan('pagar_diam')
-def _(u, T, p, M): cam, _ = bidikL(u, T, ZZ(1.0, 1.35, 960, 620)); im = kosongL('kt_belakang', cam); tempel(im, S['kt_pagar'], cam=cam); return KT(im, u, cam, .86)
+def _(u, T, p, M):
+    ks = [p[q] for q in 'abc' if q in p]; e = getuk(u, ks, .10) if ks else 0; v = keluar((u - ks[2] - .62) / .9) if ks and u > ks[2] + .62 else 0; cam, _ = bidikL(u, T, ZZ(1.0, 1.22, 960, 600)); im = kosongL('kt_belakang', cam)
+    tempel(im, S['kt_pagar'], dx=5 * e * math.sin(u * 80) + 340 * (1 - .84) * v * 0, sx=1 - .16 * v, sy=1 + .015 * v, cam=cam, p=(1300, 660)); return KT(im, u, cam, .86)
 @adegan('radio')
 def _(u, T, p, M): return siaran(A['pagar_diam'](6 + u * .2, 9, {}, M), u, T)
 # adegan yang dipakai lagi sesudah malam keempat (tidak ada Rara di dalamnya)

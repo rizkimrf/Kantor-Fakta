@@ -49,6 +49,25 @@ for k, b in enumerate(baris):
 
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(FOLDER / "audio/narasi.mp3"), "-ac", "1", "-ar", str(SR), str(tmp / "n.wav")], check=True)
 _, suara = wf.read(tmp / "n.wav"); suara = suara.astype(np.float64) / 32768
+def tepi_bunyi():
+    """31 Des (cek ulang Bos 18.54): waktu kata ElevenLabs terlambat 60-300 ms dari bunyinya. Akibatnya huruf pertama kalimat terpotong ("Paginya" jadi "aginya") dan potongan itu menempel di ujung kalimat sebelumnya ("...berdua. Te").
+    Batas potongan sekarang dicari dari hening di antara dua kalimat pada rekamannya sendiri, bukan dari waktu kata."""
+    n = int(.004 * SR); f = lambda q: np.sqrt(np.convolve(q ** 2, np.ones(n) / n, "same") + 1e-14); e = np.maximum(f(suara), 1.5 * f(sg.sosfilt(sg.butter(2, 1500, "high", fs=SR, output="sos"), suara))); geser = []
+    for k, b in enumerate(baris):
+        r = np.percentile(e[int(b["src0"] * SR):int(b["src1"] * SR)], 90); w0 = max(0.0, b["src0"] - .60, baris[k - 1]["src0"] + baris[k - 1]["kw"][-1][0] + .06 if k else 0.0); i0, i1 = int(w0 * SR), int((b["src0"] + .04) * SR)
+        diam = e[i0:i1] < r * 10 ** (-42 / 20); d = np.flatnonzero(np.diff(np.concatenate([[0], diam.astype(np.int8), [0]]))); L_ = [(x, y) for x, y in zip(d[::2], d[1::2]) if y - x >= .018 * SR]
+        if L_: x, y = L_[-1]; h0, h1 = (i0 + x) / SR, (i0 + y) / SR                   # hening terakhir sebelum kata pertama
+        else: m = i0 + int(np.argmin(e[i0:i1])); h0 = h1 = m / SR                        # tidak ada hening: titik paling pelan
+        geser.append(b["src0"] - h1); b["cut0"] = max(h0, h1 - .012)
+        kw = [list(q) for q in b["kw"]]; kw[0][0] = min(0.0, h1 - b["src0"]) if k else 0.0          # teks bawah dan efek ikut bunyi yang sebenarnya
+        for i in range(len(kw) - 1):                                                   # kata sesudah jeda: awalnya juga dari hening terakhir sebelum kata itu
+            p0, p1, q0 = (b["src0"] + z for z in (*kw[i], kw[i + 1][0])); j0, j1 = int((p0 + .6 * (p1 - p0)) * SR), int((q0 + .04) * SR)
+            dd = np.flatnonzero(np.diff(np.concatenate([[0], (e[j0:j1] < r * 10 ** (-36 / 20)).astype(np.int8), [0]]))); H_ = [(x, y) for x, y in zip(dd[::2], dd[1::2]) if y - x >= .04 * SR]
+            if H_: kw[i][1], kw[i + 1][0] = (j0 + H_[-1][0]) / SR - b["src0"], (j0 + H_[-1][1]) / SR - b["src0"]
+        b["kw"] = [tuple(q) for q in kw]
+        if k: q = baris[k - 1]; q["cut1"] = min(max(q["cut1"], h0 + .02) if h0 - q["cut1"] < .25 else q["cut1"], max(h0, h1 - .012))   # ekor kalimat sebelumnya utuh, tidak pernah melewati awal kalimat ini
+    print(f"awal kalimat dari bunyinya: {sum(g > .085 for g in geser)} dari {len(baris)} baris tadinya terpotong (terlambat sampai {1000 * max(geser):.0f} ms)")
+if KERTAS and LIN.get("tepi_bunyi", 1): tepi_bunyi()
 
 def regang(seg, f, nada=0.0):
     """Percepat tanpa mengubah nada (rubberband). f > 1 = lebih cepat. nada = geser setengah nada dengan warna suara (formant) dijaga (24 Des, gaya kertas: Ratih sedikit lebih rendah)."""
@@ -601,8 +620,8 @@ if N > 200 * SR:                                          # video panjang: larik
     fx, lapis_, bed = fx.astype(np.float32), lapis_.astype(np.float32), bed.astype(np.float32); sua.latar, sua.vo, sua.fx = sua.latar.astype(np.float32), sua.vo.astype(np.float32), sua.fx.astype(np.float32)
 # suara tokoh di panggung stereo
 for b in baris:
-    seg = b["seg"].copy(); fade = min(len(seg) // 4, int(.03 * SR))
-    if fade: seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
+    seg = b["seg"].copy(); fade = min(len(seg) // 4, int(.03 * SR)); masuk = min(fade, int(.008 * SR)) if KERTAS and LIN.get("tepi_bunyi", 1) else fade   # 31 Des: masuk 8 ms; 30 ms melemahkan P, T, B di awal kata
+    if fade: seg[:masuk] *= np.linspace(0, 1, masuk); seg[-fade:] *= np.linspace(1, 0, fade)
     sua.suara(seg, b["t0"], b["siapa"])
     if b["siapa"] == "penelepon": sua.penelepon(b["t0"] - .12, b["t1"] + .08)
 ref = np.std(sua.vo[np.abs(sua.vo).max(1) > 1e-3])
@@ -640,7 +659,7 @@ if KERTAS and LIN.get("hentak", 1):   # hentakan tepat di detik 0 bersama kata p
     h_ = serang(h_, 1.5); sua.vo[:n_] += np.stack([h_, h_], 1) * ref / rms1(h_[:int(.1 * SR)]) * 10 ** (LIN.get("hentak_db", 5) / 20)
 tt = teg_a = None; mix = sua.campur(DUCK)
 wf.write(tmp / "mix.wav", SR, (mix[:int(DUR * SR)] * 32767).astype(np.int16))
-KOMP = "acompressor=threshold=-20dB:ratio=3:attack=10:release=200"
+KOMP = LIN.get("kompres", "acompressor=threshold=-20dB:ratio=3:attack=10:release=200")   # 31 Des: video panjang memakai kompresi lebih ringan supaya bagian berbisik dan bagian pecah terdengar beda
 def _lufs(af):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(tmp / "mix.wav"), "-af", af + ",ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])

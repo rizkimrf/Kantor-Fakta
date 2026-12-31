@@ -18,12 +18,12 @@
  "maxrate": "8000k",
  "fps": 60,
  "mengalah": 0.12,
- "dengung": -20,
+ "dengung": -17.5,
  "batas_lapis": -15.5,
  "latar": {
   "jangkrik": null,
   "kodok": null,
-  "angin": -37,
+  "angin": -33,
   "drone": null,
   "derit": null
  },

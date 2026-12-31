@@ -10,19 +10,20 @@ def _siang(cam, u, *L): return [(*layar(cam, 880, 560), 820 * cam[0] ** .5, .74,
 def _gerak(u, w=1.9): v = (u % w) / w; return eio(v / .72) if v < .72 else 1 - eio((v - .72) / .28)          # sisir turun pelan, naik cepat
 # 1a. detik 0: rambut Rara putih, tangan pucat menyisirnya, wajah Nenek di belakang
 def awal(u, T, p, M):
-    cam = jaga((1.0 + .022 * u, 540, 960, 540, 960), BR); im = (kamar19(jaga((1.25, 520, 760, 540, 960), BR), u) * .80).astype(np.uint8); q = _gerak(u + .3); nenek19(im, cam, (770, 770), 1.02, u, depan=(), kepala=dict(rot=.30, lirik=(-8, 14), melotot=.25))
+    cam = jaga((1.0 + .022 * u, 540, 960, 540, 960), BR); im = (kamar19(jaga((1.25, 520, 760, 540, 960), BR), u) * .80).astype(np.uint8); q = _gerak(u + .3); nenek19(im, cam, (786, 770), 1.02, u, kaki=1.5, kiri=(8, 306), kanan=(84, 322), kepala=dict(rot=.26, lirik=(-8, 14), melotot=.25))
     with uban(9): rara(im, cam, (520, 1300), 1.42, u, lirik=(campur(0, 26, eio((u - .45) / .3)), -8), alis=1.2, m=M.m('tamu_anak'), rot=-.02)
     tangan_sisir(im, cam, (334, 700 + 84 * q), 1.05, u); return cahaya(im, u, [(540, 900, 820, .92, FOTO), (180, 340, 560, .34, DINGIN), (520, 1640, 560, .60, HANGAT)], biru=.92, jenuh=.84, terang=1.14)
 # 1b. paginya: Rara menunjukkan rambutnya, Bapak di balik koran
 def tanya(u, T, p, M):
     cam, _ = bidik(u, T, (0, (1.10, 560, 1000), (1.16, 560, 995)), batas=BR); im = ruang19(cam, u, 0); bapak19(im, cam, .80, u, 1.0, kepala=dict(lirik=(-4, 16), m=0, mulut='bp_murung', sipit=.6))
     with uban(9): orang(im, cam, 'r', (420, berdiri('r', .92)), .92, u, kiri=(-196, -40 + 4 * math.sin(u * 3)), kanan=(98, 262), depan=('kanan', 'kiri'), tkiri='buka', kepala=dict(lirik=(26, -2), m=M.m('tamu_anak'), alis=1.1, rot=.05))
-    return cahaya(im, u, _siang(cam, u, (*layar(cam, 440, 900), 620, .66, HANGAT)), biru=.98, jenuh=.80, terang=1.10)
+    return cahaya(im, u, _siang(cam, u, (*layar(cam, 440, 900), 620, .30, HANGAT)), biru=.98, jenuh=.80, terang=1.06)
 # 2. jam dua; ada yang menyisir; satu sisiran satu helai putih
 def jam(u, T, p, M):
-    cam, _ = bidik(u, T, (0, (2.5, 900, 480), (2.8, 900, 476)), batas=BR); im = kamar19(cam, u); return cahaya(im, u, [(*layar(cam, 900, 478), 640, 1.0 * lampu(u), HANGAT), (160, 1500, 640, .46, DINGIN)], biru=1.05, jenuh=.72, terang=1.14)
+    cam, _ = bidik(u, T, (0, (1.46, 640, 720), (1.56, 610, 730)), batas=BR); im = kamar19(cam, u); v = eio((u - .22) / .80); orang(im, cam, 'r', (500, 1030), 1.0, u, kaki=None, depan=(), kepala=dict(lirik=(0, 6), tutup=1.0, m=0, rot=-.03)); bantal.selimut(im, cam, 0)
+    tangan_sisir(im, cam, (campur(-40, 392, v), campur(548, 600, v)), .70, u); return cahaya(im, u, [(*layar(cam, 900, 478), 560, 1.0 * lampu(u), HANGAT), (*layar(cam, 470, 800), 640, .62, FOTO), (160, 1500, 640, .40, DINGIN)], biru=1.05, jenuh=.72, terang=1.14)
 def nyisir(u, T, p, M):
-    cam, _ = bidik(u, T, (0, (1.10, 540, 900), (1.22, 520, 880)), batas=BR); im = kamar19(cam, u); q = _gerak(u, 1.7); v = eio((u + .1) / .5); lp = im.copy(); nenek19(lp, cam, (700, 650), .80, u, depan=('kanan',), kanan=(112, 420), kepala=dict(rot=.16, lirik=(-12, 14))); im = cv2.addWeighted(lp, .35 + .65 * v, im, .65 - .65 * v, 0)
+    cam, _ = bidik(u, T, (0, (1.10, 540, 900), (1.22, 520, 880)), batas=BR); im = kamar19(cam, u); q = _gerak(u, 1.7); v = eio((u + .1) / .5); lp = im.copy(); nenek19(lp, cam, (760, 650), .80, u, kiri=(-40, 330), kanan=(44, 340), kepala=dict(rot=.12, lirik=(-12, 14))); im = cv2.addWeighted(lp, .35 + .65 * v, im, .65 - .65 * v, 0)
     with uban(1 if u > T * .55 else 0): orang(im, cam, 'r', (500, 1030), 1.0, u, kaki=None, depan=(), kepala=dict(lirik=(0, 6), tutup=1.0, m=0, rot=-.03))
     bantal.selimut(im, cam, 0); tangan_sisir(im, cam, (398, 604 + 70 * q), .70, u); return cahaya(im, u, _malam(cam, u, (*layar(cam, 560, 760), 660, .80, FOTO)), biru=1.0, jenuh=.72, terang=1.18)
 def helai(u, T, p, M):
@@ -62,7 +63,7 @@ def pagi(u, T, p, M):
     q = .97 + .03 * math.sin(u * 3); cam, _ = bidik(u, T, (0, (1.18, 540, 900), (1.28, 540, 885)), batas=BR); im = kamar19(cam, u, 6.0); orang(im, cam, 'r', (540, 980), 1.08, u, kaki=None, kiri=(campur(-98, -184, q), campur(262, -84, q)), kanan=(campur(98, 184, q), campur(262, -84, q)), tkiri='buka', tkanan='buka', depan=('kiri', 'kanan'), kepala=dict(lirik=(campur(-24, 10, eio((u - .8) / .5)), -10), m=0, alis=1.0, senyum=u > .7)); bantal.selimut(im, cam, 0); return cahaya(im, u, [(160, 360, 900, .94, PAGI), (*layar(cam, 540, 820), 720, .72, HANGAT)], biru=1.0, jenuh=.86, terang=1.12)
 # 9. "Pak, Nenek sudah ingat jalan pulang!" kursi goyangnya diam, sisirnya tertinggal
 def kabar(u, T, p, M):
-    cam, _ = bidik(u, T, (0, (1.12, 560, 1000), (1.18, 560, 995)), batas=BR); l = 10 * abs(math.sin(u * 6)) * (1 - eio((u - .9) / .3)); im = ruang19(cam, u, 0); bapak19(im, cam, .80, u, 1.0, kepala=dict(lirik=(campur(-4, -20, eio((u - .7) / .3)), campur(16, 4, eio((u - .7) / .3))), m=0, mulut='bp_murung', sipit=.45)); orang(im, cam, 'r', (440, berdiri('r', .92) - l), .92, u, kiri=(-98, 262), kanan=(150, 40), tkanan='buka', kepala=dict(lirik=(26, -4), m=M.m('tamu_anak'), alis=.9, senyum=True, rot=.05)); return cahaya(im, u, _siang(cam, u, (*layar(cam, 440, 900), 620, .66, HANGAT)), biru=.98, jenuh=.84, terang=1.10)
+    cam, _ = bidik(u, T, (0, (1.12, 560, 1000), (1.18, 560, 995)), batas=BR); l = 10 * abs(math.sin(u * 6)) * (1 - eio((u - .9) / .3)); im = ruang19(cam, u, 0); bapak19(im, cam, .80, u, 1.0, kepala=dict(lirik=(campur(-4, -20, eio((u - .7) / .3)), campur(16, 4, eio((u - .7) / .3))), m=0, mulut='bp_murung', sipit=.45)); orang(im, cam, 'r', (440, berdiri('r', .92) - l), .92, u, kiri=(-98, 262), kanan=(150, 40), tkanan='buka', kepala=dict(lirik=(26, -4), m=M.m('tamu_anak'), alis=.9, senyum=True, rot=.05)); return cahaya(im, u, _siang(cam, u, (*layar(cam, 440, 900), 620, .30, HANGAT)), biru=.98, jenuh=.84, terang=1.06)
 def kursi(u, T, p, M):
     cam, _ = bidik(u, T, (0, (1.80, 290, 1190), (2.05, 286, 1230)), batas=BR); im = ruang19(cam, u, 0); sisir(im, cam, (270, 1306), .52, .10); return cahaya(im, u, [(*layar(cam, 270, 1200), 720, 1.0, FOTO), (900, 400, 620, .50, PAGI)], biru=.98, jenuh=.80, terang=1.12)
 # 10. "Nenek siapa, Ra? Dari dulu kita cuma berdua."
@@ -79,7 +80,7 @@ def akhir(u, T, p, M):
     tangan_sisir(im, cam, (334, 640 + 84 * q), 1.05, u); return cahaya(im, u, [(540, 900, 840, 1.04, FOTO), (900, 420, 620, .40, PAGI), (520, 1640, 560, .50, HANGAT)], biru=.96, jenuh=.76, terang=1.12)
 ADEGAN = dict(awal=awal, tanya=tanya, jam=jam, nyisir=nyisir, helai=helai, siapa=siapa, kenal=kenal, lupa=lupa, temani=temani, wajar=wajar, goyang=goyang, ajak=ajak, gantian=gantian, pagi=pagi, kabar=kabar, kursi=kursi, siapa_ra=siapa_ra, foto=foto, terus=terus, akhir=akhir)
 def sampul():
-    im = (kamar19(jaga((1.25, 520, 760, 540, 960), BR), .9) * .82).astype(np.uint8); nenek19(im, C1, (738, 972), .96, .9, depan=(), kepala=dict(rot=.26, lirik=(-6, 8), melotot=.3))
+    im = (kamar19(jaga((1.25, 520, 760, 540, 960), BR), .9) * .82).astype(np.uint8); nenek19(im, C1, (752, 972), .96, .9, kaki=1.5, kiri=(6, 306), kanan=(82, 322), kepala=dict(rot=.24, lirik=(-6, 8), melotot=.3))
     with uban(9): rara(im, C1, (510, 1470), 1.36, .9, lirik=(0, 2), alis=1.2, rot=-.02)
     tangan_sisir(im, C1, (330, 930), 1.0, .9); return cahaya(im, .9, [(540, 1120, 820, 1.04, FOTO), (160, 420, 620, .44, HANGAT), (540, 1720, 560, .60, HANGAT)], biru=.94, jenuh=.86, terang=1.16)
 SAMPUL = dict(teks=('SIAPA YANG', 'NYISIRIN AKU?'), y=392)
