@@ -480,7 +480,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -3
+   "keras": -2.5
   },
   {
    "adegan": "speaker_mati",
@@ -502,7 +502,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -3.5
+   "keras": -1.1
   },
   {
    "adegan": "kolong_cu",
@@ -529,7 +529,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -4
+   "keras": -3
   },
   {
    "adegan": "lubang_mata",
@@ -540,7 +540,7 @@
    "tr": 0,
    "gerak": "diam",
    "tegang": 0.8,
-   "keras": -4.5
+   "keras": -2.5
   },
   {
    "adegan": "mbah_hantu",
@@ -631,7 +631,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -3
+   "keras": -2.5
   },
   {
    "adegan": "jari_sentuh",
@@ -649,7 +649,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -4
+   "keras": -2.5
   },
   {
    "adegan": "barisan_np",
@@ -790,7 +790,7 @@
    "tr": 0,
    "gerak": "diam",
    "tegang": 0.45,
-   "keras": -2.5
+   "keras": -2
   },
   {
    "adegan": "r_masih",
@@ -1073,7 +1073,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -3.5
+   "keras": -2.5
   },
   {
    "adegan": "tangan_dua",
@@ -1091,7 +1091,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -4
+   "keras": -3
   },
   {
    "adegan": "darmo_kal",
@@ -1112,7 +1112,7 @@
    "keras_kata": {
     "0-0": 7
    },
-   "keras": -2
+   "keras": -3.5
   },
   {
    "adegan": "r_bukan",
@@ -1152,7 +1152,7 @@
    "tr": 0,
    "gerak": "diam",
    "tegang": 0.7,
-   "keras": -3.5
+   "keras": -2
   },
   {
    "adegan": "n_maaf",
@@ -1186,7 +1186,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -3.5
+   "keras": -2.5
   },
   {
    "adegan": "r_gantian",
@@ -1316,7 +1316,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -2
+   "keras": -1.5
   },
   {
    "adegan": "om_napas",
@@ -1358,7 +1358,7 @@
      "gerak": "diam"
     }
    ],
-   "keras": -2.5
+   "keras": -0.5
   },
   {
    "adegan": "mbah_balik",
@@ -1380,7 +1380,7 @@
    "tr": 0,
    "gerak": "diam",
    "tegang": 0.6,
-   "keras": -4.5
+   "keras": -2.5
   },
   {
    "adegan": "subuh_tenda",

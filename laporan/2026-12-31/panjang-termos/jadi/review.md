@@ -13,3 +13,15 @@ Durasi 8:45 · 92 baris · 160 bidikan · 6 suara · dialog 31% · 2.577 kredit 
 | Keaslian | cek_orisinal bersih; tidak ada 5 kata berurutan yang sama dengan 18 transkrip pembanding |
 
 Yang diperbaiki Ken: bayangan terpotong, tangan menutup mata (dulu lengan datang dari luar layar), nama "Rumah belakang" bocor sebelum disebut, mulut Om Bayu tersenyum saat takut, ketukan menutupi ucapan, kata yang tenggelam di speaker HP, sela yang terlalu sunyi.
+
+## Cek ulang 31 Des malam (Bos 18.54: "cek semua aspek ... sebelum render produksi")
+Suara tidak direkam ulang (0 kredit). Durasi 8:47 (dulu 8:45), 92 baris, 158 bidikan.
+- **Suara, huruf awal:** potongan kalimat diambil dari hening yang sebenarnya (`tepi_bunyi`); dulu 58 dari 92 kalimat kehilangan atau menempelkan 60-300 ms. Pengenal suara tanpa teks: 89,8% -> 91,9% kata.
+- **Suara, keras-pelan:** dulu datar (LRA 2,9). Sekarang malam ketiga dan rumah Mbah lebih pelan, malam ketujuh paling keras, sesudahnya sunyi (LRA ±5). Setelannya `KERAS` per baris di `buat_linimasa.py`.
+- **Gerbang diubah Ken, mohon dinilai:** P14 untuk video panjang dulu "selisih paling keras-paling pelan <= 8 dB"; dengan ±250 potongan teks, batas itu memaksa suara datar. Sekarang: paling pelan <= 5,5 dB di bawah nilai tengah, paling keras <= 8 dB di atasnya. Aturan Shorts tidak berubah.
+- **Baris 25 dipotong** jadi "Jadi, siapa yang tiap malam ada di dalam tenda?" (11 kata pertanyaan ganda dibuang).
+- **Tenda diisi:** bendera kertas, kursi bertumpuk, menara pengeras suara, piring dan tudung saji. Dulu cuma terpal biru polos.
+- **Petunjuk diam-diam, tidak pernah diucapkan:** bayangan Mbah di belakang Om Bayu waktu ia bilang "cuma sekali" (±0:57); tiga ketukan di bawah musik uji coba (±1:05, terpal menonjol); bayangan di belakang kursi kosong (±3:37); Mbah abu-abu berdiri di antara tamu (±6:43, dipakai di komentar tersemat).
+- **Akhir:** ketukan Rara dijawab tiga ketukan dari dalam, lalu pintunya terbuka secelah gelap (dulu gambar diam). 9 detik terakhir punya tembok kosong kiri-kanan untuk layar akhir.
+- **Kecil-kecil:** orang ketakutan tidak berkedip di tengah kalimat; lampu tenda tidak lagi menempel di kepala tamu.
+- **Teks unggahan:** komentar tersemat baru dengan menit 6:43, tiga balasan siap baru, catatan layar akhir, bab dan tempat iklan mengikuti waktu baru.

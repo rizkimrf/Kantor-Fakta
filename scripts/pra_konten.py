@@ -1,17 +1,22 @@
 """PRA-KONTEN tanpa render penuh (Bos 26 Des 00.50: "tidak usah produksi render di sini juga, cukup menyiapkan pra kontennya saja, proses produksi ada di laptop saya").
 python scripts/pra_konten.py <folder cerita> [--animatik keluar.mp4]
 Hanya menggambar ±2 gambar per detik, bukan 60: contoh untuk dicocokkan laptop (acuan/), lembar untuk Dimas, sampul, campuran suara, dan animatik (gambar diam + suara asli) untuk Bos. Render penuh dan pemeriksaan tiap bingkai terjadi di laptop."""
-import json, os, shutil, subprocess, sys, tempfile
+import hashlib, json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 import cv2, numpy as np
 R_ = Path(__file__).resolve().parents[1]; F = Path(sys.argv[1]).resolve(); AN = sys.argv[sys.argv.index('--animatik') + 1] if '--animatik' in sys.argv else None
-T = Path('/tmp/pra') / f'{F.parent.parent.name}_{F.name}'; shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True); env = dict(os.environ, KERTAS_CACHE=str(T / 'gudang')); (T / 'gudang').mkdir()   # gudang kosong: sama dengan laptop yang baru pertama menggambar
+T = Path('/tmp/pra') / f'{F.parent.parent.name}_{F.name}'; TETAP = '--gambar-tetap' in sys.argv and (T / 'gambar.json').exists(); TETAP or shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True, exist_ok=True); env = dict(os.environ, KERTAS_CACHE=str(T / 'gudang')); (T / 'gudang').mkdir(exist_ok=True)   # gudang kosong: sama dengan laptop yang baru pertama menggambar
 py, mesin, gambar = sys.executable, str(R_ / 'studio-aset/cetakan-horor/mesin.py'), str(R_ / 'studio-aset/kertas/gambar.py')
 def jalan(*a): subprocess.run([py, *map(str, a)], check=True, env=env, stdout=subprocess.DEVNULL)
 jalan(mesin, F, '--cek', 0); [p.unlink() for p in (F / '_kerja').glob('cek_*.jpg')]; jalan(mesin, F, '--suara-ke', T / 'suara.wav', '--audio-saja')
 R = json.loads((F / '_kerja/rencana.json').read_text()); nf, fps = R['nf'], R['fps']; LEBAR = R.get('ukuran', [1080, 1920])[0] > 1080; j = lambda f: min(nf - 1, max(0, int(f)))
 acuan = sorted({0, nf - 1, *(j((s['a'] + q * (s['b'] - s['a'])) * fps) for s in R['seg'] for q in ((.15, .5, .85) if LEBAR else (.1, .3, .5, .7, .9)))}); semua = sorted(set(acuan) | set(range(0, nf, fps if LEBAR else fps // 2)))
-jalan(gambar, F, F / '_kerja/rencana.json', T / 'b', '--rentang', ','.join(f'{(f + .5) / fps:.5f}-{(f + .5) / fps:.5f}' for f in semua)); jalan(gambar, F, F / '_kerja/rencana.json', T / 'b', '--sampul', F / 'thumbnail.png')
+kunci = hashlib.sha1(json.dumps({k: v for k, v in R.items() if k != 'mulut'}, sort_keys=True).encode() + (F / 'adegan.py').read_bytes() + b''.join(q.read_bytes() for q in sorted((R_ / 'studio-aset/kertas').glob('*.py')))).hexdigest(); mulut = {str(f): R['mulut'][min(f, len(R['mulut']) - 1)] for f in semua}
+lama = json.loads((T / 'gambar.json').read_text()) if TETAP else {}; beda = lambda a, b: a['s'] != b['s'] or a.get('v') != b.get('v') or abs(a.get('a', 0) - b.get('a', 0)) > .02
+ulang = [f for f in semua if lama.get('kunci') != kunci or str(f) not in lama['mulut'] or beda(lama['mulut'][str(f)], mulut[str(f)])]      # --gambar-tetap (31 Des): hanya suara yang berubah, gambar yang sama tidak digambar ulang
+if ulang: jalan(gambar, F, F / '_kerja/rencana.json', T / 'b', '--rentang', ','.join(f'{(f + .5) / fps:.5f}-{(f + .5) / fps:.5f}' for f in ulang))
+if lama.get('kunci') != kunci: jalan(gambar, F, F / '_kerja/rencana.json', T / 'b', '--sampul', F / 'thumbnail.png')
+(T / 'gambar.json').write_text(json.dumps(dict(kunci=kunci, mulut=mulut))); print(len(ulang), 'gambar digambar')
 kecil = lambda p: (lambda i: cv2.resize(i, (540, 960) if i.shape[0] > i.shape[1] else (960, 540), interpolation=cv2.INTER_AREA))(cv2.imread(str(p))); O = [cv2.IMWRITE_JPEG_QUALITY, 92, cv2.IMWRITE_JPEG_SAMPLING_FACTOR, cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444]
 A = F / 'acuan'; A.mkdir(exist_ok=True); [p.unlink() for p in A.glob('*')]; [cv2.imwrite(str(A / f'f{f:05d}.jpg'), kecil(T / f'b/f{f:05d}.jpg'), O) for f in acuan]; cv2.imwrite(str(A / 'sampul.jpg'), kecil(F / 'thumbnail.png'), O)
 x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(T / 'suara.wav'), '-ac', '1', '-ar', '44100', '-f', 's16le', '-'], capture_output=True, check=True).stdout, np.int16).astype(np.float32) / 32768; n = 4410; k = len(x) // n

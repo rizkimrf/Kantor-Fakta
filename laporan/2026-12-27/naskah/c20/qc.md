@@ -1,23 +1,24 @@
-PUTUSAN: PASS
-Sidik video: a3250c68f767
+PUTUSAN: REVISI
+Sidik video yang diperiksa: 39a3abc673b9 (belum lulus)
+KEPATUHAN: CLEAR (kebijakan diperiksa 24 Des 2026, panduan/kebijakan-monetisasi.md)
 
-Dimas, 30 Des 2026. Cerita 20 "Bukan Aku" (bentuk putus), pra-konten putaran 3. PASS hanya untuk adegan.py 3bb4b22a527f5911 dan thumbnail.png e18fc4ecd00ba5f9. Belum ada final.mp4; video jadi tetap diperiksa di laptop (P16-P18, cek_bingkai).
-Dilihat di putaran 3: 24 bingkai di tanya, tuduh, dan balas. Menurut git diff hanya tiga adegan itu yang berubah; adegan lain dan sampul memakai hasil putaran 2.
+Dimas, 31 Des 2026. Cerita 20 "Bukan Aku" (bentuk putus), pra-konten putaran 4 (cek ulang Bos 18.54). adegan.py 3719514108e026a0, thumbnail.png e18fc4ecd00ba5f9. Belum ada final.mp4.
+Dilihat: 10 lembar penuh, 72 bingkai tambahan (awal, tengah, akhir ke-17 bidikan).
 
-## WAJIB
-Tidak ada. Temuan sebelumnya:
-| Temuan | Hasil |
-|---|---|
-| Wajah Rara terpotong tepi kiri, 1,7-4,0 | BERES. Wajah dan rambut utuh sampai 3,95 |
-| Siku berbalik, 19,20-19,33 dan 39,15-39,28 | BERES. Sudah menunjuk sejak bingkai pertama sesudah potongan (19,12 dan 39,08) |
-| Badan terpotong melayang; lengan Rara 24,70-24,95; pita pantulan (putaran 1) | BERES di putaran 2 |
+## WAJIB (Kiki)
+1. **11,5-14,1 (kenal) dan 24,9-27,6 (percaya): Rara tidak punya kaki.** Gaunnya berakhir di depan dinding, dan di bawahnya terlihat dinding lalu lantai kosong. Lamanya ±5,4 dtk, dan Rara yang sedang bicara. DNA: tidak ada badan yang terpotong melayang.
+   Cacat ini sudah ada sejak putaran 1 dan terlewat oleh saya di tiga putaran; bukan akibat perubahan 31 Des.
+   Perbaikan, sudah saya uji di salinan: hapus kaki=None milik Rara di kenal dan percaya. Kakinya langsung menapak di lantai, tanpa cacat baru.
 
-## BOLEH (tidak menahan)
-1. 19,1-20,6: ujung telunjuk Mas Danu menyentuh kumis Pak Min; terbaca menunjuk mukanya.
-2. 1,7-4,0 dan 28,4-30,6: Mas Danu belum punya pantulan; diterima.
+## BOLEH
+1. 14,1 (kenal): pipi Rara menyentuh tepi kiri layar. Geser Rara dari x 300 ke 326; sudah diuji, bersih.
+2. 6,2-7,5 (maju): kaki Pak Min ±90 piksel di atas lantai kaca. Biarkan: waktu saya uji menurunkannya, lampu gantung jadi menempel di kepalanya.
 
-## Yang baik
-Bingkai 0 kuat; tuduh (17,9) = balas (37,8); judul, sampul, dan teks unggahan jujur; tanpa darah/luka, Rara aman. cek_kertas 23/23 (P16-P18 menunggu final.mp4), cek_monetisasi LULUS, cek_orisinal bersih (putaran 2, naskah tidak berubah).
+## Yang sudah lulus
+- **Bola:** di tangan kanan layar pada malam itu (tanya, ganti) dan tangan kiri layar di masa lalu (tuduh, bolanya). Terpegang dan bersambung.
+- **dalam:** Mas Danu tidak lagi berkedip di tengah kalimat, dan tangannya tetap di dalam bingkai kaca.
+- **Suara (diukur, tidak didengar):** 12 dari 12 kalimat mulai di hening, termasuk "Bukan saya, Bu". Latar -16,5 dB (batas -13).
+- **Gerbang:** cek_kertas 23/23 (P16-P18 menunggu final.mp4), cek_monetisasi LULUS, cek_orisinal bersih. Sampul, judul, dan teks unggahan jujur, tanpa ajakan frontal.
 
 ## Tidak bisa diperiksa
-Suara dan bibir dengan telinga, rasa gerak 60 fps, hasil render laptop, keputusan iklan platform. Animatik tidak diputar.
+Suara dan bibir dengan telinga, rasa gerak 60 fps (cek_gerak tidak saya jalankan, mesin sedang dipakai), hasil render laptop, keputusan iklan platform.
