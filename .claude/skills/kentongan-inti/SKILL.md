@@ -65,6 +65,8 @@ Bukti `laporan/2026-12-30/bedah-tonton-habis.md`. Gambar, pemeran, dan suara tet
 11. **Petunjuk diam-diam: 1 per cerita.** Terlihat di gambar sejak awal, tidak pernah diucapkan atau disebut (Cerita 19: dua tangan Nenek diam, tangan lain yang menyisir; Cerita 20: bola sudah di tangan Mas Danu). Siapkan satu balasan untuk penonton yang sadar.
 12. **Tidak ada bidikan benda kosong di 5 detik pertama:** selalu ada orang, tangan, atau sesuatu yang bergerak masuk.
 13. **Kalimat pertama langsung menunjuk badan Rara, benda di tangannya, atau tempat tidurnya, dan terbaca dari gambarnya tanpa suara** (angka di telapak, empat kaki di satu selimut, koran bertanggal besok). "Paginya …" sebagai rasa aman palsu maks 1 dari 2 cerita.
+14. (Evaluasi 1 Jan, `laporan/2027-01-01/evaluasi.md`) **Gambar pertama memuat orang hidup DAN hantunya sekaligus, dengan susunan yang belum pernah dipakai.** Hantu abu-abu menghadap depan sendirian tidak dipakai lagi. Diukur `python3 alat/pembuka.py cek <gambar> <kode>` (< 0,70 terhadap semua pembuka lama; juga gerbang di `pra_konten.py`); sesudah paket dikirim: `simpan`. Masih hipotesis, diuji Cerita 19 dan 20 pada 8 Jan.
+15. **Menilai:** YouTube dan Instagram hari ke-3, TikTok hari ke-7. Tiap cerita diunggah ke semua platform. Cerita tidak diubah karena angka satu platform saja.
 Video panjang: 45 detik pertama = kejadian langsung, perkenalan orang sesudahnya. Nilai 48 jam: Instagram lewati ≤ 22%, YouTube bertahan 5→10 ≥ 80%, rata-rata ditonton ≥ 75%.
 
 ## UJI CERITA 8–10 — SATU KATA YANG KEMBALI (Bos 25 Des 01.32: "jika ada langsung perbaiki untuk tahap cerita 8 dan 9 nya")

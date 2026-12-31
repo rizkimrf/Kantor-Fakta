@@ -1,0 +1,210 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.ev{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:40px;line-height:1.5}
+.ev h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:30px;line-height:1.15;margin:0 0 var(--cds-gap-sm)}
+.ev h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);line-height:1.3;margin:0 0 var(--cds-gap-sm)}
+.ev p{margin:0 0 var(--cds-gap-sm);max-width:68ch}
+.ev .redup{color:var(--color-fg-muted)}
+.ev .kecil{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ev .angka{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--cds-gap-md)}
+@media (min-width:680px){.ev .angka{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ev .ubin{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.ev .ubin b{display:block;font-family:var(--font-anthropic-serif);font-weight:400;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
+.ev .naik{color:var(--color-ok)}
+.ev .kunci{display:flex;flex-wrap:wrap;gap:6px 18px;margin:var(--cds-gap-sm) 0 var(--cds-gap-md);font-size:var(--cds-font-size-caption)}
+.ev .kunci span{display:inline-flex;align-items:center;gap:7px}
+.ev .kunci i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.ev .kartu{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:14px 10px;min-height:220px}
+.ev .kartu figure{margin:0;min-width:0}
+.ev .kartu img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:6px;background:var(--color-panel)}
+.ev .kartu .garis{height:5px;border-radius:3px;margin-bottom:5px}
+.ev .kartu figcaption{font-size:var(--cds-font-size-caption);line-height:1.35;margin-top:6px}
+.ev .kartu strong{display:block;font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.ev .batang{display:flex;flex-direction:column;gap:12px;min-height:150px}
+.ev .batang .baris{display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.ev .batang .isi{grid-column:1/-1;height:12px;border-radius:4px;background:var(--color-panel)}
+.ev .batang .isi div{height:100%;border-radius:4px}
+.ev .grafik{position:relative;min-height:250px}
+.ev .grafik svg{display:block;width:100%}
+.ev .grafik text{font-size:12px;fill:var(--cds-text-secondary);font-family:var(--font-anthropic-sans)}
+.ev .petunjuk{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:7px 9px;font-size:12px;line-height:1.45;white-space:nowrap}
+.ev .gulir{overflow-x:auto}
+.ev table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ev th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);border-bottom:1px solid var(--color-border-line);padding:7px 10px 7px 0;vertical-align:bottom}
+.ev td{border-bottom:1px solid var(--color-border-line);padding:7px 10px 7px 0;vertical-align:top}
+.ev .kanan{text-align:right}
+.ev .lengkap th,.ev .lengkap td{white-space:nowrap}
+.ev ol.putusan{margin:0;padding:0;list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.ev ol.putusan li{counter-increment:n;display:grid;grid-template-columns:28px 1fr}
+.ev ol.putusan li::before{content:counter(n);font-family:var(--font-anthropic-serif);font-size:20px;line-height:1.2;color:var(--color-fg-muted)}
+.ev ol.putusan strong{display:block;font-weight:var(--cds-font-weight-medium)}
+.ev ul{margin:0;padding-left:18px}
+.ev ul li{margin-bottom:8px;max-width:68ch}
+.ev details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.ev details ul{margin-top:var(--cds-gap-sm)}
+</style>
+<main class="ev">
+  <header>
+    <h1>Evaluasi konten Radio Kentongan</h1>
+    <p>Arahnya benar, tetapi belum viral. Gaya kertas baru berjalan 8 hari dan sudah menyumbang <b data-draw="persen" data-source="angka" data-field="persen" data-row="0">—</b>% dari semua tayangan. Petunjuk terkuat kenapa ada cerita yang ramai dan ada yang sepi: gambar pertamanya.</p>
+    <p class="kecil"><span data-draw="video" data-source="angka" data-field="video" data-row="0">—</span> Shorts yang tayang 8–31 Desember 2026, dibaca 1 Januari 2027 pukul 00.30 WITA.</p>
+  </header>
+
+  <section class="angka" aria-label="Angka utama">
+    <div class="ubin" id="total" data-embeddable><span class="kecil">Total tayangan, semua platform</span><b data-draw="total" data-source="angka" data-field="total" data-row="0">—</b><span class="kecil">4 cerita teratas = <span data-draw="empat" data-source="angka" data-field="empat" data-row="0">—</span>%</span></div>
+    <div class="ubin" id="tembus" data-embeddable><span class="kecil">Tembus 2.000 views di YouTube</span><b><span data-draw="tembus" data-source="angka" data-field="tembus" data-row="0">—</span> dari <span data-draw="n_kertas" data-source="angka" data-field="n_kertas" data-row="0">—</span></b><span class="kecil">sebelum gaya kertas: <span data-draw="tembus_lama" data-source="angka" data-field="tembus_lama" data-row="0">—</span> dari <span data-draw="n_lama" data-source="angka" data-field="n_lama" data-row="0">—</span></span></div>
+    <div class="ubin" id="subscriber" data-embeddable><span class="kecil">Subscriber YouTube</span><b data-draw="yt_kini" data-source="akun" data-field="kini" data-where="akun=YouTube">—</b><span class="kecil naik">+<span data-draw="yt_tambah" data-source="akun" data-field="tambah" data-where="akun=YouTube">—</span> sejak 24 Des</span></div>
+    <div class="ubin" id="pengikut" data-embeddable><span class="kecil">Pengikut TikTok</span><b data-draw="tt_kini" data-source="akun" data-field="kini" data-where="akun=TikTok">—</b><span class="kecil naik">+<span data-draw="tt_tambah" data-source="akun" data-field="tambah" data-where="akun=TikTok">—</span> sejak 24 Des</span></div>
+  </section>
+
+  <section id="gambar-pertama" data-embeddable>
+    <h2>Cerita paling ramai dibuka dengan Rara dan hantu dalam satu gambar</h2>
+    <p>Mulai Cerita 8, pembukanya hampir selalu hantu abu-abu menghadap depan sendirian. Di luar YouTube, nilai tengahnya <b data-draw="luar_depan" data-source="angka" data-field="luar_depan" data-row="0">—</b> tayangan. Cerita dengan pembuka lain: <b data-draw="luar_lain" data-source="angka" data-field="luar_lain" data-row="0">—</b>.</p>
+    <div class="kunci"><span><i class="w0"></i>Rara dan hantu dalam satu gambar</span><span><i class="w1"></i>Hantu dengan posisi tidak biasa</span><span><i class="w2"></i>Hantu menghadap depan sendirian</span></div>
+    <div class="kartu" data-draw="kartu" data-source="cerita"></div>
+    <p class="kecil" style="margin-top:14px">Gambar pertama 13 cerita gaya kertas, urut dari total tayangan terbanyak. Cerita 17 baru berumur 5 jam waktu dibaca.</p>
+    <p>Di malam yang sama pun begitu. Di luar YouTube, Cerita 12 dapat <b data-draw="l12" data-source="cerita" data-field="luar_youtube" data-where="kode=C12">—</b> dan Cerita 11 <span data-draw="l11" data-source="cerita" data-field="luar_youtube" data-where="kode=C11">—</span>. Cerita 13 dapat <b data-draw="l13" data-source="cerita" data-field="luar_youtube" data-where="kode=C13">—</b> dan Cerita 14 <span data-draw="l14" data-source="cerita" data-field="luar_youtube" data-where="kode=C14">—</span>.</p>
+    <p>Ini petunjuk, belum bukti. Kelompoknya saya buat sesudah hasilnya keluar, cerita berhantu sendirian rata-rata lebih baru, dan di YouTube arahnya terbalik: <span data-draw="yt_depan" data-source="angka" data-field="yt_depan" data-row="0">—</span> untuk hantu sendirian, <span data-draw="yt_lain" data-source="angka" data-field="yt_lain" data-row="0">—</span> untuk yang lain.</p>
+  </section>
+
+  <section id="platform" data-embeddable>
+    <h2>Penonton terbanyak datang dari Instagram dan Facebook</h2>
+    <p>Tiap platform memilih cerita yang berbeda. Tidak ada satu cerita pun yang menang di ketiganya.</p>
+    <div class="batang" data-draw="batang" data-source="platform"></div>
+  </section>
+
+  <section id="tiktok" data-embeddable>
+    <h2>TikTok bisa meledak beberapa hari sesudah tayang</h2>
+    <p>Cerita 6 diam di sekitar 3.000 tayangan selama empat hari, lalu melonjak. YouTube kebalikannya: hampir semua tayangannya datang di 24 jam pertama. Jadi TikTok jangan dinilai di hari kedua.</p>
+    <div class="grafik" data-draw="harian" data-source="tiktok_harian"></div>
+    <p class="kecil">Total tayangan TikTok, dibaca tiap hari pukul 18.22 WITA.</p>
+  </section>
+
+  <section id="retensi" data-embeddable>
+    <h2>Penonton paling banyak pergi di detik 5 sampai 10</h2>
+    <p>Bentuk terbaru menahan <b data-draw="d10_baru" data-source="tahan" data-field="detik_10" data-where="bentuk=Kertas, 49-54 detik">—</b>% penonton sampai detik 10. Serial pertama cuma <span data-draw="d10_lama" data-source="tahan" data-field="detik_10" data-where="bentuk=Serial siaran">—</span>%.</p>
+    <div class="kunci"><span><i class="w0"></i>Kertas, 49–54 detik</span><span><i class="w1"></i>Kertas, 68–81 detik</span><span><i class="w3"></i>Siluet pamali</span><span><i class="w2"></i>Serial siaran</span></div>
+    <div class="grafik" data-draw="kurva" data-source="kurva"></div>
+    <p class="kecil">Persen penonton YouTube yang masih ada, detik 1 = 100. Nilai tengah per bentuk, 28 video.</p>
+    <h2 style="margin-top:24px">Kalimat yang membuat mereka pergi</h2>
+    <div class="gulir"><table data-source="kalimat" data-row-key="kode"><thead><tr><th data-field="sebab">Sebab</th><th data-field="contoh">Contoh</th><th class="kanan" data-field="hilang_min">Hilang, terendah</th><th class="kanan" data-field="hilang_maks">Tertinggi</th></tr></thead><tbody data-draw="kalimat"></tbody></table></div>
+    <p class="kecil" style="margin-top:8px">Poin penonton yang hilang tepat di kalimat itu. Keempatnya sudah tidak ada mulai Cerita 19.</p>
+  </section>
+
+  <section id="belum-jalan">
+    <h2>Yang belum jalan</h2>
+    <ul>
+      <li><b>Belum ada cerita yang lulus ukuran kita</b> di YouTube: 60% tetap menonton dan 75% rata-rata ditonton. Yang terdekat Cerita 12, dan justru cerita itu cuma dapat 1.331 views.</li>
+      <li><b>Video panjang:</b> Tujuh Piring 160 views, rata-rata ditonton 3 menit 31 detik (39,8%), 7,8 jam tonton. Perlu tab Jangkauan untuk tahu apakah sampulnya diklik.</li>
+      <li><b>Komentar sepi:</b> cuma 6 komentar penonton di YouTube. Ini wajar untuk ukuran kita: 62% video sejenis dengan 1.000–10.000 views tidak punya komentar sama sekali.</li>
+      <li><b>Unggahan terlewat:</b> Cerita 15 dan Pilot 4 tidak ada di TikTok. Slot 21.00 malam 31 Desember kosong.</li>
+      <li><b>Suara:</b> huruf awal sebagian kalimat terpotong di Cerita 5 sampai 17, paling parah Cerita 7 dan paling ringan Cerita 16. Sudah diperbaiki mulai Cerita 19.</li>
+      <li><b>Uang:</b> 161 dari 1.000 subscriber. Dengan laju minggu ini, baru tercapai sekitar akhir April. Jam tonton video panjang baru mulai.</li>
+    </ul>
+  </section>
+
+  <section id="keputusan" data-embeddable>
+    <h2>Keputusan</h2>
+    <ol class="putusan">
+      <li><div><strong>Gambar pertama selalu memuat Rara dan hantunya, dengan susunan baru.</strong>Kemiripan dengan semua pembuka lama diukur otomatis sebelum paket dikirim.</div></li>
+      <li><div><strong>Pembuka Cerita 18 diganti dulu sebelum tayang.</strong>Susunannya paling mirip dengan pembuka lama. Gratis, tanpa rekam ulang.</div></li>
+      <li><div><strong>Cerita dengan rahasia keluarga yang terbongkar diuji lagi.</strong>Cerita 5 dan 6 memakainya dan jadi dua cerita paling ramai. Kali ini tanpa perkenalan di awal.</div></li>
+      <li><div><strong>Semua cerita tayang di semua platform.</strong>Tidak ada yang bisa menebak platform mana yang akan mengangkatnya.</div></li>
+      <li><div><strong>TikTok dinilai di hari ketujuh, YouTube dan Instagram di hari ketiga.</strong>Cerita tidak diubah hanya karena angka satu platform.</div></li>
+    </ol>
+    <p style="margin-top:18px"><b>Ujian berikutnya:</b> Cerita 19 dan 20, tayang 1 Januari. Keduanya dibuka dengan Rara dan hantu. Pada 8 Januari, kalau dua-duanya sudah lewat 8.000 tayangan di luar YouTube, aturan gambar pertama menjadi tetap. Lima cerita dengan pembuka lain semuanya lewat angka itu, dari tujuh yang berhantu sendirian cuma satu. Kalau tidak lewat, aturannya saya tinjau ulang.</p>
+  </section>
+
+  <section id="semua">
+    <h2>Semua cerita</h2>
+    <div class="gulir"><table class="lengkap" data-source="cerita" data-row-key="kode"><thead><tr><th data-field="nama">Cerita</th><th data-field="judul">Judul</th><th data-field="tayang">Tayang</th><th class="kanan" data-field="total">Total</th><th class="kanan" data-field="youtube">YouTube</th><th class="kanan" data-field="tiktok">TikTok</th><th class="kanan" data-field="instagram_facebook">IG + FB</th><th class="kanan" data-field="tetap_menonton">Tetap menonton %</th><th class="kanan" data-field="rata_ditonton">Rata-rata ditonton %</th><th class="kanan" data-field="ig_dilewati">IG dilewati %</th></tr></thead><tbody data-draw="semua"></tbody></table></div>
+    <p class="kecil" style="margin-top:8px">Tanda – berarti belum ada datanya atau tidak diunggah di sana.</p>
+  </section>
+
+  <details>
+    <summary>Cara hitung dan batas data</summary>
+    <ul>
+      <li>Angka Instagram dan Facebook untuk 10 video serial pertama tidak ada, jadi total serial itu lebih rendah dari yang sebenarnya.</li>
+      <li>Kemungkinan pola gambar pertama cuma kebetulan sekitar 1 dari 200 (uji peringkat, 12 cerita, tanpa Cerita 17). Ukuran kedua, kemiripan piksel dengan pembuka lama, memberi arah yang sama.</li>
+      <li>Umur cerita waktu dibaca: 3–7 hari untuk pembuka lain, 1–5 hari untuk hantu sendirian. Angka yang lebih baru masih bisa naik, terutama di TikTok.</li>
+      <li>Kalau ada iklan Promosikan di TikTok pada 29–31 Desember, tayangan dan pengikutnya bercampur di sini.</li>
+      <li>Retensi YouTube Cerita 10, 15, 16, dan 17 belum keluar.</li>
+      <li>Video fakta sebelum 8 Desember tidak dihitung dan sudah tidak tampil di kanal.</li>
+    </ul>
+  </details>
+</main>
+<script>
+const id = (n) => n == null ? '–' : Number(n).toLocaleString('id-ID');
+window.evId = id;
+const warna = {'Rara dan hantu dalam satu gambar': dash.colors[0], 'Hantu dengan posisi yang tidak biasa': dash.colors[1], 'Hantu menghadap depan sendirian': 'var(--cds-chart-muted)'};
+window.evWarna = warna;
+const med = (v) => { const s = v.filter((x) => x != null).sort((a, b) => a - b), m = s.length >> 1; return s.length ? (s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2) : null; };
+dash.calc('angka', {inputs: ['cerita'], title: 'Ringkasan semua cerita', description: 'Jumlah dan nilai tengah dari daftar cerita. Kelompok gambar pertama tidak memasukkan Cerita 17 karena baru berumur 5 jam.', fn: (cerita) => {
+  const jumlah = (l) => l.reduce((a, r) => a + Number(r.total), 0);
+  const tengah = (v) => { const s = v.map(Number).sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+  const kertas = cerita.filter((r) => r.bentuk.startsWith('Kertas')), lama = cerita.filter((r) => !r.bentuk.startsWith('Kertas'));
+  const dinilai = kertas.filter((r) => r.kode !== 'C17'), depan = dinilai.filter((r) => r.gambar_pertama === 'Hantu menghadap depan sendirian'), lain = dinilai.filter((r) => r.gambar_pertama !== 'Hantu menghadap depan sendirian');
+  const empat = [...cerita].sort((a, b) => b.total - a.total).slice(0, 4);
+  return [{video: cerita.length, total: jumlah(cerita), persen: Math.round(100 * jumlah(kertas) / jumlah(cerita)), empat: Math.round(100 * jumlah(empat) / jumlah(cerita)), tembus: kertas.filter((r) => r.youtube >= 2000).length, n_kertas: kertas.length, tembus_lama: lama.filter((r) => r.youtube >= 2000).length, n_lama: lama.length, luar_depan: tengah(depan.map((r) => r.luar_youtube)), luar_lain: tengah(lain.map((r) => r.luar_youtube)), yt_depan: tengah(depan.map((r) => r.youtube)), yt_lain: tengah(lain.map((r) => r.youtube))}];
+}});
+dash.calc('platform', {inputs: ['cerita'], title: 'Tayangan per platform', description: 'Jumlah tayangan semua cerita di tiap platform, bagiannya, dan tiga cerita teratasnya.', fn: (cerita) => {
+  const p = [['Instagram + Facebook', 'instagram_facebook'], ['YouTube', 'youtube'], ['TikTok', 'tiktok']], semua = cerita.reduce((a, r) => a + Number(r.total), 0);
+  return p.map(([platform, k]) => { const v = cerita.reduce((a, r) => a + Number(r[k] || 0), 0), t = cerita.filter((r) => r[k] != null).sort((a, b) => b[k] - a[k]).slice(0, 3); return {platform, tayangan: v, persen: Math.round(100 * v / semua), teratas: t.map((r) => r.nama + ' (' + Number(r[k]).toLocaleString('id-ID') + ')').join(', ')}; });
+}});
+dash.calc('tahan', {inputs: ['kurva'], title: 'Penonton yang bertahan sampai detik 10', description: 'Dibaca dari kurva retensi per bentuk.', fn: (kurva) => kurva.filter((r) => Number(r.detik) === 10).map((r) => ({bentuk: r.bentuk, detik_10: Math.round(r.persen)}))});
+const satu = (nama, sumber, kolom, pilih) => dash.draw(nama, (el) => { const d = dash.data(sumber), r = d.status === 'ok' ? d.data.find(pilih || (() => true)) : null; el.textContent = r && r[kolom] != null ? id(r[kolom]) : '—'; });
+for (const k of ['persen', 'video', 'total', 'empat', 'tembus', 'n_kertas', 'tembus_lama', 'n_lama', 'luar_depan', 'luar_lain', 'yt_depan', 'yt_lain']) satu(k, 'angka', k);
+satu('yt_kini', 'akun', 'kini', (r) => r.akun === 'YouTube'); satu('yt_tambah', 'akun', 'tambah', (r) => r.akun === 'YouTube');
+satu('tt_kini', 'akun', 'kini', (r) => r.akun === 'TikTok'); satu('tt_tambah', 'akun', 'tambah', (r) => r.akun === 'TikTok');
+for (const k of ['11', '12', '13', '14']) satu('l' + k, 'cerita', 'luar_youtube', (r) => r.kode === 'C' + k);
+satu('d10_baru', 'tahan', 'detik_10', (r) => r.bentuk === 'Kertas, 49-54 detik'); satu('d10_lama', 'tahan', 'detik_10', (r) => r.bentuk === 'Serial siaran');
+[['.w0', dash.colors[0]], ['.w1', dash.colors[1]], ['.w2', 'var(--cds-chart-muted)'], ['.w3', dash.colors[2]]].forEach(([s, c]) => document.querySelectorAll('.ev ' + s).forEach((e) => { e.style.background = c; }));
+</script>
+<script>
+const id = window.evId, warna = window.evWarna;
+const gagal = (el, s) => { if (s === 'error') { el.textContent = 'Data gagal dimuat.'; return true; } if (s !== 'ok') { el.replaceChildren(); return true; } return false; };
+dash.draw('kartu', (el) => {
+  const d = dash.data('cerita'); if (gagal(el, d.status)) return;
+  const L = d.data.filter((r) => r.gambar_pertama).sort((a, b) => b.total - a.total);
+  el.replaceChildren(...L.map((r) => {
+    const f = document.createElement('figure'), g = document.createElement('div'), i = document.createElement('img'), c = document.createElement('figcaption'), t = document.createElement('strong');
+    g.className = 'garis'; g.style.background = warna[r.gambar_pertama];
+    if (/^(\/_blob\/|data:image\/|gambar\/)/.test(r.gambar || '')) i.src = r.gambar;
+    i.alt = r.nama + ', ' + r.judul + ': ' + r.gambar_pertama; i.loading = 'lazy';
+    t.textContent = id(r.total); t.dataset.source = 'cerita'; t.dataset.field = 'total'; t.dataset.where = 'kode=' + r.kode;
+    c.append(t, r.nama, document.createElement('br'), r.judul); f.append(g, i, c); return f;
+  }));
+});
+dash.draw('batang', (el) => {
+  const d = dash.data('platform'); if (gagal(el, d.status)) return; const m = Math.max(...d.data.map((r) => r.tayangan));
+  el.replaceChildren(...d.data.map((r, n) => {
+    const b = document.createElement('div'); b.className = 'baris'; const a = document.createElement('span'), v = document.createElement('span'), isi = document.createElement('div'), w = document.createElement('div'), k = document.createElement('span');
+    a.textContent = r.platform; const q = document.createElement('b'); q.textContent = id(r.tayangan); q.dataset.source = 'platform'; q.dataset.field = 'tayangan'; q.dataset.row = String(n); const p = document.createElement('span'); p.textContent = id(r.persen); p.dataset.source = 'platform'; p.dataset.field = 'persen'; p.dataset.row = String(n);
+    v.append(q, ' · ', p, '%'); isi.className = 'isi'; w.style.width = (100 * r.tayangan / m) + '%'; w.style.background = n ? 'var(--cds-chart-muted)' : dash.colors[0]; isi.append(w); k.className = 'kecil'; k.style.gridColumn = '1/-1'; k.textContent = 'Teratas: ' + r.teratas; b.append(a, v, isi, k); return b;
+  }));
+});
+const grafik = (el, {tinggi, x, y, garis, tx, ty, fx, fy, label, pita, info, kanan = 12}) => {
+  const W = Math.max(280, el.clientWidth), H = tinggi, L = 40, R = kanan, A = 14, B = 26, sx = d3.scaleLinear(x, [L, W - R]), sy = d3.scaleLinear(y, [H - B, A]);
+  const s = d3.select(el).html('').append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', label);
+  if (pita) { s.append('rect').attr('x', sx(pita[0])).attr('width', sx(pita[1]) - sx(pita[0])).attr('y', A).attr('height', H - A - B).style('fill', 'var(--cds-chart-status-critical)').style('opacity', .12); }
+  ty.forEach((v) => { s.append('line').attr('x1', L).attr('x2', W - R).attr('y1', sy(v)).attr('y2', sy(v)).style('stroke', 'var(--cds-chart-grid)'); s.append('text').attr('x', L - 6).attr('y', sy(v) + 4).attr('text-anchor', 'end').text(fy(v)); });
+  tx.forEach((v) => s.append('text').attr('x', sx(v)).attr('y', H - 7).attr('text-anchor', 'middle').text(fx(v)));
+  const jalur = d3.line().defined((p) => p[1] != null).x((p) => sx(p[0])).y((p) => sy(p[1]));
+  garis.forEach((g) => { s.append('path').attr('d', jalur(g.titik)).style('fill', 'none').style('stroke', g.warna).style('stroke-width', g.tebal || 2.5).style('stroke-linejoin', 'round'); if (g.ujung) { const p = g.titik[g.titik.length - 1]; s.append('circle').attr('cx', sx(p[0])).attr('cy', sy(p[1])).attr('r', 4).style('fill', g.warna); s.append('text').attr('x', sx(p[0]) + 9).attr('y', sy(p[1]) + 4).text(g.ujung); } });
+  const v = s.append('line').attr('y1', A).attr('y2', H - B).style('stroke', 'var(--cds-chart-reference)').style('display', 'none'), t = d3.select(el).append('div').attr('class', 'petunjuk').style('display', 'none');
+  s.on('pointermove pointerdown', (e) => { const px = d3.pointer(e, s.node())[0] * 1, n = Math.round(sx.invert(px)); if (n < x[0] || n > x[1]) return; const isi = info(n); if (!isi) return; v.style('display', null).attr('x1', sx(n)).attr('x2', sx(n)); t.style('display', null).selectAll('div').data(isi).join('div').text((q) => q); const w = t.node().offsetWidth, k = el.clientWidth / W, l = sx(n) * k + 10; t.style('left', (l + w > el.clientWidth ? Math.max(0, sx(n) * k - w - 10) : l) + 'px').style('top', '8px'); }).on('pointerleave', () => { v.style('display', 'none'); t.style('display', 'none'); });
+};
+dash.draw('harian', (el) => {
+  const d = dash.data('tiktok_harian'); if (gagal(el, d.status)) return; const h = (r) => Number(r.tanggal.slice(8)), n = (v) => v == null || v === '' ? null : Number(v);
+  grafik(el, {tinggi: 230, x: [25, 31], y: [0, 40000], tx: el.clientWidth < 420 ? [25, 27, 29, 31] : [25, 26, 27, 28, 29, 30, 31], ty: [0, 10000, 20000, 30000, 40000], fx: (v) => v + ' Des', fy: (v) => v ? v / 1000 + ' rb' : '0', kanan: 70, label: 'Tayangan TikTok Cerita 6 dan Cerita 12 per hari, 25 sampai 31 Desember', garis: [{titik: d.data.map((r) => [h(r), n(r.cerita_6)]), warna: dash.colors[0], ujung: 'Cerita 6'}, {titik: d.data.map((r) => [h(r), n(r.cerita_12)]), warna: dash.colors[1], ujung: 'Cerita 12'}], info: (x) => { const r = d.data.find((q) => h(q) === x); return r && [x + ' Desember', 'Cerita 6: ' + id(n(r.cerita_6)), 'Cerita 12: ' + id(n(r.cerita_12))]; }});
+});
+dash.draw('kurva', (el) => {
+  const d = dash.data('kurva'); if (gagal(el, d.status)) return; const B = [['Serial siaran', 'var(--cds-chart-muted)', 2], ['Siluet pamali', dash.colors[2], 2], ['Kertas, 68-81 detik', dash.colors[1], 2.5], ['Kertas, 49-54 detik', dash.colors[0], 3]];
+  const g = B.map(([b, w, t]) => ({nama: b, warna: w, tebal: t, titik: d.data.filter((r) => r.bentuk === b).map((r) => [Number(r.detik), Number(r.persen)])}));
+  grafik(el, {tinggi: 260, x: [1, 60], y: [0, 100], tx: [5, 10, 20, 30, 40, 50, 60], ty: [0, 25, 50, 75, 100], fx: (v) => v, fy: (v) => v + '%', pita: [5, 10], kanan: 14, label: 'Kurva retensi YouTube per bentuk cerita, detik 1 sampai 60. Penurunan terbesar di detik 5 sampai 10.', garis: g, info: (x) => ['Detik ' + x, ...[...g].reverse().map((q) => { const p = q.titik.find((z) => z[0] === x); return p && q.nama + ': ' + id(Math.round(p[1])) + '%'; }).filter(Boolean)]});
+});
+const tabel = (nama, sumber, kolom, urut) => dash.draw(nama, (el) => { const d = dash.data(sumber); if (d.status !== 'ok') { el.replaceChildren(); return; } el.replaceChildren(...[...d.data].sort(urut).map((r) => { const tr = document.createElement('tr'); tr.dataset.key = r.kode; tr.append(...kolom.map(([k, angka]) => { const td = document.createElement('td'); td.textContent = angka ? id(r[k]) : k === 'tayang' ? Number(r[k].slice(8)) + ' Des' : (r[k] ?? '–'); if (angka) td.className = 'kanan'; return td; })); return tr; })); });
+tabel('kalimat', 'kalimat', [['sebab'], ['contoh'], ['hilang_min', 1], ['hilang_maks', 1]], (a, b) => b.hilang_maks - a.hilang_maks);
+tabel('semua', 'cerita', [['nama'], ['judul'], ['tayang'], ['total', 1], ['youtube', 1], ['tiktok', 1], ['instagram_facebook', 1], ['tetap_menonton', 1], ['rata_ditonton', 1], ['ig_dilewati', 1]], (a, b) => b.total - a.total);
+</script>

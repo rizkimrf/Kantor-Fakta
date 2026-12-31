@@ -37,5 +37,7 @@ Lt = Path(tempfile.mkdtemp()); (Lt / '_kerja').mkdir(); shutil.copy(F / '_kerja/
 r_ = subprocess.run([py, str(R_ / 'scripts/cek_mulus.py'), str(Lt)], capture_output=True, text=True).stdout; q_ = [t.strip(' -') for t in r_.splitlines() if 'audio terpotong' in t]
 s_ = (R_ / 'scripts/periksa_akhir.py').read_text(); g_ = dict(np=np, subprocess=subprocess, json=json, F=Lt, V=Lt / 'final.mp4', SAMPUL=F / 'thumbnail.png'); exec(s_[s_.index('def gelombang'):s_.index('def periksa_sampul')], g_)
 q_ += [f'suara hilang di detik {t}' for t in g_['putus'](g_['gelombang']())]; H.append(('suara tidak terpotong', not q_, '; '.join(q_[:4]))); q_ = g_['sampul_terpotong'](); H.append(('sampul utuh di petak profil', not q_, ', '.join(q_))); shutil.rmtree(Lt)
+if not LEBAR:   # evaluasi 1 Jan: pembuka yang mirip pembuka lama sepi di luar YouTube
+    sys.path.insert(0, str(R_ / 'alat')); import pembuka; q_ = pembuka.terdekat(T / 'b/f00000.jpg', F.name); H.append(('gambar pertama beda dari semua pembuka lama (< 0,70)', q_[0][0] < pembuka.BATAS, f'{q_[0][1]} {q_[0][0]:.2f}'))
 for a_, ok, b_ in H: print(f"{'LULUS' if ok else 'TIDAK LULUS'}: {a_} — {b_}")
 (F / '_kerja/periksa.json').write_text(json.dumps(dict(lulus=bool(all(q[1] for q in H)), pra=True))); sys.exit(0 if all(q[1] for q in H) else 1)
