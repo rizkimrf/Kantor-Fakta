@@ -41,6 +41,13 @@ Bos: "tidak perlu pengenalan macam macam, saya ingin ini video long menjadi foku
 6. Topik utama tidak boleh sumur, kamar, hotel, kos, cermin, atau radio (0 dari 34 tembus 100 rb). "Jangan" tidak dipakai di judul.
 7. Jangan memakai slogan atau salam yang mirip kanal radio malam lain (Frekuensi Remang).
 
+## 0C. CEK ULANG "TUJUH TERMOS" (31 Des malam, Bos 18.54) — melengkapi 0B
+1. **Keras-pelan harus bergelombang:** LRA 4,5–6 LU (dulu 2,9: datar, melelahkan). Malam paling sepi 4–6 dB di bawah malam paling ramai; −14 LUFS, puncak ≤ −0,9 dB. Diatur lewat `KERAS` per baris dan `kompres` di linimasa.
+2. **Set harus berisi:** tempat yang dipakai lebih dari 3 bidikan punya minimal 4 benda khasnya (tenda: bendera kertas, kursi bertumpuk, pengeras suara, piring dan tudung saji). Latar polos hanya untuk bidikan menakutkan.
+3. **Tiap ±60–90 detik ada satu kejadian yang terlihat atau terdengar tanpa diucapkan** (bayangan di belakang orang yang membual, tiga ketukan di bawah musik, tamu yang tidak diundang). 3–4 per video, masing-masing dengan balasan siap, satu dipakai di komentar tersemat bersama menitnya.
+4. **Bingkai terakhir bergerak:** jawaban datang dari dalam (ketukan balasan, pintu terbuka secelah), bukan gambar diam. 9 detik terakhir punya ruang kosong kiri-kanan untuk layar akhir.
+5. Orang yang ketakutan tidak berkedip di tengah kalimat; tangan dan lampu tidak menempel di kepala orang. Dilihat dari lembar awal, tengah, dan akhir tiap bidikan.
+
 ## 1. Bentuk & durasi
 - **±9 menit untuk permulaan (§0A nomor 5)**, satu cerita utuh yang BERBEDA dari Shorts (Bos 14 Des). ≥ 8 menit supaya iklan tengah bisa dipasang.
 - **Cold open 0:00–0:45**: ancaman sudah terlihat di bingkai pertama (= sampul), kalimat 1 ≤ 12 kata berisi keanehan + tempat/angka, judul pembuka 2–4 kata sama persis dengan teks sampul, lalu logo kentongan 2,5 dtk. Tidak ada salam, tidak ada "sebelum mulai".

@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "putus",
- "versi": 2,
+ "versi": 3,
  "judul": "Ada yang nyenter aku dari kolong kasur",
  "latar": "kamar Rara dan kamar Om Hendra (fiktif) di Balikpapan, 1998",
  "pembuka": "kejadian",
@@ -42,9 +42,9 @@
   "dikirim_ke": "orang rumah yang tidak pernah percaya omongan adiknya",
   "nomor": 24,
   "anak_aman": true,
-  "kerangka": "harus ada yang gantiin",
+  "kerangka": "larangan dilanggar",
   "bingkai0": "Setinggi lantai: kaki Rara di depan, sinar senter keluar dari kolong kasur mengenai kakinya; yang memegang senter cuma terlihat jari pucatnya",
-  "debat": "Rara harus menarik Om Hendra keluar, atau membiarkannya dulu",
+  "debat": "Rara harus menyalakan senternya lagi, atau membiarkannya gelap dulu",
   "kejadian_pertama": "Ada yang menyenter Rara dari kolong kasur."
  },
  "adegan": [
@@ -80,7 +80,7 @@
     11.8,
     15.3
    ],
-   "narasi": "Acil Imah? Kok di bawah situ?",
+   "narasi": "Acil Imah? Dari kemarin kami cari.",
    "visual": "Rara mengenali Acil, tetangga sebelah",
    "pembicara": "tamu_anak"
   },
@@ -125,8 +125,8 @@
     30.1,
     33.0
    ],
-   "narasi": "Harus ada yang gantiin, Nak.",
-   "visual": "tangan Acil belum melepas senter; matanya pindah ke pintu",
+   "narasi": "Senternya jangan sampai mati, Nak.",
+   "visual": "tangan Acil menyerahkan senter ke tangan Rara; sinarnya bergetar",
    "pembicara": "buyut"
   },
   {
@@ -135,7 +135,7 @@
     35.5
    ],
    "narasi": "Sini senternya. Main terus.",
-   "visual": "Om Hendra merebut senter dari tangan Rara; lampunya menyala sendiri",
+   "visual": "Om Hendra merebut senter dari tangan Rara; klik, sinarnya mati; gelap sekejap",
    "pembicara": "tamu_pria"
   },
   {

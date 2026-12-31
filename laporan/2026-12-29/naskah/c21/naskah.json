@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "putus",
- "versi": 2,
- "judul": "Ada jeriken di kasurku, angkanya berkurang sendiri",
+ "versi": 3,
+ "judul": "Ada angka di tanganku, dan angkanya berkurang sendiri",
  "latar": "kamar Rara, ruang tengah, dan kamar Om Fadli (fiktif) di Makassar, 1996",
  "pembuka": "kejadian",
  "kasus": {
@@ -24,14 +24,14 @@
    "Daeng Nai": ""
   },
   "gema": [
-   "ada jeriken di kasur Rara. Angkanya tiga.",
-   "ada jeriken di kasur Om. Angkanya sepuluh."
+   "di tangan Rara ada angka tiga",
+   "di tangan Om ada angka sepuluh"
   ],
   "gema_dari": "awal",
-  "kebohongan": "ada jeriken|angkanya",
-  "kata_kembali": "Angkanya",
+  "kebohongan": "di tangan|angka",
+  "kata_kembali": "angka",
   "menerkam": "Dua lagi",
-  "makhluk": "Daeng Nai hitam-putih, perempuan tua berkerudung lilit yang memeluk jeriken; waktu menerkam wajahnya naik dari balik jeriken. Tanpa luka.",
+  "makhluk": "Daeng Nai hitam-putih, perempuan tua berkerudung lilit memikul ember; waktu menerkam wajahnya naik dari balik bahu Rara. Tanpa luka.",
   "pemicu_komentar": [
    "Om Fadli harus mengangkat sepuluh-sepuluhnya",
    "Daeng Nai terlalu baik",
@@ -43,9 +43,9 @@
   "nomor": 21,
   "anak_aman": true,
   "kerangka": "hitungan mundur",
-  "bingkai0": "Jeriken basah berangka 3 di tengah kasur, di depan; Rara menyudut di belakangnya; dua tangan pucat memegang gagang jeriken, pemiliknya belum terlihat",
-  "debat": "Om Fadli harus mengangkat semuanya sendiri, atau Rara boleh membantu",
-  "kejadian_pertama": "Ada jeriken basah di kasur Rara."
+  "bingkai0": "Telapak tangan Rara terbuka ke arah penonton, angka 3 basah di tengahnya; wajah Rara di belakang telapaknya; di bahunya ada empat jari pucat",
+  "debat": "Om Fadli harus mengangkat sepuluh ember itu sendiri, atau Rara boleh membantu",
+  "kejadian_pertama": "Di telapak tangan Rara ada angka tiga yang tidak bisa dicuci."
  },
  "adegan": [
   {
@@ -53,8 +53,8 @@
     0,
     4.5
    ],
-   "narasi": "Om, ada jeriken di kasur Rara. Angkanya tiga.",
-   "visual": "malam; Rara duduk di ujung kasur, jeriken basah di tengah kasur bertuliskan angka 3, dua tangan pucat masih memegang gagangnya dari balik kasur",
+   "narasi": "Om, di tangan Rara ada angka tiga.",
+   "visual": "malam; telapak Rara terbuka memenuhi depan layar, angka 3 basah; wajahnya di belakang; empat jari pucat di bahunya, tidak disebut",
    "pembicara": "tamu_anak"
   },
   {
@@ -62,8 +62,8 @@
     4.5,
     9.9
    ],
-   "narasi": "Rara kedip sekali. Angkanya jadi dua. Airnya netes ke lantai.",
-   "visual": "dekat: mata Rara berkedip, angka 3 berubah jadi 2; tetes air di lantai papan",
+   "narasi": "Rara cuci, nggak hilang. Angkanya malah jadi dua.",
+   "visual": "telapak di bawah air ember, angka 3 meleleh lalu menjadi 2",
    "pembicara": "ratih"
   },
   {
@@ -72,7 +72,7 @@
     11.8
    ],
    "narasi": "Dua lagi, Nak.",
-   "visual": "Daeng Nai berdiri di belakang Rara, lalu wajahnya memenuhi layar",
+   "visual": "Daeng Nai di belakang Rara dengan pikulan ember, lalu wajahnya memenuhi layar",
    "pembicara": "buyut"
   },
   {
@@ -80,8 +80,8 @@
     11.8,
     15.3
    ],
-   "narasi": "Daeng Nai? Kok masih ngangkut air?",
-   "visual": "Rara mengenali Daeng Nai yang memeluk jeriken",
+   "narasi": "Daeng Nai ngangkut air? Ini kan sudah malam.",
+   "visual": "Rara memandang ember yang masih menetes, jam dinding menunjuk malam",
    "pembicara": "tamu_anak"
   },
   {
@@ -99,7 +99,7 @@
     22.7
    ],
    "narasi": "Satu lagi, Daeng. Nggak apa-apa, kan?",
-   "visual": "dulu: Om Fadli tiduran di kursi panjang, menunjuk jeriken tanpa menoleh",
+   "visual": "dulu: Om Fadli tiduran di kursi panjang, menunjuk ember tanpa menoleh",
    "pembicara": "tamu_pria"
   },
   {
@@ -107,8 +107,8 @@
     22.7,
     27.1
    ],
-   "narasi": "Om Fadli ngomongnya sambil tiduran. Jerikennya sudah sepuluh.",
-   "visual": "sepuluh jeriken berjajar di dinding, Daeng Nai berdiri di ujungnya; kipas di tangan Om Fadli tetap bergerak",
+   "narasi": "Om Fadli ngomongnya sambil tiduran. Embernya sudah sepuluh.",
+   "visual": "sepuluh ember berjajar di dinding, Daeng Nai di ujungnya; kipas di tangan Om Fadli tetap bergerak",
    "pembicara": "ratih"
   },
   {
@@ -117,7 +117,7 @@
     30.6
    ],
    "narasi": "Duduk, Daeng. Yang terakhir biar Rara.",
-   "visual": "Rara menarikkan kursi, lalu memeluk jeriken kecil berangka 1",
+   "visual": "Rara menarikkan kursi lalu memeluk ember kecil",
    "pembicara": "tamu_anak"
   },
   {
@@ -125,8 +125,8 @@
     30.6,
     34.5
    ],
-   "narasi": "Angkanya jadi nol. Daeng Nai akhirnya duduk.",
-   "visual": "angka jadi 0; Daeng Nai duduk, bahunya turun, tersenyum kecil, memudar",
+   "narasi": "Angka di tangan Rara hilang. Daeng Nai akhirnya duduk.",
+   "visual": "telapak Rara bersih; Daeng Nai duduk, bahunya turun, tersenyum kecil, memudar",
    "pembicara": "ratih"
   },
   {
@@ -135,7 +135,7 @@
     38.5
    ],
    "narasi": "Tuh, beres kan? Om tidur lagi, ya.",
-   "visual": "Om Fadli menguap di pintu kamarnya; di belakangnya, di lantai, ada jejak basah menuju kasur",
+   "visual": "Om Fadli menguap di pintu kamar; jejak basah di lantai menuju kasurnya",
    "pembicara": "tamu_pria"
   },
   {
@@ -143,8 +143,8 @@
     38.5,
     43.0
    ],
-   "narasi": "Om, ada jeriken di kasur Om. Angkanya sepuluh.",
-   "visual": "susunan bingkai pertama di kasur Om Fadli: jeriken basah berangka 10, dua tangan pucat di gagangnya; Rara di pintu",
+   "narasi": "Om, di tangan Om ada angka sepuluh.",
+   "visual": "susunan bingkai pertama: telapak Om Fadli terbuka, angka 10 basah; wajahnya di belakang; empat jari pucat di bahunya",
    "pembicara": "tamu_anak",
    "twist": true
   }

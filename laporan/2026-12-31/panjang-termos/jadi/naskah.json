@@ -49,7 +49,7 @@
   {
    "dtk": [
     0.0,
-    6.3
+    6.2
    ],
    "narasi": "Termos hijau ini cuma ada satu di kampung. Punya Mbah Karsih. Tutupnya penyok.",
    "visual": "termos1, termos_nama, termos_tutup",
@@ -75,7 +75,7 @@
   },
   {
    "dtk": [
-    14.3,
+    14.4,
     16.2
    ],
    "narasi": "Kuncinya kan di saku Ibu.",
@@ -102,8 +102,8 @@
   },
   {
    "dtk": [
-    28.2,
-    31.2
+    28.3,
+    31.3
    ],
    "narasi": "Bayu. Pagarnya ketutup.",
    "visual": "siluet",
@@ -111,7 +111,7 @@
   },
   {
    "dtk": [
-    31.6,
+    31.8,
     34.0
    ],
    "narasi": "Om, ada yang manggil Om.",
@@ -121,7 +121,7 @@
   {
    "dtk": [
     34.3,
-    35.6
+    35.8
    ],
    "narasi": "Angin itu, Ra.",
    "visual": "om_knob",
@@ -129,8 +129,8 @@
   },
   {
    "dtk": [
-    36.5,
-    38.9
+    36.7,
+    39.2
    ],
    "narasi": "Paginya, termosnya tiga.",
    "visual": "barisan",
@@ -138,8 +138,8 @@
   },
   {
    "dtk": [
-    39.3,
-    43.5
+    39.6,
+    43.8
    ],
    "narasi": "Mbah Karsih ke mana, Bayu? Dari kemarin Ibu nggak lihat.",
    "visual": "n_mana",
@@ -147,8 +147,8 @@
   },
   {
    "dtk": [
-    43.9,
-    46.2
+    44.2,
+    46.5
    ],
    "narasi": "Di rumah anaknya. Naik bus.",
    "visual": "om_bus",
@@ -156,8 +156,8 @@
   },
   {
    "dtk": [
-    46.9,
-    54.7
+    47.2,
+    55.0
    ],
    "narasi": "Malam Jumat nanti, Om Bayu menikah. Tendanya biru, dari pagar depan sampai menutup gang belakang.",
    "visual": "undangan, luar_tenda",
@@ -165,8 +165,8 @@
   },
   {
    "dtk": [
-    55.1,
-    58.5
+    55.4,
+    58.8
    ],
    "narasi": "Tetangga pasti maklum. Cuma sekali seumur hidup.",
    "visual": "om_bangga",
@@ -174,8 +174,8 @@
   },
   {
    "dtk": [
-    59.1,
-    65.3
+    59.4,
+    65.6
    ],
    "narasi": "Kamu juga pasti pernah dengar kalimat itu. Biasanya sambil musiknya dikeraskan.",
    "visual": "rara_kamera, speaker",
@@ -183,8 +183,8 @@
   },
   {
    "dtk": [
-    66.0,
-    73.8
+    67.3,
+    75.2
    ],
    "narasi": "Nenek menggantung kalender di tiang tenda. Tujuh malam menuju hajatan. Tiga sudah dicoret. Termosnya juga tiga.",
    "visual": "gantung_kal, kalender, barisan",
@@ -192,8 +192,8 @@
   },
   {
    "dtk": [
-    74.6,
-    83.2
+    76.0,
+    84.6
    ],
    "narasi": "Mbah Karsih tinggal sendiri di rumah belakang. Namanya dia tulis di badan termos, pakai cat kuku merah. Soalnya Mbah pelupa.",
    "visual": "mbah_teras, tulis_nama, mbah_lupa",
@@ -201,8 +201,8 @@
   },
   {
    "dtk": [
-    83.7,
-    92.7
+    85.1,
+    94.0
    ],
    "narasi": "Yang nggak pernah dia lupa cuma permen jahe. Satu buat Rara, satu buat Nenek. Tehnya juga selalu ditiup dulu, baru dikasih ke Rara.",
    "visual": "permen_tangan, mbah_tiup, rara_minum",
@@ -210,8 +210,8 @@
   },
   {
    "dtk": [
-    93.3,
-    97.2
+    94.6,
+    99.0
    ],
    "narasi": "Berarti Mbah sudah pulang, Nek. Ini kan termosnya.",
    "visual": "r_pulang",
@@ -219,8 +219,8 @@
   },
   {
    "dtk": [
-    97.7,
-    102.5
+    99.5,
+    104.4
    ],
    "narasi": "Yang satu termosnya. Yang dua lagi punya siapa?",
    "visual": "n_siapa, tiga_nama",
@@ -228,8 +228,8 @@
   },
   {
    "dtk": [
-    103.3,
-    108.0
+    105.2,
+    109.9
    ],
    "narasi": "Rara mulai bertanya. Yang pertama Pak Darmo, tukang tenda.",
    "visual": "darmo_kerja",
@@ -237,8 +237,8 @@
   },
   {
    "dtk": [
-    108.3,
-    113.8
+    110.2,
+    115.7
    ],
    "narasi": "Bukan saya, Nduk. Saya cuma disuruh numpuk meja di belakang. Di depan pagar kecil itu.",
    "visual": "dm_bukan, tumpukan, pagar_kecil",
@@ -246,8 +246,8 @@
   },
   {
    "dtk": [
-    114.2,
-    116.7
+    116.1,
+    118.5
    ],
    "narasi": "Itu jalan keluarnya siapa, Pak?",
    "visual": "r_siapa",
@@ -255,8 +255,8 @@
   },
   {
    "dtk": [
-    117.2,
-    121.7
+    119.0,
+    123.8
    ],
    "narasi": "Wah. Kata Om kamu, rumahnya kosong.",
    "visual": "dm_wah, om_jauh",
@@ -264,17 +264,17 @@
   },
   {
    "dtk": [
-    122.3,
-    130.8
+    124.5,
+    128.3
    ],
-   "narasi": "Ibu-ibu yang masak baru datang besok. Pak Darmo pulang tiap magrib. Jadi, siapa yang tiap malam ada di dalam tenda?",
-   "visual": "gembok, darmo_pulang, tenda_kosong",
+   "narasi": "Jadi, siapa yang tiap malam ada di dalam tenda?",
+   "visual": "tenda_kosong",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    131.8,
-    141.4
+    129.3,
+    138.9
    ],
    "narasi": "Malam keempat, Rara sembunyi di bawah meja prasmanan. Sandalnya diikat ke kaki meja, biar dia sendiri nggak bisa kabur.",
    "visual": "kolong_meja, sandal_, kolong_dekat",
@@ -282,8 +282,8 @@
   },
   {
    "dtk": [
-    142.2,
-    149.5
+    139.7,
+    146.9
    ],
    "narasi": "Jam dua, musiknya mati. Tiga ketukan. Kali ini di terpal, tepat di belakang kepalanya.",
    "visual": "speaker_mati, kolong_ketuk",
@@ -291,8 +291,8 @@
   },
   {
    "dtk": [
-    150.5,
-    151.9
+    147.9,
+    149.4
    ],
    "narasi": "Rara belum tidur?",
    "visual": "kolong_cu",
@@ -300,8 +300,8 @@
   },
   {
    "dtk": [
-    152.7,
-    157.6
+    150.2,
+    155.1
    ],
    "narasi": "Di terpal itu ada sobekan, sebesar uang logam. Rara mengintip.",
    "visual": "sobekan, rara_intip",
@@ -309,8 +309,8 @@
   },
   {
    "dtk": [
-    158.3,
-    161.7
+    155.8,
+    159.2
    ],
    "narasi": "Dari sebelah sana... ada yang mengintip juga.",
    "visual": "lubang_mata",
@@ -319,8 +319,8 @@
   },
   {
    "dtk": [
-    162.6,
-    169.3
+    160.2,
+    167.0
    ],
    "narasi": "Mbah Karsih. Kebayanya rapi. Cuma warnanya hilang semua, seperti foto lama.",
    "visual": "mbah_hantu, mbah_hantu_cu",
@@ -328,8 +328,8 @@
   },
   {
    "dtk": [
-    169.9,
-    172.5
+    167.6,
+    170.2
    ],
    "narasi": "Mbah... katanya naik bus?",
    "visual": "rara_lubang",
@@ -337,8 +337,8 @@
   },
   {
    "dtk": [
-    173.1,
-    177.1
+    170.8,
+    174.8
    ],
    "narasi": "Mbah nggak ke mana-mana, Nduk. Pagarnya ketutup.",
    "visual": "mbah_bicara, pagar_tutup",
@@ -346,8 +346,8 @@
   },
   {
    "dtk": [
-    177.6,
-    181.8
+    175.3,
+    179.6
    ],
    "narasi": "Besok Rara bilang ke Om, ya. Ini pegang dulu. Biar Mbah nggak lupa.",
    "visual": "rara_lubang2, lepas_pita",
@@ -355,8 +355,8 @@
   },
   {
    "dtk": [
-    182.3,
-    189.5
+    180.1,
+    187.4
    ],
    "narasi": "Pita rambut Rara, merah. Didorong lewat sobekan itu. Dari sebelah sana, ditarik pelan-pelan.",
    "visual": "pita_tangan, pita_dorong, pita_tarik",
@@ -364,8 +364,8 @@
   },
   {
    "dtk": [
-    190.0,
-    194.0
+    187.9,
+    192.0
    ],
    "narasi": "Rara sempat menyentuh jarinya. Dingin sekali.",
    "visual": "jari_sentuh, rara_dingin",
@@ -373,8 +373,8 @@
   },
   {
    "dtk": [
-    194.9,
-    201.1
+    192.9,
+    199.1
    ],
    "narasi": "Paginya, termosnya empat. Di dalam tutup yang keempat, ada dua permen jahe.",
    "visual": "barisan_np, tutup_isi",
@@ -382,8 +382,8 @@
   },
   {
    "dtk": [
-    201.5,
-    204.4
+    199.5,
+    202.4
    ],
    "narasi": "Satu buat Rara. Satu buat Nenek.",
    "visual": "r_permen, permen_nenek",
@@ -391,8 +391,8 @@
   },
   {
    "dtk": [
-    204.8,
-    209.1
+    202.8,
+    207.0
    ],
    "narasi": "Mimpi itu, Bu. Dia kebanyakan dengar cerita horor di radio.",
    "visual": "om_mimpi",
@@ -400,8 +400,8 @@
   },
   {
    "dtk": [
-    209.5,
-    212.4
+    207.4,
+    210.4
    ],
    "narasi": "Kalau mimpi, pita Rara di mana?",
    "visual": "r_pita",
@@ -409,8 +409,8 @@
   },
   {
    "dtk": [
-    212.9,
-    219.9
+    210.9,
+    217.9
    ],
    "narasi": "Om Bayu nggak menjawab. Musiknya dikeraskan lagi. Padahal belum ada tamu.",
    "visual": "om_diam, speaker_np, kursi_kosong",
@@ -418,8 +418,8 @@
   },
   {
    "dtk": [
-    220.8,
-    226.6
+    218.8,
+    224.7
    ],
    "narasi": "Sore itu, Nenek jalan kaki ke wartel. Yang ditelepon, anaknya Mbah Karsih.",
    "visual": "wartel, angka_telepon",
@@ -427,8 +427,8 @@
   },
   {
    "dtk": [
-    227.4,
-    230.8
+    225.5,
+    228.8
    ],
    "narasi": "Halo, Nur. Ibumu betah di situ?",
    "visual": "n_halo",
@@ -436,8 +436,8 @@
   },
   {
    "dtk": [
-    231.7,
-    234.4
+    229.7,
+    232.6
    ],
    "narasi": "Lama sekali Nenek nggak bersuara.",
    "visual": "n_sunyi, r_menengok",
@@ -445,8 +445,8 @@
   },
   {
    "dtk": [
-    235.2,
-    237.1
+    233.3,
+    235.2
    ],
    "narasi": "...Nggak pernah ke situ?",
    "visual": "n_nggak",
@@ -455,8 +455,8 @@
   },
   {
    "dtk": [
-    237.6,
-    242.1
+    235.7,
+    240.2
    ],
    "narasi": "Gagang teleponnya dipegang dua tangan. Tetap saja goyang.",
    "visual": "gagang",
@@ -464,8 +464,8 @@
   },
   {
    "dtk": [
-    242.6,
-    247.7
+    240.7,
+    245.8
    ],
    "narasi": "Berarti Mbah masih di belakang, Nek. Semalam Rara ngobrol sama Mbah.",
    "visual": "r_masih",
@@ -473,8 +473,8 @@
   },
   {
    "dtk": [
-    248.6,
-    256.5
+    246.7,
+    254.7
    ],
    "narasi": "Waktu mereka sampai di tenda, termosnya sudah lima. Yang ini nggak beruap. Isinya air putih, dingin.",
    "visual": "barisan_np, termos_dingin, tutup_isi",
@@ -482,8 +482,8 @@
   },
   {
    "dtk": [
-    256.9,
-    261.5
+    255.1,
+    259.6
    ],
    "narasi": "Di tutupnya ada tulisan, Nek. Cat kuku juga. \"Obat.\"",
    "visual": "r_obat, tutup_isi",
@@ -491,8 +491,8 @@
   },
   {
    "dtk": [
-    262.1,
-    270.1
+    260.2,
+    268.2
    ],
    "narasi": "Nenek langsung berpegangan ke tiang. Tiap malam, Mbah Karsih minum obat sesak. Pakai air putih, dari termos itu.",
    "visual": "nenek_tiang, mbah_obat",
@@ -500,8 +500,8 @@
   },
   {
    "dtk": [
-    270.6,
-    274.2
+    268.7,
+    272.4
    ],
    "narasi": "Bayu. Kamu lihat sendiri dia naik bus?",
    "visual": "n_bus",
@@ -509,8 +509,8 @@
   },
   {
    "dtk": [
-    274.7,
-    280.9
+    272.9,
+    279.2
    ],
    "narasi": "Om Bayu melihat ke kalender. Ke meja. Ke mana saja, asal bukan ke Nenek.",
    "visual": "om_lirik",
@@ -518,8 +518,8 @@
   },
   {
    "dtk": [
-    281.6,
-    285.0
+    280.0,
+    283.2
    ],
    "narasi": "Malam pertama itu... dia mengetuk.",
    "visual": "om_mengaku",
@@ -527,8 +527,8 @@
   },
   {
    "dtk": [
-    286.9,
-    291.9
+    285.1,
+    290.4
    ],
    "narasi": "Bayu. Pagarnya ketutup. Mbah mau beli obat.",
    "visual": "mbah_celah",
@@ -536,8 +536,8 @@
   },
   {
    "dtk": [
-    292.4,
-    302.9
+    290.9,
+    301.4
    ],
    "narasi": "Tendanya baru berdiri. Pengeras suaranya baru dicoba. Mbah Karsih di balik terpal, memeluk termosnya. Napasnya pendek-pendek.",
    "visual": "tenda_malam, speaker, mbah_peluk",
@@ -545,8 +545,8 @@
   },
   {
    "dtk": [
-    303.4,
-    306.8
+    301.9,
+    305.3
    ],
    "narasi": "Ini tehnya. Buat yang jaga malam.",
    "visual": "mbah_sodor",
@@ -554,8 +554,8 @@
   },
   {
    "dtk": [
-    307.3,
-    311.6
+    305.8,
+    310.2
    ],
    "narasi": "Termosnya diambil. Mejanya nggak digeser.",
    "visual": "ambil, meja_diam",
@@ -563,8 +563,8 @@
   },
   {
    "dtk": [
-    312.1,
-    314.5
+    310.7,
+    313.2
    ],
    "narasi": "Sabar ya, Mbah. Cuma sekali.",
    "visual": "om_celah",
@@ -572,8 +572,8 @@
   },
   {
    "dtk": [
-    315.0,
-    322.5
+    313.7,
+    321.4
    ],
    "narasi": "Terpalnya ditutup. Musiknya dikeraskan. Sesudah itu masih ada yang mengetuk. Mungkin lama.",
    "visual": "tutup_terpal, speaker, terpal_ketuk",
@@ -581,8 +581,8 @@
   },
   {
    "dtk": [
-    323.1,
-    327.2
+    322.0,
+    325.9
    ],
    "narasi": "Rara dengar, Om. Om bilang itu angin.",
    "visual": "r_dengar",
@@ -590,8 +590,8 @@
   },
   {
    "dtk": [
-    328.0,
-    337.5
+    326.7,
+    336.3
    ],
    "narasi": "Nenek menarik mejanya satu-satu. Pak Darmo ikut. Rara memegangi senter. Di balik tumpukan itu, pagarnya cuma setinggi dada.",
    "visual": "tarik_meja, rara_senter, pagar_kecil",
@@ -599,8 +599,8 @@
   },
   {
    "dtk": [
-    337.9,
-    341.1
+    336.7,
+    339.8
    ],
    "narasi": "Mbah! Ini Rara! Sudah dibuka!",
    "visual": "buka_pagar",
@@ -608,8 +608,8 @@
   },
   {
    "dtk": [
-    342.2,
-    349.2
+    340.9,
+    348.1
    ],
    "narasi": "Mbah Karsih duduk di kursi terasnya, menghadap pagar. Rapi, seperti menunggu dijemput.",
    "visual": "teras_mbah, teras_dekat",
@@ -617,8 +617,8 @@
   },
   {
    "dtk": [
-    350.0,
-    354.6
+    348.9,
+    353.4
    ],
    "narasi": "Nenek memegang tangannya. Lalu dia menutupi mata Rara.",
    "visual": "tangan_dua, tutup_mata",
@@ -626,8 +626,8 @@
   },
   {
    "dtk": [
-    355.4,
-    360.4
+    354.2,
+    359.6
    ],
    "narasi": "Bu... kalender sobeknya berhenti di malam pertama. Sudah lima hari.",
    "visual": "darmo_kal, kal_sobek",
@@ -636,8 +636,8 @@
   },
   {
    "dtk": [
-    360.9,
-    364.5
+    360.1,
+    363.6
    ],
    "narasi": "Bukan. Semalam Rara ngobrol sama Mbah.",
    "visual": "r_bukan",
@@ -645,8 +645,8 @@
   },
   {
    "dtk": [
-    365.2,
-    370.3
+    364.3,
+    369.5
    ],
    "narasi": "Di meja prasmanan ada lima termos. Yang di pangkuan Mbah, yang keenam.",
    "visual": "barisan_malam, pangkuan",
@@ -654,8 +654,8 @@
   },
   {
    "dtk": [
-    371.3,
-    374.4
+    370.5,
+    373.7
    ],
    "narasi": "Di gagangnya... terikat pita merah.",
    "visual": "pita_gagang",
@@ -664,8 +664,8 @@
   },
   {
    "dtk": [
-    376.1,
-    381.6
+    375.3,
+    380.9
    ],
    "narasi": "Maaf, Mbah. Kami dengar musiknya. Kami nggak dengar Mbah.",
    "visual": "n_maaf",
@@ -673,8 +673,8 @@
   },
   {
    "dtk": [
-    382.4,
-    388.4
+    381.7,
+    387.8
    ],
    "narasi": "Rara menuang teh ke tutup termos. Ditiup dulu. Lalu ditaruh di sampingnya.",
    "visual": "tuang, rara_tiup, taruh_teh",
@@ -682,8 +682,8 @@
   },
   {
    "dtk": [
-    389.0,
-    391.6
+    388.4,
+    391.1
    ],
    "narasi": "Sekarang gantian Mbah yang dibawain.",
    "visual": "r_gantian",
@@ -691,8 +691,8 @@
   },
   {
    "dtk": [
-    392.6,
-    395.9
+    392.1,
+    395.3
    ],
    "narasi": "Pestanya diundur, Bayu. Tujuh hari saja.",
    "visual": "n_undur",
@@ -700,8 +700,8 @@
   },
   {
    "dtk": [
-    396.3,
-    399.3
+    395.7,
+    398.7
    ],
    "narasi": "Undangan sudah disebar, Bu. Cuma sekali.",
    "visual": "om_sebar",
@@ -709,8 +709,8 @@
   },
   {
    "dtk": [
-    400.1,
-    405.5
+    399.5,
+    405.1
    ],
    "narasi": "Malam Jumat. Malam ketujuh. Musiknya tetap main.",
    "visual": "kalender, pesta",
@@ -718,8 +718,8 @@
   },
   {
    "dtk": [
-    406.1,
-    413.3
+    405.7,
+    412.9
    ],
    "narasi": "Tamu datang, makan, lalu pulang cepat. Jam dua belas, tinggal Om Bayu sendiri, merapikan kursi.",
    "visual": "tamu_pulang, om_kursi",
@@ -727,8 +727,8 @@
   },
   {
    "dtk": [
-    414.1,
-    422.9
+    413.7,
+    422.7
    ],
    "narasi": "Satu terpal turun. Dia kira angin. Lalu yang kiri. Lalu yang kanan. Lalu yang di depannya.",
    "visual": "terpal_turun",
@@ -736,8 +736,8 @@
   },
   {
    "dtk": [
-    423.5,
-    432.2
+    423.3,
+    431.9
    ],
    "narasi": "Pengeras suaranya menyala sendiri. Keras sekali. Om Bayu mendorong terpalnya. Rasanya seperti mendorong tumpukan meja.",
    "visual": "speaker_sendiri, om_dorong, dorong_dekat",
@@ -745,8 +745,8 @@
   },
   {
    "dtk": [
-    432.6,
-    436.0
+    432.3,
+    435.8
    ],
    "narasi": "Tolong! Buka! Pagarnya ketutup!",
    "visual": "om_teriak",
@@ -754,8 +754,8 @@
   },
   {
    "dtk": [
-    436.5,
-    442.6
+    436.2,
+    442.3
    ],
    "narasi": "Rumah Nenek cuma sepuluh langkah dari situ. Yang terdengar dari sana, cuma musik.",
    "visual": "luar_malam, rara_tidur",
@@ -763,8 +763,8 @@
   },
   {
    "dtk": [
-    443.1,
-    446.1
+    442.8,
+    445.9
    ],
    "narasi": "Napas saya. Tolong, napas saya!",
    "visual": "om_napas",
@@ -772,8 +772,8 @@
   },
   {
    "dtk": [
-    446.9,
-    452.8
+    446.6,
+    452.6
    ],
    "narasi": "Musiknya mengecil. Tiga ketukan, dari luar. Terpalnya terbuka sedikit.",
    "visual": "speaker_kecil, terpal_ketuk, celah_buka",
@@ -781,7 +781,7 @@
   },
   {
    "dtk": [
-    454.1,
+    453.9,
     457.2
    ],
    "narasi": "Sabar ya, Nak. Cuma sekali.",
@@ -791,7 +791,7 @@
   },
   {
    "dtk": [
-    458.1,
+    458.0,
     463.6
    ],
    "narasi": "Lalu terpalnya ditutup lagi. Pelan-pelan. Sopan sekali.",
@@ -810,7 +810,7 @@
   {
    "dtk": [
     476.0,
-    480.1
+    480.2
    ],
    "narasi": "Di pangkuannya, termos ketujuh. Tehnya masih panas.",
    "visual": "pangkuan_om",
@@ -818,7 +818,7 @@
   },
   {
    "dtk": [
-    480.7,
+    480.8,
     482.7
    ],
    "narasi": "Buat yang jaga malam, Om.",
@@ -828,7 +828,7 @@
   {
    "dtk": [
     484.2,
-    491.3
+    491.4
    ],
    "narasi": "Sekarang Rara tiga puluh satu tahun. Rumahnya di kota, di gang yang orangnya jarang saling sapa.",
    "visual": "rd_rumah, gang_kota",
@@ -836,8 +836,8 @@
   },
   {
    "dtk": [
-    492.1,
-    498.7
+    492.2,
+    498.9
    ],
    "narasi": "Subuh tadi, di depan pintunya ada termos hijau. Tutupnya penyok. Tehnya masih panas.",
    "visual": "buka_pintu, termos_kota, uap_kota",
@@ -845,8 +845,8 @@
   },
   {
    "dtk": [
-    499.4,
-    505.8
+    499.6,
+    506.0
    ],
    "narasi": "Di badannya ada nama, cat kuku merah. Bukan Karsih. Rara nggak kenal nama itu.",
    "visual": "nama_lain, rd_bingung",
@@ -854,8 +854,8 @@
   },
   {
    "dtk": [
-    506.7,
-    510.6
+    506.9,
+    510.8
    ],
    "narasi": "Di bawahnya, dua kata kecil. \"Rumah belakang.\"",
    "visual": "rumah_belakang",
@@ -864,8 +864,8 @@
   },
   {
    "dtk": [
-    511.3,
-    515.1
+    511.5,
+    515.5
    ],
    "narasi": "Rara lari ke belakang. Dia mengetuk. Tiga kali.",
    "visual": "rd_lari, ketuk_pagar",
@@ -873,8 +873,8 @@
   },
   {
    "dtk": [
-    517.0,
-    522.4
+    517.4,
+    522.8
    ],
    "narasi": "Di sini 101,3. Tetangga di belakang rumahmu... siapa namanya?",
    "visual": "pagar_diam",

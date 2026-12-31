@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Koran pagi datang terus, padahal sudah berhenti langganan",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Koran ini tanggalnya besok, dan ada foto Om-ku",
  "latar": "teras dan depan pagar rumah (fiktif) di Bandar Lampung, 1996",
  "pembuka": "kejadian",
  "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
@@ -14,7 +14,7 @@
    "Tidak memakai pantangan."
   ],
   "pantangan": "-",
-  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
   "judul": "Salah Sendiri",
   "tempat": "teras dan depan pagar rumah (fiktif)",
   "kota_label": "Bandar Lampung, 1996",
@@ -31,22 +31,123 @@
   "gema_dari": "tengah",
   "kebohongan": "salah sendiri|pakai mata",
   "kata_kembali": "Salah sendiri",
-  "menerkam": "Satu lagi",
-  "jawaban_satu_kata": [
-   "ayah",
-   "kakak",
-   "aku"
-  ],
-  "makhluk": "Pak Slamet hitam-putih, loper koran bertopi, tas koran di bahu; waktu menerkam wajahnya naik dari balik koran yang terbuka. Tanpa luka.",
+  "menerkam": "Koran, Non",
+  "makhluk": "Pak Slamet hitam-putih, loper koran bertopi, tas koran di bahu; waktu menerkam ia sudah berdiri di balik koran yang diturunkan Rara. Tanpa luka.",
   "pemicu_komentar": [
    "Olinya yang tumpah, orangnya yang disalahkan",
-   "Loper koran yang datang tiap subuh",
-   "Jatuh malah dimarahi",
-   "Rara yang menutup oli"
+   "Pasirnya disapu sendiri",
+   "Fotonya persis",
+   "Jatuh malah dimarahi"
   ],
-  "emosi": "penasaran, lalu kesal, lalu puas",
+  "emosi": "kaget, lalu kesal, lalu puas",
   "dikirim_ke": "orang yang selalu menyalahkan yang jatuh",
   "nomor": 25,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kerangka": "kejadian besok yang bisa dicegah",
+  "bingkai0": "Koran terbuka menghadap penonton memenuhi separuh layar, tanggal besok dan foto Om terlihat; mata Rara di atas koran; pucuk topi loper di baliknya",
+  "debat": "Itu ulah Pak Slamet, atau Om Yusuf jatuh karena ulahnya sendiri",
+  "kejadian_pertama": "Koran bertanggal besok memuat foto Om Yusuf."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.4
+   ],
+   "narasi": "Om, koran ini tanggalnya besok. Ada foto Om.",
+   "visual": "koran terbuka menghadap penonton, tanggalnya besok, ada foto hitam-putih kecil; wajah Rara mengintip dari atas koran; di balik koran ada topi loper yang tidak disebut",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.4,
+    9.3
+   ],
+   "narasi": "Di foto itu, Om Yusuf tergeletak di depan pagar.",
+   "visual": "dekat foto di koran: sandal, sapu, dan Om Yusuf tergeletak di depan pagar rumah; tanpa luka",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.3,
+    10.8
+   ],
+   "narasi": "Koran, Non.",
+   "visual": "koran diturunkan, Pak Slamet berdiri tepat di belakangnya, lalu wajahnya memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    10.8,
+    13.3
+   ],
+   "narasi": "Pak Slamet? Kakinya kenapa?",
+   "visual": "Rara memandang kaki Pak Slamet yang pincang",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    13.3,
+    16.3
+   ],
+   "narasi": "Jatuh, Non. Depan pagar licin.",
+   "visual": "Pak Slamet menunjuk genangan mengilap di depan pagar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    16.3,
+    19.7
+   ],
+   "narasi": "Salah sendiri, Pak. Jalan pakai mata.",
+   "visual": "dulu: Om Yusuf bersandar di motor, tidak menoleh, Pak Slamet duduk di tanah di antara koran yang berserakan",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    19.7,
+    24.6
+   ],
+   "narasi": "Licinnya karena oli motor Om Yusuf. Nggak pernah dibersihkan.",
+   "visual": "genangan oli di bawah motor, tetesnya jatuh lagi satu",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    24.6,
+    29.0
+   ],
+   "narasi": "Olinya sudah Rara tutup pasir, Pak. Pelan-pelan, ya.",
+   "visual": "Rara menuang pasir dari ember ke atas oli",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    29.0,
+    32.4
+   ],
+   "narasi": "Di koran itu, fotonya pelan-pelan hilang.",
+   "visual": "foto di koran memudar dari pinggir sampai tinggal kertas kosong",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    32.4,
+    37.8
+   ],
+   "narasi": "Siapa yang naruh pasir di sini? Kotor. Om sapu, ya.",
+   "visual": "Om Yusuf menyapu pasirnya, oli mengilap muncul lagi; di koran di tangan Rara, fotonya kembali",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    37.8,
+    41.2
+   ],
+   "narasi": "Salah sendiri, Nak. Jalan pakai mata.",
+   "visual": "susunan sama persis dengan foto di koran: sandal, sapu, Om Yusuf tergeletak di depan pagar; Pak Slamet membungkuk di atasnya dengan tas koran",
+   "pembicara": "kakek",
+   "twist": true
+  }
+ ]
 }

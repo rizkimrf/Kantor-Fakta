@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "putus",
- "versi": 2,
+ "versi": 3,
  "judul": "Tengah malam, bajuku dijahit ke kasur",
  "latar": "kamar Rara dan teras rumah (fiktif) di Kediri, 1997",
  "pembuka": "kejadian",
@@ -82,7 +82,7 @@
     11.8,
     15.3
    ],
-   "narasi": "Mbah Kung? Kok njahitnya pakai tangan?",
+   "narasi": "Mbah Kung yang njahit? Mesinnya mana?",
    "visual": "Rara mengenali Mbah Kung berkacamata di ujung benang",
    "pembicara": "tamu_anak"
   },
@@ -91,7 +91,7 @@
     15.3,
     19.8
    ],
-   "narasi": "Mesin Mbah nggak ada, Nduk. Dicari dari kemarin.",
+   "narasi": "Dibawa Om Joko, Nduk. Mbah cari dari kemarin.",
    "visual": "Mbah Kung meraba bekas empat kaki mesin di lantai",
    "pembicara": "kakek"
   },

@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Selimutku ditarik tiap malam, padahal aku tidur sendiri",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Di selimutku ada empat kaki",
  "latar": "kamar tidur rumah (fiktif), malam hujan petir di Jember, 1996",
  "pembuka": "kejadian",
  "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
@@ -14,7 +14,7 @@
    "Tidak memakai pantangan."
   ],
   "pantangan": "-",
-  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
   "judul": "Gitu Aja Kok Takut",
   "tempat": "kamar tidur rumah (fiktif), malam hujan petir",
   "kota_label": "Jember, 1996",
@@ -31,22 +31,123 @@
   "gema_dari": "tengah",
   "kebohongan": "gitu aja kok takut|jemurannya",
   "kata_kembali": "Gitu aja kok takut",
-  "menerkam": "Petir",
-  "jawaban_satu_kata": [
-   "petir",
-   "gelap",
-   "badut"
-  ],
+  "menerkam": "Petir, Nduk",
   "makhluk": "Mbah Uti hitam-putih, perempuan tua berkain batik, memeluk ujung selimut; waktu menerkam wajahnya terang sekejap oleh kilat. Tanpa luka, petir tidak mengenai siapa pun di gambar.",
   "pemicu_komentar": [
+   "Empat kaki di satu selimut",
    "Takutnya selalu ditertawakan",
-   "Nenek yang disuruh keluar saat hujan",
-   "Mas Danu ternyata penakut juga",
+   "Mas Danu harus angkat jemurannya sendiri",
    "Aku juga takut petir"
   ],
   "emosi": "takut, lalu kasihan, lalu puas",
   "dikirim_ke": "kakak yang suka menertawakan adiknya",
   "nomor": 26,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kerangka": "hitungan yang pindah kamar",
+  "bingkai0": "Dari ujung kasur, setinggi kaki: empat kaki keluar dari satu selimut, dua di antaranya pucat dan tua; Rara kecil di ujung sana",
+  "debat": "Mas Danu harus angkat jemurannya sendiri, atau Rara boleh menemani",
+  "kejadian_pertama": "Dari selimut Rara keluar empat kaki."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3.9
+   ],
+   "narasi": "Mas, di selimut Rara ada empat kaki.",
+   "visual": "dari ujung kasur: empat kaki keluar dari satu selimut, dua kaki anak dan dua kaki tua pucat; wajah Rara jauh di ujung sana",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    3.9,
+    8.3
+   ],
+   "narasi": "Yang dua dingin. Gemetar tiap kali ada kilat.",
+   "visual": "kilat; dua kaki pucat itu menekuk dan gemetar, dua kaki Rara diam",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.3,
+    9.8
+   ],
+   "narasi": "Petir, Nduk.",
+   "visual": "selimut terangkat, wajah Mbah Uti di dalam selimut terang sekejap, lalu memenuhi layar",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    9.8,
+    12.8
+   ],
+   "narasi": "Mbah Uti takut petir, ya?",
+   "visual": "Rara mengenali Mbah Uti yang menutup telinga",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    12.8,
+    16.7
+   ],
+   "narasi": "Dari kecil, Nduk. Tapi disuruh angkat jemuran.",
+   "visual": "Mbah Uti menunjuk jendela, keranjang cucian kosong di lantai",
+   "pembicara": "buyut"
+  },
+  {
+   "dtk": [
+    16.7,
+    21.1
+   ],
+   "narasi": "Gitu aja kok takut, Mbah. Angkat jemurannya sana.",
+   "visual": "dulu: Mas Danu di kursi dengan gim, menunjuk pintu belakang tanpa menoleh",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    21.1,
+    26.0
+   ],
+   "narasi": "Jemurannya masih di luar. Mbah Uti nggak masuk lagi.",
+   "visual": "jemuran masih tergantung di halaman gelap kena hujan; pintu belakang terbuka; tidak ada orang",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    26.0,
+    29.4
+   ],
+   "narasi": "Sini, Mbah. Selimutnya berdua sama Rara.",
+   "visual": "Rara membuka separuh selimutnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    29.4,
+    33.8
+   ],
+   "narasi": "Petirnya berhenti. Di selimut Rara, kakinya tinggal dua.",
+   "visual": "hening; dari ujung kasur: tinggal dua kaki Rara",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    33.8,
+    37.7
+   ],
+   "narasi": "Ra! Di selimut Mas ada empat kaki!",
+   "visual": "susunan bingkai pertama di kasur Mas Danu: empat kaki dari satu selimut",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    37.7,
+    42.1
+   ],
+   "narasi": "Gitu aja kok takut, Nak. Angkat jemurannya sana.",
+   "visual": "selimut Mas Danu terangkat, Mbah Uti menunjuk ke luar jendela; jemurannya masih di sana",
+   "pembicara": "buyut",
+   "twist": true
+  }
+ ]
 }

@@ -1,0 +1,51 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Meja di rumahku balik ke tempat lama, padahal baru digeser",
+ "latar": "ruang tengah rumah (fiktif) dengan tangga di Manado, 1997",
+ "pembuka": "kejadian",
+ "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "judul": "Nanti Juga Biasa",
+  "tempat": "ruang tengah rumah (fiktif) dengan tangga",
+  "kota_label": "Manado, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Om Frans": "",
+   "Ratih": "",
+   "Opa": ""
+  },
+  "gema": [
+   "Nanti juga biasa, Opa. Jalan aja terus.",
+   "Nanti juga biasa, Nak. Jalan aja terus."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "nanti juga biasa|jalan aja terus",
+  "kata_kembali": "Nanti juga biasa",
+  "menerkam": "Dindingnya mana",
+  "jawaban_satu_kata": [
+   "hafal",
+   "nggak"
+  ],
+  "makhluk": "Opa hitam-putih, lelaki tua berkacamata hitam dengan tongkat kayu; waktu menerkam telapaknya meraba ke arah layar seperti mencari dinding. Tanpa luka.",
+  "pemicu_komentar": [
+   "Perabot dipindah tanpa bilang ke yang tidak bisa melihat",
+   "Rara yang menghitung langkah",
+   "Kakekku juga hafal rumahnya",
+   "Pernah jalan gelap-gelapan ke kamar"
+  ],
+  "emosi": "penasaran, lalu sesak, lalu puas",
+  "dikirim_ke": "orang yang memindahkan barang tanpa bilang",
+  "nomor": 28,
+  "anak_aman": true
+ }
+}

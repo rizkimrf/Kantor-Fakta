@@ -1,0 +1,161 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Di kasur Om ada orang, padahal Om berdiri di sebelahku",
+ "latar": "kamar Om Rizal, teras, dan dapur rumah (fiktif) di Padang, 1995",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
+  "judul": "Terserah",
+  "tempat": "kamar Om Rizal, teras, dan dapur rumah (fiktif)",
+  "kota_label": "Padang, 1995",
+  "tokoh": {
+   "Rara": "",
+   "Om Rizal": "",
+   "Ratih": "",
+   "Angku": ""
+  },
+  "gema": [
+   "Terserah, Ngku. Di mana aja.",
+   "Di mana aja nyenyak, Nak."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "di mana aja",
+  "kata_kembali": "Terserah",
+  "menerkam": "Angku numpang",
+  "makhluk": "Angku hitam-putih, berpeci dan bersarung, memeluk bantal; waktu menerkam wajahnya keluar dari balik selimut. Tanpa luka.",
+  "pemicu_komentar": [
+   "Angku pantas mendapat kamarnya lagi",
+   "Om Rizal di mana sekarang",
+   "Sadar dari kata Nak",
+   "Rara yang membukakan pintu"
+  ],
+  "emosi": "penasaran, lalu kasihan, lalu merinding",
+  "dikirim_ke": "saudara yang mengambil kamar orang tuanya",
+  "nomor": 22,
+  "anak_aman": true,
+  "kerangka": "orang di rumah ini bukan orangnya",
+  "bingkai0": "Dari belakang Rara dan Om Rizal di ambang pintu: di kasur di depan mereka ada orang berselimut, cuma rambut putihnya yang terlihat",
+  "debat": "Angku boleh tinggal di kamarnya lagi, atau Om Rizal harus dikembalikan",
+  "kejadian_pertama": "Di kasur Om Rizal ada orang."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.0
+   ],
+   "narasi": "Om, kok di kasur Om ada orang?",
+   "visual": "Rara dan Om Rizal dari belakang di ambang pintu; di kasur ada bentuk orang di bawah selimut, rambut putihnya terlihat",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.0,
+    9.9
+   ],
+   "narasi": "Selimutnya naik turun, pelan. Padahal Om Rizal berdiri di sebelah Rara.",
+   "visual": "dekat selimut naik turun; Om Rizal membeku di sebelah Rara",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    9.9,
+    12.4
+   ],
+   "narasi": "Angku numpang tidur, Nak.",
+   "visual": "selimut turun, wajah Angku menoleh, lalu memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    12.4,
+    15.8
+   ],
+   "narasi": "Angku? Ini kan dulu kamar Angku.",
+   "visual": "Rara mengenali Angku; foto Angku di dinding kamar itu juga",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    15.8,
+    20.8
+   ],
+   "narasi": "Sekarang kamar Om Rizal, Nak. Angku tidur di mana?",
+   "visual": "Angku duduk di tepi kasur memeluk bantal, menunduk",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    20.8,
+    25.2
+   ],
+   "narasi": "Terserah, Ngku. Di mana aja. Ra, tutup pintunya.",
+   "visual": "Om Rizal merebahkan diri membelakangi Angku; tangannya melambai menyuruh pergi",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    25.2,
+    30.1
+   ],
+   "narasi": "Yang kosong cuma kursi di teras. Malam itu hujan.",
+   "visual": "kursi goyang di teras kena tempias; Angku berdiri di depannya dengan bantal",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    30.1,
+    34.1
+   ],
+   "narasi": "Masuk, Angku. Tidurnya di kamar Rara aja.",
+   "visual": "Rara membuka pintu depan, membawa selimutnya sendiri",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    34.1,
+    38.6
+   ],
+   "narasi": "Paginya, hujan berhenti. Om Rizal sudah bikin kopi.",
+   "visual": "pagi terang; Om Rizal memunggungi kamera di dapur, dua cangkir di meja",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    38.6,
+    41.0
+   ],
+   "narasi": "Om, semalam tidurnya nyenyak?",
+   "visual": "Rara tersenyum lega di meja dapur",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    41.0,
+    44.0
+   ],
+   "narasi": "Di mana aja nyenyak, Nak.",
+   "visual": "Om Rizal menoleh; senyumnya senyum Angku, matanya mengikuti penonton",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    44.0,
+    47.4
+   ],
+   "narasi": "Om kan biasanya manggil Rara, \"Ra\".",
+   "visual": "Rara mundur; di jendela belakangnya kursi goyang teras bergerak, Om Rizal hitam-putih duduk di situ memeluk bantal",
+   "pembicara": "tamu_anak",
+   "twist": true
+  }
+ ]
+}

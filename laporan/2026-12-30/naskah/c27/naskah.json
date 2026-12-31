@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Ayunan bayi goyang sendiri, padahal adikku tidur sama Ibu",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Ada yang nyanyi di ayunan adikku",
  "latar": "ruang tengah dan kamar rumah (fiktif) di Sukabumi, 1996",
  "pembuka": "kejadian",
  "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
@@ -14,7 +14,7 @@
    "Tidak memakai pantangan."
   ],
   "pantangan": "-",
-  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
   "judul": "Kan Ada Kamu",
   "tempat": "ruang tengah dan kamar rumah (fiktif)",
   "kota_label": "Sukabumi, 1996",
@@ -25,28 +25,131 @@
    "Nenek": ""
   },
   "gema": [
-   "Kan ada Ibu. Saya ngantuk, mau tidur.",
-   "Kan ada kamu. Ibu ngantuk, mau tidur."
+   "Ada yang nyanyi di ayunan Adik.",
+   "yang di dalam ayunan siapa?"
   ],
-  "gema_dari": "tengah",
-  "kebohongan": "kan ada|mau tidur",
-  "kata_kembali": "Kan ada kamu",
+  "gema_dari": "awal",
+  "kebohongan": "ayunan",
+  "kata_kembali": "ayunan",
   "menerkam": "Jangan berisik",
-  "jawaban_satu_kata": [
-   "ibu",
-   "nenek",
-   "aku"
-  ],
   "makhluk": "Nenek hitam-putih, berselendang gendongan kosong, mata lelah; waktu menerkam telunjuknya di bibir. Bayi hanya terlihat tidur nyenyak bersama Ibu.",
   "pemicu_komentar": [
-   "Nenek yang mengasuh cucunya tiap malam",
+   "Itu Nenek yang akhirnya tidur",
    "Bapak yang selalu ngantuk",
-   "Ibuku tidurnya paling malam",
-   "Rara yang menggantikan"
+   "Tangan Bapak tidak bisa lepas",
+   "Ibuku tidurnya paling malam"
   ],
-  "emosi": "penasaran, lalu sedih, lalu puas",
+  "emosi": "tegang, lalu sedih, lalu penasaran",
   "dikirim_ke": "bapak yang tidak pernah bangun malam",
   "nomor": 27,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "akhir": "terbuka",
+  "bingkai_akhir": "Kain ayunan melendut berat, ujung selendang Nenek terjulur dari dalam, ayunannya terus bergerak bersama tangan Bapak",
+  "kerangka": "yang di dalamnya siapa",
+  "bingkai0": "Rara di depan, telunjuk di bibir, menghadap penonton; ayunan kain bergoyang sendiri di ruang gelap di belakangnya, empat jari pucat di talinya",
+  "debat": "Yang di ayunan itu Nenek yang akhirnya tidur, atau bukan Nenek",
+  "kejadian_pertama": "Ada yang bernyanyi di ayunan Adik."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.4
+   ],
+   "narasi": "Jangan berisik. Ada yang nyanyi di ayunan Adik.",
+   "visual": "ruang tengah gelap; Rara di depan menempelkan telunjuk ke bibir menghadap penonton; di belakangnya ayunan kain bergoyang sendiri",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.4,
+    8.8
+   ],
+   "narasi": "Suaranya serak, pelan. Padahal Adik tidur sama Ibu.",
+   "visual": "di kamar sebelah: Ibu dan Adik tidur nyenyak; bayangan ayunan lewat di dinding mereka",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.8,
+    10.3
+   ],
+   "narasi": "Jangan berisik.",
+   "visual": "tangan pucat memegang tali ayunan, lalu wajah Nenek memenuhi layar dengan telunjuk di bibir",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    10.3,
+    13.7
+   ],
+   "narasi": "Nenek belum tidur, ya? Matanya merah.",
+   "visual": "Rara mengenali Nenek yang matanya lelah",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    13.7,
+    16.7
+   ],
+   "narasi": "Nggak ada yang gantian, Nak.",
+   "visual": "Nenek berselendang gendongan kosong, tangannya tidak berhenti mengayun",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    16.7,
+    20.6
+   ],
+   "narasi": "Kan ada Ibu. Saya ngantuk, mau tidur.",
+   "visual": "dulu: Bapak menarik selimut membelakangi pintu; Nenek berdiri di ambang pintu dengan bayi di gendongan",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    20.6,
+    25.5
+   ],
+   "narasi": "Tiap malam jawabannya sama. Tiap malam Nenek yang bangun.",
+   "visual": "jam dinding, Nenek mengayun, jam lagi, Nenek masih mengayun",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    25.5,
+    29.9
+   ],
+   "narasi": "Malam ini Rara yang goyang. Nenek tidur, ya.",
+   "visual": "Rara mengambil tali ayunan dari tangan Nenek",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    29.9,
+    33.8
+   ],
+   "narasi": "Nyanyiannya berhenti. Nenek sudah nggak di situ.",
+   "visual": "ayunan pelan-pelan diam; di lantai tinggal sandal Nenek",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    33.8,
+    38.2
+   ],
+   "narasi": "Ra, tangan Bapak nggak bisa lepas dari ayunan!",
+   "visual": "Bapak berdiri di sebelah ayunan, tangannya mengayun sendiri, ia menarik-narik",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    38.2,
+    41.6
+   ],
+   "narasi": "Pak, yang di dalam ayunan siapa?",
+   "visual": "dekat ayunan: kainnya melendut berat, ujung selendang Nenek terjulur dari dalam; Rara berjinjit mengintip",
+   "pembicara": "tamu_anak",
+   "twist": true
+  }
+ ]
 }

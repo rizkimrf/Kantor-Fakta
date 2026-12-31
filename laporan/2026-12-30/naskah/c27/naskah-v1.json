@@ -1,0 +1,52 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Ayunan bayi goyang sendiri, padahal adikku tidur sama Ibu",
+ "latar": "ruang tengah dan kamar rumah (fiktif) di Sukabumi, 1996",
+ "pembuka": "kejadian",
+ "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "judul": "Kan Ada Kamu",
+  "tempat": "ruang tengah dan kamar rumah (fiktif)",
+  "kota_label": "Sukabumi, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Bapak": "",
+   "Ratih": "",
+   "Nenek": ""
+  },
+  "gema": [
+   "Kan ada Ibu. Saya ngantuk, mau tidur.",
+   "Kan ada kamu. Ibu ngantuk, mau tidur."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "kan ada|mau tidur",
+  "kata_kembali": "Kan ada kamu",
+  "menerkam": "Jangan berisik",
+  "jawaban_satu_kata": [
+   "ibu",
+   "nenek",
+   "aku"
+  ],
+  "makhluk": "Nenek hitam-putih, berselendang gendongan kosong, mata lelah; waktu menerkam telunjuknya di bibir. Bayi hanya terlihat tidur nyenyak bersama Ibu.",
+  "pemicu_komentar": [
+   "Nenek yang mengasuh cucunya tiap malam",
+   "Bapak yang selalu ngantuk",
+   "Ibuku tidurnya paling malam",
+   "Rara yang menggantikan"
+  ],
+  "emosi": "penasaran, lalu sedih, lalu puas",
+  "dikirim_ke": "bapak yang tidak pernah bangun malam",
+  "nomor": 27,
+  "anak_aman": true
+ }
+}

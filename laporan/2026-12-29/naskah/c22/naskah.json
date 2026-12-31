@@ -1,7 +1,7 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "putus",
- "versi": 2,
+ "versi": 3,
  "judul": "Di kasur Om ada orang, padahal Om berdiri di sebelahku",
  "latar": "kamar Om Rizal, teras, dan dapur rumah (fiktif) di Padang, 1995",
  "pembuka": "kejadian",
@@ -53,7 +53,7 @@
     0,
     4.0
    ],
-   "narasi": "Om, kok di kasur Om ada orang?",
+   "narasi": "Om, di kasur Om ada yang tidur.",
    "visual": "Rara dan Om Rizal dari belakang di ambang pintu; di kasur ada bentuk orang di bawah selimut, rambut putihnya terlihat",
    "pembicara": "tamu_anak"
   },
@@ -80,7 +80,7 @@
     12.4,
     15.8
    ],
-   "narasi": "Angku? Ini kan dulu kamar Angku.",
+   "narasi": "Tidur aja, Angku. Ini kan memang kamar Angku.",
    "visual": "Rara mengenali Angku; foto Angku di dinding kamar itu juga",
    "pembicara": "tamu_anak"
   },

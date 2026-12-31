@@ -1,8 +1,8 @@
 {
  "format_resep": "satu-kasus",
- "bentuk": "pendek",
- "versi": 1,
- "judul": "Meja di rumahku balik ke tempat lama, padahal baru digeser",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Lampunya nyala, tapi aku nggak lihat apa-apa",
  "latar": "ruang tengah rumah (fiktif) dengan tangga di Manado, 1997",
  "pembuka": "kejadian",
  "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
@@ -14,7 +14,7 @@
    "Tidak memakai pantangan."
   ],
   "pantangan": "-",
-  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
   "judul": "Nanti Juga Biasa",
   "tempat": "ruang tengah rumah (fiktif) dengan tangga",
   "kota_label": "Manado, 1997",
@@ -32,20 +32,122 @@
   "kebohongan": "nanti juga biasa|jalan aja terus",
   "kata_kembali": "Nanti juga biasa",
   "menerkam": "Dindingnya mana",
-  "jawaban_satu_kata": [
-   "hafal",
-   "nggak"
-  ],
   "makhluk": "Opa hitam-putih, lelaki tua berkacamata hitam dengan tongkat kayu; waktu menerkam telapaknya meraba ke arah layar seperti mencari dinding. Tanpa luka.",
   "pemicu_komentar": [
+   "Opa berdiri di depannya dari detik pertama",
    "Perabot dipindah tanpa bilang ke yang tidak bisa melihat",
-   "Rara yang menghitung langkah",
-   "Kakekku juga hafal rumahnya",
-   "Pernah jalan gelap-gelapan ke kamar"
+   "Om Frans pantas merasakannya",
+   "Kakekku juga hafal rumahnya"
   ],
-  "emosi": "penasaran, lalu sesak, lalu puas",
+  "emosi": "tegang, lalu sesak, lalu puas",
   "dikirim_ke": "orang yang memindahkan barang tanpa bilang",
   "nomor": 28,
-  "anak_aman": true
- }
+  "anak_aman": true,
+  "kerangka": "menular ke Rara",
+  "bingkai0": "Ruang terang; Rara menghadap penonton dengan tangan terulur dan mata pucat; Opa berdiri tepat di depannya, cuma penonton yang melihat",
+  "debat": "Rara harus menuntun Om Frans, atau biar ia menghitung langkahnya sendiri",
+  "kejadian_pertama": "Lampu menyala, tapi Rara tidak bisa melihat."
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.4
+   ],
+   "narasi": "Om, lampunya nyala, tapi Rara nggak lihat apa-apa.",
+   "visual": "ruang tengah terang; Rara berdiri dengan tangan terulur ke depan, matanya terbuka lebar tapi pucat; tepat di depan tangannya Opa berdiri, dan cuma penonton yang melihatnya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.4,
+    8.8
+   ],
+   "narasi": "Rara meraba meja. Mejanya nggak ada di tempatnya.",
+   "visual": "tangan Rara meraba udara di tempat meja; empat bekas kaki meja di lantai",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.8,
+    10.3
+   ],
+   "narasi": "Dindingnya mana?",
+   "visual": "ujung tongkat menyentuh kaki Rara, lalu wajah Opa berkacamata hitam memenuhi layar, telapaknya meraba ke arah penonton",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    10.3,
+    13.7
+   ],
+   "narasi": "Itu suara Opa. Opa nyari apa?",
+   "visual": "Rara menoleh ke arah suara, bukan ke arah Opa",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    13.7,
+    18.6
+   ],
+   "narasi": "Kamar, Nak. Barangnya pindah semua, Opa nggak dikasih tahu.",
+   "visual": "Opa meraba punggung sofa yang belum pernah ia sentuh",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    18.6,
+    22.5
+   ],
+   "narasi": "Nanti juga biasa, Opa. Jalan aja terus.",
+   "visual": "dulu: Om Frans duduk di sofa baru, kakinya di meja, tidak menoleh",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    22.5,
+    25.9
+   ],
+   "narasi": "Sofanya baru. Tiap malam Opa menabraknya.",
+   "visual": "sofa baru masih berplastik; tongkat Opa mengenainya, berhenti",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    25.9,
+    30.3
+   ],
+   "narasi": "Pegang tangan Rara, Opa. Sepuluh langkah lagi kamar.",
+   "visual": "dua tangan bergandengan, tongkat dan kaki kecil melangkah bersama",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    30.3,
+    34.2
+   ],
+   "narasi": "Di langkah kesepuluh, Rara bisa lihat lagi.",
+   "visual": "pintu kamar terbuka, mata Rara jernih lagi, tangannya sudah kosong",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    34.2,
+    37.6
+   ],
+   "narasi": "Ra! Lampunya kenapa? Pintunya di mana?",
+   "visual": "ruang yang sama, terang benderang; Om Frans berdiri di tengahnya, matanya pucat, tangannya meraba; Rara duduk di sofa memandanginya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    37.6,
+    41.5
+   ],
+   "narasi": "Nanti juga biasa, Nak. Jalan aja terus.",
+   "visual": "susunan bingkai pertama: tangan Om Frans terulur, dan Opa berdiri tepat di depannya, tersenyum",
+   "pembicara": "kakek",
+   "twist": true
+  }
+ ]
 }

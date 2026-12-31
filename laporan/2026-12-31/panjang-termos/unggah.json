@@ -28,7 +28,8 @@
    "cerita seram",
    "horor indonesia"
   ],
-  "komentar_tersemat": "Ada termos hijau di meja siaran. Dodi bilang bukan dia yang bawa. Tehnya masih panas. — Ratih, 101,3"
+  "komentar_tersemat": "Malam ketujuh, di 6:43, tamu yang diundang Om Bayu empat orang. Yang berdiri di meja itu lima. — Ratih, 101,3",
+  "layar_akhir": "9 detik terakhir, pintu di tengah jangan tertutup: video Tujuh Piring di tembok kiri, tombol langganan di tembok kanan."
  },
  "tiktok": {
   "caption": "Termos hijau itu cuma ada satu di kampung. Pagi ini ada dua, dan dapurnya masih dikunci. Cerita lengkapnya di YouTube Radio Kentongan.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #hajatan"
@@ -44,6 +45,18 @@
   "story": "Termos hijau di meja hajatan. Pagi ini dua.",
   "stiker_pilihan": "Dapurnya dikunci · Ada yang bawa",
   "balasan_siap": [
+   {
+    "bila": "sadar ada bayangan di belakang Om Bayu (0:57)",
+    "balas": "Dari malam pertama dia sudah di situ. — Ratih"
+   },
+   {
+    "bila": "sadar ada tiga ketukan waktu musiknya dicoba (1:05)",
+    "balas": "Om Bayu juga nggak dengar. — Ratih"
+   },
+   {
+    "bila": "sadar siapa yang ikut berdiri di pesta (6:43)",
+    "balas": "Kalau ada hajatan, dia memang selalu datang paling dulu. — Ratih"
+   },
    {
     "bila": "bertanya siapa yang ngobrol dengan Rara malam keempat",
     "balas": "Pitanya memang sampai ke dia. — Ratih"

@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "putus",
+ "versi": 2,
+ "judul": "Tengah malam, bajuku dijahit ke kasur",
+ "latar": "kamar Rara dan teras rumah (fiktif) di Kediri, 1997",
+ "pembuka": "kejadian",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
+  "judul": "Jangan Cengeng",
+  "tempat": "kamar Rara dan teras rumah (fiktif)",
+  "kota_label": "Kediri, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Om Joko": "",
+   "Ratih": "",
+   "Mbah Kung": ""
+  },
+  "gema": [
+   "Baju Rara dijahit ke kasur.",
+   "jaket Om dijahit ke motor sama siapa?"
+  ],
+  "gema_dari": "awal",
+  "kebohongan": "dijahit ke",
+  "kata_kembali": "Jangan cengeng",
+  "menerkam": "Belum selesai",
+  "makhluk": "Mbah Kung hitam-putih, berkacamata, meteran di leher, benang di tangan; waktu menerkam wajahnya muncul dari kolong meja jahit. Tanpa luka; jarum hanya mengenai kain.",
+  "pemicu_komentar": [
+   "Mbah Kung yang menjahit",
+   "Rara yang menjahit",
+   "Kotak jarumnya ada di siapa",
+   "Barang kesayangan pernah dijual"
+  ],
+  "emosi": "tegang, lalu kasihan, lalu curiga",
+  "dikirim_ke": "saudara yang pernah menjual barang orang tuanya",
+  "nomor": 23,
+  "anak_aman": true,
+  "kerangka": "menular ke Rara",
+  "bingkai0": "Dari atas: Rara berbaring, satu lengan bajunya dijahit rapi ke seprai dengan benang merah, jarum masih berdiri di kain; tidak ada wajah hantu, cuma tangan pucat di ujung benang",
+  "debat": "Mbah Kung yang menjahit jaketnya, atau Rara",
+  "kejadian_pertama": "Tengah malam, lengan baju Rara dijahit ke kasur.",
+  "akhir": "terbuka",
+  "bingkai_akhir": "Jaket Om Joko dijahit ke jok motor dengan benang merah; kotak jarum terlihat di saku Rara dan ujung benang merah di jarinya, sementara gorden di belakang bergerak sendiri"
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    4.5
+   ],
+   "narasi": "Om, jangan ditarik. Baju Rara dijahit ke kasur.",
+   "visual": "dari atas: Rara berbaring, lengan bajunya dijahit rapi ke seprai, jarum berdiri di jahitan terakhir; tangan Om Joko mau menarik",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    4.5,
+    10.4
+   ],
+   "narasi": "Jarumnya jalan sendiri. Satu tusuk. Satu tusuk lagi. Sudah sampai siku.",
+   "visual": "dekat jarum naik turun di kain, hanya di kain; benang merah memanjang",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    10.4,
+    11.8
+   ],
+   "narasi": "Belum selesai.",
+   "visual": "Mbah Kung di kolong meja jahit kosong, lalu wajahnya memenuhi layar",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    11.8,
+    15.3
+   ],
+   "narasi": "Mbah Kung? Kok njahitnya pakai tangan?",
+   "visual": "Rara mengenali Mbah Kung berkacamata di ujung benang",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    15.3,
+    19.8
+   ],
+   "narasi": "Mesin Mbah nggak ada, Nduk. Dicari dari kemarin.",
+   "visual": "Mbah Kung meraba bekas empat kaki mesin di lantai",
+   "pembicara": "kakek"
+  },
+  {
+   "dtk": [
+    19.8,
+    23.2
+   ],
+   "narasi": "Jangan cengeng, Pak. Cuma mesin tua.",
+   "visual": "dulu: Om Joko menghitung uang, mesin jahit diangkut di belakangnya, Mbah Kung memegang rodanya",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    23.2,
+    27.1
+   ],
+   "narasi": "Di teras, motor Om Joko masih baru.",
+   "visual": "motor mengilap di teras, plastik joknya belum dilepas",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    27.1,
+    31.6
+   ],
+   "narasi": "Mbah, ini kotak jarum Rara. Buat Mbah aja.",
+   "visual": "telapak Rara terbuka menyerahkan kotak jarum; telapak Mbah Kung menerima",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    31.6,
+    36.0
+   ],
+   "narasi": "Paginya, jahitannya lepas semua. Baju Rara rapi lagi.",
+   "visual": "pagi terang; baju Rara utuh, seprai bersih",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    36.0,
+    39.0
+   ],
+   "narasi": "Tuh, kan. Nggak ada siapa-siapa.",
+   "visual": "Om Joko berjaket duduk di motornya, tertawa kecil",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    39.0,
+    43.5
+   ],
+   "narasi": "Terus, jaket Om dijahit ke motor sama siapa?",
+   "visual": "jaket Om Joko dijahit rapi ke jok dengan benang merah; kotak jarum ada di saku Rara, ujung benang merah di jarinya; di jendela, kain bergerak",
+   "pembicara": "tamu_anak",
+   "twist": true
+  }
+ ]
+}

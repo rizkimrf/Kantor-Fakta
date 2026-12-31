@@ -1,0 +1,52 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "pendek",
+ "versi": 1,
+ "judul": "Selimutku ditarik tiap malam, padahal aku tidur sendiri",
+ "latar": "kamar tidur rumah (fiktif), malam hujan petir di Jember, 1996",
+ "pembuka": "kejadian",
+ "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 30 Des.",
+  "judul": "Gitu Aja Kok Takut",
+  "tempat": "kamar tidur rumah (fiktif), malam hujan petir",
+  "kota_label": "Jember, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Mas Danu": "",
+   "Ratih": "",
+   "Mbah Uti": ""
+  },
+  "gema": [
+   "Gitu aja kok takut, Mbah. Angkat jemurannya sana.",
+   "Gitu aja kok takut, Nak. Angkat jemurannya sana."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "gitu aja kok takut|jemurannya",
+  "kata_kembali": "Gitu aja kok takut",
+  "menerkam": "Petir",
+  "jawaban_satu_kata": [
+   "petir",
+   "gelap",
+   "badut"
+  ],
+  "makhluk": "Mbah Uti hitam-putih, perempuan tua berkain batik, memeluk ujung selimut; waktu menerkam wajahnya terang sekejap oleh kilat. Tanpa luka, petir tidak mengenai siapa pun di gambar.",
+  "pemicu_komentar": [
+   "Takutnya selalu ditertawakan",
+   "Nenek yang disuruh keluar saat hujan",
+   "Mas Danu ternyata penakut juga",
+   "Aku juga takut petir"
+  ],
+  "emosi": "takut, lalu kasihan, lalu puas",
+  "dikirim_ke": "kakak yang suka menertawakan adiknya",
+  "nomor": 26,
+  "anak_aman": true
+ }
+}
