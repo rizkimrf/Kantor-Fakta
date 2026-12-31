@@ -1,8 +1,8 @@
 > **EVALUASI MENYELURUH 1 Jan 00.24 (chat Bos).** Baca `laporan/2027-01-01/evaluasi.md`. Berlaku untuk sesi 09.47 dan 18.17.
 > 1. **Gambar pertama** wajib memuat orang hidup + hantunya, susunan baru (`kentongan-inti` §PUTUS butir 14, gerbang baru di `pra_konten.py`, alat `alat/pembuka.py`).
-> 2. **Cerita 17 sudah tayang** (31 Des 18.57, semua platform). **Cerita 18 belum tayang:** pembukanya mau diganti dulu, dikerjakan Ken di chat sesudah Bos menjawab. Sesi 09.47 jangan menyentuhnya.
+> 2. **Cerita 17 sudah tayang** (31 Des 18.57, YouTube, Instagram, TikTok). **Cerita 18 belum tayang:** pembukanya mau diganti dulu, dikerjakan Ken di chat sesudah Bos menjawab. Sesi 09.47 jangan menyentuhnya.
 > 3. **Sesi 09.47, 1 Jan:** tulis 2 naskah baru jenis "rahasia keluarga terbongkar" (Cerita 29 dan 30, bentuk "putus", tanpa perkenalan). Jangan direkam. Belum ada izin rekam untuk Cerita 21-28.
-> 4. **Sesi 18.17:** YouTube dan Instagram dinilai hari ke-3, TikTok hari ke-7. Catat Cerita 19 dan 20 tiap hari sampai 8 Jan (ujian gambar pertama: >= 8.000 di luar YouTube).
+> 4. **Sesi 18.17:** YouTube dan Instagram dinilai hari ke-3, TikTok hari ke-7. Catat Cerita 19 dan 20 tiap hari sampai 8 Jan (ujian gambar pertama: >= 8.000 di luar YouTube, tanpa iklan). **Lonjakan TikTok Cerita 6 dan 12 sejak 30 Des bercirikan iklan** (suka 5 per 1.000, dulu 37; pengikut +532 dalam 3 hari): jangan dipakai sebagai bukti sampai Bos memastikan.
 
 > **CEK ULANG 31 Des malam (chat Bos 18.54: "cek semua aspek ... sebelum render produksi").** Berlaku untuk sesi 09.47 dan 18.17.
 > 1. **Paket lama tidak dipakai lagi** ("Cerita 19 sampai 20.zip" 30 Des dan "Tujuh Termos Hajatan.zip" 06.12). Paket baru dikirim ke Bos di chat 21.33 dan 21.41, lulus Dimas, dicoba di tiruan laptop. Sidik: Cerita 19 e288b9d0d70f, Cerita 20 65c28604ce15, Tujuh Termos 232e9da796ab. Jangan mengubah adegan, linimasa, atau suaranya.
