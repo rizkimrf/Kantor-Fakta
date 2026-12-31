@@ -74,3 +74,4 @@ Data: Supermetrics YT2 (analitik s.d. ±26 Des), halaman publik YouTube 28 Des, 
 **Pembacaan 30 Des 2026, 18.17 (Rudi):**
 - **E12 DITUTUP, GAGAL: 0 dari 4 lulus.** C8 43,2/58,9 · C9 40,5/47,3 · C11 57,8/68,6 · C12 59,5/73,0 (tetap menonton/rata-rata ditonton, %). Median ditonton 63,7% lawan 47,7% bentuk lama; tetap menonton 50,5% lawan 54,6%. Dilanjutkan bentuk "putus" (E15).
 - **E13 melemah:** YouTube C11 (luar rumah) 68,6% > C8 (dalam rumah) 58,9%. Tetap hipotesis.
+- **Bentuk pendek, tambahan 31 Des:** C13 58,2/65,8 · C14 56,1/60,3 (tetap menonton/rata-rata ditonton, %). Tidak lulus, jadi 0 dari 6. Median 57,2/63,1 lawan bentuk lama 54,6/47,7. Titik pergi baru di 2 cerita: ringkasan "malam kedua" (C9, C14, -3,3 dan -3,7 poin); sudah dilarang di bentuk "putus" (E15).

@@ -1,11 +1,11 @@
 # Peta retensi — Bisikan di telepon memanggil nama penyiar, terakhir namaku
-YouTube `BnR4p_lMHFE` · durasi 1:27 · penonton organik · data s.d. 2026-12-27 (dibuat `scripts/peta_retensi.py`)
+YouTube `BnR4p_lMHFE` · durasi 1:27 · penonton organik · data s.d. 2026-12-31 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
 |---|---|
 | detik 3 | 112% |
-| detik 10 | 74% |
+| detik 10 | 73% |
 | detik 30 | 40% |
 | tengah video | 36% |
 | akhir | 16% |

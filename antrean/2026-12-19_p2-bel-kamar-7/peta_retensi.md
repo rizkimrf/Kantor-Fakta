@@ -1,5 +1,5 @@
 # Peta retensi — Jangan datangi bel kamar 7 lewat tengah malam di Purworejo
-YouTube `nEohc8DEFVg` · durasi 1:10 · penonton organik · data s.d. 2026-12-27 (dibuat `scripts/peta_retensi.py`)
+YouTube `nEohc8DEFVg` · durasi 1:10 · penonton organik · data s.d. 2026-12-31 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

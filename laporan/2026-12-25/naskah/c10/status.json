@@ -1,28 +1,47 @@
 {
- "playlist": "satu-kasus",
- "tahap": "tayang",
- "masalah": null,
- "riwayat": [
-  "Ditandai Bos \"Siap upload\" di tab Kalender (dicatat sesi 18.17, 27 Des).",
-  "30 Des sesi 18.17: sudah tayang di YouTube, Instagram, TikTok (dicatat dari data platform)."
- ],
- "terbit": {
-  "youtube": {
-   "id": "ag6zfPLWzfM",
-   "url": "https://youtube.com/shorts/ag6zfPLWzfM",
-   "waktu": "2026-12-30T09:43:39Z",
-   "catatan": "unggah manual"
+  "playlist": "satu-kasus",
+  "tahap": "tayang",
+  "masalah": null,
+  "riwayat": [
+    "Ditandai Bos \"Siap upload\" di tab Kalender (dicatat sesi 18.17, 27 Des).",
+    "30 Des sesi 18.17: sudah tayang di YouTube, Instagram, TikTok (dicatat dari data platform)."
+  ],
+  "terbit": {
+    "youtube": {
+      "id": "ag6zfPLWzfM",
+      "url": "https://youtube.com/shorts/ag6zfPLWzfM",
+      "waktu": "2026-12-30T09:43:39Z",
+      "catatan": "unggah manual"
+    },
+    "instagram": {
+      "url": "https://www.instagram.com/reel/DhkXHrMoKkA/",
+      "waktu": "2026-12-30T09:50:04Z",
+      "catatan": "unggah manual"
+    },
+    "tiktok": {
+      "video_id": "7725032948273106194",
+      "url": "https://www.tiktok.com/@radiokentongan/video/7725032948273106194",
+      "waktu": "2026-12-30T09:53:24Z",
+      "catatan": "unggah manual"
+    }
   },
-  "instagram": {
-   "url": "https://www.instagram.com/reel/DhkXHrMoKkA/",
-   "waktu": "2026-12-30T09:50:04Z",
-   "catatan": "unggah manual"
-  },
-  "tiktok": {
-   "video_id": "7725032948273106194",
-   "url": "https://www.tiktok.com/@radiokentongan/video/7725032948273106194",
-   "waktu": "2026-12-30T09:53:24Z",
-   "catatan": "unggah manual"
+  "performa": {
+    "youtube": {
+      "diambil_utc": "2026-12-31T10:22+00:00",
+      "video_id": "ag6zfPLWzfM",
+      "umur_jam": 24.7,
+      "views": 7209,
+      "likes": 74,
+      "komentar": 0
+    },
+    "tiktok": {
+      "diambil_utc": "2026-12-31T10:22+00:00",
+      "platform_id": "7725032948273106194",
+      "umur_jam": 24.5,
+      "views": 206,
+      "likes": 7,
+      "komentar": 2,
+      "share": 1
+    }
   }
- }
 }
