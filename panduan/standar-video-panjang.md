@@ -46,7 +46,8 @@ Bos: "tidak perlu pengenalan macam macam, saya ingin ini video long menjadi foku
 2. **Set harus berisi:** tempat yang dipakai lebih dari 3 bidikan punya minimal 4 benda khasnya (tenda: bendera kertas, kursi bertumpuk, pengeras suara, piring dan tudung saji). Latar polos hanya untuk bidikan menakutkan.
 3. **Tiap ±60–90 detik ada satu kejadian yang terlihat atau terdengar tanpa diucapkan** (bayangan di belakang orang yang membual, tiga ketukan di bawah musik, tamu yang tidak diundang). 3–4 per video, masing-masing dengan balasan siap, satu dipakai di komentar tersemat bersama menitnya.
 4. **Bingkai terakhir bergerak:** jawaban datang dari dalam (ketukan balasan, pintu terbuka secelah), bukan gambar diam. 9 detik terakhir punya ruang kosong kiri-kanan untuk layar akhir.
-5. Orang yang ketakutan tidak berkedip di tengah kalimat; tangan dan lampu tidak menempel di kepala orang. Dilihat dari lembar awal, tengah, dan akhir tiap bidikan.
+5. **Benda yang sudah dipasang tetap ada** di semua bidikan sesudahnya (kalender di tiang), dan tidak ada benda yang muncul mendadak di tempat orang berdiri satu bidikan sebelumnya.
+6. Orang yang ketakutan tidak berkedip di tengah kalimat; tangan dan lampu tidak menempel di kepala orang. Dilihat dari lembar awal, tengah, dan akhir tiap bidikan.
 
 ## 1. Bentuk & durasi
 - **±9 menit untuk permulaan (§0A nomor 5)**, satu cerita utuh yang BERBEDA dari Shorts (Bos 14 Des). ≥ 8 menit supaya iklan tengah bisa dipasang.

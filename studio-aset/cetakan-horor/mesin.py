@@ -66,6 +66,10 @@ def tepi_bunyi():
             if H_: kw[i][1], kw[i + 1][0] = (j0 + H_[-1][0]) / SR - b["src0"], (j0 + H_[-1][1]) / SR - b["src0"]
         b["kw"] = [tuple(q) for q in kw]
         if k: q = baris[k - 1]; q["cut1"] = min(max(q["cut1"], h0 + .02) if h0 - q["cut1"] < .25 else q["cut1"], max(h0, h1 - .012))   # ekor kalimat sebelumnya utuh, tidak pernah melewati awal kalimat ini
+    for b in baris:                                                                    # uji Dimas: bunyi sesudah hening >= 0,14 dtk di ekor = isak/gagap tokoh berikutnya atau kalimat yang dibuang
+        r = np.percentile(e[int(b["src0"] * SR):int(b["src1"] * SR)], 90); j0, j1 = int((b["src1"] - .34) * SR), min(len(e), int(b["cut1"] * SR)); d = np.flatnonzero(np.diff(np.concatenate([[0], (e[j0:j1] < r * 10 ** (-36 / 20)).astype(np.int8), [0]])))
+        H_ = [(x, y) for x, y in zip(d[::2], d[1::2]) if y - x >= .14 * SR and j0 + y < j1 - .012 * SR and e[j0 + y:j1].max() > r * 10 ** (-22 / 20)]
+        if H_: b["diam"] = b["cut1"] - (j0 + H_[0][0]) / SR - .05
     print(f"awal kalimat dari bunyinya: {sum(g > .085 for g in geser)} dari {len(baris)} baris tadinya terpotong (terlambat sampai {1000 * max(geser):.0f} ms)")
 if KERTAS and LIN.get("tepi_bunyi", 1): tepi_bunyi()
 
@@ -155,6 +159,7 @@ for b, L in zip(baris, LIN["baris"]):
     b["seg"] = regang(seg, f, LIN.get("nada", {}).get(b["siapa"], 0) if KERTAS else 0); b["f"] = f
     if KERTAS: b["seg"] = ayun_jadi(b["seg"], baris.index(b), L.get("ayun", (LIN.get("ayun") or {}).get(b["siapa"], 1.0)))
     if KERTAS: b["seg"] = ratakan(b["seg"], LIN.get("perata", -20.0) + L.get("keras", 0))
+    if b.get("diam"): b["seg"][-int(b["diam"] / f * SR):] = 0          # panjangnya tetap, linimasa tidak bergeser
     b["lead"] = (b["src0"] - b["cut0"]) / f                     # dari awal potongan ke kata pertama
     if KERTAS and b is baris[0]:                                # 24 Des: tidak ada hening di awal; potong sampai bunyi pertama (akun viral: suara mulai 0,00 dtk)
         e_ = np.sqrt(np.convolve(b["seg"] ** 2, np.ones(int(.008 * SR)) / int(.008 * SR), "same") + 1e-12); i_ = int(max(0, np.argmax(e_ > 10 ** (-34 / 20)) - .012 * SR)); b["seg"] = b["seg"][i_:]; b["lead"] = max(0.0, b["lead"] - i_ / SR)

@@ -61,7 +61,7 @@ def periksa(f):
             a, b_ = int(max(0, c["a"] + .08) * sr), int((c["b"] - .2) * sr)
             if b_ - a > 400: V.append((db(Z["vo"][a:b_, 1]), " ".join(c["kata"]))); E.append((db(Z["vo"][a:b_, 0]) - db(Z["fx"][a:b_, 0]), " ".join(c["kata"])))
         if PANJANG:                                              # 31 Des (Bos 18.54): dengan ±250 potongan, batas 8 dB antar-ujung memaksa suara datar (LRA 2,9); video panjang butuh malam yang pelan dan malam yang keras (LRA 4,5-6)
-            m = float(np.median([q[0] for q in V])); cek("P14 semua ucapan terdengar di HP (paling pelan <= 5,5 dB di bawah nilai tengah, paling keras <= 8 dB di atasnya)", min(V)[0] >= m - 5.5 and max(V)[0] <= m + 8, f"nilai tengah {m:.0f} dB; paling pelan {min(V)[0]:.1f} dB \"{min(V)[1]}\"; paling keras {max(V)[0]:.1f} dB \"{max(V)[1]}\"")
+            m = float(np.median([q[0] for q in V])); cek("P14 semua ucapan terdengar di HP (paling pelan <= 5,5 dB di bawah nilai tengah, paling keras <= 6 dB di atasnya)", min(V)[0] >= m - 5.5 and max(V)[0] <= m + 6, f"nilai tengah {m:.0f} dB; paling pelan {min(V)[0]:.1f} dB \"{min(V)[1]}\"; paling keras {max(V)[0]:.1f} dB \"{max(V)[1]}\"")
         else: cek("P14 semua ucapan terdengar di HP (selisih paling keras-paling pelan <= 8 dB)", max(V)[0] - min(V)[0] <= 8, f"paling pelan {min(V)[0]:.0f} dB \"{min(V)[1]}\"; paling keras {max(V)[0]:.0f} dB")
         cek("P15 efek >= 8 dB di bawah suara tokoh", min(E)[0] >= 8, f"paling dekat {min(E)[0]:.0f} dB \"{min(E)[1]}\"")
     v = f / "final.mp4"

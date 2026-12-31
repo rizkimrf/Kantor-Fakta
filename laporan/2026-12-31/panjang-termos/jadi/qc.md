@@ -1,27 +1,22 @@
-PUTUSAN: PASS
-Sidik video: 9932decb78e9
+PUTUSAN: REVISI
+Sidik video yang diperiksa: 4ec9d0696968 (belum lulus)
 KEPATUHAN: CLEAR (kebijakan diperiksa 24 Des 2026, panduan/kebijakan-monetisasi.md)
 
-Dimas, 31 Des 2026. Video panjang "Tujuh Termos Hajatan" (16:9, 8:45), pra-konten putaran 3. PASS hanya untuk adegan.py c8a74dfc7825421e dan thumbnail.png 3604751c263ae456. Belum ada final.mp4.
-Ditonton penuh: BELUM (tidak ada video jadi). Wajib ditonton penuh sekali dan dicek 10 dtk di tiap sambungan bab sesudah render laptop, bersama P16-P18 dan cek_bingkai.
-Dilihat: semua 56 lembar (putaran 1 dan 2), 250 bingkai tambahan (putaran 1 dan 2), 13 bingkai rapat di om_dorong (putaran 3). git diff: sejak putaran 2 hanya om_dorong yang berubah.
+Dimas, 31 Des 2026. Video panjang "Tujuh Termos Hajatan" (16:9, 8:47), pra-konten putaran 4 (cek ulang Bos 18.54). adegan.py 46f24593c388df24, thumbnail.png 3604751c263ae456. Belum ada final.mp4.
+Ditonton penuh: BELUM (tidak ada video jadi). Dilihat: 504 gambar (awal, tengah, akhir ke-158 bidikan) dan 49 bingkai rapat. Suara diukur, tidak didengar.
 
 ## WAJIB
-Tidak ada. Temuan sebelumnya:
-| Temuan | Hasil |
-|---|---|
-| Om Bayu tanpa lengan, 7:07-7:09 (putaran 2) | BERES. Lengan baju, siku, dan telapaknya utuh; tidak berbalik arah |
-| Terpal pertama tidak turun, 6:54 | BERES |
-| Badan terpotong melayang (Nenek, Mbah, Pak Darmo, Om Bayu) | BERES |
-| Lengan Rara dan Nenek berbalik arah | BERES |
-| Gembok terbuka; sandal di kolong; termos ketujuh; pita di gagang | BERES |
+1. **Suara: tujuh letupan 50-140 milidetik di ujung kalimat**, di 2:03,7, 2:46,9, 3:52,4, 4:28,1, 5:21,3, 5:59,5, dan 6:13,6. Itu isak atau gagap tokoh berikutnya yang ikut terpotong; yang di 2:03,7 sisa kata "Ibu-ibu" dari kalimat yang dibuang.
+   Perbaikan sudah diuji sampai campuran jadi: letupannya hilang, waktu kalimat sama persis, Cerita 17-20 tidak tersentuh.
+2. **Suara, 5:54,2: "Bu..." Pak Darmo adalah kata paling keras di seluruh video**, 8,6 dB di atas kalimat di sekitarnya, tepat sesudah adegan paling sunyi. Sebabnya dorongan lama +7 dB (buat_linimasa.py baris 69, (64, '0-0', 7)). Hapus dorongan itu.
+3. **7:47,5 (om_duduk): tumpukan kursi merah muncul mendadak** tepat di tempat Rara berdiri satu bingkai sebelumnya, lalu ada lagi di pangkuan_om dan r_jaga. Pakai tumpuk=None di tiga adegan itu. Sudah diuji.
+4. **1:18,9-1:22,6 (tulis_nama): Mbah menulis namanya di dalam tenda hajatan**, di antara dua gambar terasnya sendiri. Pakai latar teras. Sudah diuji.
+5. **unggah.json (tidak mengubah sidik): komentar tersemat salah hitung.** Di 6:43 ada enam orang di meja (empat tamu, Om Bayu, Mbah), bukan lima, dan di 6:47 yang pulang hanya tiga tamu.
 
-## SARAN (tidak menahan)
-1. 355,3-359: celana Pak Darmo hampir sewarna dengan lantai; dibiarkan Ken.
-2. 122,0-122,2: puncak kepala Pak Darmo menyentuh tepi atas.
+## SARAN
+1. Kalender yang digantung Nenek di tiang (1:07) tidak ada lagi di semua bidikan sesudahnya, termasuk waktu Nenek memegang tiang itu (4:20). Terlewat oleh saya di putaran 1-3.
+2. P14 untuk video panjang: batas atas +8 dB terlalu longgar; turunkan ke +6 dB.
+3. Layar akhir: kartu video di tembok kanan, tombol langganan di tembok kiri, karena celah pintu terbuka di sisi kiri.
 
-## Yang baik
-Jumlah termos 1-7, kalender, pita Rara, siang dan malam konsisten; susunan celah terpal sama untuk Mbah hidup, Om Bayu, dan Mbah hantu; judul, sampul, dan bab jujur. Tanpa darah/luka, Rara aman, fiksi ditandai, label AI menyala. cek_kertas 14/14 (P16-P18 menunggu final.mp4), cek_monetisasi LULUS, cek_orisinal bersih.
-
-## Tidak bisa diperiksa
-Suara dan bibir dengan telinga, rasa gerak, hasil render laptop, keputusan iklan platform (ada tema wafatnya orang tua, digambarkan seperti tertidur).
+## Yang sudah lulus
+Petunjuk diam-diam (0:57, 1:05, 3:37, 6:43) terlihat tanpa mengagetkan; akhir cerita terbaca (celah gelap ±1,4 dtk); tidak ada badan melayang atau kaki hilang; subtitle, teks layar, dan naskah sama persis; bab dan tempat iklan tepat. cek_gerak bersih di 15 adegan yang berubah. cek_kertas 14/14, cek_monetisasi LULUS, cek_orisinal bersih.
