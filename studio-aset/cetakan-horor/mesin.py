@@ -589,6 +589,29 @@ for E in LIN.get("sfx", []):
             n_ = int(1.3 * SR); x_ = np.arange(n_) / SR; s_ = np.sin(2 * np.pi * np.cumsum(760 + 900 * np.exp(-((x_ - .03) / .018) ** 2)) / SR) * np.exp(-x_ / .030); ek = s_.copy()
             for d_, g_ in ((.083, .5), (.139, .4), (.211, .32), (.307, .22), (.433, .15), (.601, .09)): k_ = int(d_ * SR); ek[k_:] += s_[:-k_] * g_
             add(serang(lp(ek, 3000), 4), t0 + jj * E.get("jarak", 1.4), .22 * g, pan=E.get("pan", -.2))
+    elif j == "ember":      # 1 Jan (Cerita 21): ember seng ditaruh di lantai: badan seng berdengung pendek, gagang jatuh, air berkecipak; "jatuh": true = terguling
+        for d0, gg in (((0, 1.0), (.22, .6), (.38, .35)) if E.get("jatuh") else ((0, 1.0),)):
+            n_ = int(.7 * SR); x_ = np.arange(n_) / SR; s_ = sum(a_ * np.sin(2 * np.pi * f_ * x_ + f_) * np.exp(-x_ / d_) for f_, a_, d_ in ((203, .9, .05), (431, .8, .10), (768, .5, .075), (1187, .35, .05), (1822, .2, .035))) + bp(rng.standard_normal(n_), 180, 1700) * np.exp(-x_ / .016)
+            for q_, b_ in ((.10, .5), (.155, .32), (.20, .18)): k_ = int(q_ * SR); s_[k_:] += ((np.sin(2 * np.pi * 2480 * x_) + .5 * np.sin(2 * np.pi * 3710 * x_)) * np.exp(-x_ / .014))[:n_ - k_] * b_ * .6
+            s_ += bp(rng.standard_normal(n_), 420, 2300) * np.exp(-((x_ - .24) / .11) ** 2) * .16; add(serang(s_, 3), t0 + d0, .17 * g * gg, pan=E.get("pan", .2))
+    elif j in ("kecapi", "suling"):   # 1 Jan: musik kilas balik, melodi karangan sendiri: kecapi = dawai dipetik (Makassar, Cerita 21); suling = bambu ditiup, napasnya terdengar (Bukittinggi, Cerita 22)
+        d = E.get("dur", 12.0); n_ = int(d * SR); out = np.zeros(n_ + 3 * SR); r_ = np.random.default_rng(E.get("benih", 21))
+        if j == "kecapi":
+            lg = E.get("langkah", .30); nd = E.get("nada") or [0, None, 3, 5, None, 3, 7, None, 5, None, 3, 0, None, -2, 0, None, -5, None, 0, 3, None, 5, 3, None, 0, None, -2, None, -5, None, None, None]
+            for q in range(int(d / lg)):
+                for v, a_ in ((nd[q % len(nd)], 1.0), (-12 if q % 4 == 0 else None, .45)):
+                    if v is None: continue
+                    f_ = E.get("dasar", 293.66) * 2 ** ((v + r_.normal(0, .05)) / 12); p_ = int(round(SR / f_)); m_ = int(1.6 * SR); s_ = np.zeros(m_); s_[:p_] = lp(r_.uniform(-1, 1, p_ + 64), 3400)[-p_:]; y_ = sg.lfilter([1.0], np.concatenate([[1.0], np.zeros(p_ - 1), [-.498, -.498]]), s_)
+                    i0 = int((q * lg + r_.normal(0, .010) + .03) * SR); k_ = min(m_, len(out) - i0); out[i0:i0 + k_] += (y_ / (np.abs(y_).max() + 1e-9) * a_ * r_.uniform(.75, 1))[:k_]
+            out = bp(out, 180, 4600) * 1.5
+        else:
+            nd = E.get("nada") or [(0, 1.9), (3, .7), (2, .5), (0, 2.0), (-2, .8), (0, .5), (-4, 2.4), (None, .5), (3, 1.2), (5, .7), (3, .5), (2, .6), (0, 2.6), (None, .7)]; fp, am, q, t_ = [], [], 0, 0.0; da = E.get("dasar", 523.25)
+            while t_ < d + 3: v, l_ = nd[q % len(nd)]; q += 1; m_ = int(l_ * SR); fp.append(np.full(m_, da * 2 ** ((v if v is not None else 0) / 12))); am.append((np.minimum(1, np.arange(m_) / (.10 * SR)) * np.minimum(1, (m_ - np.arange(m_)) / (.14 * SR)) * .55 + .45) if v is not None else np.zeros(m_)); t_ += l_
+            hl = lambda x, w: np.convolve(np.pad(x, (w // 2, w - w // 2 - 1), mode="edge")[::16], np.ones(w // 16) / (w // 16), mode="valid"); L_ = n_ + 3 * SR; fp, am = np.concatenate(fp)[:L_], np.concatenate(am)[:L_]
+            fp, am = (np.interp(np.arange(L_), np.linspace(0, L_ - 1, len(z_)), z_) for z_ in (hl(fp, int(.07 * SR)), hl(am, int(.09 * SR)))); x_ = np.arange(L_) / SR; ph = 2 * np.pi * np.cumsum(fp * (1 + .006 * np.sin(2 * np.pi * 5.1 * x_) * np.minimum(1, x_ / 1.0))) / SR
+            out = (np.sin(ph) + .28 * np.sin(2 * ph) + .10 * np.sin(3 * ph) + bp(r_.standard_normal(L_), 700, 3600) * .30) * am * .55
+        for d_, g_ in ((.071, .30), (.113, .24), (.167, .18), (.241, .12)): k_ = int(d_ * SR); out[k_:] += out[:-k_] * g_
+        out = lp(out, 5000)[:n_]; fd = int(E.get("masuk", .5) * SR); out[:fd] *= np.linspace(0, 1, fd); ff = int(E.get("pudar", .6) * SR); out[-ff:] *= np.linspace(1, 0, ff) ** 1.5; add_lapis(out, t0, .042 * g, pan=E.get("pan", -.1))
     elif j == "hujanlama":  # 26 Des (Tujuh Piring): hujan di satu bagian cerita saja: desis rapat + tetes besar, naik dan turun pelan
         d_ = max(2.0, E.get("dur", 8.0)); n_ = int(d_ * SR); s_ = bp(rng.standard_normal(n_), 500, 5200) * .5 + lp(rng.standard_normal(n_), 380) * .9
         for tb in rng.uniform(0, d_ - .1, int(26 * d_)): m_ = int(.03 * SR); i_ = int(tb * SR); x_ = np.arange(m_) / SR; s_[i_:i_ + m_] += np.sin(2 * np.pi * rng.uniform(900, 2600) * x_) * np.exp(-x_ / .005) * rng.uniform(.5, 1.6)

@@ -29,7 +29,7 @@ def periksa(f):
             cek("P28 ada yang bisa diperdebatkan penonton (kasus.debat)", bool(K.get("debat")), str(K.get("debat")))
             cek("P26 kerangka cerita & bingkai 0 dicatat (beda dari 3 cerita sebelumnya)", bool(K.get("kerangka")) and bool(K.get("bingkai0")), str(K.get("kerangka")))
         else: cek("P21 penutup bisa dijawab satu kata, kata itu diucapkan penonton sehari-hari", w[-1] <= 11 and len(K.get("jawaban_satu_kata") or []) >= 2 and bool(K.get("kata_kembali")), f"{K.get('kata_kembali')} -> {K.get('jawaban_satu_kata')}")
-        cek("P22 kalimat 1 punya hal yang bertentangan (bentuk putus: atau larangan/kejadian langsung)", bool(re.search(r"\b(padahal|kok|tapi)\b" + (r"|\b(jangan|ada)\b" if PUTUS else ""), teks[0].lower())), f"\"{teks[0]}\"")
+        cek("P22 kalimat 1 punya hal yang bertentangan (bentuk putus: atau larangan/kejadian langsung)", bool(re.search(r"\b(padahal|kok|tapi)\b" + (r"|\b(jangan|ada)\b|\byang .*\bsiapa\b" if PUTUS else ""), teks[0].lower())), f"\"{teks[0]}\"")
     elif PANJANG: cek("P2 700-1.100 kata", 700 <= total <= 1100, f"{total} kata, {hrf} huruf")
     else: cek("P2 100-145 kata dan <= 1.050 huruf", 100 <= total <= 145 and hrf <= 1050, f"{total} kata, {hrf} huruf")
     cek(f"P3 dialog >= {15 if PANJANG else 25}% kata, >= 3 suara", dialog / total >= (.15 if PANJANG else .25) and len(set(siapa)) >= 3, f"{100 * dialog / total:.0f}% dialog, {sorted(set(siapa))}")

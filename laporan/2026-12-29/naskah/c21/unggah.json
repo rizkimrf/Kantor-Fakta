@@ -30,7 +30,7 @@
   "caption": "Di tiap rumah ada satu orang yang selalu disuruh \"satu lagi\".\nMalam ini ada angka di tangan Rara, dan angkanya berkurang sendiri. Makassar, 1996.\nCerita fiksi. Semua tokoh dan kejadian rekaan.\n#ceritahoror #animasihoror #rumahhantu #hororindonesia #makassar"
  },
  "pendukung": {
-  "threads": "\"Om, di tangan Rara ada angka tiga.\"\n\nRara cuci, nggak hilang. Angkanya malah jadi dua.\n\n(cerita fiksi) — Ratih, 101,3",
+  "threads": "\"Om, di tangan Rara ada angka tiga.\"\n\nRara cuci, nggak hilang. Malah jadi dua.\n\n(cerita fiksi) — Ratih, 101,3",
   "story": "Kalau angkanya sudah nol...",
   "stiker_pilihan": "Cuci lagi · Tidur",
   "balasan_siap": [
@@ -45,6 +45,10 @@
    {
     "bila": "bercerita ibunya tidak pernah istirahat",
     "balas": "Malam ini kursinya ditarikkan dulu. — Ratih"
+   },
+   {
+    "bila": "sadar genangan di bawah kursi Om Fadli",
+    "balas": "Dari tadi sudah menetes, cuma Om yang nggak lihat. — Ratih"
    }
   ]
  }

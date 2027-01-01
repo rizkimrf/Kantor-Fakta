@@ -1,9 +1,9 @@
 {
  "format_resep": "satu-kasus",
  "bentuk": "putus",
- "versi": 3,
+ "versi": 4,
  "judul": "Ada angka di tanganku, dan angkanya berkurang sendiri",
- "latar": "kamar Rara, ruang tengah, dan kamar Om Fadli (fiktif) di Makassar, 1996",
+ "latar": "ruang tengah rumah (fiktif) di Makassar, 1996",
  "pembuka": "kejadian",
  "kasus": {
   "bagian": 1,
@@ -13,15 +13,15 @@
    "Tidak memakai pantangan."
   ],
   "pantangan": "-",
-  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 31 Des.",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 1 Jan.",
   "judul": "Nggak Apa-apa",
-  "tempat": "kamar Rara, ruang tengah, dan kamar Om Fadli (fiktif)",
+  "tempat": "ruang tengah rumah (fiktif)",
   "kota_label": "Makassar, 1996",
   "tokoh": {
    "Rara": "",
    "Om Fadli": "",
    "Ratih": "",
-   "Daeng Nai": ""
+   "Daeng Tola": ""
   },
   "gema": [
    "di tangan Rara ada angka tiga",
@@ -30,11 +30,11 @@
   "gema_dari": "awal",
   "kebohongan": "di tangan|angka",
   "kata_kembali": "angka",
-  "menerkam": "Dua lagi",
-  "makhluk": "Daeng Nai hitam-putih, perempuan tua berkerudung lilit memikul ember; waktu menerkam wajahnya naik dari balik bahu Rara. Tanpa luka.",
+  "menerkam": "Dua ember lagi",
+  "makhluk": "Daeng Tola hitam-putih, tukang air tua bercaping memikul dua ember seng; waktu menerkam capingnya naik dan wajahnya memenuhi layar. Tanpa luka.",
   "pemicu_komentar": [
    "Om Fadli harus mengangkat sepuluh-sepuluhnya",
-   "Daeng Nai terlalu baik",
+   "Katanya sudah berhenti, ternyata",
    "Kenapa Rara yang membantu",
    "Ada yang selalu disuruh satu kali lagi"
   ],
@@ -43,110 +43,113 @@
   "nomor": 21,
   "anak_aman": true,
   "kerangka": "hitungan mundur",
-  "bingkai0": "Telapak tangan Rara terbuka ke arah penonton, angka 3 basah di tengahnya; wajah Rara di belakang telapaknya; di bahunya ada empat jari pucat",
+  "bingkai0": "malam, ruang tengah berdinding papan kuning: telapak Rara terbuka di depan, angka 3 basah di tengahnya; Rara di belakangnya; Daeng Tola hitam-putih bercaping memikul dua ember seng, matanya turun ke angka itu",
   "debat": "Om Fadli harus mengangkat sepuluh ember itu sendiri, atau Rara boleh membantu",
-  "kejadian_pertama": "Di telapak tangan Rara ada angka tiga yang tidak bisa dicuci."
+  "kejadian_pertama": "Di telapak tangan Rara ada angka tiga yang tidak bisa dicuci.",
+  "rahasia": "Om Fadli bilang Daeng Tola sudah berhenti; Daeng Tola meninggal waktu disuruh mengangkut ember kesepuluh.",
+  "petunjuk": "Genangan air di bawah kursi Om Fadli membesar di tiap bidikan malam; sesudah Daeng Tola duduk, pikulannya sudah bersandar di dekat kepala Om. Tidak pernah disebut."
  },
  "adegan": [
   {
    "dtk": [
     0,
-    4.5
+    3.6
    ],
    "narasi": "Om, di tangan Rara ada angka tiga.",
-   "visual": "malam; telapak Rara terbuka memenuhi depan layar, angka 3 basah; wajahnya di belakang; empat jari pucat di bahunya, tidak disebut",
+   "visual": "malam, ruang tengah berdinding papan kuning: telapak Rara terbuka di depan, angka 3 basah di tengahnya; Rara di belakangnya; Daeng Tola hitam-putih bercaping memikul dua ember seng, matanya turun ke angka itu; lalu Om Fadli tiduran di kursi panjang, tidak membuka mata",
    "pembicara": "tamu_anak"
   },
   {
    "dtk": [
-    4.5,
-    9.9
+    3.6,
+    7.2
    ],
-   "narasi": "Rara cuci, nggak hilang. Angkanya malah jadi dua.",
-   "visual": "telapak di bawah air ember, angka 3 meleleh lalu menjadi 2",
+   "narasi": "Rara cuci, nggak hilang. Malah jadi dua.",
+   "visual": "dua tangan Rara di baskom seng, angkanya tidak luntur; lalu telapaknya dekat: 3 meleleh menjadi 2, bayangan caping turun di atasnya",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    9.9,
-    11.8
+    7.2,
+    9.4
    ],
-   "narasi": "Dua lagi, Nak.",
-   "visual": "Daeng Nai di belakang Rara dengan pikulan ember, lalu wajahnya memenuhi layar",
+   "narasi": "Dua ember lagi, Nak.",
+   "visual": "Daeng Tola berdiri, caping menutupi matanya; capingnya naik, matanya terbuka, lalu wajahnya memenuhi layar",
    "pembicara": "buyut"
   },
   {
    "dtk": [
-    11.8,
-    15.3
+    9.4,
+    13.0
    ],
-   "narasi": "Daeng Nai ngangkut air? Ini kan sudah malam.",
-   "visual": "Rara memandang ember yang masih menetes, jam dinding menunjuk malam",
+   "narasi": "Daeng Tola? Kata Om, Daeng sudah berhenti.",
+   "visual": "Rara mengenali Daeng Tola yang embernya masih menetes; Rara menunjuk Om yang tidur di belakangnya",
    "pembicara": "tamu_anak"
   },
   {
    "dtk": [
-    15.3,
-    19.2
+    13.0,
+    16.2
    ],
-   "narasi": "Belum boleh duduk. Katanya selalu kurang satu.",
-   "visual": "Daeng Nai memandang kursi kosong, tidak berani duduk",
+   "narasi": "Belum boleh berhenti. Katanya kurang satu.",
+   "visual": "Daeng Tola menggeleng, air menetes dari embernya; lalu ia berdiri di belakang kursi panjang, menunduk menatap Om Fadli yang tidur",
    "pembicara": "buyut"
   },
   {
    "dtk": [
-    19.2,
-    22.7
+    16.2,
+    19.8
    ],
-   "narasi": "Satu lagi, Daeng. Nggak apa-apa, kan?",
-   "visual": "dulu: Om Fadli tiduran di kursi panjang, menunjuk ember tanpa menoleh",
+   "narasi": "Satu ember lagi, Daeng. Nggak apa-apa, kan?",
+   "visual": "dulu, siang: Om Fadli tiduran, mengacungkan satu jari tanpa membuka mata, tujuh ember penuh berjajar; lalu wajah Daeng Tola yang lelah dan tangan Om yang mengibas",
    "pembicara": "tamu_pria"
   },
   {
    "dtk": [
-    22.7,
-    27.1
+    19.8,
+    26.2
    ],
-   "narasi": "Om Fadli ngomongnya sambil tiduran. Embernya sudah sepuluh.",
-   "visual": "sepuluh ember berjajar di dinding, Daeng Nai di ujungnya; kipas di tangan Om Fadli tetap bergerak",
+   "narasi": "Om Fadli ngomongnya sambil tiduran. Di ember kesepuluh, Daeng Tola nggak bangun lagi.",
+   "visual": "Daeng Tola lewat memikul di belakang kursi panjang selagi Om menguap; deretan sembilan ember, yang kesepuluh terguling; caping dan pikulan tergeletak di lantai, kipas Om berhenti, matanya terbuka",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    27.1,
-    30.6
+    26.2,
+    29.3
    ],
    "narasi": "Duduk, Daeng. Yang terakhir biar Rara.",
-   "visual": "Rara menarikkan kursi lalu memeluk ember kecil",
+   "visual": "Rara menarikkan bangku kayu; lalu Rara menjinjing satu ember, telapaknya berangka 1",
    "pembicara": "tamu_anak"
   },
   {
    "dtk": [
-    30.6,
-    34.5
+    29.3,
+    33.8
    ],
-   "narasi": "Angka di tangan Rara hilang. Daeng Nai akhirnya duduk.",
-   "visual": "telapak Rara bersih; Daeng Nai duduk, bahunya turun, tersenyum kecil, memudar",
+   "narasi": "Angka di tangan Rara hilang. Daeng Tola akhirnya duduk.",
+   "visual": "telapak dekat: angka 1 memudar sampai bersih; Daeng Tola duduk di bangku, caping di pangkuan, tersenyum kecil, memudar",
    "pembicara": "ratih"
   },
   {
    "dtk": [
-    34.5,
-    38.5
+    33.8,
+    37.5
    ],
    "narasi": "Tuh, beres kan? Om tidur lagi, ya.",
-   "visual": "Om Fadli menguap di pintu kamar; jejak basah di lantai menuju kasurnya",
+   "visual": "Om Fadli melambai sambil tiduran; lalu memejam lagi: pikulan dan dua ember sudah bersandar di dekat kepalanya, genangan di bawah kursinya selebar kursi",
    "pembicara": "tamu_pria"
   },
   {
    "dtk": [
-    38.5,
-    43.0
+    37.5,
+    41.1
    ],
    "narasi": "Om, di tangan Om ada angka sepuluh.",
-   "visual": "susunan bingkai pertama: telapak Om Fadli terbuka, angka 10 basah; wajahnya di belakang; empat jari pucat di bahunya",
+   "visual": "Om Fadli duduk memandangi tangannya sendiri, Rara menunjuk; lalu susunan gambar pertama: telapak Om berangka 10, pikulan di pundaknya; di belakangnya Daeng Tola duduk mengipas sambil tersenyum",
    "pembicara": "tamu_anak",
    "twist": true
   }
- ]
+ ],
+ "catatan_versi": "v4 (1 Jan 2027, Bos 12.30 \"lanjutkan cerita 21-22 dengan hasil evaluasi dna viral terbaru\"): kebohongan orang dewasa yang terbongkar (pola Cerita 5), gambar pertama memuat orang hidup dan hantunya, petunjuk diam-diam, pertanyaan tersemat dua pilihan."
 }
