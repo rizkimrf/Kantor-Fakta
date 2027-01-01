@@ -1,3 +1,6 @@
+> **SESI 09.47, 1 Jan: daftar 15 calon barter selesai** (`laporan/2027-01-01/calon-barter.md`); belum ada yang dihubungi. Saran mulai: Jejak Alam Gaib, Kang Maman Story, Derry Kharisma. Tidak ada rekaman, pra-konten, atau naskah baru: izin rekam belum ada, Cerita 29 dan 30 ditunda, Cerita 18 tidak disentuh. `status.json` Cerita 17 menjadi tayang. `SIAP-REKAM.md` Cerita 8 dan 9 ditandai SELESAI (sudah direkam 25 Des, tandanya terlewat).
+> **Stok: paket siap hanya Cerita 19 dan 20 (1 Jan) dan Tujuh Termos (usulan 2 Jan 20.00).** Shorts Sab 2 Jan kosong di kedua jam: Cerita 18 menunggu jawaban Bos soal pembuka, Cerita 26 menunggu pilihan dan izin rekam.
+
 > **EVALUASI MENYELURUH 1 Jan 00.24 (chat Bos).** Baca `laporan/2027-01-01/evaluasi.md`. Berlaku untuk sesi 09.47 dan 18.17.
 > 1. **Gambar pertama** wajib memuat orang hidup + hantunya, susunan baru (`kentongan-inti` §PUTUS butir 14, gerbang baru di `pra_konten.py`, alat `alat/pembuka.py`).
 > 2. **Cerita 17 sudah tayang** (31 Des 18.57, YouTube, Instagram, TikTok). **Cerita 18 belum tayang:** pembukanya mau diganti dulu, dikerjakan Ken di chat sesudah Bos menjawab. Sesi 09.47 jangan menyentuhnya.

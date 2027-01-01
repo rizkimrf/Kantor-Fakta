@@ -1,3 +1,5 @@
+SELESAI 25 Des 2026: Cerita 8 dan Cerita 9 sudah direkam (508 kredit menurut cek saldo, `aset/log_kredit.csv`) dan sudah tayang. Jangan direkam lagi. (Tanda ditambahkan Ken 1 Jan 2027.)
+
 # SIAP REKAM — Cerita 8 & Cerita 9 (Ken, 25 Des 04.00 WITA)
 Izin Bos: Kantor Visual 25 Des 02.41 (tombol Produksi; kartunya menyebut rekam suara ±320 kredit per cerita, sekali rekam). Naskah dipertajam atas permintaan Bos 02.39. Gerbang `cek_kertas.py` 12/12, `cek_orisinal.py` bersih untuk keduanya.
 
