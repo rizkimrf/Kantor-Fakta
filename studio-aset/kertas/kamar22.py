@@ -14,6 +14,7 @@ def songket(s=92):
                 c.move_to(x, y - .09 * s); c.line_to(x + .12 * s, y); c.line_to(x, y + .09 * s); c.line_to(x - .12 * s, y); c.close_path(); c.fill()
     return f
 daftar_orang('ak', dict(kulit='#a8825f', gelap='#7b5a43', baju=('lurik', '#cfc8b3', '#bab297'), kerah='#ddd6c2', rambut='putih', kumis='', tua=True, celana='#4b5560')); daftar_orang('ah', dict(kulit='#aba599', gelap='#6f695e', baju=('lurik', '#8f8b80', '#7b776c'), kerah='#a19c90', rambut='putih', kumis='', tua=True, celana='#57554f'), True)
+S['tb_ak'], S['tb_ah']                                             # bangun dulu, baru kakinya diganti sarung
 S['tk_ak'], S['tk_ak_duduk'], S['tk_ah'], S['tk_ah_duduk'] = S['tk_kk'], S['tk_kk_duduk'], S['tk_gk'], S['tk_gk_duduk']      # bersarung
 _PM = ['pm_' + q for q in ('badan', 'kepala', 'pki', 'pka', 'kki', 'kka', 'alis', 'm0', 'm1')] + ['tb_pm', 'tk_pm', 'tl_pm', 'tt_pm_bulat', 'tt_pm_buka']
 _ph = lambda k: k.replace('pm', 'ph')
@@ -133,5 +134,5 @@ def dapur22(cam, t, isi=None, buka=0.0):
     im = kosong('dp22_latar', cam); _lubang(im, cam, DP22, lambda l: (kosong_ke(l, 'luar22', cam), isi and isi(l))); tempel(im, S['pk22_d'], dx=82 * buka, sx=1 - .5 * buka, sy=1, cam=cam); return im
 def kosong_ke(l, nama, cam): l[:] = kosong(nama, cam)
 def meja22(im, cam, dy=0): tempel(im, S['mj22'], dy=dy, cam=cam)
-def cangkir(im, cam, xy, s, t=0, uap=True): uap and [tempel(im, S['uap22'], dx=xy[0] - 540 + 8 * math.sin(t * 1.3 + q), dy=xy[1] - 150 * s - 960 - 30 * ((t * .5 + q) % 1), sx=s, cam=cam, alpha=.9 * (1 - (t * .5 + q) % 1)) for q in (0, .5)]; tempel(im, S['cangkir22'], dx=xy[0] - 544, dy=xy[1] - 1046, sx=s, cam=cam)
+def cangkir(im, cam, xy, s, t=0, uap=True): uap and [tempel(im, S['uap22'], dx=xy[0] - 540 + 8 * math.sin(t * 1.3 + q), dy=xy[1] - 150 * s - 960 - 30 * ((t * .5 + q) % 1), sx=s, cam=cam, alpha=.95 * math.sin(math.pi * ((t * .5 + q) % 1)) ** .8) for q in (0, .5)]; tempel(im, S['cangkir22'], dx=xy[0] - 544, dy=xy[1] - 1046, sx=s, cam=cam)
 S['ak_rambut'], S['ph_kepala'], S['rj_depan'], S['km22_latar'], S['pk22'], S['dp22_latar']

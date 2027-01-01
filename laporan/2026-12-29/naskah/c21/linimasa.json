@@ -251,6 +251,14 @@
    "potong": [
     {
      "kata": 5,
+     "adegan": "ragu",
+     "p": {},
+     "tr": 0,
+     "gerak": "diam",
+     "sub_y": 1400
+    },
+    {
+     "kata": 7,
      "adegan": "lega",
      "p": {
       "duduk": "k:8"

@@ -39,7 +39,7 @@ def satu(i):
         REK.clear(); AD.ADEGAN[s['n']](f / FPS - s['a'], s['b'] - s['a'], s.get('p', {}), Konteks(f)); d, c = {}, {}
         for n, q in REK: c[n] = c.get(n, 0) + 1; q is None or d.__setitem__((n, c[n]), np.array(q))
         L.append(d)
-    kunci = {k for k in (set().union(*L) if L else ()) if k[0] != 'n_air' and not re.search(r'_m\d$', k[0])}; LJ = {}
+    kunci = {k for k in (set().union(*L) if L else ()) if k[0] not in ('n_air', 'tetes21', 'uap22', 'riak21') and not re.search(r'_m\d$', k[0])}; LJ = {}
     for k in kunci:
         v = [float(np.hypot(*(L[j][k] - L[j - 1][k]).T).max()) if k in L[j] and k in L[j - 1] else 0 for j in range(1, len(L))]
         for j, x in enumerate(v):
