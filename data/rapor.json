@@ -1,7 +1,7 @@
 {
- "diperbarui": "2026-12-31T10:25+00:00",
+ "diperbarui": "2027-01-01T10:25+00:00",
  "median": {
-  "persen_ditonton": 50.5,
+  "persen_ditonton": 50.8,
   "subs_per_1000": 0.9,
   "views": 1432.0,
   "tiktok_views": 506.0,
@@ -41,23 +41,23 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 8.01,
+   "skor": 8.0,
    "nilai": "juara",
-   "alasan": "% ditonton 41.76 vs median 50.5; subscriber/1.000 16.9 vs median 0.9"
+   "alasan": "% ditonton 41.76 vs median 50.8; subscriber/1.000 16.9 vs median 0.9"
   },
   {
    "content_id": "panjang-warung",
    "judul": "Tujuh Piring di Warung Nenek, Padahal Tak Ada Pembeli | Animasi Horor Indonesia",
    "format": "lama",
-   "umur_jam": 97.5,
+   "umur_jam": 121.5,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 160.0,
-    "persen_ditonton": 39.79,
+    "views": 166.0,
+    "persen_ditonton": 39.88,
     "rata_dtk": 211.0,
-    "subs_per_1000": 6.2,
-    "share_per_1000": 18.8,
+    "subs_per_1000": 6.0,
+    "share_per_1000": 18.1,
     "komentar": 1.0
    },
    "tiktok": {
@@ -76,15 +76,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 3.23,
+   "skor": 3.14,
    "nilai": "juara",
-   "alasan": "% ditonton 39.79 vs median 50.5; subscriber/1.000 6.2 vs median 0.9"
+   "alasan": "% ditonton 39.88 vs median 50.8; subscriber/1.000 6.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-19_p1-jangan-bersiul",
    "judul": "Jangan bersiul setelah magrib di Martapura",
    "format": "satu-kasus",
-   "umur_jam": 262.7,
+   "umur_jam": 286.7,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -113,18 +113,53 @@
    },
    "skor": 2.38,
    "nilai": "juara",
-   "alasan": "% ditonton 46.85 vs median 50.5; subscriber/1.000 4.1 vs median 0.9"
+   "alasan": "% ditonton 46.85 vs median 50.8; subscriber/1.000 4.1 vs median 0.9"
+  },
+  {
+   "content_id": "c16",
+   "judul": "Gudang sekolah diketuk dari dalam, padahal isinya cuma kursi",
+   "format": "lama",
+   "umur_jam": 70.2,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1399.0,
+    "persen_ditonton": 57.769999999999996,
+    "rata_dtk": 30.0,
+    "subs_per_1000": 3.6,
+    "share_per_1000": 0.0,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 223.0,
+    "share_per_1000": 0.0,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 2.28,
+   "nilai": "juara",
+   "alasan": "% ditonton 57.769999999999996 vs median 50.8; subscriber/1.000 3.6 vs median 0.9"
   },
   {
    "content_id": "2026-12-22_k04-jemuran-sampai-malam",
    "judul": "Jangan jemur baju sampai malam di Banjarmasin",
    "format": "satu-kasus",
-   "umur_jam": 191.5,
+   "umur_jam": 215.5,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
     "views": 1410.0,
-    "persen_ditonton": 49.34,
+    "persen_ditonton": 49.3,
     "rata_dtk": 33.0,
     "subs_per_1000": 3.5,
     "share_per_1000": 2.1,
@@ -148,25 +183,25 @@
    },
    "skor": 2.14,
    "nilai": "juara",
-   "alasan": "% ditonton 49.34 vs median 50.5; subscriber/1.000 3.5 vs median 0.9"
+   "alasan": "% ditonton 49.3 vs median 50.8; subscriber/1.000 3.5 vs median 0.9"
   },
   {
    "content_id": "2026-12-23_k07-cermin-ditutup-kain",
    "judul": "Kain cerminnya jangan dibuka, Kakek lagi dandan",
    "format": "satu-kasus",
-   "umur_jam": 141.4,
+   "umur_jam": 165.4,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 1599.0,
-    "persen_ditonton": 59.099999999999994,
+    "views": 1600.0,
+    "persen_ditonton": 59.18,
     "rata_dtk": 40.0,
     "subs_per_1000": 3.1,
     "share_per_1000": 0.6,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 1249.0,
+    "views": 1251.0,
     "share_per_1000": 2.4,
     "simpan_per_1000": null
    },
@@ -183,13 +218,13 @@
    },
    "skor": 2.08,
    "nilai": "juara",
-   "alasan": "% ditonton 59.099999999999994 vs median 50.5; subscriber/1.000 3.1 vs median 0.9"
+   "alasan": "% ditonton 59.18 vs median 50.8; subscriber/1.000 3.1 vs median 0.9"
   },
   {
    "content_id": "2026-11-24_a3-02-pintu-minimarket",
    "judul": "Pintu Minimarket Kok Tahu Kamu Mau Masuk?",
    "format": "A",
-   "umur_jam": 866.7,
+   "umur_jam": 890.7,
    "diiklankan": true,
    "diiklankan_tiktok": false,
    "yt": {
@@ -218,26 +253,26 @@
    },
    "skor": 1.85,
    "nilai": "juara",
-   "alasan": "% ditonton 81.0 vs median 50.5; subscriber/1.000 2.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
+   "alasan": "% ditonton 81.0 vs median 50.8; subscriber/1.000 2.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-12-22_k05-dipanggil-sekali",
    "judul": "Jangan jawab kalau Ibu memanggil tengah malam di Yogyakarta",
    "format": "satu-kasus",
-   "umur_jam": 143.8,
+   "umur_jam": 167.8,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
     "views": 1184.0,
-    "persen_ditonton": 47.67,
+    "persen_ditonton": 47.79,
     "rata_dtk": 37.0,
     "subs_per_1000": 2.5,
     "share_per_1000": 0.8,
     "komentar": 2.0
    },
    "tiktok": {
-    "views": 447.0,
-    "share_per_1000": 4.5,
+    "views": 450.0,
+    "share_per_1000": 4.4,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -253,13 +288,13 @@
    },
    "skor": 1.68,
    "nilai": "juara",
-   "alasan": "% ditonton 47.67 vs median 50.5; subscriber/1.000 2.5 vs median 0.9"
+   "alasan": "% ditonton 47.79 vs median 50.8; subscriber/1.000 2.5 vs median 0.9"
   },
   {
    "content_id": "2026-11-15_i-008-mitos-micin-bikin-bodoh",
    "judul": "Micin Bikin Bodoh? Awalnya dari Surat yang Cuma Menebak",
    "format": "lama",
-   "umur_jam": 988.9,
+   "umur_jam": 1012.9,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -288,25 +323,25 @@
    },
    "skor": 1.66,
    "nilai": "juara",
-   "alasan": "% ditonton 50.27 vs median 50.5; subscriber/1.000 2.4 vs median 0.9"
+   "alasan": "% ditonton 50.27 vs median 50.8; subscriber/1.000 2.4 vs median 0.9"
   },
   {
    "content_id": "c12",
    "judul": "Tangga di rumahku nambah satu, padahal tadi cuma dua belas",
    "format": "lama",
-   "umur_jam": 94.3,
+   "umur_jam": 118.3,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
     "views": 1331.0,
-    "persen_ditonton": 72.99,
+    "persen_ditonton": 73.05,
     "rata_dtk": 38.0,
     "subs_per_1000": 1.5,
     "share_per_1000": 0.0,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 18717.0,
+    "views": 18738.0,
     "share_per_1000": 0.7,
     "simpan_per_1000": null
    },
@@ -323,48 +358,13 @@
    },
    "skor": 1.53,
    "nilai": "juara",
-   "alasan": "% ditonton 72.99 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
-  },
-  {
-   "content_id": "2026-11-29_t-07-layar-mati-telinga",
-   "judul": "Layar HP, kok mati sendiri pas nelpon?",
-   "format": "katanya-ternyata",
-   "umur_jam": 768.8,
-   "diiklankan": false,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 4045.0,
-    "persen_ditonton": 69.93,
-    "rata_dtk": 37.0,
-    "subs_per_1000": 1.5,
-    "share_per_1000": 0.2,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 833.0,
-    "share_per_1000": 2.4,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 1.5,
-   "nilai": "juara",
-   "alasan": "% ditonton 69.93 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
+   "alasan": "% ditonton 73.05 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
   },
   {
    "content_id": "2026-11-30_s-1-eskalator",
    "judul": "Eskalator, kok anak tangganya nggak pernah habis?",
    "format": "kamu-yang-bikin",
-   "umur_jam": 743.7,
+   "umur_jam": 767.7,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -393,13 +393,13 @@
    },
    "skor": 1.5,
    "nilai": "juara",
-   "alasan": "% ditonton 92.72 vs median 50.5; subscriber/1.000 0.9 vs median 0.9"
+   "alasan": "% ditonton 92.72 vs median 50.8; subscriber/1.000 0.9 vs median 0.9"
   },
   {
    "content_id": "2026-11-15_i-018-ketchup-dari-kecap",
    "judul": "Asal Usul Kecap dan Ketchup: Siapa Pinjam Nama Siapa?",
    "format": "lama",
-   "umur_jam": 1056.2,
+   "umur_jam": 1080.2,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -428,13 +428,48 @@
    },
    "skor": 1.49,
    "nilai": "juara",
-   "alasan": "% ditonton 39.33 vs median 50.5; subscriber/1.000 2.3 vs median 0.9"
+   "alasan": "% ditonton 39.33 vs median 50.8; subscriber/1.000 2.3 vs median 0.9"
+  },
+  {
+   "content_id": "2026-11-29_t-07-layar-mati-telinga",
+   "judul": "Layar HP, kok mati sendiri pas nelpon?",
+   "format": "katanya-ternyata",
+   "umur_jam": 792.8,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 4045.0,
+    "persen_ditonton": 69.93,
+    "rata_dtk": 37.0,
+    "subs_per_1000": 1.5,
+    "share_per_1000": 0.2,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 833.0,
+    "share_per_1000": 2.4,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.49,
+   "nilai": "juara",
+   "alasan": "% ditonton 69.93 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
   },
   {
    "content_id": "2026-11-22_b-02-jari-keriput",
    "judul": "Kenapa Jari Keriput Kalau Kena Air? Bukan Karena Air Masuk",
    "format": "B",
-   "umur_jam": 912.2,
+   "umur_jam": 936.3,
    "diiklankan": true,
    "diiklankan_tiktok": true,
    "yt": {
@@ -463,13 +498,13 @@
    },
    "skor": 1.46,
    "nilai": "juara",
-   "alasan": "% ditonton 74.52 vs median 50.5; subscriber/1.000 1.3 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
+   "alasan": "% ditonton 74.52 vs median 50.8; subscriber/1.000 1.3 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-15_i-004-asal-nama-indonesia",
    "judul": "Asal Nama Indonesia: Siapa yang Pertama Menulisnya?",
    "format": "lama",
-   "umur_jam": 1061.1,
+   "umur_jam": 1085.1,
    "diiklankan": false,
    "diiklankan_tiktok": true,
    "yt": {
@@ -496,15 +531,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.41,
+   "skor": 1.4,
    "nilai": "juara",
-   "alasan": "% ditonton 66.15 vs median 50.5; subscriber/1.000 1.4 vs median 0.9"
+   "alasan": "% ditonton 66.15 vs median 50.8; subscriber/1.000 1.4 vs median 0.9"
   },
   {
    "content_id": "2026-11-18_i-005-pedas-itu-rasa-sakit",
    "judul": "Pedas Itu Rasa Apa? Kenapa Sambal Bikin Keringetan?",
    "format": "lama",
-   "umur_jam": 982.8,
+   "umur_jam": 1006.8,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -533,83 +568,13 @@
    },
    "skor": 1.38,
    "nilai": "juara",
-   "alasan": "% ditonton 48.74 vs median 50.5; subscriber/1.000 1.8 vs median 0.9"
-  },
-  {
-   "content_id": "2026-11-24_a3-01-barcode-kasir",
-   "judul": "Barcode Kasir: Harganya Ternyata Nggak Ada di Garis Itu",
-   "format": "A",
-   "umur_jam": 886.6,
-   "diiklankan": true,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 2927.0,
-    "persen_ditonton": 77.0,
-    "rata_dtk": 43.0,
-    "subs_per_1000": 1.0,
-    "share_per_1000": 1.4,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 641.0,
-    "share_per_1000": 1.6,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 1.36,
-   "nilai": "juara",
-   "alasan": "% ditonton 77.0 vs median 50.5; subscriber/1.000 1.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
-  },
-  {
-   "content_id": "2026-11-24_b3-09-lagu-nyangkut",
-   "judul": "Kenapa Lagu Nyangkut di Kepala? Pemicunya Bisa Sepele",
-   "format": "B",
-   "umur_jam": 885.2,
-   "diiklankan": false,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 1309.0,
-    "persen_ditonton": 58.01,
-    "rata_dtk": 33.0,
-    "subs_per_1000": 1.5,
-    "share_per_1000": 3.1,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 572.0,
-    "share_per_1000": 5.2,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 1.36,
-   "nilai": "juara",
-   "alasan": "% ditonton 58.01 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
+   "alasan": "% ditonton 48.74 vs median 50.8; subscriber/1.000 1.8 vs median 0.9"
   },
   {
    "content_id": "2026-11-25_b3-10-nyamuk-pilih-pilih",
    "judul": "Kenapa Nyamuk Suka Gigit Kamu? Ini Bukan Kebetulan",
    "format": "B",
-   "umur_jam": 839.1,
+   "umur_jam": 863.1,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -638,13 +603,83 @@
    },
    "skor": 1.36,
    "nilai": "juara",
-   "alasan": "% ditonton 66.18 vs median 50.5; subscriber/1.000 1.3 vs median 0.9"
+   "alasan": "% ditonton 66.18 vs median 50.8; subscriber/1.000 1.3 vs median 0.9"
+  },
+  {
+   "content_id": "2026-11-24_a3-01-barcode-kasir",
+   "judul": "Barcode Kasir: Harganya Ternyata Nggak Ada di Garis Itu",
+   "format": "A",
+   "umur_jam": 910.7,
+   "diiklankan": true,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 2927.0,
+    "persen_ditonton": 77.0,
+    "rata_dtk": 43.0,
+    "subs_per_1000": 1.0,
+    "share_per_1000": 1.4,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 641.0,
+    "share_per_1000": 1.6,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.35,
+   "nilai": "juara",
+   "alasan": "% ditonton 77.0 vs median 50.8; subscriber/1.000 1.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
+  },
+  {
+   "content_id": "2026-11-24_b3-09-lagu-nyangkut",
+   "judul": "Kenapa Lagu Nyangkut di Kepala? Pemicunya Bisa Sepele",
+   "format": "B",
+   "umur_jam": 909.2,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1309.0,
+    "persen_ditonton": 58.01,
+    "rata_dtk": 33.0,
+    "subs_per_1000": 1.5,
+    "share_per_1000": 3.1,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 572.0,
+    "share_per_1000": 5.2,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.35,
+   "nilai": "juara",
+   "alasan": "% ditonton 58.01 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
   },
   {
    "content_id": "2026-11-17_i-013-danau-toba-letusan-super",
    "judul": "Danau Toba Terbentuk dari Apa? Kamu Berenang di Atas Lubang",
    "format": "lama",
-   "umur_jam": 1033.9,
+   "umur_jam": 1057.9,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -671,15 +706,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.32,
+   "skor": 1.31,
    "nilai": "juara",
-   "alasan": "% ditonton 54.69 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
+   "alasan": "% ditonton 54.69 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
   },
   {
    "content_id": "2026-11-28_b4-01-kedutan-mata",
    "judul": "Kedutan mata kamu kira rezeki? Ternyata bukan",
    "format": "katanya-ternyata",
-   "umur_jam": 790.3,
+   "umur_jam": 814.3,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -706,20 +741,20 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.32,
+   "skor": 1.31,
    "nilai": "juara",
-   "alasan": "% ditonton 62.3 vs median 50.5; subscriber/1.000 1.3 vs median 0.9"
+   "alasan": "% ditonton 62.3 vs median 50.8; subscriber/1.000 1.3 vs median 0.9"
   },
   {
    "content_id": "c09",
    "judul": "Lampu ini nyala tiap malam, padahal kabelnya sudah dipotong",
    "format": "lama",
-   "umur_jam": 117.3,
+   "umur_jam": 141.3,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
     "views": 5237.0,
-    "persen_ditonton": 47.31,
+    "persen_ditonton": 47.29,
     "rata_dtk": 24.0,
     "subs_per_1000": 1.7,
     "share_per_1000": 0.2,
@@ -741,21 +776,21 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.32,
+   "skor": 1.31,
    "nilai": "juara",
-   "alasan": "% ditonton 47.31 vs median 50.5; subscriber/1.000 1.7 vs median 0.9"
+   "alasan": "% ditonton 47.29 vs median 50.8; subscriber/1.000 1.7 vs median 0.9"
   },
   {
    "content_id": "c11",
    "judul": "Pohon itu minta tolong tiap malam, padahal nggak ada orang",
    "format": "lama",
-   "umur_jam": 95.8,
+   "umur_jam": 119.8,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 5687.0,
-    "persen_ditonton": 69.34,
-    "rata_dtk": 33.0,
+    "views": 5690.0,
+    "persen_ditonton": 69.52,
+    "rata_dtk": 34.0,
     "subs_per_1000": 1.1,
     "share_per_1000": 0.7,
     "komentar": 0.0
@@ -778,13 +813,13 @@
    },
    "skor": 1.31,
    "nilai": "juara",
-   "alasan": "% ditonton 69.34 vs median 50.5; subscriber/1.000 1.1 vs median 0.9"
+   "alasan": "% ditonton 69.52 vs median 50.8; subscriber/1.000 1.1 vs median 0.9"
   },
   {
    "content_id": "2026-11-18_i-016-gunting-sjafruddin",
    "judul": "Gunting Sjafruddin: Uang Dipotong Dua, Kanannya Jadi Apa?",
    "format": "lama",
-   "umur_jam": 1007.4,
+   "umur_jam": 1031.4,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -813,13 +848,13 @@
    },
    "skor": 1.3,
    "nilai": "juara",
-   "alasan": "% ditonton 53.22 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
+   "alasan": "% ditonton 53.22 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
   },
   {
    "content_id": "2026-12-08_rk-00-siaran-pertama",
    "judul": "Siaran pertama kami. Katanya bukan.",
    "format": "pembuka",
-   "umur_jam": 550.9,
+   "umur_jam": 574.9,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -848,13 +883,13 @@
    },
    "skor": 1.28,
    "nilai": "juara",
-   "alasan": "% ditonton 51.92 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
+   "alasan": "% ditonton 51.92 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
   },
   {
    "content_id": "2026-12-14_m2-02-tamu-jam-satu",
    "judul": "Jam satu malam, seorang kakek datang membawa radio Upik",
    "format": "pendengar-terakhir",
-   "umur_jam": 359.1,
+   "umur_jam": 383.1,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -881,44 +916,9 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.24,
+   "skor": 1.23,
    "nilai": "juara",
-   "alasan": "% ditonton 44.23 vs median 50.5; subscriber/1.000 1.6 vs median 0.9"
-  },
-  {
-   "content_id": "c08",
-   "judul": "Gelasku kosong tiap pagi, padahal aku nggak minum",
-   "format": "lama",
-   "umur_jam": 118.9,
-   "diiklankan": false,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 2738.0,
-    "persen_ditonton": 58.879999999999995,
-    "rata_dtk": 31.0,
-    "subs_per_1000": 1.1,
-    "share_per_1000": 0.4,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 574.0,
-    "share_per_1000": 8.7,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 1.19,
-   "nilai": "rata-rata",
-   "alasan": "% ditonton 58.879999999999995 vs median 50.5; subscriber/1.000 1.1 vs median 0.9"
+   "alasan": "% ditonton 44.23 vs median 50.8; subscriber/1.000 1.6 vs median 0.9"
   },
   {
    "content_id": "2026-11-15_i-009-bau-durian",
@@ -953,13 +953,48 @@
    },
    "skor": 1.18,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 50.85000000000001 vs median 50.5; subscriber/1.000 1.3 vs median 0.9"
+   "alasan": "% ditonton 50.85000000000001 vs median 50.8; subscriber/1.000 1.3 vs median 0.9"
+  },
+  {
+   "content_id": "c08",
+   "judul": "Gelasku kosong tiap pagi, padahal aku nggak minum",
+   "format": "lama",
+   "umur_jam": 142.9,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 2738.0,
+    "persen_ditonton": 58.92000000000001,
+    "rata_dtk": 31.0,
+    "subs_per_1000": 1.1,
+    "share_per_1000": 0.4,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 576.0,
+    "share_per_1000": 8.7,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.18,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 58.92000000000001 vs median 50.8; subscriber/1.000 1.1 vs median 0.9"
   },
   {
    "content_id": "2026-12-14_m2-03-nomor-seri-sama",
    "judul": "Iklan radio itu diunggah 7 tahun lalu, akunnya masih ada",
    "format": "pendengar-terakhir",
-   "umur_jam": 334.3,
+   "umur_jam": 358.3,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -988,13 +1023,48 @@
    },
    "skor": 1.1,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 36.83 vs median 50.5; subscriber/1.000 1.5 vs median 0.9"
+   "alasan": "% ditonton 36.83 vs median 50.8; subscriber/1.000 1.5 vs median 0.9"
+  },
+  {
+   "content_id": "c13",
+   "judul": "Bantalku basah tiap pagi, padahal aku nggak nangis",
+   "format": "lama",
+   "umur_jam": 95.7,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 7094.0,
+    "persen_ditonton": 68.61,
+    "rata_dtk": 37.0,
+    "subs_per_1000": 0.6,
+    "share_per_1000": 0.0,
+    "komentar": 2.0
+   },
+   "tiktok": {
+    "views": 1059.0,
+    "share_per_1000": 1.9,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 1.08,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 68.61 vs median 50.8; subscriber/1.000 0.6 vs median 0.9"
   },
   {
    "content_id": "2026-11-23_b3-04-suara-rekaman",
    "judul": "Suara Sendiri di Rekaman Aneh? Temanmu Dengar yang Mirip",
    "format": "B",
-   "umur_jam": 914.9,
+   "umur_jam": 938.9,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1021,27 +1091,27 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.07,
+   "skor": 1.06,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 63.46000000000001 vs median 50.5; subscriber/1.000 0.7 vs median 0.9"
+   "alasan": "% ditonton 63.46000000000001 vs median 50.8; subscriber/1.000 0.7 vs median 0.9"
   },
   {
    "content_id": "c14",
    "judul": "Ada jejak basah di rumahku, padahal semalam nggak hujan",
    "format": "lama",
-   "umur_jam": 69.0,
+   "umur_jam": 93.0,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 2377.0,
-    "persen_ditonton": 60.25,
+    "views": 2414.0,
+    "persen_ditonton": 59.870000000000005,
     "rata_dtk": 32.0,
     "subs_per_1000": 0.8,
     "share_per_1000": 0.0,
     "komentar": 1.0
    },
    "tiktok": {
-    "views": 635.0,
+    "views": 641.0,
     "share_per_1000": 0.0,
     "simpan_per_1000": null
    },
@@ -1056,50 +1126,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.07,
+   "skor": 1.06,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 60.25 vs median 50.5; subscriber/1.000 0.8 vs median 0.9"
-  },
-  {
-   "content_id": "c13",
-   "judul": "Bantalku basah tiap pagi, padahal aku nggak nangis",
-   "format": "lama",
-   "umur_jam": 71.7,
-   "diiklankan": false,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 7085.0,
-    "persen_ditonton": 65.78,
-    "rata_dtk": 35.0,
-    "subs_per_1000": 0.6,
-    "share_per_1000": 0.0,
-    "komentar": 2.0
-   },
-   "tiktok": {
-    "views": 1051.0,
-    "share_per_1000": 1.9,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 1.05,
-   "nilai": "rata-rata",
-   "alasan": "% ditonton 65.78 vs median 50.5; subscriber/1.000 0.6 vs median 0.9"
+   "alasan": "% ditonton 59.870000000000005 vs median 50.8; subscriber/1.000 0.8 vs median 0.9"
   },
   {
    "content_id": "2026-12-03_t-06-sinyal-penuh-lemot",
    "judul": "Sinyal penuh, kok internet lemot?",
    "format": "katanya-vs-ternyata",
-   "umur_jam": 647.8,
+   "umur_jam": 671.8,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1126,15 +1161,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 1.03,
+   "skor": 1.02,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 67.61 vs median 50.5; subscriber/1.000 0.5 vs median 0.9"
+   "alasan": "% ditonton 67.61 vs median 50.8; subscriber/1.000 0.5 vs median 0.9"
   },
   {
    "content_id": "2026-11-29_b4-02-cegukan",
    "judul": "Cegukan katanya ada yang ngomongin? Ternyata bukan",
    "format": "katanya-ternyata",
-   "umur_jam": 767.0,
+   "umur_jam": 791.0,
    "diiklankan": false,
    "diiklankan_tiktok": true,
    "yt": {
@@ -1163,13 +1198,83 @@
    },
    "skor": 1.01,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 62.57 vs median 50.5; subscriber/1.000 0.6 vs median 0.9"
+   "alasan": "% ditonton 62.57 vs median 50.8; subscriber/1.000 0.6 vs median 0.9"
+  },
+  {
+   "content_id": "c15",
+   "judul": "Celengan Rara bunyi sendiri, padahal nggak ada yang pegang",
+   "format": "lama",
+   "umur_jam": 72.9,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 5269.0,
+    "persen_ditonton": 61.09,
+    "rata_dtk": 32.0,
+    "subs_per_1000": 0.6,
+    "share_per_1000": 0.0,
+    "komentar": 5.0
+   },
+   "tiktok": {
+    "views": null,
+    "share_per_1000": null,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 0.99,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 61.09 vs median 50.8; subscriber/1.000 0.6 vs median 0.9"
+  },
+  {
+   "content_id": "2026-12-19_p2-bel-kamar-7",
+   "judul": "Jangan datangi bel kamar 7 lewat tengah malam di Purworejo",
+   "format": "satu-kasus",
+   "umur_jam": 264.0,
+   "diiklankan": false,
+   "diiklankan_tiktok": false,
+   "yt": {
+    "views": 1304.0,
+    "persen_ditonton": 50.970000000000006,
+    "rata_dtk": 35.0,
+    "subs_per_1000": 0.8,
+    "share_per_1000": 0.8,
+    "komentar": 0.0
+   },
+   "tiktok": {
+    "views": 530.0,
+    "share_per_1000": 1.9,
+    "simpan_per_1000": null
+   },
+   "instagram": {
+    "views": null,
+    "simpan": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "facebook": {
+    "views": null,
+    "share": null,
+    "rata_dtk": null
+   },
+   "skor": 0.96,
+   "nilai": "rata-rata",
+   "alasan": "% ditonton 50.970000000000006 vs median 50.8; subscriber/1.000 0.8 vs median 0.9"
   },
   {
    "content_id": "2026-11-25_a3-05-sabun-minyak-piring",
    "judul": "Cara Kerja Sabun Menghilangkan Minyak? Ternyata Dibungkus",
    "format": "A",
-   "umur_jam": 841.0,
+   "umur_jam": 865.0,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1196,50 +1301,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.96,
+   "skor": 0.95,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 58.03 vs median 50.5; subscriber/1.000 0.6 vs median 0.9"
-  },
-  {
-   "content_id": "2026-12-19_p2-bel-kamar-7",
-   "judul": "Jangan datangi bel kamar 7 lewat tengah malam di Purworejo",
-   "format": "satu-kasus",
-   "umur_jam": 240.0,
-   "diiklankan": false,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 1303.0,
-    "persen_ditonton": 50.970000000000006,
-    "rata_dtk": 35.0,
-    "subs_per_1000": 0.8,
-    "share_per_1000": 0.8,
-    "komentar": 0.0
-   },
-   "tiktok": {
-    "views": 526.0,
-    "share_per_1000": 1.9,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "skor": 0.96,
-   "nilai": "rata-rata",
-   "alasan": "% ditonton 50.970000000000006 vs median 50.5; subscriber/1.000 0.8 vs median 0.9"
+   "alasan": "% ditonton 58.03 vs median 50.8; subscriber/1.000 0.6 vs median 0.9"
   },
   {
    "content_id": "2026-11-22_a-06-rem-motor",
    "judul": "Rem Motor Kok Bisa Berhenti dengan Satu Jari?",
    "format": "A",
-   "umur_jam": 934.3,
+   "umur_jam": 958.3,
    "diiklankan": true,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1266,15 +1336,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.95,
+   "skor": 0.94,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 57.38999999999999 vs median 50.5; subscriber/1.000 0.6 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
+   "alasan": "% ditonton 57.38999999999999 vs median 50.8; subscriber/1.000 0.6 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-11-17_i-019-odol-merek-jerman",
    "judul": "Odol Itu Apa? Kamu Sebut Tiap Pagi Tanpa Tahu",
    "format": "lama",
-   "umur_jam": 1009.7,
+   "umur_jam": 1033.7,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1301,15 +1371,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.94,
+   "skor": 0.93,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 45.07 vs median 50.5; subscriber/1.000 0.9 vs median 0.9"
+   "alasan": "% ditonton 45.07 vs median 50.8; subscriber/1.000 0.9 vs median 0.9"
   },
   {
    "content_id": "2026-12-10_pt-01-penelepon-0113",
    "judul": "Penelepon Jam Satu Lewat Tiga Belas | Pendengar Terakhir 1/9",
    "format": "pendengar-terakhir",
-   "umur_jam": 526.1,
+   "umur_jam": 550.1,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1338,13 +1408,13 @@
    },
    "skor": 0.9,
    "nilai": "rata-rata",
-   "alasan": "% ditonton 46.24 vs median 50.5; subscriber/1.000 0.8 vs median 0.9"
+   "alasan": "% ditonton 46.24 vs median 50.8; subscriber/1.000 0.8 vs median 0.9"
   },
   {
    "content_id": "2026-11-23_a3-06-layar-hp-tangan-basah",
    "judul": "Kenapa Layar HP Error Saat Tangan Basah? Tebak Dulu",
    "format": "A",
-   "umur_jam": 895.0,
+   "umur_jam": 919.0,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1373,25 +1443,25 @@
    },
    "skor": 0.89,
    "nilai": "lemah",
-   "alasan": "% ditonton 52.37 vs median 50.5; subscriber/1.000 0.6 vs median 0.9"
+   "alasan": "% ditonton 52.37 vs median 50.8; subscriber/1.000 0.6 vs median 0.9"
   },
   {
    "content_id": "2026-12-23_k06-potong-kuku-malam",
    "judul": "Yang di kolong kasur minta dipotong kukunya",
    "format": "satu-kasus",
-   "umur_jam": 166.0,
+   "umur_jam": 190.0,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 4334.0,
-    "persen_ditonton": 40.68,
+    "views": 4335.0,
+    "persen_ditonton": 40.7,
     "rata_dtk": 32.0,
     "subs_per_1000": 0.9,
     "share_per_1000": 0.5,
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 35903.0,
+    "views": 35986.0,
     "share_per_1000": 1.8,
     "simpan_per_1000": null
    },
@@ -1408,13 +1478,13 @@
    },
    "skor": 0.88,
    "nilai": "lemah",
-   "alasan": "% ditonton 40.68 vs median 50.5; subscriber/1.000 0.9 vs median 0.9"
+   "alasan": "% ditonton 40.7 vs median 50.8; subscriber/1.000 0.9 vs median 0.9"
   },
   {
    "content_id": "2026-12-11_pt-07-halaman-log",
    "judul": "Jam mati di studio kami jalan sendiri malam ini",
    "format": "pendengar-terakhir",
-   "umur_jam": 454.6,
+   "umur_jam": 478.6,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1426,7 +1496,7 @@
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 398.0,
+    "views": 399.0,
     "share_per_1000": 0.0,
     "simpan_per_1000": null
    },
@@ -1443,13 +1513,13 @@
    },
    "skor": 0.87,
    "nilai": "lemah",
-   "alasan": "% ditonton 47.39 vs median 50.5; subscriber/1.000 0.7 vs median 0.9"
+   "alasan": "% ditonton 47.39 vs median 50.8; subscriber/1.000 0.7 vs median 0.9"
   },
   {
    "content_id": "2026-11-25_b3-03-lupa-di-ambang-pintu",
    "judul": "Lupa Mau Ngapain Pas Masuk Kamar: Gara-gara Pintu?",
    "format": "B",
-   "umur_jam": 863.1,
+   "umur_jam": 887.1,
    "diiklankan": true,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1478,13 +1548,13 @@
    },
    "skor": 0.86,
    "nilai": "lemah",
-   "alasan": "% ditonton 72.65 vs median 50.5; subscriber/1.000 0.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
+   "alasan": "% ditonton 72.65 vs median 50.8; subscriber/1.000 0.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-12-12_pt-03-surat-tak-terkirim",
    "judul": "Ada surat untuk radio kami, dikirim sebelum radionya ada",
    "format": "pendengar-terakhir",
-   "umur_jam": 502.5,
+   "umur_jam": 526.5,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1513,13 +1583,13 @@
    },
    "skor": 0.85,
    "nilai": "lemah",
-   "alasan": "% ditonton 41.54 vs median 50.5; subscriber/1.000 0.8 vs median 0.9"
+   "alasan": "% ditonton 41.54 vs median 50.8; subscriber/1.000 0.8 vs median 0.9"
   },
   {
    "content_id": "2026-11-21_b-01-sambal-pendatang",
    "judul": "Cabai Asli Indonesia atau Bukan? Namanya Ternyata Dipinjam",
    "format": "B",
-   "umur_jam": 960.0,
+   "umur_jam": 984.0,
    "diiklankan": true,
    "diiklankan_tiktok": true,
    "yt": {
@@ -1546,19 +1616,19 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.84,
+   "skor": 0.83,
    "nilai": "lemah",
-   "alasan": "% ditonton 70.3 vs median 50.5; subscriber/1.000 0.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
+   "alasan": "% ditonton 70.3 vs median 50.8; subscriber/1.000 0.0 vs median 0.9 · DIIKLANKAN (tidak dibandingkan)"
   },
   {
    "content_id": "2026-12-11_pt-05-upik-tidak-ada",
    "judul": "Jam satu kurang lima, Upik hilang dari studio terkunci",
    "format": "pendengar-terakhir",
-   "umur_jam": 479.9,
+   "umur_jam": 503.9,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 3165.0,
+    "views": 3166.0,
     "persen_ditonton": 34.56,
     "rata_dtk": 22.0,
     "subs_per_1000": 0.9,
@@ -1583,13 +1653,13 @@
    },
    "skor": 0.81,
    "nilai": "lemah",
-   "alasan": "% ditonton 34.56 vs median 50.5; subscriber/1.000 0.9 vs median 0.9"
+   "alasan": "% ditonton 34.56 vs median 50.8; subscriber/1.000 0.9 vs median 0.9"
   },
   {
    "content_id": "2026-11-25_a3-04-panci-presto",
    "judul": "Cara Kerja Panci Presto: Kenapa Daging Cepat Empuk?",
    "format": "A",
-   "umur_jam": 817.4,
+   "umur_jam": 841.4,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1618,13 +1688,13 @@
    },
    "skor": 0.71,
    "nilai": "lemah",
-   "alasan": "% ditonton 59.92000000000001 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 59.92000000000001 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-01_t-02-e-toll",
    "judul": "Kartu e-toll, kok bisa jalan tanpa baterai?",
    "format": "katanya-vs-ternyata",
-   "umur_jam": 696.6,
+   "umur_jam": 720.6,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1651,9 +1721,9 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.68,
+   "skor": 0.67,
    "nilai": "lemah",
-   "alasan": "% ditonton 56.830000000000005 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 56.830000000000005 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-11-15_i-015-harga-99900",
@@ -1686,15 +1756,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.66,
+   "skor": 0.65,
    "nilai": "lemah",
-   "alasan": "% ditonton 55.37 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 55.37 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-11-21_a-02-rice-cooker",
    "judul": "Rice Cooker Kok Bisa Mati Sendiri? Ini Rahasia Bunyi Klik",
    "format": "A",
-   "umur_jam": 963.2,
+   "umur_jam": 987.2,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1723,13 +1793,13 @@
    },
    "skor": 0.6,
    "nilai": "lemah",
-   "alasan": "% ditonton 50.82 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 50.82 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-10_pt-04-daftar-lagu",
    "judul": "Surat tua ini tahu semua lagu yang kami putar malam ini",
    "format": "pendengar-terakhir",
-   "umur_jam": 500.2,
+   "umur_jam": 524.2,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1758,13 +1828,13 @@
    },
    "skor": 0.58,
    "nilai": "lemah",
-   "alasan": "% ditonton 49.09 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 49.09 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-12_pt-08-tujuh-tahun",
    "judul": "Goresan di kursi siaranku bertambah sendiri",
    "format": "pendengar-terakhir",
-   "umur_jam": 430.9,
+   "umur_jam": 454.9,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1776,7 +1846,7 @@
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 471.0,
+    "views": 474.0,
     "share_per_1000": 0.0,
     "simpan_per_1000": null
    },
@@ -1793,17 +1863,17 @@
    },
    "skor": 0.58,
    "nilai": "lemah",
-   "alasan": "% ditonton 48.73 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 48.73 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-13_m2-01-siaran-belum-disiarkan",
    "judul": "Radio anak ini memutar suaraku sebelum aku bicara",
    "format": "pendengar-terakhir",
-   "umur_jam": 378.6,
+   "umur_jam": 402.6,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 393.0,
+    "views": 394.0,
     "persen_ditonton": 49.12,
     "rata_dtk": 29.0,
     "subs_per_1000": 0.0,
@@ -1828,13 +1898,13 @@
    },
    "skor": 0.58,
    "nilai": "lemah",
-   "alasan": "% ditonton 49.12 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 49.12 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-11_pt-02-log-kosong",
    "judul": "Log Itu Kosong, Rekamannya Ada | Pendengar Terakhir 2/9",
    "format": "pendengar-terakhir",
-   "umur_jam": 524.4,
+   "umur_jam": 548.4,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1861,15 +1931,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.57,
+   "skor": 0.56,
    "nilai": "lemah",
-   "alasan": "% ditonton 47.67 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 47.67 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-20_p3-menyapu-setelah-magrib",
    "judul": "Jangan buang debu keluar pintu setelah magrib di Makassar",
    "format": "satu-kasus",
-   "umur_jam": 215.0,
+   "umur_jam": 239.0,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1896,15 +1966,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.57,
+   "skor": 0.56,
    "nilai": "lemah",
-   "alasan": "% ditonton 47.63 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 47.63 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-11_pt-06-foto-peresmian",
    "judul": "Suara Upik datang dari bawah lantai studio kami",
    "format": "pendengar-terakhir",
-   "umur_jam": 478.0,
+   "umur_jam": 502.0,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1931,15 +2001,15 @@
     "share": null,
     "rata_dtk": null
    },
-   "skor": 0.53,
+   "skor": 0.52,
    "nilai": "lemah",
-   "alasan": "% ditonton 44.37 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 44.37 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-12_pt-09-laila-di-telepon",
    "judul": "Bisikan di telepon memanggil nama penyiar, terakhir namaku",
    "format": "pendengar-terakhir",
-   "umur_jam": 406.3,
+   "umur_jam": 430.3,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -1951,7 +2021,7 @@
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 216.0,
+    "views": 217.0,
     "share_per_1000": 0.0,
     "simpan_per_1000": null
    },
@@ -1968,13 +2038,13 @@
    },
    "skor": 0.49,
    "nilai": "lemah",
-   "alasan": "% ditonton 41.07 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 41.07 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-14_m2-04-siaran-besok",
    "judul": "Penelepon Banjarmasin tahu siaran yang belum kami putar",
    "format": "pendengar-terakhir",
-   "umur_jam": 310.7,
+   "umur_jam": 334.7,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -2003,13 +2073,13 @@
    },
    "skor": 0.45,
    "nilai": "lemah",
-   "alasan": "% ditonton 38.18 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 38.18 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-12-15_m2-05-gantungan-kentongan",
    "judul": "Gantungan Upik kembar dengan foto penyiar pertama kami",
    "format": "pendengar-terakhir",
-   "umur_jam": 287.6,
+   "umur_jam": 311.6,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
@@ -2038,7 +2108,7 @@
    },
    "skor": 0.44,
    "nilai": "lemah",
-   "alasan": "% ditonton 36.96 vs median 50.5; subscriber/1.000 0.0 vs median 0.9"
+   "alasan": "% ditonton 36.96 vs median 50.8; subscriber/1.000 0.0 vs median 0.9"
   },
   {
    "content_id": "2026-11-15_i-007-bau-hujan",
@@ -2112,11 +2182,11 @@
    "content_id": "c10",
    "judul": "Tahun baru sudah lewat, kok di luar masih ada yang ngitung?",
    "format": "lama",
-   "umur_jam": 24.7,
+   "umur_jam": 48.7,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 7209.0,
+    "views": 7319.0,
     "persen_ditonton": null,
     "rata_dtk": null,
     "subs_per_1000": null,
@@ -2124,8 +2194,8 @@
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 206.0,
-    "share_per_1000": 4.9,
+    "views": 344.0,
+    "share_per_1000": 2.9,
     "simpan_per_1000": null
    },
    "instagram": {
@@ -2143,48 +2213,14 @@
    "alasan": "angka retensi YouTube belum masuk"
   },
   {
-   "content_id": "c15",
-   "judul": "Celengan Rara bunyi sendiri, padahal nggak ada yang pegang",
+   "content_id": "c17",
+   "judul": "Sendok di dapur bunyi terus, padahal dapurnya kosong",
    "format": "lama",
-   "umur_jam": 48.9,
+   "umur_jam": 23.4,
    "diiklankan": false,
    "diiklankan_tiktok": false,
    "yt": {
-    "views": 5224.0,
-    "persen_ditonton": null,
-    "rata_dtk": null,
-    "subs_per_1000": null,
-    "share_per_1000": null,
-    "komentar": 5.0
-   },
-   "tiktok": {
-    "views": null,
-    "share_per_1000": null,
-    "simpan_per_1000": null
-   },
-   "instagram": {
-    "views": null,
-    "simpan": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "facebook": {
-    "views": null,
-    "share": null,
-    "rata_dtk": null
-   },
-   "nilai": "belum ada data",
-   "alasan": "angka retensi YouTube belum masuk"
-  },
-  {
-   "content_id": "c16",
-   "judul": "Gudang sekolah diketuk dari dalam, padahal isinya cuma kursi",
-   "format": "lama",
-   "umur_jam": 46.2,
-   "diiklankan": false,
-   "diiklankan_tiktok": false,
-   "yt": {
-    "views": 1309.0,
+    "views": 2685.0,
     "persen_ditonton": null,
     "rata_dtk": null,
     "subs_per_1000": null,
@@ -2192,7 +2228,7 @@
     "komentar": 0.0
    },
    "tiktok": {
-    "views": 223.0,
+    "views": 130.0,
     "share_per_1000": 0.0,
     "simpan_per_1000": null
    },
@@ -2207,8 +2243,8 @@
     "share": null,
     "rata_dtk": null
    },
-   "nilai": "belum ada data",
-   "alasan": "angka retensi YouTube belum masuk"
+   "nilai": "baru",
+   "alasan": "belum 24 jam - belum dinilai"
   }
  ]
 }

@@ -1,5 +1,5 @@
 # Peta retensi — Goresan di kursi siaranku bertambah sendiri
-YouTube `QZMb1HJaKgI` · durasi 1:03 · penonton organik · data s.d. 2026-12-29 (dibuat `scripts/peta_retensi.py`)
+YouTube `QZMb1HJaKgI` · durasi 1:03 · penonton organik · data s.d. 2027-01-01 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |

@@ -67,7 +67,7 @@ Data: Supermetrics YT2 (analitik s.d. ±26 Des), halaman publik YouTube 28 Des, 
 - **E12: Cerita 8 dan 9 tidak lulus.** Tetap menonton 42,8 dan 38,7%; rata-rata ditonton 58,6 dan 47,7%; detik 5 ke 10 74 dan 67%. Dua dari tiga lolos sudah tidak mungkin. Ditutup sesudah angka Cerita 11 keluar; pilihan bentuk diputuskan Bos.
 - **E13:** YouTube C8 58,6% lawan C9 47,7%. TikTok C8 68 · C12 78 · C13 74% (dalam rumah) lawan C9 44 · C11 43% (luar rumah). n=5, tetap hipotesis.
 - **E14 (usulan, belum disetujui Bos):** kalimat 2 berisi kejadian, bukan bantahan orang dewasa. Yang diubah hanya urutan baris itu. Cerita 21 dan 23 (baru) lawan Cerita 22 dan 24 (tetap). Diukur: detik 5 ke 10 (dasar 67-77%, tujuan >= 80%) dan tetap menonton. Dasar: 4 dari 5 kurva turun 5,5-6,3 poin di baris itu.
-| E15 | 30 Des 2026 | Bentuk "putus" (tanpa bantahan di baris 2, tanpa penutup radio) menahan lebih banyak penonton | naskah | Cerita 19, 20 vs Cerita 11-16 | rata-rata ditonton YouTube >= 75% dan Instagram lewati <= 22% | tetap menonton tidak turun di bawah 57% | dua-duanya gagal di 48-72 jam -> tinjau kalimat 1 dan bingkai 0 | menunggu izin rekam Bos |
+| E15 | 30 Des 2026 | Bentuk "putus" (tanpa bantahan di baris 2, tanpa penutup radio) menahan lebih banyak penonton | naskah | Cerita 19, 20 vs Cerita 11-16 | rata-rata ditonton YouTube >= 75% dan Instagram lewati <= 22% | tetap menonton tidak turun di bawah 57% | dua-duanya gagal di 48-72 jam -> tinjau kalimat 1 dan bingkai 0 | paket siap 31 Des, dijadwalkan tayang Jum 1 Jan; belum ada data |
 
 **E16 (30 Des 2026, Bos 12.09) Akhir terbuka 1 dari 4 cerita.** Cerita 19 terbuka, Cerita 20 tuntas. Ukuran: komentar + share per 1.000 views dan % ditonton, dinilai sesudah >= 3 cerita terbuka. Belum ada bukti sebelumnya.
 
@@ -75,3 +75,4 @@ Data: Supermetrics YT2 (analitik s.d. ±26 Des), halaman publik YouTube 28 Des, 
 - **E12 DITUTUP, GAGAL: 0 dari 4 lulus.** C8 43,2/58,9 · C9 40,5/47,3 · C11 57,8/68,6 · C12 59,5/73,0 (tetap menonton/rata-rata ditonton, %). Median ditonton 63,7% lawan 47,7% bentuk lama; tetap menonton 50,5% lawan 54,6%. Dilanjutkan bentuk "putus" (E15).
 - **E13 melemah:** YouTube C11 (luar rumah) 68,6% > C8 (dalam rumah) 58,9%. Tetap hipotesis.
 - **Bentuk pendek, tambahan 31 Des:** C13 58,2/65,8 · C14 56,1/60,3 (tetap menonton/rata-rata ditonton, %). Tidak lulus, jadi 0 dari 6. Median 57,2/63,1 lawan bentuk lama 54,6/47,7. Titik pergi baru di 2 cerita: ringkasan "malam kedua" (C9, C14, -3,3 dan -3,7 poin); sudah dilarang di bentuk "putus" (E15).
+- **Bentuk pendek, tambahan 1 Jan:** C15 58,5/61,1 · C16 51,9/57,8 (tetap menonton/rata-rata ditonton). Sekarang 0 dari 8 lulus. Petunjuk baru (n=2): dua bantahan berturut-turut di 10 detik pertama, C9 dan C16, detik 5 ke 10 cuma 67% dan 66%.

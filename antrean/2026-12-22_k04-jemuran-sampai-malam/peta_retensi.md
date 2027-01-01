@@ -1,5 +1,5 @@
 # Peta retensi — Jangan jemur baju sampai malam di Banjarmasin
-YouTube `-RkKRsra_2E` · durasi 1:07 · penonton organik · data s.d. 2026-12-29 (dibuat `scripts/peta_retensi.py`)
+YouTube `-RkKRsra_2E` · durasi 1:07 · penonton organik · data s.d. 2027-01-01 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
@@ -15,7 +15,7 @@ Dibanding video YouTube lain sepanjang ini: sekitar rata-rata (skor 0.51; 0,50 =
 ## 3 titik bocor terbesar (tempat penonton pergi)
 | Detik | Turun | Yang sedang terjadi |
 |---|---|---|
-| 0:02 | −5.3 poin | Ratih: "Jangan jemur baju sampai malam..." |
+| 0:02 | −5.4 poin | Ratih: "Jangan jemur baju sampai malam..." |
 | 0:07 | −5.7 poin | Ratih: "Malam ini, daster Lina masih tergantung di jemuran." |
 | 0:09 | −4.6 poin | Ratih: "Sendirian." |
 

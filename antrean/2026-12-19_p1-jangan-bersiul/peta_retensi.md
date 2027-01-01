@@ -1,5 +1,5 @@
 # Peta retensi — Jangan bersiul setelah magrib di Martapura
-YouTube `4emfJVwMahE` · durasi 1:13 · penonton organik · data s.d. 2026-12-29 (dibuat `scripts/peta_retensi.py`)
+YouTube `4emfJVwMahE` · durasi 1:13 · penonton organik · data s.d. 2027-01-01 (dibuat `scripts/peta_retensi.py`)
 100% = semua yang mulai menonton. Shorts bisa > 100% karena ditonton ulang. Detik ±1.
 
 | Titik | Masih menonton |
