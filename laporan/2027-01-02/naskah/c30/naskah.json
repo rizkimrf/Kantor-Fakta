@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "putus",
+ "versi": 1,
+ "judul": "Ada tangan keluar dari foto keluarga kami",
+ "latar": "ruang tamu dan kamar Bapak di rumah (fiktif), Banyuwangi, 1997",
+ "pembuka": "kejadian",
+ "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 2 Jan 2027.",
+  "judul": "Jangan Dibahas",
+  "tempat": "ruang tamu dan kamar Bapak di rumah (fiktif)",
+  "kota_label": "Banyuwangi, 1997",
+  "tokoh": {
+   "Rara": "",
+   "Bapak": "",
+   "Ratih": "",
+   "Bude": ""
+  },
+  "gema": [
+   "Sudah, jangan dibahas. Bapak nggak punya kakak.",
+   "Sudah, jangan dibahas. Bude nggak punya adik."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "sudah, jangan dibahas",
+  "kata_kembali": "Jangan dibahas",
+  "menerkam": "Geser sedikit, Nak",
+  "makhluk": "Bude (kakak perempuan Bapak) hitam-putih, sanggul kecil, tahi lalat sama dengan Bapak, tepi badannya bekas guntingan; lembut, tidak menyakiti Rara. Lubang foto = kertas kosong, tanpa luka di badan.",
+  "pemicu_komentar": [
+   "Bude cuma mau satu foto",
+   "Di keluargaku juga ada yang nggak boleh disebut",
+   "Sebelas surat nggak dibuka",
+   "Bapak yang akhirnya dihapus"
+  ],
+  "emosi": "takut, lalu penasaran, lalu puas",
+  "dikirim_ke": "saudara yang sudah lama tidak saling bicara",
+  "kerangka": "yang dihapus menggantikan yang menghapus",
+  "bingkai0": "Foto keluarga besar di dinding, lubang berbentuk orang di tengahnya; dari lubang keluar tangan pucat memegang pergelangan Rara, separuh wajah Bude mengintip, Rara di depan menoleh ke penonton",
+  "debat": "Bude pantas membalas, atau Bapak harusnya diberi kesempatan buka suratnya",
+  "petunjuk_diam": "gunting kecil terlihat di saku kemeja Bapak di foto sejak gambar pertama",
+  "kejadian_pertama": "Dari foto keluarga keluar tangan yang memegang Rara.",
+  "nomor": 30,
+  "anak_aman": true
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3.9
+   ],
+   "narasi": "Pak, ada tangan keluar dari foto kita.",
+   "visual": "bingkai foto keluarga besar di dinding: dari lubang bekas guntingan keluar tangan pucat memegang pergelangan Rara; lewat lubang itu terlihat mata dan separuh wajah Bude; Rara menoleh ke penonton",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    3.9,
+    8.8
+   ],
+   "narasi": "Fotonya bolong satu. Bekas digunting, pas di sebelah Bapak.",
+   "visual": "dekat foto: Bapak muda, di sebelahnya lubang berbentuk orang; jari pucat melipat tepi kertasnya",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.8,
+    10.8
+   ],
+   "narasi": "Geser sedikit, Nak.",
+   "visual": "wajah Bude maju dari balik lubang foto sampai memenuhi layar",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    10.8,
+    14.2
+   ],
+   "narasi": "Ibu ini siapa? Kok mirip Bapak?",
+   "visual": "Rara memandang Bude lalu foto Bapak: alis dan tahi lalatnya sama",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    14.2,
+    18.1
+   ],
+   "narasi": "Budemu, Nak. Tiap Lebaran Bude kirim surat.",
+   "visual": "Bude berdiri di samping foto, memegang satu amplop; tersenyum tipis",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    18.1,
+    22.0
+   ],
+   "narasi": "Sudah, jangan dibahas. Bapak nggak punya kakak.",
+   "visual": "Bapak melipat koran, tidak mau menatap; tangannya menutup laci",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    22.0,
+    26.9
+   ],
+   "narasi": "Di laci Bapak ada sebelas surat. Semuanya belum dibuka.",
+   "visual": "tangan Rara menarik laci: tumpukan amplop berprangko, di bawahnya potongan foto Bude",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    26.9,
+    30.8
+   ],
+   "narasi": "Sini, Bude. Di sebelah Rara masih muat.",
+   "visual": "Rara menempelkan potongan foto itu di sebelah gambar dirinya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    30.8,
+    35.7
+   ],
+   "narasi": "Paginya, fotonya utuh lagi. Bude berdiri di sebelah Rara.",
+   "visual": "jendela terang; foto utuh, Bude berwarna dan tersenyum di sebelah Rara; sisi Bapak tertutup pantulan cahaya",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    35.7,
+    39.1
+   ],
+   "narasi": "Ra, kok sekarang Bapak yang bolong?",
+   "visual": "pantulan bergeser: di foto, tempat Bapak tinggal lubang berbentuk orang; Bapak meraba foto itu",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    39.1,
+    43.0
+   ],
+   "narasi": "Sudah, jangan dibahas. Bude nggak punya adik.",
+   "visual": "Bude di dalam foto menoleh ke arah Bapak, senyumnya sama; dari lubang di foto keluar ujung jari Bapak",
+   "pembicara": "tamu_tua",
+   "twist": true
+  }
+ ]
+}

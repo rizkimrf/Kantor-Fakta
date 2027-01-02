@@ -1,0 +1,154 @@
+{
+ "format_resep": "satu-kasus",
+ "bentuk": "putus",
+ "versi": 1,
+ "judul": "Tengah malam, ada yang ngiketin tali sepatuku",
+ "latar": "kamar tidur dan ruang telepon rumah (fiktif), Tegal, 1996",
+ "pembuka": "kejadian",
+ "susunan": "E14: kalimat 2 berisi kejadian, bantahan orang dewasa hanya sekali di tengah",
+ "kasus": {
+  "bagian": 1,
+  "total_bagian": 1,
+  "sudut": "panggung",
+  "sumber_pantangan": [
+   "Tidak memakai pantangan."
+  ],
+  "pantangan": "-",
+  "orisinal": "Cerita karangan tim; cek_orisinal dijalankan 2 Jan 2027.",
+  "judul": "Bilangnya Jangan Sekarang",
+  "tempat": "kamar tidur dan ruang telepon rumah (fiktif)",
+  "kota_label": "Tegal, 1996",
+  "tokoh": {
+   "Rara": "",
+   "Om Agus": "",
+   "Ratih": "",
+   "Nenek": ""
+  },
+  "gema": [
+   "Bilangnya jangan sekarang, Sus.",
+   "Bilangnya jangan sekarang, Nak."
+  ],
+  "gema_dari": "tengah",
+  "kebohongan": "bilangnya jangan sekarang",
+  "kata_kembali": "Bilangnya jangan sekarang",
+  "menerkam": "Ayo ikut, Nak",
+  "makhluk": "Nenek hitam-putih, kebaya rumah, gelang kertas rumah sakit di tangan kiri, tas kecil; lembut, tidak jahat. Rara tidak pernah dibawa pergi.",
+  "pemicu_komentar": [
+   "Om cuma mau Rara lulus ujian",
+   "Harusnya dibilang dari hari Senin",
+   "Kabar soal Om itu apa",
+   "Aku juga telat dikasih tahu"
+  ],
+  "emosi": "takut, lalu sedih, lalu ngeri",
+  "dikirim_ke": "orang rumah yang suka menyembunyikan kabar",
+  "kerangka": "kabar yang ditahan",
+  "bingkai0": "Setinggi lantai: satu kaki Rara bersepatu di depan, Nenek hitam-putih berlutut mengikat talinya dan menoleh ke penonton, Rara duduk di kasur di belakangnya",
+  "debat": "Om benar menunggu Rara selesai ujian, atau harusnya bilang sejak Senin",
+  "petunjuk_diam": "gelang kertas rumah sakit sudah ada di tangan Nenek sejak gambar pertama",
+  "kejadian_pertama": "Ada yang mengikat tali sepatu Rara.",
+  "nomor": 29,
+  "anak_aman": true
+ },
+ "adegan": [
+  {
+   "dtk": [
+    0,
+    3.9
+   ],
+   "narasi": "Om, ada yang ngiketin tali sepatu Rara.",
+   "visual": "setinggi lantai: satu kaki Rara bersepatu menjulur dari kasur; Nenek hitam-putih berlutut mengikat talinya, kepalanya terangkat ke arah penonton; Rara duduk di kasur di belakangnya, memandang kakinya",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    3.9,
+    8.8
+   ],
+   "narasi": "Padahal Rara di kasur. Sepatunya tadi masih di rak.",
+   "visual": "rak sepatu di pojok: satu pasang kosong; kembali ke kaki, simpulnya mengencang sendiri",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    8.8,
+    10.8
+   ],
+   "narasi": "Ayo ikut, Nak.",
+   "visual": "wajah Nenek naik dari bawah tepi kasur lalu memenuhi layar",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    10.8,
+    15.2
+   ],
+   "narasi": "Nenek? Kata Om, Nenek nginep di rumah Bude.",
+   "visual": "Rara mengenali Nenek; takutnya berubah jadi heran",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    15.2,
+    20.1
+   ],
+   "narasi": "Di rumah sakit, Nak. Nenek nungguin kamu dari Senin.",
+   "visual": "Nenek duduk di tepi kasur, gelang kertas rumah sakit di pergelangannya, tas kecil di pangkuan",
+   "pembicara": "tamu_tua"
+  },
+  {
+   "dtk": [
+    20.1,
+    24.0
+   ],
+   "narasi": "Bilangnya jangan sekarang, Sus. Anaknya lagi ujian.",
+   "visual": "dulu: Om Agus di telepon ruang tengah, menutup corong dengan tangan, melirik pintu kamar Rara",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    24.0,
+    29.4
+   ],
+   "narasi": "Tiga kali rumah sakit menelepon. Tiga kali Om bilang begitu.",
+   "visual": "gagang telepon ditaruh tiga kali, tiap kali jendela di belakangnya berganti warna",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    29.4,
+    33.8
+   ],
+   "narasi": "Ini Rara, Nek. Nggak usah nunggu lagi, ya.",
+   "visual": "Rara memegang tangan Nenek; mata Nenek berkaca-kaca, tersenyum",
+   "pembicara": "tamu_anak"
+  },
+  {
+   "dtk": [
+    33.8,
+    39.2
+   ],
+   "narasi": "Tali sepatunya lepas sendiri. Nenek nggak ada lagi di kasur.",
+   "visual": "simpul terurai pelan; tepi kasur kosong, lekuk bekas duduk perlahan rata",
+   "pembicara": "ratih"
+  },
+  {
+   "dtk": [
+    39.2,
+    43.6
+   ],
+   "narasi": "Ra, Nenek nelepon. Katanya ada kabar soal Om.",
+   "visual": "Om Agus di ambang pintu memegang gagang telepon, kabelnya menjuntai putus",
+   "pembicara": "tamu_pria"
+  },
+  {
+   "dtk": [
+    43.6,
+    46.1
+   ],
+   "narasi": "Bilangnya jangan sekarang, Nak.",
+   "visual": "dekat telinga Om Agus: tangan pucat bergelang kertas menutup corong telepon dari belakang, persis gerakan Om tadi",
+   "pembicara": "tamu_tua",
+   "twist": true
+  }
+ ]
+}

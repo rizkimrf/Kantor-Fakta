@@ -1,12 +1,26 @@
 {
  "playlist": "satu-kasus",
- "tahap": "paket_siap",
+ "tahap": "tayang",
  "masalah": null,
  "riwayat": [
   "27 Des sesi 09.47: naskah ditulis, menunggu pilihan Bos di Kantor Visual. Suara belum direkam, belum ada izin.",
   "27 Des 16.36 WITA: Bos menekan Produksi di Kantor Visual (dicatat sesi 18.17). Suara belum diizinkan direkam.",
   "28 Des 01.57 WITA: suara direkam sekali (izin Bos 28 Des 01.49). Berikutnya: pra_konten.",
-  "28 Des dini hari WITA: suara direkam sekali (izin Bos 28 Des 01.49), pra-konten selesai, Dimas PASS putaran 2 (sidik bead2f60fa70). Dibungkus dalam \"Cerita 15 sampai 18.zip\"."
+  "28 Des dini hari WITA: suara direkam sekali (izin Bos 28 Des 01.49), pra-konten selesai, Dimas PASS putaran 2 (sidik bead2f60fa70). Dibungkus dalam \"Cerita 15 sampai 18.zip\".",
+  "1 Jan 19.41 WITA: tayang dengan pembuka lama, diunggah Bos ke YouTube dan TikTok 19.44 (dicatat sesi 09.47, 2 Jan). Usul mengganti pembuka gugur."
  ],
- "dikerjakan": null
+ "dikerjakan": null,
+ "terbit": {
+  "youtube": {
+   "id": "o4MD5SLEX5o",
+   "url": "https://youtube.com/shorts/o4MD5SLEX5o",
+   "waktu": "2027-01-01T11:41:18Z",
+   "catatan": "unggah manual"
+  },
+  "tiktok": {
+   "video_id": "7725803667646942472",
+   "url": "https://www.tiktok.com/@radiokentongan/video/7725803667646942472",
+   "catatan": "unggah manual"
+  }
+ }
 }
